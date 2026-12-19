@@ -1,0 +1,556 @@
+{
+  "hotelId": 66,
+  "hotelName": "ESPACIO 箱根迎賓館麟鳳龜龍 (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)",
+  "city": "箱根",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "於宮之下搭乘專屬單軌纜車垂直下降約100公尺深入靜謐山谷，這座立鼎世（LHW）頂級秘境僅設九棟獨立別墅，每棟皆配私人泳池並尊享歷史悠久的堂島溫泉。博物館級組子細工木作、溪谷靜謐與精緻懷石料理，在賞楓、賞櫻與冬日泡湯時節皆散發非凡魅力。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "0～8°C清冽乾爽的溪谷冬日，讓搭乘專屬單軌纜車深入熱氣氤氳的歷史堂島溫泉更具儀式感。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "隱身宮之下街道下方約100公尺的秘境溪谷，巧妙隔絕一月箱根驛傳的喧囂。住客可浸泡傳承武士歷史、僅限本館賓客專享的堂島溫泉，隨後在組子細工與川上和紙藝術環繞下享用冬季懷石料理。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館25週年莫內特展，上山車程約15分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "專屬單軌纜車下降與堂島溫泉泡湯",
+          "scope": "on-property",
+          "detail": "滑入靜謐冬谷，浸泡箱根極為罕見的私享歷史名湯。"
+        },
+        {
+          "title": "冬季旬味懷石料理晚宴",
+          "scope": "on-property",
+          "detail": "細嚐相模灣冬鮮與頂級和牛交織的多道日式精緻料理。"
+        },
+        {
+          "title": "別墅組子木作與和紙藝術鑑賞",
+          "scope": "on-property",
+          "detail": "在別墅內近距離欣賞精密組子格柵工藝與神話意象和紙創作。"
+        }
+      ],
+      "insiderTip": "冬季建議預約飯店專車接送或車站接駁，免去自行駕駛山區結冰路面的顧慮。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "0～9°C寒冷多晴的天候結合箱根最幽靜的時節，適合從容享受別墅水療與堂島名湯。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "全館僅九棟別墅深藏於宮之下溪谷，二月帶來極致隱私與靜謐。清冷午後適合安排私人茶道、抗老水療療程，或前往鄰近富士屋飯店感受明治百年烘焙氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年紀念特展，車程約15分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "別墅內美容與抗老水療療程",
+          "scope": "on-property",
+          "detail": "將熱氣堂島泉湯與客製化舒緩療程結合，於私密空間徹底放鬆。"
+        },
+        {
+          "title": "私人茶道體驗",
+          "scope": "on-property",
+          "detail": "在清冷冬日下午於藝術氛圍中細品現刷抹茶。"
+        },
+        {
+          "title": "宮之下歷史老街與富士屋飯店散步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘專屬單軌纜車上山，漫步充滿明治風情的古董店與經典麵包坊。"
+        }
+      ],
+      "insiderTip": "二月是挑選九棟不同主題別墅最容易的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "3～13°C溫和春日伴隨適度降雨，為河谷帶來早春氣息與鮮活春菜懷石。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月春意融化宮之下早川溪谷的冬寒，鮮嫩竹筍、山菜與相模灣真鯛登上懷石料理席間。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "早春懷石料理與清酒佐餐",
+          "scope": "on-property",
+          "detail": "以精緻器皿盛裝初春山海旬味，迎接春意甦醒。"
+        },
+        {
+          "title": "聆聽春溪水聲的私人別墅泡湯",
+          "scope": "on-property",
+          "detail": "在歷史堂島泉湯中伴隨谷底潺潺溪流聲放鬆身心。"
+        },
+        {
+          "title": "岡田美術館藝文之旅",
+          "scope": "nearby-cultural",
+          "detail": "驅車約5分鐘前往小涌谷，欣賞日本與東亞藝術珍藏。"
+        }
+      ],
+      "insiderTip": "全館僅九棟別墅，三月下旬與四月建議提前5至6個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～18°C宜人氣溫帶來宮城野早川堤防盛開櫻花，而百公尺深的谷底依然靜謐如初。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬至中旬，宮之下與車程約5分鐘的宮城野早川堤防染上滿開櫻色；白天賞櫻後乘單軌纜車回到谷底，即刻重返與世隔絕的靜謐。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館特展最終週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宮城野早川河畔賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "四月上旬至中旬前往約5分鐘車程處，走過河畔盛開的櫻花枝影。"
+        },
+        {
+          "title": "私人別墅泳池與露天溫泉",
+          "scope": "on-property",
+          "detail": "在初萌林木環抱中，於私人泳池與熱氣堂島泉湯間自在切換。"
+        },
+        {
+          "title": "俯瞰溪谷的日式或西式晨宴",
+          "scope": "on-property",
+          "detail": "伴隨山林鳥鳴於別墅內從容享用春晨早餐。"
+        }
+      ],
+      "insiderTip": "四月二十九日至五月五日黃金週期間，宮之下國道1號車流較多，建議避開。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "五月五日黃金週過後迎來13～22°C溫暖晴日，百公尺深山谷染成澄澈翠綠，最適合私人別墅泳池。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週結束後的五月，隱蔽的堂島溪谷化為新綠楓葉（新綠）環抱的天然殿堂；21°C溫暖午後讓每棟別墅的私人泳池與溪畔露台格外迷人。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館全新特展，車程約15分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人別墅泳池與新綠森林沉浸",
+          "scope": "on-property",
+          "detail": "在翠綠谷景包圍的私密空間中暢遊與休憩。"
+        },
+        {
+          "title": "波拉美術館新特展參觀",
+          "scope": "nearby-cultural",
+          "detail": "於五月晴空下驅車約15分鐘上山欣賞印象派與當代作品。"
+        },
+        {
+          "title": "初夏懷石料理晚宴",
+          "scope": "on-property",
+          "detail": "品味五月沿岸海味與鮮嫩山野時蔬。"
+        }
+      ],
+      "insiderTip": "建議選擇五月六日至下旬的平日入住，可享最佳私人泳池天候與順暢的山路交通。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "17～24°C潮濕天候伴隨梅雨使溪水豐沛，但煙雨中的堂島名湯與紫陽花電車別具韻味。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月梅雨加深秘境溪谷的綠意，宮之下上方的箱根登山鐵道亦迎來一萬株繡球花盛開；遮蔽式私人湯池讓雨天化為沉靜冥想時光。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館室內藝文空間。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "聽雨堂島溫泉療癒時光",
+          "scope": "on-property",
+          "detail": "於別墅私人泉湯中聆聽梅雨與溪流聲交織的靜謐氛圍。"
+        },
+        {
+          "title": "箱根登山鐵道紫陽花電車之旅",
+          "scope": "nearby-cultural",
+          "detail": "於鄰近宮之下站搭車，穿越盛開的藍紫繡球花道。"
+        },
+        {
+          "title": "全日別墅水療與懷石饗宴",
+          "scope": "on-property",
+          "detail": "不出別墅即可享受抗老水療與精緻晚餐。"
+        }
+      ],
+      "insiderTip": "六月是避開旺季競爭、從容體驗九棟秘境別墅的安靜時段。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "21～28°C溫熱潮濕且月初有雨，正午走動略顯悶熱，但私人別墅泳池與溪谷林蔭帶來涼意。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "位處百公尺深的林蔭河谷之中，ESPACIO較東京市區涼爽許多；私人別墅泳池與清涼夏季懷石料理構成避暑節奏。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館涼爽展館。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "正午私人別墅泳池避暑",
+          "scope": "on-property",
+          "detail": "在靜謐林蔭包圍的專屬泳池中消暑放鬆。"
+        },
+        {
+          "title": "清涼夏季懷石料理晚宴",
+          "scope": "on-property",
+          "detail": "品嚐當令河川香魚與冰涼夏季日本酒搭配。"
+        },
+        {
+          "title": "蘆之湖水祭煙火（七月三十一日）",
+          "scope": "nearby-cultural",
+          "detail": "晚間驅車約20分鐘前往蘆之湖欣賞夏夜煙火。"
+        }
+      ],
+      "insiderTip": "七、八月傍晚請將別墅陽台門窗關緊，防止溪谷昆蟲飛入。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "22～29°C山間夏日搭配私人泳池與溪谷林蔭提供雅緻避暑體驗，惟仍需留意颱風影響。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月可在幽靜堂島溪谷享受泳池消暑，並於八月十六日前往約10分鐘車程外的強羅欣賞箱根大文字燒山火祭典。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館涼爽藝文空間。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人泳池與堂島溫泉冷熱交替",
+          "scope": "on-property",
+          "detail": "在光影斑駁的午後於別墅泳池與礦物泉湯間自在舒緩。"
+        },
+        {
+          "title": "箱根強羅大文字燒篝火（八月十六日）",
+          "scope": "nearby-cultural",
+          "detail": "上山約10分鐘前往強羅，見證百公尺巨幅山火漢字與夏夜煙火。"
+        },
+        {
+          "title": "夏季懷石與冰鎮香檳晚宴",
+          "scope": "on-property",
+          "detail": "於藝文私密空間中享用當季夏日日式美饌。"
+        }
+      ],
+      "insiderTip": "八月請留意颱風預報，山區豪雨可能使空中纜車與遊覽船暫停行駛。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "18～25°C漸涼秋氣雖有月初颱風風險，但九月下旬溪谷空氣轉爽，初秋旬味亦陸續登場。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著暑氣於九月下旬退去，堂島溪谷重拾清爽氣息，仙石原芒草亦開始轉為銀金；料理席間迎來首批松茸、栗子與相模灣秋鮮。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展，車程約15分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "初秋懷石料理晚宴",
+          "scope": "on-property",
+          "detail": "細嚐當季首批松茸與相模灣秋季海鮮。"
+        },
+        {
+          "title": "仙石原芒草原散步行程",
+          "scope": "nearby-cultural",
+          "detail": "驅車約20分鐘上山，欣賞山坡上隨風搖曳的銀白芒草。"
+        },
+        {
+          "title": "雨過天晴後的黃昏堂島溫泉",
+          "scope": "on-property",
+          "detail": "在九月下旬清朗暮色與溪聲中徹底放鬆。"
+        }
+      ],
+      "insiderTip": "建議選擇九月最後十天入住，颱風風險較低且別墅訂房更有彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "12～20°C乾爽晴朗的秋日與低降雨，帶來極致秋旬懷石、金黃芒草與靜謐谷底泡湯。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "乾爽的十月迎來仙石原芒草金黃盛景、蘆之湖清晰富士山景，以及秘境溪谷中香氣濃郁的松茸懷石料理。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "秋季松茸懷石料理盛宴",
+          "scope": "on-property",
+          "detail": "在私密空間中品嚐馥郁秋菇與優質和牛美饌。"
+        },
+        {
+          "title": "專屬單軌纜車與宮之下秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "於18°C清爽秋陽下乘車上山，探索宮之下歷史茶館與小店。"
+        },
+        {
+          "title": "秋夜星光下的堂島溫泉",
+          "scope": "on-property",
+          "detail": "當十月寒意輕拂溪谷，沉浸於歷史名湯之中。"
+        }
+      ],
+      "insiderTip": "全館僅九棟別墅，十月週末建議提前4至6個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "6～15°C乾爽秋日讓百公尺深的堂島溪谷染成一片火紅與金黃紅葉。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中旬至下旬，環繞ESPACIO的陡峭山谷化為私享的丹楓劇場，自單軌纜車下降與私人湯池皆能近賞；十一月三日鄰近箱根湯本則有大名行列巡遊。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "紅葉溪谷單軌纜車與私人泡湯",
+          "scope": "on-property",
+          "detail": "穿越絢麗秋葉深入秘境山谷，在紅葉相伴下享受私密泉湯。"
+        },
+        {
+          "title": "箱根美術館紅葉庭園參訪",
+          "scope": "nearby-cultural",
+          "detail": "於開館時段驅車約10分鐘上山，欣賞二百株紅葉映襯翠綠苔庭。"
+        },
+        {
+          "title": "極致秋旬懷石與精選酒款佐餐",
+          "scope": "on-property",
+          "detail": "以多道精緻日式料理禮讚箱根深秋之美。"
+        }
+      ],
+      "insiderTip": "十一月中旬建議提前6至9個月預約，此處是箱根極為私密的賞楓秘境。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～10°C乾爽冬日結合十二月初殘留的谷底紅葉、熱氣堂島溫泉與歲末冬季懷石。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "由於宮之下海拔較強羅略低，十二月初溪谷常仍留有秋楓餘韻，隨後迎來清冽冬霜；熱氣升騰的堂島泉湯與冬季懷石料理為年末帶來溫潤款待。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館25週年莫內特展，車程約15分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬晨清冽氣息中的堂島溫泉",
+          "scope": "on-property",
+          "detail": "在十二月清爽山谷空氣中感受歷史名湯的深層暖意。"
+        },
+        {
+          "title": "歲末冬季懷石料理饗宴",
+          "scope": "on-property",
+          "detail": "以冬日海味、和牛與日本地酒歡慶年末時光。"
+        },
+        {
+          "title": "冬日富士山景觀巡禮",
+          "scope": "nearby-cultural",
+          "detail": "把握乾爽冬日前往蘆之湖與大涌谷飽覽清晰山景。"
+        }
+      ],
+      "insiderTip": "十二月五日至二十二日是人潮較少、房價較為平穩的冬日靜謐時段，適合避開年底假期溢價。"
+    }
+  }
+}

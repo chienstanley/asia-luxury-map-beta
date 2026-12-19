@@ -1,0 +1,507 @@
+{
+  "hotelId": 18,
+  "hotelName": "Grand Hyatt Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Integrated directly into Roppongi Hills along iconic Keyakizaka Street, Grand Hyatt Tokyo is a dynamic lifestyle luxury hub featuring ten acclaimed restaurants and bars—including The Oak Door, The French Kitchen, Fiorentina, Shunbou, Roku Roku, and jazz lounge Maduro—plus the red-granite Nagomi Spa. Its lively urban rhythm peaks during spring blossoms in Mohri Garden, autumn foliage, and Keyakizaka's world-famous winter illuminations.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) pair Fiorentina's seasonal Strawberry Afternoon Tea and warming Nagomi Spa baths with calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fiorentina serves its popular Seasonal Strawberry Afternoon Tea (Dec 26–Feb 28), while Shunbou and Roku Roku present celebratory winter kaiseki and sushi courses alongside nightly live jazz at Maduro.",
+      "oneTimeEvents": [
+        {
+          "title": "Seasonal Strawberry Afternoon Tea at Fiorentina",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "On-property Italian café afternoon tea showcasing Japanese winter strawberries and savories."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nagomi Spa Red-Granite Pool & Japanese Bath",
+          "scope": "on-property",
+          "detail": "Warm up in the dramatic backlit granite lap pool, whirlpool, and dry sauna on the 5th floor."
+        },
+        {
+          "title": "Live Jazz & Cigars at Maduro",
+          "scope": "on-property",
+          "detail": "Settle into the 4th-floor bar for nightly live jazz, rare whiskies, and cozy winter ambiance."
+        },
+        {
+          "title": "Wood-Fired Steaks at The Oak Door",
+          "scope": "on-property",
+          "detail": "Dine on prime dry-aged steaks and New World wines in Roppongi's premier steakhouse."
+        }
+      ],
+      "insiderTip": "Book a Grand Club Room for 10th-floor lounge access—offering one of Tokyo's most generous evening Champagne and hot-canapé spreads."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded dining at all ten venues, final weeks of Strawberry Afternoon Tea, and effortless indoor access to Roppongi Hills.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fiorentina Pastry Boutique unveils artisanal Valentine's chocolates alongside the final month of Strawberry Afternoon Tea, while Chinaroom serves warming dim sum and Peking duck.",
+      "oneTimeEvents": [
+        {
+          "title": "Seasonal Strawberry Afternoon Tea at Fiorentina",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "Final month of Fiorentina's winter strawberry afternoon tea (3:00–5:00 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dim Sum & Cantonese Classics at Chinaroom",
+          "scope": "on-property",
+          "detail": "Enjoy handmade dim sum and regional Chinese winter dishes in sleek 6th-floor comfort."
+        },
+        {
+          "title": "Tokyo City View Observatory Clear-Sky Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes indoors to Mori Tower's 52nd-floor observation deck for razor-sharp Mt. Fuji views."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute counter seats at Keyakizaka teppanyaki and Roku Roku sushi."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) ignite Roppongi Sakura-zaka and Mohri Garden right outside the hotel with illuminated cherry blossoms.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March transforms Roppongi Hills' Mohri Garden and Sakura-zaka—literally steps from the hotel's Keyakizaka entrance—into glowing cherry blossom promenades, paired with spring terrace dining at Fiorentina.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mohri Garden & Sakura-zaka Evening Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside to stroll beneath illuminated cherry trees framing a historic Edo pond."
+        },
+        {
+          "title": "Al Fresco Espresso & Lunch at Fiorentina",
+          "scope": "on-property",
+          "detail": "People-watch along stylish Keyakizaka Street from the sunlit lobby-level Italian terrace."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, as Roppongi Hills is a prime sakura-season base."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Roppongi and Azabu-Juban alongside the opening of Mori Art Museum's flagship FY2027 exhibition.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across Roppongi Hills and neighboring Aoyama Cemetery, while Mori Art Museum (connected directly to the hotel) debuts its major FY2027 contemporary exhibition on April 29.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        },
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition directly connected in Roppongi Hills."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The French Kitchen Outdoor Terrace Brunch",
+          "scope": "on-property",
+          "detail": "Enjoy free-flowing Champagne and seasonal French bistro buffets in mild spring sunshine."
+        },
+        {
+          "title": "Azabu-Juban Neighborhood Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes downhill to browse centuries-old taiyaki shops, artisanal bakeries, and local boutiques."
+        }
+      ],
+      "insiderTip": "Request a Tokyo Tower View room on the upper floors to enjoy illuminated night views directly down Keyakizaka Street."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes terrace dining at The Oak Door and Fiorentina and visiting Mori Art Museum effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Lush emerald zelkova trees line Keyakizaka Street directly outside, creating a shaded European-style boulevard ideal for outdoor terrace aperitifs.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition steps from the hotel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mori Art Museum & Sky Deck Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Explore contemporary art on the 53rd floor before stepping out onto the open-air Tokyo City View."
+        },
+        {
+          "title": "Keyakizaka Teppanyaki Lunch",
+          "scope": "on-property",
+          "detail": "Watch chefs sear seasonal spring vegetables and Wagyu on the 4th-floor teppan grill."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Nagomi Spa hours and easy terrace seating."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen terrace dining, though Roppongi Hills' covered shopping, cinema, and subway links keep you completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct covered walkways connect Grand Hyatt Tokyo to Roppongi Hills' 200+ shops, Toho Cinemas, Mori Art Museum, and Roppongi Station without needing an umbrella.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nagomi Spa Rainy-Day Holistic Treatment",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June storms for Hinoki-scented massages and granite-pool laps."
+        },
+        {
+          "title": "Rainy-Day Sushi Omakase at Roku Roku",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Toyosu seafood at the serene 6th-floor hinoki counter."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong World of Hyatt Globalist upgrade odds to Grand Executive Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though The French Kitchen's summer beer terrace and Roppongi Hills' indoor complex shine.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Oak Door and The French Kitchen launch lively summer evening free-flow beer and Champagne terrace plans, while Roppongi Hills hosts its annual Summer Station family events.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition directly connected in Roppongi Hills."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Free-Flow Champagne at The Oak Door Bar",
+          "scope": "on-property",
+          "detail": "Escape street-level humidity with chilled cocktails, burgers, and a buzzy international crowd."
+        },
+        {
+          "title": "Chilled Summer Kaiseki at Shunbou",
+          "scope": "on-property",
+          "detail": "Cool down in serene Japanese surroundings with seasonal sweetfish and chilled sake."
+        }
+      ],
+      "insiderTip": "Use the air-conditioned Roppongi Hills underground passages to reach the Hibiya Line without stepping into midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though late-August's Azabu-Juban Noryo Festival adds vibrant local energy.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "In late August, neighboring Azabu-Juban (an 8-minute walk downhill) hosts Tokyo's most famous gourmet street festival, the Azabu-Juban Noryo Matsuri, alongside Roppongi Hills Bon Odori dancing.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Azabu-Juban Noryo Summer Street Festival",
+          "scope": "nearby-cultural",
+          "detail": "Walk downhill in late August to sample gourmet street food from Michelin-starred neighborhood restaurants."
+        },
+        {
+          "title": "Grand Club Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled drinks, snacks, and quiet workspaces on the 10th floor."
+        }
+      ],
+      "insiderTip": "Roppongi Hills Bon Odori fills the adjacent Arena with festive yukata-clad dancers on a late-August weekend—check dates with the concierge."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit terrace reliability, though Roppongi's autumn museum season opens minutes away.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The National Art Center opens its major European masterpieces exhibition 8 minutes away, while Shunbou and The French Kitchen introduce early-autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces on rainy September afternoons just 8 minutes away."
+        },
+        {
+          "title": "Early-Autumn Dinner at The French Kitchen",
+          "scope": "on-property",
+          "detail": "Savor classic bistro dishes updated with early-autumn Japanese produce."
+        }
+      ],
+      "insiderTip": "Keep outdoor terrace reservations at Fiorentina flexible in September; indoor seating offers the same stylish Keyakizaka energy."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes Keyakizaka terrace dining, Roppongi art hopping, and peak autumn gastronomy effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Keyakizaka Street's luxury boutiques and Mohri Garden, while Shunbou celebrates peak matsutake mushroom season.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake Kaiseki at Shunbou",
+          "scope": "on-property",
+          "detail": "Indulge in aromatic matsutake broths and seasonal Japanese delicacies on the 6th floor."
+        },
+        {
+          "title": "Nezu Museum & Omotesando Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to Kengo Kuma's bamboo-lined museum and woodland garden."
+        }
+      ],
+      "insiderTip": "Book October rooms 3 to 4 months ahead, as autumn is peak season for both leisure and international business travelers in Roppongi."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden autumn foliage with the iconic mid-November switch-on of Keyakizaka's 800,000 silver-and-blue winter lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "In early-to-mid November, Keyakizaka Street directly outside Fiorentina ignites with 800,000 'Snow & Blue' LED lights framing illuminated Tokyo Tower—Tokyo's most photographed winter illumination.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Keyakizaka Illumination & Tokyo Tower Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside at 5:00 PM as 400 meters of zelkova trees light up in sparkling silver and blue."
+        },
+        {
+          "title": "Fiorentina Window-Side Dinner",
+          "scope": "on-property",
+          "detail": "Dine on handmade pasta and Italian wines overlooking the glowing Keyakizaka holiday lights."
+        }
+      ],
+      "insiderTip": "Reserve Fiorentina window tables weeks in advance once Keyakizaka illuminations switch on in November."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring Grand Hyatt's legendary Christmas Markets, festive dinners across all ten venues, and Keyakizaka's glittering lights.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Roppongi Hills hosts Tokyo's oldest German Christmas Market right next door, while Grand Hyatt Tokyo presents Festive Christmas Dinners, New Year's courses (Dec 31–Jan 3), and Fiorentina's Strawberry Afternoon Tea starting Dec 26.",
+      "oneTimeEvents": [
+        {
+          "title": "Seasonal Strawberry Afternoon Tea at Fiorentina",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "On-property Italian café afternoon tea showcasing winter Japanese strawberries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Roppongi Hills Christmas Market & Lights",
+          "scope": "nearby-cultural",
+          "detail": "Walk 2 minutes next door for mulled wine, German ornaments, and glowing Keyakizaka trees."
+        },
+        {
+          "title": "Festive Gala Dinner at The Oak Door or Shunbou",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve with special holiday menus and live jazz at Maduro."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Keyakizaka illuminations and Christmas Market charm before December 23–31 peak holiday rates."
+    }
+  }
+}

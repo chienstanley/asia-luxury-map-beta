@@ -1,0 +1,494 @@
+{
+  "hotelId": 14,
+  "hotelName": "The Okura Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Spanning the serene, hinoki-scented Okura Heritage Wing and the 41-story Okura Prestige Tower in Toranomon, Forbes Five-Star The Okura Tokyo pairs Yoshio Taniguchi's recreated modernist lobby and the on-site Okura Museum of Art with legendary dining at Yamazato, Nouvelle Epoque, Sazanka, and Orchid Bar. Its leafy garden estate peaks during spring cherry blossoms and autumn foliage, while dry winter skies deliver crisp skyline views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear skyline views from the 41st floor, rare Suntory whisky flights at Orchid Bar, and peaceful Okura Museum of Art visits.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Orchid Bar runs its distinguished Suntory Japanese Whisky feature (Yamazaki 18, Hakushu 18, and Hibiki 21) through January 31, 2027, while Yamazato serves winter kaiseki and traditional tea ceremonies in its dedicated chashitsu room.",
+      "oneTimeEvents": [
+        {
+          "title": "Orchid Bar Suntory Rare Japanese Whisky Feature",
+          "startDate": "2026-12-01",
+          "endDate": "2027-01-31",
+          "note": "On-property showcase of Yamazaki 18, Hakushu 18, and Hibiki 21 at Orchid Bar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Three-Point Hardshake Cocktails at Orchid Bar",
+          "scope": "on-property",
+          "detail": "Sip the signature ISHIZUE whisky cocktail or Dom Pérignon by the glass at The Okura's storied main bar."
+        },
+        {
+          "title": "Okura Museum of Art Winter Exhibition",
+          "scope": "on-property",
+          "detail": "Step across the Okura Square courtyard to Japan's oldest private art museum, housing National Treasures."
+        },
+        {
+          "title": "41st-Floor Teppanyaki at Sazanka",
+          "scope": "on-property",
+          "detail": "Watch brandy-flambéed Wagyu grilled live against razor-sharp winter Tokyo Tower and skyline views."
+        }
+      ],
+      "insiderTip": "Book the Okura Heritage Wing for quiet, low-rise residential elegance with private steam saunas in every room and direct access to the Heritage Garden."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded luxury, sunlit indoor swimming at Okura Fitness & Spa, and classic French-Japanese gastronomy at Nouvelle Epoque.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Chef's Table at Nouvelle Epoque showcases late-winter French haute cuisine rooted in Japanese terroir, while Orchid serves The Okura's iconic slow-soaked French toast in the sunlit lobby.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Iconic Okura French Toast Breakfast at Orchid",
+          "scope": "on-property",
+          "detail": "Order the hotel's legendary 24-hour-soaked French toast in the airy, wood-accented dining room."
+        },
+        {
+          "title": "Okura Fitness & Spa 25m Pool & Annayake Treatment",
+          "scope": "on-property",
+          "detail": "Swim laps on the 27th floor before unwinding with Japanese-French Annayake spa therapies."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute counter seats at Yamazato's intimate sushi and kappo bars."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to adjacent Ark Hills Spain Slope and the hotel's tranquil Japanese gardens.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites neighboring Ark Hills' Sakura-zaka (3 minutes away) and the hotel's own Heritage Garden with blooming cherry trees, while Yamazato introduces spring bamboo shoots and sea bream.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Ark Hills Sakura-zaka & Okura Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 3 minutes next door beneath a canopy of blooming cherry trees framing Toranomon and Roppongi."
+        },
+        {
+          "title": "41st-Floor Twilight Drinks at Starlight",
+          "scope": "on-property",
+          "detail": "Enjoy spring cocktails and panoramic sunset views from the Prestige Tower's top-floor lounge."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, and request a Club Room in the Prestige Tower for 37th-floor Club Lounge access."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Toranomon and Azabudai Hills alongside serene garden-facing dining at Yamazato.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across the hotel's landscaped grounds and nearby Shiba Park, while Yamazato's private tea ceremony room hosts tranquil spring matcha experiences.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spring Kaiseki & Tea Ceremony at Yamazato",
+          "scope": "on-property",
+          "detail": "Savor seasonal Japanese artistry overlooking the manicured stone-and-water garden."
+        },
+        {
+          "title": "Azabudai Hills & teamLab Borderless Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 7 minutes south to explore blooming urban gardens and immersive digital art."
+        }
+      ],
+      "insiderTip": "Reserve Nouvelle Epoque and Sazanka weeks ahead for April, as spring diplomatic and leisure demand is high."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery across the Heritage Garden and Orchid's leafy terrace once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh May greenery surrounds Orchid's outdoor terrace and the Heritage Wing's water basin, making al fresco lunches and Roppongi gallery walks effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi Hills, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Al Fresco Lunch on Orchid Terrace",
+          "scope": "on-property",
+          "detail": "Dine outdoors framed by soothing greenery in mild 22°C May sunshine."
+        },
+        {
+          "title": "Cantonese Classics at Toh-Ka-Lin",
+          "scope": "on-property",
+          "detail": "Sample signature Peking duck and seasonal dim sum in The Okura's esteemed Chinese dining room."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm lobby ambiance and easy spa appointments."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen garden strolls, though the self-contained estate and on-site art museum offer effortless indoor culture.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Raindrops glisten across the Heritage Wing's stone water basin and bamboo groves, while the on-site Okura Museum of Art and seven restaurants keep rainy days richly rewarding.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Okura Museum & Lobby Architecture Tour",
+          "scope": "on-property",
+          "detail": "Admire Yoshio Taniguchi's iconic Okura Lanterns and lacquerware before browsing the museum's collection."
+        },
+        {
+          "title": "27th-Floor Spa & Dry Sauna Retreat",
+          "scope": "on-property",
+          "detail": "Escape June downpours with holistic Annayake body treatments and skyline pool laps."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes it an ideal month to enjoy the serene Heritage Wing at shoulder-season rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned dining, indoor museum visits, and evening jazz-age cocktails.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Yamazato serves chilled summer kaiseki featuring sweetfish (ayu) and conger eel, while Toh-Ka-Lin debuts refreshing chilled summer noodle specialties.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chilled Summer Kaiseki at Yamazato",
+          "scope": "on-property",
+          "detail": "Cool down in traditional understated elegance with delicate summer river fish and seasonal dashi."
+        },
+        {
+          "title": "Evening Cocktails at Orchid Bar",
+          "scope": "on-property",
+          "detail": "Retreat to the cool, dark-wood bar for an Espresso Martini or rare chilled Japanese whisky."
+        }
+      ],
+      "insiderTip": "Use taxis directly from the Heritage or Prestige porte-cochères during midday July heat rather than walking up Toranomon's hills."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though the hotel's spacious estate stays calm during Obon.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With nearby diplomatic and business districts quiet during mid-August Obon, the 25-meter indoor pool and 37th-floor Club Lounge feel remarkably peaceful.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "White-Tablecloth In-Room Dining Retreat",
+          "scope": "on-property",
+          "detail": "Enjoy The Okura's famed white-tablecloth room service in cool, quiet comfort during peak afternoon heat."
+        },
+        {
+          "title": "27th-Floor Lap Pool & Thermal Suite",
+          "scope": "on-property",
+          "detail": "Swim in cool indoor comfort overlooking the sunlit Tokyo skyline."
+        }
+      ],
+      "insiderTip": "Request a Prestige Tower Corner Room for expansive dual-aspect views and generous indoor lounging space."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Tokyo's autumn art season opens nearby.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early autumn mushrooms, chestnuts, and seasonal Pacific fish enter menus across Yamazato and Nouvelle Epoque, while The National Art Center opens its European masterpieces showcase 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 10 minutes away on rainy September afternoons."
+        },
+        {
+          "title": "Early-Autumn French Dinner at Nouvelle Epoque",
+          "scope": "on-property",
+          "detail": "Savor refined gastronomy blending French technique with early-autumn Japanese harvest."
+        }
+      ],
+      "insiderTip": "Keep outdoor walking plans flexible in September; the Okura Museum of Art right on property is an effortless rainy-day highlight."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Toranomon, Azabudai Hills, and the hotel's gardens effortless alongside peak autumn dining.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates the Heritage Wing's modernist facade and stone gardens, while Yamazato celebrates peak matsutake mushroom season.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake Kaiseki at Yamazato",
+          "scope": "on-property",
+          "detail": "Indulge in aromatic matsutake broths and autumn delicacies overlooking the tranquil garden."
+        },
+        {
+          "title": "Atago Shrine & Toranomon Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to climb Atago Shrine's forested stairs in crisp October sunshine."
+        }
+      ],
+      "insiderTip": "Book October rooms 3 to 4 months ahead, as autumn is peak season for both diplomatic and luxury leisure travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues, crimson maples in the hotel gardens, and Orchid's Seasonal Selection menu.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crimson maples glow across The Okura's landscaped gardens and nearby Shiba Park, while Orchid launches its Seasonal Selection menu (November–December) and Roppongi switches on winter illuminations.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heritage Garden Foliage & Museum Afternoon",
+          "scope": "on-property",
+          "detail": "Admire red maples reflected in the stone water basin before visiting the Okura Museum of Art."
+        },
+        {
+          "title": "41st-Floor Autumn Sunset at Starlight",
+          "scope": "on-property",
+          "detail": "Watch clear November sunsets silhouette Mt. Fuji from the Prestige Tower's top floor."
+        }
+      ],
+      "insiderTip": "Request an upper-floor Prestige Tower room facing west in November for golden sunsets and occasional Mt. Fuji views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring festive menus across Orchid and Nouvelle Epoque, Suntory rare whisky pours at Orchid Bar, and crisp skyline clarity.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Orchid Bar launches its Suntory Japanese Whisky showcase (Dec 1–Jan 31), Orchid serves its Seasonal Selection and festive year-end menus, and Azabudai Hills' Christmas Market glows 7 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Orchid Bar Suntory Rare Japanese Whisky Feature",
+          "startDate": "2026-12-01",
+          "endDate": "2027-01-31",
+          "note": "On-property showcase of Yamazaki 18, Hakushu 18, and Hibiki 21 at Orchid Bar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at Nouvelle Epoque or Sazanka",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve with refined French cuisine or 41st-floor teppanyaki."
+        },
+        {
+          "title": "Azabudai Hills & Roppongi Christmas Lights",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 7 minutes south for mulled wine, holiday stalls, and glittering winter illuminations."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive elegance and calmer rates before December 28–January 3 holiday surcharges."
+    }
+  }
+}

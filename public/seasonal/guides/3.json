@@ -1,0 +1,480 @@
+{
+  "hotelId": 3,
+  "hotelName": "Park Hyatt Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Freshly reopened following its landmark multi-year renovation atop floors 39–52 of Shinjuku Park Tower, Park Hyatt Tokyo pairs timeless Kenzo Tange architecture with refreshed Club On The Park wellness facilities and elevated dining including Girandole by Alain Ducasse, Kozue, and the iconic 52nd-floor New York Grill & Bar. Its sky-high vantage shines in dry winter for razor-sharp Mt. Fuji views and during spring-autumn foliage across Shinjuku Gyoen and Meiji Shrine.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, dry winter days (2 to 10°C, low rain) deliver the year's clearest panoramic views of snow-capped Mt. Fuji from the 52nd floor and Club On The Park.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-crowned Mt. Fuji directly from west-facing suites, Kozue, and the 47th-floor glass-atrium pool. Meiji Jingu Shrine (15 minutes away) draws millions for Hatsumode New Year prayers.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "52nd-Floor New York Grill & Live Jazz",
+          "scope": "on-property",
+          "detail": "Savor prime Japanese and US beef with live jazz and crystal-clear winter 360-degree skyline views."
+        },
+        {
+          "title": "Club On The Park 47F Pool & Sauna",
+          "scope": "on-property",
+          "detail": "Swim beneath the soaring glass atrium and unwind in the newly refreshed spa saunas and whirlpool."
+        },
+        {
+          "title": "Meiji Jingu Forest Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through Shinjuku's sacred evergreen forest in crisp morning air after New Year's week."
+        }
+      ],
+      "insiderTip": "Request a west-facing Park View or Deluxe Room in winter for direct sunrise-to-sunset views of snow-capped Mt. Fuji."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sunny skies (3 to 11°C, low rain) maintain exceptional Mt. Fuji visibility and uncrowded access to the newly reopened hotel's signature restaurants and bars.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kozue serves refined winter kaiseki featuring Hokkaido crab and seasonal sashimi against dramatic sunset views of Mt. Fuji, while Girandole by Alain Ducasse offers warm Parisian brasserie comfort.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Kaiseki at Kozue",
+          "scope": "on-property",
+          "detail": "Dine on seasonal Japanese delicacies served on artisan ceramics with clear winter Mt. Fuji views."
+        },
+        {
+          "title": "Twilight Cocktails at The Peak Bar",
+          "scope": "on-property",
+          "detail": "Watch Shinjuku's neon skyline ignite from the 41st-floor bamboo-garden atrium."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute window tables at New York Grill and quiet afternoons at The Peak Lounge."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Shinjuku Gyoen National Garden and Shinjuku Central Park.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's 1,000+ cherry trees begin blooming in mid-to-late March, just a 15-minute walk or 5-minute taxi east. Pastry Boutique unveils delicate spring sakura pastries.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Early-Morning Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Enter at 9:00 AM opening to stroll beneath dozens of blooming cherry tree varieties."
+        },
+        {
+          "title": "Girandole by Alain Ducasse Spring Lunch",
+          "scope": "on-property",
+          "detail": "Experience the newly reimagined Parisian-Tokyo brasserie on the 41st floor."
+        }
+      ],
+      "insiderTip": "Reserve Shinjuku Gyoen timed-entry tickets online ahead of time for late-March and early-April weekends."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) coincide with peak double-petalled Yaezakura cherry blossoms in Shinjuku Gyoen and vibrant skyline afternoons.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's late-blooming Yaezakura trees extend cherry blossom season well into mid-April. The Peak Lounge serves spring afternoon tea beneath its sunlit 41st-floor bamboo glass atrium.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Peak Lounge Spring Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal sweets, savory bites, and unlimited Japanese teas in the soaring sunlit atrium."
+        },
+        {
+          "title": "Kanda River & Shinjuku Central Park Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk directly below the tower to see petals drifting over Shinjuku Central Park."
+        }
+      ],
+      "insiderTip": "Book New York Grill dinner reservations the moment they open (typically 1–2 months prior), as post-renovation demand is very high."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, pleasant weather (16 to 24°C, moderate rain) highlights lush emerald greenery across Meiji Shrine and Yoyogi Park once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's French Formal Garden blooms with hundreds of fragrant spring roses in mid-May, while mild evenings make strolling nearby Omoide Yokocho and Golden Gai effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Spring Rose Garden",
+          "scope": "nearby-cultural",
+          "detail": "Admire over 100 varieties of blooming roses in mild 22°C May sunshine."
+        },
+        {
+          "title": "New York Bar Late-Night Jazz & Whisky",
+          "scope": "on-property",
+          "detail": "Sip rare Japanese whiskies 52 floors above Shinjuku to live international jazz."
+        }
+      ],
+      "insiderTip": "Use the hotel's complimentary shuttle to Shinjuku Station West Exit to save a 12-minute walk."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season clouds and high humidity (19 to 26°C, high rain) frequently veil the 52nd-floor views in mist, favoring indoor spa and dining escapes.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Atmospheric rain clouds drift right past the 47th-floor pool windows, turning Park Hyatt Tokyo into a serene sky-high cocoon. Hydrangeas bloom inside Shinjuku Gyoen and Meiji Jingu's Iris Garden.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Indoor cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Club On The Park Rainy-Day Spa & Pool",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon swimming in the sky-lit pool and relaxing in the Japanese-style bath."
+        },
+        {
+          "title": "Meiji Jingu Inner Garden Iris Walk",
+          "scope": "nearby-cultural",
+          "detail": "See 1,500 purple and white Japanese irises peak in mid-June rain."
+        }
+      ],
+      "insiderTip": "June's lower occupancy makes securing suite upgrades for World of Hyatt Globalists significantly easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make daytime Shinjuku exploring grueling, favoring high-altitude indoor luxury and evening jazz.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summertime heat drives social life indoors to the 41st-floor Peak Bar and 52nd-floor New York Bar. Kozue introduces chilled summer kaiseki courses featuring sweetfish and mountain vegetables.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Bar Twilight Time Cocktails",
+          "scope": "on-property",
+          "detail": "Escape street-level heat with free-flowing evening cocktails and canapés overlooking the skyline."
+        },
+        {
+          "title": "Tokyo Opera City Art Gallery Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west for cool, curated contemporary art exhibitions and concert hall acoustics."
+        }
+      ],
+      "insiderTip": "Remember that New York Grill enforces a strict dress code after 5:30 PM—no shorts, sandals, or sleeveless tops."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make midday outdoor walks taxing, turning the refreshed tower into a cool, self-contained retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer thunderstorms put on dramatic lightning displays across the Kanto Plain from the 52nd floor, while the Pastry Boutique serves chilled seasonal fruit desserts.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Room Breakfast & Sky-High Lounging",
+          "scope": "on-property",
+          "detail": "Enjoy leisurely mornings in your refreshed suite overlooking Shinjuku before midday heat peaks."
+        },
+        {
+          "title": "Evening Jazz at New York Bar",
+          "scope": "on-property",
+          "detail": "Hotel guests receive priority access and waived cover charges at Tokyo's most iconic sky bar."
+        }
+      ],
+      "insiderTip": "Use taxis directly from the Shinjuku Park Tower porte-cochère in August to avoid walking through Shinjuku's humid streets."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable visibility, though autumn museum exhibitions begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Post-typhoon September evenings occasionally deliver dazzling sunset clarity over western Tokyo. Kozue and Girandole by Alain Ducasse transition to early autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Girandole by Alain Ducasse Autumn Dinner",
+          "scope": "on-property",
+          "detail": "Taste French brasserie classics elevated with early-autumn Japanese produce."
+        },
+        {
+          "title": "Club On The Park Aromatherapy Massage",
+          "scope": "on-property",
+          "detail": "Unwind in private 45th-floor treatment suites during rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts if planning day trips to Hakone or Kawaguchiko from nearby Shinjuku Station."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) restores clear western horizons toward Mt. Fuji and makes exploring Shinjuku and Meiji Shrine effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October mornings frequently reveal Mt. Fuji's first snow dusting from the 47th-floor pool, while Shinjuku Gyoen's autumn rose garden blooms in mild sunshine.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunset Dinner at New York Grill",
+          "scope": "on-property",
+          "detail": "Book a 5:30 PM seating to watch autumn dusk settle over the Kanto Plain and Mt. Fuji."
+        },
+        {
+          "title": "Meiji Jingu & Yoyogi Park Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll south into Tokyo's largest green oasis in crisp 20°C sunshine."
+        }
+      ],
+      "insiderTip": "Reserve October rooms 3 to 4 months ahead, as autumn is peak season for both luxury leisure and business travel in Tokyo."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues, crimson maples in Shinjuku Gyoen, and crystal-clear Mt. Fuji views.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's Japanese Garden blazes with red maples and golden ginkgos throughout November, while nearby Meiji Jingu Gaien's iconic Ginkgo Avenue turns luminous yellow.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Wander among fiery maple groves and peaceful reflection ponds 15 minutes from the hotel."
+        },
+        {
+          "title": "Autumn Kaiseki at Kozue",
+          "scope": "on-property",
+          "detail": "Indulge in matsutake mushrooms, fatty autumn fish, and aged sake 40 floors above Shinjuku."
+        }
+      ],
+      "insiderTip": "Visit Meiji Jingu Gaien Ginkgo Avenue before 8:30 AM in mid-to-late November to avoid peak weekend crowds."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver razor-sharp Mt. Fuji views and festive holiday menus at New York Grill, with peak year-end crowds.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "New York Grill hosts coveted Christmas Dinner (Dec 23–25) and New Year's Eve 4- and 5-course galas with live jazz, while clear winter skies showcase snow-draped Mt. Fuji daily.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at New York Grill",
+          "scope": "on-property",
+          "detail": "Celebrate December with special holiday tasting menus and vintage California and French wines."
+        },
+        {
+          "title": "Morning Swim with Snow-Capped Mt. Fuji Views",
+          "scope": "on-property",
+          "detail": "Swim laps in the 47th-floor Club On The Park pool under dazzling, cloudless winter skies."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers the same crisp Mt. Fuji clarity as New Year's week at noticeably calmer rates."
+    }
+  }
+}

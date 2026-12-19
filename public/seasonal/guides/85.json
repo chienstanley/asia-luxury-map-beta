@@ -1,0 +1,464 @@
+{
+  "hotelId": 85,
+  "hotelName": "ANA InterContinental Manza Beach Resort",
+  "city": "Onna",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Commanding its own private coral peninsula facing Cape Manzamo in Onna Village, ANA InterContinental Manza Beach Resort pairs sweeping East China Sea views with Manza Beach (one of Japan's 100 Best Swimming Spots), the floating Manza Ocean Park, and eight dining venues including Unkai and PST OKINAWA by the sea. Its beach and Ocean Park operate mid-March through November, making spring and autumn prime while winter shifts focus to the heated Garden Pool, Club Lounge, and northern sakura.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild subtropical winter days (14 to 19°C, moderate rain) offer northern Okinawa's early cherry blossoms and heated Garden Pool soaking, though Manza Beach and Ocean Park are closed.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Manza Beach swimming and Manza Ocean Park are closed for winter, while the heated Garden Pool remains open year-round. Northern Okinawa bursts into early dark-pink Kanhi-zakura cherry blossoms.",
+      "oneTimeEvents": [
+        {
+          "title": "Motobu Yaedake Cherry Blossom Festival",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "7,000 early-blooming dark-pink cherry trees on Mount Yaedake, 45 minutes north."
+        },
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "3,000 glowing lanterns at Murasaki Mura in neighboring Yomitan, 25 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heated Garden Pool & Club InterContinental Lounge",
+          "scope": "on-property",
+          "detail": "Swim in the warm year-round Garden Pool and unwind with afternoon tea and evening cocktails."
+        },
+        {
+          "title": "Kaiseki & Sushi at Unkai",
+          "scope": "on-property",
+          "detail": "Savor winter Japanese kaiseki, counter sushi, or live teppanyaki overlooking the peninsula."
+        },
+        {
+          "title": "Cape Manzamo Scenic Walk",
+          "scope": "nearby-cultural",
+          "detail": "Drive 5 minutes across the bay to walk the dramatic elephant-trunk limestone cliffs."
+        }
+      ],
+      "insiderTip": "Book a Club InterContinental room facing Cape Manzamo for spacious modern interiors and complimentary lounge dining during quiet winter stays."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, breezy days (14 to 20°C, moderate rain) coincide with peak humpback whale watching and Nakijin Castle sakura, while Manza Beach remains closed.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Humpback whales migrate past Onna's western coast, and Nakijin Castle ruins glow with illuminated winter sakura in early February. Orchid Ryukyu Cuisine hosts nightly traditional island drum and dance performances.",
+      "oneTimeEvents": [
+        {
+          "title": "Nakijin Cherry Blossom Festival",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "Illuminated winter cherry blossoms along historic Nakijin Castle walls, 50 minutes north."
+        },
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "Evening lantern walk through traditional Ryukyuan village architecture in Yomitan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Ryukyu Cuisine & Live Eisa at Orchid",
+          "scope": "on-property",
+          "detail": "Enjoy authentic Okinawan buffet specialties accompanied by traditional island drumming and dance."
+        },
+        {
+          "title": "West Coast Whale Watching Charter",
+          "scope": "concierge-access",
+          "detail": "Board a winter boat from nearby Motobu or Chatan to spot breaching humpback whales."
+        }
+      ],
+      "insiderTip": "Try PST OKINAWA by the sea for wood-fired Tokyo-style Neapolitan pizza with Okinawan ingredients—a standout casual dinner option."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warming spring sunshine (16 to 21°C, moderate rain) brings the festive mid-March Manza Beach Sea Opening ceremony and the reopening of Manza Ocean Park.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Manza Beach hosts its annual Sea Opening Shinto safety ritual and Daytime Pool Party in mid-March, reopening the floating Manza Ocean Park for the season (through November 30).",
+      "oneTimeEvents": [
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "Final month of Yomitan's 3,000-lantern evening festival, 25 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Manza Beach Sea Opening & Ocean Park",
+          "scope": "on-property",
+          "detail": "Be among the first of the year to swim at Manza Beach and tackle the floating Ocean Park."
+        },
+        {
+          "title": "Submarine Jr. II Semi-Submersible Cruise",
+          "scope": "on-property",
+          "detail": "View vibrant coral reefs and tropical fish off the peninsula without getting wet."
+        }
+      ],
+      "insiderTip": "Target the second half of March to enjoy the newly opened beach and Ocean Park before April rates climb."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (19 to 24°C, moderate rain) deliver full beach, Ocean Park, and marine-sports access with crystal-clear water before May's rainy season.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Calm spring seas around the Manza peninsula invite snorkeling, parasailing, and coral-conservation excursions, while golden sunsets illuminate Cape Manzamo across the bay.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Coral Reef Snorkeling & Parasailing",
+          "scope": "on-property",
+          "detail": "Launch directly from the resort's private marina into clear, calm April waters."
+        },
+        {
+          "title": "Beachfront Dinner at Manza Grill",
+          "scope": "on-property",
+          "detail": "Dine al fresco by the sand on Okinawan beef and freshly caught island seafood."
+        }
+      ],
+      "insiderTip": "Book a Cape Manzamo-facing room on floors 6–9 for iconic sunset views over the limestone promontory."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm beach weather (22 to 27°C, high rain) excels in early May before Okinawa's tsuyu rainy season brings passing tropical showers mid-month.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Passing tropical showers keep Onna's coastline lush while warm 25°C seas and bright sunny spells keep Manza Beach and the Garden Pool lively.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Stand-Up Paddleboarding",
+          "scope": "on-property",
+          "detail": "Glide across the sheltered Manza cove before afternoon tsuyu clouds build."
+        },
+        {
+          "title": "Grand Afternoon Tea at Ocean Cafe",
+          "scope": "on-property",
+          "detail": "Wait out brief tropical showers in the soaring nine-story atrium lounge."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5) when family crowds peak; mid-May offers calm beaches and easy restaurant bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, bright days (25 to 30°C, high rain) see tsuyu clear by late June, unlocking dazzling turquoise water and peak Okinawan mango season before July crowds.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Once rainy season clears around June 20, skies turn vivid blue and local mangoes and pineapples peak across Aqua Belle's breakfast and dessert spreads.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Post-Tsuyu Manza Ocean Park Session",
+          "scope": "on-property",
+          "detail": "Enjoy Japan's premier inflatable ocean obstacle course under brilliant late-June sunshine."
+        },
+        {
+          "title": "Yomitan Pottery Village Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 25 minutes south to browse traditional Okinawan climbing kilns and ceramics."
+        }
+      ],
+      "insiderTip": "Late June is a prime value window: peak summer sunshine and warm water before July school-holiday pricing."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Intense tropical heat (27 to 32°C, high rain), peak summer family crowds, and early typhoon risk make midday beach hours taxing, though summer marine programs shine.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Manza Ocean Park extends hours until 6:00 PM (July–September), and the resort's summer program features stargazing cruises, night trekking, and fireworks cruises.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Stargazing & Sunset Cruise",
+          "scope": "on-property",
+          "detail": "Sail out from the resort pier at dusk to escape midday heat and admire coastal stars."
+        },
+        {
+          "title": "Teppan Grill at Unkai Dinner",
+          "scope": "on-property",
+          "detail": "Cool down indoors with live-grilled Okinawan Wagyu and seasonal seafood."
+        }
+      ],
+      "insiderTip": "Reserve Manza Ocean Park passes and Unkai dinner tables weeks ahead during peak July family travel."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak typhoon season, sweltering humidity (27 to 32°C, high rain), and Obon crowds carry the highest risk of beach closures and Naha Airport flight delays.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Extended 6:00 PM Ocean Park hours continue on clear days, while Okinawa's Eisa taiko-drumming season culminates in late August.",
+      "oneTimeEvents": [
+        {
+          "title": "All-Okinawa Eisa Festival",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "Okinawa's flagship taiko drumming and dance festival in Okinawa City, 35 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "All-Okinawa Eisa Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Witness thunderous island taiko drumming and traditional dance on August 27–29."
+        },
+        {
+          "title": "Early-Morning Garden Pool & Beach Swim",
+          "scope": "on-property",
+          "detail": "Swim right after breakfast before intense midday UV and peak family crowds build."
+        }
+      ],
+      "insiderTip": "Carry travel insurance in August, as typhoons frequently close Manza Beach and pause flights into Naha Airport."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm swimming seas and calmer crowds (26 to 31°C, high rain) are offset by peak typhoon frequency along Okinawa's west coast.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Extended 6:00 PM Ocean Park hours run through September 30, and post-storm sunsets behind Cape Manzamo turn vivid magenta and gold.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunset Pizza & Wine at PST OKINAWA by the sea",
+          "scope": "on-property",
+          "detail": "Watch dramatic September sunsets over the bay with wood-fired pizza and chilled wine."
+        },
+        {
+          "title": "Urumo Spa Thalassotherapy Treatment",
+          "scope": "on-property",
+          "detail": "Retreat indoors during tropical squalls for marine-mineral spa rituals."
+        }
+      ],
+      "insiderTip": "Keep your itinerary flexible around 5-day typhoon forecasts when traveling in September."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy, sunny days (23 to 28°C, moderate rain), warm 26°C ocean water, and fading typhoon risk make October Manza Beach's premier all-around month.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Gentle autumn sunshine, calm seas, and full access to Manza Beach and Manza Ocean Park create effortless resort days without summer's punishing heat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Day Manza Beach & Snorkeling",
+          "scope": "on-property",
+          "detail": "Swim comfortably in warm 26°C water and explore coral gardens off the peninsula."
+        },
+        {
+          "title": "Al Fresco Dinner at Manza Grill",
+          "scope": "on-property",
+          "detail": "Enjoy balmy October sea breezes and grilled Okinawan specialties right by the beach."
+        }
+      ],
+      "insiderTip": "October is the sweet spot for experiencing Manza Ocean Park and beach sports with minimal lines."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, dry autumn days (20 to 25°C, low rain) deliver crisp visibility, calm beaches, and the final month of Manza Beach and Ocean Park access.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Manza Beach and Manza Ocean Park remain open through November 30 under gentle, low-humidity sunshine, making November an underrated coastal gem.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Final-Month Beach & Garden Pool Lounging",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded shoreline walks and midday swims before winter beach closures begin December 1."
+        },
+        {
+          "title": "Shuri Castle Revival Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive south to Naha in early November to witness traditional Ryukyu royal court processions."
+        }
+      ],
+      "insiderTip": "Mid-November offers dry skies, low occupancy, and open beach access at shoulder-season rates."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, crisp winter days (16 to 21°C, low rain) offer festive holiday dining and heated Garden Pool swims, though Manza Beach and Ocean Park are closed.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Manza Beach swimming and Manza Ocean Park close December 1, while the resort launches its Manza Festive Dining Collection across Aqua Belle and Ocean Cafe's Festive Grand Afternoon Tea.",
+      "oneTimeEvents": [
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "3,000 glowing lanterns illuminating Murasaki Mura in neighboring Yomitan, 25 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Grand Afternoon Tea at Ocean Cafe",
+          "scope": "on-property",
+          "detail": "Celebrate winter holidays with seasonal pastries and teas in the soaring atrium."
+        },
+        {
+          "title": "Heated Garden Pool & Sunset Drinks",
+          "scope": "on-property",
+          "detail": "Swim in the warm year-round Garden Pool before watching crisp winter sunsets over Cape Manzamo."
+        }
+      ],
+      "insiderTip": "Target early-to-mid December for tranquil pre-holiday rates before New Year's week crowds arrive."
+    }
+  }
+}

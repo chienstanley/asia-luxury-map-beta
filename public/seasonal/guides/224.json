@@ -1,0 +1,500 @@
+{
+  "hotelId": 224,
+  "hotelName": "Gekkoju Kurokawa",
+  "city": "Kurokawa Onsen",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "Set across 3.5 wooded acres on a quiet hillside above Kurokawa Onsen, Gekkoju Kurokawa pairs just eight sprawling standalone villas (82–99 sqm)—each with an irori hearth, indoor bath, and open-air terrace rotenburo—with reservable Sky and Cave onsen. Its elevated perch shines during autumn foliage, winter snow-and-lantern season, and moonlit highland nights, though winter mountain roads require snow tires.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold highland days (-3–6°C) with frequent snow bring magical snow-viewing soaks in the Sky Onsen and Kurokawa's nightly Yuakari lanterns.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "Snow frequently dusts the 3.5-acre grounds and thatched eaves, turning private villa rotenburo and the hilltop Sky Onsen into quintessential snow-viewing baths. Downtown Kurokawa's 15th Yuakari festival lights 300 handmade bamboo lanterns along the river nightly, with complimentary ryokan shuttle drop-off after dinner.",
+      "oneTimeEvents": [
+        {
+          "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "300 glowing bamboo lanterns along Kurokawa River (17:00–21:30), free shuttle provided."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hilltop Sky Onsen & Cave Onsen Private Circuit",
+          "scope": "on-property",
+          "detail": "Reserve Gekkoju's panoramic hilltop bath and atmospheric cave bath to soak amid falling winter snow."
+        },
+        {
+          "title": "Complimentary Evening Shuttle to Kurokawa Yuakari",
+          "scope": "on-property",
+          "detail": "Ride the ryokan's free post-dinner shuttle into town to stroll past 300 illuminated bamboo spheres."
+        },
+        {
+          "title": "Irori-Hearth Winter Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Gather around your villa's charcoal hearth for Kumamoto Akaushi beef, horse sashimi, and steaming winter hotpots."
+        }
+      ],
+      "insiderTip": "Winter tires or chains are mandatory for driving Aso highland roads in January–February; book 'Kagetsu' for the highest mountain views or 'Yumihari' for a private cave-style rotenburo and foot bath."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly highland weather (-2–8°C) offers peak snow-on-bamboo-lantern odds and whisper-quiet privacy across all eight villas.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "Crisp sub-zero nights maximize the contrast of Gekkoju's steaming natural hot springs and Kurokawa Onsen's nightly Yuakari illuminations. On Saturdays, Kurokawa's Yuakari Yokocho pours warm bamboo-heated sake (kappo-zake) beside the glowing river.",
+      "oneTimeEvents": [
+        {
+          "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "Nightly bamboo-lantern river illumination in Kurokawa Onsen, 5 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Villa Dual-Bath Immersion",
+          "scope": "on-property",
+          "detail": "Alternate between your villa's indoor mineral bath and open-air wood-terrace rotenburo without ever encountering another guest."
+        },
+        {
+          "title": "Saturday Yuakari Yokocho & Kappo-Zake in Kurokawa",
+          "scope": "nearby-cultural",
+          "detail": "Sample warm sake poured from charred bamboo tubes alongside glowing riverside lanterns."
+        },
+        {
+          "title": "Fireside Whisky & Stargazing in the Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Warm up by the hearth with Kumamoto rice shochu and late-night chef treats."
+        }
+      ],
+      "insiderTip": "February is the easiest month to book Gekkoju's most sought-after villas ('Kagetsu' and 'Kazemachi') on shorter notice."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, warming highland days (1–13°C) pair the final month of Yuakari bamboo lanterns with Aso's dramatic spring grassland burning (Noyaki).",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "March brings Aso's millennium-old Noyaki—controlled spring burns across the volcanic caldera grasslands—while Kurokawa Onsen's Yuakari bamboo lanterns glow nightly through March 31. Spring mountain herbs (sansai) debut in Gekkoju's generous kaiseki.",
+      "oneTimeEvents": [
+        {
+          "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "Closing month of Kurokawa's nightly bamboo-lantern illumination."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Final-Month Yuakari Bamboo Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Use Gekkoju's complimentary evening shuttle to catch the last weeks of Kurokawa's 300 glowing river lanterns."
+        },
+        {
+          "title": "Spring Mountain-Vegetable & Akaushi Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste Kumamoto's first wild spring herbs and charcoal-grilled Akaushi beef in your private dining room."
+        },
+        {
+          "title": "Scenic Drive to Hiranodai Kogen Observation Deck",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes to watch post-Noyaki volcanic hills begin turning spring green."
+        }
+      ],
+      "insiderTip": "Arrive hungry for dinner—Gekkoju's seasonal kaiseki courses are famously generous, and staff gladly accommodate dietary requests with 7 days' notice."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–18°C highland weather brings late-blooming mountain cherry blossoms and vivid emerald grass across the Aso caldera.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "At 700 meters elevation, cherry trees in Kurokawa Onsen bloom into early-to-mid April, framed by Aso's newly sprouted emerald pastures. Mild spring afternoons are ideal for soaking on your villa's wood terrace listening to birdsong.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kurokawa Onsen Bath-Hopping Pass (Nyuto Tegata)",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Kurokawa's blooming riverside lanes using the wooden pass to sample three historic open-air baths."
+        },
+        {
+          "title": "Sky Onsen Spring Sunset Soak",
+          "scope": "on-property",
+          "detail": "Watch sunset light sweep across the Aso and Kuju mountains from the elevated panoramic bath."
+        },
+        {
+          "title": "Tearoom Matcha & Spring Wagashi",
+          "scope": "on-property",
+          "detail": "Unwind in villas like 'Yumemi' with its dedicated tearoom overlooking budding greenery."
+        }
+      ],
+      "insiderTip": "With only eight villas, book April stays 5 to 6 months ahead and avoid April 29–May 5 (Golden Week) traffic."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–22°C highland days after Golden Week (May 5) showcase flooded rice terraces below Kagetsu and emerald Aso pastures.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May turns Gekkoju's 3.5-acre wooded hillside electric green (shinryoku) and floods the terraced rice fields visible from the 'Kagetsu' villa into sky-reflecting mirrors. Clear 20°C days invite scenic drives across Aso-Kuju National Park.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Terraced-Paddy & Mountain Viewing from Kagetsu",
+          "scope": "on-property",
+          "detail": "Admire flooded spring rice terraces and the Kuju mountains from the villa's moon-viewing deck."
+        },
+        {
+          "title": "Aso Caldera & Daikanbo Scenic Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 25 minutes south in crisp May sunshine for panoramic views of Mt. Aso's steaming crater."
+        },
+        {
+          "title": "Evening Charcoal-Grilled Dinner in Your Irori Room",
+          "scope": "on-property",
+          "detail": "Grill local Kumamoto Akaushi beef and spring highland vegetables over glowing coals."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for serene occupancy and the brightest green highland scenery of the year."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 15–24°C highland weather with heavy Kyushu tsuyu downpours can shroud Aso views, though misty forest baths and fireflies glow.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Heavy June rain saturates Gekkoju's 3.5-acre woodland and fills nearby mountain streams where wild fireflies flicker at dusk. Every villa's indoor mineral bath and sheltered terrace rotenburo keep rainy days deeply restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Cave Onsen & Indoor Mineral Bath",
+          "scope": "on-property",
+          "detail": "Listen to steady monsoon rain on maple leaves while soaking in steaming natural spring water."
+        },
+        {
+          "title": "On-Site Full-Service Spa Bodywork",
+          "scope": "on-property",
+          "detail": "Spend wet afternoons indoors enjoying bespoke massage and aromatherapy treatments."
+        },
+        {
+          "title": "Dusk Firefly Spotting Near Mountain Streams",
+          "scope": "nearby-cultural",
+          "detail": "Ask staff for quiet creek spots where fireflies glow after warm June showers."
+        }
+      ],
+      "insiderTip": "Check Aso highland road conditions during heavy June rain, and enjoy softer low-season availability across all eight villas."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (19–27°C) with early-month monsoon rain and forest insects can be muggy, though nights stay cooler than lowland Kumamoto.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "At 700 meters elevation, Gekkoju's wooded hillside stays noticeably fresher than sweltering lowland cities. Summer kaiseki highlights sweet Aso corn, chilled mountain vegetables, and river ayu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Open-Air Onsen in Highland Breezes",
+          "scope": "on-property",
+          "detail": "Wait until sunset to soak on your private wood terrace as cool mountain air settles."
+        },
+        {
+          "title": "Summer Highland Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Cool down in your spacious villa dining area over chilled dashi and seasonal river fish."
+        },
+        {
+          "title": "Meotodaki Falls & Nabegataki Waterfall Drive",
+          "scope": "nearby-cultural",
+          "detail": "Escape midday humidity at misty shaded waterfalls 10 to 20 minutes away."
+        }
+      ],
+      "insiderTip": "Keep villa terrace doors closed at dusk in July and August to keep summer forest beetles and mosquitoes outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 20–28°C highland days make Gekkoju a refreshing escape from 35°C lowland Kyushu, though typhoon risk persists.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Shaded by mature forest at 700 meters elevation, Gekkoju offers genuine summer relief and brilliant August stargazing from the Sky Onsen and Kagetsu's moon-viewing deck.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Starlit Sky Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy cool 20°C mountain nights gazing straight up at summer constellations away from city light."
+        },
+        {
+          "title": "Morning Stroll in Kurokawa Onsen Village",
+          "scope": "nearby-cultural",
+          "detail": "Take the shuttle into town for iced coffee, Jersey-milk sweets, and shaded riverside lanes."
+        },
+        {
+          "title": "Charcoal-Grilled Akaushi Beef Dinner",
+          "scope": "on-property",
+          "detail": "Savor lean, flavorful Kumamoto red wagyu paired with chilled local shochu."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts in August and keep highway-bus or rental-car transit flexible."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 15–25°C highland days carry early-month typhoon risk, but late September brings harvest moon viewing and calm lanes.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Named 'Moonlight Tree,' Gekkoju shines during September's mid-autumn harvest moon—especially from Kagetsu's tsukimidai moon-viewing deck overlooking golden ripening rice terraces. Early autumn mushrooms and chestnuts debut at dinner.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Harvest Moon Viewing from Kagetsu's Tsukimidai",
+          "scope": "on-property",
+          "detail": "Sip autumn Kumamoto sake under the mid-autumn full moon overlooking golden rice terraces."
+        },
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste Kumamoto chestnuts, early matsutake mushrooms, and Akaushi beef."
+        },
+        {
+          "title": "Quiet Afternoon Bath-Hopping in Kurokawa",
+          "scope": "nearby-cultural",
+          "detail": "Explore Kurokawa's historic riverside baths in thinner shoulder-season crowds."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier villa selection, and crisp moonlit nights."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 9–19°C highland weather with low rainfall brings golden Aso grasslands, matsutake rice, and early maple color.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "Crisp October nights begin tinting Gekkoju's wooded hillside crimson while golden susuki pampas grass waves across the Aso caldera. Fragrant matsutake mushroom rice and autumn game headline the kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake Rice & Akaushi Kaiseki",
+          "scope": "on-property",
+          "detail": "Indulge in fragrant clay-pot matsutake rice and seasonal Kumamoto delicacies."
+        },
+        {
+          "title": "Golden Pampas Grass Drive Along Aso Milk Road",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes south in crisp 16°C sunshine to see shimmering autumn grasslands."
+        },
+        {
+          "title": "Twilight Sky Onsen Overlooking Turning Hills",
+          "scope": "on-property",
+          "detail": "Soak in hot mineral water as crisp autumn twilight settles over Mt. Aso."
+        }
+      ],
+      "insiderTip": "Book October villas 5 to 6 months ahead, and note that Minamioguni levies a small local accommodation tax payable at check-in."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 3–14°C highland days ignite Gekkoju's 3.5-acre wooded hillside and Kurokawa's gorge in peak scarlet foliage.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November is Gekkoju's visual pinnacle: scarlet maples surround every villa's open-air wood terrace and blaze along the Kurokawa river gorge. Crisp air makes alternating between private baths and warm irori dining unforgettable.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Crimson-Canopy Private Terrace Rotenburo",
+          "scope": "on-property",
+          "detail": "Soak in free-flowing hot-spring water surrounded by peak mid-November scarlet foliage in total privacy."
+        },
+        {
+          "title": "Dawn Foliage Walk Through Kurokawa Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Kurokawa's wooden bridges early in the morning as autumn mist rises through crimson trees."
+        },
+        {
+          "title": "Peak-Autumn Kaiseki & Kumamoto Shochu",
+          "scope": "on-property",
+          "detail": "Warm up after crisp twilight walks with hearth-cooked local specialties."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November 6 to 9 months ahead—with only eight villas, Gekkoju sells out rapidly for autumn foliage."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, cold highland weather (-1–8°C) brings early winter snow dustings and the December 19 opening of Kurokawa's Yuakari bamboo lanterns.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "festivals",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "On December 19, Kurokawa Onsen launches its 15th annual Yuakari bamboo-lantern festival along the river, with Gekkoju offering complimentary post-dinner shuttles. Frosty air and occasional early snow elevate every soak in the Sky and Cave baths.",
+      "oneTimeEvents": [
+        {
+          "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "Opening weeks of 300 glowing bamboo lanterns along Kurokawa River (17:00–21:30 nightly)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Opening Weeks of Kurokawa Yuakari Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Ride the complimentary shuttle after December 19 to see 300 handmade bamboo spheres illuminate the winter river."
+        },
+        {
+          "title": "Frosty-Air Sky Onsen & Cave Onsen Soak",
+          "scope": "on-property",
+          "detail": "Contrast freezing December mountain air with piping-hot natural mineral water."
+        },
+        {
+          "title": "Winter Irori Hotpot & Akaushi Beef Dinner",
+          "scope": "on-property",
+          "detail": "Gather around your villa's sunken hearth for hearty Kumamoto winter fare."
+        }
+      ],
+      "insiderTip": "Visit after December 19 to catch the Yuakari bamboo lanterns, and ensure your rental car has winter tires for icy mountain passes."
+    }
+  }
+}

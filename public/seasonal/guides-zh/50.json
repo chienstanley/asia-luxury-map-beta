@@ -1,0 +1,486 @@
+{
+  "hotelId": 50,
+  "hotelName": "大阪W酒店 (W Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "由建築大師安藤忠雄於御堂筋大道打造的極簡黑色巨石建築，大阪W酒店在內斂外觀下藏著霓虹閃耀的玩味奢華、米其林名廚操刀的 Oh.lala... 法式料理，以及南船場最具活力的夜生活。春夏與深秋勾勒出大道絕美風景，戶外 WET DECK 則於暖季大放異彩。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）適合輕鬆探索心齋橋美食圈，惟戶外 WET DECK 冬季暫停開放。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "鄰近今宮戎神社的十日戎（1月9日至11日）帶來熱鬧遊行與福笹竹飾，心齋橋精品街展開新年福袋特賣，館內 Sushi UKIYO 則正值冬季海鮮巔峰。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於酒店以北 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sushi UKIYO 十席板前無菜單壽司",
+          "scope": "on-property",
+          "detail": "於前衛設計感十足的十席私密板前，細品冬季極品黑鮪魚大腹與鮮甜貝類。"
+        },
+        {
+          "title": "鐵板燒 MYDO 大阪風格創意晚宴",
+          "scope": "on-property",
+          "detail": "在三個風格獨具的設計師煎台空間，體驗充滿玩心的高級大阪割烹與和牛鐵板燒。"
+        },
+        {
+          "title": "WET 室內恆溫霓虹泳池冬泳",
+          "scope": "on-property",
+          "detail": "戶外露台冬休期間，於霓虹光影天花板下的 20 公尺室內無邊際恆溫泳池暢遊。"
+        }
+      ],
+      "insiderTip": "戶外 WET DECK 中庭為季節性設施且冬季關閉，建議預訂「奇幻套房（Fantastic Suite）」或「非凡套房（Marvelous Suite）」享有更寬敞的室內休憩空間。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）房價具吸引力，極適合體驗酒店大膽前衛的室內酒吧與聯名甜點。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日鄰近難波法善寺舉行節分儀式，館內 MIXup 與 LIVING ROOM 則推出時尚界聯名的情人節巧克力與草莓下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "LIVING ROOM 設計師聯名下午茶",
+          "scope": "on-property",
+          "detail": "於霓虹點綴的潮流社交大廳，品嚐玩味十足的冬季草莓與巧克力甜點及無限暢飲茗茶。"
+        },
+        {
+          "title": "Oh.lala... 法式小酒館星級饗宴",
+          "scope": "on-property",
+          "detail": "細品與米其林星級主廚高田裕介聯手打造的當代法日融合料理。"
+        },
+        {
+          "title": "美國村與堀江設計街區散步",
+          "scope": "nearby-cultural",
+          "detail": "步行至御堂筋西側，探索日本獨立潮牌、古著黑膠唱片行與建築感咖啡館。"
+        }
+      ],
+      "insiderTip": "請留意 LIVING ROOM 晚間 6 點後謝絕 16 歲以下賓客入場，親子家庭建議將下午茶安排於午後早段。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春光（6至14°C，降雨適中）正值大阪大相撲春場所於向南 10 分鐘的難波熱血開戰。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "為期 15 天的大相撲春場所於鄰近難波的 Edion Arena 舉行，大阪W酒店堪稱最便捷的奢華據點；月底道頓堀與大阪城的早櫻亦陸續綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "難波大相撲春場所觀賽與賽後居酒屋",
+          "scope": "concierge-access",
+          "detail": "向南 10 分鐘抵達 Edion Arena 觀賞午後相撲賽事，賽後前往 W Insider 代訂的在地居酒屋。"
+        },
+        {
+          "title": "MIXup 一樓板前現做職人甜點",
+          "scope": "on-property",
+          "detail": "欣賞甜點師於板前現場製作春季草莓與櫻花靈感盤飾甜點。"
+        },
+        {
+          "title": "LIVING ROOM 現場 DJ 之夜與特調雞尾酒",
+          "scope": "on-property",
+          "detail": "相撲賽事後伴隨現場 DJ 節奏與大膽的大阪風味調酒徹底放鬆。"
+        }
+      ],
+      "insiderTip": "不妨請 W Insider 團隊在春場所賽事結束後，為您預訂南船場周邊的獨立炭火燒鳥或串炸名店。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "暖和宜人的春日（11至20°C，降雨適中）帶來櫻花滿開、戶外露台重啟與熱力四射的夜生活。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "四月初大阪城公園與大川河畔櫻花滿開，四月中旬迎來造幣局八重櫻大道；綠意盎然的戶外 WET DECK 亦同步回歸，推出春季調酒與露天休憩體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人建築與櫻花晨間攝影散步",
+          "scope": "concierge-access",
+          "detail": "由 W Insider 安排清晨從大阪城一路漫步至中之島的建築與櫻花私房路線。"
+        },
+        {
+          "title": "WET BAR & DECK 春季戶外開胃酒",
+          "scope": "on-property",
+          "detail": "隨著氣溫回暖，於蔥鬱戶外中庭啜飲冰鎮香檳與植物系調酒。"
+        },
+        {
+          "title": "Oh.lala... 春季花見品鑑菜單",
+          "scope": "on-property",
+          "detail": "品嚐以春筍、櫻鯛與白蘆筍演繹的輕盈法式關西春季料理。"
+        }
+      ],
+      "insiderTip": "建議指定面西（面向御堂筋大道）的高樓層「壯美客房（Spectacular Room）」，飽覽迷人城市日落與充滿活力的街景。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的日子（16至25°C，降雨適中）在黃金週過後最適合 WET DECK 池畔休憩與南船場漫遊。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "酒店門外的御堂筋大道化為翠綠銀杏林蔭，北側中之島玫瑰園盛開；初夏抹茶、柑橘與海鮮特餐亦點亮館內各大餐廳。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "WET BAR & DECK 午後池畔輕食與調酒",
+          "scope": "on-property",
+          "detail": "自在穿梭於霓虹室內無邊際泳池與陽光灑落的戶外露台之間。"
+        },
+        {
+          "title": "安藤忠雄大阪建築朝聖路線",
+          "scope": "concierge-access",
+          "detail": "以大阪W酒店黑色巨石外觀為起點，串聯光之教堂等安藤忠雄大阪代表作。"
+        },
+        {
+          "title": "道頓堀與法善寺橫丁私人美食巡禮",
+          "scope": "concierge-access",
+          "detail": "向南步行 15 分鐘，在美食嚮導帶領下深入燈籠搖曳的石板小巷與隱藏版小酒館。"
+        }
+      ],
+      "insiderTip": "避開五月第一週黃金週心齋橋的擁擠人潮，五月中下旬能以最從容優雅的步調享受潮流與空間。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季陣雨與濕氣（20至28°C，降雨偏高）影響戶外露台使用，行程重心轉往室內餐飲與水療。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "住吉大社與長居植物園迎來雨季繡球花盛開，心齋橋有頂商店街與長堀地下街則讓時尚旅人全程乾爽購物。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "AWAY Spa 雨日植物芳療充電",
+          "scope": "on-property",
+          "detail": "於午後大雨時段預約日式植物系身體護理，在靜謐水療聖殿徹底放鬆。"
+        },
+        {
+          "title": "心齋橋筋商店街與大丸百貨乾爽購物",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳數分鐘即達大阪歷史悠久的有頂商店街與沃里斯設計的大丸百貨。"
+        },
+        {
+          "title": "Sushi UKIYO 初夏私密無菜單壽司",
+          "scope": "on-property",
+          "detail": "避開窗外雨勢，專心品味初夏江戶前壽司與珍稀清酒佐餐。"
+        }
+      ],
+      "insiderTip": "步行 3 分鐘即達御堂筋線心齋橋站，雨天前往梅田與難波皆極為迅速便利。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "悶熱酷暑（24至32°C，降雨偏高）使日間步行吃力，但天神祭與熱力十足的夜間池畔派對格外迷人。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）以船渡御與煙火沸騰全城，道頓堀川「萬燈祭」則於整個七、八月每晚以數千盞燈籠點亮運河。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭船渡御與煙火專屬觀賞",
+          "scope": "concierge-access",
+          "detail": "安排大川河岸專屬席位，近距離感受大阪最具代表性的 7 月 25 日夏日祭典。"
+        },
+        {
+          "title": "道頓堀萬燈祭運河夜色散步",
+          "scope": "nearby-cultural",
+          "detail": "日落後向南漫步，欣賞數千盞發光紙燈籠倒映於道頓堀運河的絕美夜景。"
+        },
+        {
+          "title": "WET BAR & DECK 日落 DJ 派對",
+          "scope": "on-property",
+          "detail": "在池畔露台伴隨冰鎮粉紅酒與輕快浩室音樂，徹底驅散熱帶暑氣。"
+        }
+      ],
+      "insiderTip": "七月請擁抱大阪的夜行節奏——午間於室內 WET 泳池休憩，將美食與夜生活留待晚間 7 點過後。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高溫（25至34°C，降雨適中）與偶發颱風更適合深夜美食、水療療程與室內文化體驗。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月初浪速淀川煙火大會點亮夜空，MIXup 與 LIVING ROOM 則推出沁涼日式刨冰與熱帶水果甜點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "MIXup 盛夏水蜜桃與芒果帕菲甜點",
+          "scope": "on-property",
+          "detail": "於甜點板前品嚐頂級日本夏季水果聖代與冰滴精品咖啡，瞬間消暑。"
+        },
+        {
+          "title": "MYDO 深夜大阪風味鐵板燒",
+          "scope": "on-property",
+          "detail": "品嚐以大阪街頭美食為靈感的創意鐵板燒套餐，佐以精釀啤酒與自然酒。"
+        },
+        {
+          "title": "國立文樂劇場夜間傳統偶戲鑑賞",
+          "scope": "concierge-access",
+          "detail": "造訪鄰近日本橋的國立文樂劇場，於涼爽劇場內欣賞聯合國教科文組織無形文化遺產文樂偶戲。"
+        }
+      ],
+      "insiderTip": "大阪W酒店客房內的 MixBar 備齊大阪在地精釀烈酒與調酒素材，最適合在房內消暑時先來一杯私密餐前酒。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑伴隨颱風機率（21至29°C，降雨偏高），漸轉為舒適秋夜與早秋時尚餐飲聯名季。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭於大阪南部熱血開跑，自難波搭乘南海電鐵即可輕鬆抵達；LIVING ROOM 亦同步推出秋季時尚聯名企劃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "岸和田地車祭熱血專程之旅",
+          "scope": "concierge-access",
+          "detail": "自鄰近難波站搭乘南海特急，親身見證大阪最令人腎上腺素飆升的秋季祭典。"
+        },
+        {
+          "title": "Oh.lala... 初秋品鑑菜單",
+          "scope": "on-property",
+          "detail": "細品融入初秋無花果、栗子與時令秋魚的精緻法日融合料理。"
+        },
+        {
+          "title": "心齋橋頂級精品與古董腕錶尋寶",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店即可走訪南船場各大旗艦精品店與享譽亞洲的二手名錶藝廊。"
+        }
+      ],
+      "insiderTip": "九月下旬夜晚氣溫轉涼，正適合把握戶外 WET DECK 換季休館前的最後愜意時光。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的宜人日子（15至23°C，降雨適中）最適合探索南船場精品店、藝廊與秋季美食。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "松茸、和牛與栗子甜點於館內各大餐廳邁入巔峰，萬聖節週末更為鄰近美國村與 LIVING ROOM 注入熱鬧變裝能量。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sushi UKIYO 秋季無菜單壽司",
+          "scope": "on-property",
+          "detail": "於板前現嚐當令肥美秋刀魚、北海道海膽與秋季鮮甜貝類。"
+        },
+        {
+          "title": "南船場與堀江藝廊巡禮",
+          "scope": "nearby-cultural",
+          "detail": "漫步清爽秋日街頭，探訪獨立當代藝術畫廊與極具建築美感的自家烘焙咖啡館。"
+        },
+        {
+          "title": "LIVING ROOM 萬聖節特調與 DJ 派對",
+          "scope": "on-property",
+          "detail": "與大阪最時髦的都會潮人共度十月底主題調酒與精選電音之夜。"
+        }
+      ],
+      "insiderTip": "十月週末深受時尚旅人青睞，Sushi UKIYO 僅有 10 席，請務必提前至少 3 至 4 週預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）在酒店大門外直接呈現第一排金黃銀杏與御堂筋彩燈。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店正前方的御堂筋銀杏大道化為璀璨金黃，御堂筋彩燈（11月3日至12月31日）與難波光旅（11月13日至2月14日）更將周邊街區化作發光海洋。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "御堂筋第一排金黃銀杏與彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳即踏上御堂筋大道，漫步於數百萬顆 LED 點亮的金黃銀杏樹冠下。"
+        },
+        {
+          "title": "大阪城公園賞楓專車之旅",
+          "scope": "nearby-cultural",
+          "detail": "向東搭計程車 10 分鐘，飽覽火紅楓葉與金黃銀杏映襯古老護城河的秋景。"
+        },
+        {
+          "title": "鐵板燒 MYDO 秋季和牛與清酒佐餐",
+          "scope": "on-property",
+          "detail": "在清冽的十一月夜晚，以滋滋作響的 A5 和牛與關西職人清酒暖心暖胃。"
+        }
+      ],
+      "insiderTip": "建議指定 15 至 25 樓面向御堂筋的客房，整晚居高臨下俯瞰燈火璀璨的金黃銀杏大道。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）閃耀著御堂筋彩燈與節慶松露下午茶，惟戶外 WET DECK 冬季關閉。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "御堂筋彩燈（至12月31日）在門外閃耀，並與難波光旅及 OSAKA 光之文藝復興（12月11日至25日）相互輝映；LIVING ROOM 則推出白松露靈感的「Golden Glow 節慶下午茶」。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於酒店以北 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "LIVING ROOM「Golden Glow」節慶下午茶",
+          "scope": "on-property",
+          "detail": "在充滿節慶活力的潮流酒廊中，品嚐以白松露為靈感的精緻鹹甜點。"
+        },
+        {
+          "title": "Oh.lala... 節慶品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以香檳與精緻法日冬季佳餚歡慶聖誕與歲末佳節。"
+        },
+        {
+          "title": "LIVING ROOM 跨年倒數派對",
+          "scope": "on-property",
+          "detail": "在大阪最具活力的派對酒店中，伴隨客座 DJ、霓虹視覺與無限暢飲香檳迎接新年。"
+        }
+      ],
+      "insiderTip": "Oh.lala... 節慶晚宴與 LIVING ROOM 跨年夜席位深受在地人青睞，請務必於十一月中旬前完成預訂。"
+    }
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "hotelId": 349,
+  "hotelName": "Villa 32",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Taiwan's sole Relais & Châteaux urban hot-spring hideaway, Villa 32 hides just five ultra-private suites (guests 16+ only) inside a wooded Beitou canyon moments from steaming Thermal Valley. Its rare volcanic green-sulfur and milky white-sulfur pools pair seamlessly with The Restaurant's celebrated Italian gastronomy—famed across Taipei for autumn Piedmont white-truffle menus. October through March mark peak soaking season alongside Beitou's Hot Spring Festival, Yangmingshan cherry blossoms (Feb), and Zhuzihu calla lilies (Mar–Apr).",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, drizzly northern winter (13°C–18°C, moderate rain) makes Villa 32's rare green-sulfur volcanic baths and candlelit Italian tasting menus pure escapism.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January is quintessential Beitou magic: cool northeast drizzle wraps the hillside bamboo groves in mist as mineral-rich steam billows from nearby Thermal Valley (Di Re Gu). Inside Villa 32's hushed stone walls, guests soak in rare acidic green-sulfur ('Qinghuang') water—found globally only in Beitou and Japan's Tamagawa Onsen—before savoring black-truffle winter pastas at The Restaurant.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Volcanic Green-Sulfur & White-Sulfur Ritual in the Open-Air Public Bath",
+          "scope": "on-property",
+          "detail": "Alternate between milky-white mineral pools, steaming green-sulfur spring baths, and cool misty valley air inside Villa 32's serene Japanese-inspired stone garden."
+        },
+        {
+          "title": "Winter Italian Tasting & Cellar Pairing at The Restaurant",
+          "scope": "on-property",
+          "detail": "Dine beside glass walls framing mossy volcanic cliffs on handmade tajarin pasta, braised winter wagyu cheek, and curated Barolo selections."
+        },
+        {
+          "title": "Misty Morning Walk to Beitou Thermal Valley & 1913 Hot Spring Museum",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 5 minutes downhill to watch emerald-jade 90°C geothermal vapor rise off Hell Valley, then step inside the Tudor-brick Japanese-era public bathhouse museum."
+        }
+      ],
+      "insiderTip": "Because Villa 32 has only five guestrooms (two Japanese tatami suites 'Song' and 'Ying', and three European suites 'Bi', 'Yu', and 'Jing'), reserve January weekends 2–3 months ahead—or book a private hot-spring house + lunch package if overnight suites are full."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp late-winter mountain air (13°C–19°C, moderate rain) pairs peak volcanic soaking with Yangmingshan's famous Cherry Blossom Festival just 15 minutes uphill.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "February puts Villa 32 at the doorstep of northern Taiwan's premier floral event: the Yangmingshan Flower Festival blankets nearby Pingjing Street, Yangming Park, and Fuxing Third Road's 'Sakura Tunnel' in vibrant pink blossoms. After crisp hillside walks or Lunar New Year temple visits, returning to a private steaming stone tub in Beitou's quiet gorge is unmatched.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year & Yangmingshan Cherry Blossom Season",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "Peak blossoms along Pingjing Street Lane 42 and Yangming Park; weekend traffic controls apply uphill so use hotel private cars early."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Drive to Beitou's 'Wu's Shrine' & Yangming Park",
+          "scope": "concierge-access",
+          "detail": "Beat weekend tour buses by heading uphill at 7:30 AM to see crimson mountain sakura and Yoshino cherries framing historic stone shrines above the Taipei Basin."
+        },
+        {
+          "title": "Private Tatami Suite 'Ying' (Sakura) Soaking & Hinoki Tea Ritual",
+          "scope": "on-property",
+          "detail": "Unwind in Villa 32's Japanese-style suites with indoor-outdoor cypress and stone tubs overlooking bamboo canopies and gentle spring mist."
+        },
+        {
+          "title": "Marshal Zen Garden Historic Kamikaze-Era Tea House & Footbath",
+          "scope": "nearby-cultural",
+          "detail": "Visit the beautifully preserved 1920s hillside wooden inn just above Beitou where Zhang Xueliang was once housed, admiring sakura and panoramas over Guandu Plain."
+        }
+      ],
+      "insiderTip": "Yangmingshan enforces strict weekend car restrictions during February Flower Festival—depart before 7:30 AM on weekdays or take a taxi up from Xinbeitou MRT to skip gridlock completely."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild spring mountain mist (15°C–22°C, moderate rain) launches Zhuzihu's snow-white Calla Lily Festival on Yangmingshan alongside late Yoshino blossoms at Tianyuan Temple.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "March opens one of Taipei's most enchanting mountain traditions: high above Beitou in the volcanic basin of Zhuzihu (Bamboo Lake), thousands of pure-white calla lilies bloom in misty terraced paddies. Meanwhile, nearby Tamsui Wuji Tianyuan Temple bursts into pale-pink Yoshino sakura, making Villa 32 the ideal luxury sanctuary between mountain and river.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Zhuzihu Volcanic Basin Calla Lily Picking & Mountain Chicken Lunch",
+          "scope": "concierge-access",
+          "detail": "Ascend 25 minutes into Yangmingshan's misty crater farms to wade into white calla lily fields and feast on rustic free-range mountain chicken and wild sweet-potato leaves."
+        },
+        {
+          "title": "Tamsui Wuji Tianyuan Temple Yoshino Sakura & Sunset River Walk",
+          "scope": "concierge-access",
+          "detail": "Pair mid-March's pale-pink Yoshino cherry blooms surrounding the five-tier circular pagoda with golden hour along Tamsui's historic red-brick Fort San Domingo."
+        },
+        {
+          "title": "Villa 32 European Spa Aromatherapy & Mineral Steam Reset",
+          "scope": "on-property",
+          "detail": "Combine a 90-minute deep-tissue Italian botanical oil massage with private volcanic soaking while spring rain patters softly across the stone courtyard."
+        }
+      ],
+      "insiderTip": "Note Villa 32's strict adults-only policy (guests aged 16 and above only)—preserving library-like hush across its public baths, garden walkways, and Italian dining room."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy spring breezes (18°C–25°C, moderate rain) sustain peak Zhuzihu calla lilies while awakening fireflies along Yangmingshan's hidden volcanic trails.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April brings soft warmth to Beitou's canyon: Zhuzihu's calla lilies stay vibrant through late month, Yangmingshan's volcanic fumaroles at Xiaoyoukeng hiss against bright spring wildflowers, and The Restaurant pivots to luminous spring Italian plates—white asparagus, tender Penghu seafood, and crisp northern Italian whites.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Xiaoyoukeng Geothermal Fumaroles & Qingtiangang Grassland Walk",
+          "scope": "concierge-access",
+          "detail": "Trace the volcanic origin of Beitou's hot springs up to smoking sulfur vents and breezy highland meadows dotted with grazing feral water buffalo."
+        },
+        {
+          "title": "Spring White Asparagus & Penghu Seafood Lunch at The Restaurant",
+          "scope": "on-property",
+          "detail": "Enjoy sun-dappled views of Villa 32's green gorge over fresh European white asparagus, handmade seafood ravioli, and crisp Alto Adige Pinot Bianco."
+        },
+        {
+          "title": "Puji Temple Japanese-Era Cedar Shrine & Plum Garden Heritage Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Climb stone steps just behind Villa 32 to Taiwan's only surviving Japanese Shingon-sect hot-spring guardian temple (1916), then tour calligrapher Yu Youren's preserved summer villa."
+        }
+      ],
+      "insiderTip": "Take the quiet back-lane uphill walk from Villa 32 directly to Puji Temple at 8:00 AM—you'll have the century-old Hinoki timber sanctuary and birdsong entirely to yourself."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early plum-rain mists (21°C–28°C, high rain) transform Yangmingshan's Zhuzihu terraces into dramatic blue-and-violet Hydrangea valleys with uncrowded hot-spring privacy.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "As calla lilies fade, late May ignites Yangmingshan's steep Zhuzihu terraces in billowing walls of cobalt-blue, lavender, and rose hydrangeas—flourishing in acidic volcanic soil and plum-rain mist. Down in Beitou, summer-rate tranquility settles over Villa 32's private baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Zhuzihu Terraced Hydrangea Sea Morning Excursion",
+          "scope": "concierge-access",
+          "detail": "Ascend early into cool mountain fog to walk shoulder-high walls of vivid blue and violet hydrangeas flourishing on Yangmingshan's volcanic slopes."
+        },
+        {
+          "title": "Beitou Heritage 'Wine-House Cuisine' (Jiujiacai) Discovery Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Explore Beitou's glamorous mid-century banquet legacy—signature squid-snail-garlic soup and crispy taro duck—paired with a nightcap back in Villa 32's garden."
+        },
+        {
+          "title": "Rain-Mist Contrast Bathing: Cool Mountain Pool & Warm Sulfur Spring",
+          "scope": "on-property",
+          "detail": "Practice traditional Japanese-Taiwanese alternating hot-and-cold hydrotherapy inside the shaded stone bath pavilion as May showers cool the canyon."
+        }
+      ],
+      "insiderTip": "Remember to remove all silver jewelry before stepping into Villa 32's natural green- and white-sulfur baths—authentic volcanic sulfur tarnishes silver instantly."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid summer onset (24°C–32°C, high rain) sees peak Zhuzihu hydrangeas through mid-month and quiet, serene low-season access to Taipei's most exclusive suites.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "June brings the lush climax of Yangmingshan's hydrangea bloom through mid-month, while Beitou's shady canyon stays slightly greener and more tranquil than concrete downtown Taipei. With winter hot-spring demand paused, June is the easiest month to secure Villa 32's prized Japanese suites on short notice.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mid-June Peak Hydrangea & Volcanic Pine Trail Walk",
+          "scope": "concierge-access",
+          "detail": "Catch the final full bloom of Zhuzihu's terraced hydrangeas before summer heat peaks, returning to chilled citrus welcome towels at Villa 32."
+        },
+        {
+          "title": "Summer Crudo, Chilled Champagne & Private Suite Soak",
+          "scope": "on-property",
+          "detail": "Cool down indoors over Mediterranean crudo, Taiwanese mango granita, and Franciacorta before an evening lukewarm mineral soak."
+        },
+        {
+          "title": "Taipei Public Library Beitou Branch (Eco-Timber Architecture)",
+          "scope": "nearby-cultural",
+          "detail": "Duck out of afternoon sun inside Taiwan's celebrated solar-powered wooden treehouse library nestled among Beitou Park's banyan trees and lotus ponds."
+        }
+      ],
+      "insiderTip": "Summer evenings after a brief afternoon thunderstorm cool the Beitou canyon pleasantly—save your open-air mineral soaking for after 8:30 PM under the starry bamboo canopy."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Steamy Taipei summer heat (26°C–34°C, high rain) dampens daytime soaking appeal, though Villa 32's air-conditioned sanctuary and spa packages offer hushed mid-summer value.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July shifts Beitou from peak thermal-bath bustle into a deeply private, emerald-green summer cocoon. Combine serene indoor Italian gastronomy and spa therapies at Villa 32 with late-afternoon trips to the National Palace Museum (20 minutes away) or Dadaocheng's weekly summer river fireworks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Curated Visit to the National Palace Museum (20 Min Away)",
+          "scope": "concierge-access",
+          "detail": "Escape 34°C midday humidity inside the air-conditioned imperial vaults housing Song dynasty celadon, Tang calligraphy, and the Jadeite Cabbage."
+        },
+        {
+          "title": "Evening Dadaocheng Summer River Fireworks Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Red Line MRT or a private car 20 minutes south to historic Dadaocheng Wharf for summer Wednesday evening fireworks over the Tamsui River."
+        },
+        {
+          "title": "Cool-Water Spa Facial & Late-Night Mineral Bath Detox",
+          "scope": "on-property",
+          "detail": "Embrace the Japanese 'natsuyu' summer bathing ritual—sweating briefly in silky mineral water followed by chilled cold-spring rinses for deep sleep."
+        }
+      ],
+      "insiderTip": "Take advantage of July's relaxed reservation calendar to book Villa 32's acclaimed spa + dining day-retreat or secure a coveted Japanese tatami suite without a 3-month waitlist."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak summer humidity and typhoon-watch period (26°C–34°C, high rain) keep Beitou hushed, ideal for indoor gastronomy, Guandu sunset breezes, and unhurried spa retreats.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "August brings dramatic summer thunderheads rolling off Mount Datun and tranquil low-season privacy inside Villa 32's five-suite sanctuary. Late afternoons invite breezy sunset cycling along the Tamsui–Guandu riverside path or exploring Beitou's revived vintage cafés around Xinbeitou Station.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Afternoon Guandu Nature Park & Tamsui River Sunset Ride",
+          "scope": "nearby-cultural",
+          "detail": "Venture out after 4:30 PM to catch river breezes along Taipei's premier mangrove wetland reserve and golden twilight over Guanyin Mountain."
+        },
+        {
+          "title": "The Restaurant Summer Italian Tasting & Rare Italian White Flight",
+          "scope": "on-property",
+          "detail": "Savor crisp, mineral-driven Friuli and Etna Bianco wines alongside seasonal seafood carpaccio and handmade basil-pesto trofie."
+        },
+        {
+          "title": "Beitou Heart Village (Zhongxin New Village) Heritage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Taiwan's only preserved military-dependents village built with its own communal hot-spring bathhouse—now restored into charming cultural galleries."
+        }
+      ],
+      "insiderTip": "Xinbeitou's iconic Red Line MRT runs straight from Taipei 101 and Xinyi to Beitou in 30 minutes—making Villa 32 effortless to pair with a downtown Taipei city stay even during August rain."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Early-autumn breezes cool evening canyons (23°C–30°C, moderate rain), heralding the return of pleasant thermal soaking and early autumn mushroom menus.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September gently turns the page back toward hot-spring season: evening temperatures dip comfortably below 24°C, mountain air clears after late-summer showers, and The Restaurant begins previewing earthy autumn porcini and northern Italian cellar reds ahead of white-truffle season.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Evening Soak & Mid-Autumn Moon Viewing Over Beitou",
+          "scope": "on-property",
+          "detail": "Reclaim the pleasure of unhurried outdoor green-sulfur soaking beneath clear September moonlight framed by rustling bamboo."
+        },
+        {
+          "title": "Beitou Traditional Market Morning Food Crawl (7:30 AM)",
+          "scope": "nearby-cultural",
+          "detail": "Dive into one of Taipei's liveliest local morning markets for famous braised pork rice (Aicai), frothy old-school iced black tea (Caiyuan), and handmade dumplings."
+        },
+        {
+          "title": "Private Geothermal & Japanese-Era Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Connect Xinbeitou's restored 1916 wooden railway station, Ketagalan Culture Center, and Beitou Museum's 1921 Hinoki hillside inn."
+        }
+      ],
+      "insiderTip": "Set aside one morning to visit Beitou Traditional Market (10 minutes downhill) for iconic local iced black tea and braised pork rice—an exhilarating contrast to Villa 32's hushed Relais & Châteaux poise."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp autumn coolness returns (20°C–26°C, moderate rain), launching the famous Taipei Beitou Hot Spring Festival and Piedmont white-truffle season at The Restaurant.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "October is pure luxury synergy at Villa 32: the annual Taipei Hot Spring Festival animates Xinbeitou with Japanese mikoshi portable-shrine parades (partnered with Matsuyama's Dogo Onsen), golden silvergrass (miscanthus) begins unfurling across Yangmingshan's Datun ridges, and Alba white truffles arrive by air at The Restaurant for Taipei's most coveted autumn culinary event.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Annual Alba White Truffle Tasting Menu at The Restaurant",
+          "scope": "on-property",
+          "detail": "Experience Villa 32's legendary autumn gastronomic showcase—freshly shaved Piedmont white truffles over velvety egg-yolk tajarin, risotto, and roasted veal."
+        },
+        {
+          "title": "Taipei Hot Spring Festival & Matsuyama Mikoshi Shrine Parade",
+          "scope": "nearby-cultural",
+          "detail": "Join Beitou's festive autumn celebration featuring traditional Japanese shrine-bearing performances, yukata strolls, and Nakashi vintage folk music."
+        },
+        {
+          "title": "Yangmingshan Silvergrass (Miscanthus) Golden Ridge Hike",
+          "scope": "concierge-access",
+          "detail": "Walk Qixing Mountain or Lengshuikeng trails as autumn winds turn vast volcanic meadows into shimmering waves of silver-gold plumes."
+        }
+      ],
+      "insiderTip": "The Restaurant's Alba white-truffle menu sells out weeks ahead among Taipei's epicurean circles—book your dinner table the exact same day you confirm your October suite."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, invigorating late-autumn air (17°C–23°C, moderate rain) hits the pinnacle of volcanic sulfur soaking, Alba white-truffle aromas, and golden Yangmingshan silvergrass.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "November is Villa 32's absolute zenith: crisp 17°C mountain evenings make steaming green-sulfur baths deeply restorative, Piedmont white truffles reach peak intoxicating perfume in the dining room, and Yangmingshan's volcanic slopes glow with silvery-gold autumn grass and early maple foliage along Taipei's Taipei Ao-Wanda corridor.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak White-Truffle & Vintage Barolo Private Cellar Dinner",
+          "scope": "on-property",
+          "detail": "Pair peak-season Italian white truffles with library-vintage Piedmont reds curated by Villa 32's sommelier team inside an intimate 40-seat glass dining room."
+        },
+        {
+          "title": "Sunrise Thermal Soak & Japanese-Style Breakfast Served In-Suite",
+          "scope": "on-property",
+          "detail": "Wake to 17°C mountain mist curling past your private tub before enjoying freshly grilled seasonal fish, warm dashi, and artisanal pastries delivered quietly to your suite."
+        },
+        {
+          "title": "Qingtiangang & Lengshuikeng Autumn Silvergrass Sunset",
+          "scope": "concierge-access",
+          "detail": "Watch low November sunlight turn Yangmingshan's sweeping miscanthus hills into burnished copper before descending back into Beitou's steamy valley."
+        }
+      ],
+      "insiderTip": "Request the European-style 'Yu' (Jade) or Japanese 'Song' (Pine) suite for November—their deep indoor-outdoor volcanic stone tubs retain heat effortlessly on brisk evenings."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cold winter mist (14°C–20°C, moderate rain) maximizes Beitou's geothermal steam drama, late-autumn Taipei maples, and intimate festive candlelit dining.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December wraps Beitou in classic atmospheric winter chill: warm sulfurous clouds drift across cobblestone lanes, crimson maple leaves linger along Yangmingshan's Pingjing valley, and Villa 32's five-suite sanctuary offers Taipei's most exclusive, hush-quiet alternative to Xinyi's roaring New Year crowds.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Steaming Winter Solstice Green-Sulfur Soak & Ginger-Tea Ritual",
+          "scope": "on-property",
+          "detail": "Immerse in deeply warming volcanic spring waters as winter cold fronts sweep Taipei, followed by soothing mountain ginger infusions in the quiet lounge."
+        },
+        {
+          "title": "Festive Christmas & Year-End Italian Tasting Menu",
+          "scope": "on-property",
+          "detail": "Celebrate year-end over slow-roasted winter game, handmade pasta, and Franciacorta bubbles in one of Taiwan's most intimate fine-dining rooms."
+        },
+        {
+          "title": "Beitou Museum (1921 Kazandō) Hinoki Tea & Cultural Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Step inside the sprawling 1921 Japanese-era wooden hot-spring inn uphill from Villa 32 to admire tatami banquet halls, historic Taiwanese aboriginal textiles, and Kyoto-style matcha."
+        }
+      ],
+      "insiderTip": "December weekends and Christmas Eve sell out months ahead—for an effortlessly tranquil stay, book a Tuesday–Thursday winter night and pair it with a late afternoon spa session."
+    }
+  }
+}

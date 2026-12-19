@@ -1,0 +1,554 @@
+{
+  "hotelId": 37,
+  "hotelName": "虹夕諾雅 京都 (Hoshinoya Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "僅能搭乘 15 分鐘私人木造遊船沿嵐山蒼翠大堰川溯流而上，虹夕諾雅 京都將百年水岸別邸化作 25 間隱世亭閣，坐擁壯麗峽谷四季林相。從晨間古寺勤行、聞香體驗到「空中茶室」，春秋櫻楓時節最為璀璨，唯盛夏豪雨或颱風偶爾可能影響遊船接駁。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（0–9°C）降雨稀少，1 月 3 日後迎來白雪輕覆的靜謐峽谷與溫暖的暖桌（Kotatsu）時光。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "大堰川峽谷在冬日沉澱出深邃詩意，瑞雪偶爾輕灑於竹林與雪松坡地。賓客可窩進「空中茶室」的暖桌毛毯下品茗，餐廳則端出以溫熱高湯、冬季根莖時蔬與野豬肉或松葉蟹譜寫的冬日京懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，搭乘計程車約 35 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大悲閣千光寺晨間勤行與伸展",
+          "scope": "on-property",
+          "detail": "於清冽冬日空氣中隨館內導覽員拾級而上，俯瞰霧氣繚繞的峽谷靜心誦經。"
+        },
+        {
+          "title": "空中茶室暖桌（Kotatsu）品茗",
+          "scope": "on-property",
+          "detail": "窩進凌空架設於翡翠冬溪之上的暖桌，以現刷宇治抹茶暖身。"
+        },
+        {
+          "title": "嵐山竹林之道清晨漫步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘首班接駁船前往渡月橋，於淡季難得的靜謐中獨享參天翠竹。"
+        }
+      ],
+      "insiderTip": "冬季搭乘露天木船接駁務必備妥保暖層次穿搭；建議預訂「月橋」或「山之端」房型，居高臨下飽覽峽谷縱深。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（0–10°C）帶來嵐山全年最清幽的月份，最適合從容的室內聞香儀式與冬日京懷石。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日鄰近天龍寺舉行節分儀式，月底嵐山各大古寺庭園亦陸續飄散早梅幽香。微寒午後最適合於榻榻米客房體驗平安時代流傳的「聞香」，或在圖書閱覽室靜讀。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，車程約 35 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "傳統平安「聞香」雅集",
+          "scope": "on-property",
+          "detail": "在微寒冬日午後於榻榻米亭閣內，細細體會古典香道鑑賞美學。"
+        },
+        {
+          "title": "客房私人草本暖浴與伸展",
+          "scope": "on-property",
+          "detail": "浸潤於散發柚子與檜木清香的熱湯中，凝望靜謐無聲的冬日峽谷。"
+        },
+        {
+          "title": "天龍寺曹源池禪庭晨訪",
+          "scope": "nearby-cultural",
+          "detail": "趁春季人潮遠未到來，從容探索這座世界遺產級池泉迴遊式庭園。"
+        }
+      ],
+      "insiderTip": "虹夕諾雅 京都並無溫泉或泳池，建議將步調放慢，盡情享受館內文化工坊、水岸書吧與從容的客房餐飲。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 4–14°C 春日搭配適中降雨，喚醒大堰川山坡的野生山櫻並揭開春季遊船序幕。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月下旬第一批粉櫻點亮嵐山河岸與度假村私有的「奧之庭」。餐廳端出京都初採竹筍、春鯛與山野菜，傳統木造遊船亦於陽光灑落的峽谷間重新啟航。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大堰川清晨私密賞櫻遊船",
+          "scope": "on-property",
+          "detail": "搭乘酒店傳統木船滑過初綻山櫻樹下，佐以溫熱抹茶獨享晨間峽谷。"
+        },
+        {
+          "title": "餐廳春季京懷石晚宴",
+          "scope": "on-property",
+          "detail": "品嚐京都首採竹筍與時令溪魚，搭配精選京都地酒。"
+        },
+        {
+          "title": "大河內山莊庭園晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "漫步於竹林上方的山丘名園，欣賞初春新綠與早櫻漸次甦醒。"
+        }
+      ],
+      "insiderTip": "全館僅 25 間水岸亭閣，三月下旬至四月上旬賞櫻季極為搶手，務必提前 6 至 9 個月鎖定。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候將嵐山峽谷化作粉紅櫻花劇場，唯渡月橋正午人潮極為密集。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬滿山野生山櫻鋪滿嵐山陡坡，從每間亭閣窗景與空中茶室皆可一覽無遺。當渡月橋湧滿一日遊人潮時，僅能乘船抵達的虹夕諾雅依然保有遺世獨立的靜謐。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展，展出室町至桃山時代鉅作。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "空中茶室花見抹茶與和菓子",
+          "scope": "on-property",
+          "detail": "於遠離喧囂的私人雪松露台，靜賞櫻花瓣輕飄過翡翠河面。"
+        },
+        {
+          "title": "天龍寺與竹林之道清晨首航探訪",
+          "scope": "nearby-cultural",
+          "detail": "清晨 7:00 搭乘酒店首班船出發，搶在觀光團湧入嵐山前獨享幽靜。"
+        },
+        {
+          "title": "水岸雅樂演奏與微醺清酒",
+          "scope": "on-property",
+          "detail": "入夜後聆聽平安時代傳統雅樂迴盪於幽暗水面之上。"
+        }
+      ],
+      "insiderTip": "四月賞櫻高峰期，上午 11:00 至下午 4:00 嵐山主街極為擁擠，建議將這段時間留給園區內的空中茶室與庭園。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，14–24°C 的晴暖日子展現透亮新綠青楓與華麗的「三船祭」水上盛典。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "生機盎然的新綠青楓倒映於大堰川中。五月第三個週日登場的「三船祭」，於度假村門外河面重現平安朝廷的龍頭鷁首舟遊宴、雅樂演奏與流扇儀式。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "嵐山「三船祭」平安御舟祭典",
+          "scope": "nearby-cultural",
+          "detail": "五月第三個週日觀賞華麗的平安時代龍舟與朝廷樂師緩緩駛過渡月橋。"
+        },
+        {
+          "title": "空中茶室露天朝鍋朝食",
+          "scope": "on-property",
+          "detail": "於新綠青楓與清脆鳥鳴環繞下，享用溫潤暖胃的京都朝鍋早餐。"
+        },
+        {
+          "title": "保津川遊船順流泛舟",
+          "scope": "concierge-access",
+          "detail": "搭乘傳統木船順峽谷急流而下，終點即緊鄰度假村水岸。"
+        }
+      ],
+      "insiderTip": "避開日本黃金週（4 月 29 日–5 月 5 日）；五月中下旬坐擁最翠綠的峽谷風光與精彩的三船祭。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）大幅減少嵐山人潮，令青苔古剎籠罩於如詩煙雨之中。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "梅雨季為大堰川峽谷披上流動山嵐，讓「奧之庭」的青苔更顯深邃。夏季香魚與鱧魚登上懷石菜單，唯豪雨期間遊船偶爾會暫停並改由專車接駁。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "圖書閱覽室聽雨品茗",
+          "scope": "on-property",
+          "detail": "聆聽細雨輕敲杉木屋簷，佐以季節和菓子與精選京都茗茶。"
+        },
+        {
+          "title": "雨訪祇王寺青苔秘境",
+          "scope": "nearby-cultural",
+          "detail": "趁六月細雨將林地青苔洗滌得發亮之際，探訪嵐山最靜謐的青苔古庵。"
+        },
+        {
+          "title": "私人書道或聞香靜心坊",
+          "scope": "on-property",
+          "detail": "於山嵐飄過峽谷之際，在室內沉浸於典雅的日本傳統藝道。"
+        }
+      ],
+      "insiderTip": "豪雨期間出發前請先向櫃檯確認河況；若大堰川水位上漲，團隊會無縫改以私人專車接駁。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "炎熱潮濕（23–31°C）伴隨夏季豪雨令白天徒步較吃力，惟入夜後的傳統鸕鶿捕魚（鵜飼）極具看頭。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月至九月黃昏，傳承千年的篝火鸕鶿捕魚（嵐山鵜飼）就在度假村下方的大堰川上演。館內端出沁涼的夏季香魚與鱧魚懷石，市中心則正值祇園祭高潮。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大堰川私密篝火「鵜飼」觀賞船",
+          "scope": "concierge-access",
+          "detail": "日落後乘船近距離觀賞鵜匠在熊熊火光下駕馭鸕鶿捕魚的千年技藝。"
+        },
+        {
+          "title": "沁涼夏季京懷石與冰鎮地酒",
+          "scope": "on-property",
+          "detail": "於涼爽室內細品細膩的夏季溪魚與冰涼京都清酒。"
+        },
+        {
+          "title": "清晨竹林之道納涼散策",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 趁正午酷暑與濕氣襲來前，漫步於濃蔭蔽日的翠竹小徑。"
+        }
+      ],
+      "insiderTip": "七、八月水岸林間蚊蟲活躍，夜間乘船或於空中茶室納涼時務必備妥防蚊液。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最炎熱的月份（24–32°C），悶熱濕氣與颱風風險令白天觀光吃力，惟盂蘭盆節放水燈極為夢幻。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「嵐山燈籠流」於渡月橋下施放數千盞燭光水燈，與夜空中的五山送火交相輝映。入夜後的鸕鶿捕魚與林蔭峽谷微風是盛夏最迷人的片刻。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "嵐山「燈籠流」盂蘭盆節水燈盛典",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日傍晚見證數千盞祈福水燈點亮桂川水面的動人畫面。"
+        },
+        {
+          "title": "夏夜「鵜飼」鸕鶿捕魚遊船",
+          "scope": "concierge-access",
+          "detail": "日落後搭上傳統木船，在涼爽晚風中欣賞火光映水的古老漁法。"
+        },
+        {
+          "title": "榻榻米亭閣午後避暑與宇治抹茶刨冰",
+          "scope": "on-property",
+          "detail": "於 32°C 酷暑午後躲進涼爽亭閣，俯瞰綠蔭峽谷品嚐手作宇治金時刨冰。"
+        }
+      ],
+      "insiderTip": "八、九月颱風偶爾會暫時中斷遊船，遇天候不穩的夜晚建議保留彈性晚餐安排。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸趨溫和（19–27°C），月初雖有颱風降雨風險，但九月下旬帶來觀月雅集與清幽水岸。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "鄰近的大覺寺大澤池於中秋舉辦「觀月夕」盛會，龍頭鷁首舟與雅樂點亮月夜。月底鸕鶿捕魚季落幕，初秋松茸與丹波栗陸續登上餐廳懷石菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大覺寺「觀月夕」中秋賞月",
+          "scope": "nearby-cultural",
+          "detail": "自渡月橋出發 15 分鐘車程，體驗詩意十足的池上賞月遊船與茶席。"
+        },
+        {
+          "title": "空中茶室月夜品酒",
+          "scope": "on-property",
+          "detail": "啜飲秋季限定「冷卸酒（Hiyaoroshi）」，靜賞銀色月光灑滿大堰川。"
+        },
+        {
+          "title": "初秋京懷石晚宴",
+          "scope": "on-property",
+          "detail": "搶先品嚐京都初採松茸、無花果與時令溪鮮。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、嵐山人潮稀少，且入夜河風格外清朗宜人。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 13–21°C 氣候搭配適中降雨，帶來絕佳峽谷健行、松茸美饌與初紅楓色。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月下旬微涼秋夜讓嵐山高處山脊率先染紅。香氣馥郁的京都松茸與丹波栗成為虹夕諾雅秋季懷石主角，清朗晨氣更適合徒步前往大悲閣千光寺與嵯峨鳥居本古街。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "餐廳秋季松茸京懷石",
+          "scope": "on-property",
+          "detail": "於靜謐峽谷畔細品香氣四溢的京都松茸高湯與秋收珍味。"
+        },
+        {
+          "title": "嵯峨鳥居本古街晨間漫步",
+          "scope": "nearby-cultural",
+          "detail": "在 18°C 和煦秋陽下漫步明治茅草屋古道，探訪幽靜的化野念佛寺。"
+        },
+        {
+          "title": "清晨私密木船與茶道儀式",
+          "scope": "on-property",
+          "detail": "搭乘度假村傳統木船，靜賞初秋晨霧自大堰川緩緩升起。"
+        }
+      ],
+      "insiderTip": "嵐山深夜餐廳極少，務必在預訂客房的同時一併鎖定虹夕諾雅館內餐廳晚餐席次。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 7–16°C 日子將整座大堰川峽谷點燃成緋紅金黃，成就虹夕諾雅 京都全年最巔峰的季節。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十一月中下旬將環繞虹夕諾雅的陡峭峽谷化作緋紅楓葉、金黃銀杏與蒼翠松林交織的絕美織錦。十一月第二個週日登場的「嵐山紅葉祭」，更將能劇與傳統舞踊搬上河面遊船。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "空中茶室獨攬峽谷極盛楓海",
+          "scope": "on-property",
+          "detail": "在無任何外來遊客干擾下，獨享十一月中旬緋紅絕壁倒映於翡翠河面的震撼景致。"
+        },
+        {
+          "title": "嵐山紅葉祭水上藝能盛典",
+          "scope": "nearby-cultural",
+          "detail": "十一月第二個週日於渡月橋下，觀賞盛裝舞者與樂師在漂浮舞台演出。"
+        },
+        {
+          "title": "清晨探訪常寂光寺與二尊院",
+          "scope": "nearby-cultural",
+          "detail": "趕在觀光巴士湧入前，搶先走訪嵐山最著名的緋紅楓坡古剎。"
+        }
+      ],
+      "insiderTip": "十一月中旬為全日本最搶手的賞楓名宿之一，務必提前 9 至 12 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 2–10°C 氣候，從十二月初殘楓過渡至溫暖的冬日暖桌與歲末除夕傳統。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "十二月初峽谷仍留有晚楓搖曳，隨後冬霜降臨竹坡。空中茶室重新擺出溫暖的暖桌（Kotatsu），12 月 31 日賓客則享用跨年蕎麥麵，並在鄰近古寺的 108 響除夜之鐘聲中迎新。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬溪上的暖桌品茗與清酒",
+          "scope": "on-property",
+          "detail": "在溫熱毛毯下保持暖意，靜賞十二月清冽薄霧飄過峽谷。"
+        },
+        {
+          "title": "冬日京懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密餐廳享用熱騰騰的冬季鍋物、松葉蟹與京都根莖時蔬。"
+        },
+        {
+          "title": "天龍寺除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日夜裡穿暖出門，聆聽悠遠鐘聲迴盪於靜謐嵐山。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 8–22 日）嵐山人潮稀少，既可享受溫馨的冬日暖桌氛圍，亦較容易預訂理想房型。"
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "hotelId": 107,
+  "hotelName": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
+  "city": "輕井澤",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    4,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6
+  ],
+  "annualOverview": "榮獲米其林二星鑰肯定的「大型莊園旅宿（Grande Auberge）」，坐落於淺間山腳占地 60,000 平方公尺的靜謐高原森林之中，THE HIRAMATSU 輕井澤 御代田結合 37 間配備私人溫泉的套房與獨棟別墅、法式主餐廳 Le Grand Lys、義式餐廳 La Lumière Claire，以及露天焚火酒廊 TAKIBI Lounge。海拔 900 公尺的清涼氣候於五月新綠、七至八月遠離東京酷暑的微風避暑季及十月火紅紅葉季大放異彩，嚴寒隆冬則最適合沉浸於爐邊法義美饌。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "嚴寒晴朗的高原冬日（-8至2°C，降雨偏低）帶來清晰的淺間山景致、熱氣氤氳的半露天私人溫泉與冬季法義頂級美饌，惟結冰道路須配備雪胎。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "白雪輕覆周遭落葉松林，澄澈冬空將雄偉的淺間山勾勒得分外清晰。館內「一宿一全席」的美食哲學於 Le Grand Lys 與 La Lumière Claire 展現無遺，主打信州冬季野味、黑松露與長野精選葡萄酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Le Grand Lys 冬日法式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "品嚐平松集團招牌法式高級料理，演繹長野冬季根莖時蔬、野味與酒窖珍藏年份佳釀。"
+        },
+        {
+          "title": "套房專屬半露天私人溫泉泡湯",
+          "scope": "on-property",
+          "detail": "推開寬闊浴池窗扉引入零下清冽高原空氣，同時沉浸於熱氣騰騰的礦物溫泉之中。"
+        },
+        {
+          "title": "TAKIBI Lounge 星空焚火餐後酒",
+          "scope": "on-property",
+          "detail": "披上毛毯圍坐於戶外柴火旁，在水晶般澄澈的冬夜星空下啜飲暖心飲品。"
+        }
+      ],
+      "insiderTip": "建議自東京搭乘北陸新幹線至輕井澤站（約 70 分鐘）並預約酒店接駁專車，避免在未配備雪胎的情況下自駕行駛結冰的御代田道路。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清冽的高山氣候（-8至3°C，降雨偏低）展現 37 間客房的極致私密、La Lumière Claire 從容義式晚宴與鄰近輕井澤滑雪便利性。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "寂靜冬日清晨最適合於圖書室聆聽黑膠唱片或享受私人水療，向東驅車 20 分鐘即可於輕井澤王子大飯店滑雪場暢滑晴空壓雪道。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "La Lumière Claire 冬日義式晚宴",
+          "scope": "on-property",
+          "detail": "於溫潤木造優雅空間，細品手工冬季義大利麵、信州和牛與義式及長野餐酒搭配。"
+        },
+        {
+          "title": "獨棟別墅套房壁爐與溫泉隱居",
+          "scope": "on-property",
+          "detail": "預訂獨立別墅套房，在白雪覆蓋的松林環抱中享有徹底私密的冬日假期。"
+        }
+      ],
+      "insiderTip": "二月是全年最容易於臨近日期訂到「露台別墅套房（Terrace Villa Suite）」或「愛犬友善別墅套房（Dog Villa Suite）」的清幽月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "寒峭的融雪換季期（-4至8°C，降雨適中）使高原森林略顯蕭瑟泥濘，最適合作為純粹的館內美食與溫泉靜養之旅。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "占地 60,000 平方公尺的林間積雪緩緩消融，廚房亦開始將初春香草與長野野生山菜融入季節菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "養生療癒計畫與森林水療",
+          "scope": "on-property",
+          "detail": "利用清幽淡季平日，專注於室內修復芳療與套房私人溫泉靜泡。"
+        },
+        {
+          "title": "藝術與黑膠圖書室慢活午後",
+          "scope": "on-property",
+          "detail": "手捧義式濃縮咖啡聆聽黑膠樂音，靜賞窗外沉靜的山林。"
+        }
+      ],
+      "insiderTip": "三月底前御代田夜間仍易結黑冰，請務必備妥冬季防滑鞋與保暖衣物。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽漸暖的春日（1至14°C，降雨適中）迎來鄰近小諸城址的晚櫻盛開，以及 TAKIBI Lounge 春季延長營業時間。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月中下旬，向西 15 分鐘車程的小諸城址懷古園與輕井澤迎來比東京晚數週的櫻花盛開；四月底 TAKIBI Lounge 亦轉為延長的春夏營運時段。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "小諸城址懷古園賞櫻巡禮",
+          "scope": "nearby-cultural",
+          "detail": "向西驅車 15 分鐘，欣賞垂枝櫻映襯古老青苔石垣的絕美春景。"
+        },
+        {
+          "title": "Le Grand Lys 春季山菜與信州白酒晚宴",
+          "scope": "on-property",
+          "detail": "以清爽長野夏多內白酒佐配鮮採野生山菜與法式春季佳餚。"
+        }
+      ],
+      "insiderTip": "四月日落後高原氣溫仍會驟降至逼近冰點，請務必攜帶保暖外套。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗陽光明媚的高原天氣（7至20°C，降雨適中）在黃金週過後迎來耀眼新綠與「Table Nature」戶外森林餐飲。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "璀璨的五月新綠覆蓋 60,000 平方公尺御代田森林，揭開「Table Nature」戶外餐桌體驗與鳥鳴相伴的晨間散步。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Table Nature 戶外森林餐桌體驗",
+          "scope": "on-property",
+          "detail": "置身於御代田生氣勃勃的五月新綠之中，露天品嚐平松季節美饌。"
+        },
+        {
+          "title": "淺間山麓高原森林健行導覽",
+          "scope": "concierge-access",
+          "detail": "於 18°C 清朗春陽下，深入淺間山腳的林蔭步道享受森林浴。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週輕井澤交通壅塞；五月中下旬平日堪稱極致完美。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季薄霧與清涼陣雨（12至22°C，降雨偏高）影響戶外健行與 TAKIBI Lounge 焚火，最適合館內美食與溫泉假期。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月細雨如詩般飄過落葉松林，為多道式法式與義式晚宴營造出靜謐深邃的氛圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日私人溫泉與森林水療靜養",
+          "scope": "on-property",
+          "detail": "於套房天然溫泉中靜聽林間雨聲，徹底釋放身心壓力。"
+        },
+        {
+          "title": "御代田寫真美術館（MMoP）藝文參訪",
+          "scope": "nearby-cultural",
+          "detail": "驅車 5 分鐘即可於室內探索備受推崇的攝影藝廊與職人咖啡館。"
+        }
+      ],
+      "insiderTip": "六月較低的住房率，極適合以親民淡季房價入住寬敞的「御代田套房（Miyota Suite）」。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "沁涼舒爽的高原空氣（16至26°C，降雨適中）使御代田成為逃離東京酷暑的微風聖殿，並正值高原鮮蔬盛產期。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "當東京飆破 32°C 酷暑，海拔 900 公尺的御代田依然清涼宜人；信州夏季時蔬、高原甜玉米與核果於兩間主餐廳大放異彩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清涼晨間森林散步與高原朝食",
+          "scope": "on-property",
+          "detail": "於 20°C 清新晨風中漫步松林小徑，歸來享用現烤麵包與高原鮮採蔬果。"
+        },
+        {
+          "title": "TAKIBI Lounge 暮色焚火與冰鎮長野白酒",
+          "scope": "on-property",
+          "detail": "待高原夜風將氣溫降至 18°C 以下時，於露天焚火酒廊愜意微醺。"
+        }
+      ],
+      "insiderTip": "東京旅人紛紛湧入輕井澤與御代田避暑，七月住宿請務必提前 3 個月預訂。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "微風習習的舒適高山夏日（17至27°C，降雨適中）呈現全日本最頂級的避暑氣候，且免去輕井澤市中心的嚴重塞車。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "御代田位於熱鬧的舊輕井澤以西 20 分鐘車程處，讓賓客在絕對林間隱私中，盡享輕井澤著名的清涼盛夏與長野水蜜桃豐收。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Le Grand Lys 盛夏豐收品鑑晚宴",
+          "scope": "on-property",
+          "detail": "細品當令長野番茄、香甜白桃與冰鎮在地白酒。"
+        },
+        {
+          "title": "輕井澤石之教堂與榆樹街小鎮晨間巡禮",
+          "scope": "nearby-cultural",
+          "detail": "清晨向東驅車 15 分鐘，探索有機石材建築奇觀與溪畔精品小店。"
+        }
+      ],
+      "insiderTip": "八月住宿請提前 4 至 6 個月預訂，下榻御代田更能完美避開輕井澤市區的夏季塞車潮。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼清朗的氣溫（13至22°C，降雨偏高）迎來長野著名的葡萄與葡萄酒採收季，惟颱風外圍環流偶爾帶來豐沛雨勢。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月是長野千曲川葡萄酒谷的採收巔峰，麝香葡萄、早秋野菇與在地精品酒莊佳釀成為平松餐桌的焦點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "千曲川葡萄酒谷精品酒莊巡禮",
+          "scope": "concierge-access",
+          "detail": "趁著充滿活力的秋季葡萄採收季，造訪鄰近小諸與東御的長野精品酒莊。"
+        },
+        {
+          "title": "La Lumière Claire 初秋野菇義式晚宴",
+          "scope": "on-property",
+          "detail": "以酒窖陳年義大利與長野紅酒，佐配鮮採信州森林野菇。"
+        }
+      ],
+      "insiderTip": "出發前請留意颱風預報，大雨期間戶外 TAKIBI Lounge 活動將移至室內舉行。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清冽晴朗的秋日（7至16°C，降雨適中）將御代田落葉松林與輕井澤雲場池點燃成金紅交織，並伴隨信州葡萄酒慶典。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月中下旬為輕井澤與御代田的視覺巔峰：金黃落葉松與火紅楓葉環抱整座莊園，年度「信州葡萄酒週」亦同步展現長野頂級佳釀。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雲場池晨曦紅葉倒影散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點向東驅車 20 分鐘，拍攝火紅楓葉倒映於鏡面般「天鵝湖」的絕景。"
+        },
+        {
+          "title": "紅葉私人溫泉與信州美酒佐餐",
+          "scope": "on-property",
+          "detail": "在琥珀色秋林環繞下泡湯後，享用深秋巔峰法式品鑑菜單。"
+        }
+      ],
+      "insiderTip": "十月住宿請務必提前 4 至 6 個月預訂，並選擇平日入住以避開週末賞楓車潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "微寒乾爽的日子（1至11°C，降雨偏低）於十一月初捕捉壓軸金黃落葉松，隨後步入星空閃耀的靜謐初冬溫泉季。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月初 60,000 平方公尺莊園仍留有金黃落葉松秋色，清冽微寒的夜晚更讓 TAKIBI Lounge 劈啪作響的柴火格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "TAKIBI Lounge 觀星與威士忌之夜",
+          "scope": "on-property",
+          "detail": "在水晶般澄澈的十一月星空下，圍坐柴火旁品飲溫潤威士忌。"
+        },
+        {
+          "title": "Le Grand Lys 晚秋野味與松露饗宴",
+          "scope": "on-property",
+          "detail": "品嚐秋冬交替之際最濃郁醇厚的法式高級料理。"
+        }
+      ],
+      "insiderTip": "十一月中下旬住房清幽且房價具吸引力，是年末假期旺季前的絕佳靜養窗口。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清冽的初冬（-5至5°C，降雨偏低）帶來節慶法義聖誕晚宴、雪綴森林空氣與蒸氣私人溫泉泡湯。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "十二月新雪輕灑淺間山與森林別墅，Le Grand Lys 與 La Lumière Claire 則推出璀璨的聖誕與跨年品鑑菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Le Grand Lys 節慶聖誕法式晚宴",
+          "scope": "on-property",
+          "detail": "以精緻法式高級料理與年份香檳餐酒搭配，優雅歡度十二月佳節。"
+        },
+        {
+          "title": "輕井澤高原教會聖誕燭光夜散步",
+          "scope": "nearby-cultural",
+          "detail": "向東驅車 15 分鐘，欣賞數千盞溫暖冬日燈籠點亮森林教會。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開跨年週的搶房高峰。"
+    }
+  }
+}

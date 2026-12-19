@@ -1,0 +1,486 @@
+{
+  "hotelId": 226,
+  "hotelName": "山莊 無量塔 (Sanso Murata)",
+  "city": "由布院",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "名列由布院傳奇「御三家」頂級旅館之一，山莊 無量塔隱身於鳥越地區靜謐的森林山坡，以移築自日本各地的百年古民家打造 12 棟獨棟離館，每棟皆坐擁專屬天然溫泉。匯聚經典的 Tan's Bar、Artegio 藝術音樂美術館、théomurata 職人巧克力工坊與不生庵蕎麥麵，於秋楓、冬日溫泉季與春櫻時節最顯風華。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷山日（-2–7°C）偶有瑞雪輕覆，為獨棟離館的私人溫泉與 Tan's Bar 爐火黑膠之夜營造絕佳氛圍。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "白雪偶爾輕灑於百年古民家離館的茅草與瓦片屋簷之上。冬季大分懷石主打豐後牛、冬季根莖時蔬與暖心鍋物，入夜後則最適合在 Tan's Bar 聆賞 1930 年代 Western Electric 古董音響的溫潤樂聲。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tan's Bar 冬夜威士忌與古董音響饗宴",
+          "scope": "on-property",
+          "detail": "依偎壁爐暖火，透過博物館級 1930 年代 Western Electric 音響聆聽古典與爵士黑膠。"
+        },
+        {
+          "title": "獨棟離館私人天然溫泉暖浴",
+          "scope": "on-property",
+          "detail": "於完全私密的空間獨享 24 小時源泉掛流由布院礦泉，細雪飄過杉木屋簷時格外詩意。"
+        },
+        {
+          "title": "不生庵（Fushoan）手打蕎麥麵午宴",
+          "scope": "on-property",
+          "detail": "於館內享譽盛名的蕎麥麵名店，品嚐現磨手打蕎麥麵與溫潤鴨南蠻高湯。"
+        }
+      ],
+      "insiderTip": "山莊 無量塔不設公共大浴場，每棟離館皆附專屬私人溫泉；一月自駕上鳥越山坡務必配備雪胎。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（-1–9°C）結合由布院全年最靜謐的月份，最適合從容逛展 Artegio 並於 théomurata 品嚐職人巧克力。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "靜謐的二月午後最能體會山莊 無量塔獨有的藝文聚落魅力：於鄰近 Artegio 美術館欣賞音樂靈感當代藝術、在 théomurata 品鑑日式食材手工巧克力，並於 Tan's Bar 享用 B-speak 招牌 P-roll 蛋糕捲。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "théomurata 職人手工巧克力品鑑",
+          "scope": "on-property",
+          "detail": "應景西洋情人節，品嚐莊園內以日本茶葉與柚子精製的手工巧克力。"
+        },
+        {
+          "title": "Artegio 藝術與音樂美術館午後賞藝",
+          "scope": "on-property",
+          "detail": "於微寒冬日午後留守室內，鑑賞 John Cage 與當代日本藝術家之作。"
+        },
+        {
+          "title": "Tan's Bar 獨享 B-speak 招牌 P-roll 與手沖咖啡",
+          "scope": "on-property",
+          "detail": "免去鎮上名店排隊之苦，於古董原木沙龍中優雅品嚐傳奇海綿蛋糕捲。"
+        }
+      ],
+      "insiderTip": "二月無須提前半年搶房，是最容易指定入住「曉（Kyo）」或「相（So）」等經典古民家離館的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，將初春山野菜帶上懷石餐桌，山谷下方亦迎來三月下旬櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "下坡 10 分鐘車程的大分川畔於三月下旬綻放粉櫻與金黃油菜花。館內廚房亦端出鮮嫩竹筍、野生山菜與春季豐後水道櫻鯛。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季大分懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密優雅的用餐空間，品嚐現採春季山野菜與炭烤豐後牛。"
+        },
+        {
+          "title": "大分川三月下旬櫻花散策",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車 10 分鐘下山，漫步於櫻樹、油菜花與由布岳交織的春日河岸。"
+        },
+        {
+          "title": "清朗春氣中的離館露天泡湯",
+          "scope": "on-property",
+          "detail": "伴隨鳥鳴重返鳥越山坡，於甦醒中的林間嫩芽下浸潤暖湯。"
+        }
+      ],
+      "insiderTip": "建議指定附設寬敞露天風呂的離館（如「樂（Raku）」或「吉（Ki）」），盡情享受漸長的春日暮色。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–19°C 氣候迎來由布院四月初滿開櫻花，而隱世的鳥越山坡依然保有極致寧靜。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬金鱗湖與由布院盆地迎來滿開櫻花。當湯之坪街道湧滿一日遊客時，山莊 無量塔的蒼翠山坡依然是一片由古建築與美樂構築的靜謐聖地。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 7:00 搭計程車下山，趕在觀光巴士抵達前欣賞櫻影倒映靜謐湖面。"
+        },
+        {
+          "title": "不生庵（Fushoan）冷蕎麥與春蔬天婦羅午宴",
+          "scope": "on-property",
+          "detail": "俯瞰林間庭園，享用酥脆春蔬天婦羅與手打冷蕎麥麵。"
+        },
+        {
+          "title": "Tan's Bar 午後黑膠與茗茶時光",
+          "scope": "on-property",
+          "detail": "正午鎮上人潮最擁擠時退回山坡，靜享手沖咖啡與 P-roll 蛋糕。"
+        }
+      ],
+      "insiderTip": "四月請提前 5 至 6 個月訂房，並避開 4 月 29 日至 5 月 5 日的黃金週，屆時由布院窄路車潮壅塞。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–23°C 的晴暖日子將蒼翠的鳥越莊園化作一片透亮新綠。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "5 月 6 日黃金週人潮散去後，生機盎然的新綠青楓覆蓋旅館石徑與深色原木古民家離館。20°C 晴朗白晝最適合沿鄰近山並公路兜風。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "無量塔莊園新綠森林散策",
+          "scope": "on-property",
+          "detail": "於透亮如玉的翡翠楓蔭下，悠閒漫步於 Artegio、théomurata 與不生庵之間。"
+        },
+        {
+          "title": "山並公路（Yamanami Highway）高原自駕",
+          "scope": "nearby-cultural",
+          "detail": "於清朗五月陽光下往南駕車 30 分鐘，探訪翠綠的九重高原。"
+        },
+        {
+          "title": "Tan's Bar 晚宴後微醺調酒",
+          "scope": "on-property",
+          "detail": "以日本威士忌與季節鮮果調酒為溫和春夜畫下句點。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有清幽的山坡住房氛圍與最舒適的漫步氣候。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（16–25°C）伴隨豪雨限制山景視野，惟煙雨青苔與 Tan's Bar 絕佳音響更顯迷人。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月豪雨為深色原木古民家與青苔石徑增添深邃韻味。在 Tan's Bar 聆賞古典黑膠，並於遮雨私人溫泉中聽雨泡湯，讓梅雨午後化作一場冥想靜修。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "聽雨私人溫泉靜修",
+          "scope": "on-property",
+          "detail": "聆聽綿綿細雨輕敲杉木屋簷，浸潤於熱氣氤氳的天然礦泉。"
+        },
+        {
+          "title": "Artegio 美術館雨日藝術與音樂沉浸",
+          "scope": "on-property",
+          "detail": "於雨天午後留守室內，細賞當代藝術與專屬聆聽空間。"
+        },
+        {
+          "title": "由布院夏夜尋螢",
+          "scope": "nearby-cultural",
+          "detail": "向館方詢問周邊鄉間溪流，於溫熱六月陣雨後尋覓閃爍螢光。"
+        }
+      ],
+      "insiderTip": "若偏好以室內藝術、音樂與泡湯為主軸的慢活宅度假，六月是相當清幽的高 CP 值空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 20–29°C 氣候伴隨月初梅雨與林間昆蟲，略影響戶外休憩，惟綠蔭離館仍較福岡涼爽。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "濃密山林樹蔭在濕熱七月午後為深木色離館帶來天然涼意。夏季懷石主打豐後水道香魚、冰鎮大分夏蔬與清爽柑橘點綴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "不生庵（Fushoan）沁涼竹簍蕎麥麵",
+          "scope": "on-property",
+          "detail": "正午以現磨冰鎮手打蕎麥麵與酥脆夏蔬天婦羅徹底消暑。"
+        },
+        {
+          "title": "夏季大分懷石晚宴",
+          "scope": "on-property",
+          "detail": "於涼爽原木私密空間細品時令溪魚與冰鎮高湯佳餚。"
+        },
+        {
+          "title": "高原微風中的暮色私人溫泉",
+          "scope": "on-property",
+          "detail": "待日落山氣轉涼後再入池享受露天泡湯。"
+        }
+      ],
+      "insiderTip": "七、八月黃昏務必緊閉離館紗門，以防林間甲蟲與蚊蟲飛入。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖的 21–30°C 高原氣候明顯較九州平地清爽，並可搭配八月下旬的由布院電影節。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "凌駕於平地酷暑之上的林蔭山坡，提供優雅的八月避暑假期。八月下旬鎮上迎來獨立影展「由布院電影節」，與 Artegio 及 Tan's Bar 的藝文之夜相得益彰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布院電影節觀影",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬搭 10 分鐘計程車進鎮，欣賞日本獨立電影放映。"
+        },
+        {
+          "title": "Tan's Bar 冰咖啡與 théomurata 巧克力午後",
+          "scope": "on-property",
+          "detail": "正午烈日時段躲進博物館級古董家具與溫潤音響環繞的室內空間。"
+        },
+        {
+          "title": "星夜私人溫泉暖浴",
+          "scope": "on-property",
+          "detail": "於 21°C 清爽高原夏夜中，在離館專屬湯池徹底放鬆。"
+        }
+      ],
+      "insiderTip": "八月請密切留意九州颱風預報，並保持列車或自駕行程彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（16–26°C），月初雖有颱風風險，但九月下旬迎來清朗秋氣與初秋新菜單。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕消退，大分清香青臭橙（Kabosu）、無花果與初秋蕈菇陸續登上懷石餐桌。較稀少的人潮也讓探索 Artegio 與鎮上藝廊無比愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋大分懷石晚宴",
+          "scope": "on-property",
+          "detail": "於極致私密的氛圍中品嚐臭橙提香高湯、初秋蕈菇與豐後牛。"
+        },
+        {
+          "title": "Tan's Bar 傍晚古典樂時光",
+          "scope": "on-property",
+          "detail": "遇九月陣雨時以手沖咖啡與古典黑膠悠然度過午後。"
+        },
+        {
+          "title": "金鱗湖初秋清晨靜遊",
+          "scope": "nearby-cultural",
+          "detail": "搭短程計程車下山，迎接初秋第一批湖面朝霧。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險大減、離館房型選擇充裕且鎮上街頭清幽。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 10–20°C 晴日降雨稀少，帶來絕美朝霧、金黃高原與豐盛的大分秋日美食。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "清朗的十月清晨讓腳下由布院盆地覆滿發光朝霧，由布岳山坡亦閃耀著金黃芒草。不生庵迎來香氣四溢的秋季「新蕎麥（Shin-soba）」，與豐盛秋季懷石相輝映。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "不生庵（Fushoan）秋季「新蕎麥」午宴",
+          "scope": "on-property",
+          "detail": "品嚐館內現磨、香氣最為濃郁的秋季首採新蕎麥麵。"
+        },
+        {
+          "title": "秋季懷石與九州葡萄酒搭餐",
+          "scope": "on-property",
+          "detail": "於百年古民家離館細品松茸、秋栗與大分豐後牛。"
+        },
+        {
+          "title": "狹霧台展望台與朝霧兜風",
+          "scope": "nearby-cultural",
+          "detail": "駕車 10 分鐘登上狹霧台，飽覽由布岳與晨霧瀰漫的盆地全景。"
+        }
+      ],
+      "insiderTip": "十月週末請提前 4 至 6 個月訂房；另請留意 Artegio 美術館附設咖啡廳通常於週三、週四公休。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 4–15°C 日子將山莊 無量塔的林間山坡與金鱗湖點燃成極盛緋紅。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是山莊 無量塔的視覺巔峰：熾熱緋紅楓葉與深色原木古民家、青苔石徑形成強烈視覺張力。微寒秋氣更讓 Tan's Bar 威士忌與熱騰騰私人溫泉顯得格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "緋紅楓葉下的私人露天溫泉",
+          "scope": "on-property",
+          "detail": "浸潤於源泉掛流熱湯中，任火紅秋葉飄落私密離館庭園。"
+        },
+        {
+          "title": "金鱗湖清晨紅葉與朝霧探訪",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 下山，趕在人潮抵達前獨賞紅楓倒映湖面晨霧。"
+        },
+        {
+          "title": "Tan's Bar 爐火單一麥芽威士忌之夜",
+          "scope": "on-property",
+          "detail": "結束微寒暮色散步後，伴隨溫潤類比樂聲品飲陳年日本單一麥芽威士忌。"
+        }
+      ],
+      "insiderTip": "全館僅 12 棟離館，十一月上中旬賞楓季極速售罄，務必提前 6 至 9 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 0–9°C 氣候，結合白雪點綴的杉林山丘、暖心爐火美饌與歲末前靜謐溫泉。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "霜冷的十二月清晨為山谷帶來濃郁朝霧，鳥越山坡亦偶迎初雪。théomurata 的冬季限定巧克力、不生庵的暖湯蕎麥麵，以及 12 月 31 日傳統年越蕎麥麵，為全年畫下溫暖句點。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "théomurata 歲末限定巧克力採購",
+          "scope": "on-property",
+          "detail": "於莊園內挑揀冬季限定手工夾心與茶葉巧克力。"
+        },
+        {
+          "title": "熱騰騰私人溫泉與冬季懷石",
+          "scope": "on-property",
+          "detail": "感受冰冷山氣與滾燙天然礦泉的極致反差，佐以豐盛大分冬宴。"
+        },
+        {
+          "title": "不生庵（Fushoan）歲末年越蕎麥麵",
+          "scope": "on-property",
+          "detail": "以溫熱高湯手打蕎麥麵迎接歲末佳節。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且尚未進入跨年週加價期；自駕請務必確認雪胎需求。"
+    }
+  }
+}

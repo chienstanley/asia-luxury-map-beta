@@ -1,0 +1,432 @@
+{
+  "hotelId": 261,
+  "hotelName": "Fugaku Gunjo",
+  "city": "Izu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Perched on a quiet coastal hillside in West Izu's Toi Onsen, this eight-suite One MICHELIN Key ryokan pairs unobstructed views of Mount Fuji across Suruga Bay with private open-air hot-spring baths in every suite and wood-fired kaiseki in private dining rooms. Crisp, dry winter months deliver the clearest snow-capped Fuji panoramas and early Toi cherry blossoms, while humid summer haze often obscures the peak.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny coastal winter days (4 to 12C, low rain) deliver the year's sharpest snow-capped Mount Fuji views over Suruga Bay and early Toi sakura.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "Dry winter air yields crystal-clear views of Mount Fuji across cobalt Suruga Bay, while Toi Sakura—Japan's earliest cherry blossoms—begin blooming in mid-January alongside peak Suruga Bay giant spider crab (takaashigani) and Ise-ebi lobster.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Mount Fuji Soak in Your Private Rotenburo",
+          "scope": "on-property",
+          "detail": "Watch first winter light turn snow-covered Mount Fuji pink from your suite's steaming open-air mineral bath."
+        },
+        {
+          "title": "Toi Sakura Early Cherry Blossom Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath deep-pink Toi cherry trees blooming two months ahead of Tokyo along nearby Matsubara Park."
+        },
+        {
+          "title": "Wood-Fired Winter Kaiseki in Private Dining",
+          "scope": "on-property",
+          "detail": "Savor Suruga Bay spider crab, spiny lobster, and volcanic-stone-grilled Izu delicacies in total privacy."
+        }
+      ],
+      "insiderTip": "With only eight individually designed suites and no public bath (making it fully tattoo-friendly), book January stays 4-6 months ahead for peak Fuji visibility."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Clear, mild coastal winter weather (4 to 13C, low rain) pairs peak Toi and Kawazu cherry blossoms with sparkling Fuji sunsets.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-blooming Toi Sakura peaks in early February while the celebrated Kawazu-zakura Festival blooms across the peninsula, complemented by evening flames at the Bonfire Terrace and winter Suruga Bay seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bonfire Terrace Sunset & Starlight Aperitif",
+          "scope": "on-property",
+          "detail": "Watch the sun sink into Suruga Bay beside crackling flames with local Shizuoka craft spirits."
+        },
+        {
+          "title": "Kawazu-zakura & Izu Plum Blossom Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Tour vibrant pink early cherry blossom avenues and fragrant Shuzenji plum groves in mild coastal sunshine."
+        },
+        {
+          "title": "Mineral Aroma & Moxibustion Spa Ritual",
+          "scope": "on-property",
+          "detail": "Unwind with bespoke bodywork or traditional Japanese acupuncture and moxibustion in the on-site spa."
+        }
+      ],
+      "insiderTip": "Take the Tokaido Shinkansen to Mishima Station and arrange a private car or scenic coastal drive down West Izu; check-in runs 3:00-6:00 PM."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, brightening spring days (7 to 16C, moderate rain) offer pleasant coastal drives and lingering snow on Mount Fuji.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Spring sakura-ebi (Suruga Bay glass shrimp) and shirasu whitebait seasons open in late March, while clear morning skies still reveal snow-draped Mount Fuji.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Water Garden Terrace Morning Coffee",
+          "scope": "on-property",
+          "detail": "Pause beside the blue-tiled water garden as shifting March clouds reveal Mount Fuji across the bay."
+        },
+        {
+          "title": "Kamado-Cooked Traditional Japanese Breakfast",
+          "scope": "on-property",
+          "detail": "Enjoy wood-fired kamado rice, local Jiyoran eggs, and fresh Suruga Bay grilled fish in your private dining room."
+        },
+        {
+          "title": "Toi Gold Mine & Coastal Cliff Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Edo-era gold-mining tunnels and scenic Lover's Cape five minutes down the coast."
+        }
+      ],
+      "insiderTip": "Choose suite 'Yama no Ne' for a circular hinoki bath or 'Oki no Ne' for natural granite; morning offers the highest probability of cloud-free Fuji views."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy spring weather (12 to 20C, moderate rain) brings blooming Somei-Yoshino sakura in Shuzenji and fresh spring Suruga Bay seafood.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Standard cherry blossoms bloom in nearby Shuzenji Onsen (30 minutes inland) in early April while peak spring sakura-ebi shrimp, sea bream, and Izu bamboo shoots highlight evening kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shuzenji Bamboo Forest & Temple Day Trip",
+          "scope": "nearby-cultural",
+          "detail": "Drive 30 minutes inland to stroll tranquil bamboo paths, crimson bridges, and blooming temple cherry trees."
+        },
+        {
+          "title": "Spring Suruga Bay Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly landed sakura-ebi shrimp, Izu wasabi, and tender spring mountain vegetables."
+        }
+      ],
+      "insiderTip": "Mid-to-late April after sakura peaks offers calm suite availability and mild 18C evenings for open-air soaking."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy coastal days (16 to 24C, moderate rain) showcase lush green hillsides and Shizuoka's prized shincha first-harvest green tea.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Shizuoka's first-harvest shincha green tea peaks in May alongside emerald Izu hills, calm Suruga Bay sunsets, and fresh coastal abalone.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sky Moat Terrace Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Sip fragrant newly harvested Shizuoka shincha tea surrounded by lush May greenery."
+        },
+        {
+          "title": "Koganezaki Cape & Dogashima Coast Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Follow West Izu's dramatic volcanic coastline south to golden sea cliffs and sea-cave boat cruises."
+        }
+      ],
+      "insiderTip": "Avoid early May's Golden Week highway congestion along Izu's coastal roads; mid-to-late May is effortlessly serene."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and low cloud cover (19 to 26C, high rain) that regularly obscures Mount Fuji.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rain-washed hydrangeas bloom across West Izu's coastal roads while misty Suruga Bay views turn Fugaku Gunjo into a hushed, self-contained spa and private-onsen retreat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Private Onsen & Spa Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside your spacious 130-square-meter suite with mineral aroma bodywork and covered terrace soaking."
+        },
+        {
+          "title": "Early-Summer Izu Abalone & Sake Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in volcanic-stone-seared coastal abalone and chilled Shizuoka junmai sake."
+        }
+      ],
+      "insiderTip": "Skip June if clear Mount Fuji views are your primary goal—visibility drops to its annual low during the rainy season."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer haze (23 to 30C, high rain) frequently hides Mount Fuji behind clouds, though West Izu's coves and sunsets shine.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Warm coastal seas open nearby Koganezaki and Iwachi beaches for swimming and snorkeling, while fiery summer sunsets glow over Suruga Bay.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Coastal Swim at Koganezaki",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy clear volcanic cove waters 15 minutes south before midday heat peaks."
+        },
+        {
+          "title": "Twilight Ocean-View Soak & Chilled Kaiseki",
+          "scope": "on-property",
+          "detail": "Watch dramatic summer sunsets from your terrace bath before a chilled Suruga Bay seafood dinner."
+        }
+      ],
+      "insiderTip": "Mount Fuji is rarely visible in July's summer humidity—wake up right at 5:00 AM for your best chance of a brief morning glimpse."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer heat (24 to 31C, moderate rain), haze, and typhoon risk limit Fuji visibility, balanced by Toi's coastal summer fireworks.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "The Toi Summer Festival (mid-August, three consecutive nights) launches fireworks directly over Toi Bay, accompanied by breezy coastal evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Toi Summer Festival Harbor Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch colorful coastal fireworks light up Suruga Bay during Toi's signature mid-August celebration."
+        },
+        {
+          "title": "Late-Evening Bonfire Terrace & Starlight",
+          "scope": "on-property",
+          "detail": "Relax outdoors after sea breezes cool the hillside following a summer seafood feast."
+        }
+      ],
+      "insiderTip": "Expect heavy coastal traffic during Obon week (mid-August) and keep flexible plans in case late-August typhoons affect Izu roads."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm coastal days with typhoon risk (21 to 28C, high rain) gradually clear into crisp evenings and the opening of Ise-ebi lobster season.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "West Izu's prized Ise-ebi (spiny lobster) fishing season opens in mid-September alongside autumn sweetfish and quieter post-summer coastal roads.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Ise-Ebi Lobster Kaiseki",
+          "scope": "on-property",
+          "detail": "Be among the first to savor sweet, freshly landed West Izu spiny lobster sashimi and wood-grilled tails."
+        },
+        {
+          "title": "Suruga Bay Ferry Crossing to Shimizu",
+          "scope": "concierge-access",
+          "detail": "Take the scenic 70-minute ferry from nearby Toi Port across Suruga Bay for panoramic coastal views."
+        }
+      ],
+      "insiderTip": "Aim for the final week of September when typhoon frequency drops and early-autumn Ise-ebi lobster menus are in full swing."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable days (15 to 23C, moderate rain) improve Mount Fuji visibility and showcase autumn Suruga Bay spider crab and lobster.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "First autumn snow often dusts Mount Fuji's summit in October while autumn sakura-ebi shrimp, Ise-ebi lobster, and Heda giant spider crab return to West Izu tables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Suruga Bay Seafood & Wasabi Kaiseki",
+          "scope": "on-property",
+          "detail": "Pair freshly grated Amagi wasabi with autumn lobster, mushrooms, and wood-fired coastal fish."
+        },
+        {
+          "title": "Amagi Wasabi Terraces & Waterfall Drive",
+          "scope": "concierge-access",
+          "detail": "Explore UNESCO-recognized spring-fed wasabi farms nestled in the Izu mountains 40 minutes inland."
+        }
+      ],
+      "insiderTip": "October offers a wonderful balance of mild 20C daytime driving weather and returning snow-capped views of Mount Fuji."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, dry autumn days (10 to 18C, low rain) deliver sparkling snow-capped Fuji panoramas and peak crimson foliage in nearby Shuzenji.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Clear November skies sharpen Mount Fuji's snow-draped cone across Suruga Bay while Shuzenji Nature Park's 1,000 maple trees blaze crimson in mid-to-late November.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shuzenji Maple Grove & Illuminated Night Foliage",
+          "scope": "concierge-access",
+          "detail": "Drive 30 minutes inland to walk beneath glowing scarlet maples framing historic temple roofs."
+        },
+        {
+          "title": "Crisp Autumn Sunset Soak Over Suruga Bay",
+          "scope": "on-property",
+          "detail": "Watch Mount Fuji silhouette against fiery orange November skies from your private open-air bath."
+        },
+        {
+          "title": "Bonfire Terrace Evening Sake & Stargazing",
+          "scope": "on-property",
+          "detail": "Warm up beside the outdoor hearth in crisp coastal air after a private kaiseki dinner."
+        }
+      ],
+      "insiderTip": "Book mid-to-late November 4-5 months ahead to combine Shuzenji's peak maples with crystal-clear winter-grade Mount Fuji views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Clear, dry early-winter days (6 to 14C, low rain) offer razor-sharp Mount Fuji visibility, peak crab and lobster, and tranquil coastal sun.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December boasts some of the highest clear-sky Fuji visibility of the year, paired with peak Suruga Bay spider crab, Ise-ebi lobster, and festive year-end kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Crystal-Clear Winter Mount Fuji & Onsen Morning",
+          "scope": "on-property",
+          "detail": "Wake up to uninterrupted snow-covered Fuji panoramas across glassy blue Suruga Bay."
+        },
+        {
+          "title": "Year-End Wood-Fired Kaiseki Banquet",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays in private dining comfort with peak-season winter seafood and Shizuoka sake."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, as all eight suites sell out early for Japan's traditional hatsuhinode (first sunrise) Fuji views."
+    }
+  }
+}

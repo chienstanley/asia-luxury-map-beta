@@ -1,0 +1,574 @@
+{
+  "hotelId": 120,
+  "hotelName": "首爾柏悅酒店 (Park Hyatt Seoul)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "由日本傳奇空間大師Super Potato以原色韓國橡木、花崗岩與巨幅落地玻璃傾力雕琢，雄踞三成洞正對COEX與三成站，首爾柏悅酒店（Park Hyatt Seoul）是江南最具低調奢華氣韻的建築瑰寶。賓客於24樓雲端大廳辦理入住，緊鄰整面玻璃牆打造的24樓無邊際泳池與景觀花崗岩桑拿；館內匯集木烤義式名店Cornerstone、以韓國茶藝與人氣季節刨冰聞名的24樓The Lounge，以及首爾最具情調的地下黑膠清酒威士忌酒吧The Timber House，步行三分鐘即達COEX（Kiaf會場）與千年古剎奉恩寺。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷一月（-6至2°C）：沉浸在Super Potato設計的整塊花崗岩大浴缸與24樓全景雲端桑拿中，將嚴冬化為極致溫潤的建築療癒。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "一月將Super Potato原木與花崗岩空間的溫潤質感發揮得淋漓盡致：每間客房皆配備緊鄰落地窗的巨型深花崗岩浴缸，24樓Park Club玻璃無邊際泳池與景觀桑拿更宛如漂浮於凜冬德黑蘭路上空。入夜步入地下The Timber House，伴隨溫暖類比黑膠樂音細品炭火串燒與珍稀威士忌。",
+      "oneTimeEvents": [
+        {
+          "title": "24樓The Lounge冬日韓國茗茶與草莓午茶季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "於24樓高空大廳細味珍稀河東野生綠茶、韓國傳統韓菓與冬季鮮甜論山草莓。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24樓玻璃無邊際泳池與全景花崗岩桑拿",
+          "scope": "on-property",
+          "detail": "貼著24樓整片落地窗在溫熱無邊際泳池暢泳，隨後步入熱水按摩池與雪松蒸汽室驅寒。"
+        },
+        {
+          "title": "The Timber House黑膠爵士與頂級清酒威士忌之夜",
+          "scope": "on-property",
+          "detail": "走進Super Potato打造的原木石材地下秘境，隨駐場DJ播放復古黑膠細品壽司串燒與珍稀威士忌。"
+        },
+        {
+          "title": "經地下連通道直抵COEX星空圖書館避寒",
+          "scope": "nearby-cultural",
+          "detail": "從三成站地下通道直通COEX十三米巨型書牆與水族館，全程隔絕零下寒風。"
+        }
+      ],
+      "insiderTip": "強烈建議指定「Park Deluxe」轉角房型——兩面全落地窗環繞的巨型方形花崗岩浴缸直面江南璀璨夜景，是首爾柏悅最具代表性的設計奇觀。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴朗晚冬（-3至5°C）：農曆新年（2月6至9日）清晨步行赴奉恩寺聽鐘祈福，夜歸Cornerstone享木火炭烤義式佳餚，靜謐雅緻。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "2月6至9日農曆新年連假讓三成洞難得安靜下來，清晨步行至鄰近的奉恩寺聞清冽檀香、祈求新年平安格外動人。回到柏悅，Cornerstone溫潤原木餐廳以硬木炭火現烤頂級韓牛與義式海鮮，24樓The Lounge亦推出融合韓式年節點心與草莓的精緻午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "奉恩寺農曆新年祈福晨鐘（Seollal）",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "步行7分鐘即抵千年古剎奉恩寺，感受新年清晨梵音誦經與傳統祈福儀式。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "2樓Cornerstone硬木炭火義式與韓牛饗宴",
+          "scope": "on-property",
+          "detail": "圍繞溫暖開放式木火烤爐，細品手作松露義大利麵、炭烤頂級韓牛與精選義式紅酒。"
+        },
+        {
+          "title": "奉恩寺農曆新年清晨古剎巡禮",
+          "scope": "nearby-cultural",
+          "detail": "沿COEX往北步行探訪古樸木構佛殿與巍峨石佛，在冬日藍天下沉澱心靈。"
+        },
+        {
+          "title": "客房花崗岩景觀深浴缸與Le Labo香氛泡澡",
+          "scope": "on-property",
+          "detail": "於Le Labo訂製香氛圍繞下，俯瞰靜謐年節江南燈火徹底放鬆。"
+        }
+      ],
+      "insiderTip": "Cornerstone的週末早午餐在首爾老饕圈口碑極佳，新年早晨不妨放慢步調，細享現煮韓式鮑魚粥、鮮甜海鮮與現點木烤熱菜。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春曙光（2至11°C）：三月中旬奉恩寺著名的「紅梅」率先綻放，明媚春陽灑滿柏悅原木落地窗空間，清靜高雅。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月帶來江南最動人的私房花訊：比櫻花提早數週，距酒店步行7分鐘的奉恩寺古殿旁百年「紅梅（Hongmae）」盛放，豔紅花蕊襯托斑駁古木與晴空美如水墨畫。晨間賞梅後返回24樓The Lounge品茗韓國單品茶，雅緻至極。",
+      "oneTimeEvents": [
+        {
+          "title": "奉恩寺百年紅梅（Hongmae）早春綻放",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-28",
+          "note": "江南攝影迷每年必追的早春絕景——豔紅古梅映襯奉恩寺傳統飛簷，距酒店僅數分鐘步程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺清晨百年紅梅與山茱萸賞花散策",
+          "scope": "nearby-cultural",
+          "detail": "趁城市甦醒前步行探訪古剎紅梅與明黃山茱萸，拍下詩意滿滿的早春構圖。"
+        },
+        {
+          "title": "24樓The Lounge韓國珍稀單品茶藝品鑑",
+          "scope": "on-property",
+          "detail": "於24樓雲端大廳細品濟州綠茶、發酵黃茶與精緻韓菓，感受當代韓式茶道。"
+        },
+        {
+          "title": "23樓Park Club原木石材芳療水療",
+          "scope": "on-property",
+          "detail": "在洋溢木質沉香與自然天光的水療室享受深層芳療，喚醒春日活力。"
+        }
+      ],
+      "insiderTip": "三月第三週清晨8點推薦走訪奉恩寺靈閣前，那株依偎著古瓦飛簷盛開的百年紅梅樹，是首爾行家才知道的絕美機位。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "盛春花韻（8至18°C）：8分鐘直抵石村湖千株櫻海，步行可達奉恩寺與炭川櫻道，傍晚於24樓酒廊與The Timber House從容收尾。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月讓首爾柏悅完美坐擁鬧中取靜的賞櫻戰略位置：往東8分鐘即達石村湖千株王櫻環湖奇景，步行可賞奉恩寺古剎櫻花與木蘭，以及在地人私藏的炭川清幽櫻花步道；每晚回歸Super Potato靜謐高空居所，遠離塵囂。",
+      "oneTimeEvents": [
+        {
+          "title": "石村湖與奉恩寺春季櫻花高峰",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "8分鐘直抵著名的石村湖環湖櫻道，並結合酒店對街奉恩寺幽靜古剎櫻景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日出直擊石村湖與炭川在地櫻花溪道",
+          "scope": "concierge-access",
+          "detail": "搭2號線兩站或專車於日出獨享無人石村湖櫻海，隨後返抵柏悅24樓享受寧靜晨間時光。"
+        },
+        {
+          "title": "The Timber House春季生清酒與竹筍天婦羅",
+          "scope": "on-property",
+          "detail": "伴隨黑膠爵士樂細品春季限定冰鎮生清酒與鮮嫩竹筍天婦羅。"
+        },
+        {
+          "title": "奉恩寺木蘭與山櫻古剎林道漫步",
+          "scope": "nearby-cultural",
+          "detail": "漫步潔白木蘭與粉櫻交織的千年寺廟山坡，享受江南難得的禪意春光。"
+        }
+      ],
+      "insiderTip": "石村湖櫻花節期間路面極易塞車，善用酒店門口三成站地鐵2號線，僅4分鐘即直抵蠶室站，比開車快上數倍。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "萬燈璀璨五月（14至24°C）：正對COEX的奉恩寺為燃燈會與佛誕日（5月8至13日）懸掛數萬盞蓮花彩燈，步行可達，氣候完美。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月將江南最震撼心靈的文化奇景送到首爾柏悅家門口：步行7分鐘即達的千年古剎奉恩寺為迎接5月13日釋迦誕辰日，將整座山坡殿宇化為數萬盞彩繪蓮花燈海！鄰近COEX廣場亦於22°C舒適晴空下舉辦春季設計與美食市集。",
+      "oneTimeEvents": [
+        {
+          "title": "奉恩寺佛誕萬盞蓮花燈節與首爾燃燈會",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "自酒店步行即達奉恩寺萬燈祈福夜，5月8日亦可赴鍾路參與聯合國無形文化遺產燃燈大遊行。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺黃昏萬盞蓮花燈祈福漫步",
+          "scope": "nearby-cultural",
+          "detail": "傍晚步行7分鐘走入彩燈漫天的千年佛寺，在莊嚴誦經聲中感受韓國佛誕文化。"
+        },
+        {
+          "title": "Cornerstone春季海鮮木烤與義式白酒晚宴",
+          "scope": "on-property",
+          "detail": "在原木溫潤空間品嚐木烤春龍蝦、布拉塔起司與清爽義大利白酒。"
+        },
+        {
+          "title": "宣靖陵翠綠王陵林道與COEX春季市集",
+          "scope": "nearby-cultural",
+          "detail": "結合五百年古松森林浴與永東大路周邊的職人設計美食市集。"
+        }
+      ],
+      "insiderTip": "推薦5月12或13日晚間7:30日落後步行造訪奉恩寺賞萬燈，歸來直奔地下The Timber House以炭火串燒、冰涼琴通寧配黑膠爵士作結。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "明媚初夏（19至28°C）：六月底梅雨前，24樓The Lounge推出極具人氣的蜂巢蜜與濟州蘋果芒果雪花冰，搭高空無邊際泳池極致消暑。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月揭開首爾柏悅最受老饕追捧的夏日儀式——24樓The Lounge以韓國職人陶器盛裝招牌「天然蜂巢蜜雪花冰」與「濟州蘋果芒果雪花冰」，配搭高空江南視野迷人非凡。六月底雨季前，晴暖傍晚亦可赴漢江水岸散步或於The Timber House聽黑膠小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "24樓The Lounge招牌蜂巢蜜與濟州芒果刨冰季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "首爾柏悅享譽全城的天然蜂巢蜜冰與濟州蘋果芒果冰於24樓雲端酒廊限量上市。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24樓The Lounge雙重招牌蜂巢蜜與蘋果芒果冰",
+          "scope": "on-property",
+          "detail": "一次品嚐月岳山天然蜂巢蜜牛奶冰與鮮甜濟州蘋果芒果冰的經典組合，視覺與味覺雙滿分。"
+        },
+        {
+          "title": "24樓玻璃無邊際泳池盛夏黃金暮色暢泳",
+          "scope": "on-property",
+          "detail": "在白晝最長的六月傍晚貼窗暢泳，看金色晚霞映照三成洞摩天樓群。"
+        },
+        {
+          "title": "COEX與清潭洞初夏藝廊冷氣散策",
+          "scope": "nearby-cultural",
+          "detail": "涼爽穿梭三成洞與清潭洞各大美術館基金會與建築旗艦店。"
+        }
+      ],
+      "insiderTip": "首爾柏悅獨創的「整塊韓國月岳山天然蜂巢蜜雪花冰」全城僅此一家，建議直接點選雙拼組合，同時征服蜂巢蜜與濟州蘋果芒果兩種經典。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，濕熱多雨）：雨天反倒讓客房花崗岩浴缸、24樓霧中泳池、地下黑膠酒吧與地下直通COEX商場成為最療癒的避雨哲學。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月梅雨為首爾柏悅增添深沉的東方禪意：泡在客房深花崗岩浴缸裡看著雨絲滑落整面落地窗，午後經三成站地下通道免撐傘直抵廣闊的COEX商場與星空圖書館，夜晚則窩進地下The Timber House隨黑膠唱盤與清酒微醺聽雨。",
+      "oneTimeEvents": [
+        {
+          "title": "COEX零淋濕地下文化城與三伏食補季",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "全程地下連通免撐傘暢遊COEX與星空圖書館，並享夏日滋補佳餚。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Timber House雨夜黑膠與陳年威士忌",
+          "scope": "on-property",
+          "detail": "在首爾最具情調的地下原木酒吧裡隔絕雷雨，以刺身、炭烤與類比黑膠度過微醺之夜。"
+        },
+        {
+          "title": "23樓Park Club深層芳療與24樓三溫暖",
+          "scope": "on-property",
+          "detail": "透過草本芳療、雪松桑拿與高空泳池徹底掃去七月潮濕倦意。"
+        },
+        {
+          "title": "免淋雨暢遊COEX商場、星空圖書館與精品影城",
+          "scope": "nearby-cultural",
+          "detail": "經三成站地下直入亞洲最大地下商場，輕鬆度過乾爽充實的雨天。"
+        }
+      ],
+      "insiderTip": "七月遇大雨時只需步出酒店門口十步即可進入三成站1號出口，直接經地下通道抵達COEX與星空圖書館，幾乎零淋雨。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱盛夏（23至31°C）：清涼原木花崗岩極簡空間、24樓高空泳池與招牌刨冰完美避暑，入夜再享受江南與漢江晚風。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月首爾酷暑更凸顯首爾柏悅清涼極簡的石木建築美學：正午高溫留給24樓無邊際泳池、招牌蜂巢蜜刨冰與對街冷氣十足的COEX商場；日落後可赴鄰近蠹島漢江公園吹風，或於地下The Timber House沉浸在冰涼清酒與爵士黑膠裡。",
+      "oneTimeEvents": [
+        {
+          "title": "江南極簡盛夏宅度假與漢江夏季慶典",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "以高空無邊際泳池避開正午烈日，夜晚漫步鄰近蠶室與蠹島漢江公園夏季慶典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24樓無邊際泳池與冰涼五味子茶避暑",
+          "scope": "on-property",
+          "detail": "在全城高溫時獨享24樓高空清涼泳池，隨後於The Lounge品飲冰鎮五味子氣泡茶。"
+        },
+        {
+          "title": "The Timber House盛夏冰鎮大吟釀與居酒屋美饌",
+          "scope": "on-property",
+          "detail": "於涼爽地下木質空間品嚐冰鎮純米大吟釀、時令刺身與炭烤鰻魚。"
+        },
+        {
+          "title": "蠹島漢江公園與聖水洞夏夜微風散策",
+          "scope": "nearby-cultural",
+          "detail": "黃昏跨越永東大橋10分鐘即抵漢江與潮流聖水洞，享受晚風、夜間咖啡館與精釀啤酒。"
+        }
+      ],
+      "insiderTip": "八月週五、週六晚間強烈建議預訂The Timber House正對DJ黑膠唱盤的吧檯席，既能逃離戶外濕熱，又能享受全首爾最迷人的微醺音場。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Kiaf藝博會零距離頭排據點（17至26°C）：正對COEX（9月8至12日Kiaf主場），地鐵2號線直達DDP弗里茲藝博會，緊接著迎來中秋滿月（9月15日）。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月是首爾柏悅展現無敵地利價值的黃金月：過一條馬路正對COEX的絕對優勢，使其成為9月8至12日Kiaf首爾藝博會的頭號VIP指揮中心，門前地鐵2號線更直達2027年首度遷至DDP的Frieze首爾藝博會！每晚The Timber House皆擠滿國際策展人與藏家；隨後9月14至16日中秋連假，鄰近奉恩寺與24樓大廳更沐浴在清朗滿月之下。",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf首爾藝博會（正對面COEX）與2027弗里茲（DDP）",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "步行2分鐘過馬路即抵Kiaf主展館COEX，地鐵2號線免轉車直抵DDP弗里茲藝博會新主場。"
+        },
+        {
+          "title": "韓國中秋節（Chuseok）滿月連假",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "9月15日中秋圓月高掛24樓大廳窗外，步行可抵奉恩寺感受靜謐秋夜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行2分鐘逛Kiaf＋地鐵2號線直衝DDP弗里茲",
+          "scope": "nearby-cultural",
+          "detail": "看展中途隨時回房放畫冊小憩，再搭2號線免塞車直奔DDP參觀Frieze藝博會。"
+        },
+        {
+          "title": "The Timber House藝博週午夜黑膠藏家聚會",
+          "scope": "on-property",
+          "detail": "在溫潤原木空間與全球美術館長及國際藏家共品珍稀日本威士忌與復古爵士黑膠。"
+        },
+        {
+          "title": "清潭畫廊之夜與奉恩寺中秋賞月",
+          "scope": "concierge-access",
+          "detail": "5分鐘車程串聯松隱、貝浩登等清潭頂級畫廊開幕夜，於清朗秋月下漫步歸來。"
+        }
+      ],
+      "insiderTip": "因正對Kiaf主展場COEX且風格備受藝界推崇，首爾柏悅於9月8至12日藝博週極早售罄，務必提前4至5個月鎖房。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "澄澈金秋（10至20°C，晴朗少雨）：步行即達滿山紅葉的奉恩寺與宣靖陵王室森林，月初更迎來永東大路江南慶典與松露美饌季。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月將三成洞周邊的歷史綠洲染成絕美秋色：步行7分鐘赴奉恩寺欣賞火紅楓葉垂映朝鮮飛簷，或西行探索金黃宣靖陵王陵森林。十月初永東大路舉辦盛大的江南慶典戶外時尚與音樂演出，館內Cornerstone亦端出秋季松露與韓牛饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "江南慶典（COEX與門前永東大路）",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-05",
+          "note": "戶外K-pop演唱會、時尚大秀與美食市集就在酒店對街盛大舉行。"
+        },
+        {
+          "title": "奉恩寺與宣靖陵金秋賞楓最高峰",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-04",
+          "note": "酒店步行圈內的兩大歷史古蹟同步迎來火紅丹楓與金黃銀杏最美時期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺晨曦火紅楓葉與千年古殿巡禮",
+          "scope": "nearby-cultural",
+          "detail": "趁早晨清靜時分漫步奉恩寺，捕捉火紅楓葉與百年銀杏映襯千年山門的絕美秋韻。"
+        },
+        {
+          "title": "Cornerstone秋季黑松露與木烤韓牛晚宴",
+          "scope": "on-property",
+          "detail": "於溫潤原木餐廳品嚐現刨秋日松露手工細麵、木火炭烤韓牛與陳年巴羅洛紅酒。"
+        },
+        {
+          "title": "24樓The Lounge秋柿栗子韓式下午茶",
+          "scope": "on-property",
+          "detail": "高空細品韓國十月當季甜柿、糖炒栗子甜點與醇香烘培韓茶。"
+        }
+      ],
+      "insiderTip": "十月下旬清晨7:30漫步奉恩寺最具仙氣，晨光逆照禪院兩側火紅楓葉美得令人屏息，賞完秋色再悠閒返回Cornerstone享豐盛早餐。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清涼深秋（3至12°C）：月初滿地金黃銀杏依然燦爛，漸冷天氣更讓人愛上客房深石浴缸、24樓桑拿與地下黑膠威士忌之夜。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十一月以清朗靜謐的深秋氛圍包裹三成洞：前十日奉恩寺石階與周邊林蔭道鋪滿金黃銀杏落葉，隨著入夜降溫至8°C，回歸柏悅泡深花崗岩浴缸、蒸24樓高空桑拿與聽The Timber House黑膠成為最奢華的享受。",
+      "oneTimeEvents": [
+        {
+          "title": "奉恩寺深秋銀杏落葉毯與星空圖書館聖誕樹搶先亮燈",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "十一月上旬賞最後一波燦爛銀杏，中下旬對街COEX星空圖書館便率先點亮巨型金色聖誕樹。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺深秋金黃銀杏地毯晨間攝影",
+          "scope": "nearby-cultural",
+          "detail": "在清冽晴朗的早晨走進鋪滿亮黃銀杏落葉的深色石板寺廟中庭，靜美如畫。"
+        },
+        {
+          "title": "The Timber House溫清酒與炭火串燒夜",
+          "scope": "on-property",
+          "detail": "微寒十一月夜晚窩進原木吧檯，細品溫熱職人清酒、關東煮與炭火燒鳥。"
+        },
+        {
+          "title": "搶先打卡對街COEX星空圖書館巨型聖誕樹",
+          "scope": "nearby-cultural",
+          "detail": "趁十一月中下旬搶先過街欣賞星空圖書館點燈巨樹，避開十二月打卡人潮。"
+        }
+      ],
+      "insiderTip": "十一月是入住首爾柏悅最從容的隱藏黃金檔期，不僅24樓泳池清靜、房價親民，還能一次收穫深秋銀杏與提前點燈的星空圖書館聖誕樹。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "極簡質感聖誕冬日（-4至4°C）：正對COEX星空圖書館全韓最具代表性的巨型金色聖誕樹與光雕秀，館內24樓聖誕微醺與木火盛宴格調滿分。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月將首爾柏悅低調沉穩的建築美學，與正對街最璀璨的首爾聖誕盛事完美結合：步行兩分鐘即抵COEX星空圖書館巨型金色聖誕樹與書牆光雕秀、戶外3D裸眼巨幕聖誕動畫！回到館內，Cornerstone呈獻木火烤製的節慶義式大餐，The Timber House更以黑膠爵士與頂級香檳迎接跨年夜。",
+      "oneTimeEvents": [
+        {
+          "title": "COEX星空圖書館巨型金色聖誕樹與書牆光雕秀",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "酒店正對馬路即達；每晚定時上演環繞13米巨型書牆與金色聖誕樹的夢幻燈光秀。"
+        },
+        {
+          "title": "永東大路3D巨幕跨年倒數盛典",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "COEX巨型裸眼3D大螢幕與三成洞燈海在酒店正前方共迎新年午夜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "星空圖書館金色聖誕樹與COEX 3D巨幕夜遊",
+          "scope": "nearby-cultural",
+          "detail": "入夜步行兩分鐘過街欣賞星空圖書館書牆光雕秀與震撼的戶外裸眼3D聖誕動畫。"
+        },
+        {
+          "title": "Cornerstone平安夜木火盛宴與義大利珍釀",
+          "scope": "on-property",
+          "detail": "於溫潤原木餐廳品嚐白松露燉飯、木烤頂級肋排與職人手工義式聖誕麵包。"
+        },
+        {
+          "title": "The Timber House黑膠爵士跨年香檳倒數",
+          "scope": "on-property",
+          "detail": "遠離喧囂夜店，在極具品味的地底原木黑膠酒吧舉杯陳年香檳與珍稀單一麥芽迎新年。"
+        }
+      ],
+      "insiderTip": "造訪COEX星空圖書館巨型聖誕樹，建議上午10:30搶拍靜謐白日照、晚間8:00再賞點燈光雕秀，下榻正對街的柏悅能輕鬆進出兩次。"
+    }
+  }
+}

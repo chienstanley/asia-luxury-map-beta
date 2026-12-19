@@ -1,0 +1,437 @@
+{
+  "hotelId": 255,
+  "hotelName": "Shoraiso",
+  "city": "Yamanouchi",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    11
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "Opened in March 2024 and awarded One MICHELIN Key for two consecutive years, this five-suite, adults-only (13+) hideaway in Yudanaka Onsen pairs private natural hot-spring open-air baths in every suite with full access to adjacent historic Yorozuya's Registered Tangible Cultural Property Momoyama Bath. Winter snow monkeys at Jigokudani, Shiga Kogen powder, and blazing October alpine foliage define its prime seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, snow-draped days (-6 to 2C, high snowfall) deliver peak Jigokudani snow-monkey hot-spring viewing and deep Shiga Kogen powder.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Wild Japanese macaques soak daily in steaming snow-rimmed pools at Jigokudani Monkey Park (15 minutes away), while Shiga Kogen offers Japan's largest ski network and steaming sodium-chloride-sulfate baths warm Shoraiso.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Jigokudani Snow Monkey Park Morning Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrive at opening (9 AM) to watch snow-dusted macaques bathing in steaming volcanic pools before midday tour buses arrive."
+        },
+        {
+          "title": "Historic Momoyama Bath & Private Open-Air Soak",
+          "scope": "on-property",
+          "detail": "Experience adjacent Yorozuya's monumental wooden Momoyama Bath alongside your own suite's private natural hot-spring rotenburo."
+        },
+        {
+          "title": "Free-Flow Evening Sake at Lounge 'Den' & Private Dinner",
+          "scope": "on-property",
+          "detail": "Sip complimentary Nagano sakes and craft drinks before an in-room or private-room Shinshu winter kaiseki feast."
+        }
+      ],
+      "insiderTip": "Shoraiso is adults-only (no guests under 13) with only 5 suites—book January 6-9 months ahead and wear waterproof boots with crampons for the icy 30-minute forest walk to Jigokudani."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero snowy weather (-6 to 3C, high snowfall) sustains peak snow-monkey bathing, bottomless Shiga Kogen powder, and atmospheric thermal soaking.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Deep winter snowbanks frame Shibu Onsen's lantern-lit cobblestone alleys and Jigokudani's steaming monkey pools, while Shinshu wagyu and winter root vegetables anchor evening kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private 120-Minute SPA & Loyly Sauna Session",
+          "scope": "on-property",
+          "detail": "Reserve adjacent Yorozuya's private spa featuring loyly and steam saunas, cold plunge, private hot-spring bath, and shaved ice."
+        },
+        {
+          "title": "Shiga Kogen High-Altitude Powder Skiing",
+          "scope": "concierge-access",
+          "detail": "Take a 30-minute ride up to Shiga Kogen's 18 interconnected ski areas for dry, high-elevation Nagano powder."
+        },
+        {
+          "title": "Snowy Evening Stroll Through Shibu Onsen",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes up the valley to admire historic wooden ryokan facades glowing beneath winter snow."
+        }
+      ],
+      "insiderTip": "Use Shoraiso's complimentary pickup from Yudanaka Station (3:00-6:30 PM) via the Nagano Electric Railway rather than driving in February snowstorms."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier days (-2 to 8C, moderate snow/rain) offer sunny spring skiing at Shiga Kogen and quieter snow-monkey trails.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Snow monkeys still bathe regularly on chilly March mornings while Shiga Kogen enjoys bright bluebird spring skiing and calmer suite availability.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Spring Skiing at Shiga Kogen",
+          "scope": "concierge-access",
+          "detail": "Carve wide, sunlit alpine runs with panoramic views of the Northern Japan Alps."
+        },
+        {
+          "title": "Obuse Hokusai Museum & Sake Brewery Day Trip",
+          "scope": "nearby-cultural",
+          "detail": "Ride the local train 25 minutes west to explore Katsushika Hokusai's late masterworks and Masuichi Ichimura Sake Brewery."
+        }
+      ],
+      "insiderTip": "Notify Shoraiso of any dietary restrictions at least one week prior to arrival so the kitchen can tailor your multi-course dinner."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, brightening spring days (3 to 15C, moderate rain) bring valley cherry blossoms in mid-April while Shiga Kogen still holds snow.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom along the Yomase River and in nearby Obuse in mid-April, while the dramatic Shiga-Kusatsu Kogen Snow Corridor highway typically reopens in late April.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yudanaka & Obuse Cherry Blossom Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Admire pink valley sakura framed against the still-snowcapped peaks of Shiga Kogen."
+        },
+        {
+          "title": "Spring Mountain Vegetable Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor freshly foraged Nagano sansai, Shinshu salmon, and local apples."
+        }
+      ],
+      "insiderTip": "Request ground-floor suites Kiku or Hagi for private garden terraces, or Nadeshiko if you prefer twin Western beds alongside tatami."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny mountain days (9 to 21C, moderate rain) showcase glowing emerald forests, newborn baby monkeys at Jigokudani, and alpine snow walls.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "May is baby-monkey season at Jigokudani Monkey Park as newborn macaques cling to their mothers, while the Shiga-Kusatsu Road cuts through towering spring snow walls up to 2,172 meters.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Jigokudani Newborn Monkey Watching",
+          "scope": "nearby-cultural",
+          "detail": "Walk the lush emerald cedar trail to observe playful spring baby macaques in crisp mountain air."
+        },
+        {
+          "title": "Shiga-Kusatsu Kogen Snow Wall Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Drive Japan's highest national highway past towering spring snow banks and emerald volcanic lakes."
+        },
+        {
+          "title": "Private Terrace Morning Tea & Open-Air Soak",
+          "scope": "on-property",
+          "detail": "Enjoy fragrant Nagano green tea on your terrace before soaking in Yudanaka's silky alkaline waters."
+        }
+      ],
+      "insiderTip": "Avoid early May's Golden Week surge; mid-to-late May offers peak emerald foliage and effortless bookings across all five suites."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent mountain showers and muddy Jigokudani trails (14 to 24C, high rain), favoring indoor baths and saunas.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rain deepens the emerald moss of Shoraiso's private gardens while Shiga Kogen's high-altitude wetlands begin blooming with alpine flora.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Momoyama Bath & Private Sauna Circuit",
+          "scope": "on-property",
+          "detail": "Spend stormy afternoons alternating between Yorozuya's historic timber bath, loyly sauna, and Lounge 'Den'."
+        },
+        {
+          "title": "Tamamura Honten Sake & Shiga Kogen Beer Tasting",
+          "scope": "nearby-cultural",
+          "detail": "Visit the celebrated local craft brewery and 200-year-old sake house right in Yamanouchi indoors."
+        }
+      ],
+      "insiderTip": "June is ideal for quiet, self-contained onsen and sauna stays at calmer availability."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm valley days (19 to 28C, high rain) pair with cool 18C highland escapes up in Shiga Kogen's UNESCO Biosphere Reserve.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Shiga Kogen's high-altitude ponds (Onuma Pond) and alpine wildflower meadows stay wonderfully cool, while Genji fireflies glow at Ishinoyu Pond (the highest firefly habitat in Japan) in late July.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiga Kogen Ishinoyu Highland Firefly Evening",
+          "scope": "concierge-access",
+          "detail": "Ascend to 1,650 meters after dusk to witness rare high-altitude fireflies dancing over mountain streams."
+        },
+        {
+          "title": "Cobalt-Blue Onuma Pond Forest Hike",
+          "scope": "concierge-access",
+          "detail": "Trek through cool primeval beech woods to Shiga Kogen's vivid volcanic lake."
+        }
+      ],
+      "insiderTip": "Beat July valley warmth by heading up to Shiga Kogen by 9 AM and saving your private onsen soak for cool evenings."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm summer valley days (20 to 30C, moderate rain) are balanced by cool Shiga Kogen mountain breezes, starry skies, and Nagano peaches.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak Nagano white peaches, nectarines, and highland vegetables star on Shoraiso's summer menu, while SORA Terrace at Ryuoo Mountain Park offers dramatic sea-of-clouds sunset views nearby.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ryuoo SORA Terrace Sunset & Sea of Clouds",
+          "scope": "nearby-cultural",
+          "detail": "Ride the world's largest ropeway 20 minutes away to 1,770 meters for cool mountain breezes and sunset cloud seas."
+        },
+        {
+          "title": "Summer Shinshu Kaiseki & Chilled Sake",
+          "scope": "on-property",
+          "detail": "Savor chilled Nagano summer dishes and sweet local peaches in your private dining room."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter roads; early-morning soaks in your suite's open-air bath are refreshingly cool."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Comfortable, crisp days (15 to 25C, moderate rain) celebrate Obuse's famous autumn chestnut harvest and Nagano grapes.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Nearby Obuse celebrates its renowned autumn chestnut (kuri) harvest with freshly pressed Suzaku Mont Blanc desserts, while Shinshu apples and Shine Muscat grapes peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Obuse Chestnut Harvest & Mont Blanc Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Visit historic Obuse confectioners in mid-September for limited-season fresh chestnut desserts."
+        },
+        {
+          "title": "Early-Autumn Harvest Kaiseki & Free-Flow Lounge",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Nagano mushrooms, grapes, and local sakes in tranquil luxury."
+        }
+      ],
+      "insiderTip": "Late September offers a peaceful bridge between summer crowds and October's peak alpine foliage."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brisk, sunny autumn days (8 to 18C, moderate rain) ignite Shiga Kogen's highlands in one of Japan's most breathtaking crimson-and-gold foliage displays.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Peak koyo foliage sweeps down from Shiga Kogen's Yokoteyama and Biwa Pond (early-to-mid October) into the Yudanaka valley by late October, paired with Shinshu matsutake mushrooms and crisp apples.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiga Kogen Alpine Foliage & Pond Walk",
+          "scope": "concierge-access",
+          "detail": "Explore blazing red rowan trees and golden birches reflected in Shiga Kogen's volcanic lakes."
+        },
+        {
+          "title": "Crisp Autumn Soak at Momoyama & Private Rotenburo",
+          "scope": "on-property",
+          "detail": "Warm up after brisk highland walks in Yudanaka's legendary historic wooden bathhouse and private suite bath."
+        },
+        {
+          "title": "Autumn Matsutake & Shinshu Wagyu Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate Nagano's peak autumn harvest with fragrant mushrooms and marbled local beef."
+        }
+      ],
+      "insiderTip": "Book October 5-25 months in advance—Shiga Kogen's high elevation peaks earlier than Kyoto or Tokyo."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, crisp pre-winter days (2 to 11C, moderate rain/snow) catch lingering valley maples in early November before mountain passes close for winter.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "autumn-foliage",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early November catches final autumn color in Yudanaka and Zenkoji Temple in Nagano City, while the Shiga-Kusatsu mountain road closes for winter mid-month as first snow dusts the peaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Snow Jigokudani Monkey Park Walk",
+          "scope": "nearby-cultural",
+          "detail": "Watch macaques return to the steaming hot-spring pool as November temperatures dip near freezing."
+        },
+        {
+          "title": "Private Sauna & Thermal Bath Sanctuary",
+          "scope": "on-property",
+          "detail": "Unwind in quiet pre-winter stillness across Shoraiso's private baths and Yorozuya's historic facilities."
+        }
+      ],
+      "insiderTip": "Note that the Shiga-Kusatsu Kogen Route closes for winter in mid-November; winter snow tires are required for mountain driving by late month."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive winter days (-3 to 5C, high snowfall) open Shiga Kogen's ski season and blanket Jigokudani's snow-monkey pools in fresh white.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Shiga Kogen's ski lifts open in early December and heavy snow blankets Jigokudani's monkey valley by mid-month, creating classic winter onsen scenery.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Snow Jigokudani Snow Monkey Visit",
+          "scope": "concierge-access",
+          "detail": "Photograph macaques steaming in hot volcanic water framed by fresh December snow."
+        },
+        {
+          "title": "Early-Season Skiing at Shiga Kogen",
+          "scope": "concierge-access",
+          "detail": "Carve fresh December powder across Japan's highest-elevation ski resort complex."
+        },
+        {
+          "title": "Year-End Winter Kaiseki & Lounge 'Den' Sake",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays with Shinshu winter delicacies and complimentary local sakes."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-15) offers calmer availability and lower rates before Christmas-to-New-Year's peak demand fills all five suites."
+    }
+  }
+}

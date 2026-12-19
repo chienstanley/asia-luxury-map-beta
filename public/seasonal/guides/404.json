@@ -1,0 +1,562 @@
+{
+  "hotelId": 404,
+  "hotelName": "Waldorf Astoria Bangkok",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Sculpted by André Fu around flowing Thai magnolia contours inside the gleaming Magnolias Ratchadamri Boulevard tower, Waldorf Astoria Bangkok elevates Bangkok's skyline dining and quiet glamour—crowned by 55F Bull & Bear grill, AvroKO's Art Deco 56F The Loft and secret The Champagne Bar, Front Room's refined home-style Thai flavors, Peacock Alley afternoon tea, and the sculptural 16F cantilevered infinity pool overlooking RBSC. Crisp Nov–Feb spotlights its 55th–56th floor horizons, while Mar–Oct rewards sky-high gastronomy and sculptural serene luxury.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest, driest Bangkok month—crisp morning views over the Royal Bangkok Sports Club greens and balmy rooftop evenings.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Walk the sacred Ratchaprasong Hindu-shrine circuit (Erawan, Trimurti, Ganesha) in cool morning air before riding BTS to Bangkok Design Week. Back at Waldorf Astoria Bangkok, swim inside André Fu's iconic magnolia-curved cantilevered infinity pool overlooking the Royal Bangkok Sports Club in crisp January air before delicate pastries at Peacock Alley.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Design Week 2027",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-07",
+          "note": "Citywide creative pavilions, light installations, and heritage shophouse showcases across Charoen Krung, Song Wat, Talat Noi, and Phra Nakhon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "16F Sculptural Cantilevered Pool & Peacock Alley Dawn",
+          "scope": "on-property",
+          "detail": "Swim inside André Fu's iconic magnolia-curved cantilevered infinity pool overlooking the Royal Bangkok Sports Club in crisp January air before delicate pastries at Peacock Alley."
+        },
+        {
+          "title": "Erawan Shrine 2-Minute Walk & Bangkok Design Week",
+          "scope": "concierge-access",
+          "detail": "Walk 2 minutes north to Bangkok's revered Erawan Shrine in crisp January dawn, then hop BTS Chit Lom or Ratchadamri straight to Design Week venues."
+        },
+        {
+          "title": "Bangkok Design Week (Late Jan–Early Feb) & Ratchaprasong Shrine Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk the sacred Ratchaprasong Hindu-shrine circuit (Erawan, Trimurti, Ganesha) in cool morning air before riding BTS to Bangkok Design Week."
+        }
+      ],
+      "insiderTip": "Request a west-facing Deluxe or Astoria Suite overlooking the Royal Bangkok Sports Club—waking up to open emerald polo lawns in Ratchaprasong is extraordinary."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry sunny skies and pleasant twilight breezes make sky-high aperitifs, Ratchaprasong walks, and Chinatown festival nights shine.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Immerse in Chinatown's scarlet dragon parades and gilded street banquets, followed by candlelit Wian Tian spirals ascending Golden Mount. Back at Waldorf Astoria Bangkok, toast dry February horizons from the 56th floor—starting with craft cocktails inspired by the original 1935 Waldorf Astoria Bar Book at The Loft before slipping behind hidden doors into The Champagne Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "Yaowarat Lunar New Year Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-07",
+          "note": "Crimson lantern canopies, royal-attended lion and dragon dances, and festive street banquets along Yaowarat Road."
+        },
+        {
+          "title": "Makha Bucha Day Candlelit Processions",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "Evening Wian Tian lotus-candle processions ascending Wat Saket (Golden Mount) and surrounding Bangkok's royal monasteries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "56F The Loft & Secret The Champagne Bar Sunset Ritual",
+          "scope": "on-property",
+          "detail": "Toast dry February horizons from the 56th floor—starting with craft cocktails inspired by the original 1935 Waldorf Astoria Bar Book at The Loft before slipping behind hidden doors into The Champagne Bar."
+        },
+        {
+          "title": "Gaysorn Village Artisanal Boutiques & Chinatown Lunar New Year",
+          "scope": "concierge-access",
+          "detail": "Step 4 minutes across the skywalk into Gaysorn Village's curated Thai craft ateliers before a private Waldorf car transfers you to February's blazing Yaowarat dragon parades."
+        },
+        {
+          "title": "Yaowarat Lunar New Year (Feb 6) & Makha Bucha at Wat Saket (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Immerse in Chinatown's scarlet dragon parades and gilded street banquets, followed by candlelit Wian Tian spirals ascending Golden Mount."
+        }
+      ],
+      "insiderTip": "Book The Champagne Bar (tucked behind a hidden door off 56F The Loft) at least a week ahead in February—only a handful of intimate Art Deco tables exist."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot-season warmth pushes past 35°C by midday—pair air-conditioned skywalk hopping with chilled royal Khao Chae and longevity spas.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "extreme-heat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae alongside peak sweet-tart Mayongchid desserts. Back at Waldorf Astoria Bangkok, escape March's 35°C street glare into Front Room's warm Nordic-meets-Thai dining room, where Chef Akkawin elevates heirloom home-style Siamese recipes and crisp hot-season delicacies.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid Culinary Season",
+          "startDate": "2027-03-15",
+          "endDate": "2027-04-30",
+          "note": "Fleeting six-week hot-season tradition when Bangkok's finest Thai kitchens serve jasmine-iced royal Khao Chae and sweet-tart Marian plum desserts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Front Room Refined Thai Flavors & Hot-Season Khao Chae",
+          "scope": "on-property",
+          "detail": "Escape March's 35°C street glare into Front Room's warm Nordic-meets-Thai dining room, where Chef Akkawin elevates heirloom home-style Siamese recipes and crisp hot-season delicacies."
+        },
+        {
+          "title": "Central World & Siam Paragon Cool Skywalk Circuit",
+          "scope": "concierge-access",
+          "detail": "Beat March's 35°C midday sun by walking the elevated Ratchaprasong Skywalk straight through Gaysorn, Central World, and Siam Paragon completely shaded."
+        },
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid (Marian Plum) Six-Week Season",
+          "scope": "nearby-cultural",
+          "detail": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae alongside peak sweet-tart Mayongchid desserts."
+        }
+      ],
+      "insiderTip": "Do not skip Front Room for dinner in March; its refined home-style Thai tasting menu is consistently overlooked by tourists who only know the 55F–56F skybars."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month of Bangkok's calendar (up to 37°C); intense sun turns Siam/Central World Songkran plazas and serene high-floor suites essential.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 37,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Witness morning royal Phra Phuttha Sihing Buddha bathing in Old Town before joining Central World and Siam's colossal afternoon Songkran concerts. Back at Waldorf Astoria Bangkok, float serenely 16 floors above April's Songkran street revelry—combining bespoke floral massages at the Waldorf Astoria Spa with panoramic magnolia-curved suites.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Thai New Year & Royal Phra Phuttha Sihing Bathing",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Reverent morning Buddha bathing at Sanam Luang paired with jubilant car-free water celebrations along Silom Road, Siam Square, and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songkran Above the Clouds & Waldorf Spa Herbal Calm",
+          "scope": "on-property",
+          "detail": "Float serenely 16 floors above April's Songkran street revelry—combining bespoke floral massages at the Waldorf Astoria Spa with panoramic magnolia-curved suites."
+        },
+        {
+          "title": "Central World Songkran Plaza 4 Minutes Away",
+          "scope": "concierge-access",
+          "detail": "Walk 4 minutes right into Central World's colossal April 13–15 Songkran water-and-music plaza, then retreat cleanly upstairs to André Fu's hushed sanctuary."
+        },
+        {
+          "title": "Central World & Siam Square Songkran Plazas & Sanam Luang Bathing (Apr 13–15, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Witness morning royal Phra Phuttha Sihing Buddha bathing in Old Town before joining Central World and Siam's colossal afternoon Songkran concerts."
+        }
+      ],
+      "insiderTip": "Swim in the 16th-floor cantilevered infinity pool before 9:00 AM in April—both the sculptural bronze-and-glass architecture and the light over RBSC are photographer's gold."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Southwest monsoon brings sharp late-afternoon showers that cool Ratchaprasong's boulevards and wash RBSC's polo lawns vivid green.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Waldorf Astoria Bangkok, watch May's dramatic evening tropical storms roll across Bangkok's skyline from 55 floors up while savoring custom-built wood-fired prime steaks and raw-bar oysters at Bull & Bear.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-20",
+          "note": "Ancient Brahmin rice-harvest prophecy ceremony at Sanam Luang in early May, followed by candlelit Visakha Bucha vigils on May 20."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bull & Bear 55F Wood-Fired Grill Amid Monsoon Lightning",
+          "scope": "on-property",
+          "detail": "Watch May's dramatic evening tropical storms roll across Bangkok's skyline from 55 floors up while savoring custom-built wood-fired prime steaks and raw-bar oysters at Bull & Bear."
+        },
+        {
+          "title": "Lumphini Park Dawn Walk & Wat Pathum Wanaram",
+          "scope": "concierge-access",
+          "detail": "Start crisp May mornings walking 9 minutes south to Lumphini Lake or visiting serene Wat Pathum Wanaram before afternoon monsoon showers arrive."
+        },
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+        }
+      ],
+      "insiderTip": "Ask your Personal Concierge to book a corner window table at 55F Bull & Bear around 6:30 PM in May to catch twilight and distant monsoon lightning over the skyline."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Sunny mornings alternate with brief afternoon showers—prime value for Michelin tasting menus, Bangkok Pride on Rama I, and sky-high pools.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "Stand right along Rama I Road as Southeast Asia's grandest Pride parade sweeps past Siam and Ratchaprasong, paired with BACC contemporary art. Back at Waldorf Astoria Bangkok, savor June's unhurried calm over Peacock Alley's artfully plated seasonal sweet-and-savory afternoon tea tiers paired with rare Mariage Frères blends.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Pride Festival & Parade on Rama I",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Southeast Asia's largest Pride parade sweeping down Rama I Road past Siam Paragon and Central World alongside BACC art exhibitions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peacock Alley Designer Afternoon Tea & Green-Season Serenity",
+          "scope": "on-property",
+          "detail": "Savor June's unhurried calm over Peacock Alley's artfully plated seasonal sweet-and-savory afternoon tea tiers paired with rare Mariage Frères blends."
+        },
+        {
+          "title": "Rama I Bangkok Pride Front-Row Access & BACC",
+          "scope": "concierge-access",
+          "detail": "Step directly onto Ratchaprasong intersection to cheer June's colorful Bangkok Pride parade rolling past Central World, continuing seamlessly along the skywalk to BACC."
+        },
+        {
+          "title": "Bangkok Pride Parade on Rama I (June) & BACC Summer Exhibitions",
+          "scope": "nearby-cultural",
+          "detail": "Stand right along Rama I Road as Southeast Asia's grandest Pride parade sweeps past Siam and Ratchaprasong, paired with BACC contemporary art."
+        }
+      ],
+      "insiderTip": "Reserve Peacock Alley's seasonal afternoon tea on a quiet June weekday—its quiet bronze-and-cream André Fu salon feels like a private art gallery in the sky."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Predictable late-afternoon rain showers clear into dramatic violet twilight over Bangkok's glittering central skyline.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Observe traditional Buddhist Lent candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri. Back at Waldorf Astoria Bangkok, start July mornings with Bangkok's acclaimed breakfast at The Brasserie—made-to-order eggs Benedict, Thai boat noodles, and flaky viennoiserie—before dramatic post-rain skybar sunsets.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-28",
+          "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Brasserie Artisanal Breakfast & July Violet Sunsets",
+          "scope": "on-property",
+          "detail": "Start July mornings with Bangkok's acclaimed breakfast at The Brasserie—made-to-order eggs Benedict, Thai boat noodles, and flaky viennoiserie—before dramatic post-rain skybar sunsets."
+        },
+        {
+          "title": "Langsuan & Sindhorn Village Evening Culinary Stroll",
+          "scope": "concierge-access",
+          "detail": "Walk 6 minutes east across leafy Rajadamri into Langsuan Road and Velaa Sindhorn Village for lively neighborhood dining between July showers."
+        },
+        {
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Observe traditional Buddhist Lent candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri."
+        }
+      ],
+      "insiderTip": "Order the signature Thai boat noodles and freshly shucked coconut alongside European pastries at The Brasserie breakfast in July—easily one of Bangkok's top breakfasts."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Humid green-season days punctuated by intense tropical showers; direct BTS skybridges, museums, and Michelin fine dining shine.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House—just two BTS stops away. Back at Waldorf Astoria Bangkok, celebrate August's Mother's Day weekend with bespoke jasmine-scented pastries at Peacock Alley and soothing couple or family wellness rituals far above August showers.",
+      "oneTimeEvents": [
+        {
+          "title": "Queen Mother's Day (Thailand Mother's Day)",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Fragrant white jasmine garlands honor mothers citywide, accompanied by special floral afternoon teas and silk heritage displays."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Queen Mother's Day Floral Patisserie & Private Spa Suites",
+          "scope": "on-property",
+          "detail": "Celebrate August's Mother's Day weekend with bespoke jasmine-scented pastries at Peacock Alley and soothing couple or family wellness rituals far above August showers."
+        },
+        {
+          "title": "Jim Thompson House & Queen Mother's Day Silk Walk",
+          "scope": "concierge-access",
+          "detail": "Hop BTS from nearby Chit Lom or Ratchadamri to National Stadium on rainy August afternoons for tranquil guided tours of Jim Thompson's silk-heritage teak houses."
+        },
+        {
+          "title": "Queen Mother's Day (Aug 12, 2027) & Jim Thompson House Silk Heritage",
+          "scope": "nearby-cultural",
+          "detail": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House—just two BTS stops away."
+        }
+      ],
+      "insiderTip": "Book a private treatment suite at Waldorf Astoria Spa during August afternoon showers; its curved magnolia-inspired calm is deeply restorative."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Bangkok's wettest month with heavy evening cloudbursts and rush-hour gridlock—direct BTS skybridge access and in-house bars become priceless.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "World-class ballet, opera, and orchestras take center stage at Thailand Cultural Centre while central luxury hotels unveil prized Mid-Autumn mooncakes. Back at Waldorf Astoria Bangkok, ride out September's wettest rush-hour gridlock effortlessly inside one vertical masterpiece—moving from spa to Peacock Alley, Front Room, Bull & Bear, and The Loft without stepping into a single drop.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok's International Festival of Dance & Music",
+          "startDate": "2027-09-05",
+          "endDate": "2027-10-15",
+          "note": "World-class visiting ballet troupes, opera companies, and symphony orchestras performing at Thailand Cultural Centre alongside hotel Mid-Autumn mooncake season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rain-Proof 56-Floor Culinary Tower & Luxury Mooncakes",
+          "scope": "on-property",
+          "detail": "Ride out September's wettest rush-hour gridlock effortlessly inside one vertical masterpiece—moving from spa to Peacock Alley, Front Room, Bull & Bear, and The Loft without stepping into a single drop."
+        },
+        {
+          "title": "Dual-BTS Monsoon Advantage & Thailand Cultural Centre Opera",
+          "scope": "concierge-access",
+          "detail": "Master September's wettest evenings using both BTS Chit Lom and BTS Ratchadamri five minutes away, plus concierge-timed chauffeured rides to Bangkok's Dance & Music Festival."
+        },
+        {
+          "title": "Bangkok International Festival of Dance & Music & Artisanal Mooncakes",
+          "scope": "nearby-cultural",
+          "detail": "World-class ballet, opera, and orchestras take center stage at Thailand Cultural Centre while central luxury hotels unveil prized Mid-Autumn mooncakes."
+        }
+      ],
+      "insiderTip": "During September's wettest rush hours, walk 5 minutes north to BTS Chit Lom or south to BTS Ratchadamri—two separate BTS lines put the whole city within dry reach."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Monsoon rains taper after mid-October as cooler northern breezes edge in and Bangkok's Vegetarian Festival and Art Biennale peak.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central shrines and galleries. Back at Waldorf Astoria Bangkok, mark early October's Vegetarian Festival with elevated vegetable-and-herb Siamese creations at Front Room before crisp northeast horizons reopen 56th-floor vistas.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Front Room Plant-Forward Thai Dishes & Clearing Horizon",
+          "scope": "on-property",
+          "detail": "Mark early October's Vegetarian Festival with elevated vegetable-and-herb Siamese creations at Front Room before crisp northeast horizons reopen 56th-floor vistas."
+        },
+        {
+          "title": "Ratchaprasong Art Biennale & Yaowarat Vegetarian Tasting",
+          "scope": "concierge-access",
+          "detail": "Explore October's open-air Biennale sculptures right along Ratchaprasong's elevated walkways before heading to Chinatown for nine days of Vegetarian Festival street feasts."
+        },
+        {
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central shrines and galleries."
+        }
+      ],
+      "insiderTip": "Try the 1935 Waldorf Astoria Bar Book heritage cocktails at 56F The Loft on crisp clearing October evenings as visibility stretches all the way to the Chao Phraya bend."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp dry northeast air transforms the city—low humidity, clear blue skies, and breezy full-moon evenings for Loy Krathong.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Float natural banana-leaf krathongs across nearby Lumphini Lake under November's full moon, plus nightly Vijit Chao Phraya river light shows. Back at Waldorf Astoria Bangkok, watch full-moon lanterns and glowing skyline reflections from 56 floors above Bangkok on November 13 after an easy 10-minute stroll down to Lumphini Lake.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Loy Krathong Sky-High Champagne & Crisp RBSC Views (Nov 13)",
+          "scope": "on-property",
+          "detail": "Watch full-moon lanterns and glowing skyline reflections from 56 floors above Bangkok on November 13 after an easy 10-minute stroll down to Lumphini Lake."
+        },
+        {
+          "title": "Lumphini Park Loy Krathong & Chao Phraya Vijit Lights",
+          "scope": "concierge-access",
+          "detail": "Stroll 10 minutes down Rajadamri to Lumphini Park for November 13's glowing krathong ceremony, or ride direct BTS to Saphan Taksin Pier for Vijit Chao Phraya's river lights."
+        },
+        {
+          "title": "Loy Krathong at Lumphini Park (Nov 13, 2027) & Vijit Chao Phraya",
+          "scope": "nearby-cultural",
+          "detail": "Float natural banana-leaf krathongs across nearby Lumphini Lake under November's full moon, plus nightly Vijit Chao Phraya river light shows."
+        }
+      ],
+      "insiderTip": "For Nov 14 Loy Krathong, float a banana-leaf krathong at Lumphini Lake early (6:30 PM), then return upstairs to toast the full moon from The Loft's 56th-floor windows."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook cool-season perfection—mild 22°C mornings, golden sunsets, and Central World & Ratchaprasong's iconic holiday light spectacles.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Stroll beneath Bangkok's grandest Christmas light tunnels around Ratchaprasong, enjoy free Sunday Lumphini Symphony concerts, and watch Dec 31 fireworks. Back at Waldorf Astoria Bangkok, claim arguably central Bangkok's most enviable New Year's Eve vantage point—watching Central World's midnight fireworks explode virtually eye-level from Bull & Bear and The Loft.",
+      "oneTimeEvents": [
+        {
+          "title": "Concert in the Park (Lumphini) & Bangkok Countdown Fireworks",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "Free Sunday sunset Royal Bangkok Symphony concerts in Lumphini Park all month, culminating in dazzling Dec 31 fireworks at ICONSIAM and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dec 31 Fireworks Front-Row Seat at 55F–56F & Festive Gala",
+          "scope": "on-property",
+          "detail": "Claim arguably central Bangkok's most enviable New Year's Eve vantage point—watching Central World's midnight fireworks explode virtually eye-level from Bull & Bear and The Loft."
+        },
+        {
+          "title": "Central World Christmas Wonderland & Lumphini Symphony",
+          "scope": "concierge-access",
+          "detail": "Walk 4 minutes into Bangkok's most photographed December holiday light displays at Central World, balanced by free Sunday sunset symphony concerts in Lumphini Park."
+        },
+        {
+          "title": "Central World Countdown, Ratchaprasong Lights & Lumphini Symphony (Dec)",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath Bangkok's grandest Christmas light tunnels around Ratchaprasong, enjoy free Sunday Lumphini Symphony concerts, and watch Dec 31 fireworks."
+        }
+      ],
+      "insiderTip": "Reserve Bull & Bear or The Loft by September if you want a December 31 window seat—you watch Central World's fireworks virtually eye-level without fighting street crowds."
+    }
+  }
+}

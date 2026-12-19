@@ -1,0 +1,505 @@
+{
+  "hotelId": 227,
+  "hotelName": "界 由布院 (KAI Yufuin)",
+  "city": "由布院",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "由建築大師隈研吾操刀、座落於雄偉由布岳與壯闊梯田（棚田）劇場之間，星野集團「界 由布院」透過 45 間客房、獨棟梯田離館與露天溫泉，歌頌大分的農耕四季循環。極具張力的「棚田露台」隨季節幻化萬千——從冬日夜間點燈、春日水鏡梯田到秋日金黃稻浪皆令人屏息。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷山日（-2–7°C）降雨稀少，展現夢幻的「梯田冬日點燈」與熱氣氤氳的露天溫泉。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "每晚 6:00 至 9:30，休耕梯田間的小徑於「梯田冬日點燈」中亮起溫暖微光。館內懷石主打大分山野豬肉、鹿肉與根莖時蔬，佐以正對由布岳的溫熱露天風呂。",
+      "oneTimeEvents": [
+        {
+          "title": "梯田冬日點燈（Winter Lights on the Rice Terraces）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "館內梯田每晚 18:00–21:30 登場的夢幻夜間點燈。"
+        },
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "棚田露台鑑賞「梯田冬日點燈」",
+          "scope": "on-property",
+          "detail": "於隈研吾打造的環繞式木造露台，靜賞暖光勾勒出的冬日梯田線條。"
+        },
+        {
+          "title": "正對雪頂由布岳的露天溫泉",
+          "scope": "on-property",
+          "detail": "浸潤於溫潤柔滑的由布院天然溫泉，仰望冬日晴空與山間白煙。"
+        },
+        {
+          "title": "界 當地樂：稻草繩御守手作體驗",
+          "scope": "on-property",
+          "detail": "於微寒冬日午後在室內親手編織收割稻草，打造大分傳統祈福御守。"
+        }
+      ],
+      "insiderTip": "建議預訂附私人露天風呂的「梯田獨棟離館」或「櫟木獨棟離館」直覽點燈梯田；一、二月自駕務必配備雪胎。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（-1–9°C）結合由布院全年最靜謐的月份，可把握「梯田冬日點燈」最終展期。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "截至 2 月 28 日，點燈梯田持續為靜謐冬谷灑下溫柔暖光。日間文化工坊——包含「森林溫泉香袋手作」——與野味山珍懷石，成就最從容的冬日假期。",
+      "oneTimeEvents": [
+        {
+          "title": "梯田冬日點燈（Winter Lights on the Rice Terraces）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "館內梯田夜間點燈最終月份（每晚 18:00–21:30）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "溫泉文化講座與森林香袋手作坊",
+          "scope": "on-property",
+          "detail": "深入了解由布院地熱泉質奧秘，並於泡湯前親手調配森林草本香袋。"
+        },
+        {
+          "title": "冬季野味與山蔬會席料理",
+          "scope": "on-property",
+          "detail": "品嚐濃郁的大分野豬肉、鹿肉與地熱蒸製的冬季根莖時蔬。"
+        },
+        {
+          "title": "界 專業指壓按摩療程",
+          "scope": "on-property",
+          "detail": "泡完熱湯後，於晚宴前享受國家認證按摩師的深度舒壓療程。"
+        }
+      ],
+      "insiderTip": "二月是以較親民房價預訂界 由布院招牌「螢火蟲客房（七島藺燈籠設計）」最容易的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，為梯田帶來初春甦醒與鎮上三月下旬的櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著冬霜融化，梯田準備迎接春季蓄水，由布院河畔亦於三月下旬點亮粉櫻與金黃油菜花。餐廳則端出鮮嫩春筍與山野菜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "棚田露台晨間品茗",
+          "scope": "on-property",
+          "detail": "於隈研吾打造的長形農家木廊細品熱茶，靜賞春光緩緩爬上由布岳。"
+        },
+        {
+          "title": "大分川櫻花與油菜花散策",
+          "scope": "nearby-cultural",
+          "detail": "三月下旬進鎮 10 分鐘，欣賞櫻樹與油菜花映襯雙峰的春日絕景。"
+        },
+        {
+          "title": "由布院懷舊觀光馬車（辻馬車）",
+          "scope": "nearby-cultural",
+          "detail": "搭乘優雅馬車慢遊春季古寺與鄉間田園小徑。"
+        }
+      ],
+      "insiderTip": "免費的「界 當地樂」稻草編織體驗於春季名額搶手，建議訂房同時即先預約。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–19°C 氣候迎來由布院四月初滿開櫻花，棚田露台亦洋溢清朗春陽。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月上旬金鱗湖與盆地迎來極盛櫻花，界 由布院門外的梯田亦展開春耕整地。清朗山氣讓於由布岳下享受露天泡湯格外舒心。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "上午 8:00 前抵達湖畔，搶在一日遊客湧入前拍攝滿開櫻影。"
+        },
+        {
+          "title": "春日晴空露天溫泉",
+          "scope": "on-property",
+          "detail": "浸潤於柔滑由布院溫泉，四周盡是初綻嫩芽的山林綠意。"
+        },
+        {
+          "title": "春季大分會席晚宴",
+          "scope": "on-property",
+          "detail": "以山野菜、豐後牛與在地地酒歡慶春日豐收。"
+        }
+      ],
+      "insiderTip": "四月請提前 4 至 6 個月訂房，並避開 4 月 29 日至 5 月 5 日的黃金週車潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–23°C 的晴暖日子將蓄水後的梯田化作倒映天光的絕美水鏡。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "五月是界 由布院最上鏡的季節之一：剛完成蓄水的梯田宛如一面面巨型水鏡，在隈研吾木廊前完美倒映由布岳、流雲與粉紅晚霞，嫩綠秧苗亦隨之萌發。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "棚田露台「水鏡梯田」日落鑑賞",
+          "scope": "on-property",
+          "detail": "靜賞由布岳與粉紫暮色倒映於蓄水梯田的震撼畫面。"
+        },
+        {
+          "title": "由布岳春季稜線健行",
+          "scope": "nearby-cultural",
+          "detail": "於清朗微風的五月晴日挑戰鄰近的「豐後富士」登山步道。"
+        },
+        {
+          "title": "登山後露天溫泉與冰鎮大分臭橙飲",
+          "scope": "on-property",
+          "detail": "浸潤柔滑礦泉後，於酒廊暢飲清爽的大分柑橘特調。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，既能捕捉水鏡梯田絕景，又可避開黃金週人潮。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 16–25°C 梅雨季為梯田注入鮮翠綠意並帶來野生螢火蟲，惟豪雨限制戶外行程。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月梅雨將剛插秧的梯田染成鮮活翡翠，黃昏時分水岸更可見野生螢火蟲閃爍——與界 由布院招牌「螢火蟲客房」內以七島藺編織的微光燈籠遙相呼應。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "螢火蟲客房入住與黃昏梯田尋螢",
+          "scope": "on-property",
+          "detail": "結合梯田畔飛舞的初夏野螢與房內招牌七島藺微光燈籠，感受雙重詩意。"
+        },
+        {
+          "title": "雨日露天溫泉與圖書酒廊",
+          "scope": "on-property",
+          "detail": "於設有遮蔽的湯屋內，靜聽細雨橫掃翠綠梯田。"
+        },
+        {
+          "title": "界 當地樂：稻草繩編織體驗",
+          "scope": "on-property",
+          "detail": "留守乾爽室內，親手編織大分傳統祈福御守。"
+        }
+      ],
+      "insiderTip": "六月房價為全年最親民時段，適合於靜謐雨聲中細味隈研吾建築與翠綠梯田。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 20–29°C 氣候伴隨月初梅雨與田間昆蟲，白天略顯悶熱，惟高原夜晚較平地城市涼爽。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "七月高聳翠綠的稻浪在高原微風中搖曳生姿，入夜後伴隨蛙鳴蟲聲於放晴夏空下泡湯，充滿原汁原味的日本田園夏夜情調。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "俯瞰綠浪梯田的暮色露天溫泉",
+          "scope": "on-property",
+          "detail": "日落後伴隨拂過稻浪的高原涼風，悠然享受露天暖湯。"
+        },
+        {
+          "title": "夏季大分會席晚宴",
+          "scope": "on-property",
+          "detail": "品嚐夏季時蔬、豐後水道鮮魚與冰鎮大分清酒。"
+        },
+        {
+          "title": "山並公路高原兜風避暑",
+          "scope": "nearby-cultural",
+          "detail": "往南駕車 30 分鐘深入涼爽的九重高原，逃離正午濕氣。"
+        }
+      ],
+      "insiderTip": "七、八月灌溉梯田周邊自然吸引夏季昆蟲，黃昏時分務必隨手關妥別墅露台拉門。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖的 21–30°C 高原氣候遠比 35°C 九州平地舒爽，坐擁繁茂綠稻與八月下旬由布院電影節。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "盛夏翠綠梯田在清朗高原晴空下長至最高，成為逃離平地酷暑的絕佳避風港。八月下旬鎮上亦迎來獨立影展「由布院電影節」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布院電影節放映",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬進鎮參與日本歷史最悠久的獨立影展。"
+        },
+        {
+          "title": "星夜露天溫泉暖浴",
+          "scope": "on-property",
+          "detail": "於 21°C 清涼高原夏夜仰望璀璨星座。"
+        },
+        {
+          "title": "濃蔭棚田露台晨間咖啡",
+          "scope": "on-property",
+          "detail": "趁正午烈日前，靜看晨霧自茂密綠稻間緩緩升起。"
+        }
+      ],
+      "insiderTip": "八月請密切留意九州颱風預報，並為 JR 由布院之森或高速巴士預留彈性接駁方案。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（16–26°C），月初雖有颱風風險，但九月下旬梯田轉為耀眼金黃稻浪。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "九月中下旬，隈研吾木廊外的梯田結實纍纍、化作隨風搖曳的金黃稻海——在暑濕終於消散之際，呈現最令人屏息的秋收序曲。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "棚田露台金黃稻浪鑑賞",
+          "scope": "on-property",
+          "detail": "趁秋收收割前，飽覽金黃稻穗在由布岳下翻湧的壯麗景致。"
+        },
+        {
+          "title": "初秋大分臭橙會席晚宴",
+          "scope": "on-property",
+          "detail": "品嚐清香青臭橙搭配初秋蕈菇與山野珍味。"
+        },
+        {
+          "title": "金鱗湖與鎮上藝廊平季漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁平季人潮稀少，從容細逛由布院手作工藝店與咖啡館。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，既可搶拍收割前的金黃梯田，又享較低颱風風險與親民房價。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 10–20°C 晴日降雨稀少，帶來金黃秋收景致、盆地朝霧與絕佳露天泡湯氣候。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月梯田迎來豐收收割，山谷亦瀰漫清朗的清晨朝霧。由布岳山坡閃耀銀白芒草，館內則端出大分秋栗、蕈菇與山野佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日出朝霧鑑賞與露天溫泉",
+          "scope": "on-property",
+          "detail": "一邊浸潤熱湯，一邊靜看金色晨霧緩緩流過收割後的梯田。"
+        },
+        {
+          "title": "秋收山野會席晚宴",
+          "scope": "on-property",
+          "detail": "品嚐風味濃郁的大分野味、根莖時蔬與當季新米。"
+        },
+        {
+          "title": "狹霧台展望台與九重芒草原自駕",
+          "scope": "nearby-cultural",
+          "detail": "短程兜風欣賞鋪滿火山坡地的金黃芒草海。"
+        }
+      ],
+      "insiderTip": "十月週末請提前 4 至 6 個月訂房——獨棟「梯田離館」永遠最先售罄。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 4–15°C 日子將由布岳山麓與金鱗湖染成極盛緋紅，並伴隨夢幻清晨朝霧。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬將梯田背後的群山染成緋紅與琥珀。清冷空氣讓交替享受露天溫泉、酒廊熱茶與清晨金鱗湖漫步令人回味無窮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨紅葉與朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 搶在觀光巴士抵達前，獨賞紅楓倒映湖面晨霧。"
+        },
+        {
+          "title": "眺望秋色由布岳的露天溫泉",
+          "scope": "on-property",
+          "detail": "浸潤於熱氣騰騰的由布院溫泉，凝望五彩斑斕的秋日山脊。"
+        },
+        {
+          "title": "界 當地樂：秋收新稻草編織體驗",
+          "scope": "on-property",
+          "detail": "以梯田剛收割的清香新稻草，親手編織傳統祈福御守。"
+        }
+      ],
+      "insiderTip": "由布院楓紅較京都更早見頃，十一月上中旬務必提前 6 至 9 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 0–9°C 氣候於 12 月 1 日正式點亮「梯田冬日點燈」，與熱騰騰冬日溫泉相得益彰。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "12 月 1 日起，界 由布院每晚（18:00–21:30）點亮招牌的「梯田冬日點燈」，在霜冷冬夜裡以溫暖金光勾勒出休耕梯田的優雅層次。",
+      "oneTimeEvents": [
+        {
+          "title": "梯田冬日點燈（Winter Lights on the Rice Terraces）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "館內梯田每晚 18:00–21:30 登場的夢幻夜間點燈。"
+        },
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「梯田冬日點燈」開跑首月鑑賞",
+          "scope": "on-property",
+          "detail": "於棚田露台啜飲溫熱大分清酒，靜賞燈火照亮霜降梯田。"
+        },
+        {
+          "title": "霜冷空氣中的露天溫泉",
+          "scope": "on-property",
+          "detail": "感受冰冷十二月山氣與柔滑由布院熱湯的極致療癒。"
+        },
+        {
+          "title": "冬季野味會席晚宴",
+          "scope": "on-property",
+          "detail": "以濃郁的大分野豬肉、鹿肉與冬季根莖時蔬溫暖歲末。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）既可避開跨年週加價潮，又能以低人潮獨享梯田冬日點燈。"
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 244,
+  "hotelName": "K5",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Housed inside a landmark 1923 financial-district bank building in Nihonbashi Kabutocho redesigned by Swedish studio Claesson Koivisto Rune, this 20-room micro-complex pairs indigo-dyed fabric canopies and vinyl record players with its refreshed dining and nightlife lineup: CAFE DANCE, MARUYAMA, AKAI BAR, and basement Brooklyn Brewery taproom B. Its creative neighborhood peaks in cherry-blossom spring and crisp autumn, while winter offers cozy vinyl-and-cocktail nights.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver uncrowded Kabutocho café-hopping, cozy evenings at AKAI BAR and B, and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Kabutocho's historic Tokyo Stock Exchange district stays remarkably calm in January, making it effortless to pair K5's cedar-and-concrete rooms with neighboring artisanal bakeries (Bank, Ease) and New Year visits to Koami Shrine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Cocktails at AKAI BAR",
+          "scope": "on-property",
+          "detail": "Settle into K5's moody, crimson-accented bar for seasonal botanical cocktails and curated music."
+        },
+        {
+          "title": "Craft Beer & Tacos at Basement Taproom B",
+          "scope": "on-property",
+          "detail": "Head downstairs to Brooklyn Brewery's flagship Tokyo taproom for fresh pours in a vaulted 1923 cellar."
+        },
+        {
+          "title": "Koami Shrine New Year Fortune Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to wash coins for prosperity at Nihonbashi's beloved Edo-era money-blessing shrine."
+        }
+      ],
+      "insiderTip": "Note that K5's dining lineup refreshed in 2025 (replacing Caveman, Ao, and Switch Coffee with CAFE DANCE, MARUYAMA, AKAI BAR, and B); book MARUYAMA ahead for dinner."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer tranquil boutique stays, vinyl-listening evenings in the K5 Loft, and easy access to Nihonbashi's historic department stores.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Kabutocho's craft chocolatiers (including teal and Ease) shine for February Valentine's season right around the corner from K5, while CAFE DANCE pours warm specialty coffee amid lush indoor plants.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Coffee & Pastries at CAFE DANCE",
+          "scope": "on-property",
+          "detail": "Start crisp winter mornings in the plant-filled 1923 banking hall with specialty coffee."
+        },
+        {
+          "title": "Kabutocho Bakery & Chocolate Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 2 minutes to Patisserie Ease, Bank bakery, and teal chocolate shop in revitalized historic vaults."
+        }
+      ],
+      "insiderTip": "Book the K5 Loft (80 sqm) on the top floor for soaring ceilings, a freestanding sculptural tub, and a curated vinyl record collection."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) ignite the Nihonbashi Sakura Festival and Edo Sakura-dori just 8 minutes away on foot.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-to-late March brings pink-lit historic stone columns along Nihonbashi's Edo Sakura-dori and blooming cherry trees along the nearby Nihonbashi River and Sumida River banks.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nihonbashi Sakura Festival Evening Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes west to see glowing cherry blossoms framing historic merchant landmarks."
+        },
+        {
+          "title": "Seasonal Dinner at MARUYAMA",
+          "scope": "on-property",
+          "detail": "Dine in K5's atmospheric ground-floor restaurant on inventive spring Japanese-accented plates."
+        }
+      ],
+      "insiderTip": "With only 20 rooms, book late-March and early-April stays at least 4 months in advance."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak cherry blossoms along the Sumida River and Kiyosumi-Shirakawa's canal cafés just across the bridge.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms along the Sumida River and inside Kiyosumi Garden (10 minutes east), making K5 an ideal spring base for Tokyo's east-side design and coffee culture.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kiyosumi-Shirakawa Coffee & Museum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross the Sumida River to visit the Museum of Contemporary Art Tokyo and indie roasteries."
+        },
+        {
+          "title": "In-Room Vinyl & Indigo Canopy Lounging",
+          "scope": "on-property",
+          "detail": "Unwind between spring walks spinning records inside Claesson Koivisto Rune's serene timber rooms."
+        }
+      ],
+      "insiderTip": "Use Kayabacho Station (3 minutes away) or Nihonbashi Station (5 minutes) for direct subway access to Ginza, Roppongi, and Asakusa."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes strolling Kabutocho's revitalized financial lanes and Nihonbashi's artisan craft shops effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mild May evenings bring lively outdoor energy to Kabutocho's natural wine bars, craft beer taprooms, and canal-side walkways.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nihonbashi 300-Year-Old Craft Shop Trail",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to visit Ozu Washi paper, Kiya knives, and traditional dashi purveyors."
+        },
+        {
+          "title": "Evening Vinyl & Cocktails at AKAI BAR",
+          "scope": "on-property",
+          "detail": "End mild May days with inventive drinks in K5's intimate 1923-bank lounge."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm café mornings and easy MARUYAMA reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen neighborhood walks, though K5's self-contained café, restaurant, bar, and taproom keep stays cozy.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "With CAFE DANCE, MARUYAMA, AKAI BAR, and B all under one historic roof, K5 turns rainy June days into an effortless architectural and culinary cocoon.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Artizon Museum Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to Kyobashi's acclaimed modern art museum for Impressionist and Japanese works."
+        },
+        {
+          "title": "All-In-One K5 Culinary Crawl",
+          "scope": "on-property",
+          "detail": "Move from morning coffee at CAFE DANCE to cellar craft beer at B and nightcaps at AKAI BAR without an umbrella."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy is the best time to snag the sought-after K5 Loft or Junior Suite."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though nearby ECO EDO Nihonbashi wind-bells and B's cool basement taproom offer relief.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Neighboring Nihonbashi celebrates ECO EDO with chiming glass wind-bells and goldfish lanterns, while K5's vaulted basement taproom B stays refreshingly cool.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chilled Craft Beer Flight at B",
+          "scope": "on-property",
+          "detail": "Escape July humidity in the cool basement taproom with crisp Brooklyn Brewery lagers and tacos."
+        },
+        {
+          "title": "ECO EDO Nihonbashi Wind-Bell Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes west at dusk to hear hundreds of glass Edo wind-bells chiming at Fukutoku Shrine."
+        }
+      ],
+      "insiderTip": "Schedule any neighborhood bakery runs before 9:30 AM in July to beat midday heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Kabutocho's financial district turns blissfully quiet during Obon.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "With surrounding brokerages quiet during mid-August Obon, K5's 20 serene rooms and indoor cafés feel like a private design sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Iced Coffee & Reading at CAFE DANCE",
+          "scope": "on-property",
+          "detail": "Cool down amid indoor greenery and Swedish-Japanese minimalist design during peak afternoon heat."
+        },
+        {
+          "title": "Late-Evening Cocktails at AKAI BAR",
+          "scope": "on-property",
+          "detail": "Unwind after dark with inventive summer cocktails and atmospheric vinyl."
+        }
+      ],
+      "insiderTip": "Take taxis directly from Kabutocho to Ginza or Tokyo Station (5 minutes) during midday August heat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum exhibitions and harvest menus open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, MARUYAMA introduces early-autumn seasonal plates and Kabutocho's natural wine bars unveil autumn pours.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at MARUYAMA",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Japanese-inspired cuisine and natural wines in K5's architectural dining room."
+        },
+        {
+          "title": "Mitsui Memorial Museum Rainy-Day Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to explore historic Japanese tea-ceremony art inside the 1929 Mitsui Main Building."
+        }
+      ],
+      "insiderTip": "Keep Tokyo Station Shinkansen schedules (a 10-minute walk west) in mind during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Kabutocho, Nihonbashi, and Kiyosumi-Shirakawa effortless alongside vibrant evening bar scenes.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Kabutocho's 1920s stone facades, making walking between K5, Nihonbashi's historic bridges, and east-side galleries effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kabutocho & Ningyocho Evening Food Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore historic Edo-era sukiyaki houses, artisanal bakeries, and modern natural wine bars on foot."
+        },
+        {
+          "title": "Nihonbashi Canal Boat Cruise",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to Nihonbashi Pier to cruise Tokyo's historic waterways in crisp October sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead—with just 20 rooms, K5 sells out quickly during peak autumn travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden autumn foliage at nearby Kiyosumi Garden and Marunouchi with cozy vinyl-and-cocktail evenings.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kiyosumi Garden's stepping-stone pond glows with autumn maples 10 minutes east, while Nihonbashi and Marunouchi switch on their champagne-gold winter lights mid-month.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kiyosumi Garden Autumn Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross the Sumida River to stroll one of Tokyo's most serene Meiji-era landscape gardens."
+        },
+        {
+          "title": "Fireside-Vibe Cocktails at AKAI BAR",
+          "scope": "on-property",
+          "detail": "Warm up after crisp evening walks with seasonal autumn cocktails in K5's intimate lounge."
+        }
+      ],
+      "insiderTip": "Request a K5 Room or Junior Suite on the upper floors for the best natural light streaming through the 1923 industrial windows."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver festive holiday ambiance across Nihonbashi and Marunouchi alongside cozy nights at MARUYAMA, AKAI BAR, and B.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Kabutocho's bakeries and chocolatiers showcase festive stollen and holiday pastries, while Nihonbashi and Marunouchi (10 minutes west) glow with winter illuminations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at MARUYAMA & Nightcaps at AKAI BAR",
+          "scope": "on-property",
+          "detail": "Celebrate December with seasonal winter courses and inventive cocktails inside the 1923 bank."
+        },
+        {
+          "title": "Marunouchi & Nihonbashi Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to stroll Tokyo's most elegant champagne-gold holiday avenues."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full holiday charm and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

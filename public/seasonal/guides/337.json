@@ -1,0 +1,480 @@
+{
+  "hotelId": 337,
+  "hotelName": "FUFU Tokyo Ginza",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Opened in November 2025 directly connected to Ginza-itchome Station, FUFU Tokyo Ginza brings authentic ryokan serenity to the heart of Tokyo with 34 wood-and-shoji suites—every one featuring a private natural hot spring bath sourced from Atami—plus top-floor Rooftop Lounge YUSORA with individual Atami onsen footbaths, 12th-floor GINZA GAYU, and B1F SUSHI GINGA. Its urban-onsen rhythm peaks in crisp spring and autumn, while cold winter air elevates private hot spring soaking.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) elevate soaking in private Atami-sourced hot spring baths and YUSORA's rooftop onsen footbaths with calm post-holiday occupancy.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Following Tokugawa Ieyasu's Edo-period tradition of transporting Atami thermal water to Tokyo, every suite bath and YUSORA's rooftop footbaths steam invitingly in crisp January air, paired with winter kaiseki at GINZA GAYU.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rooftop Lounge YUSORA Footbath & Free-Flow Drinks",
+          "scope": "on-property",
+          "detail": "Soak your feet in natural Atami hot spring water on a secluded daybed with complimentary drinks (4:00–8:00 PM)."
+        },
+        {
+          "title": "12th-Floor Winter Kaiseki at GINZA GAYU",
+          "scope": "on-property",
+          "detail": "Savor seasonal Japanese haute cuisine served on artisanal tableware in complete privacy."
+        },
+        {
+          "title": "Intimate Winter Omakase at SUSHI GINGA",
+          "scope": "on-property",
+          "detail": "Descend to B1F for precision Edomae sushi highlighting peak winter Toyosu seafood."
+        }
+      ],
+      "insiderTip": "Take advantage of the direct underground connection to Exit 6 of Ginza-itchome Station (Yurakucho Line) for effortless, coat-optional winter arrivals."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded 34-suite exclusivity, restorative Atami hot-spring soaking, and easy strolls through Ginza's flagship galleries.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Cold February winds make sliding open your suite's yukimi-shoji screens to feel crisp air while immersed in steaming Atami hot spring water deeply restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Suite Atami Onsen & Shoji Bathing",
+          "scope": "on-property",
+          "detail": "Enjoy mineral-rich Atami thermal water privately in your room after browsing Ginza's winter boutiques."
+        },
+        {
+          "title": "Artizon Museum & Kyobashi Gallery Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 4 minutes north to Kyobashi's acclaimed modern art museum and antique galleries."
+        }
+      ],
+      "insiderTip": "Request a room on a private-dining-eligible floor if you prefer enjoying GINZA GAYU's seasonal courses in complete in-room seclusion."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Yaesu Sakura-dori and Ginza's leafy avenues alongside breezy rooftop footbaths.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites Yaesu Sakura-dori (5 minutes north) and Hibiya Park with blooming cherry trees, while GINZA GAYU introduces spring bamboo shoots, wild herbs, and sea bream.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yaesu Sakura-dori & Ginza Spring Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to stroll beneath blooming cherry tunnels before returning for a rooftop footbath."
+        },
+        {
+          "title": "Spring Kaiseki Dinner at GINZA GAYU",
+          "scope": "on-property",
+          "detail": "Celebrate Japan's spring harvest with playful, multi-sensory Japanese courses on the 12th floor."
+        }
+      ],
+      "insiderTip": "With only 34 suites, book late-March and early-April stays 4 to 6 months ahead for sakura season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) make YUSORA's open-air rooftop garden footbaths and Ginza's weekend pedestrian Chuo-dori strolling effortless.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mild April breezes make lounging on YUSORA's tree-lined rooftop daybeds with free-flowing evening drinks and warm Atami footbaths one of Tokyo's most distinctive luxury experiences.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Golden-Hour Rooftop Footbath at YUSORA",
+          "scope": "on-property",
+          "detail": "Unwind beneath the open Ginza sky from 4:00 PM to 8:00 PM with complimentary drinks and music."
+        },
+        {
+          "title": "Kabukiza Theatre & Tsukiji Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east for a single-act kabuki performance or fresh Tsukiji market seafood."
+        }
+      ],
+      "insiderTip": "Reserve SUSHI GINGA's intimate B1F counter when booking your room, as seating is strictly limited."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush greenery in YUSORA's rooftop garden and effortless Ginza strolling once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fresh May greenery rustles across the rooftop garden and interior courtyard, creating a tranquil forest-like oasis right in Ginza 1-chome.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Rooftop Coffee & Footbath at YUSORA",
+          "scope": "on-property",
+          "detail": "Start mild May mornings at 7:00 AM surrounded by rooftop trees before Ginza's boutiques open."
+        },
+        {
+          "title": "Ginza Flagship & Craft Gallery Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Ginza Six, Itoya flagship stationery, and Shiseido Gallery steps from the hotel."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer serene ryokan pacing and easy dining reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) limit rooftop garden lounging, though direct subway access and private in-room onsen keep stays blissful.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Direct basement access to Ginza-itchome Station lets you explore Tokyo completely umbrella-free, returning to a private Atami hot spring bath inside your timber-scented suite.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day In-Room Atami Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Listen to steady June rain through yukimi-shoji screens while soaking in natural hot spring water."
+        },
+        {
+          "title": "Indoor Ginza Depachika & Gallery Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Duck into Ginza's air-conditioned flagship department stores and art galleries steps away."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing larger 100+ sqm suites noticeably easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring cool indoor sushi at SUSHI GINGA and breezy post-sunset rooftop drinks.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "GINZA GAYU serves chilled summer kaiseki featuring river sweetfish (ayu) and summer vegetables, while YUSORA stays open until 11:00 PM for cool post-sunset rooftop relaxation.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Omakase at SUSHI GINGA",
+          "scope": "on-property",
+          "detail": "Cool down in the intimate B1F sushi sanctuary with seasonal summer fish and chilled sake."
+        },
+        {
+          "title": "Late-Night Rooftop Breeze at YUSORA",
+          "scope": "on-property",
+          "detail": "Visit the rooftop garden after dark (open until 11:00 PM) when Ginza's summer heat eases."
+        }
+      ],
+      "insiderTip": "Use the direct Ginza-itchome Station connection during midday July heat to move around Tokyo in air-conditioned comfort."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 34-suite urban ryokan into a quiet, cool sanctuary.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Kabukiza Theatre hosts its popular August Noryo (cool evening) Kabuki program 10 minutes away, while FUFU's serene wood-scented suites offer hushed air-conditioned calm.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Slow In-Room Breakfast & Private Onsen",
+          "scope": "on-property",
+          "detail": "Enjoy a leisurely Japanese morning in cool indoor comfort before midday heat peaks."
+        },
+        {
+          "title": "Single-Act Noryo Kabuki at Kabukiza",
+          "scope": "nearby-cultural",
+          "detail": "Escape peak afternoon heat inside Tokyo's historic kabuki theater 10 minutes away."
+        }
+      ],
+      "insiderTip": "Schedule any Ginza walking before 9:00 AM or after 6:00 PM in August to avoid intense midday humidity."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit rooftop reliability at YUSORA, though early-autumn kaiseki and museum exhibitions open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, GINZA GAYU introduces early-autumn mushrooms and chestnuts while Ginza's boutiques launch autumn-winter collections.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki at GINZA GAYU",
+          "scope": "on-property",
+          "detail": "Taste the seasonal shift toward autumn Japanese harvest ingredients on the 12th floor."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep rooftop footbath plans flexible in September; your private in-room Atami onsen is always ready regardless of weather."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes YUSORA's rooftop onsen footbaths, Ginza's Autumn Festival, and peak matsutake kaiseki extraordinary.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crisp 20°C evenings make YUSORA's warm Atami footbaths and free-flow drinks sublime, while GINZA GAYU celebrates peak autumn matsutake mushrooms and seasonal seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake Kaiseki at GINZA GAYU",
+          "scope": "on-property",
+          "detail": "Indulge in peak autumn Japanese delicacies paired with curated sake 12 floors above Ginza."
+        },
+        {
+          "title": "Autumn Ginza Chakai & Chuo-dori Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to experience open-air tea ceremonies and weekend pedestrian strolling."
+        }
+      ],
+      "insiderTip": "Book October stays 4 months ahead—with just 34 rooms, FUFU Tokyo Ginza sells out quickly during peak autumn travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden ginkgo foliage in Marunouchi and Hibiya Park with steaming rooftop footbaths and early Ginza lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crisp November air elevates both YUSORA's rooftop hot-spring footbaths and private suite baths, while nearby Marunouchi and Ginza glow with golden ginkgos and early winter illuminations.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Crisp Evening Rooftop Footbath at YUSORA",
+          "scope": "on-property",
+          "detail": "Warm your feet in Atami thermal water under dry November skies with complimentary evening drinks."
+        },
+        {
+          "title": "Marunouchi & Hibiya Park Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to admire golden ginkgo boulevards and sparkling champagne-gold lights."
+        }
+      ],
+      "insiderTip": "Pair a 2-night stay at FUFU Tokyo Ginza with FUFU Hakone or FUFU Atami—the concierge can seamlessly coordinate luggage forwarding between properties."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) pair Ginza's dazzling holiday window displays with steaming private Atami hot spring baths and festive winter kaiseki.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Ginza's luxury flagships illuminate Chuo-dori just 2 minutes away, while FUFU Tokyo Ginza offers a serene, wood-scented ryokan sanctuary with winter solstice yuzu-scented warmth and celebratory year-end kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ginza Holiday Window Walk & Private Onsen",
+          "scope": "on-property",
+          "detail": "Stroll Ginza's sparkling holiday avenues before melting away winter chill in your private Atami bath."
+        },
+        {
+          "title": "Year-End Kaiseki at GINZA GAYU or SUSHI GINGA",
+          "scope": "on-property",
+          "detail": "Celebrate December with winter seafood delicacies and fine sake in intimate Ginza elegance."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Ginza holiday glamour and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

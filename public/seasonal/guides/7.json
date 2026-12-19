@@ -1,0 +1,519 @@
+{
+  "hotelId": 7,
+  "hotelName": "Hoshinoya Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A 17-story contemporary ryokan tower in Otemachi where guests slip off their shoes at the cypress genkan, Hoshinoya Tokyo features tatami-floored corridors, floor-exclusive Ochanoma Lounges, Nippon Cuisine dining, and a dramatic 17th-floor open-air natural hot spring pumped from 1,500 meters below Tokyo. Its cultural rhythm peaks in spring and autumn, while crisp winter air elevates the rooftop onsen and exclusive seasonal stays.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, dry winter days (2 to 10°C, low rain) make soaking in the 17th-floor open-air Otemachi Onsen under cold winter skies unforgettable, paired with exclusive winter stays.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Salty, mineral-rich natural hot spring water steams beneath the open winter sky on the 17th floor. Exclusive winter programs include the Onsen Fortune Stay (through Feb 2) and Post-Bath Delight matcha-drizzled artisanal ice cream (through Feb 28), alongside the 2026 Winter Limited Menu at Main Dining.",
+      "oneTimeEvents": [
+        {
+          "title": "Onsen Fortune Stay",
+          "startDate": "2026-12-21",
+          "endDate": "2027-02-02",
+          "note": "On-property Edo-culture purification stay inviting New Year good fortune."
+        },
+        {
+          "title": "Post-Bath Delight",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "On-property artisanal ice cream with bittersweet matcha served after soaking in the hot spring."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "17th-Floor Open-Air Otemachi Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in natural 1,500-meter-deep thermal water while cold, crisp winter air drifts through the open ceiling."
+        },
+        {
+          "title": "Main Dining Winter 'Lost Flavors' Dinner",
+          "scope": "on-property",
+          "detail": "Experience modern Nippon Cuisine reimagining traditional Japanese home recipes with winter seafood."
+        },
+        {
+          "title": "Morning Kenjutsu Practice on the Rooftop",
+          "scope": "on-property",
+          "detail": "Train in Edo-period swordsmanship and deep breathing 160 meters above the winter skyline."
+        }
+      ],
+      "insiderTip": "Book Main Dining dinner and Morning Kenjutsu via the Hoshinoya online portal immediately after reserving your room, as seating is strictly limited."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) combine peak open-air onsen soaking with the launch of Hoshinoya Tokyo's Signature Spring Stay.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "On February 1, 2027, Hoshinoya Tokyo launches its Signature Spring Stay featuring Negima-nabe (bluefin tuna and leek hot pot), a private Mushakouji-senke tea ceremony, seasonal flower box arranging, and private access to the top-floor hot spring.",
+      "oneTimeEvents": [
+        {
+          "title": "Signature Spring Stay",
+          "startDate": "2027-02-01",
+          "endDate": "2027-03-14",
+          "note": "On-property early-spring cultural immersion with private tea ceremony and private onsen access."
+        },
+        {
+          "title": "Post-Bath Delight",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "Final month for post-onsen artisanal ice cream drizzled with bittersweet matcha."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Signature Spring Stay Private Tea & Onsen",
+          "scope": "on-property",
+          "detail": "Arrange early-spring blooms in a paulownia box and enjoy private top-floor hot spring meditation."
+        },
+        {
+          "title": "Taste of Edo at Dusk",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary seasonal sake and Edo-inspired bites each evening in the tatami lounge."
+        }
+      ],
+      "insiderTip": "Reserve the Signature Spring Stay at least 21 days in advance, as it is limited to just one party of 1–3 guests per day."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) pair private Edo River Cruises from nearby Nihonbashi Wharf with late-March cherry blossoms along the Imperial Palace moat.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Signature Spring Stay runs through March 14, followed by late-March cherry blossoms blooming along Nihonbashi and the Imperial Palace's Chidorigafuchi Moat just 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Signature Spring Stay",
+          "startDate": "2027-02-01",
+          "endDate": "2027-03-14",
+          "note": "Final two weeks of the early-spring private tea ceremony and hot spring program."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Rickshaw Sakura Tour",
+          "scope": "concierge-access",
+          "detail": "Depart directly from the ryokan's front gate by curated rickshaw through historic Nihonbashi and palace streets."
+        },
+        {
+          "title": "Art of Seasonal Fragrance (Kodo)",
+          "scope": "on-property",
+          "detail": "Experience the Edo-period art of incense appreciation followed by a hot spring soak and sachet gift."
+        }
+      ],
+      "insiderTip": "Book a Kiku Corner Room for extra tatami space and a generous sofa lounge area—ideal for longer spring stays."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) shine on open-air Tokyo River Cruises beneath blooming riverside sakura and tranquil tatami-floored ryokan calm.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms along the Kanda and Sumida rivers, best admired from Hoshinoya's private Tokyo River Cruise departing nearby Nihonbashi Wharf.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Edo River Cruise from Nihonbashi Wharf",
+          "scope": "concierge-access",
+          "detail": "Glide beneath historic bridges and blooming spring trees while tasting flavors of Kanda and Ningyocho."
+        },
+        {
+          "title": "An Evening of Traditional Music",
+          "scope": "on-property",
+          "detail": "Listen to complimentary live performances of ancient Japanese festival and Shinto instruments."
+        }
+      ],
+      "insiderTip": "Note that each floor's Ochanoma Lounge offers complimentary seasonal wagashi, matcha, and snacks 24 hours a day—perfect after a morning sakura walk."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes rooftop Morning Kenjutsu and open-air river cruises effortless once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Mild May skies elevate rooftop swordsmanship sessions 160 meters above Otemachi, while fresh spring greenery blankets the nearby Imperial Palace East Gardens.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Japanese Tea Ceremony Workshop",
+          "scope": "on-property",
+          "detail": "Learn to whisk matcha and appreciate seasonal sweets in a serene tatami setting."
+        },
+        {
+          "title": "Seasonal Miniature Garden Making",
+          "scope": "on-property",
+          "detail": "Craft your own Edo-inspired Japanese miniature garden inside the ryokan."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer hushed Ochanoma Lounges and quiet onsen hours."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) limit outdoor sightseeing, though the self-contained ryokan tower shines as a serene rainy-day cocoon.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Raindrops fall softly through the 17th-floor open-air onsen ceiling, creating a deeply atmospheric sanctuary without ever needing to step outside.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Edo Beauty Stay & Spa Treatment",
+          "scope": "on-property",
+          "detail": "Spend a rainy afternoon exploring Edo-period wellness exercises and restorative spa treatments."
+        },
+        {
+          "title": "Rainy-Day Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Listen to steady rain echo inside the dark-stone 17th-floor bathhouse."
+        }
+      ],
+      "insiderTip": "Slip into the provided kimono-style loungewear immediately upon check-in—you can wear it throughout the entire ryokan, including Main Dining."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though cool tatami floors and evening river breezes offer timeless Edo relief.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cool woven igusa tatami mats naturally regulate indoor comfort, while Main Dining introduces chilled summer Nippon Cuisine courses and refreshing seasonal sake pairings.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Tokyo River Cruise",
+          "scope": "concierge-access",
+          "detail": "Board an open-air boat at Nihonbashi Wharf to catch cool river breezes after sunset."
+        },
+        {
+          "title": "Midnight Otemachi Onsen Soak",
+          "scope": "on-property",
+          "detail": "Visit the top-floor hot spring late at night when summer temperatures dip."
+        }
+      ],
+      "insiderTip": "Take advantage of the ryokan's direct proximity to Otemachi Station's air-conditioned underground network during midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the quiet tatami tower into a cool indoor retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Otemachi's financial district quiet during mid-August Obon, the Digital Detox Stay and in-room spa rituals offer a hushed, restorative urban escape.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Digital Detox Stay & Hokushin Itto Ryu",
+          "scope": "on-property",
+          "detail": "Disconnect from devices and immerse in Edo-period kenjutsu and quiet tatami relaxation."
+        },
+        {
+          "title": "Chilled Sake & Edo Bites at Dusk",
+          "scope": "on-property",
+          "detail": "Unwind indoors with complimentary chilled regional sake and seasonal snacks."
+        }
+      ],
+      "insiderTip": "Order the holistic Japanese breakfast served directly to your room in August so you can enjoy a slow, cool morning."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) make river cruises unpredictable, though autumn harvest flavors and cultural evenings shine indoors.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, harvest moon traditions and early-autumn mushrooms enter Main Dining's Nippon Cuisine tasting menu.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Nippon Cuisine Dinner",
+          "scope": "on-property",
+          "detail": "Savor seasonal fish, autumn vegetables, and artisanal dashi in the intimate basement dining room."
+        },
+        {
+          "title": "Kodo Incense & Hot Spring Evening",
+          "scope": "on-property",
+          "detail": "Pair traditional Edo fragrance appreciation with a relaxing soak during rainy September nights."
+        }
+      ],
+      "insiderTip": "Keep river cruise bookings flexible in September, as heavy typhoon rain can pause Nihonbashi Wharf departures."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) elevates rooftop kenjutsu, open-air river cruises, and steaming 17th-floor onsen soaking.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cooler October nights make the 17th-floor natural hot spring deeply restorative, while Main Dining celebrates peak autumn harvest ingredients.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Edo River Cruise",
+          "scope": "concierge-access",
+          "detail": "Cruise from Nihonbashi Wharf in crisp 20°C sunshine while sampling historic Tokyo flavors."
+        },
+        {
+          "title": "Rooftop Morning Kenjutsu Practice",
+          "scope": "on-property",
+          "detail": "Greet clear autumn mornings 160 meters above Tokyo with guided swordsmanship and breathing."
+        }
+      ],
+      "insiderTip": "Book October stays 4 months in advance, as Hoshinoya Tokyo's 84 rooms fill rapidly during peak autumn travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, crisp autumn days (10 to 17°C, low rain) pair fiery maple foliage in the Imperial Palace Gardens with peak open-air onsen weather.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp, low-humidity skies frame golden ginkgo avenues in neighboring Marunouchi and crimson maples across the Imperial Palace East Gardens, followed by steaming rooftop hot spring soaks.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Imperial Palace & Nihonbashi Autumn Rickshaw",
+          "scope": "concierge-access",
+          "detail": "Ride past golden ginkgo trees and historic merchant avenues wrapped in a cozy blanket."
+        },
+        {
+          "title": "Evening Open-Air Onsen & Sake",
+          "scope": "on-property",
+          "detail": "Warm up in salty natural thermal water after strolling Marunouchi's early winter illuminations."
+        }
+      ],
+      "insiderTip": "Visit the 17th-floor onsen right after 6:00 AM opening for tranquil, crowd-free morning skies."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, crisp winter days (5 to 12°C, low rain) launch Hoshinoya Tokyo's winter Post-Bath Delight and Onsen Fortune Stay with peak rooftop onsen ambiance.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December launches the 2026 Winter Limited Menu at Main Dining, Post-Bath Delight (Dec 2–Feb 28), and the Onsen Fortune Stay (starting Dec 21) to purify mind and body ahead of the New Year.",
+      "oneTimeEvents": [
+        {
+          "title": "Onsen Fortune Stay",
+          "startDate": "2026-12-21",
+          "endDate": "2027-02-02",
+          "note": "On-property Edo-culture winter purification stay inviting New Year good fortune."
+        },
+        {
+          "title": "Post-Bath Delight",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "On-property artisanal ice cream with bittersweet matcha served after the natural hot spring."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Onsen & Matcha Ice Cream Ritual",
+          "scope": "on-property",
+          "detail": "Step out of the steaming 17th-floor hot spring to savor Post-Bath Delight artisanal ice cream."
+        },
+        {
+          "title": "Year-End Nippon Cuisine Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate winter with Main Dining's seasonal 'Lost Flavors of Japanese Home Recipes' course."
+        }
+      ],
+      "insiderTip": "Target early-to-mid December for peaceful winter onsen soaking before December 28–January 3 holiday rates surge."
+    }
+  }
+}

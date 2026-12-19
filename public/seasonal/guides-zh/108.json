@@ -1,0 +1,417 @@
+{
+  "hotelId": 108,
+  "hotelName": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
+  "city": "橫濱",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "將檀香山傳奇海島待客之道引入橫濱港未來 21 水岸，橫濱卡哈拉度假飯店以裝飾藝術（Art Deco）水晶吊燈華麗美學，結合 Ristorante OZIO 義式美饌、日本料理「濱（HANAGOYOMI）」、鐵板燒「濱（HAMA）」、THE KAHALA Lounge 招牌摩天輪下午茶與靜謐室內泳池水療。其港濱節奏於春日櫻花與清朗深秋步入巔峰，冬日則迎來中華街農曆新年與璀璨港灣燈海。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的港濱冬日（3至10°C，降雨偏低）帶來澄澈橫濱港景致、「濱」冬季旬華午宴與平緩的年後房價。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "日本料理「濱（HANAGOYOMI）」於俯瞰水景庭園的私人包廂供應冬春限定「旬華」套餐，THE KAHALA Lounge 則於每週五晚間舉辦 Aloha Friday Night 與週六大廳呼拉舞演出。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Spa 20 公尺恆溫泳池與活力水療池",
+          "scope": "on-property",
+          "detail": "於水晶光影映照的室內泳池暢遊，並於乾蒸桑拿俯瞰港未來徹底暖身。"
+        },
+        {
+          "title": "日本料理「濱（HANAGOYOMI）」私人包廂懷石",
+          "scope": "on-property",
+          "detail": "伴隨靜謐水盤景致，細品神奈川冬季鮮魚與細膩高湯料理。"
+        },
+        {
+          "title": "週六大廳呼拉舞與夏威夷特調雞尾酒",
+          "scope": "on-property",
+          "detail": "於 14 樓高空酒廊欣賞現場呼拉舞與熱帶調酒，瞬間驅散一月寒意。"
+        }
+      ],
+      "insiderTip": "建議預訂高樓層海港景客房（Harbor View），於澄澈冬空下欣賞郵輪、臨港公園與橫濱海灣大橋的璀璨燈火。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷晴空（3至11°C，降雨偏低）適逢橫濱中華街熱鬧的農曆春節慶典與三溪園芬芳早梅盛開。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "向南 10 分鐘車程的橫濱中華街於農曆新年上演舞龍舞獅、花燈遊行與雜技表演，三溪園 600 株梅樹亦於古塔旁芬芳綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "橫濱中華街農曆春節大遊行",
+          "scope": "nearby-cultural",
+          "detail": "親身體驗全日本規模最盛大的中華街春節舞龍舞獅與紅燈籠慶典。"
+        },
+        {
+          "title": "Ristorante OZIO 義式冬日饗宴",
+          "scope": "on-property",
+          "detail": "落座雕塑感十足的貝殼造型包廂，品嚐創意冬季義式料理與醇厚佳釀。"
+        }
+      ],
+      "insiderTip": "飯店一樓 THE KAHALA Collection 精品店販售的招牌「夏威夷果仁巧克力」極易完售，建議一早前往選購。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）於三月下旬為港未來櫻花通與三溪園帶來浪漫粉櫻。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬將步行 5 分鐘外的港未來櫻花通與古韻盎然的三溪園化為粉色賞櫻大道，THE KAHALA Lounge 亦同步推出春季下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "港未來櫻花通與臨港公園海濱漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大門即可沿著港灣步道漫步於盛開的春日櫻花樹下。"
+        },
+        {
+          "title": "THE KAHALA 招牌摩天輪下午茶",
+          "scope": "on-property",
+          "detail": "於飯店經典摩天輪造型三層茶架上，細品季節限定春季法式甜點。"
+        }
+      ],
+      "insiderTip": "THE KAHALA 下午茶是橫濱最難訂的午茶席次之一，請務必於開放預約當日立刻搶訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）呈現大岡川與三溪園櫻花滿開盛景，並最適合微風港濱散步。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初三溪園三重塔周邊櫻花步入滿開，山下公園亦展開繽紛的「橫濱花園項鍊（Garden Necklace）」春季花海。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三溪園春日賞櫻古剎之旅",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車 15 分鐘，漫步於垂枝櫻環繞的江戶歷史茶室與古塔之間。"
+        },
+        {
+          "title": "鐵板燒「濱（HAMA）」春季和牛饗宴",
+          "scope": "on-property",
+          "detail": "於摩登海景煎台前，欣賞主廚現場炙烤頂級日本和牛與春季海鮮。"
+        }
+      ],
+      "insiderTip": "春季花季吸引大批東京週末旅客前來橫濱，四月住宿請務必提前 3 至 4 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的港灣氣候（16至23°C，降雨適中）在黃金週過後迎來山下公園與港見丘公園的橫濱玫瑰週。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "橫濱市花「玫瑰」於五月中旬在山下公園與港見丘公園（向南 10 分鐘）步入盛花巔峰，搭配晴朗港灣遊船格外愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山下公園與港見丘公園玫瑰漫步",
+          "scope": "nearby-cultural",
+          "detail": "俯瞰橫濱港景致，穿梭數千株芬芳盛開的春日玫瑰花海。"
+        },
+        {
+          "title": "夏威夷招牌薄煎餅奢華早餐",
+          "scope": "on-property",
+          "detail": "透過客房餐飲或早餐時段，細品卡哈拉傳奇的捲筒薄煎餅佐楓糖奶油。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日水療泳池格外清幽，港濱散步微風宜人。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至25°C，降雨偏高）影響港灣步行，但六月初橫濱開港祭煙火與館內水療依然迷人。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "6 月 2 日橫濱開港祭就在鄰近臨港公園海面施放慶祝煙火，雨日午後則最適合於室內泳池與水療放鬆。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "6 月 2 日橫濱開港祭港灣煙火鑑賞",
+          "scope": "on-property",
+          "detail": "於海港景客房或毗鄰的臨港公園欣賞慶祝橫濱開港的璀璨煙火。"
+        },
+        {
+          "title": "雨日水療與夏威夷 Lomi-Lomi 按摩",
+          "scope": "on-property",
+          "detail": "於六月雨勢中退守館內，體驗海島靈感芳療與活力水療池。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，為預訂寬敞的「尊榮海港景套房（Grand Harbor View Suite）」提供全年最佳機會。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至30°C，降雨偏高）使日間步行吃力，最適合冷氣夏威夷自助饗宴、室內美術館與傍晚海風。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "精選夏日檔期於大宴會廳推出「THE KAHALA 夏威夷自助餐」呈現道地檀香山美味，步行 5 分鐘的橫濱美術館亦提供沁涼藝文庇護。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE KAHALA 夏威夷風情自助饗宴",
+          "scope": "on-property",
+          "detail": "於涼爽宴會廳盡享夏威夷生魚飯（Poke）、蒜香鮮蝦、爐烤肉品與海島甜點。"
+        },
+        {
+          "title": "THE KAHALA Lounge「Aloha Friday Night」調酒",
+          "scope": "on-property",
+          "detail": "於 14 樓高空伴隨現場音樂與冰鎮邁泰調酒，俯瞰閃耀的橫濱港夜景。"
+        }
+      ],
+      "insiderTip": "七月正午高溫時段建議搭乘計程車或港未來線移動，避免步行穿越無遮蔽的水岸廣場。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷暑高溫（25至32°C，降雨偏高）、暑期親子人潮與颱風風險降低日間舒適度，但港未來智慧節兩萬發煙火點亮海灣。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月初「港未來智慧節」於 25 分鐘內在臨港公園海面密集施放 20,000 發煙火，就在卡哈拉海港景客房窗外壯觀綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "港未來智慧節兩萬發煙火房內鑑賞",
+          "scope": "on-property",
+          "detail": "於海港景客房獨享第一排無遮蔽視野，觀賞震撼的密集港灣煙火。"
+        },
+        {
+          "title": "室內泳池與冷氣套房午間避暑",
+          "scope": "on-property",
+          "detail": "於午後最酷熱時段在 20 公尺室內泳池暢遊消暑。"
+        }
+      ],
+      "insiderTip": "八月初港未來智慧節當晚的海港景客房極度搶手，請務必提前數月預訂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）使氣候較不穩定，但秋季下午茶與美術館特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "THE KAHALA Lounge 換上秋季風味下午茶與調酒，橫濱中華街亦以傳統月餅歡慶中秋佳節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE KAHALA Lounge 秋季限定下午茶",
+          "scope": "on-property",
+          "detail": "於 14 樓俯瞰薄霧港灣，細品季節栗子與無花果法式甜點。"
+        },
+        {
+          "title": "合味道紀念館與紅磚倉庫室內巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於九月陣雨期間，輕鬆探訪 8 分鐘路程外的橫濱人氣室內水岸景點。"
+        }
+      ],
+      "insiderTip": "九月若計畫搭乘港灣遊船或前往大棧橋散步，出發前請密切留意颱風預報。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的晴朗港灣秋日（15至22°C，降雨適中）最適合漫步港未來、欣賞山下公園秋玫瑰與橫濱爵士音樂節。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中旬橫濱舉辦全日本規模最大的爵士音樂節「橫濱爵士漫步（Yokohama Jazz Promenade）」，山下公園秋玫瑰亦在 20°C 暖陽下二度盛開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "橫濱爵士漫步與水岸音樂散步",
+          "scope": "nearby-cultural",
+          "detail": "在舒適的十月秋陽下，穿梭歷史港濱場館與廣場聆賞現場爵士樂。"
+        },
+        {
+          "title": "Ristorante OZIO 秋季松露義式品鑑",
+          "scope": "on-property",
+          "detail": "以義大利年份佳釀佐配秋蕈、松露與神奈川當季海味。"
+        }
+      ],
+      "insiderTip": "十月兼具澄澈港景、現場爵士氛圍與較東京旺季酒店更親民的房價，堪稱完美平衡。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯日本大通金黃銀杏大道與三溪園火紅楓葉，並揭開冬季港灣燈光秀序幕。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "金黃銀杏鋪滿日本大通與山下公園、三溪園染上火紅楓色，月底橫濱著名的「夜之光（Yorunoyo）」大型水岸光影藝術亦正式登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三溪園與日本大通秋日紅葉銀杏漫步",
+          "scope": "nearby-cultural",
+          "detail": "細賞火紅楓葉與金黃銀杏映襯橫濱歷史港都建築的迷人秋色。"
+        },
+        {
+          "title": "日本料理「濱（HANAGOYOMI）」深秋懷石",
+          "scope": "on-property",
+          "detail": "於俯瞰水景庭園的私密包廂內，細品深秋頂級日式旬味。"
+        }
+      ],
+      "insiderTip": "十一月建議指定高樓層海港景客房，將澄澈秋日夕陽與初冬港灣點燈盡收眼底。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來橫濱夜花煙火、紅磚倉庫聖誕市集與充滿夏威夷熱情的節慶晚宴。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "步行 8 分鐘的橫濱紅磚倉庫舉辦全日本最受喜愛的德式聖誕市集，飯店則以節慶聖誕套餐、夏威夷自助餐與橫濱夜花港灣煙火歡慶歲末。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "橫濱紅磚倉庫德式聖誕市集漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿水岸步行 8 分鐘，品飲熱紅酒、選購聖誕飾品並仰望巨型聖誕樹。"
+        },
+        {
+          "title": "Ristorante OZIO 或鐵板燒「濱」節慶晚宴",
+          "scope": "on-property",
+          "detail": "以節慶限定套餐與 THE KAHALA Lounge 現場樂音歡度璀璨十二月。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬即可完整體驗聖誕市集與夜之光燈海，且能避開 12 月 23 日至 31 日的年末高峰房價。"
+    }
+  }
+}

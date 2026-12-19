@@ -1,0 +1,437 @@
+{
+  "hotelId": 243,
+  "hotelName": "Auberge Tokito",
+  "city": "立川",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於立川距西國立站僅約一分鐘步程的靜謐林木莊園，榮獲兩度米其林鑰肯定的奢華旅宿 Auberge Tokito，將僅設四間的私人湯屋套房（Shukubo）與 Shokubo 職人日式料理及 Sabo 茶室文化相融。其沉靜庭園節奏在鄰近國營昭和紀念公園的春櫻與金秋銀杏時節最盛，清冽冬日則讓私人湯屋泡湯更顯愜意（註：每週二、週三公休）。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "0～9°C清爽晴朗的冬日（低降雨）帶來靜謐的私人湯屋泡湯與跨年新年特別晚宴及下午茶，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Auberge Tokito 於2027年1月1日至4日推出跨年與新年特別晚餐、新年午餐與新年下午茶，隨後以冬季職人料理呈現當令海鮮與根菜，並搭配源泉引流的天然溫泉浴池。",
+      "oneTimeEvents": [
+        {
+          "title": "年末年初特別饗宴",
+          "startDate": "2026-12-24",
+          "endDate": "2027-01-04",
+          "note": "於館內 Shokubo 與 Sabo 推出的慶祝晚餐、午餐與新年下午茶。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shokubo 12 道式板前晚宴",
+          "scope": "on-property",
+          "detail": "於私密板前近賞主廚現場烹調當令職人日式料理，並搭配精選酒飲。"
+        },
+        {
+          "title": "Shukubo 私人天然溫泉泡湯",
+          "scope": "on-property",
+          "detail": "於清冽冬日庭園空氣中，浸泡於源泉引流的天然溫泉浴池放鬆。"
+        },
+        {
+          "title": "Sabo 茶室季節茶席品鑑",
+          "scope": "on-property",
+          "detail": "沉浸於當代日式茶道美學，品嚐珍稀單一產區茶葉與當令和菓子。"
+        }
+      ],
+      "insiderTip": "Auberge Tokito 每週二、週三固定公休，且全館僅設四間客房，週末住宿建議至少提前2至3個月預約。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "1～10°C寒冷乾燥的天空（低降雨）提供四間套房的從容私密性、國營昭和紀念公園早開梅花與溫潤的私人湯屋時光。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "距此約10分鐘車程的國營昭和紀念公園於二月下旬綻放早開梅花與金黃油菜花，Shokubo 廚房亦聚焦晚冬貝類、柑橘與野味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國營昭和紀念公園梅花與油菜花散步",
+          "scope": "nearby-cultural",
+          "detail": "於清爽冬陽下漫步立川廣闊的國營公園，迎接初綻春意。"
+        },
+        {
+          "title": "房內水療與天然溫泉儀式",
+          "scope": "on-property",
+          "detail": "將訂製植物水療護理與從容的私人套房溫泉泡湯相結合。"
+        }
+      ],
+      "insiderTip": "可自新宿搭乘 JR 中央線快速列車至立川（約25分鐘），再轉乘約5分鐘計程車抵達。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～14°C溫和春氣（適中降雨）迎來國營昭和紀念公園花祭與立川點燈賞櫻，人潮較東京市中心從容。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "國營昭和紀念公園年度花祭於三月下旬揭幕，約25萬株金黃油菜花與1,500株櫻花相映成趣，Shokubo 亦推出春筍、山野草與真鯛等春旬菜色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國營昭和紀念公園春季花祭",
+          "scope": "nearby-cultural",
+          "detail": "距此僅約10分鐘車程，於盛開櫻林與金黃油菜花田間漫步。"
+        },
+        {
+          "title": "Sabo 春季下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰靜謐中庭庭園，享用當令甜品與精選日式茶飲。"
+        }
+      ],
+      "insiderTip": "若想體驗完整的12道式季節料理進展，建議預約 Shokubo 板前席位（多自18:00或19:00開始）。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～19°C宜人春日（適中降雨）帶來國營昭和紀念公園賞櫻、260種鬱金香與粉蝶花盛景，並保有四間套房的靜謐。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬至中旬是東京西側春景的高峰：國營昭和紀念公園有1,500株櫻花、25萬株鬱金香與藍紫色粉蝶花山丘，鄰近國立大學通（Daigaku-dori）亦形成櫻花隧道。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國立大學通櫻花林蔭道散步",
+          "scope": "nearby-cultural",
+          "detail": "距此約10分鐘車程，漫步於東京西側迷人且相對清幽的櫻花大道。"
+        },
+        {
+          "title": "國營昭和紀念公園鬱金香與粉蝶花散步",
+          "scope": "nearby-cultural",
+          "detail": "沿著公園溪流欣賞260個品種的繽紛鬱金香。"
+        }
+      ],
+      "insiderTip": "四月適逢東京西側花季，全館僅四間套房相當熱門，建議提前3至4個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C溫暖微風的天候（適中降雨）在黃金週後展現國營昭和紀念公園虞美人花海與中庭新綠。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "國營昭和紀念公園花之丘於五月下旬前綻放鮮紅虞美人花，清新綠意亦環繞 Auberge Tokito 沉靜的木構建築。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國營昭和紀念公園虞美人花海單車騎行",
+          "scope": "nearby-cultural",
+          "detail": "於園內租借單車，在溫和五月陽光下騎行經過鮮紅花丘。"
+        },
+        {
+          "title": "Sabo 新茶品茗體驗",
+          "scope": "on-property",
+          "detail": "品嚐日本當季首批新茶，搭配手工和菓子。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月中旬至下旬平日以享從容的庭園節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "18～25°C梅雨陣雨與漸升濕度（高降雨）影響公園散步，但自給自足的溫泉與美食莊園在雨霧中別具靜謐。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨滴落入中庭庭園青苔與石徑，國營昭和紀念公園與鄰近高幡不動尊亦可見繡球花綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日私人湯屋與茶室靜休",
+          "scope": "on-property",
+          "detail": "於六月雨天午後，在私人溫泉與房內茶具之間享受慢步調。"
+        },
+        {
+          "title": "PLAY! MUSEUM 立川室內參訪",
+          "scope": "nearby-cultural",
+          "detail": "距此約10分鐘車程，於雨天走訪立川充滿童趣的繪本與當代藝術館。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，週末套房的預約彈性較春秋兩季更高。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～30°C內陸高溫潮濕（高降雨）讓正午公園散步較吃力，適合室內美食與七月下旬立川祭國營昭和紀念公園花火大會。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月下旬迎來東京西側具規模的立川祭國營昭和紀念公園花火大會，Shokubo 則呈獻香魚與夏蔬等冰涼夏季職人料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shokubo 夏季職人懷石料理",
+          "scope": "on-property",
+          "detail": "以冰涼季節高湯、溪魚與堀口切子玻璃器皿呈現清爽夏味。"
+        },
+        {
+          "title": "晚間私人湯屋泡湯",
+          "scope": "on-property",
+          "detail": "待日落氣溫轉涼後，於立川林木環繞的套房浴池中放鬆。"
+        }
+      ],
+      "insiderTip": "七月下旬立川花火大會週六周邊道路與鐵道人潮較多，建議提早安排行程。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～32°C內陸高溫與颱風潛勢（高降雨）限制日間觀光，林蔭旅宿則提供安靜的休憩空間。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "國營昭和紀念公園夏季向日葵花田於八月上旬至中旬綻放，建議於9:30開園時前往，再回到 Auberge Tokito 清涼的木質套房。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "向日葵花田清晨散步",
+          "scope": "nearby-cultural",
+          "detail": "趁正午高溫前於開園時造訪國營昭和紀念公園，欣賞約5萬株夏日向日葵。"
+        },
+        {
+          "title": "Sabo 冰釀茶與和菓子",
+          "scope": "on-property",
+          "detail": "於午後高溫時段，在靜謐茶室品嚐慢萃日式冰茶。"
+        }
+      ],
+      "insiderTip": "辦理入住時間多自14:00開始，可先於冷氣套房內從容休息再迎接晚餐。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～27°C仍有餘溫且處於颱風降雨期（高降雨），能見度較多變，但初秋波斯菊與秋旬菜單陸續登場。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "國營昭和紀念公園秋波斯菊花祭於九月中旬展開，Shokubo 亦逐步轉向初秋菇蕈、栗子與醇厚高湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shokubo 初秋品嚐套餐",
+          "scope": "on-property",
+          "detail": "品味轉入初秋的野生菇蕈、秋旬魚鮮與陳年酒飲搭配。"
+        },
+        {
+          "title": "清幽平日溫泉與閱讀住宿",
+          "scope": "on-property",
+          "detail": "於九月平日享受四間套房的安靜氛圍。"
+        }
+      ],
+      "insiderTip": "九月出行前請留意颱風預報，豪雨可能使 JR 中央線短暫調整班次。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～21°C清爽舒適的秋氣（適中降雨）結合國營昭和紀念公園波斯菊花海、秋旬料理與私人湯屋泡湯。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月期間國營昭和紀念公園山坡綻放約400萬株粉、黃、白波斯菊，Shokubo 亦迎來松茸與秋收旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國營昭和紀念公園秋波斯菊散步",
+          "scope": "nearby-cultural",
+          "detail": "於約20°C秋陽下，漫步於綿延花丘之間。"
+        },
+        {
+          "title": "秋季松茸板前晚宴",
+          "scope": "on-property",
+          "detail": "享用12道式職人料理，搭配珍稀日本葡萄酒與清酒。"
+        }
+      ],
+      "insiderTip": "十月兼具清爽的私人湯屋晚間氣溫、花海景致，且人潮較十一月紅葉高峰從容。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～16°C乾爽晴朗的秋日（低降雨）讓鄰近國營昭和紀念公園雙排金黃銀杏大道與點燈日式庭園呈現絢麗秋景。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "國營昭和紀念公園約200公尺運河銀杏大道與日式庭園於十一月展現東京具代表性的秋景之一，並常伴隨晚間「Autumn Night Walk」點燈活動。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國營昭和紀念公園金黃銀杏與夜間點燈",
+          "scope": "nearby-cultural",
+          "detail": "距此約10分鐘車程，欣賞金黃銀杏樹冠與點燈的火紅楓葉。"
+        },
+        {
+          "title": "秋日溫泉與懷石沉浸",
+          "scope": "on-property",
+          "detail": "於清爽賞楓行程後，回到熱氣私人溫泉並享用12道式晚宴。"
+        }
+      ],
+      "insiderTip": "十一月中旬至下旬住宿建議提前3至4個月預訂，造訪昭和紀念公園銀杏大道可留意9:30開園時段以避開人潮。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～11°C乾爽晴朗的冬日（低降雨）帶來米其林鑰慶祝禮遇（至12月21日）與年末年初特別饗宴，並可享受私人湯屋。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "2026年12月21日前 Auberge Tokito 慶祝連續榮獲米其林鑰，提供晚餐迎賓飲品及房內水果與餅乾禮遇，12月24日起則推出年末年初特別饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "慶祝米其林鑰肯定禮遇",
+          "startDate": "2026-10-01",
+          "endDate": "2026-12-21",
+          "note": "於館內提供住客晚餐迎賓飲品及房內水果與餅乾拼盤。"
+        },
+        {
+          "title": "年末年初特別饗宴",
+          "startDate": "2026-12-24",
+          "endDate": "2027-01-04",
+          "note": "於 Shokubo 推出的9道式或12道式冬季慶祝晚宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "米其林鑰慶祝晚宴與住宿",
+          "scope": "on-property",
+          "detail": "十二月二十一日前享慶祝禮遇與冬季職人料理。"
+        },
+        {
+          "title": "清冽冬日溫泉與 Sabo 茶席",
+          "scope": "on-property",
+          "detail": "漫步於立川靜謐冬街後，於私人天然溫泉中暖身。"
+        }
+      ],
+      "insiderTip": "建議鎖定12月10日至21日，可享米其林鑰慶祝禮遇，房價亦較12月24日至31日假期高峰平穩。"
+    }
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "hotelId": 114,
+  "hotelName": "首爾費爾蒙大使酒店 (Fairmont Ambassador Seoul)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "由普利茲克建築獎大師理查德·羅傑斯（Richard Rogers）操刀設計、以呼應韓國傳統宮殿「丹青紅」鋼骨結構驚艷首爾天際線，首爾費爾蒙大使酒店是韓國唯一費爾蒙據點，更是汝矣島 Parc.1 的當代建築地標。酒店地下通道直連全韓最爆紅的室內森林百貨「現代首爾（The Hyundai Seoul）」——11至12月更化身全城朝聖的夢幻室內聖誕村——且步行即達汝矣島漢江公園，穩坐四月汝矣島櫻花節、十月首爾世界煙火節頭排席次，並擁有29樓M29高空露台酒吧與Mariposa歐洲精緻料理。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷一月（-6至2°C）：地下恆溫通道直連現代首爾室內植物園百貨與ALT.1特展空間，零受凍暢享冬日奢華購物與藝術。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "一月漢江畔的凜冽寒風絲毫不影響首爾費爾蒙住客：經由溫暖地下連通道即直抵現代首爾百貨的玻璃穹頂「聲音森林（Sounds Forest）」室內公園與ALT.1藝術展廳。回到酒店29樓，在Mariposa細賞冬季歐陸主廚套餐，或於The Atrium Lounge挑高紅柱空間品嚐當季論山草莓下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "現代首爾百貨冬日潮流快閃與ALT.1國際藝術展",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "室內直連無須外出：B2層「Creative Ground」雲集全韓當紅潮牌快閃，6樓ALT.1推出國際重量級藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "免穿大衣直通現代首爾百貨與ALT.1展館",
+          "scope": "nearby-cultural",
+          "detail": "搭酒店電梯經地下通道直抵全韓最具未來感的百貨地標，欣賞室內瀑布、韓潮快閃與6樓大型特展。"
+        },
+        {
+          "title": "The Atrium Lounge冬日論山草莓英式下午茶",
+          "scope": "on-property",
+          "detail": "在理查德·羅傑斯經典丹青紅柱挑高大廳內，享用當季論山草莓甜點塔與精選茶款。"
+        },
+        {
+          "title": "Fairmont Fit熱療三溫暖與室內泳池",
+          "scope": "on-property",
+          "detail": "漢江冬日散步後步入俐落現代的室內泳池與雪松三溫暖暖身，再登29樓M29小酌。"
+        }
+      ],
+      "insiderTip": "善用費爾蒙地下直連優勢，於上午10:30現代首爾百貨一開門便直奔B2人氣快閃店與排隊名店，完美省下逾一小時排隊時間。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷晚冬（-3至5°C）：農曆新年（2月6至9日）在費爾蒙金尊酒廊獨享清靜漢江冬景，搭配Mariposa與Spectrum盛宴格外從容。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月澄澈冬空映照靜謐漢江，2月6至9日韓國農曆新年期間，汝矣島金融區罕見地寧靜從容。住客除可漫步汝矣島公園、搭地鐵5號線一站直達光化門免費參觀五大宮新年慶典，入夜更能在29樓Mariposa俯瞰漢江大橋燈海細品佳餚。",
+      "oneTimeEvents": [
+        {
+          "title": "韓國農曆新年（Seollal）與汝矣島靜謐假期",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "四天連假交通順暢，15分鐘車程直達免費開放的古宮新年活動，酒店Spectrum自助餐廳亦推出年節傳統料理。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "29樓Mariposa與M29高空漢江暮色饗宴",
+          "scope": "on-property",
+          "detail": "於以蝴蝶為靈感的29樓高空玻璃殿堂俯瞰漢江與麻浦大橋夜景，細品主廚歐陸套餐。"
+        },
+        {
+          "title": "費爾蒙金尊酒廊（Fairmont Gold）私密禮遇",
+          "scope": "on-property",
+          "detail": "升等金尊樓層即可在農曆新年假期獨享專屬酒廊的寧靜空間、晚間雞尾酒與精緻韓西美點。"
+        },
+        {
+          "title": "地鐵5號線直達光化門新年宮廷守門將儀式",
+          "scope": "nearby-cultural",
+          "detail": "從汝矣島搭5號線15分鐘直抵光化門，參與免費古宮入園與農曆新年傳統民俗活動。"
+        }
+      ],
+      "insiderTip": "現代首爾百貨通常於農曆大年初一（2月7日）公休，建議將2月7日安排為古宮新年免費巡禮日，其餘連假再暢逛室內百貨。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春輕旅（2至11°C）：汝矣島公園與漢江單車道率先開出迎春花，人潮尚未湧現，住宿與餐飲體驗極為舒心。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月搶先預告汝矣島的春日氣息：漢江微風漸暖，汝矣島汊江生態公園綻放初春迎春花，酒店外漢江單車道清靜宜騎。室內現代首爾百貨穹頂下亦換上繽紛春季花藝造景，賞心悅目。",
+      "oneTimeEvents": [
+        {
+          "title": "汝矣島春醒單車季與首爾馬拉松月",
+          "startDate": "2027-03-14",
+          "endDate": "2027-03-31",
+          "note": "晴朗微涼的清晨最適合沿漢江畔慢跑與騎行，搶先避開四月賞櫻人海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "漢江晨跑與汝矣島汊江生態公園散策",
+          "scope": "nearby-cultural",
+          "detail": "從酒店步行五分鐘即可踏上平坦的漢江步道與濕地木棧道，迎接早春候鳥與新綠。"
+        },
+        {
+          "title": "Spectrum開放廚房春季海鮮饗宴",
+          "scope": "on-property",
+          "detail": "在充滿戲劇張力的開放式餐檯現享春季韓式山蔬、現烤海鮮與片皮鴨。"
+        },
+        {
+          "title": "文來洞鐵工藝術街區私房探訪",
+          "scope": "concierge-access",
+          "detail": "搭車10分鐘往西探索由老鐵工廠蛻變而成的文來洞創作村，發掘獨立藝廊、手工藝室與風格咖啡館。"
+        }
+      ],
+      "insiderTip": "訂房時推薦指定東北向漢江景觀房，清晨陽光灑落漢江水面與遠方N首爾塔，同時將羅傑斯經典丹青紅建築線條收進眼底。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "全韓賞櫻頭排據點（8至18°C）：匯集逾1,800株王櫻的「汝矣島春花節」就在酒店門外幾步之遙，清晨獨享花海無可匹敵。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月是汝矣島全年最負盛名的盛典時刻：國會議事堂後方輪中路逾1,800株壯碩濟州王櫻齊放，迎來全韓最具人氣的「汝矣島春花節」。下榻首爾費爾蒙的最大優勢，在於清晨6:30即可步行獨享空無一人的櫻花大道，午後再登29樓M29露台酒吧俯瞰滿島粉櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "汝矣島春花節（輪中路櫻花大道）",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "逾1,800株濟州王櫻構築長達1.7公里的夢幻粉紅隧道，距酒店僅數分鐘步程，夜間點燈後更是浪漫迷人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨6:30輪中路無人櫻花大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁日出時分從酒店步行直抵汝矣島櫻花核心大道，在觀光客湧入前獨享漫天粉櫻與清靜街景。"
+        },
+        {
+          "title": "29樓M29高空露台櫻花季微醺時刻",
+          "scope": "on-property",
+          "detail": "於29樓戶外露台品嚐春季植物系琴酒特調，俯瞰整座被櫻花雲霧染粉的汝矣島與夕陽漢江。"
+        },
+        {
+          "title": "汝矣島漢江公園奢華春日野餐",
+          "scope": "concierge-access",
+          "detail": "從地下直連的現代首爾頂級美食街外帶職人甜點與輕食，在漢江櫻樹下享受韓國人最愛的春日野餐儀式。"
+        }
+      ],
+      "insiderTip": "務必把握平日早上8點前步行賞櫻！上午11點後汝矣島聯外橋樑與大道便會實施交管並塞滿人潮，直接住進島上的費爾蒙能省下數小時交通煎熬。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "和煦翠春（14至24°C）：汝矣島漢江公園進入最迷人的野餐與遊艇季節，29樓M29戶外露台晚風醉人，並可輕鬆參與5月8至9日燃燈會。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月讓距酒店五分鐘步程的汝矣島漢江公園化為全首爾最愜意的戶外客廳：市民鋪開野餐墊吹江風、從首爾遊艇碼頭出海追日落，週末更有漢江月光夜市熱鬧開張。白日參與5月8日鍾路燃燈會大遊行後，夜晚回到29樓M29戶外露台吹拂20°C晚風無比迷人。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾燃燈會大遊行與釋迦誕辰日",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "從汝矣島搭地鐵5號線即可免受地面交管影響直達鍾路，近距離感受5月8日萬盞蓮花燈遊行盛況。"
+        },
+        {
+          "title": "汝矣島漢江春日野餐與週末水岸市集",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "每逢春日週末，江畔集結創意餐車、現場原音演出與日落遊船，洋溢首爾最道地的慢活氣息。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "首爾碼頭漢江私人日落遊艇出航",
+          "scope": "concierge-access",
+          "detail": "由費爾蒙禮賓安排從汝矣島首爾碼頭啟航的私人帆船遊艇，在漢江水面回望Parc.1紅柱地標與南山落日。"
+        },
+        {
+          "title": "29樓M29高空戶外露台黃金暮色",
+          "scope": "on-property",
+          "detail": "搶佔29樓戶外露台轉角席，在五月微涼晚風中飽覽漢江晚霞與汝矣島玻璃摩天樓群。"
+        },
+        {
+          "title": "汝矣島公園綠蔭單車與栗島濕地景觀",
+          "scope": "nearby-cultural",
+          "detail": "租借單車沿漢江水岸騎行10公里，遠眺漢江中央的栗島候鳥保護濕地。"
+        }
+      ],
+      "insiderTip": "5月8日燃燈會大遊行當晚市中心大範圍封路，建議直接從汝矣渡口站搭地鐵5號線直抵光化門，比計程車快上數倍。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴暖初夏（19至28°C）：六月底梅雨前最適合於大廳酒廊細品濟州蘋果芒果冰，並搭乘漢江黃昏遊艇享受清爽江風。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月上中旬的汝矣島江風徐徐，非常適合傍晚漫步漢江水岸台階與登上29樓M29小酌。酒店大廳The Atrium Lounge端出做工極為講究的濟州蘋果芒果雪花冰，午後高溫時段更可隨時步入地下相連的現代首爾室內森林避暑。",
+      "oneTimeEvents": [
+        {
+          "title": "費爾蒙蘋果芒果刨冰季與初夏江畔夜遊",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-28",
+          "note": "The Atrium Lounge推出盛夏頂級蘋果芒果冰，搭配梅雨前清朗的漢江夜間遊艇航程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Atrium Lounge濟州蘋果芒果雪花冰",
+          "scope": "on-property",
+          "detail": "在挑高現代大廳共享綿密牛奶雪花冰與飽滿香甜的濟州蘋果芒果果肉及手工雪酪。"
+        },
+        {
+          "title": "Mariposa初夏時令主廚饗宴",
+          "scope": "on-property",
+          "detail": "於29樓旗艦餐廳細嚐韓國時令鮑魚、夏季松露與侍酒師精選清爽勃根地白酒。"
+        },
+        {
+          "title": "仙遊島漢江生態水生植物公園探秘",
+          "scope": "nearby-cultural",
+          "detail": "搭車10分鐘沿江而上造訪由舊淨水廠改造而成的建築生態島，漫步藤蔓纏繞的清水混凝土與荷花池間。"
+        }
+      ],
+      "insiderTip": "六月晴朗早晨推薦前往距酒店10分鐘的仙遊島公園——滿布爬牆虎與初綻睡蓮的粗獷清水混凝土淨水池遺跡，是建築迷私藏的秘境。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，濕熱多雨）：費爾蒙憑藉地下直通現代首爾百貨的強大優勢，堪稱首爾雨季最從容優雅的避雨奢華之選。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "即便七月梅雨大雨傾盆而下，首爾費爾蒙依然展現無可比擬的室內度假實力：住客全程無須撐傘即可經地下通道暢遊現代首爾室內森林、頂級美食街與ALT.1美術館。回到29樓M29透過大片落地窗觀賞漢江上空奔騰的雨雲，別具戲劇美感。",
+      "oneTimeEvents": [
+        {
+          "title": "現代首爾零淋濕藝文購物與三伏進補季",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "地下通道直連全韓人氣生活百貨避開豪雨，並品嚐三伏天傳統人蔘雞湯補氣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "免撐傘暢遊現代首爾百貨與ALT.1展館",
+          "scope": "nearby-cultural",
+          "detail": "梅雨午後經地下連通道輕鬆探索韓國獨立設計師品牌、職人咖啡與6樓大型藝術展。"
+        },
+        {
+          "title": "Spectrum雨日海鮮與三伏滋補美饌",
+          "scope": "on-property",
+          "detail": "免於淋雨奔波，直接於酒店開放式廚房享熱騰騰的韓式滋補燉湯、現開生蠔與炭烤海陸珍饈。"
+        },
+        {
+          "title": "29樓M29高空觀雨微醺時光",
+          "scope": "on-property",
+          "detail": "在29樓高空品飲煙燻威士忌特調，隔窗欣賞梅雨鋒面橫掃漢江諸橋的壯闊天象。"
+        }
+      ],
+      "insiderTip": "若七月雨季造訪首爾，首爾費爾蒙憑藉地下直連現代首爾百貨與毗鄰IFC商場的地理優勢，堪稱全城雨天體驗最完美的據點。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "熾熱盛夏（23至31°C）：入夜後汝矣島漢江公園化身盛夏慶典主場，正午酷熱時段則由現代首爾室內空間完美承接。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月將酒店旁的汝矣島漢江公園推上「漢江夏季慶典」核心舞台：傍晚酷暑退去後，江橋下露天星光電影、水上立槳活動與水岸夜市接力登場。正午高溫時段則可躲進Fairmont Fit室內泳池或現代首爾百貨涼爽避暑。",
+      "oneTimeEvents": [
+        {
+          "title": "漢江夏季慶典（汝矣島主場）與光復節",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "橋下露天星光電影院、水岸夜市、漢江獨木舟體驗與8月15日光復節音樂會就在酒店旁盛大舉行。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "汝矣島漢江夏夜水岸夜市與炸雞啤酒儀式",
+          "scope": "nearby-cultural",
+          "detail": "步行五分鐘融入首爾最道地的盛夏日常——在涼爽江風中配著水岸燈火大啖酥脆韓式炸雞與冰涼生啤。"
+        },
+        {
+          "title": "29樓M29高空沁涼夏夜特調",
+          "scope": "on-property",
+          "detail": "逃離地面悶熱，在29樓高空手握柚子小黃瓜氣泡調酒，俯瞰漢江夏夜點點船燈。"
+        },
+        {
+          "title": "汝矣島碼頭漢江音樂夜航遊船",
+          "scope": "concierge-access",
+          "detail": "由鄰近汝矣島碼頭登船，伴隨現場音樂航經點亮彩虹噴泉的盤浦大橋，涼風習習。"
+        }
+      ],
+      "insiderTip": "八月下午1點至5點宜留在現代首爾百貨或酒店室內泳池避暑，日落時分再步行至汝矣島漢江公園，氣溫驟降且整條水岸瞬間熱鬧沸騰。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "舒爽藝文初秋（17至26°C）：搭地鐵5/9號線雙線直通DDP弗里茲藝博會與COEX的Kiaf，傍晚於M29飽覽江畔秋霞與中秋明月（9月14至16日）。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月為汝矣島帶來秋高氣爽的澄澈藍天，也讓費爾蒙住客坐擁2027首爾藝術週（9月8至12日）的雙線快軌優勢：地鐵5號線直抵DDP弗里茲藝博會、9號線急行直奔COEX的Kiaf！月中9月15日中秋滿月更於29樓M29露台外的漢江上空澄明升起。",
+      "oneTimeEvents": [
+        {
+          "title": "2027首爾弗里茲藝博會（DDP）與Kiaf（COEX）雙展週",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "汝矣島獨有的5號線與9號線急行樞紐，無須轉乘即可分別直達DDP與COEX兩大主展場。"
+        },
+        {
+          "title": "漢江中秋滿月之夜（Chuseok）",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "清朗秋夜於寬闊的汝矣島漢江江面賞全年最皎潔的滿月倒影。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雙線快軌暢遊DDP與COEX藝博雙展",
+          "scope": "concierge-access",
+          "detail": "避開首爾藝術週的路面塞車，善用地鐵直達線高效串聯DDP與COEX兩大展館，傍晚悠然返抵漢江。"
+        },
+        {
+          "title": "29樓M29中秋滿月香檳之夜",
+          "scope": "on-property",
+          "detail": "在9月15日中秋夜登上29樓戶外露台，舉杯香檳靜賞滿月緩緩升起於南山與漢江之上。"
+        },
+        {
+          "title": "汝矣島水岸日落單車漫騎",
+          "scope": "nearby-cultural",
+          "detail": "迎著初秋涼風沿江往西騎向世界盃公園與蘭芝漢江公園，欣賞初綻的銀白芒草。"
+        }
+      ],
+      "insiderTip": "9月8至12日藝博週期間，從汝矣島搭地鐵9號線急行列車僅18分鐘直達奉恩寺站參觀Kiaf，比尖峰時段搭計程車前往江南快上一倍以上。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "全韓頭號煙火觀景酒店（10至20°C）：首爾世界煙火節就在酒店窗外的汝矣島漢江上空震撼綻放，隨後迎來金黃璀璨的秋葉巔峰。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月迎來首爾費爾蒙大使酒店全年最夢幻的一夜：首爾世界煙火節（十月初）逾十萬發璀璨煙火就在酒店江景房與29樓M29露台正前方的汝矣島漢江上空震撼綻放，讓住客高踞雲端俯瞰百萬人海與煙花。隨後十月下旬，汝矣島公園紅楓與天空公園銀白紫芒草同步達陣最美巔峰。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾世界煙火節（汝矣島頭排正景）",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-02",
+          "note": "首爾費爾蒙與康萊德並列全韓唯二頭排煙火酒店，直接面向汝矣島漢江主施放區，視野震撼無雙。"
+        },
+        {
+          "title": "天空公園首爾紫芒節與汝矣島秋楓巔峰",
+          "startDate": "2027-10-16",
+          "endDate": "2027-10-31",
+          "note": "跨江15分鐘即達金黃夜間點燈的天空公園芒草海，同時汝矣島公園丹楓紅透半邊天。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "江景套房或29樓M29世界煙火節VIP之夜",
+          "scope": "on-property",
+          "detail": "手持香檳與高空煙花平視綻放，無須排隊卡位亦免受散場百萬人流塞車之苦。"
+        },
+        {
+          "title": "天空公園日落金黃紫芒草海漫遊",
+          "scope": "nearby-cultural",
+          "detail": "跨過城山大橋15分鐘即抵天空公園，在夕陽與夜間燈光交織的齊肩芒草浪中遠眺漢江。"
+        },
+        {
+          "title": "汝矣島公園傳統池亭楓紅晨步",
+          "scope": "nearby-cultural",
+          "detail": "出酒店步入汝矣島公園傳統韓式亭台池畔，欣賞火紅楓葉與金黃銀杏交織的秋日靜美。"
+        }
+      ],
+      "insiderTip": "首爾世界煙火節當晚的費爾蒙漢江景觀房往往提前4至6個月售罄，建議官方一公佈日期便立即預訂江景房或鎖定29樓M29限定煙火晚宴席次。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "搶先過聖誕（3至12°C）：酒店正下方直連的現代首爾百貨於十一月初便搶先點亮全韓最爆紅的夢幻室內聖誕村，同時可賞深秋銀杏。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "十一月是首爾費爾蒙的隱藏王牌月：月初汝矣島公園依然鋪滿金黃銀杏，而酒店樓下直連的現代首爾百貨已於十一月初率先點亮全韓最火紅的「夢幻室內聖誕村」——11米巨型聖誕樹、歐風木屋市集與童話小鎮吸引全韓搶預約，住客下樓即達。",
+      "oneTimeEvents": [
+        {
+          "title": "現代首爾百貨夢幻室內聖誕村搶先開幕",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "全韓最具話題的5樓聲音森林聖誕小鎮於十一月初即正式亮燈，平日早晨入場比十二月從容許多。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "搶先朝聖現代首爾5樓室內聖誕村",
+          "scope": "nearby-cultural",
+          "detail": "比十二月高峰提前數週輕鬆下樓漫步歐風童話聖誕小鎮與巨型聖誕樹，從容拍出大片。"
+        },
+        {
+          "title": "汝矣島公園深秋金黃銀杏毯散策",
+          "scope": "nearby-cultural",
+          "detail": "趁10°C清朗早晨漫步金色落葉林道，隨後回到大廳酒廊喝杯香濃熱可可暖身。"
+        },
+        {
+          "title": "Mariposa深秋松露與野味歐陸饗宴",
+          "scope": "on-property",
+          "detail": "於29樓俯瞰初冬閃耀的漢江夜景，細品濃郁秋日松露料理與醇厚紅酒。"
+        }
+      ],
+      "insiderTip": "進入現代首爾5樓聖誕村需線上預約或現場掃描QR候位；建議週二至週四上午10:30由費爾蒙地下通道一開門即現場登錄QR，輕鬆取得上午場次。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "聖誕夢幻巔峰（-4至4°C）：免吹寒風直連現代首爾全韓第一室內聖誕村，搭配費爾蒙聖誕盛宴與29樓璀璨江景，節慶儀式感拉滿。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月讓首爾費爾蒙大使酒店化身韓國最具魔力的聖誕度假王國：酒店正下方即為全韓人氣第一的現代首爾室內聖誕村，而酒店丹青紅柱挑高大廳內亦聳立華麗聖誕樹，搭配Mariposa與M29高空燭光聖誕饗宴及跨年香檳倒數，節日氣氛無懈可擊。",
+      "oneTimeEvents": [
+        {
+          "title": "現代首爾室內聖誕村歲末最高峰",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "逾3,300平方公尺的歐風聖誕木屋、動畫熊工坊與巨型雪松，由費爾蒙地下直連免受冬寒。"
+        },
+        {
+          "title": "首爾燈節與漢江跨年燈海",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "白日暢遊汝矣島室內聖誕村，夜間搭5號線直抵光化門欣賞戶外大型冬日花燈。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "現代首爾室內聖誕村朝聖與歲末挑禮",
+          "scope": "nearby-cultural",
+          "detail": "從套房搭電梯即直達全韓最夢幻的聖誕村與精品快閃市集，隨時輕鬆進出零負擔。"
+        },
+        {
+          "title": "Mariposa平安夜星級晚宴與M29跨年香檳",
+          "scope": "on-property",
+          "detail": "在29樓俯瞰漢江橋樑璀璨燈火，以魚子醬、龍蝦與陳年香檳歡慶平安夜與跨年夜。"
+        },
+        {
+          "title": "光化門聖誕市集與清溪川首爾燈節",
+          "scope": "concierge-access",
+          "detail": "搭5號線15分鐘直達光化門，漫步於冬夜發光的巨型韓紙花燈雕塑與熱紅酒市集間。"
+        }
+      ],
+      "insiderTip": "十二月推薦直接預訂費爾蒙節慶住宿專案，不僅享有節日甜點禮盒，更能優先鎖定往往提前數週額滿的Mariposa聖誕與跨年高空窗位。"
+    }
+  }
+}

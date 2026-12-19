@@ -1,0 +1,471 @@
+{
+  "hotelId": 265,
+  "hotelName": "貴船右源太 (Kifune Ugenta)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [],
+  "annualOverview": "緊鄰貴船澄澈山澗激流、距貴船神社僅數步之遙，貴船右源太是一座僅設兩間樓中樓套房的極致私密旅館與名門料亭。與酷熱的京都市中心截然不同，此處於盛夏迎來最輝煌的季節——清涼山風與架設於溪面之上的川床料理吸引旅人避暑而來；入冬則化作白雪紛飛、圍爐品嚐山珍鍋物的隱世秘境。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒冷山氣（-2–6°C）伴隨頻繁降雪，為貴船神社帶來夢幻的積雪點燈與溫馨的圍爐鍋物之夜。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "洛北貴船溪谷降雪量遠高於京都市區；一、二月積雪週末，貴船神社更會啟動罕見的「積雪日限定點燈」，照亮雪覆朱紅燈籠石階。館內則於暖爐旁端出招牌「貴船鍋」（牡丹野豬鍋或甲魚鍋）。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "招牌冬季「貴船鍋」圍爐晚宴",
+          "scope": "on-property",
+          "detail": "於奔流冬溪旁品嚐右源太聞名遐邇的山野牡丹鍋（野豬肉）或滋補甲魚鍋。"
+        },
+        {
+          "title": "二樓雪景檜木露天風呂",
+          "scope": "on-property",
+          "detail": "浸潤於樓中樓套房的私人檜木湯池中，聆聽冰涼急流與飄雪細語。"
+        },
+        {
+          "title": "貴船神社雪夜朱紅燈籠石階漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿山徑步行數分鐘，仰望白雪覆蓋的朱紅燈籠在深邃杉林間發光。"
+        }
+      ],
+      "insiderTip": "冬季山間窄路易結冰，務必善用旅館提供自叡山電鐵貴船口站出發的免費接駁專車。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷山間氣候（-2–7°C）提供京都最靜謐的森林庇護、極高賞雪機率與暖爐貴船鍋饗宴。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二月雪日持續迎來貴船神社夢幻的積雪點燈。全館僅兩間寬敞的樓中樓套房——各自配備壁爐或圍爐裏、書房與二樓露天檜木浴池——讓冬日假期格外私密療癒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暖爐與圍爐裏冬夜微醺",
+          "scope": "on-property",
+          "detail": "依偎套房暖爐旁品飲溫熱京都清酒，靜賞山嵐飄過參天杉林。"
+        },
+        {
+          "title": "貴船鍋野豬肉與山野菜饗宴",
+          "scope": "on-property",
+          "detail": "細品包含於住宿內的濃郁味噌山野冬季鍋物。"
+        },
+        {
+          "title": "貴船神社清晨「水占卜」靜心祈福",
+          "scope": "nearby-cultural",
+          "detail": "在無白天人潮打擾下，將水占卜籤詩輕放於聖潔山泉水面浮現吉凶。"
+        }
+      ],
+      "insiderTip": "全館僅設兩間套房（一間日式、一間西式），訂房時務必及早指定偏好的房型風格。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽山日（1–11°C）伴隨適中降雨，從冬季鍋物季溫柔過渡至初春山野嫩芽。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "融雪讓貴船川澄澈急流更顯豐沛，初春山野菜亦陸續現身右源太廚房。連結貴船與鞍馬寺的古老杉木山徑重新適合清晨健行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "貴船至鞍馬寺古杉林山徑健行",
+          "scope": "nearby-cultural",
+          "detail": "於清朗春氣中攀登樹根盤錯的古道，串聯貴船神社與鞍馬寺。"
+        },
+        {
+          "title": "季末貴船鍋與初春山野懷石",
+          "scope": "on-property",
+          "detail": "趕在夏季川床籌備展開前，把握最後幾週品嚐暖心山野鍋物。"
+        },
+        {
+          "title": "俯瞰春汛急流的露天檜木暖浴",
+          "scope": "on-property",
+          "detail": "於二樓檜木浴池中聆聽春雪融水奔流而過。"
+        }
+      ],
+      "insiderTip": "即使到了三月下旬仍請攜帶保暖外套——貴船位處深邃山谷，氣溫常較京都市中心低 5°C 左右。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清涼宜人的山間氣候（6–16°C）帶來晚開山櫻，並成為遠離市中心賞櫻人潮的靜謐避風港。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "因貴船海拔較高，野生山櫻較京都市區晚一至兩週綻放，將花見延續至四月中旬。入住於此可徹底避開擁擠的市區街頭，獨享林間春意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鞍馬山晚櫻鐵道與古道散策",
+          "scope": "nearby-cultural",
+          "detail": "沿叡山電鐵與杉林古寺步道，欣賞幾乎無觀光客的山櫻盛放。"
+        },
+        {
+          "title": "春季山野菜與竹筍懷石",
+          "scope": "on-property",
+          "detail": "於溪畔餐廳品嚐現採山菜與京都春筍。"
+        },
+        {
+          "title": "二樓私人露天檜木暖浴",
+          "scope": "on-property",
+          "detail": "於初綻新綠環繞中浸潤暖湯，徹底放鬆。"
+        }
+      ],
+      "insiderTip": "請留意水上川床料理於 5 月 1 日才正式開放，四月晚宴均於靜謐的溪景室內餐廳供應。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清朗晴暖的山日（11–21°C）正式揭開貴船川床料理季，頭頂盡是透亮如玉的新綠青楓。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "5 月 1 日起，貴船右源太正式展開享譽國際的「川床料理」——將榻榻米座席架設於碧綠奔流的貴船川水面之上僅數吋處。頭頂新綠青楓成蔭，使五月成為最上鏡且最舒爽的川床季節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開幕季溪上川床京懷石",
+          "scope": "on-property",
+          "detail": "直接凌空坐於奔流山溪之上，細品時令香魚與京都夏初珍饈。"
+        },
+        {
+          "title": "翡翠楓谷晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "沿新綠楓蔭漫步至貴船神社奧宮，呼吸極致清淨的山林靈氣。"
+        },
+        {
+          "title": "山風輕拂的露天檜木浴",
+          "scope": "on-property",
+          "detail": "於樹冠之上伴隨鳥鳴與潺潺水聲浸浴。"
+        }
+      ],
+      "insiderTip": "五月入夜後冰涼溪水上方的氣溫驟降，享用夜間川床料理務必攜帶輕便針織衫或披肩。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "涼爽山溫（16–24°C）帶來螢火蟲與翠綠青苔，惟梅雨陣雨常需將川床料理移至室內享用。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "6 月 1 日貴船神社舉行年度「貴船祭」，上演傳統神樂舞與神輿渡御。潮濕夏夜裡溪畔偶見螢火蟲飛舞，唯遇梅雨豪雨時川床用餐會暫時移入室內溪景包廂。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "貴船神社「貴船祭」傳統神樂祭典",
+          "scope": "nearby-cultural",
+          "detail": "6 月 1 日步行數步即達，親睹莊嚴神社祭儀與傳統神樂演出。"
+        },
+        {
+          "title": "初夏香魚與鱧魚川床懷石",
+          "scope": "on-property",
+          "detail": "於溪上川床（雨天則移至室內溪景席）品嚐炭烤香魚與細膩鱧魚。"
+        },
+        {
+          "title": "貴船川黃昏尋螢散策",
+          "scope": "nearby-cultural",
+          "detail": "日落後沿靜謐山道漫步，尋覓在水面微光閃爍的野螢。"
+        }
+      ],
+      "insiderTip": "六月造訪請保持彈性心態：若遇降雨或溪水上漲，右源太為確保安全會無縫將川床座席轉至室內。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "當京都市區酷熱難耐時，濃蔭蔽日的貴船溪谷始終低 5–10°C（20–27°C），迎來全年最巔峰的川床旺季。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "七月是貴船右源太最具代表性的盛夏舞台：逃離京都市區 31°C 盆地酷暑，於冰涼山溪上方僅數吋處享用川床料理宛如置身天然冷氣房。貴船神社整個七月入夜皆點亮浪漫的「七夕笹飾」竹燈。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛夏巔峰溪上川床京懷石",
+          "scope": "on-property",
+          "detail": "於天然山泉水霧中，直接在急流之上品嚐冰涼素麵、鹽烤香魚與鱧魚。"
+        },
+        {
+          "title": "貴船神社七夕竹燈夜間點燈",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後步行數分鐘上山，欣賞在涼爽山風中搖曳的發光許願竹飾。"
+        },
+        {
+          "title": "清晨杉林峽谷獨享漫步",
+          "scope": "nearby-cultural",
+          "detail": "搶在一日遊午餐車潮擠爆狹窄山路前，獨享空無一人的清幽貴船。"
+        }
+      ],
+      "insiderTip": "七月住宿務必提前 6 個月預訂——過夜住客能獨享正午川床人潮抵達前完全靜謐的清晨山谷。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "京都首屈一指的盛夏避暑勝地（峽谷僅 21–28°C），將冰涼溪上川床料理與靜謐杉林星夜完美結合。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "當京都市中心飆破 33°C 高溫，貴船山澗讓川床體感溫度直降達 10°C。貴船神社七夕點燈延續至八月中旬，過夜賓客更能在一日遊客離去後獨享靜謐星空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冰涼急流之上的夏夜川床晚宴",
+          "scope": "on-property",
+          "detail": "於天然降溫的清涼山氣中，親歷京都最負盛名的盛夏飲食傳統。"
+        },
+        {
+          "title": "星空下的二樓檜木露天風呂",
+          "scope": "on-property",
+          "detail": "伴隨奔流溪聲與漸歇蟬鳴，沉浸於靜謐清涼的山間夏夜。"
+        },
+        {
+          "title": "清晨濃蔭古道健行前往鞍馬寺",
+          "scope": "nearby-cultural",
+          "detail": "於涼爽晨氣中漫步於遮天蔽日的千年古杉林下。"
+        }
+      ],
+      "insiderTip": "八月白天進入貴船的單線山路極易塞車，強烈建議搭乘叡山電鐵至貴船口站，再轉乘右源太免費接駁車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "宜人的 16–24°C 山間氣候提供 9 月 30 日前最後的川床料理檔期，惟偶有颱風降雨風險。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月是貴船右源太水上川床的閉幕月份（至 9 月 30 日止），晚風較盛夏更加清涼且人潮減緩。初秋松茸陸續與季末香魚一同登上餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末川床京懷石",
+          "scope": "on-property",
+          "detail": "以較少白天人潮的從容節奏，把握溪上用餐的最後幾週。"
+        },
+        {
+          "title": "秋初山谷靜心漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁山間濕氣漸退，悠閒漫步至貴船神社奧宮。"
+        },
+        {
+          "title": "樓中樓套房暖爐秋夜",
+          "scope": "on-property",
+          "detail": "於微涼九月下旬夜裡，佐以京都清酒與私人檜木暖浴放鬆。"
+        }
+      ],
+      "insiderTip": "九月下旬夜間川床偏涼，記得攜帶薄披肩並留意颱風預報以防座席移入室內。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "清朗舒適的 10–18°C 山間氣候迎來鄰近震撼的鞍馬火祭，以及招牌「貴船鍋」鍋物季回歸。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "隨著水上川床於秋季拆除，右源太重啟備受喜愛的「貴船鍋」鍋物季（野豬肉、甲魚與秋季山蔬）。10 月 22 日鄰近的鞍馬村則上演京都最震撼的「鞍馬火祭」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鞍馬火祭探訪",
+          "scope": "nearby-cultural",
+          "detail": "10 月 22 日前往僅一站之遙的鞍馬村，親睹巨型松明火炬穿行夜色的壯觀場面。"
+        },
+        {
+          "title": "秋季「貴船鍋」暖心晚宴",
+          "scope": "on-property",
+          "detail": "在微寒 12°C 的山間秋夜，圍爐享用右源太招牌山野鍋物。"
+        },
+        {
+          "title": "初紅山嶺古杉健行",
+          "scope": "nearby-cultural",
+          "detail": "趁高處楓葉初染微紅，徒步穿越貴船與鞍馬間的山脊古道。"
+        }
+      ],
+      "insiderTip": "10 月 22 日鞍馬火祭期間叡山電鐵極度擁擠，務必提前與旅館妥善規劃接駁時段。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冷的 4–13°C 山日將貴船峽谷與叡山電鐵「紅葉隧道」點燃成一片熾熱緋紅。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "貴船因海拔較高而較京都市區提早轉紅，於十一月上中旬迎來極盛。「貴船紅葉燈籠」每晚照亮溪岸與貴船神社朱紅石階，叡山電鐵亦緩緩駛過發光的「紅葉隧道」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "貴船紅葉燈籠夜楓漫步",
+          "scope": "nearby-cultural",
+          "detail": "入夜後步出旅館即置身夢幻點燈之中，細賞緋紅楓葉垂掛於奔流山溪之上。"
+        },
+        {
+          "title": "叡山電鐵「紅葉隧道」夜楓列車",
+          "scope": "nearby-cultural",
+          "detail": "搭乘觀光列車穿越市原至二之瀨間燈火輝煌的緋紅楓葉長廊。"
+        },
+        {
+          "title": "露天檜木暖浴與貴船鍋饗宴",
+          "scope": "on-property",
+          "detail": "結束微寒賞楓漫步後，先泡檜木熱湯再圍爐享用熱騰騰的山野鍋物。"
+        }
+      ],
+      "insiderTip": "全館僅兩間套房，十一月中旬堪稱京都最稀有搶手的賞楓名宿，務必提前 8 至 10 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷乾爽的山間氣候（0–8°C）帶來賞楓潮過後的極致靜謐、初雪輕覆與暖爐鍋物晚宴。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "秋楓點燈人潮散去後，貴船重歸深邃山林靜謐。初冬瑞雪偶爾輕灑杉木屋簷，讓私人暖爐、二樓露天檜木浴池與熱氣騰騰的貴船鍋宛如秘密山中聖地。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "爐火旁的冬日貴船鍋與清酒",
+          "scope": "on-property",
+          "detail": "於靜謐冬溪旁品嚐濃郁野豬肉或甲魚鍋，溫暖身心。"
+        },
+        {
+          "title": "霜冷空氣中的二樓露天檜木浴",
+          "scope": "on-property",
+          "detail": "於二樓私人浴池感受清冷十二月山氣與滾燙熱湯的極致療癒。"
+        },
+        {
+          "title": "貴船神社歲末靜心參拜",
+          "scope": "nearby-cultural",
+          "detail": "於近乎無人的朱紅燈籠石階拾級而上，獻上歲末感恩祈願。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）避開盛夏與十一月激烈搶房戰，是入住這兩間夢幻套房的隱藏黃金空檔。"
+    }
+  }
+}

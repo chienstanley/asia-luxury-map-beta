@@ -1,0 +1,556 @@
+{
+  "hotelId": 184,
+  "hotelName": "El Nido Resorts Lagen Island",
+  "city": "El Nido",
+  "country": "Philippines",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    6,
+    10
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Set inside a dramatic, sheltered amphitheater of towering limestone cliffs and four hectares of untouched primary rainforest, Two-MICHELIN-Key El Nido Resorts Lagen Island is Palawan's quintessential eco-luxury sanctuary. Famous for its 50 stilted Water Cottages, Forest Rooms, and Beachfront Cottages, guests wake to endemic Palawan hornbills and white-bellied sea eagles outside their balconies, kayak straight into glassy cliff-framed coves, and explore Cathedral Cave and Cudugnon Cave with resident marine biologists.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp Amihan breezes (24–30°C) keep Bacuit Bay's towering limestone lagoons calm, sunlit, and crystal-clear for kayaking and reef diving.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January brings postcard-perfect dry sunshine across Bacuit Bay's 45 Jurassic limestone islets. Low humidity makes clifftop forest hikes effortless, while calm sapphire seas let resort speedboats glide into Big Lagoon and Shimizu Island right at opening. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Amihan Dry-Season Lagoon & Sea-Turtle Snorkeling Window",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Clear 15–20m visibility across Bacuit Bay's house reefs with frequent green and hawksbill sea-turtle sightings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Virtually rain-free skies (24–31°C) and mirror-flat lagoons create peak island-hopping, private sandbar picnics, and Palawan hornbill spotting.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February is pure marine perfection in El Nido: cool morning winds die down by midday into liquid-glass turquoise lagoons, ideal for paddling silently through Secret Lagoon and dining barefoot on exposed low-tide sandbars. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Low-Tide Snake Island (Vigan) Sandbar & Starlit Beach Dining Season",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "Calm dry seas expose El Nido's famous S-shaped white sandbar linking islands across crystal knee-deep turquoise water."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "El Nido's driest, glassiest month (25–32°C)—outer Cadlao and Matinloc reef walls reach peak 25m underwater visibility.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "March—including Holy Week (March 21–28, 2027)—delivers Bacuit Bay's calmest seas of the entire calendar, allowing effortless private boat passages out to Matinloc Shrine, Hidden Beach, and outer-wall dive pinnacles teeming with jacks, turtles, and soft corals. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Bacuit Bay Outer-Reef Diving & Hidden Beach Glass-Water Window",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Lowest wind chop of the year opens rare smooth-water swims into outer-facing Hidden Beach and Secret Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Blazing tropical sunshine, bath-warm 29°C emerald lagoons, and vibrant Filipino dry-summer island sunshine peak across April.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "April bathes El Nido's vertical black-marble cliffs in dazzling high-angle light that turns the lagoons electric cyan. It is peak Filipino domestic summer travel season, making private-island sanctuaries priceless havens away from mainland town crowds. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "El Nido Peak Cyan-Lagoon & Private-Island Summer Season",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-30",
+          "note": "High sun maximizes turquoise refraction inside Big Lagoon and Small Lagoon; private island resorts remain serene and uncrowded."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm glassy mornings and fading peak crowds make early-to-mid May an insider's dream before June's southwest winds arrive.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "May holds onto El Nido's radiant dry-season clarity through most of the month while visitor numbers drop sharply after April holidays. Expect calm mornings for kayaking Big Lagoon alone, followed by dramatic rose-gold sunsets as early distant thunderheads gather on the horizon. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Early-May Calm-Sea & Hawksbill Turtle Nesting Season",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-25",
+          "note": "Protected sandy coves across El Nido Managed Resource Protected Area host seasonal sea-turtle nesting monitored by resort eco-rangers."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Habagat rains turn limestone cliffs velvety green, crowds vanish, and sheltered eastern coves remain tranquil for kayaking and forest birding.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "June introduces refreshing tropical showers that paint El Nido's ancient limestone cliffs in lush jungle emerald. While outer western swell picks up occasionally, Bacuit Bay's archipelago shields inner lagoons—letting private-island guests glide into quiet coves with barely another boat in sight. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Green-Season Rainforest Canopy & Palawan Hornbill Activity",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Fruiting fig trees attract endemic Palawan hornbills, hill mynas, and flying squirrels right above the resort trails."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Active Habagat monsoon brings stronger southwest swells and squalls that can pause outer-island boat tours, favoring sheltered cove kayaking and spa seclusion.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July brings moody monsoon mist drifting across vertical karst peaks—evoking a tropical Ha Long Bay. Resort boat captains pivot effortlessly to sheltered leeward lagoons and protected house reefs on calm mornings, while afternoons invite Filipino hilot spa rituals as warm rain sweeps the bay. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Monsoon Leeward-Cove Kayaking & Marine Conservation Talks",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "Resort marine biologists lead intimate coral-nursery briefings and guided reef-ecology walks during quiet low season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak southwest monsoon rainfall makes August El Nido's quietest month—best reserved for dramatic misty karst scenery, slow luxury, and low-season value.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "August sees Bacuit Bay's highest annual precipitation, wrapping El Nido's black limestone spires in theatrical cloud veils. Direct AirSWIFT flights from Manila still operate daily (with occasional weather buffers), rewarding unhurried travelers with near-private access to world-famous islands. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Private-Island Monsoon Wellness & Hilot Healing Window",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "Lowest occupancy of the year brings tranquil spa access, private chef menus, and quiet lagoon mornings between squalls."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Late-Habagat squalls persist alongside vivid emerald landscapes and dramatic twilight skies before winds begin rotating toward dry season.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "September mirrors August's lush misty drama while offering noticeably calmer stretches toward month's end. Protected inner coves allow safe morning swims and sunset paddleboarding, while resort eco-guides spotlight endemic Palawan peacock-pheasants and macaques foraging in fruit-laden forest canopies. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Palawan Endemic Forest Birding & Reef Recovery Season",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Lush wet-season fruiting peaks across Lagen and Pangulasian's primary island forests."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Southwest winds yield rapidly in October, unveiling calm turquoise lagoons, lush rain-washed cliffs, and golden value before November's high season.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "October is El Nido's transition gem: brief passing showers fade into bright glassy afternoons, outer island-hopping routes reopen reliably after mid-month, and the karst islands gleam richer emerald than in dry March. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Post-Monsoon Outer Lagoon & Dive-Wall Reopening",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-31",
+          "note": "Flattening seas restore full access to Matinloc, Cadlao, and Miniloc's iconic lagoons with light shoulder crowds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry Amihan winds settle in (25–31°C), delivering glassy turquoise bays, lush emerald cliffs, and effortless all-day island hopping.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November kicks off El Nido's dry peak at peak visual contrast: sparkling cobalt waters frame emerald-draped limestone spires, sunsets turn fiery amber every evening, and Big Lagoon, Cudugnon Cave, and Cathedral Cave shine without December's festive surge. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Amihan Dry-Season Grand Opening & Clear Sunset Skies",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Northeast breezes usher in crisp dry days, star-filled nights, and mirror-calm lagoon mornings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest tropical evenings (24–30°C), crystalline reefs, and barefoot Filipino island Christmas carols & starlit parol lanterns create holiday magic.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December brings out legendary Filipino island warmth: hand-woven capiz parol star lanterns glow along tropical decks, resort staff serenade guests with heartfelt Christmas carols under clear skies, and dry 30°C days deliver effortless snorkeling and private-beach feasts. Lagen's deep cliff-sheltered cove stays notably calmer than open-facing islands, pairing glassy morning paddleboarding right beneath Water Cottages with thrilling primary-rainforest birding right behind the pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Barefoot Filipino Island Christmas & Starlit Parol Gala",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "Capiz star lanterns, traditional Noche Buena coastal feasts, choral carols by island hosts, and New Year's fireworks over Bacuit Bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Glass-Cove Kayak & Cliffside Cathedral Cave Exploration",
+          "scope": "concierge-access",
+          "detail": "Paddle from Lagen's calm turquoise cove into towering sea caverns where shafts of sunlight pierce cathedral-high limestone vaults."
+        },
+        {
+          "title": "Guided Primary-Rainforest Trail for Palawan Hornbills & Sea Eagles",
+          "scope": "on-property",
+          "detail": "Walk Lagen's 4-hectare old-growth jungle with an eco-ranger spotting endemic hornbills, monitor lizards, and wild macaques."
+        },
+        {
+          "title": "Cudugnon Cave Archaeological Visit & Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Squeeze into an ancient Sung-dynasty anthropological sea cave before watching golden dusk ignite Bacuit Bay's karst silhouettes."
+        }
+      ],
+      "insiderTip": "Choose a Water Cottage (built on stilts directly over the turquoise cove) for sunrise over the limestone cliffs, or a Forest Suite for waking up to Palawan hornbills in the canopy—Lagen's sheltered cove also outperforms other islands in shoulder months (Jun/Oct)."
+    }
+  }
+}

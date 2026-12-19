@@ -1,0 +1,417 @@
+{
+  "hotelId": 340,
+  "hotelName": "JIVANA 宮古島 (JIVANA Miyakojima)",
+  "city": "宮古島",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "於2026年6月更名並獲米其林一星鑰肯定，JIVANA 宮古島（JIVANA Miyakojima）坐落於伊良部島南岸，設有朝南私人泳池別墅、漂浮早餐與 JIVANA KITCHEN 宮古風土料理；目前以既有7棟別墅正常營運，並規劃於2027年6月擴增至14間客房與全新私人桑拿，春秋兩季最為晴朗宜人，夏季則需留意颱風風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "16～21°C溫和亞熱帶冬日提供朝南別墅私密性與 JIVANA KITCHEN 餐飲，但冬季泳池加溫需視氣溫設定。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "每棟別墅皆朝正南坐向，迎來充足冬日陽光俯瞰宮古海域；JIVANA KITCHEN 以自然酒與在地酒飲搭配冬季宮古海產與島嶼香草。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIVANA KITCHEN 風土品嚐晚宴",
+          "scope": "on-property",
+          "detail": "以自然酒佐餐，品味呈現宮古島冬日收成的現代沖繩風味菜色。"
+        },
+        {
+          "title": "私人加溫泳池與漂浮早餐",
+          "scope": "on-property",
+          "detail": "於陽光灑落的朝南私人泳池中享用漂浮早餐拼盤。"
+        },
+        {
+          "title": "伊良部大橋與通り池自駕行程",
+          "scope": "nearby-cultural",
+          "detail": "往西車程約10分鐘，於清幽冬日中探訪下地島湛藍海蝕池與靜謐海灘。"
+        }
+      ],
+      "insiderTip": "冬季建議至少提前一天提出私人泳池加溫需求，另請留意行政套房無泳池加溫功能。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "16～22°C溫和清幽的天候帶來別墅私密性與私人桑拿放鬆，惟未穿防寒衣下海仍偏涼。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "甘蔗採收季為伊良部島靜謐海岸道路添香，桑拿套房住客則可在私人桑拿與朝南海景露台間自在切換。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人桑拿套房與海景露台放鬆",
+          "scope": "on-property",
+          "detail": "於別墅私人桑拿中流汗後，俯瞰伊良部島南側平靜海平線。"
+        },
+        {
+          "title": "渡口之濱清幽海灘散步",
+          "scope": "nearby-cultural",
+          "detail": "於距飯店數分鐘的粉白月牙灣海灘自在漫步。"
+        }
+      ],
+      "insiderTip": "若航班可選擇下地島機場（SHI），車程僅約10分鐘，較宮古機場（約25分鐘）更近。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～23°C漸暖春陽迎來宮古島早開海灘季，淺灘轉為亮眼碧藍且適合私人泳池時光。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月下旬迎來宮古島與伊良部島最早官方海灘開放，春潮清澈時鄰近 17END 與澤田之濱皆見碧藍海色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "漂浮早餐與私人泳池晨光",
+          "scope": "on-property",
+          "detail": "於溫暖春晨中搭配海景享用漂浮早餐。"
+        },
+        {
+          "title": "17END 退潮碧藍沙洲散步",
+          "scope": "nearby-cultural",
+          "detail": "往西車程約15分鐘至下地島，於退潮時漫步白沙與湛藍海水間。"
+        }
+      ],
+      "insiderTip": "2027年6月擴建前僅營運7棟別墅，春假檔期建議提前數月預約。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～26°C溫暖晴日展現極致宮古藍清澈度、伊良部青之洞窟平穩浮潛與自在的別墅露台生活。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "平穩的四月海況讓伊良部島青之洞窟與周邊珊瑚礁格外清澈，溫暖夜晚亦適合安排房內海景露台燒烤。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "伊良部島青之洞窟浮潛",
+          "scope": "concierge-access",
+          "detail": "於清澈春水中划獨木舟或搭船探訪湛藍海蝕洞。"
+        },
+        {
+          "title": "星空下私人別墅燒烤",
+          "scope": "on-property",
+          "detail": "於面海露台安排結合宮古牛與新鮮在地海產的私人燒烤。"
+        }
+      ],
+      "insiderTip": "建議於機場租車自駕，以便跨越免收費伊良部大橋往返伊良部島與宮古島本島。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "24～28°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "陣雨與晴空交錯讓島上綠意盎然，晴空時約26°C海溫仍適合下水。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人泳池暖雨戲水",
+          "scope": "on-property",
+          "detail": "於私密別墅泳池與寬敞木質起居空間中享受熱帶雨氣。"
+        },
+        {
+          "title": "JIVANA KITCHEN 海島餐酒搭配晚宴",
+          "scope": "on-property",
+          "detail": "以七款自然酒與在地酒飲搭配當令宮古菜色。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週機票高峰，改選五月中旬以享靜謐別墅節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～30°C高溫晴朗天候在六月中旬梅雨結束後迎來湛藍海色與芒果季，亦恰逢2027年6月擴建開幕規劃時段。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月中旬梅雨退散後迎來蔚藍天空與宮古芒果盛產季；2027年6月亦為規劃擴增至14間客房與全新私人桑拿設施的開幕月份。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "梅雨後珊瑚礁與海灘探索",
+          "scope": "nearby-cultural",
+          "detail": "於六月下旬清澈海水中造訪渡口之濱與中之島海灘。"
+        },
+        {
+          "title": "全新樓中樓與私人桑拿體驗",
+          "scope": "on-property",
+          "detail": "於2027年6月擴建完工後，搶先體驗擴增後的14間房與全新私人桑拿。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具夏季海色與香甜宮古芒果，且較七月暑假人潮從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午戶外活動較吃力。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光讓伊良部島南側珊瑚礁呈現地中海般的綠松石色，私人泳池則提供正午避暑去處。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨泳與遮蔭別墅休憩",
+          "scope": "on-property",
+          "detail": "清晨於私人泳池游泳後，正午於冷氣客廳舒適放鬆。"
+        },
+        {
+          "title": "冰涼自然酒與夏旬海鮮晚宴",
+          "scope": "on-property",
+          "detail": "於 JIVANA KITCHEN 品味清爽夏季宮古食材與冰涼自然酒。"
+        }
+      ],
+      "insiderTip": "七月暑假期間 JIVANA KITCHEN 座位熱門，建議提前數週於 TableCheck 預約。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季與悶熱氣候（27～32°C、高降雨）帶來較高的航班取消與伊良部大橋臨時封閉風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "晴朗夏夜可享約29°C海溫與銀河星空，但強勁颱風可能使伊良部大橋暫時封閉並影響航班。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夜間私人泳池觀星",
+          "scope": "on-property",
+          "detail": "於少光害夜空下在別墅泳池中仰望夏日銀河。"
+        },
+        {
+          "title": "木質別墅室內靜休",
+          "scope": "on-property",
+          "detail": "於正午高溫或熱帶陣雨時在寬敞別墅內從容放鬆。"
+        }
+      ],
+      "insiderTip": "八月回程建議預留一天緩衝，以防颱風造成伊良部大橋臨時封閉或航班暫停。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖泳水與較少人潮，惟宮古與伊良部島正值颱風高發期。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "風暴間歇時可見雨後晚霞與溫暖海泳，隨著暑假家庭人潮退去，別墅氛圍更顯寧靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨後夕陽泳池泡湯",
+          "scope": "on-property",
+          "detail": "於私人露台欣賞九月雲層漸開的南側海平線。"
+        },
+        {
+          "title": "牧山展望台觀景",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約10分鐘前往伊良部最高觀景台，眺望全長3.5公里伊良部大橋。"
+        }
+      ],
+      "insiderTip": "出發前五天請留意日本氣象廳颱風路徑，並保留機票彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "24～28°C溫和晴日、約27°C海溫與漸減的颱風風險，讓十月成為別墅度假的亮眼月份。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "柔和秋陽、平穩海況與較少人潮，讓往返伊良部珊瑚海灘、私人泳池與 JIVANA KITCHEN 的節奏格外自在。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "伊良部與下地島海岸全日巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於渡口之濱游泳、中之島浮潛，並於澤田之濱欣賞夕陽。"
+        },
+        {
+          "title": "JIVANA KITCHEN 秋季風土晚宴",
+          "scope": "on-property",
+          "detail": "搭配自然酒，品味當令宮古島料理。"
+        }
+      ],
+      "insiderTip": "十月兼具溫暖下海游泳與舒適的白天島嶼探索條件。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "21～25°C溫暖乾爽的秋日帶來清晰海景、別墅私密性與清幽的伊良部海灘。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "清朗低濕度天色與溫暖朝南陽光，讓露台自晨間漂浮早餐至星夜皆十分舒適。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "朝南別墅泳池與閱讀全日",
+          "scope": "on-property",
+          "detail": "於私密空間中俯瞰閃耀的宮古海域，享受柔和秋陽。"
+        },
+        {
+          "title": "與那霸前濱海灘行程",
+          "scope": "nearby-cultural",
+          "detail": "跨越伊良部大橋，於乾爽秋空下漫步約7公里白沙海岸。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽氣候、較低住房率與秋季較平穩的房價。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～22°C溫和冬日提供逃離本州寒意的 sunlit 暖意，但下海游泳略感清涼。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "朝南窗景為木質空間灑入溫暖冬光，JIVANA KITCHEN 亦呈獻冬季宮古風土節慶菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIVANA KITCHEN 節慶海島晚宴",
+          "scope": "on-property",
+          "detail": "搭配自然酒，以宮古海鮮、牛肉與季節菜色歡慶冬日假期。"
+        },
+        {
+          "title": "伊良部大橋黃金時刻兜風",
+          "scope": "nearby-cultural",
+          "detail": "趁冬日清澈光線照亮碧藍海峽時，駕車跨越日本最長免收費大橋。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月上旬至中旬，可享清幽的假期前房價與氛圍。"
+    }
+  }
+}

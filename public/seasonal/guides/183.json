@@ -1,0 +1,562 @@
+{
+  "hotelId": 183,
+  "hotelName": "Sofitel Legend Metropole Hanoi",
+  "city": "Hanoi",
+  "country": "Vietnam",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Hanoi's legendary 1901 French colonial grand dame—hosting Charlie Chaplin's honeymoon, Somerset Maugham, Graham Greene, and historic diplomatic summits—Two-MICHELIN-Key Sofitel Legend Metropole Hanoi embodies over a century of Indochina romance. Split between the newly restored 1901 Heritage Wing and neoclassical Opera Wing, icons include the subterranean wartime bomb-shelter Path of History tour beneath Bamboo Bar, refined French gastronomy at Le Beaulieu, northern Vietnamese heritage at Spice Garden, and vintage Citroën outings.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp 14–20°C misty winter mornings turn Hoan Kiem Lake atmospheric while vibrant pre-Tet peach-blossom (Hoa Dao) markets sweep Hanoi's Old Quarter.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "January drapes Hanoi in poetic silver winter mist, awakening the city's greatest pre-Tet spectacle: Nhat Tan peach-blossom branches and golden kumquat trees carried by bicycle down Hang Ma and Quang Ba Flower Market. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Quang Ba & Hang Luoc Pre-Tet Peach Blossom Flower Markets",
+          "startDate": "2027-01-22",
+          "endDate": "2027-01-31",
+          "note": "Century-old Tet flower markets transform Hanoi's Old Quarter into an explosion of pink Nhat Tan peach blossoms and golden kumquats."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool sweater weather (15–21°C) meets Lunar New Year (Tet) incense at Ngoc Son Temple, blossoming Hoan Kiem peach trees, and the Perfume Pagoda pilgrimage.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February celebrates Tet Nguyen Dan—Vietnam's most sacred holiday—when Hoan Kiem Lake glows beneath red silk lanterns and New Year fireworks, followed by peaceful spring pilgrimages to the river-and-cavern shrines of Huong Pagoda (Perfume Pagoda). Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Tet Nguyen Dan (Vietnamese Lunar New Year) & Perfume Pagoda Opening",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-20",
+          "note": "Midnight fireworks over Hoan Kiem Lake, calligraphy scholars at the Temple of Literature, and wooden-boat spring pilgrimages to Huong Pagoda."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 18–24°C spring days bloom with snowy-white Sua blossoms along French Quarter boulevards—ideal for walking architecture tours and Ha Long Bay cruises.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March brings fleeting spring poetry across Hanoi's French Quarter as delicate white Sua blossoms drift like snow onto yellow colonial villas and red-brick pavements. Mild 24°C temperatures make Temple of Literature visits and luxury Ha Long / Lan Ha Bay boat charters sublime. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Hanoi White Sua Blossom Season & Temple of Literature Spring Recitals",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-25",
+          "note": "Short-lived snowy-white floral canopies brighten Hoang Dieu and Phan Dinh Phung avenues in Hanoi's French Quarter."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunlit 21–28°C days before summer humidity sets in—ideal for dawn West Lake lotus tea, street-food walks, and emerald Ha Long Bay cruising.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "April strikes Hanoi's spring sweet spot: winter drizzle clears into radiant sunshine, white Easter lilies (Hoa Loa Ken) fill bicycle flower carts throughout the French Quarter, and warm evenings invite open-air dining and egg-coffee strolls around Hoan Kiem. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Hanoi April Lily (Hoa Loa Ken) Season & Hung Kings' Commemoration",
+          "startDate": "2027-04-05",
+          "endDate": "2027-04-20",
+          "note": "Iconic white trumpet lilies grace every street corner as Vietnam honors its mythical founding Hung Kings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm summer heat rises (32°C), offset by blooming fiery flame trees and the prized West Lake pink lotus harvest used to scent imperial lotus tea.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "May ignites Hoan Kiem and West Lake with crimson flame trees and fragrant pink Quang An lotus ponds—where artisans hand-tuck Thai Nguyen green tea leaves inside closing lotus blossoms overnight to craft Vietnam's rarest imperial lotus tea. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "West Lake Pink Lotus Bloom & Imperial Lotus Tea Crafting Season",
+          "startDate": "2027-05-15",
+          "endDate": "2027-06-20",
+          "note": "Dawn visits to Quang An lotus ponds reveal centuries-old artisanal tea-scenting traditions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Steamy 34°C summer heat and sharp afternoon downpours favor early-morning Old Quarter walks, cool museums, and Hanoi's acclaimed Michelin dining boom.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "June brings classic tropical Red River Delta heat tempered by sudden cleansing afternoon storms. Beat midday warmth inside the Vietnam Fine Arts Museum (home to national-treasure lacquerware) and Hanoi's surge of Michelin-starred contemporary Vietnamese and Japanese dining rooms. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak West Lake Lotus Harvest & Hanoi Michelin Gastronomy Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Peak summer lychee harvests from Luc Ngan pair with Hanoi's vibrant MICHELIN Guide dining calendar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Hot humid days (34°C) and tropical storms make Hanoi's grand air-cooled heritage hotels, spas, and evening Bia Hoi / cocktail culture shine.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July brings steamy summer skies and dramatic evening storms across northern Vietnam. Plan outdoor sightseeing for 7–10 AM, enjoy unhurried lunches, spa rituals, and private lacquer-artist studio visits through midday heat, and emerge after dusk when Hoan Kiem's weekend pedestrian zone hums with street musicians. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoan Kiem Weekend Pedestrian Music & Hanoi Craft-Cocktail Summer",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "Every Friday–Sunday evening, Hoan Kiem Lake closes to motorbikes, filling with traditional folk games, acoustic bands, and strolling families."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak monsoon rain meets Vu Lan (Ghost / Filial Piety Festival) lotus-flower temple rites and early green-rice (Com) autumn harvest previews.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "August is Hanoi's wettest month, yet spiritually tender: during Vu Lan (Vietnam's Festival of Filial Piety), locals pin red or white roses to their lapels and light floating candles at Tran Quoc Pagoda—while late August brings the first fragrant green-rice (Com Vong) parcels wrapped in lotus leaves. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Vu Lan Festival (Filial Piety Rose Ritual at Tran Quoc Pagoda)",
+          "startDate": "2027-08-16",
+          "endDate": "2027-08-16",
+          "note": "Heartfelt Buddhist celebration of parents and ancestors with lotus lanterns and chanting at Hanoi's oldest 6th-century pagoda."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Summer heat relents as Vietnam National Day (Sept 2) and dazzling Mid-Autumn Festival (Tet Trung Thu) turn Hang Ma Street into a glowing lantern carnival.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "September marks the intoxicating arrival of Hanoi's famed autumn. Hang Ma Street explodes into a tunnel of hand-painted cellophane star lanterns and papier-mâché lion masks for Tet Trung Thu (Mid-Autumn Festival), while delicate milk-flower (Hoa Sua) fragrance begins drifting down colonial lanes. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Vietnam National Day Illuminations",
+          "startDate": "2027-09-02",
+          "endDate": "2027-09-02",
+          "note": "Festive flags, orchestral performances at the Opera House, and Hoan Kiem Lake fireworks."
+        },
+        {
+          "title": "Tet Trung Thu (Mid-Autumn Festival) on Hang Ma Street",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Hanoi's most photogenic night of traditional star lanterns, handcrafted mooncakes, and drumming lion dances."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Hanoi's legendary 'Thu Ha Noi' golden autumn (22–29°C): dry amber sunlight, fragrant Hoa Sua milk blossoms, lotus-wrapped green rice, and Hanoi Liberation Day (Oct 10).",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Ask any Vietnamese poet their favorite time of year and the answer is unanimous: October in Hanoi ('Thu Ha Noi'). Crisp golden sunshine filters through yellow-leafed tamarind trees along Phan Dinh Phung, street vendors sell emerald Com Vong green-rice flakes and sweet red persimmons, and Ha Long Bay glides under cloudless skies. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Hanoi Autumn ('Thu Ha Noi') & Liberation Day Cultural Concerts",
+          "startDate": "2027-10-08",
+          "endDate": "2027-10-15",
+          "note": "Open-air symphonies at Hanoi Opera House Square and culinary celebrations of Hanoi's autumn green-rice harvest."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp 19–26°C jacket-weather perfection: white autumn daisies (Cuc Hoa Mi) blanket the French Quarter, skies stay dry, and Ha Long Bay & Ninh Binh shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November extends Hanoi's golden autumn into crisp sweater weather. Bicycles overflowing with tiny snowy-white Cuc Hoa Mi daisies appear for just three fleeting weeks—Hanoi's beloved rite of passage—while bone-dry 25°C days make walking architecture tours, street-food trails, and Ha Long Bay cruises effortless. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "Hanoi White Daisy (Cuc Hoa Mi) Season & Hanoi International Film Festival",
+          "startDate": "2027-11-05",
+          "endDate": "2027-11-28",
+          "note": "Fleeting three-week white-daisy bloom across the Old Quarter paired with autumn arts, fashion, and film showcases."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Brisk European-feeling 15–22°C winter air turns Hanoi's French Quarter, Opera House, and St. Joseph's Cathedral into Asia's most romantic holiday enclave.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December feels enchantingly Parisian in Hanoi's French Quarter: crisp 15°C evenings invite wool coats, steaming bowls of charcoal-grilled bun cha and pho bo, festive illuminations framing 1886 neo-Gothic St. Joseph's Cathedral, and champagne galas beside the Hanoi Opera House. Behind the Metropole's iconic white shutters and green louvers, daily Path of History bomb-shelter tours, Le Beaulieu's Parisian terrace, and Bamboo Bar's poolside courtyard bring 125 years of living Hanoi history to life.",
+      "oneTimeEvents": [
+        {
+          "title": "St. Joseph's Cathedral Christmas Illuminations & Opera House Countdown",
+          "startDate": "2027-12-18",
+          "endDate": "2027-12-31",
+          "note": "Choral concerts at 1886 St. Joseph's Cathedral and grand outdoor New Year's countdowns around Hoan Kiem Lake and Hanoi Opera House."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Path of History Subterranean Wartime Bomb-Shelter Tour",
+          "scope": "on-property",
+          "detail": "Descend with Metropole's resident historian into the preserved 1960s concrete shelter rediscovered beneath Bamboo Bar where Joan Baez once sang."
+        },
+        {
+          "title": "Classic French Gastronomy at Le Beaulieu & Bamboo Bar High Tea",
+          "scope": "on-property",
+          "detail": "Dine in Hanoi's grandest 1901 French dining room (with a legendary Sunday Champagne brunch) before Graham Greene cocktails beside the courtyard pool."
+        },
+        {
+          "title": "Vintage 1950s Citroën Traction Avant French Quarter Drive",
+          "scope": "concierge-access",
+          "detail": "Glide past Hanoi Opera House, Long Bien Bridge, and West Lake in the Metropole's restored classic black Citroën."
+        }
+      ],
+      "insiderTip": "Request a room in the newly restored 1901 Heritage Wing (especially the Graham Greene, Somerset Maugham, or Charlie Chaplin Legendary Suites) and book the complimentary 5 PM Path of History tour right at check-in."
+    }
+  }
+}

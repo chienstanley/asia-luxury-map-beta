@@ -1,0 +1,416 @@
+{
+  "hotelId": 249,
+  "hotelName": "Satoyama Jujo",
+  "city": "Minamiuonuma",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "A 13-room design-and-gastronomy sanctuary in Niigata's snow country facing Mount Makihata, Satoyama Jujo pairs Hans J. Wegner and Scandinavian furniture with silky natural hot springs, fermentation-driven satoyama cuisine, and a 150-year-old farmhouse. Its mountain rhythm peaks during deep snow-country winters and golden October–November rice-harvest and foliage weeks (note: guests must be 12+).",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Deep snow-country winter days (-5 to 2°C, high snow) deliver dramatic snow-wall open-air baths facing Mount Makihata, powder skiing nearby, and fermentation-rich winter dining.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Minamiuonuma's heavy snow-country winter transforms the terraced grounds into a quiet white sanctuary with snow walls rising beside the open-air bath facing Mount Makihata. Dining celebrates preserved and fermented winter satoyama ingredients and Uonuma Koshihikari rice.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Wall Open-Air Onsen Facing Mount Makihata",
+          "scope": "on-property",
+          "detail": "Soak in silky natural hot spring water surrounded by towering snowdrifts and crisp alpine views."
+        },
+        {
+          "title": "Fermentation & Satoyama Winter Dinner",
+          "scope": "on-property",
+          "detail": "Experience preserved winter harvests, mountain game, and Uonuma rice crafted with creative restraint."
+        },
+        {
+          "title": "Minamiuonuma & Yuzawa Powder Ski Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Access deep Niigata snow resorts nearby before returning to design-classic comfort and hot springs."
+        }
+      ],
+      "insiderTip": "Take the Joetsu Shinkansen to Echigo-Yuzawa or Urasa Station and use the hotel shuttle in winter—remember guests must be aged 12 or older."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Deep midwinter snow (-5 to 3°C, high snow) maintains pristine snow-country atmosphere, cozy design-classic lounges, and restorative open-air hot spring soaking.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "February is peak snow-country season in Minamiuonuma, with deep snowbanks framing the restored 150-year-old farmhouse spaces and Scandinavian-Japanese interiors.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Design Classics & Library Lounge Retreat",
+          "scope": "on-property",
+          "detail": "Unwind amidst iconic mid-century furniture, art, and warm timber after snowy outdoor walks."
+        },
+        {
+          "title": "Winter Snowshoe or Sake Brewery Excursion",
+          "scope": "concierge-access",
+          "detail": "Explore Niigata's snowy rice-and-sake country with local guidance."
+        }
+      ],
+      "insiderTip": "Request a Mount Makihata view room for dramatic snow-peak vistas from your room and bath."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy snowmelt and slush (-2 to 8°C, high rain) create muddy transitional conditions in Minamiuonuma before spring greenery emerges, though hot springs remain soothing.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Melting snow swells mountain streams across the satoyama landscape while the kitchen begins introducing early spring wild shoots and preserved winter stores.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Silky Hot Spring & Slow Reading Stay",
+          "scope": "on-property",
+          "detail": "Focus on rest, hot spring soaking, and quiet reflection in the 13-room retreat."
+        },
+        {
+          "title": "Early-Spring Satoyama Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy creative seasonal courses highlighting Niigata's evolving spring ingredients."
+        }
+      ],
+      "insiderTip": "Check winter shuttle and road conditions with the property ahead of arrival during spring snowmelt."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp early-spring days (4 to 15°C, moderate rain) bring late-blooming snow-country cherry blossoms and fresh mountain air as snow recedes from the valley.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Cherry trees bloom in Minamiuonuma in mid-to-late April—later than Tokyo—against lingering snow on Mount Makihata.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Spring Sakura & Mount Makihata View",
+          "scope": "on-property",
+          "detail": "Enjoy blooming cherry trees in the valley framed by snow-streaked mountain peaks."
+        },
+        {
+          "title": "Outdoor Terrace & Hot Spring Circuit",
+          "scope": "on-property",
+          "detail": "Soak in open-air thermal water before an unhurried seasonal dinner."
+        }
+      ],
+      "insiderTip": "Pack layered clothing for April—mountain mornings remain brisk even as afternoon sun warms the valley."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sun-drenched days (10 to 22°C, moderate rain) flood the rice paddies with water reflecting Mount Makihata once Golden Week clears.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Flooded satoyama rice fields mirror Mount Makihata and surrounding hills in May, marking the start of the new Uonuma Koshihikari rice cycle.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Satoyama Rice-Paddy & Mountain Walk",
+          "scope": "on-property",
+          "detail": "Stroll the rural estate paths surrounded by fresh spring greenery and clear mountain air."
+        },
+        {
+          "title": "Seasonal Niigata Dinner & Sake Pairing",
+          "scope": "on-property",
+          "detail": "Savor spring mountain vegetables and local Niigata sake."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm, restorative countryside pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and rising humidity (15 to 25°C, high rain) dampen outdoor walks, though lush green paddies and indoor design spaces stay restful.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rain nourishes the growing rice paddies and satoyama forest while guests enjoy unhurried meals and hot spring soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Open-Air Bath & Design Lounge",
+          "scope": "on-property",
+          "detail": "Listen to steady rain over the fields before relaxing in the art-and-furniture lounge."
+        },
+        {
+          "title": "Fermentation & Local Produce Dinner",
+          "scope": "on-property",
+          "detail": "Experience Minamiuonuma's culinary craft during quiet June weekdays."
+        }
+      ],
+      "insiderTip": "June's low occupancy makes securing a room or The House Collection easier than peak autumn or winter."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid inland valley afternoons and summer showers (19 to 29°C, high rain) make midday outdoor activity muggy, though evening breezes cool the foothills.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Lush green rice fields stretch toward Mount Makihata in July while summer vegetables and chilled Niigata sakes refresh the evening table.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Satoyama Stroll",
+          "scope": "on-property",
+          "detail": "Walk the quiet grounds before midday heat builds."
+        },
+        {
+          "title": "Evening Hot Spring & Local Sake",
+          "scope": "on-property",
+          "detail": "Unwind after sunset as evening air cools the mountain valley."
+        }
+      ],
+      "insiderTip": "Keep room windows and screens closed at dusk in summer to keep countryside insects out."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Hot, humid valley afternoons (20 to 31°C, high rain) and Obon holiday traffic limit daytime comfort, though lush rural scenery and starry nights add charm.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Late-summer greenery blankets Minamiuonuma while guests enjoy air-conditioned comfort, art, and evening hot spring soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Starlit Evening Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy quiet rural night skies from the open-air bath after sunset."
+        },
+        {
+          "title": "Summer Satoyama Dinner",
+          "scope": "on-property",
+          "detail": "Savor seasonal Niigata summer produce and chilled pairings."
+        }
+      ],
+      "insiderTip": "Use the Joetsu Shinkansen to avoid Obon highway congestion on Kan-Etsu Expressway."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cooling temperatures (15 to 25°C, moderate rain) turn the rice fields golden ahead of harvest, with occasional early-autumn rain.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Ripening rice stalks turn golden across Minamiuonuma in September, signaling the imminent arrival of new-crop Uonuma Koshihikari rice and autumn harvests.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Golden Rice-Field & Mountain Walk",
+          "scope": "on-property",
+          "detail": "Take in sweeping rural views as September air cools and rice turns golden."
+        },
+        {
+          "title": "Early-Autumn Fermentation Dinner",
+          "scope": "on-property",
+          "detail": "Taste seasonal mushrooms and preserved satoyama flavors."
+        }
+      ],
+      "insiderTip": "Monitor weather forecasts before traveling in September as late-summer rain bands can pass through."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (9 to 19°C, low rain) celebrate freshly harvested Uonuma Koshihikari new rice alongside blazing mountain foliage on Mount Makihata.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "October is Satoyama Jujo's signature culinary and visual month: newly harvested rice ('shinmai') arrives on the table while crimson and gold foliage sweeps down Mount Makihata.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Freshly Harvested Rice ('Shinmai') Tasting",
+          "scope": "on-property",
+          "detail": "Savor the sweet aroma and glistening grains of freshly harvested Minamiuonuma rice."
+        },
+        {
+          "title": "Autumn Foliage Onsen Overlooking Mount Makihata",
+          "scope": "on-property",
+          "detail": "Soak in silky thermal water framed by vibrant October mountain colors."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead—new-rice season and autumn foliage make this a top bucket-list month."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry late-autumn days (3 to 13°C, low rain) pair lingering valley foliage with early mountain snow and rich satoyama dining.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early November retains rich autumn colors in the valley while Mount Makihata often receives its first dusting of snow, followed by tranquil late-November calm.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn-to-Winter Onsen & Lounge Evening",
+          "scope": "on-property",
+          "detail": "Warm up in the hot spring and enjoy local sake in the wood-beamed lounge."
+        },
+        {
+          "title": "Satoyama Harvest Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal autumn-to-winter dishes crafted from Minamiuonuma's farms and forests."
+        }
+      ],
+      "insiderTip": "Mid-November offers crisp air, peaceful occupancy, and prime culinary warmth before heavy winter snow arrives."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, snowy early-winter days (-2 to 6°C, high snow) bring deep snow-country atmosphere, steaming open-air baths, and winter satoyama dining before New Year's week.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December snow blankets the satoyama fields and historic farmhouse, setting a peaceful stage for winter soaking and Uonuma Koshihikari rice.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snowy Open-Air Hot Spring Soak",
+          "scope": "on-property",
+          "detail": "Experience snow-country bathing as winter snow accumulates around the outdoor bath."
+        },
+        {
+          "title": "Year-End Satoyama & Sake Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate winter with preserved local harvests and Niigata sake."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers serene winter snowscapes at calmer rates before December 28–January 3 holiday pricing."
+    }
+  }
+}

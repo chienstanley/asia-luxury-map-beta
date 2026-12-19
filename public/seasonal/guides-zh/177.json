@@ -1,0 +1,585 @@
+{
+  "hotelId": 177,
+  "hotelName": "台北君悅酒店 (Grand Hyatt Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "緊鄰台北 101 並以高架空橋直連台北世貿一館的台北君悅酒店，是台灣最具傳奇份量的國際五星旗艦地標。氣派大理石噴泉大廳串聯八大風格餐廳——包含以中華八大菜系聞名的雲錦中餐廳、被譽為求婚聖地的寶艾西餐廳、現場樂團駐唱的 Ziga Zaga 義大利餐廳與人氣指標凱菲屋——並坐擁 5 樓熱帶棕櫚環繞的恆溫戶外標準泳池。無論是二月國際書展、六月 Computex、十月 Art Taipei 或十二月 101 跨年煙火，皆具無可取代的地利優勢。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬日清冽宜人（13°C–19°C），最適合在雲錦中餐廳品味中華冬令砂鍋、於寶艾西餐廳噴泉畔享用威靈頓牛排，或在恆溫泳池仰望 101。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "一月寒流為君悅挑高大理石大廳添上從容雅致的冬日氣場，對街松壽公園微風清涼。旅人可於雲錦中餐廳細品川湘暖辣與江浙冬令佳餚，或躍入 5 樓綠意環繞的恆溫戶外泳池，在蒸騰水氣中仰望雲霧繚繞的台北 101 塔尖。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雲錦中餐廳中華八大菜系冬令砂鍋與片皮烤鴨",
+          "scope": "on-property",
+          "detail": "於沉穩木石空間品嚐慢火台式麻油雞鍋、香辣川味名菜與果木燻烤北京片皮鴨，暖心驅寒。"
+        },
+        {
+          "title": "寶艾西餐廳大理石噴泉畔經典威靈頓牛排晚宴",
+          "scope": "on-property",
+          "detail": "預訂台北最具傳奇色彩的室內噴泉景觀席，細品金黃酥皮威靈頓牛排與桌邊火焰甜點秀。"
+        },
+        {
+          "title": "四四南村冬日文創市集與台北 101 觀景台",
+          "scope": "nearby-cultural",
+          "detail": "橫越信義路步行 5 分鐘探訪 1948 年保留至今的眷村老屋與週末市集，午後趁清朗冬空登高台北 101。"
+        }
+      ],
+      "insiderTip": "強烈推薦升級入住嘉賓軒（Grand Club）房型，22 樓寬敞的行政酒廊晚間香檳輕食與正對松壽公園、台北 101 的視野在台北五星酒店中數一數二。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "冬末溫和（14°C–20°C），大廳祥獅獻瑞迎春納福，更可經室內連通空橋零距離直入世貿一館台北國際書展。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月讓台北君悅站上台北藝文與節慶核心：大廳挑高水晶燈下敲響農曆春節舞龍舞獅鑼鼓，而 2027 年 2 月 16–21 日登場的台北國際書展就在空橋直連的世貿一館，買滿書袋隨時能走回客房放下再戰講座。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節大廳年慶與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "雲錦中餐廳與凱菲屋除夕圍爐宴是台北家庭經典傳統，需提前數月搶訂。"
+        },
+        {
+          "title": "台北國際書展（空橋 2 分鐘室內直達）",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "直接走高架遮雨廊道進入世貿一館各大主題國展區與名家沙龍。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "經飯店連通空橋暢遊台北國際書展",
+          "scope": "nearby-cultural",
+          "detail": "不畏冬雨步行 2 分鐘直抵世貿一館逛遍獨立出版與國際主題館，採買重書可隨時回房放置再出門聆聽作者講座。"
+        },
+        {
+          "title": "茶苑（Cha Lounge）現場鋼琴樂音新春下午茶",
+          "scope": "on-property",
+          "detail": "伴隨大廳現場平台鋼琴悠揚琴聲，品嚐節慶水果塔、司康與清雅阿里山高山烏龍茶。"
+        },
+        {
+          "title": "平溪天燈節禮賓專車暮色之旅",
+          "scope": "concierge-access",
+          "detail": "請金鑰匙禮賓團隊安排 2 月 20、27 日來回專車赴平溪欣賞天燈齊飛，並順訪靜謐山城老茶行。"
+        }
+      ],
+      "insiderTip": "書展週建議要求東翼高樓層「101 景觀房」，既遠離世貿前段車流喧囂，清晨拉開窗簾就能平視壯闊台北 101。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春光和暖舒爽（16°C–23°C），5 樓熱帶棕櫚恆溫泳池重現度假感，並適合安排象山夕陽健行與陽明山海芋櫻花行。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "三月柔煦春陽灑落君悅 5 樓熱帶花園泳池，讓身處信義摩天樓群中的旅人猶如置身南洋度假村。鄰近國父紀念館園區春花綻放，從飯店出發前往象山步道或北上陽明山竹子湖賞海芋皆清朗宜人。",
+      "oneTimeEvents": [
+        {
+          "title": "陽明山竹子湖白色海芋花季",
+          "startDate": "2027-03-14",
+          "endDate": "2027-03-31",
+          "note": "距市區約 45 分鐘車程的竹子湖火山谷地雪白海芋鋪滿梯田。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "5 樓熱帶恆溫泳池晨泳與綠洲健身水療三溫暖",
+          "scope": "on-property",
+          "detail": "在搖曳棕櫚樹下迎著台北 101 天際線暢泳，隨後進入 Club Olympus 冷熱活力水療池與蒸氣烤箱徹底放鬆。"
+        },
+        {
+          "title": "象山暮色巨石步道與永春陂生態濕地散步",
+          "scope": "nearby-cultural",
+          "detail": "沿信義路漫步約 12 分鐘接上象山石階，登高飽覽黃金時刻染紅台北 101 的經典市景。"
+        },
+        {
+          "title": "陽明山晚櫻與竹子湖海芋半日專車私旅",
+          "scope": "concierge-access",
+          "detail": "上午 08:00 搭乘禮賓專車上山，趁山霧未起前盡賞平菁街尾聲櫻花與竹子湖潔白海芋花田。"
+        }
+      ],
+      "insiderTip": "不同於台北許多高空小型戲水池，君悅 5 樓戶外泳池具備紮實的 25 公尺標準泳道且全年恆溫，三月早晨下水暢遊最為痛快。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖春陽光正好（19°C–26°C），戶外泳池體感極佳，晚間兼具信義後山虎山溪賞螢秘境、彩日本料理春旬饗宴與 Ziga Zaga 現場樂團。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "四月展現台北最勻稱的春日氣息：午後 25°C 的微風讓人流連於 5 樓花園池畔，夜幕降臨時可前往鄰近虎山溪尋訪閃爍螢光。館內彩日本料理端出春旬鰹魚與鮮筍料理，Ziga Zaga 則以現場爵士樂團與窯烤披薩點亮愉悅春夜。",
+      "oneTimeEvents": [
+        {
+          "title": "台北春季賞螢季（虎山溪與大安森林公園）",
+          "startDate": "2027-04-10",
+          "endDate": "2027-04-30",
+          "note": "每日 18:45–20:15 螢況最盛，虎山溪生態步道距信義核心僅 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Ziga Zaga 現場樂團駐唱與窯烤龍蝦披薩之夜",
+          "scope": "on-property",
+          "detail": "伴隨台北經典現場樂團的爵士與流行律動，大啖手工義麵、招牌海鮮窯烤披薩與義大利紅酒。"
+        },
+        {
+          "title": "彩日本料理（Irodori）春旬刺身與爐端燒饗宴",
+          "scope": "on-property",
+          "detail": "在日式料理檯間細品鮮切春魚生魚片、炭烤季節鮮魚與當令竹筍炊飯。"
+        },
+        {
+          "title": "貓空春採鐵觀音與虎山溪暮色賞螢連遊",
+          "scope": "nearby-cultural",
+          "detail": "午後登貓空茶坊品飲四月頭採春茶，傍晚轉往信義後山虎山溪靜賞漫天飛舞的野生黃緣螢。"
+        }
+      ],
+      "insiderTip": "Ziga Zaga 現場樂團逢週二至週六晚間演出，若想在四月週末邊享晚餐邊擁抱最佳舞台視角，建議週三前即預約二樓夾層沙發席。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初夏溫熱並遇梅雨陣雨（22°C–29°C），最適合投入 Oasis Spa 芳療、凱菲屋十大開放廚房饗宴與台北當代藝博會。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月陣陣梅雨為台北帶來溫潤水氣，台北當代藝術博覽會則引領亞洲藝文名流匯聚信義區。君悅酒店自成一格的奢華天地——八大餐廳、靜謐的 Oasis Spa 與直通台北 101 精品商場的遮雨連廊——讓雨天依然優雅從容。",
+      "oneTimeEvents": [
+        {
+          "title": "台北當代藝術博覽會（Taipei Dangdai）",
+          "startDate": "2027-05-07",
+          "endDate": "2027-05-09",
+          "note": "於南港展覽館舉辦的國際當代藝術盛會，搭車約 20 分鐘可達。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Oasis Spa 梅雨午後東方經絡芳療靜心療程",
+          "scope": "on-property",
+          "detail": "聽著五月細雨輕叩花園，於寧靜芳療套房體驗中式經絡紓壓或天然植萃敷體療程。"
+        },
+        {
+          "title": "凱菲屋（Café）十大開放式廚房美食劇場",
+          "scope": "on-property",
+          "detail": "走逛台北最具口碑的五星自助饗宴，一次品嚐爐烤肋眼牛排、現沖台灣牛肉麵、印度烤餅與手作法式甜點。"
+        },
+        {
+          "title": "台北 101 精品商場與松菸文創遮雨藝術動線",
+          "scope": "nearby-cultural",
+          "detail": "沿遮雨步廊直入台北 101 旗艦精品空間，再搭車 5 分鐘探訪松山文創園區當季室內設計展。"
+        }
+      ],
+      "insiderTip": "凱菲屋連平日午餐都深受台北在地饕客喜愛，建議最晚提前兩週透過飯店禮賓部鎖定晚餐或下午茶席次。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷熱潮濕且午後雷雨頻繁（25°C–33°C），月初迎來 Computex 全球科技高層進駐，隨後展開端午龍舟賽與雲錦端陽粽香。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月初台北國際電腦展（Computex）登場時，君悅大廳幾乎成為全球半導體與 AI 領袖的聚會據點；緊接著端午連假（2027 年 6 月 7–9 日）飄來雲錦中餐廳手工粽香。在盛夏熱浪之間，5 樓滿園棕櫚的寬闊泳池成為難得的城中度假綠洲。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際電腦展（Computex）",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-04",
+          "note": "台北君悅為科技業高層傳統首選據點，展期房價達年中高峰且大廳交流極為熱絡。"
+        },
+        {
+          "title": "台北國際龍舟錦標賽",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "基隆河大佳河濱公園登場的龍舟競渡與立蛋端午嘉年華。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雲錦中餐廳手工端陽名粽與冷泡烏龍品賞",
+          "scope": "on-property",
+          "detail": "品嚐君悅年年熱銷的北部古早味肉粽、松露野菇素粽與甜豆沙粽，佐搭沁涼冷泡台灣烏龍茶。"
+        },
+        {
+          "title": "5 樓熱帶棕櫚花園泳池消暑暢泳",
+          "scope": "on-property",
+          "detail": "於遮蔭棕櫚樹與躺椅間跳進沁涼大泳池，池畔隨時遞上冰毛巾與現打西瓜汁降溫。"
+        },
+        {
+          "title": "大佳河濱龍舟賽事與鄰近台北 101 鼎泰豐消暑巡禮",
+          "scope": "nearby-cultural",
+          "detail": "上午赴河濱感受龍舟鼓聲震撼，午後退回緊鄰飯店的台北 101 吹冷氣登觀景台並大啖小籠包。"
+        }
+      ],
+      "insiderTip": "想避開隔壁台北 101 鼎泰豐動輒 90 分鐘的午餐人潮，只需上午 10:55 步行過去搶頭香，或於平日下午 14:30 錯峰入座。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷暑高溫（26°C–35°C）與午後雷陣雨頻仍，以晨泳、茶苑愛文芒果午茶、寶艾冰鎮海鮮與大稻埕週三煙火最為愜意。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月台北陽光炙熱，君悅挑高沁涼的室內空間、綠蔭環繞的 5 樓泳池以及步行 3 分鐘即達的捷運淡水信義線（紅線）成為避暑王牌。每週三晚間大稻埕碼頭綻放夏日煙火，而當季完熟愛文芒果則化作大廳茶苑最誘人的金黃午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節每週三河岸煙火",
+          "startDate": "2027-07-07",
+          "endDate": "2027-07-28",
+          "note": "每週三晚間於淡水河畔施放煙火並搭配碼頭市集，距飯店約 20 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "茶苑（Cha Lounge）盛夏完熟愛文芒果下午茶",
+          "scope": "on-property",
+          "detail": "躲避 35°C 正午烈日，於挑高大廳鋼琴樂聲中細品台南與屏東愛文芒果製成的千層派、鮮果塔與雪酪。"
+        },
+        {
+          "title": "寶艾西餐廳噴泉畔冰鎮生蠔海鮮塔與香檳晚宴",
+          "scope": "on-property",
+          "detail": "伴隨室內大理石噴泉清涼水聲，大啖現剖生蠔、冰鎮海鮮盤與炭烤澳洲和牛牛排。"
+        },
+        {
+          "title": "捷運紅線直達大稻埕煙火與淡水河口落日",
+          "scope": "nearby-cultural",
+          "detail": "從台北 101／世貿站搭冷氣紅線一車直達雙連（大稻埕碼頭）賞煙火，或一路北上淡水老街吹海風看夕陽。"
+        }
+      ],
+      "insiderTip": "飯店南側步行 3 分鐘即為捷運紅線台北 101／世貿站，搭車只要 6 分鐘直達東門站，大啖永康街經典愛文芒果雪花冰毫不費力。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "全年最炎熱且颱風機會最高（26°C–35°C），亮點聚焦寶艾噴泉七夕浪漫晚宴、三溫暖水療循環與故宮冷氣避暑文化之旅。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月交織著七夕情人節的浪漫儀式感與中元民俗月燈火——情侶們爭相預訂寶艾西餐廳噴泉畔的經典浪漫餐桌，大稻埕亦上演七夕壓軸煙火。適逢颱風好發期，君悅齊備的八間餐廳、水療與空橋商場讓館內宅度假同樣精彩豐富。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節七夕情人節壓軸煙火",
+          "startDate": "2027-08-08",
+          "endDate": "2027-08-14",
+          "note": "淡水河畔大型音樂煙火壓軸場，慶祝華人浪漫七夕。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "寶艾西餐廳噴泉畔七夕限定燭光饗宴",
+          "scope": "on-property",
+          "detail": "鎖定台北最具代表性的噴泉邊浪漫座位，品嚐魚子醬、乾式熟成牛排與年份香檳共度七夕夜。"
+        },
+        {
+          "title": "Club Olympus 冷熱水療循環與星光夜泳",
+          "scope": "on-property",
+          "detail": "在室內活力溫水池與冰水池間交替舒壓，日落後再移步 5 樓燈光泳池於台北 101 夜色下暢泳。"
+        },
+        {
+          "title": "國立故宮博物院與永康街茗茶冷氣專車私旅",
+          "scope": "concierge-access",
+          "detail": "由禮賓團隊安排專車與導覽於正午高溫時暢遊故宮國寶展廳，午後轉往永康街老茶館品茗歇腳。"
+        }
+      ],
+      "insiderTip": "攜帶毛孩同遊台北嗎？台北君悅是台灣少數極為禮遇寵物的五星酒店，備有專屬愛犬友善客房與迎賓點心組，訂房時記得指定寵物專案。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "暑氣漸褪（24°C–31°C），Baguette 禮品烘焙坊中秋月餅飄香、松壽公園晚風舒爽，月底更可觀禮孔廟教師節清晨釋奠大典。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月迎來秋意初萌的金色黃昏，君悅大廳的 Baguette 禮品烘焙坊推出台北老饕年年搶購的經典中秋月餅禮盒（2027 年 9 月 15 日中秋節），對街松壽公園每逢入夜涼風習習；9 月 28 日清晨還可北上大龍峒台北孔廟見證莊嚴祭孔釋奠古禮。",
+      "oneTimeEvents": [
+        {
+          "title": "中秋月餅賞味與秋夜望月季",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "君悅廣式蓮蓉與流心奶皇月餅禮盒深受在地藏家喜愛，建議提早預購。"
+        },
+        {
+          "title": "台北孔廟 9 月 28 日清晨釋奠大典",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "清晨 06:00 莊重舉行的八佾羽舞與鐘磬雅樂祭孔儀式。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Baguette 禮品烘焙坊手工月餅與土鳳梨酥品味",
+          "scope": "on-property",
+          "detail": "走訪大廳烘焙坊選購現烤廣式月餅、酥香台灣金磚鳳梨酥與精緻歐風西點作為秋節伴手禮。"
+        },
+        {
+          "title": "台北孔廟清晨釋奠古儀與大龍峒保安宮建築走讀",
+          "scope": "concierge-access",
+          "detail": "預約 05:30 飯店專車前往大龍峒觀禮八佾舞祭孔大典，順道細賞一旁獲聯合國文資獎的保安宮交趾陶壁畫。"
+        },
+        {
+          "title": "松壽公園暮色散步與臨江街夜市秋夜尋味",
+          "scope": "nearby-cultural",
+          "detail": "黃昏橫越馬路於松壽公園樹蔭納涼，再步行 10 分鐘深入通化夜市品嚐麻油豬肝湯與地瓜球。"
+        }
+      ],
+      "insiderTip": "君悅 Baguette 禮品坊的鳳梨酥與中秋月餅禮盒常在節前週末前完售，建議週中入住時便先下單保留。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C），台北君悅成為 Art Taipei 國際藝術博覽會空橋直連首選大本營，並迎來雲錦秋蟹與台北時裝週。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是台北君悅最具文化魅力的高光時刻：台灣歷史最悠久的 Art Taipei 台北國際藝術博覽會就在空橋步行 2 分鐘直達的世貿一館盛大登場，讓藏家與藝評家得以優雅往返展場與套房。館外同時綻放台北時裝週與月底 10 月 30 日台灣同志遊行的奔放能量。",
+      "oneTimeEvents": [
+        {
+          "title": "Art Taipei 台北國際藝術博覽會（空橋直達）",
+          "startDate": "2027-10-22",
+          "endDate": "2027-10-25",
+          "note": "從飯店遮雨天橋 2 分鐘無縫走進亞洲指標當代藝術博覽會。"
+        },
+        {
+          "title": "台北時裝週與台灣同志遊行",
+          "startDate": "2027-10-14",
+          "endDate": "2027-10-30",
+          "note": "松菸設計師大秀接力 10 月 30 日由市政府廣場啟程的亞洲最大彩虹遊行。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "經飯店空橋無縫走逛 Art Taipei 貴賓預展",
+          "scope": "nearby-cultural",
+          "detail": "自在往返世貿一館逾百家國際畫廊與君悅套房之間，展後於 Cheers 歡飲廊或嘉賓軒舉杯款待藏家好友。"
+        },
+        {
+          "title": "雲錦中餐廳金秋肥美秋蟹與老酒品宴",
+          "scope": "on-property",
+          "detail": "大啖清蒸膏黃飽滿秋蟹、蟹粉豆腐煲與暖身薑茶，盡享金秋中華旬味。"
+        },
+        {
+          "title": "捷運紅線直抵台北溫泉季與北投地熱谷",
+          "scope": "concierge-access",
+          "detail": "從台北 101 站搭紅線一路免轉車直赴新北投，漫遊木造北投圖書館、氤氳硫磺地熱谷與秋季溫泉祭典。"
+        }
+      ],
+      "insiderTip": "由於與世貿一館以室內空橋相連，十月第四週 Art Taipei 期間君悅套房常提前數月被國際藏家訂滿，務必及早鎖定。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "深秋微涼優雅（18°C–24°C），金馬影展近在咫尺、寶艾西餐廳迎來義大利白松露季，陽明山芒草與坪林冬茶亦正值絕美。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月為信義區帶來舒爽薄外套氣候與濃厚藝文風華：華語影壇盛事金馬影展於步行 5 分鐘的信義威秀星光熠熠，白晝之夜點亮通宵裝置藝術；寶艾西餐廳於桌邊現刨珍貴白松露，郊外陽明山擎天崗則鋪滿隨風起舞的銀白芒花。",
+      "oneTimeEvents": [
+        {
+          "title": "台北金馬影展暨頒獎典禮",
+          "startDate": "2027-11-04",
+          "endDate": "2027-11-21",
+          "note": "穿過松壽公園步行 5 分鐘即抵主映戲院信義威秀。"
+        },
+        {
+          "title": "台北白晝之夜（Nuit Blanche Taipei）",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "整夜不眠的城市光影藝術、劇場展演與街頭音樂。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "寶艾西餐廳義大利白松露與珍釀美酒晚宴",
+          "scope": "on-property",
+          "detail": "於柔光噴泉旁細品桌邊現刨皮埃蒙特白松露燉飯與乾式熟成牛排，佐搭經典義大利陳年紅酒。"
+        },
+        {
+          "title": "金馬影展星光首映與 Ziga Zaga 深夜現場爵士",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘赴信義威秀觀賞影展大師新作，散場後沿香堤大道漫步回館續享 Ziga Zaga 現場樂團微醺夜。"
+        },
+        {
+          "title": "坪林翡翠茶鄉冬片包種茶與陽明山銀白芒花之旅",
+          "scope": "concierge-access",
+          "detail": "請禮賓專車東行探訪雲霧清溪環繞的坪林茶谷，品嚐剛焙好的十一月冬片包種茶並漫步山水間。"
+        }
+      ],
+      "insiderTip": "十一月清朗晨空帶來全年最通透的能見度——早上 08:00 到 5 樓恆溫泳池晨泳，能看見台北 101 在澄藍無雲的天幕下閃閃發光。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "歲末清涼璀璨（15°C–21°C），大廳 10 公尺巨型耶誕樹點亮節慶奇蹟，跨年夜更坐擁緊貼台北 101 塔身的震撼煙火視野。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月的台北君悅是台北最具儀式感的節慶殿堂：大廳矗立起高達三層樓的 10 公尺巨型金光耶誕樹，週末迴盪現場聖歌合唱與熱紅酒香氣。12 月 31 日跨年夜飯店更幾乎零距離矗立於台北 101 腳下，讓面 101 景觀套房與倒數派對成為全台夢幻席位。",
+      "oneTimeEvents": [
+        {
+          "title": "台北君悅 10 公尺巨型耶誕樹點燈與合唱團之夜",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-26",
+          "note": "台北年度必訪打卡地標，搭配巨型薑餅屋與週末公益詩班獻唱。"
+        },
+        {
+          "title": "台北 101 跨年煙火大秀（零距離緊鄰）",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "全台最貼近台北 101 的五星酒店，面 101 房型多採跨年連住專案且需提前 5–6 個月預訂。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "面 101 套房私密煙火跨年與 Ziga Zaga 倒數狂歡派對",
+          "scope": "on-property",
+          "detail": "在 101 景觀房內獨享震撼撲面的午夜煙火瀑布，或於 Ziga Zaga 現場樂團與香檳雨中熱烈迎接新年。"
+        },
+        {
+          "title": "10 公尺耶誕樹下節慶火雞饗宴與 Baguette 薑餅巡禮",
+          "scope": "on-property",
+          "detail": "於大廳聽聖歌喝熱紅酒、選購手工德式史多倫與薑餅屋，並在凱菲屋或寶艾共享豐盛耶誕烤火雞龍蝦大餐。"
+        },
+        {
+          "title": "台北馬拉松加油與信義區耶誕星光廊道漫遊",
+          "scope": "nearby-cultural",
+          "detail": "12 月 19 日晨間步行至市府廣場為台北馬拉松跑者喝采，入夜後串聯新光三越與寶麗廣塲浪漫耶誕燈海。"
+        }
+      ],
+      "insiderTip": "預訂 12 月 31 日跨年房時務必指名「台北 101 景觀房」並備註 14 至 21 樓中高樓層——既越過鄰樓屋頂又擁有完美仰角，能把 101 整座塔身煙火收進眼底。"
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 245,
+  "hotelName": "東京青山格蘭德飯店 (The Aoyama Grand Hotel)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "座落於北青山、距外苑前站與明治神宮外苑銀杏大道僅數步之遙，42間客房的二十世紀中葉現代風精品酒店「東京青山格蘭德飯店（The Aoyama Grand Hotel）」，將附免費迷你吧客房與 THE BELCOMO、SHIKAKU、Tonkatsu Jun-chan、Aoyama SUSHI KANESAKA、20樓 Rossi 及植栽頂樓酒吧 The Top. 相結合。其摩登節奏在頂樓酒吧開放的四月至十一月春秋兩季最盛，冬季則關閉頂樓酒吧。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日（低降雨）帶來20樓 Rossi 清晰市景與表參道散步，惟頂樓酒吧 The Top. 於十二月至三月冬休。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "20樓植栽頂樓酒吧 The Top. 於十二月至三月冬休（預計2027年4月重啟）；室內則有 Rossi 義式冬日晚宴、Aoyama SUSHI KANESAKA 江戶前割烹與由黑木純監修、僅限午間營業的 Tonkatsu Jun-chan。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "20 樓 Rossi 義式冬日晚宴",
+          "scope": "on-property",
+          "detail": "於開放式廚房旁俯瞰清爽冬日東京，享用當令義式料理。"
+        },
+        {
+          "title": "Tonkatsu Jun-chan 午間炸豬排",
+          "scope": "on-property",
+          "detail": "品味由知名割烹主廚黑木純（Jun Kurogi）監修的講究日式炸豬排。"
+        },
+        {
+          "title": "根津美術館與青山建築散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約10分鐘走訪隈研吾設計的竹林美術館與表參道旗艦店。"
+        }
+      ],
+      "insiderTip": "客房內迷你吧每日補充精釀啤酒、葡萄酒與點心，並請留意頂樓酒吧 The Top. 至四月才重啟。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空（低降雨）提供從容的 Aoyama SUSHI KANESAKA、SHIKAKU 與表參道逛街，頂樓酒吧仍處冬休。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "頂樓酒吧三月底前維持冬休，四樓 THE BELCOMO 則自早餐至深夜皆具活力，SHIKAKU 亦呈獻冬日日式板前料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Aoyama SUSHI KANESAKA 冬季割烹",
+          "scope": "on-property",
+          "detail": "於館內壽司板前品味冬日豐洲海鮮。"
+        },
+        {
+          "title": "SHIKAKU 日式板前晚宴",
+          "scope": "on-property",
+          "detail": "於二十世紀中葉現代風空間中，搭配清酒享用冬旬日式料理。"
+        }
+      ],
+      "insiderTip": "二月 Aoyama SUSHI KANESAKA 板前席位與 THE BELCOMO 週末早午餐預約相對較彈性。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣（適中降雨）讓鄰近青山靈園櫻花隧道於三月下旬綻放，惟頂樓酒吧 The Top. 至四月才重啟。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "三月下旬往南步行約8分鐘外的青山靈園形成櫻花花徑，四樓 THE BELCOMO 露台亦漸迎來春陽早午餐。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "青山靈園櫻花隧道散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨步行約8分鐘，於櫻花樹下遠眺東京鐵塔。"
+        },
+        {
+          "title": "THE BELCOMO 露台早餐",
+          "scope": "on-property",
+          "detail": "於四樓露台享用酪梨吐司、巴西莓碗與咖啡，展開春晨。"
+        }
+      ],
+      "insiderTip": "若以體驗20樓頂樓酒吧 The Top. 為主要期待，建議將春季行程安排在四月而非三月。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日（適中降雨）迎來20樓植栽頂樓酒吧 The Top. 四月重啟與青山櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "頂樓酒吧 The Top. 於四月重啟當季營業（歡樂時光多為17:30至19:30，限20歲以上），結合植栽景致、市景與青山及明治神宮春櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於距此約10分鐘車程的國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Top. 重啟夕陽歡樂時光",
+          "scope": "on-property",
+          "detail": "於青山20樓高空品嚐植物系調酒（多採現場候位，不設預約）。"
+        },
+        {
+          "title": "表參道與原宿春季建築散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約8分鐘，走訪安藤忠雄、SANAA 與伊東豐雄等建築作品。"
+        }
+      ],
+      "insiderTip": "全館僅設42間客房，頂樓酒吧重啟後四月訂房相當熱門，建議提前4至6個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候（適中降雨）在黃金週後讓20樓頂樓酒吧小酌與表參道櫸木林蔭散步十分自在。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月表參道與明治神宮外苑染上翠綠，溫和晚間亦適合於 The Top. 享受戶外高空氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約12分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Top. 戶外晚間調酒",
+          "scope": "on-property",
+          "detail": "於溫和五月空氣中，伴隨綠植與青山夜景放鬆。"
+        },
+        {
+          "title": "根津美術館菖蒲花池畔散步",
+          "scope": "nearby-cultural",
+          "detail": "五月初至中旬造訪鄰近根津美術館，欣賞池畔花木。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的頂樓座位與精品店氛圍。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度（高降雨）常使戶外頂樓酒吧暫停開放，適合於 Rossi 與 THE BELCOMO 室內用餐。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "雨天戶外頂樓暫停開放，晚間重心轉向20樓 Rossi 大理石開放式廚房與四樓 THE BELCOMO 餐酒館。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於距此約10分鐘車程的國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rossi 雨日義式午餐",
+          "scope": "on-property",
+          "detail": "於20樓俯瞰青山雨霧，享用手工義大利麵。"
+        },
+        {
+          "title": "Watari-um 當代美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘即可至馬里奧·博塔（Mario Botta）建築展館，於室內避雨看展。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，若偏好較寬敞空間可留意約61平方公尺的青山套房（Aoyama Suite）。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕（高降雨）讓正午精品逛街較吃力，但日落後20樓頂樓酒吧可迎來晚風。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日落後20樓頂樓酒吧吹拂夏夜微風，THE BELCOMO 亦供應冰涼聖代、冰咖啡與晚間飲品。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Top. 夏夜頂樓小酌",
+          "scope": "on-property",
+          "detail": "待正午暑氣消退後，於20樓品嚐熱帶系調酒。"
+        },
+        {
+          "title": "THE BELCOMO 冰涼聖代與咖啡",
+          "scope": "on-property",
+          "detail": "於四樓涼爽空間享用甜點主廚聖代與冰飲。"
+        }
+      ],
+      "insiderTip": "步行約3分鐘可至外苑前站（銀座線），往返銀座或澀谷皆便利。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢（高降雨）讓正午戶外散步較吃力，但八月中旬至下旬有鄰近神宮外苑花火大會增添夏夜活力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月中旬至下旬明治神宮外苑周邊舉行神宮外苑花火大會，施放約10,000發煙火，北青山一帶夏夜熱鬧。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "神宮外苑花火大會晚間行程",
+          "scope": "nearby-cultural",
+          "detail": "於酒店周邊感受八月夏季煙火節慶氛圍。"
+        },
+        {
+          "title": "Aoyama SUSHI KANESAKA 夏季割烹",
+          "scope": "on-property",
+          "detail": "於檜木板前搭配冰涼清酒，品味夏旬江戶前壽司。"
+        }
+      ],
+      "insiderTip": "若以神宮外苑花火大會為目標，青山周邊住宿需求高，建議提前數月預約。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期（高降雨），頂樓酒吧天候較多變，但青山秋冬新品與鄰近特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "表參道與南青山設計師旗艦店推出秋冬系列，距此約10分鐘車程外的國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "步行約10分鐘即可前往，於九月雨天午後欣賞歐洲藝術館藏。"
+        },
+        {
+          "title": "Rossi 初秋晚宴",
+          "scope": "on-property",
+          "detail": "九月陣雨時於20樓室內享用義式季節菜色。"
+        }
+      ],
+      "insiderTip": "九月頂樓酒吧視天候而定，四樓 THE BELCOMO 室內酒廊飲品選擇豐富。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣（適中降雨）讓20樓頂樓酒吧小酌與漫步表參道及南青山十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "約18°C清爽秋夜讓 The Top. 與 THE BELCOMO 露台格外宜人，SHIKAKU 與 Rossi 亦呈獻秋旬菇蕈與松露菜色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Top. 秋日暮色小酌",
+          "scope": "on-property",
+          "detail": "於約18°C秋氣中，在20樓俯瞰青山暮色。"
+        },
+        {
+          "title": "南青山設計與選品逛街",
+          "scope": "nearby-cultural",
+          "detail": "步行探索日本獨立時裝品牌與概念店舖。"
+        }
+      ],
+      "insiderTip": "十月為青山時尚與設計旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "10～17°C乾爽晴朗的秋日（低降雨）讓距此約3分鐘步程的明治神宮外苑銀杏大道染上金黃，並迎來 The Top. 當季最後一個月。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "明治神宮外苑約300公尺銀杏大道於十一月展現亮麗金黃秋色，11月30日則為頂樓酒吧 The Top. 進入冬休前的當季最後一晚。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "神宮外苑銀杏大道清晨散步",
+          "scope": "nearby-cultural",
+          "detail": "往東步行約3分鐘於7:00左右抵達，趁人潮前欣賞銀杏大道。"
+        },
+        {
+          "title": "The Top. 當季尾聲高空小酌",
+          "scope": "on-property",
+          "detail": "於11月30日冬休前，把握清爽秋日天際線景致。"
+        }
+      ],
+      "insiderTip": "十一月中旬至下旬是本館熱門賞楓時段，建議提前5至6個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日（低降雨）帶來表參道香檳金聖誕燈飾與 Rossi、THE BELCOMO 節慶餐飲，惟 The Top. 於十二月至三月冬休。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "往西步行約8分鐘外的表參道櫸木並木於十二月點亮約90萬顆香檳金燈飾，Rossi 與 THE BELCOMO 亦推出節慶菜單（頂樓酒吧 The Top. 十二月至三月冬休）。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "表參道香檳金冬日燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約8分鐘，漫步於東京具代表性的冬日燈飾大道。"
+        },
+        {
+          "title": "20 樓 Rossi 節慶義式晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰璀璨青山夜景，享用節慶義式品嚐套餐。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具表參道燈飾且房價較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

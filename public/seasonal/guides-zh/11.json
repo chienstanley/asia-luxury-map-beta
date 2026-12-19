@@ -1,0 +1,480 @@
+{
+  "hotelId": 11,
+  "hotelName": "JANU Tokyo",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "作為安縵（Aman）旗下更具社交活力的姊妹品牌並坐落於麻布台之丘，JANU Tokyo 設有122間明亮客房、佔地約4,000平方公尺的水療養生中心（含25公尺泳池及俄式 Banya 與土耳其 Hammam 兩間私人水療屋），以及 Iigura、Sumi 與 Janu Bar 等八間餐飲空間；園林都市氛圍在春櫻與秋日於花園露台（Garden Terrace）正面眺望東京鐵塔時最盛，冬日則可享清晰天際線，夏日則適合室內養生。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來東京鐵塔清晰視野，並可搭配私人 Banya 與 Hammam 水療屋暖身，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓五樓 Janu 酒廊與高樓層陽台可直接眺望東京鐵塔；13席炭火燒烤餐廳 Sumi 與江戶前壽司吧 Iigura 亦呈獻冬旬日本海鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人 Banya 與 Hammam 水療屋療程",
+          "scope": "on-property",
+          "detail": "預約2至4小時私人俄式浴屋或土耳其浴室熱浴循環，舒緩一月寒意。"
+        },
+        {
+          "title": "Sumi 13 席備長炭燒烤晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰麻布台天際線，欣賞主廚以備長炭烤製冬日海鮮與精選肉品。"
+        },
+        {
+          "title": "麻布台之丘與 teamLab Borderless 參訪",
+          "scope": "nearby-cultural",
+          "detail": "室內步行約3分鐘即可抵達，於冬風外體驗數位藝術。"
+        }
+      ],
+      "insiderTip": "若偏好俯瞰東京鐵塔可留意附私人陽台的東京鐵塔景觀客房，Sumi 與 Iigura 亦建議提早預約席位。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容的健身與拳擊課程體驗、Janu 糕點店冬日甜品與芝公園早梅。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Janu 糕點店推出手工巧克力與冬果聖代，往東步行約12分鐘外的芝公園亦於東京鐵塔下方綻放早梅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Janu 養生拳擊課程與 25 公尺泳池",
+          "scope": "on-property",
+          "detail": "參與體能課程或個人指導後，於水療休息區放鬆。"
+        },
+        {
+          "title": "Janu Bar 週末 DJ 與特調調酒",
+          "scope": "on-property",
+          "detail": "於週末 DJ 音樂與調酒師南雲主一（Shuzo Nagumo）特調中享受冬夜。"
+        }
+      ],
+      "insiderTip": "二月房價較為平穩，空中瑜伽與飛輪等團體課程預約亦相對彈性。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓花園露台恢復香檳小酌氛圍，麻布台之丘中央綠地與方舟之丘亦於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬麻布台之丘景觀中央綠地與鄰近方舟之丘西班牙坂櫻花綻放，酒店周邊即見春意。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Janu 酒廊與花園露台香檳時光",
+          "scope": "on-property",
+          "detail": "於春氣漸暖時，面朝東京鐵塔享用下午茶或暮色香檳。"
+        },
+        {
+          "title": "方舟之丘與麻布台賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘，漫步於串聯六本木與麻布台的櫻花林蔭間。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來港區櫻花盛景，並適合於 Janu Mercato 開放式廚房與花園露台用餐。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "溫和四月陽光灑入 Janu Mercato 三座義式開放式廚房與花園露台，鄰近芝公園與青山靈園亦見春櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Iigura 午間江戶前壽司割烹",
+          "scope": "on-property",
+          "detail": "於春日光線中，搭配豐洲春旬海鮮與正面東京鐵塔視野享用套餐。"
+        },
+        {
+          "title": "麻布台之丘藝廊與精品散步",
+          "scope": "nearby-cultural",
+          "detail": "探索托馬斯·赫斯維克（Thomas Heatherwick）建築設計、精品店與春日庭園。"
+        }
+      ],
+      "insiderTip": "住客於 Janu Mercato 享用早餐無須事先預約，若想坐靠窗位可留意9:00前時段。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後展現麻布台之丘中央綠地新綠，陽台與露台皆舒適。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "五月中旬麻布台之丘都市綠地與果樹花木茂盛，適合陽台晨光與花園露台晚間小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此步行約8分鐘外的六本木新城森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "花園露台晚間下午茶 (Evening High Tea)",
+          "scope": "on-property",
+          "detail": "18:00至21:00於溫和五月微風中，面朝東京鐵塔享用鹹點與香檳。"
+        },
+        {
+          "title": "森美術館與六本木散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘，前往六本木新城觀賞當代藝術特展。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的養生中心與餐飲時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響陽台與花園露台，但地下連通通道直通神谷町站與麻布台之丘讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下通道連接酒店與神谷町站（日比谷線）、麻布台之丘市集及 teamLab Borderless，六月下雨免撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Janu 水療養生中心半日沉浸",
+          "scope": "on-property",
+          "detail": "六月雨天於25公尺泳池、加溫按摩池、冷水池與日式浴池間放鬆。"
+        },
+        {
+          "title": "Hu Jing 粵式點心午餐",
+          "scope": "on-property",
+          "detail": "於室內優雅餐室中，品味細緻點心與酒款。"
+        }
+      ],
+      "insiderTip": "六月雨天可利用麻布台之丘室內連通道前往美食市集與地鐵站。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午戶外步行較吃力，適合約4,000平方公尺室內養生中心與八間冷氣餐飲空間。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "館內八間冷氣餐廳與酒吧提供多樣夏日選擇，自 Janu Mercato 冰涼義大利麵到 Janu Bar 晚間調酒皆可室內體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Janu Grill 明火燒烤晚宴",
+          "scope": "on-property",
+          "detail": "於室內俯瞰點燈的東京鐵塔，享用牛排與海鮮。"
+        },
+        {
+          "title": "Janu 糕點店夏日聖代",
+          "scope": "on-property",
+          "detail": "午後於室內品嚐日本季節果物聖代與冰咖啡。"
+        }
+      ],
+      "insiderTip": "若偏好較開闊的採光與深浸式浴缸，可留意轉角套房（Corner Suite）。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，但室內養生設施與晚間微風具吸引力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊辦公大樓較為安靜，25公尺泳池與水療休息區氛圍從容，傍晚花園露台亦漸吹拂微風。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Janu 招牌按摩與冷水池舒緩",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，以90分鐘招牌按摩與水療循環消暑。"
+        },
+        {
+          "title": "Janu Bar 晚間調酒與週末 DJ",
+          "scope": "on-property",
+          "detail": "日落後於冷氣酒廊享用手工調酒與音樂。"
+        }
+      ],
+      "insiderTip": "八月正午可利用直通神谷町站地下通道或酒店計程車往返市區。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，花園露台天候較多變，但初秋菜色與鄰近特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Sumi、Iigura 與 Janu Mercato 逐步加入初秋菇蕈、栗子與當令魚鮮，距此約10分鐘車程外的國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約10分鐘即可參觀。"
+        },
+        {
+          "title": "Janu Mercato 初秋義式晚宴",
+          "scope": "on-property",
+          "detail": "於三座開放式廚房旁，品味秋旬義大利麵與冷肉起司。"
+        }
+      ],
+      "insiderTip": "九月花園露台訂位可保留室內酒廊彈性，同樣可欣賞東京鐵塔景致。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓花園露台餐前酒、麻布台之丘散步與秋旬料理皆十分迷人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約18°C清爽秋夜讓花園露台成為欣賞東京鐵塔暮色的熱門去處，Sumi 與 Iigura 亦迎來秋收旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Janu 花園露台夕陽香檳",
+          "scope": "on-property",
+          "detail": "於約18°C秋氣中，看著暮色染亮東京鐵塔。"
+        },
+        {
+          "title": "Iigura 秋季割烹板前",
+          "scope": "on-property",
+          "detail": "搭配精選清酒，品味秋旬江戶前壽司。"
+        }
+      ],
+      "insiderTip": "十月為麻布台之丘與六本木旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合芝公園與中央綠地秋色，十一月下旬亦迎來麻布台聖誕市集。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月麻布台之丘中央綠地呈現秋色，並於十一月下旬逐步轉為歐風聖誕市集氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "芝公園與增上寺秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "往東步行約12分鐘，欣賞紅楓、金黃銀杏與東京鐵塔景致。"
+        },
+        {
+          "title": "Janu 酒廊秋季下午茶",
+          "scope": "on-property",
+          "detail": "於五樓俯瞰清爽市景，享用栗子糕點與茶飲。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞夕照與下方園區初冬燈火，可留意高樓層東京鐵塔景觀套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來麻布台聖誕市集、節慶佈置與八間餐廳節慶美饌。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店於 Janu Grill、Sumi 與 Janu Mercato 推出節慶菜色，Janu 糕點店供應節慶蛋糕，樓下麻布台之丘亦有聖誕市集。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Janu Grill 或 Sumi 節慶晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰東京鐵塔，以節慶套餐歡慶聖誕與跨年夜。"
+        },
+        {
+          "title": "麻布台之丘聖誕市集散步",
+          "scope": "nearby-cultural",
+          "detail": "步出即可逛逛熱紅酒攤位、工藝品與冬日燈飾。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶氛圍與清晰視野，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

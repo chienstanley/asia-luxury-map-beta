@@ -1,0 +1,554 @@
+{
+  "hotelId": 42,
+  "hotelName": "Sowaka",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Tucked into a quiet cobblestone lane between Yasaka Shrine and Kodai-ji Temple, Sowaka transforms a 100-year-old Sukiya-style ryotei into 23 individually designed rooms wrapped around a serene moss-and-maple courtyard. Paired with creative kaiseki at La Bombance Gion, it delivers authentic, hushed ryokan intimacy in the heart of historic Higashiyama.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mostly dry winter days (1–9°C) bring rare daytime stillness to Gion-Yasaka's lanes after January 3 Hatsumode crowds clear.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After New Year's shrine visits at neighboring Yasaka Shrine (2 minutes away), snow occasionally dusts Sowaka's century-old tiled eaves and inner garden. La Bombance Gion serves playful, warming winter kaiseki featuring snow crab, Kyoto root vegetables, and artisanal sake.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 10 minutes south by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Creative Winter Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Decode the restaurant's signature riddle-style menu over warming winter dashi, crab, and Kyoto delicacies."
+        },
+        {
+          "title": "Private Hinoki Tub Soak in the Historic Main Building",
+          "scope": "on-property",
+          "detail": "Steep in fragrant cypress water inside a 100-year-old Sukiya-style room overlooking the winter courtyard."
+        },
+        {
+          "title": "Dawn Walk Along Nene-no-Michi & Ninenzaka",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at 7:00 AM into empty stone-paved lanes minutes from the ryokan's wooden gate."
+        }
+      ],
+      "insiderTip": "Book one of the 11 Main Building rooms (such as 105 with its private garden) for authentic century-old Sukiya architecture, rather than the more modern Annex."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (1–10°C) offers Higashiyama's quietest streets alongside Setsubun rituals steps away at Yasaka Shrine.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "On February 3, neighboring Yasaka Shrine hosts Kyoto's liveliest Setsubun festival, featuring geiko and maiko tossing lucky beans. Quiet February afternoons invite lingering in Sowaka's hushed lounge over Uji matcha and seasonal wagashi.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Setsubun Festival at Yasaka Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk two minutes on February 3 to watch traditional geiko dances and bean-throwing ceremonies."
+        },
+        {
+          "title": "Evening Sake & Whisky in the Private Lounge",
+          "scope": "on-property",
+          "detail": "Warm up on brisk winter nights with rare Kyoto sakes overlooking the softly lit moss garden."
+        },
+        {
+          "title": "Private Gion Cultural Craft Experience",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange an intimate tea ceremony or incense workshop in neighboring Gion."
+        }
+      ],
+      "insiderTip": "Because every room at Sowaka has a distinct floor plan—some with steep stairs or tatami beds—confirm accessibility and bed preferences with the hotel before arrival."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain bring early cherry blossoms and spring night illuminations to neighboring Kodai-ji Temple.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Neighboring Kodai-ji Temple opens its evening spring illuminations in mid-March, highlighting its weeping cherry tree just three minutes from Sowaka's gate. La Bombance Gion transitions to spring bamboo shoots, firefly squid, and mountain vegetables.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kodai-ji Temple Spring Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk three minutes after dinner to see Kodai-ji's illuminated weeping sakura reflected in its gravel garden."
+        },
+        {
+          "title": "Spring Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Taste Kyoto's first-harvest takenoko bamboo shoots and sea bream in an intimate garden-view dining room."
+        },
+        {
+          "title": "Morning Walk Through Maruyama Park",
+          "scope": "nearby-cultural",
+          "detail": "Stroll five minutes north as Kyoto's most famous weeping cherry tree begins to bloom."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April Main Building rooms 6 to 9 months ahead, as Sowaka's 23 rooms sell out rapidly for sakura season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather wraps neighboring Maruyama Park and Nene-no-Michi in peak cherry blossoms while Sowaka's walled garden stays peaceful.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April drapes Maruyama Park, Nene-no-Michi, and Kiyomizu-dera in full-bloom sakura steps from Sowaka, while Gion's Miyako Odori spring dances unfold a 6-minute walk away. Behind Sowaka's discreet wooden gate, the moss courtyard remains whisper-quiet.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition, 10 minutes south by taxi."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll Through Maruyama Park & Gion",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at 6:30 AM to enjoy full-bloom weeping cherry trees before daytime crowds pack Higashiyama."
+        },
+        {
+          "title": "Miyako Odori Geiko Dance Performance",
+          "scope": "nearby-cultural",
+          "detail": "Walk 6 minutes to Gion Kobu Kaburenjo Theater for Kyoto's signature April spring dances."
+        },
+        {
+          "title": "Private Courtyard Tea & Wagashi",
+          "scope": "on-property",
+          "detail": "Retreat behind Sowaka's wooden gate during peak midday bustle for quiet matcha overlooking the garden."
+        }
+      ],
+      "insiderTip": "Plan sightseeing for early mornings and post-6:00 PM evenings in April, using Sowaka's serene rooms as a midday refuge from packed Ninenzaka streets."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, pleasant 14–24°C days after Golden Week (May 5) turn Sowaka's moss-and-maple garden vibrant green.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh-green maples (shinryoku) shade Sowaka's inner courtyard and neighboring Kodai-ji and Kennin-ji temples. Mild May evenings invite downhill walks to Gion and the newly opened Kamogawa riverside dining decks.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Garden Breakfast at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Start sunny 20°C mornings with traditional Kyoto Japanese breakfast overlooking fresh green maples."
+        },
+        {
+          "title": "Evening Walk to Kennin-ji & Pontocho Yuka",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes west at dusk for Zen gardens and open-air riverside dining."
+        },
+        {
+          "title": "Private Rickshaw Ride Through Higashiyama",
+          "scope": "concierge-access",
+          "detail": "Explore quiet backstreets and artisan studios in crisp spring sunshine."
+        }
+      ],
+      "insiderTip": "Skip Golden Week (April 29–May 5); mid-to-late May delivers ideal weather and far calmer Higashiyama lanes."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain thins daytime crowds and makes Sowaka's moss garden and timber eaves glow.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Rainy season deepens the patina of Sowaka's century-old woodwork and turns its mossy stepping stones electric green. Summer pike conger (hamo) debuts at La Bombance Gion, while neighboring Kennin-ji Temple's Zen gardens shine in the rain.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Matcha in the Courtyard Lounge",
+          "scope": "on-property",
+          "detail": "Listen to rain drumming on historic roof tiles while watching the inner moss garden glisten."
+        },
+        {
+          "title": "Rainy-Day Visit to Kennin-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 6 minutes west to admire the Twin Dragons ceiling painting and wet Zen moss courtyards."
+        },
+        {
+          "title": "Summer Hamo Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Savor Kyoto's signature summer pike conger without stepping out into evening showers."
+        }
+      ],
+      "insiderTip": "June is a poetic, lower-crowd window to experience Sukiya ryokan architecture at softer rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (24–31°C), heavy humidity, and intense Gion Matsuri crowds around neighboring Yasaka Shrine make daytime touring draining.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Sowaka sits two minutes from Yasaka Shrine, the spiritual epicenter of Gion Matsuri, where portable mikoshi shrines are carried through cheering crowds on the evenings of July 17 and 24. Retreating behind Sowaka's quiet gate offers instant sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gion Matsuri Mikoshi Procession at Yasaka Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk two minutes on the evenings of July 17 and 24 to witness sacred shrine-bearing rituals."
+        },
+        {
+          "title": "Chilled Summer Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Cool down indoors with delicate summer vegetables, hamo, and chilled Kyoto sake."
+        },
+        {
+          "title": "Evening Gion Matsuri Yoiyama Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk west after sunset on July 14–16 to see lantern-lit floats and traditional music."
+        }
+      ],
+      "insiderTip": "Expect heavy road closures around Yasaka Shrine on July 14–17; plan walking-distance dining and ask the hotel for luggage transfer timing."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25–33°C), stifling humidity, and occasional typhoon squalls make daytime temple walks exhausting.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Gozan Okuribi mountain bonfires light up the night sky, while neighboring Kodai-ji Temple hosts cooling summer evening illuminations three minutes away. Late-evening strolls through empty lantern-lit Gion lanes offer the best summer rhythm.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kodai-ji Temple Summer Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk three minutes after sunset to explore lantern-lit bamboo groves in cooler evening air."
+        },
+        {
+          "title": "Kibune Kawadoko Mountain Stream Dining",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car north to dine over icy mountain rapids."
+        },
+        {
+          "title": "Midday Tatami Retreat & Chilled Uji Matcha",
+          "scope": "on-property",
+          "detail": "Wait out peak 33°C heat indoors overlooking the shaded courtyard."
+        }
+      ],
+      "insiderTip": "Save all Higashiyama walking for before 9:00 AM or after 7:00 PM during August."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 20–28°C days carry early-month typhoon rain risk, but late September brings calm streets and harvest moon rituals.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Neighboring Kodai-ji Temple hosts traditional harvest moon-viewing (Kangetsusai) tea ceremonies, while La Bombance Gion introduces early autumn matsutake mushrooms, figs, and chestnuts. Thinner crowds make strolling Gion-Yasaka far more relaxed.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Harvest Moon Tea Ceremony at Kodai-ji",
+          "scope": "nearby-cultural",
+          "detail": "Walk three minutes during the mid-autumn full moon for lantern-lit gardens and whisked matcha."
+        },
+        {
+          "title": "Early Autumn Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Sample Kyoto's first matsutake mushrooms and autumn sake releases."
+        },
+        {
+          "title": "Closing-Season Kamogawa Yuka Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west in late September for breezy open-air riverside dining."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier Main Building availability, and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal Higashiyama walking and late-month Kodai-ji illuminations.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Late October launches Kodai-ji Temple's celebrated autumn night illuminations just three minutes from Sowaka's gate, while Kyoto's Jidai Matsuri unfolds on October 22. Peak matsutake mushrooms and autumn gourds anchor La Bombance Gion's menu.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kodai-ji Temple Autumn Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk three minutes in late October to see early-turning maples mirrored in Garyuchi Pond."
+        },
+        {
+          "title": "Autumn Matsutake Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Indulge in fragrant Kyoto matsutake broth and seasonal autumn delicacies."
+        },
+        {
+          "title": "Private Gion Ochaya Evening",
+          "scope": "concierge-access",
+          "detail": "Experience traditional geiko hospitality arranged by Sowaka's concierge minutes from the hotel."
+        }
+      ],
+      "insiderTip": "Book La Bombance Gion dinner seating when reserving your room, as October evenings fill weeks ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days ignite Sowaka's courtyard maples and neighboring Kodai-ji and Kiyomizu-dera in peak crimson foliage.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-to-late November transforms Higashiyama into a blaze of scarlet maples, with Kodai-ji and Kiyomizu-dera hosting evening illuminations steps away. Sowaka's own century-old courtyard maples glow crimson right outside Main Building windows.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Walk to Kiyomizu-dera Autumn Maples",
+          "scope": "nearby-cultural",
+          "detail": "Walk uphill at 6:00 AM before peak-season crowds pack Ninenzaka and the wooden stage."
+        },
+        {
+          "title": "Post-Illumination Hinoki Cypress Soak",
+          "scope": "on-property",
+          "detail": "Warm up in your deep cypress tub after crisp evenings exploring illuminated neighboring temples."
+        },
+        {
+          "title": "Peak Autumn Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Celebrate koyo season with creative autumn courses overlooking the lit courtyard."
+        }
+      ],
+      "insiderTip": "Reserve mid-November Main Building rooms 8 to 10 months ahead; they are among Kyoto's most coveted boutique ryokan stays."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs lingering early-December maples with Gion's Kotohajime traditions and serene pre-New Year lanes.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "On December 13, Gion celebrates Kotohajime as geiko and maiko exchange formal New Year greetings in neighboring lanes. On December 31, Chion-in Temple rings Japan's largest temple bell 108 times just 8 minutes north.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Joya no Kane Bell Ringing at Chion-in Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes north on December 31 to witness 17 monks swing Japan's largest temple bell."
+        },
+        {
+          "title": "Gion Kotohajime Morning Stroll",
+          "scope": "nearby-cultural",
+          "detail": "On December 13, step into neighboring Hanamikoji to see geiko in formal kimono delivering greetings."
+        },
+        {
+          "title": "Festive Winter Kaiseki at La Bombance Gion",
+          "scope": "on-property",
+          "detail": "Celebrate the season with winter Kyoto delicacies and celebratory sake pairings."
+        }
+      ],
+      "insiderTip": "Mid-December (December 10–22) is a hidden luxury sweet spot with low crowds and authentic year-end Gion atmosphere."
+    }
+  }
+}

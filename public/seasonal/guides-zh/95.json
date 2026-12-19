@@ -1,0 +1,416 @@
+{
+  "hotelId": 95,
+  "hotelName": "日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)",
+  "city": "日光",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    4,
+    7,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6
+  ],
+  "annualOverview": "矗立於海拔 1,269 公尺的中禪寺湖畔、正面迎向神聖男體山，日光麗思卡爾頓酒店是品牌全球首座引入日光湯元天然硫磺溫泉的奢華據點。高海拔山岳氣候於五月新綠、八月遠離東京酷暑的涼爽避暑季及十月傳奇楓紅步入巔峰，而隆冬則呈現銀白靜謐雪景與結冰山道。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "嚴寒多雪的高山冬日（-8至0°C，降雪適中）帶來夢幻雪見硫磺露天風呂與冰瀑健行，惟伊呂波山道強制配備雪胎。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "白雪覆蓋中禪寺湖畔與石造硫磺露天風呂，鄰近華嚴瀑布局部結凍成壯觀冰簾；館內日本料理餐廳則端出暖心的栃木冬日懷石與鐵板燒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪見硫磺露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "沉浸於乳白色的日光湯元天然硫磺泉中，靜看雪花輕落於露天石池。"
+        },
+        {
+          "title": "華嚴冰瀑雪鞋健行導覽",
+          "scope": "concierge-access",
+          "detail": "由酒店自然嚮導帶領穿上雪鞋，深入中禪寺湖畔寂靜的冬日森林。"
+        },
+        {
+          "title": "The Bar 壁爐珍稀威士忌品飲",
+          "scope": "on-property",
+          "detail": "於溫潤木造酒廊品飲珍稀日本威士忌與栃木植物系特調驅寒。"
+        }
+      ],
+      "insiderTip": "冬季切勿在無雪胎情況下自駕攀登 48 道髮夾彎的伊呂波山道；建議搭乘東武特急 Spacia X 至日光站並預約酒店私人專車接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "深冬積雪（-8至1°C，降雪適中）營造寂靜高山奢華氛圍，鄰近湯西川雪屋祭與清幽硫磺溫泉格外迷人。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 1,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "中禪寺湖被靜謐冬雪溫柔包覆，最適合結合鄰近中禪寺的晨間冥想與大廳酒廊的栃木草莓下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "栃木頂級草莓下午茶",
+          "scope": "on-property",
+          "detail": "細品日本首屈一指的栃木縣冬季草莓與職人精選日本茗茶。"
+        },
+        {
+          "title": "Lakehouse 湖畔船屋冬日西式晚宴",
+          "scope": "on-property",
+          "detail": "於溫馨的船屋風格餐廳品嚐栃木和牛與冬季根莖時蔬。"
+        }
+      ],
+      "insiderTip": "推薦指定高樓層「中禪寺湖景客房（Lake Chuzenji View）」，靜賞冬日天光在白雪環繞的火山口湖面緩緩流轉。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪泥濘與蕭瑟冬林（-5至5°C，雨雪適中）構成日光最靜謐的換季淡季，但硫磺泡湯依然療癒。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "湖畔步道積雪開始消融而男體山仍白雪覆頂，清幽住房率使三月成為純粹享受水療與溫泉靜養的理想月份。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "麗思卡爾頓水療植物系芳療儀式",
+          "scope": "on-property",
+          "detail": "體驗融入栃木檜木與礦物泉華的客製化舒壓療程。"
+        },
+        {
+          "title": "日光東照宮清幽淡季參訪",
+          "scope": "nearby-cultural",
+          "detail": "下山 30 分鐘，於難得的淡季靜謐中細賞世界文化遺產東照宮。"
+        }
+      ],
+      "insiderTip": "三月夜間伊呂波山道仍易結黑冰，建議仰賴酒店接駁或配備雪胎的車輛。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽早春日子（0至11°C，降雨適中）為山下日光市區帶來櫻花，中禪寺湖亦迎來晚春山花與澄澈晴空。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "櫻花於四月中旬在山下日光綻放，四月下旬至五月初攀升至中禪寺湖畔；男體山登山季亦於四月底正式開放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中禪寺晨間祈福與湖畔漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿靜謐湖岸步行 5 分鐘，參拜供奉千手觀音的千年木造古剎。"
+        },
+        {
+          "title": "日本料理餐廳春季山菜懷石",
+          "scope": "on-property",
+          "detail": "品嚐鮮採野生山菜與栃木清流溪魚。"
+        }
+      ],
+      "insiderTip": "四月務必攜帶保暖大衣——中禪寺湖氣溫通常比東京低 8 至 10°C。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗晴朗的高原天氣（5至16°C，降雨適中）在黃金週後迎來湖畔晚櫻、紫色山杜鵑與璀璨新綠。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "festivals"
+      ],
+      "seasonalHighlights": "五月初至中旬晚櫻與艷麗山杜鵑在中禪寺湖畔盛放，日光東照宮亦於 5 月 17 至 18 日舉行盛大的春季例大祭（百物揃千人武者行列）。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "戰場之原濕原單車導覽騎行",
+          "scope": "concierge-access",
+          "detail": "在清新五月空氣中騎行穿越花開濕原，遠眺殘雪點綴的群峰。"
+        },
+        {
+          "title": "日光東照宮春季例大祭",
+          "scope": "nearby-cultural",
+          "detail": "於 5 月 17 至 18 日親睹千名武士古裝大遊行與震撼的流鏑馬騎射。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週伊呂波山道塞車高峰；五月中下旬平日堪稱極致完美。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與濃密山霧（10至19°C，降雨偏高）常遮蔽男體山與中禪寺湖，最適合室內溫泉與水療假期。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "濃郁高原霧氣為中禪寺湖披上空靈靜謐薄紗，鄰近戰場之原濕原的白色棉花草亦在六月雨歇間隨風搖曳。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨霧露天硫磺溫泉療癒",
+          "scope": "on-property",
+          "detail": "於有頂石造露天風呂靜聽山雨淅瀝，午後再至圖書酒廊悠然閱讀。"
+        },
+        {
+          "title": "英國與義大利大使館別莊紀念公園",
+          "scope": "nearby-cultural",
+          "detail": "沿薄霧湖岸步行 15 分鐘，於 19 世紀外交官避暑別墅內優雅品茗。"
+        }
+      ],
+      "insiderTip": "六月低住房率大幅提升萬豪旅享家升等至男體山景或中禪寺湖景套房的機率。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "沁涼舒爽的高原氣溫（15至23°C，降雨偏高）使中禪寺湖成為遠離東京酷暑的微風避暑勝地，惟午後偶有山區陣雨。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "當東京酷熱飆破 32°C，中禪寺湖依然維持在宜人的 22°C——重現百年前各國外交官夏季避暑的優雅風尚，最適合湖面立槳與晨間健行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中禪寺湖晨間立槳（SUP）體驗",
+          "scope": "concierge-access",
+          "detail": "趁午後雲霧聚集前，於男體山腳清澈涼爽的高山湖面優雅滑行。"
+        },
+        {
+          "title": "日本料理餐廳盛夏鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "欣賞主廚現場炙烤栃木夏季時蔬與頂級和牛。"
+        }
+      ],
+      "insiderTip": "推薦預訂中禪寺湖景客房，於專屬緣廊陽台盡享清涼山風。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清涼微風的高山氣候（16至24°C，降雨適中）使中禪寺湖成為日本頂尖避暑殿堂，搭配湖畔煙火與澄澈星空更顯迷人。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "中禪寺湖百年避暑勝地的魅力於八月發揮得淋漓盡致，23°C 的舒爽午後、璀璨山岳星空與涼爽夏夜硫磺泡湯令人流連忘返。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "高山觀星與夜間森林導覽",
+          "scope": "on-property",
+          "detail": "跟隨酒店自然嚮導於零光害的高原火山湖畔仰望夏季銀河。"
+        },
+        {
+          "title": "龍頭瀑布與戰場之原晨間健行",
+          "scope": "nearby-cultural",
+          "detail": "在 22°C 清涼空氣中漫步林蔭木棧道，欣賞飛瀑奔流。"
+        }
+      ],
+      "insiderTip": "東京旅人紛紛湧向中禪寺湖避暑，八月住宿請務必提前 3 至 4 個月預訂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼清朗的氣溫（12至20°C，降雨偏高）為高海拔山坡染上第一抹秋色，惟颱風外圍環流偶爾帶來豐沛山雨。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "九月下旬戰場之原濕原化作一片金黃草海，男體山高坡亦比東京提早數週悄然轉紅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋戰場之原木棧道漫步",
+          "scope": "nearby-cultural",
+          "detail": "隨著秋色自山頂緩緩蔓延，漫步於隨風搖曳的金黃濕原草海。"
+        },
+        {
+          "title": "暮色硫磺溫泉與威士忌品飲",
+          "scope": "on-property",
+          "detail": "先於硫磺溫泉暖身，再到 The Bar 細品珍稀日本威士忌。"
+        }
+      ],
+      "insiderTip": "鎖定九月下旬造訪，搶先在十月塞車潮前欣賞龍頭瀑布的第一波紅葉。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽晴朗的秋日（6至14°C，降雨適中）將中禪寺湖與男體山點燃成全日本最震撼的火紅與金黃楓海。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中下旬為中禪寺湖無可爭議的視覺巔峰：火紅楓葉與金黃落葉松倒映於酒店正前方的湖面，日光東照宮亦於 10 月 16 至 17 日舉行秋季大祭。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中禪寺湖晨曦紅葉漫步",
+          "scope": "on-property",
+          "detail": "清晨 6:30 步出酒店，搶在觀光巴士抵達前捕捉火紅秋山倒映鏡面湖水的絕景。"
+        },
+        {
+          "title": "秋季松茸懷石與栃木清酒佐餐",
+          "scope": "on-property",
+          "detail": "俯瞰染紅的湖畔秋色，細品松茸、在地野味與時令鮮魚。"
+        }
+      ],
+      "insiderTip": "十月住宿請務必提前 6 個月預訂並選擇平日入住——秋季週末伊呂波山道塞車常長達 3 小時。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "微寒乾爽的日子（0至9°C，降雨偏低）於十一月初捕捉伊呂波山道與山下東照宮的壓軸紅葉，隨後步入寧靜初冬。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "中禪寺湖於十一月初落葉之際，山下的日光東照宮與神橋正迎來最盛火紅楓葉，一路延續至十一月中旬。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山下日光東照宮紅葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "下山 30 分鐘，於清朗十一月陽光下欣賞金碧輝煌社殿與火紅楓葉交織。"
+        },
+        {
+          "title": "澄澈星空下的蒸氣硫磺溫泉",
+          "scope": "on-property",
+          "detail": "在逼近冰點的高山夜空中，沉浸於溫熱礦物泉水仰望銳利繁星。"
+        }
+      ],
+      "insiderTip": "十一月中下旬房價更為親民且視野澄澈，是隆冬大雪來臨前的靜謐窗口。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "寒峭飄雪的初冬（-5至3°C，降雨偏低）帶來 Lakehouse 溫馨壁爐節慶晚宴與夢幻雪見溫泉，惟須配備冬季雪胎。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月新雪輕覆男體山與酒店雪松中庭，Lakehouse 與日本料理餐廳推出節慶菜單，館內亦舉辦冬至柚子湯傳統。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Lakehouse 節慶壁爐晚宴",
+          "scope": "on-property",
+          "detail": "在溫暖火光旁以栃木和牛與年份佳釀歡度冬日佳節。"
+        },
+        {
+          "title": "雪夜露天硫磺溫泉靜泡",
+          "scope": "on-property",
+          "detail": "於寂靜冬松環抱的乳白色硫磺泉中徹底放鬆身心。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬雪景靜謐且房價較為平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季高價。"
+    }
+  }
+}

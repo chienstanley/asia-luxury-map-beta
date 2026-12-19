@@ -1,0 +1,568 @@
+{
+  "hotelId": 115,
+  "hotelName": "Josun Palace",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Inheriting the century-old aristocratic legacy of Korea's original 1914 Chosun Hotel inside Gangnam's glittering Centerfield tower, Josun Palace is Seoul's most unapologetically glamorous Art Deco sky sanctuary. Celebrated for 1-MICHELIN-Star innovative Korean fine dining at Eatanic Garden (36F), opulent Cantonese at The Great Hong Yuan, the breathtaking 9-meter-ceiling 1914 Lounge & Bar, Constans buffet, and Seoul's most photogenic 26F indoor sky pool framed in brass and marble—it sits steps from UNESCO-listed Seonjeongneung Royal Tombs and 5 minutes from COEX & Cheongdam.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp sub-zero winter (-6 to 2°C): 26F's heated marble sky pool, steaming Josun Wellness Club sauna, and 1-MICHELIN-Star Eatanic Garden make winter staycations pure indulgence.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January turns Josun Palace into an ultra-plush Art Deco sky fortress above icy Teheran-ro: start crystal-clear mornings swimming inside the iconic 26F marble-and-brass indoor pool gazing out over snow-dusted Gangnam peaks, savor winter botanical Korean gastronomy at 36F 1-MICHELIN-Star Eatanic Garden, and linger beneath 9-meter windows at 1914 Lounge & Bar over sweet Nonsan strawberry afternoon tea.",
+      "oneTimeEvents": [
+        {
+          "title": "Eatanic Garden Winter Korean Botanical Tasting & 1914 Strawberry Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Chef Son Jong-won's 1-MICHELIN-Star kitchen showcases winter Korean roots, aged kimchi ferments, and coastal seafood."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "26F Iconic Indoor Sky Pool & Josun Wellness Thermal Sauna",
+          "scope": "on-property",
+          "detail": "Swim in heated emerald-lit waters framed by dramatic Art Deco arches and floor-to-ceiling Gangnam skyline windows, followed by steaming mineral baths."
+        },
+        {
+          "title": "1-MICHELIN-Star Eatanic Garden Winter Dinner (36F)",
+          "scope": "on-property",
+          "detail": "Experience poetic storytelling menus illustrated with botanical cards celebrating Korea's rare winter ingredients."
+        },
+        {
+          "title": "Seonjeongneung UNESCO Royal Tombs Crisp Snow Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east to wander tranquil pine forests cradling two 15th–16th century Joseon royal burial mounds dusted in winter frost."
+        }
+      ],
+      "insiderTip": "Book Eatanic Garden via CatchTable or Josun Palace concierge at least 30 days ahead—Chef Son Jong-won's 36F dining room is one of Seoul's hottest MICHELIN reservations year-round."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) brings auspicious Peking duck feasts at The Great Hong Yuan and serene complimentary Grand Reception lounge hours.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "During Korea's Seollal Lunar New Year (Feb 6–9), Teheran-ro's corporate skyline grows wonderfully serene, amplifying Josun Palace's gilded glamour. Celebrate the lunar holiday over gilded Peking duck and dim sum at 36F The Great Hong Yuan, unwind in the complimentary 25F Grand Reception lounge for all guests, and browse Cheongdam's quiet luxury flagships five minutes north.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Auspicious Cantonese Banquets",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Peaceful Gangnam boulevards pair with celebratory Seollal feasts at The Great Hong Yuan and Constans."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Great Hong Yuan Seollal Peking Duck & Abalone Feast",
+          "scope": "on-property",
+          "detail": "Dine in jewel-toned Art Deco opulence on 36F with crisp wood-roasted Peking duck, double-boiled soups, and rare Pu-erh teas."
+        },
+        {
+          "title": "25F Grand Reception Complimentary Wine & Artisan Bites",
+          "scope": "on-property",
+          "detail": "Every Josun Palace guest enjoys complimentary daytime specialty coffee/pastries and evening wine hours in a grand library-style salon."
+        },
+        {
+          "title": "COEX Starfield Library & Cheongdam Luxury Flagship Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute ride to marvel at COEX's soaring 13-meter book wall before exploring Cheongdam-dong's flagship architecture."
+        }
+      ],
+      "insiderTip": "Every room at Josun Palace includes complimentary access to the 25F Grand Reception (daytime coffee/cookies and evening 'Josun Lounge' wine/snacks)—budget time at 6:00 PM before heading out for dinner."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp early spring (2–11°C): bright spring light pours into 1914 Lounge & Bar and the 26F sky pool ahead of April's blossom rush, with Cheongdam & Garosu-gil lively for fashion week.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March fills 1914 Lounge & Bar's towering 9-meter windows with crisp spring sunlight as stylists descend on neighboring Cheongdam-dong and Dosan Park during Seoul Fashion Week. Downstairs at Centerfield, trendy Seoul eateries and flagship cafes make effortless rainy-or-chilly stops, while Seonjeongneung Royal Tombs stir with early yellow forsythia.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Fashion Week & Cheongdam-Dosan Design Pop-Ups",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-28",
+          "note": "Runway momentum spills into Cheongdam and Dosan Park luxury showrooms and flagship cafes 10 minutes north of Josun Palace."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "1914 Lounge & Bar Sunlit Spring Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Pose beneath soaring brass chandeliers and 9-meter windows overlooking Gangnam with seasonal botanical teas and jewel-like pastries."
+        },
+        {
+          "title": "Dosan Park & Apgujeong Rodeo Flagship Architecture Trail",
+          "scope": "nearby-cultural",
+          "detail": "Explore Gentle Monster Haus Dosan, Tamburins, Nudake, and Korean haute patisseries ten minutes north."
+        },
+        {
+          "title": "Constans Spring Korean Seafood & Live-Grill Buffet",
+          "scope": "on-property",
+          "detail": "Sample Seoul's premier luxury hotel buffet featuring spring crab, fresh sashimi, and dry-aged grilled steaks on 24F."
+        }
+      ],
+      "insiderTip": "Josun Palace's 26F indoor sky pool gets busiest right after check-in (3:00–5:00 PM)—swim at 7:00 AM in March when low morning rays cut dramatically across the brass colonnades."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak Gangnam spring (8–18°C): Yangjaecheon Stream's famous 3 km cherry blossom canopy and Seokchon Lake bloom minutes away alongside Eatanic Garden's spring tasting menu.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April turns southern Seoul's Yangjaecheon Stream—ten minutes south of Josun Palace—into Gangnam's most atmospheric cherry blossom secret, where weeping willow greens and pale-pink cherry tunnels arch over boutique coffee terraces without Yeouido's tour buses. Pair blossom walks with Seokchon Lake (12 min east) and Chef Son Jong-won's exquisite spring herb tasting at 36F Eatanic Garden.",
+      "oneTimeEvents": [
+        {
+          "title": "Yangjaecheon Cherry Blossom Festival & Seokchon Lake Blooms",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "Gangnam's chic riverside cherry blossom tunnel along Yangjaecheon Cafe Street pairs with nearby Seokchon Lake's 1,000+ blossoms."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yangjaecheon Cafe Street Cherry Blossom Morning Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath dense cherry blossom arches overhanging the stream, stopping for artisan pour-overs and pastries along Gangnam's chicest spring lane."
+        },
+        {
+          "title": "Eatanic Garden Spring Foraged Herbs Tasting (36F)",
+          "scope": "on-property",
+          "detail": "Celebrate April's fleeting Korean wild greens, bamboo shoots, and spring seafood in one of Asia's 50 Best-ranked dining rooms."
+        },
+        {
+          "title": "Private Car to Seokchon Lake Dawn Blossoms",
+          "scope": "concierge-access",
+          "detail": "Leave at 6:45 AM with concierge transfer to catch sunrise reflections around Seokchon Lake before returning for Constans breakfast."
+        }
+      ],
+      "insiderTip": "Yangjaecheon Stream's 'Cafe Street' (10 minutes south of Josun Palace) is Gangnam locals' favorite cherry blossom stroll—visit at 4:00 PM for golden sunlight filtering through petals directly onto creekside wine terraces."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Balmy emerald spring (14–24°C): nearby Bongeunsa Temple illuminates thousands of Lotus Lanterns for Buddha's Birthday (May 13) alongside Seonjeongneung's lush pine trails.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "May brings glorious 22°C clarity to Gangnam: ten minutes northeast, 8th-century Bongeunsa Temple drapes its courtyard beneath tens of thousands of glowing lotus lanterns for Yeon Deung Hoe (May 8–9) and Buddha's Birthday (May 13), framed dramatically against Teheran-ro's glass towers. Walk five minutes to Seonjeongneung's emerald royal tomb trails by morning, then sip botanical cocktails at 1914 Lounge & Bar at sunset.",
+      "oneTimeEvents": [
+        {
+          "title": "Bongeunsa Temple Lotus Lanterns & Yeon Deung Hoe (Buddha's Birthday)",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Gangnam's historic Bongeunsa Temple glows beneath colorful canopies of prayer lanterns while Jongno hosts the UNESCO parade May 8."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Buddha's Birthday Night Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Wander beneath thousands of illuminated paper lanterns swaying in warm May breezes beside a 23-meter granite Maitreya statue."
+        },
+        {
+          "title": "Seonjeongneung UNESCO Forest Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Breathe crisp pine-scented air along quiet royal burial trails hidden right in the middle of Gangnam's skyscrapers."
+        },
+        {
+          "title": "1914 Lounge & Bar Signature Cocktails & Live Jazz",
+          "scope": "on-property",
+          "detail": "Toast spring evenings over bespoke Korean-heritage cocktails inspired by the original 1914 Chosun Hotel archive."
+        }
+      ],
+      "insiderTip": "Visit Bongeunsa Temple around 7:15 PM on May 11–13 right as twilight turns deep cobalt—the contrast of glowing rainbow lanterns against Gangnam's illuminated skyline is pure photographic magic."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–28°C): 1914 Lounge & Bar unveils its glamorous Kara-Hyang & Jeju apple-mango bingsu alongside cool 26F pool sessions before late-June rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June marks high season for Seoul's ultimate social indulgence at 1914 Lounge & Bar—its sculptural, gold-accented Jeju apple-mango bingsu served beneath 9-meter ceilings overlooking sunlit Gangnam. Before late-June Jangma rains arrive, balmy evenings invite rooftop aperitifs in Cheongdam and leisurely sunset walks along Banpo Hangang Park.",
+      "oneTimeEvents": [
+        {
+          "title": "1914 Lounge & Bar Couture Apple-Mango Bingsu Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Josun Palace's architectural shaved-ice dessert featuring peak Jeju apple-mango draws Gangnam's style crowd all June."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "1914 Lounge & Bar Signature Jeju Apple-Mango Bingsu",
+          "scope": "on-property",
+          "detail": "Share creamy milk-snow ice crowned with jewel-cut Jeju apple-mango and rich mango gelato overlooking Gangnam's golden dusk."
+        },
+        {
+          "title": "The Great Hong Yuan Summer Dim Sum & Cold Noodle Lunch",
+          "scope": "on-property",
+          "detail": "Cool down in emerald Art Deco splendor with delicate Cantonese dim sum and chilled lobster noodles."
+        },
+        {
+          "title": "Banpo Hangang Park & Sebitseom Floating Islands Dusk",
+          "scope": "nearby-cultural",
+          "detail": "Ride 12 minutes northwest to watch Banpo Bridge's Moonlight Rainbow Fountain dance across the river at sunset."
+        }
+      ],
+      "insiderTip": "Order the 1914 Lounge apple-mango bingsu paired with a glass of chilled Champagne at 4:00 PM on a weekday—weekend afternoons fill entirely with Gangnam socialites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain): Centerfield's indoor restaurants, Josun Palace's 26F sky pool & sauna, and 36F MICHELIN dining make rainy days effortless.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July's monsoon storms barely register inside Josun Palace's gleaming Centerfield tower: guests glide effortlessly between the 26F indoor sky pool, steaming Korean sauna, 36F MICHELIN-starred Eatanic Garden, and The Great Hong Yuan's restorative Chinese soups—plus Centerfield's stylish basement dining arcade and nearby COEX Starfield Mall.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Indoor Gastronomy & Sambok Restorative Season",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "Restorative Korean Sambok broths and Cantonese double-boiled soups anchor indulgent rainy-day dining at 36F."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Swim at 26F Sky Pool & Herbal Sauna",
+          "scope": "on-property",
+          "detail": "Watch dramatic July rainstorms sweep across Gangnam's towers from warm marble-lined sky waters."
+        },
+        {
+          "title": "The Great Hong Yuan Double-Boiled Restorative Soup Feast",
+          "scope": "on-property",
+          "detail": "Combat monsoon humidity with prized Cantonese Buddha Jumps Over the Wall and silky abalone broths on 36F."
+        },
+        {
+          "title": "COEX Starfield Library & Megabox Boutique Cinema",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute covered taxi drop-off into Asia's largest underground shopping and cultural complex."
+        }
+      ],
+      "insiderTip": "Don't overlook Centerfield's own basement arcade directly beneath Josun Palace—it houses cult Korean bakeries, specialty espresso bars, and artisan eateries without ever stepping into July rain."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot high summer (23–31°C): glacial Art Deco luxury, 26F pool dips, and glamorous Cheongdam evening dining beat August's daytime heat wave.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "August's blistering Gangnam heat makes Josun Palace's crisp marble interiors, 26F sky pool, and chilled Champagne in 1914 Lounge & Bar an irresistible urban refuge. Once temperatures soften after 7:00 PM, Cheongdam-dong's MICHELIN dining scene, Apgujeong speakeasies, and Banpo Bridge's Rainbow Fountain light up the warm summer night.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Summer Staycation Season & Liberation Day",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Peak Seoul luxury 'hocance' (hotel vacation) season features festive late-summer poolside packages and August 15 evening concerts along the Han River."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Luxury 'Hocance' Day: 26F Sky Pool & 25F Grand Reception",
+          "scope": "on-property",
+          "detail": "Embrace Korea's beloved luxury hotel-vacation culture—swim high above the heat, read in the 25F salon, and dine in slippers-to-black-tie comfort."
+        },
+        {
+          "title": "1914 Lounge & Bar Summer Twilight Craft Cocktails",
+          "scope": "on-property",
+          "detail": "Watch dramatic August twilight colors wash over Gangnam's skyscrapers from 24 floors up."
+        },
+        {
+          "title": "Cheongdam-dong Late-Summer Fine Dining & Jazz Bars",
+          "scope": "concierge-access",
+          "detail": "Have concierge secure prized seats at Cheongdam's acclaimed modern Korean tasting counters and vinyl whisky lounges after dark."
+        }
+      ],
+      "insiderTip": "In August, reserve Josun Palace's Byredo Le Chemin-scented Masters Suite or Grand Masters room if celebrating—its freestanding soaking tub overlooking Gangnam lights is the height of Korean hocance luxury."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak Gangnam glamour (17–26°C): 5 minutes from Kiaf Seoul (COEX) & Cheongdam Gallery Night during Seoul Art Week (Sep 8–12), followed by serene Chuseok harvest moonlight (Sep 14–16).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September is Josun Palace's most glamorous social whirlwind: during Seoul Art Week (Sep 8–12), collectors flock here for instant 5-minute access to Kiaf Seoul at COEX and the star-studded Cheongdam Gallery Night (Gladstone, Perrotin, SongEun), plus swift rides up to Frieze Seoul 2027's new home at DDP. Days later, Chuseok's full moon (Sep 15) illuminates 1914 Lounge's soaring windows in golden calm.",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf Seoul (COEX), Cheongdam Gallery Night & Frieze 2027 (DDP)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "5 minutes to Kiaf at COEX and Cheongdam's blue-chip galleries (Herzog & de Meuron's SongEun, Perrotin, Gladstone); 1914 Lounge buzzes with art-world VIPs nightly."
+        },
+        {
+          "title": "Chuseok Harvest Moon Festival",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Harvest full moon on Sep 15 pairs with serene Gangnam avenues and seasonal autumn menus at Eatanic Garden."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cheongdam Gallery Night: SongEun & Perrotin VIP Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Explore Herzog & de Meuron's triangular concrete SongEun Art Space and neighboring international galleries during Frieze/Kiaf week evening openings."
+        },
+        {
+          "title": "Kiaf Seoul (COEX) Morning Preview & 1914 Collector Cocktails",
+          "scope": "concierge-access",
+          "detail": "Zip 5 minutes east to COEX for Kiaf's Korean contemporary masterpieces before hosting evening drinks beneath 1914 Lounge's soaring chandeliers."
+        },
+        {
+          "title": "Eatanic Garden Autumn Harvest Moon Tasting",
+          "scope": "on-property",
+          "detail": "Celebrate Chuseok with newly harvested Korean grains, pine mushrooms, and autumn shellfish on 36F."
+        }
+      ],
+      "insiderTip": "During Seoul Art Week (Sep 8–12), reserve SongEun Art Space (Herzog & de Meuron's iconic triangular gallery 8 minutes north) online in advance—its autumn group exhibition is free and one of the week's highlights."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Golden Gangnam autumn (10–20°C, low rain): Seonjeongneung's royal forest and Bongeunsa Temple glow in crimson and gold while Gangnam Festival energizes COEX.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October wraps neighboring Seonjeongneung UNESCO Royal Tombs and Bongeunsa Temple in blazing scarlet maples and luminous golden ginkgos—offering quiet royal-forest foliage walks minutes from Josun Palace's glittering skyscraper entrance. Across the district, the annual Gangnam Festival brings outdoor K-pop concerts and fashion showcases to Yeongdong-daero while Eatanic Garden celebrates peak wild pine mushroom season.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Festival (Yeongdong-daero & COEX)",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-05",
+          "note": "Annual autumn showcase of fashion shows, international marathon, gourmet markets, and open-air K-pop concerts minutes east of Josun Palace."
+        },
+        {
+          "title": "Seonjeongneung Royal Tombs & Bongeunsa Peak Foliage",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-04",
+          "note": "Golden ginkgos and crimson maples frame 500-year-old Joseon royal mounds and Bongeunsa's tiled wooden halls."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seonjeongneung UNESCO Tombs Golden Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east into a tranquil royal forest glowing in scarlet maples and towering golden ginkgos right beside Teheran-ro."
+        },
+        {
+          "title": "Eatanic Garden Peak October Songi (Pine Mushroom) Menu",
+          "scope": "on-property",
+          "detail": "Savor aromatic wild Korean pine mushrooms and autumn persimmons elevated into 1-MICHELIN-Star edible art on 36F."
+        },
+        {
+          "title": "Garosu-gil & Seoul Forest Ginkgo Afternoon",
+          "scope": "concierge-access",
+          "detail": "Take a 10-minute ride to stroll Garosu-gil's iconic yellow ginkgo boulevard before crossing the river to Seoul Forest's golden deer park."
+        }
+      ],
+      "insiderTip": "Walk through Seonjeongneung Royal Tombs around 8:30 AM in late October—soft morning light cutting through mist, red maples, and ancient pines while skyscrapers glint in the background is uniquely Gangnam."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): lingering golden ginkgos along Garosu-gil and Seonjeongneung pair with Josun Palace's early festive decor and cozy 36F fine dining.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early November coats Gangnam's boulevards and Garosu-gil in shimmering yellow ginkgo leaves under crisp 10°C skies, with noticeably lighter crowds than October. By mid-November, Josun Palace unveils its signature opulent Christmas trees and golden floral displays across the 25F lobby and 1914 Lounge & Bar, setting an aristocratic tone for winter.",
+      "oneTimeEvents": [
+        {
+          "title": "Garosu-gil Late Ginkgo Season & Josun Holiday Tree Unveiling",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "First ten days showcase golden ginkgo carpets along Garosu-gil and Dosan Park before Josun Palace's gilded holiday decor launches mid-month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Garosu-gil & Dosan Park Late-Autumn Golden Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Wander beneath glowing yellow ginkgo canopies popping into Korean perfumeries and artisan bakeries."
+        },
+        {
+          "title": "The Great Hong Yuan Autumn Hairy-Crab & Truffle Menu",
+          "scope": "on-property",
+          "detail": "Savor peak-season steamed hairy crab roe and warming Cantonese braises high on 36F."
+        },
+        {
+          "title": "Josun Wellness Club Post-Walk Sauna & 26F Sky Pool",
+          "scope": "on-property",
+          "detail": "Melt away brisk November chill inside the gleaming thermal circuit and heated sky-view pool."
+        }
+      ],
+      "insiderTip": "Mid-to-late November lets you photograph Josun Palace's famously grand golden Christmas lobby and COEX Starfield Library's giant holiday tree before December's peak rates kick in."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Gangnam's grandest festive palace (-4 to 4°C): opulent gilded holiday trees, COEX Starfield Library's colossal Christmas tree 5 minutes away, and glittering 36F gala dinners.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December elevates Josun Palace's Art Deco opulence to pure holiday theatre: colossal gilded Christmas trees soar inside 1914 Lounge & Bar, Josun Deli sells Korea's most coveted couture holiday cakes, and 36F Eatanic Garden & The Great Hong Yuan host black-tie festive feasts. Five minutes east, COEX Starfield Library glows beneath Seoul's most photographed indoor golden holiday tree.",
+      "oneTimeEvents": [
+        {
+          "title": "COEX Starfield Library Giant Golden Christmas Tree & Seoul Winter Festa",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Five minutes east of Josun Palace, Starfield Library illuminates a towering golden tree with evening projection shows across its 13-meter bookshelves."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "1914 Lounge & Bar Christmas Eve Champagne & Live Jazz",
+          "scope": "on-property",
+          "detail": "Dress to impress beneath glittering 9-meter holiday chandeliers with prestige Champagne and live vocal jazz overlooking Gangnam."
+        },
+        {
+          "title": "36F Eatanic Garden Festive Gala Tasting",
+          "scope": "on-property",
+          "detail": "Celebrate December with Chef Son's once-a-year holiday Korean-modern tasting menu high above winter Seoul."
+        },
+        {
+          "title": "COEX Starfield Library & Galleria Cheongdam Holiday Lights",
+          "scope": "nearby-cultural",
+          "detail": "Pair Starfield Library's iconic indoor Christmas tree with Galleria Luxury Hall's famous designer couture holiday exterior in Apgujeong."
+        }
+      ],
+      "insiderTip": "Josun Deli's sculptural Christmas cakes sell out via pre-order by early December—ask concierge to pre-book one for your suite if celebrating Christmas Eve at Josun Palace."
+    }
+  }
+}

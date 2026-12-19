@@ -1,0 +1,486 @@
+{
+  "hotelId": 283,
+  "hotelName": "由布院 玉之湯 (Yufuin Tamanoyu)",
+  "city": "由布院",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "名列由布院傳奇「御三家」頂級旅館之一，由布院 玉之湯發源於禪僧靜養所，如今將 16 棟傳統獨棟離館散落於由布院中心佔地 2.5 英畝的原始雜木林之中。以含蓄溫潤的款待之心、「葡萄屋（Budouya）」大分美饌及 Tea Room Nicol／Nicol's Bar 聞名，於秋楓、冬霧與春櫻時節尤為迷人。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷山日（-2–7°C）偶有瑞雪輕覆，構築出距金鱗湖冬日朝霧僅數分鐘步程的靜謐林間秘境。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "白雪偶爾輕灑於串聯 16 棟離館的 2.5 英畝自然雜木林。賓客可於「葡萄屋」自由挑選主菜（豐後牛、大分地雞鍋或甲魚鍋）享用暖心大分懷石，並於 Nicol's Bar 爐火旁小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "葡萄屋（Budouya）冬季大分懷石",
+          "scope": "on-property",
+          "detail": "於溫暖原木餐廳內自選炭烤豐後牛、在地軍雞鍋或冬季鴨鍋。"
+        },
+        {
+          "title": "金鱗湖清晨朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 自林間大門步行 7 分鐘，靜賞濃厚冬霧自湖面緩緩升起。"
+        },
+        {
+          "title": "Nicol's Bar 冬夜威士忌與爵士樂",
+          "scope": "on-property",
+          "detail": "晚間 5:30 至 10:00 於靜謐酒吧細品經典調酒與陳年威士忌。"
+        }
+      ],
+      "insiderTip": "每棟離館皆附私人室內溫泉浴池，館內清幽的大浴場（6:00–10:00／15:00–23:00）於冬季亦極少擁擠。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（-1–9°C）結合由布院全年最靜謐的月份，最適合於 Tea Room Nicol 悠閒品嚐招牌蘋果派。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "微寒的二月午後最宜造訪 Tea Room Nicol——以每日限量的酥脆蘋果派、蓬鬆戚風蛋糕與原創配方咖啡聞名——隨後於館內「由布院市（Yufuin-ichi）」選購手作柚子胡椒與大分工藝品。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tea Room Nicol 限量蘋果派與原創咖啡",
+          "scope": "on-property",
+          "detail": "午後提早入座搶訂著名的限量溫熱蘋果派，俯瞰靜謐冬日森林。"
+        },
+        {
+          "title": "獨棟離館私人天然溫泉暖浴",
+          "scope": "on-property",
+          "detail": "於林間寂靜之中浸潤離館專屬的由布院天然礦泉。"
+        },
+        {
+          "title": "由布院市（Yufuin-ichi）職人選物採買",
+          "scope": "on-property",
+          "detail": "步出客房數步即可挑揀自家製果醬、大分柑橘調味品與在地木作。"
+        }
+      ],
+      "insiderTip": "Tea Room Nicol 日間咖啡廳於部分季節的週末及國定假日公休（酒吧每晚 5:30 照常營業），入住時建議先確認營業時間。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，喚醒林間初春野花與大分川畔三月下旬櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "距離玉之湯僅 10 分鐘步程的大分川畔，於三月下旬盛放粉櫻與金黃油菜花。葡萄屋亦換上春季山野菜、竹筍與豐後水道鮮魚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "葡萄屋（Budouya）春季大分晚宴",
+          "scope": "on-property",
+          "detail": "品嚐現採春季山菜與炭烤豐後牛。"
+        },
+        {
+          "title": "大分川三月下旬櫻花散策",
+          "scope": "nearby-cultural",
+          "detail": "自旅館漫步 10 分鐘，拍攝粉櫻、油菜花與由布岳交織的春日畫卷。"
+        },
+        {
+          "title": "森林大浴場晨間暖湯",
+          "scope": "on-property",
+          "detail": "於清朗春晨浸潤礦泉，凝望窗外甦醒中的雜木林新綠。"
+        }
+      ],
+      "insiderTip": "玉之湯提供慷慨的下午 2:00 入住與隔日中午 12:00 退房，整整 22 小時的從容時光，建議準時於 2:00 抵達盡享午茶與泡湯。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–19°C 氣候為鄰近金鱗湖帶來四月初滿開櫻花，而 2.5 英畝雜木林依然靜謐如昔。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月上旬滿開櫻花簇擁鄰近的金鱗湖與湯之坪街道。當白晝遊客塞滿鎮中心時，玉之湯 2.5 英畝的自然森林將 16 棟離館溫柔隔絕於鳥鳴與寧靜之中。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步行 7 分鐘，搶在一日遊客抵達前獨享櫻影湖景。"
+        },
+        {
+          "title": "林間離館緣側小憩與泡湯",
+          "scope": "on-property",
+          "detail": "正午人潮高峰時退回 2.5 英畝森林之中，靜讀並享受私人溫泉。"
+        },
+        {
+          "title": "Nicol's Bar 春夜經典調酒",
+          "scope": "on-property",
+          "detail": "於溫潤原木酒廊以經典調酒為溫和春夜收尾。"
+        }
+      ],
+      "insiderTip": "四月離館請提前 6 個月訂房，並避開 4 月 29 日至 5 月 5 日的黃金週，屆時林門外的湯之坪街道水洩不通。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–23°C 的晴暖日子將 2.5 英畝雜木林化作透亮新綠聖地。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "5 月 6 日黃金週人潮散去後，鮮嫩新綠的青楓與櫟木葉遮蔭著林間小徑。20°C 清朗陽光讓步行前往 COMICO 美術館與金鱗湖無比愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "新綠森林散策與晨間暖浴",
+          "scope": "on-property",
+          "detail": "於 2.5 英畝莊園深吸濕潤林間芬多精，仰望翡翠新綠樹冠。"
+        },
+        {
+          "title": "漫步 COMICO ART MUSEUM YUFUIN",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘探訪隈研吾打造的燒杉木美術館，鑑賞草間彌生與村上隆真跡。"
+        },
+        {
+          "title": "葡萄屋（Budouya）初夏晚宴",
+          "scope": "on-property",
+          "detail": "於靜謐林間餐廳細品五月大分嫩蔬與頂級豐後牛。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，鎮上步行順暢且每棟離館皆享透亮新綠森景。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（16–25°C）伴隨豪雨限制戶外行程，惟青苔林地與湖畔螢火蟲格外動人。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月綿綿細雨將自然林地與覆苔巨石洗滌得翠綠發亮，一日遊客亦大幅減少。潮濕夏夜裡，注入金鱗湖的清溪旁可見野生螢火蟲飛舞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "離館私人溫泉聽雨暖浴",
+          "scope": "on-property",
+          "detail": "於室內專屬礦泉中靜聽梅雨敲打林葉的療癒聲響。"
+        },
+        {
+          "title": "Tea Room Nicol 雨日咖啡與戚風蛋糕",
+          "scope": "on-property",
+          "detail": "於書香環繞的溫暖咖啡廳靜賞窗外滴翠綠意，悠閒等候雨歇。"
+        },
+        {
+          "title": "金鱗湖畔黃昏賞螢散策",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後步行 7 分鐘，尋覓迷霧湖畔溪流間閃爍的點點螢光。"
+        }
+      ],
+      "insiderTip": "六月人潮稀少且詩意濃厚，是在較短預訂期內入手 16 棟獨棟離館的絕佳空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 20–29°C 氣候伴隨月初梅雨令白天步行略悶，惟 2.5 英畝濃密林蔭為離館帶來天然涼意。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "濃密林蔭在濕熱七月午後為離館遮擋烈日。葡萄屋端出清爽大分夏蔬、豐後水道香魚與沁涼季節佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "葡萄屋（Budouya）夏季大分懷石",
+          "scope": "on-property",
+          "detail": "於涼爽原木餐廳品嚐時令溪魚與冰鎮大分清酒。"
+        },
+        {
+          "title": "金鱗湖清晨納涼漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步行 7 分鐘至湖畔，趁濕氣上升前悠閒散步。"
+        },
+        {
+          "title": "Nicol's Bar 冰涼臭橙夏夜調酒",
+          "scope": "on-property",
+          "detail": "日落後以大分臭橙（Kabosu）柑橘調酒消解暑氣。"
+        }
+      ],
+      "insiderTip": "七、八月黃昏務必緊閉離館紗門，以防林間昆蟲飛入。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖的 21–30°C 高原氣候明顯較九州平地涼爽，並可輕鬆步行參與八月下旬的由布院電影節。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "在由布院中心成熟櫟樹與楓樹的濃蔭庇護下，玉之湯提供經典的高原避暑假期。八月下旬鎮上更迎來步行可達的獨立影展「由布院電影節」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布院電影節放映與座談",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬步行進鎮，欣賞日本獨立電影與導演對談。"
+        },
+        {
+          "title": "林蔭莊園漫步與 Tea Room Nicol 冰咖啡",
+          "scope": "on-property",
+          "detail": "於清涼的 2.5 英畝森林樹冠下徹底避開正午烈日。"
+        },
+        {
+          "title": "高原夏夜靜謐泡湯",
+          "scope": "on-property",
+          "detail": "於 21°C 清爽高原夜氣中享受暖湯，再返回獨棟離館安眠。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節週請提前數月訂房，並密切留意九州颱風預報。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（16–26°C），月初雖有颱風風險，但九月下旬迎來清幽巷弄與重返湖畔的朝霧。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕消散，清晨朝霧重新回到 7 分鐘步程外的金鱗湖。大分清香青臭橙與初秋蕈菇亦相繼登上葡萄屋菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "葡萄屋（Budouya）初秋大分晚宴",
+          "scope": "on-property",
+          "detail": "品嚐新鮮臭橙提香高湯、初秋蕈菇與炭烤豐後牛。"
+        },
+        {
+          "title": "金鱗湖初秋清晨漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 7 分鐘靜賞初秋薄霧自平靜湖面緩緩升起。"
+        },
+        {
+          "title": "Nicol's Bar 秋夜爵士與威士忌",
+          "scope": "on-property",
+          "detail": "遇九月陣雨時於溫馨原木酒吧悠然微醺。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、人潮稀少且較容易預訂理想離館。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 10–20°C 晴日降雨稀少，帶來金鱗湖絕美朝霧與初轉斑斕的林間秋色。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "微涼十月夜穩定催生出數分鐘步程外金鱗湖的日出朝霧。葡萄屋內則以秋栗、野生蕈菇與豐後牛譜寫秋季菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖日出朝霧散策",
+          "scope": "nearby-cultural",
+          "detail": "清晨步行 7 分鐘，欣賞金色陽光穿透湖面鳥居晨霧。"
+        },
+        {
+          "title": "葡萄屋（Budouya）秋季大分懷石",
+          "scope": "on-property",
+          "detail": "以松茸、秋栗與大分地酒歡慶秋收。"
+        },
+        {
+          "title": "Tea Room Nicol 秋日暖心蘋果派",
+          "scope": "on-property",
+          "detail": "俯瞰漸次轉紅的 2.5 英畝雜木林，品嚐溫熱蘋果派與手沖咖啡。"
+        }
+      ],
+      "insiderTip": "十月離館請提前 4 至 6 個月預訂，並善用中午 12:00 退房禮遇，於最後一早從容再訪金鱗湖。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 4–15°C 日子將玉之湯 2.5 英畝雜木林與鄰近金鱗湖點燃成極盛緋紅。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是玉之湯的巔峰時刻：熾熱緋紅楓葉遮蔭著 2.5 英畝林徑，並映襯 7 分鐘外金鱗湖蒸氣裊裊的清晨朝霧。居中的絕佳位置讓住客獨享一日遊客抵達前的靜謐湖景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨紅葉與朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步行出發，搶在觀光巴士抵達前獨賞紅楓湖霧。"
+        },
+        {
+          "title": "秋楓林間泡湯與離館靜修",
+          "scope": "on-property",
+          "detail": "浸潤於由布院天然溫泉，欣賞火紅落葉鋪滿窗外林地。"
+        },
+        {
+          "title": "葡萄屋盛秋晚宴與 Nicol's Bar 睡前酒",
+          "scope": "on-property",
+          "detail": "以大分秋季懷石搭配私密酒吧的溫潤威士忌。"
+        }
+      ],
+      "insiderTip": "十一月上中旬離館務必提前 6 至 9 個月預訂——玉之湯是九州最受旅人鍾愛的賞楓名宿之一。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 0–9°C 氣候，結合全年最濃郁的金鱗湖冬霧、暖心離館溫泉與歲末靜謐款待。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "霜冷的十二月清晨於鄰近金鱗湖催生全年最濃郁的朝霧。玉之湯靜謐雜木林內的溫熱離館浴池、葡萄屋暖心冬鍋與雋永的禪意氛圍，為全年畫下圓滿句點。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往東車程約 50 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "金鱗湖冬日清晨濃霧散策",
+          "scope": "nearby-cultural",
+          "detail": "晴朗霜晨步行 7 分鐘，親睹蒸氣翻騰的震撼湖景。"
+        },
+        {
+          "title": "葡萄屋（Budouya）冬日暖鍋懷石",
+          "scope": "on-property",
+          "detail": "結束微寒冬日散策後，以大分軍雞鍋或豐後牛徹底暖身。"
+        },
+        {
+          "title": "Nicol's Bar 爐火冬夜",
+          "scope": "on-property",
+          "detail": "於靜謐原木酒廊細品陳年日本威士忌。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）兼享絕美冬霧與較充裕的訂房空間，尚未進入跨年週加價期。"
+    }
+  }
+}

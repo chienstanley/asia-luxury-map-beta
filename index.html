@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Asia Luxury">
+<meta name="theme-color" content="#142038">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20261218e">
+<link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=20261218e">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png?v=20261218e">
+<title>Asia Luxury Hotels &amp; Resorts — Interactive Map (378 Stays &amp; 598 Japan Dining)</title>
+<meta name="description" content="Explore 378 Michelin Key hotels, luxury ryokans, Amex FHR &amp; Chase Edit resorts across 12 Asian countries plus 598 Japan Michelin, Tabelog &amp; vegan-friendly dining spots with offline Taxi Cards.">
+<meta name="keywords" content="Asia luxury hotels, Michelin Key hotels Asia, Michelin Key Japan, Amex FHR Asia, Chase The Edit hotels, luxury ryokans Japan, Japan Michelin restaurants, Tabelog Tokyo Kyoto Osaka, tofu shojin vegan Japan, Thailand luxury resorts, Singapore luxury hotels, South Korea luxury hotels, Taiwan luxury hotels, 亞洲頂級飯店地圖, 米其林星鑰飯店, 日本奢華溫泉旅館, 日本米其林餐廳, Tabelog百名店, 日本精進料理素食, 台灣頂級飯店">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Asia Luxury Map">
+<link rel="canonical" id="canonical-link" href="https://chienstanley.github.io/asia-luxury-map/">
+<link rel="alternate" hreflang="en" href="https://chienstanley.github.io/asia-luxury-map/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chienstanley.github.io/asia-luxury-map/?lang=zh-TW">
+<link rel="alternate" hreflang="x-default" href="https://chienstanley.github.io/asia-luxury-map/">
+
+<!-- OpenGraph / Social Share Cards -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asia Luxury Map">
+<meta property="og:url" content="https://chienstanley.github.io/asia-luxury-map/">
+<meta property="og:title" content="Asia Luxury Hotels &amp; Resorts — 378 Curated Stays &amp; 598 Japan Dining Spots">
+<meta property="og:description" content="Discover 378 Michelin Key hotels, luxury ryokans, Amex FHR &amp; Chase Edit stays across 12 Asian countries alongside 598 Japan Michelin, Tabelog &amp; artisan dining venues, bilingual 12-month guides, and offline Taxi Driver Cards.">
+<meta property="og:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg">
+<meta property="og:image:width" content="1408">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="Cartographic atlas of East and Southeast Asia highlighting luxury hotel and Japan dining destinations including Tokyo, Kyoto, Seoul, Taipei, Bangkok, Singapore, and Bali">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+
+<!-- Twitter / X Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Asia Luxury Hotels &amp; Resorts — 378 Curated Stays &amp; 598 Japan Dining Spots">
+<meta name="twitter:description" content="Explore 378 Michelin Key hotels, ryokans &amp; Amex FHR resorts across 12 Asian countries plus 598 Japan dining venues, bilingual seasonal guides, and offline Taxi Cards.">
+<meta name="twitter:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg">
+<meta name="twitter:image:alt" content="Cartographic atlas of Asia luxury hotel and Japan dining destinations">
+
+<!-- Structured Data (Schema.org JSON-LD) -->
+<script type="application/ld+json" id="site-jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#webapp",
+      "name": "Asia Luxury Hotels & Resorts — Interactive Map",
+      "alternateName": ["Asia Luxury Map", "亞洲頂級飯店地圖", "亞洲頂級飯店與日本美食地圖"],
+      "url": "https://chienstanley.github.io/asia-luxury-map/",
+      "image": "https://chienstanley.github.io/asia-luxury-map/og-card.jpg",
+      "description": "Interactive bilingual travel atlas covering 378 curated luxury hotels, resorts, and ryokans across 12 Asian countries plus 598 Japan Michelin, Tabelog, tofu/shojin, tea salon, and specialty coffee venues with 12-month seasonal guides, On-Trip Today companion, offline Taxi Driver Cards, and cloud-synced Travel Passport.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": ["en", "zh-TW"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Interactive map of 378 luxury hotels, resorts, and ryokans across 12 Asian countries",
+        "Curated Japan dining layer with 598 Michelin, Tabelog, tofu/shojin, patisserie, tea salon, and coffee venues across 22 cuisine categories and 3-tier dietary filters",
+        "Filter by Michelin Keys (1, 2, and 3 Keys), Amex Fine Hotels + Resorts (FHR), Chase The Edit, hotel loyalty chains, and private onsen",
+        "Deep-research bilingual (English and Traditional Chinese) 12-month seasonal and cultural guides for all 378 properties",
+        "On-Trip Today companion with pinned Base Hotel, Walk-in Open Now filter, full-screen local-language Taxi Driver Cards, and offline PWA Trip Pack",
+        "Personal Asia Luxury Travel Passport with cloud-synced stays, ratings, trip shortlists, base hotels, and restaurant reservation tracking"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#destinations",
+      "name": "Asian Destinations Covered in Asia Luxury Map",
+      "numberOfItems": 12,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Japan Luxury Hotels, Ryokans & 598 Curated Dining Spots" },
+        { "@type": "ListItem", "position": 2, "name": "Thailand Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 3, "name": "Indonesia & Bali Luxury Resorts" },
+        { "@type": "ListItem", "position": 4, "name": "Vietnam Luxury Resorts & Hotels" },
+        { "@type": "ListItem", "position": 5, "name": "Singapore Luxury Hotels" },
+        { "@type": "ListItem", "position": 6, "name": "South Korea Luxury Hotels" },
+        { "@type": "ListItem", "position": 7, "name": "Taiwan Luxury Hotels & Hot Spring Resorts" },
+        { "@type": "ListItem", "position": 8, "name": "Malaysia Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 9, "name": "Philippines Luxury Resorts & Hotels" },
+        { "@type": "ListItem", "position": 10, "name": "Cambodia Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 11, "name": "Laos Heritage Luxury Hotels" },
+        { "@type": "ListItem", "position": 12, "name": "Bhutan Luxury Lodges & Resorts" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Asian countries, luxury hotel programs, and dining guides are included on Asia Luxury Map?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asia Luxury Map covers 378 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries (Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan) plus 598 curated Japan dining, tofu/shojin, dessert, tea, and specialty coffee venues. Properties can be filtered by Michelin Keys, Amex Fine Hotels + Resorts (FHR), Chase The Edit, private onsen, loyalty chains, 22 Japan cuisine categories, and verified vegan/vegetarian tiers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do the 12-month seasonal guides and On-Trip mode help during a trip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every hotel includes a month-by-month seasonal cultural guide in English and Traditional Chinese. While traveling, On-Trip mode puts your pinned Base Hotel, booked or requested restaurant tables, nearby walk-in spots open today, and full-screen local-language Taxi Driver Cards one tap away—even offline with the PWA Trip Pack."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I sync my stays, base hotels, and restaurant bookings across devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can browse freely without an account on your device, and optionally sign in with Google to cloud-sync your Been There stays, star ratings, Trip Shortlist, pinned Base Hotels, and restaurant reservation statuses across desktop and mobile."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="./atlas-base.css?v=20261219d" />
+<link rel="stylesheet" href="./dining.css?v=20261219c" />
+<link rel="stylesheet" href="./concierge.css?v=20261219a" />
+</head>
+
+<body>
+
+<div id="app">
+  <div id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-header-top">
+        <h1><i class="fas fa-torii-gate"></i> <span id="app-title">Asia Luxury Map</span></h1>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()" title="Toggle language">EN / 繁</button>
+          <button class="sidebar-close-mobile" onclick="closeSidebar()" aria-label="Close sidebar"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <div class="subtitle" id="app-subtitle">Hotels · Ryokans · Michelin &amp; Tabelog Dining</div>
+      <div class="account-bar" id="account-bar"></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="explore"><i class="fas fa-compass"></i> Explore</button>
+      <button class="tab-btn" data-tab="shortlist"><i class="fas fa-heart"></i> Shortlist <span class="badge" id="shortlist-count">0</span></button>
+      <button class="tab-btn" data-tab="stays"><i class="fas fa-suitcase"></i> Stays <span class="badge" id="stays-count">0</span></button>
+    </div>
+
+    <div class="tab-content active" id="tab-explore">
+      <div class="search-wrap">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="search-input" placeholder="Search hotels, restaurants, 銀座, すし..." autocomplete="off">
+          <button class="search-clear" id="search-clear" title="Clear search"><i class="fas fa-times"></i></button>
+          <span class="search-kbd">/</span>
+        </div>
+        <div class="global-search-dropdown" id="global-search-dropdown" role="listbox" aria-hidden="true"></div>
+      </div>
+      <div class="filters-scroll" id="filters-scroll-wrap">
+        <div class="menu-controls-stack" id="menu-controls-stack">
+          <div class="menu-section-block" id="menu-journey-block">
+            <div class="menu-section-label" id="menu-journey-label">Mode</div>
+            <div class="journey-mode-switch menu-full-switch" id="journey-mode-switch" role="tablist" aria-label="Journey Mode">
+              <button type="button" class="mode-seg-btn active" data-journey="plan" role="tab" aria-selected="true"><i class="fas fa-map"></i> <span>Plan</span></button>
+              <button type="button" class="mode-seg-btn" data-journey="ontrip" role="tab" aria-selected="false"><i class="fas fa-location-arrow"></i> <span>On Trip</span></button>
+            </div>
+            <div class="ontrip-bar menu-ontrip-bar" id="ontrip-bar" style="display:none;"></div>
+          </div>
+
+          <div class="menu-group-card group-location" id="menu-location-block">
+            <div class="menu-group-head">
+              <span class="menu-group-badge badge-location" id="menu-location-badge"><i class="fas fa-globe-asia"></i> <span>Location</span></span>
+              <span class="menu-group-scope" id="menu-location-scope">Hotels &amp; Dining</span>
+            </div>
+            <div id="filters-location-container"></div>
+          </div>
+
+          <div class="menu-group-card group-hotel" id="menu-hotel-quick-block">
+            <div class="menu-group-head">
+              <span class="menu-group-badge badge-hotel" id="menu-hotel-badge"><i class="fas fa-hotel"></i> <span>Hotel Filters</span></span>
+            </div>
+            <div class="month-select-pill menu-month-pill" id="month-select-pill" title="Travel Month">
+              <i class="fas fa-calendar-alt"></i>
+              <select id="month-select" aria-label="Travel Month">
+                <option value="0">Any Month</option>
+                <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option>
+                <option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
+                <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option>
+                <option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
+              </select>
+            </div>
+            <div class="quick-filters menu-quick-filters" id="quick-filters">
+              <button class="quick-pill" id="prime-month-pill" data-quick="prime-month" style="display:none;"><i class="fas fa-sun"></i> <span>3★ Prime</span></button>
+              <button class="quick-pill" data-quick="michelin-key"><i class="fas fa-key"></i> <span>Key</span></button>
+              <button class="quick-pill" data-quick="amex-fhr"><span>FHR</span></button>
+              <button class="quick-pill" data-quick="chase-edit"><span>Chase Edit</span></button>
+              <button class="quick-pill" data-quick="onsen"><i class="fas fa-hot-tub"></i> <span>Onsen</span></button>
+              <button class="quick-pill" data-quick="stayed"><i class="fas fa-check-circle"></i> <span>Stayed</span></button>
+            </div>
+            <div id="filters-container"></div>
+          </div>
+
+          <div class="menu-group-card group-dining" id="menu-dining-quick-block">
+            <div class="menu-group-head">
+              <span class="menu-group-badge badge-dining" id="menu-dining-label"><i class="fas fa-utensils"></i> <span>Restaurant Filters</span></span>
+              <span class="menu-group-scope" id="menu-dining-scope">Japan · 598</span>
+            </div>
+            <div class="dining-quick-filters menu-dining-filters" id="dining-quick-filters"></div>
+          </div>
+
+          <div class="menu-settings-block" id="menu-map-settings-block">
+            <div class="menu-section-label" id="menu-map-settings-label"><i class="fas fa-cog"></i> Settings</div>
+            <div class="menu-lang-setting" id="menu-lang-setting">
+              <div class="menu-lang-label" id="menu-lang-label"><i class="fas fa-globe"></i> <span>Language</span></div>
+              <div class="menu-lang-switch" role="group" aria-label="Language">
+                <button type="button" class="menu-lang-btn active" data-set-lang="en" onclick="setLanguage('en')">English</button>
+                <button type="button" class="menu-lang-btn" data-set-lang="zh-TW" onclick="setLanguage('zh-TW')">繁體中文</button>
+              </div>
+            </div>
+            <div class="map-style-switcher menu-map-style-switcher" title="Map Style">
+              <i class="fas fa-layer-group"></i>
+              <select id="map-style-select" aria-label="Map Style">
+                <option value="liberty">Liberty Editorial (Default)</option>
+                <option value="positron">Positron (Minimal)</option>
+                <option value="bright">Bright (Classic)</option>
+                <option value="fiord">Fiord (Midnight Blue)</option>
+                <option value="satellite">Satellite</option>
+                <option value="esri">Esri Street</option>
+              </select>
+            </div>
+            <button type="button" class="menu-pwa-install-btn" id="menu-pwa-install-btn" style="display:none;">
+              <img src="./apple-touch-icon.png?v=20261218e" alt="" class="menu-pwa-icon" width="24" height="24" />
+              <span class="menu-pwa-copy">
+                <span class="menu-pwa-title" id="menu-pwa-title">Add to Home Screen</span>
+                <span class="menu-pwa-sub" id="menu-pwa-sub">Save as an app icon</span>
+              </span>
+              <i class="fas fa-chevron-right menu-pwa-arrow"></i>
+            </button>
+            <div class="menu-pwa-ios-guide" id="menu-pwa-ios-guide" style="display:none;"></div>
+            <button type="button" class="menu-offline-pack-btn" id="menu-offline-pack-btn">
+              <span class="menu-offline-icon" aria-hidden="true"><i class="fas fa-cloud-arrow-down"></i></span>
+              <span class="menu-pwa-copy">
+                <span class="menu-pwa-title" id="menu-offline-title">Save Offline Trip Pack</span>
+                <span class="menu-pwa-sub" id="menu-offline-sub">Taxi cards, 378 hotels &amp; 598 dining spots</span>
+              </span>
+              <i class="fas fa-chevron-right menu-pwa-arrow" id="menu-offline-arrow"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="filter-footer">
+        <div class="result-count" id="result-count-wrap">Showing <span id="match-count">0</span> properties</div>
+        <button class="reset-btn" id="reset-btn"><i class="fas fa-undo"></i> Reset</button>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-shortlist">
+      <div class="shortlist-content" id="shortlist-content"></div>
+    </div>
+
+    <div class="tab-content" id="tab-stays">
+      <div class="shortlist-content" id="stays-content"></div>
+    </div>
+  </div>
+
+  <div id="sidebar-overlay"></div>
+
+  <div id="map-wrap">
+    <div id="map-top-controls">
+      <div class="map-controls-row1">
+        <button id="sidebar-toggle" class="map-pill-btn" title="Menu &amp; Filters"><svg class="ui-pill-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="5.2" x2="17" y2="5.2"/><line x1="3" y1="10" x2="14" y2="10"/><line x1="3" y1="14.8" x2="11" y2="14.8"/></svg><span class="menu-filter-badge" id="menu-filter-badge" style="display:none;"></span></button>
+        <button id="list-toggle" class="map-pill-btn" title="Toggle List View"><svg class="ui-pill-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.75" y="2.75" width="5.75" height="5.75" rx="1.4"/><rect x="11.5" y="2.75" width="5.75" height="5.75" rx="1.4"/><rect x="2.75" y="11.5" width="5.75" height="5.75" rx="1.4"/><rect x="11.5" y="11.5" width="5.75" height="5.75" rx="1.4"/></svg> <span>List</span></button>
+
+        <div class="entity-mode-switch" id="entity-mode-switch" role="tablist" aria-label="Layer Mode">
+          <button type="button" class="entity-seg-btn active" data-entity="all" role="tab" aria-selected="true"><span>All</span></button>
+          <button type="button" class="entity-seg-btn" data-entity="hotels" role="tab" aria-selected="false"><span class="seg-dot hotel-dot"></span><span>Hotels</span><span class="seg-count" id="seg-hotels-count">378</span></button>
+          <button type="button" class="entity-seg-btn" data-entity="dining" role="tab" aria-selected="false"><span class="seg-dot dining-dot"></span><span>Dining</span><span class="seg-count" id="seg-dining-count">598</span></button>
+        </div>
+
+        <button type="button" id="brand-filter-btn" class="map-pill-btn brand-filter-btn" aria-haspopup="true" aria-expanded="false" title="Filter by Hotel Brands &amp; Loyalty Chains"><i class="fas fa-hotel"></i> <span id="brand-filter-btn-label">Brands</span><span class="brand-filter-badge" id="brand-filter-badge" style="display:none;"></span></button>
+
+        <button type="button" id="plan-enter-ontrip-btn" class="map-pill-btn plan-ontrip-btn" title="Switch to On Trip Mode"><i class="fas fa-location-arrow"></i> <span id="plan-enter-ontrip-label">On Trip</span></button>
+
+        <div class="ontrip-map-pill" id="ontrip-map-pill" style="display:none;">
+          <button type="button" class="ontrip-map-pill-main" id="ontrip-map-pill-open"><i class="fas fa-location-arrow"></i> <span id="ontrip-map-pill-text">On Trip</span></button>
+          <button type="button" class="ontrip-map-pill-exit" id="ontrip-map-pill-exit" title="Exit On Trip"><i class="fas fa-times"></i></button>
+        </div>
+
+        <button type="button" class="ontrip-back-hotel-pill" id="ontrip-back-hotel-btn" style="display:none;"><i class="fas fa-taxi"></i> <span id="ontrip-back-hotel-text">Back to Hotel</span></button>
+
+        <button class="quick-pill inline-clear-pill" id="inline-clear-btn" style="display:none;"><i class="fas fa-times"></i> <span>Clear</span></button>
+      </div>
+    </div>
+
+    <div class="offline-status-banner" id="offline-status-banner" role="status" aria-live="polite" aria-hidden="true" style="display:none;">
+      <i class="fas fa-plane" aria-hidden="true"></i>
+      <span class="offline-status-text">Offline Mode · Hotels, Dining &amp; Taxi Cards ready</span>
+    </div>
+
+    <button type="button" id="map-locate-toggle" class="map-locate-toggle" title="My Location" aria-label="My Location"></button>
+
+    <div class="brand-filter-popover" id="brand-filter-popover" aria-hidden="true"></div>
+    <div class="dining-filter-popover" id="dining-filter-popover" aria-hidden="true"></div>
+    <div class="dining-japan-pill" id="dining-japan-pill" style="display:none;"></div>
+    <div class="ontrip-fallback-banner" id="ontrip-fallback-banner" style="display:none;"></div>
+
+    <div id="filter-bar" style="display:none;">
+      <div class="filter-bar-label"><i class="fas fa-filter"></i> Active Filters:</div>
+      <div class="filter-bar-chips" id="filter-bar-chips"></div>
+      <button class="filter-bar-clear" id="filter-bar-clear"><i class="fas fa-times"></i> Clear All</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="legend" id="legend">
+      <h4 onclick="document.getElementById('legend').classList.toggle('expanded')">Legend</h4>
+      <div class="legend-body">
+        <div class="legend-item"><div class="legend-dot visited is-pushpin" id="legend-visited-dot"><i class="fas fa-thumbtack" style="font-size:7px"></i></div> <span>Been There (Stayed)</span></div>
+        <div class="legend-item"><div class="legend-dot gold"><i class="fas fa-key" style="font-size:7px"></i></div> <span>Michelin Key</span></div>
+        <div class="legend-item"><div class="legend-dot navy"></div> <span>Amex FHR</span></div>
+        <div class="legend-item"><div class="legend-dot emerald"></div> <span>Chase The Edit</span></div>
+        <div class="legend-item"><div class="legend-dot purple"><i class="fas fa-star" style="font-size:7px"></i></div> <span>Multi-Program</span></div>
+        <div class="legend-item"><div class="legend-dot slate"></div> <span>Other Luxury</span></div>
+        <div class="legend-style-row">
+          <div class="legend-style-title" id="legend-style-title">Visited Pin Style</div>
+          <div class="pin-style-switch light" id="legend-pin-switch">
+            <button type="button" data-pin-style="pushpin" onclick="setVisitedPinStyle('pushpin')"><i class="fas fa-thumbtack"></i> <span>Pushpin</span></button>
+            <button type="button" data-pin-style="seal" onclick="setVisitedPinStyle('seal')"><i class="fas fa-check"></i> <span>Check Seal</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="ontrip-sheet" id="ontrip-sheet" aria-label="On Trip Today" style="display:none;"></section>
+
+    <button type="button" id="concierge-fab" class="concierge-fab" title="Ask Trip Concierge" aria-label="Ask Trip Concierge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Ask Guide</span>
+    </button>
+  </div>
+</div>
+
+<div id="list-overlay">
+  <div class="list-overlay-header">
+    <div class="list-header-top">
+      <button type="button" class="list-back-btn" id="list-back-btn" title="Back to Map" aria-label="Back to Map"><i class="fas fa-arrow-left"></i> <span>Map</span></button>
+      <div class="list-overlay-title">
+        <svg class="ui-pill-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.75" y="2.75" width="5.75" height="5.75" rx="1.4"/><rect x="11.5" y="2.75" width="5.75" height="5.75" rx="1.4"/><rect x="2.75" y="11.5" width="5.75" height="5.75" rx="1.4"/><rect x="11.5" y="11.5" width="5.75" height="5.75" rx="1.4"/></svg> Property List
+        <span class="list-overlay-count" id="list-overlay-count">0 properties</span>
+      </div>
+      <button type="button" class="list-overlay-close list-close-mobile" id="list-overlay-close-mobile" aria-label="Close list"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="list-overlay-controls">
+      <button type="button" class="list-menu-btn" id="list-open-menu-btn" title="Menu &amp; Filters"><i class="fas fa-sliders-h"></i><span class="list-menu-badge" id="list-menu-badge" style="display:none;"></span></button>
+      <select id="list-sort" class="list-sort-select">
+        <option value="name">Sort by Name</option>
+        <option value="country">Sort by Country</option>
+        <option value="michelinKeys">Sort by Michelin Keys</option>
+        <option value="city">Sort by City</option>
+        <option value="newest">Sort by Newest</option>
+        <option value="oldest">Sort by Oldest</option>
+        <option value="myRating">Sort by My Rating</option>
+      </select>
+      <button type="button" class="list-overlay-close list-close-desktop" id="list-overlay-close" aria-label="Close list"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+  <div class="list-overlay-body" id="list-overlay-body"></div>
+</div>
+
+<div id="detail-overlay"></div>
+<div id="detail-panel">
+  <button type="button" class="detail-fly-btn" id="detail-fly-btn" title="Show on Map" aria-label="Show on Map">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5.5"></circle>
+      <circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none"></circle>
+      <line x1="12" y1="2.5" x2="12" y2="5.5"></line>
+      <line x1="12" y1="18.5" x2="12" y2="21.5"></line>
+      <line x1="2.5" y1="12" x2="5.5" y2="12"></line>
+      <line x1="18.5" y1="12" x2="21.5" y2="12"></line>
+    </svg>
+  </button>
+  <button class="detail-close" id="detail-close"><i class="fas fa-times"></i></button>
+  <div class="detail-hero">
+    <div class="detail-hero-pattern"></div>
+    <div class="detail-hero-content">
+      <button type="button" class="detail-breadcrumb" id="detail-breadcrumb" style="display:none;"></button>
+      <span class="type-badge" id="detail-type">Hotel</span>
+      <h2 id="detail-name"></h2>
+      <div class="detail-jp-subtitle" id="detail-jp-subtitle" style="display:none;"></div>
+      <div class="location" id="detail-location"><i class="fas fa-map-marker-alt"></i> <span></span></div>
+    </div>
+  </div>
+  <div class="detail-body">
+    <div id="detail-hotel-content">
+      <div class="detail-base-hotel-wrap" id="detail-base-hotel-wrap"></div>
+      <div class="detail-badges" id="detail-badges"></div>
+      <div class="detail-meta" id="detail-meta"></div>
+      <div class="detail-highlight" id="detail-highlight"></div>
+      <div class="detail-seasonal" id="detail-seasonal" style="display:none;"></div>
+      <div class="detail-nearby-dining" id="detail-nearby-dining" style="display:none;"></div>
+    </div>
+    <div id="detail-restaurant-content" style="display:none;"></div>
+    <div class="detail-actions" id="detail-actions">
+      <button class="save-btn" id="detail-save"><i class="far fa-heart"></i> Save to Trip</button>
+      <a class="website-btn" id="detail-website" href="#" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Website</a>
+      <a class="website-btn" id="detail-gmaps" href="#" target="_blank" rel="noopener"><i class="fas fa-map-marked-alt"></i> Maps</a>
+    </div>
+    <div class="detail-booking-status" id="detail-booking-status" style="display:none;"></div>
+    <div class="detail-stay-section" id="detail-stay-section">
+      <div class="detail-stay-header">
+        <button class="been-there-btn" id="detail-been-there"><i class="fas fa-suitcase"></i> Been There</button>
+      </div>
+      <div class="detail-rating" id="detail-rating" style="display:none;">
+        <span class="rating-label">Your Rating:</span>
+        <div class="star-rating" id="star-rating">
+          <i class="far fa-star" data-star="1"></i>
+          <i class="far fa-star" data-star="2"></i>
+          <i class="far fa-star" data-star="3"></i>
+          <i class="far fa-star" data-star="4"></i>
+          <i class="far fa-star" data-star="5"></i>
+        </div>
+        <span class="rating-text" id="rating-text"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="dining-modal-overlay" id="taxi-card-modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+<div class="dining-modal-overlay" id="concierge-modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+<div class="dining-modal-overlay" id="base-hotel-picker-modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+<div id="map-quick-menu" class="map-quick-menu" role="dialog" aria-hidden="true"></div>
+
+<div id="auth-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+  <div class="auth-modal">
+    <div class="auth-modal-hero">
+      <button type="button" class="auth-modal-close" id="auth-modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="auth-modal-crest" id="auth-modal-crest"><i class="fas fa-passport"></i></div>
+      <div class="auth-modal-kicker" id="auth-modal-kicker">Asia Luxury Passport</div>
+      <h3 class="auth-modal-title" id="auth-modal-title">Save Your Travel Passport</h3>
+    </div>
+    <div class="auth-modal-body">
+      <p class="auth-modal-desc" id="auth-modal-desc">Sign in with Google to keep your stays, ratings, and trip shortlist safely synced across all your devices.</p>
+      <div class="auth-modal-providers">
+        <button type="button" class="auth-modal-apple-btn" id="auth-modal-apple-btn" hidden>
+          <svg class="apple-logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
+          <span id="auth-modal-apple-label">Continue with Apple</span>
+        </button>
+        <button type="button" class="auth-modal-google-btn" id="auth-modal-google-btn">
+          <svg class="google-g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+          <span id="auth-modal-google-label">Continue with Google</span>
+        </button>
+      </div>
+      <div class="auth-modal-error" id="auth-modal-error"></div>
+      <button type="button" class="auth-modal-guest-btn" id="auth-modal-guest-btn">Continue on this device only</button>
+    </div>
+  </div>
+</div>
+
+<div class="concierge-backdrop" id="concierge-backdrop"></div>
+<aside class="concierge-drawer" id="concierge-drawer" role="dialog" aria-modal="true" aria-labelledby="concierge-title" aria-hidden="true">
+  <div class="cg-grab-handle" aria-hidden="true"></div>
+  <div class="cg-header">
+    <div class="cg-header-text">
+      <h2 class="cg-title" id="concierge-title">Trip Concierge</h2>
+      <div class="cg-subtitle" id="concierge-subtitle">Grounded in 378 Hotels &amp; 598 Japan Dining Spots</div>
+    </div>
+    <div class="cg-header-actions">
+      <button type="button" class="cg-icon-btn" id="concierge-reset-btn" title="New Chat" aria-label="New Chat" style="display:none;"><i class="fas fa-rotate-right"></i></button>
+      <button type="button" class="cg-icon-btn" id="concierge-close-btn" title="Close" aria-label="Close"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+  <div class="cg-anchor-bar" id="concierge-anchor-bar"></div>
+  <div class="cg-messages" id="concierge-messages" aria-live="polite"></div>
+  <form class="cg-form" id="concierge-form" autocomplete="off">
+    <textarea class="cg-input" id="concierge-input" rows="1" maxlength="500" placeholder="Ask about walk-ins, spas, anniversary spots..."></textarea>
+    <button type="submit" class="cg-send-btn" id="concierge-send-btn" title="Send" aria-label="Send"><i class="fas fa-arrow-up"></i></button>
+  </form>
+</aside>
+
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toast-msg"></span></div>
+<div class="passport-progress-toast" id="passport-progress-toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <main style="max-width:760px;margin:40px auto;padding:24px;font-family:'Plus Jakarta Sans','Noto Sans TC',sans-serif;line-height:1.6;color:#1A1F2B;">
+    <h1>Asia Luxury Hotels &amp; Resorts — Interactive Map</h1>
+    <p>Explore 378 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries — Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan — alongside 598 curated Japan Michelin, Tabelog, tofu/shojin, dessert, tea, and specialty coffee venues, bilingual 12-month seasonal guides, and offline Taxi Driver Cards.</p>
+    <p>Please enable JavaScript to view the interactive map, filter properties by travel month or cuisine, and track your stays and bookings with your personal Asia Luxury Travel Passport.</p>
+  </main>
+</noscript>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.20/leaflet-maplibre-gl.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="data.js?v=20261218c"></script>
+<script src="script.js?v=20261219a"></script>
+<script src="dining.js?v=20261219c"></script>
+<script src="concierge.js?v=20261219d"></script>
+<script type="module" src="/src/firebaseCloud.ts"></script>
+<script type="module" src="/src/pwaRegister.ts"></script>
+</body>
+</html>

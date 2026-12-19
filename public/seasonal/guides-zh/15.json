@@ -1,0 +1,493 @@
+{
+  "hotelId": 15,
+  "hotelName": "東京香格里拉酒店 (Shangri-La Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐擁丸之內信賴大廈（Marunouchi Trust Tower Main）最高11個樓層、緊鄰東京站並提供新幹線月台迎賓服務，東京香格里拉酒店（Shangri-La Tokyo）將水晶吊燈氣派與 Piacere 義式料理、灘萬（Nadaman）懷石、CHI 水療中心與37樓豪華閣（Horizon Club）相融；春櫻與金秋時最盛，乾燥冬日則可眺望富士山。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來朝西客房與28樓大廳酒廊清晰富士山視野，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓東京站與皇居方向可清晰眺望白雪覆頂的富士山，灘萬呈獻冬日懷石與壽司，丸之內仲通亦點亮香檳金冬日燈飾。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "灘萬 29 樓冬季懷石與鐵板燒",
+          "scope": "on-property",
+          "detail": "俯瞰丸之內，體驗歷史日式餐飲工藝。"
+        },
+        {
+          "title": "CHI 水療中心與 20 公尺加溫室內泳池",
+          "scope": "on-property",
+          "detail": "於29樓俯瞰天際線暢遊，並體驗亞洲靈感水療護理。"
+        },
+        {
+          "title": "新幹線月台迎賓服務",
+          "scope": "concierge-access",
+          "detail": "由專人於新幹線車廂門邊迎接，引導至28樓大廳。"
+        }
+      ],
+      "insiderTip": "若希望享有36至37樓豪華閣酒廊禮遇（含下午茶、晚間香檳與東京灣及皇居景致），可留意豪華閣客房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度、銀杏水晶吊燈下草莓下午茶與從容住宿。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "28樓大廳酒廊於二月推出日本冬日草莓下午茶，並搭配喜馬拉雅茶飲系列，精品店亦推出情人節巧克力。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大廳酒廊冬日草莓下午茶",
+          "scope": "on-property",
+          "detail": "於銀杏意象水晶吊燈下，享用季節糕點與特選茶飲。"
+        },
+        {
+          "title": "Piacere 28 樓北義午餐",
+          "scope": "on-property",
+          "detail": "俯瞰丸之內陽光，品味手工義大利麵與佳釀。"
+        }
+      ],
+      "insiderTip": "冬季若想欣賞東京站與富士山方向視野，可留意皇居景觀客房。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓鄰近八重洲櫻通與日本橋於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬步行約2分鐘外的八重洲櫻通與步行約5分鐘外的日本橋櫻花祭綻放，酒店周邊即見春意。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約15分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "八重洲與日本橋櫻通散步",
+          "scope": "nearby-cultural",
+          "detail": "步出即可漫步於櫻花花徑與點燈日本橋街區。"
+        },
+        {
+          "title": "Piacere 28 樓春季義式套餐",
+          "scope": "on-property",
+          "detail": "以春旬日本食材搭配當代義式料理。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，自東京站搭新幹線往返京都亦便利。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來皇居東御苑櫻花盛景，步行往返銀座與日本橋皆自在。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬皇居東御苑與丸之內廣場櫻花盛開，高空亦可欣賞春意市景。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "皇居東御苑賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘穿過東京站，於櫻花樹下走訪歷史石垣。"
+        },
+        {
+          "title": "37 樓豪華閣暮色香檳",
+          "scope": "on-property",
+          "detail": "俯瞰東京晴空塔與皇居，舉杯迎接春暮。"
+        }
+      ],
+      "insiderTip": "新幹線月台迎賓服務建議至少提前48小時提供車次、車廂與座位號碼預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後展現丸之內綠意，步行往返銀座與日本橋舒適。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月中旬丸之內仲通咖啡館林蔭盎然，Piacere 亦推出週末義式早午餐。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約15分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "丸之內與三菱一號館美術館散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約10分鐘即可抵達，於五月陽光下走訪紅磚中庭與精品店。"
+        },
+        {
+          "title": "灘萬壽司吧台割烹",
+          "scope": "on-property",
+          "detail": "於29樓板前品味春旬江戶前壽司。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週東京站人潮高峰，改選五月中旬至下旬平日。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響戶外散步，但鄰近東京站地下通道讓雨天移動無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "緊鄰東京站地下購物與交通路網，六月下雨免撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "CHI 水療中心季節護理",
+          "scope": "on-property",
+          "detail": "六月雨天於室內體驗亞洲養生療程。"
+        },
+        {
+          "title": "東京車站畫廊雨日參訪",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘即可於紅磚站舍內欣賞展覽。"
+        }
+      ],
+      "insiderTip": "六月豪華閣客房與尊榮套房訂房較為從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合高空酒廊甜品、水療與地下通道往返。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "28樓大廳酒廊推出哈密瓜與水蜜桃等夏果下午茶，灘萬亦推出夏季懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大廳酒廊夏季果物下午茶",
+          "scope": "on-property",
+          "detail": "於28樓享用日本哈密瓜與水蜜桃糕點消暑。"
+        },
+        {
+          "title": "大丸百貨與八重洲地下街冷氣逛街",
+          "scope": "nearby-cultural",
+          "detail": "於鄰近冷氣美食街選購甜品與伴手禮。"
+        }
+      ],
+      "insiderTip": "早餐時段可留意新鮮哈密瓜汁等飲品選項。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，29樓室內泳池與37樓豪華閣則提供避暑去處。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間丸之內辦公區較為安靜，20公尺室內泳池與豪華閣氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37 樓豪華閣全日避暑",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於酒廊享用下午茶、香檳與市景。"
+        },
+        {
+          "title": "29 樓加溫泳池與按摩池",
+          "scope": "on-property",
+          "detail": "於室內泳池暢遊，眺望夏日天際線。"
+        }
+      ],
+      "insiderTip": "八月若遇颱風可能影響東京站新幹線班次，建議提前48小時留意公告。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但精品店秋季甜品系列於九月中旬登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "九月中旬起香格里拉精品店推出栗子、無花果與西洋梨等秋季甜品系列，Piacere 與灘萬亦加入初秋食材。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約15分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "香格里拉精品店秋季甜品系列",
+          "scope": "on-property",
+          "detail": "品嚐栗子、無花果與西洋梨等季節糕點。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約15分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月遇颱風外圍雲系時，新幹線發車時間請保留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣結合大廳酒廊秋季調酒，並便於走訪銀座與日本橋。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "大廳酒廊推出融入栗子與西洋梨風味的秋季調酒，Piacere 亦迎來秋季白松露菜色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "銀杏水晶吊燈下秋季馬丁尼",
+          "scope": "on-property",
+          "detail": "暮色時分於28樓品嚐栗子或西洋梨風味特調。"
+        },
+        {
+          "title": "Piacere 白松露與皮埃蒙特酒款晚宴",
+          "scope": "on-property",
+          "detail": "於28樓享用手工塔雅林麵（Tajarin）搭配秋松露。"
+        }
+      ],
+      "insiderTip": "十月為東京站周邊旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日讓行幸通銀杏轉黃，富士山視野清晰，丸之內亦於月中旬點亮冬日燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "步行約5分鐘外的行幸通銀杏染上金黃，丸之內十一月中旬點亮冬日燈飾，28至37樓亦可眺望白雪富士山。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "丸之內銀杏與燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "穿越東京站欣賞金黃銀杏與冬日燈飾。"
+        },
+        {
+          "title": "灘萬秋季懷石料理",
+          "scope": "on-property",
+          "detail": "於29樓搭配清酒，品味秋旬海產與菇蕈。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞東京站與富士山方向夕照，可留意高樓層朝西客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來節慶佈置、Piacere 聖誕晚宴（12月23日至26日）與大廳酒廊威靈頓牛排聖誕晚宴。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月二十三日至二十六日 Piacere 推出皮埃蒙特風味聖誕晚宴（可選配白松露塔雅林麵），十二月二十四日至二十六日大廳酒廊亦推出威靈頓牛排與火焰薄餅聖誕晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "Piacere 聖誕晚宴 (Piacere Christmas Dinner)",
+          "startDate": "2027-12-23",
+          "endDate": "2027-12-26",
+          "note": "於館內推出的北義皮埃蒙特風味聖誕品嚐晚宴，可選配白松露。"
+        },
+        {
+          "title": "大廳酒廊聖誕晚宴 (The Lobby Lounge Christmas Dinner)",
+          "startDate": "2027-12-24",
+          "endDate": "2027-12-26",
+          "note": "於大廳酒廊推出的經典假期晚宴，包含威靈頓牛排與火焰薄餅。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Piacere 節慶聖誕晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰東京燈火，搭配巴羅洛酒款歡慶十二月。"
+        },
+        {
+          "title": "晴空冬晨豪華閣早餐",
+          "scope": "on-property",
+          "detail": "於37樓享用早餐，遠眺白雪覆頂的富士山。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具丸之內燈飾與清晰視野，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

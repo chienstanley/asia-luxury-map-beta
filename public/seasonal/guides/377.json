@@ -1,0 +1,562 @@
+{
+  "hotelId": 377,
+  "hotelName": "Maison Mystique Khao Yai",
+  "city": "Khao Yai",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Conceived as a surreal 'House of Imagination' nestled amid Khao Yai's misty botanical hills, Maison Mystique Khao Yai channels Wes Anderson's jewel-toned symmetry and storybook *Alice in Wonderland* whimsy through an old European manor lens. Guests dine beneath a breathtaking floral-canopy glasshouse at The Vivarium Dining Room, sip rare infusions surrounded by vintage botanical prints at The Botanist's Bible salon de thé, and slip into Bar Mystère and invitation-only whisky sanctuary Hidden Adam.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp highland winter air (13°C–28°C, zero rain) pairs Khao Yai's wine harvest festival with Jim Thompson Farm's annual opening and clear UNESCO rainforest trails.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 28,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "Crisp highland winter air (13°C–28°C, zero rain) pairs Khao Yai's wine harvest festival with Jim Thompson Farm's annual opening and clear UNESCO rainforest trails. At Maison Mystique Khao Yai, wake to wintry European-manor mist over botanical gardens before dining under The Vivarium's hanging floral ceiling on seasonal Khao Yai farm tasting plates.",
+      "oneTimeEvents": [
+        {
+          "title": "Khao Yai Wine Harvest Festival (GranMonte & PB Valley)",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "Asoke Valley's tropical vineyards harvest Syrah, Chenin Blanc, and Viognier with grape-picking contests and al-fresco winemaker dinners."
+        },
+        {
+          "title": "Jim Thompson Farm Annual Silk & Giant Pumpkin Harvest (Final Weeks)",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-10",
+          "note": "Open only one month a year in Pak Thong Chai—Isan silk weaving villages, cosmos fields, and towering orange heirloom pumpkins."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Floral-Canopy Conservatory Feast at The Vivarium & 13°C Manor Mist",
+          "scope": "on-property",
+          "detail": "Wake to wintry European-manor mist over botanical gardens before dining under The Vivarium's hanging floral ceiling on seasonal Khao Yai farm tasting plates."
+        },
+        {
+          "title": "GranMonte Vineyard Grape Picking & Jim Thompson Farm Silk Village",
+          "scope": "concierge-access",
+          "detail": "Pair Maison Mystique's European fantasy with real Khao Yai winemaking 20 minutes away and Jim Thompson Farm's final January week."
+        },
+        {
+          "title": "GranMonte Vineyard Grape Harvest & Jim Thompson Farm Silk Village",
+          "scope": "nearby-cultural",
+          "detail": "Pick sun-sweetened Syrah clusters during January's cool 14°C Asoke Valley mornings, and catch the final week of Jim Thompson Farm's once-a-year Isan silk and cosmos harvest."
+        }
+      ],
+      "insiderTip": "Reserve a table at Hidden Adam (the secret invitation-only whisky salon) when booking your January room—with tiny capacity, winter weekend slots fill weeks ahead."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunlit plateau weather (15°C–31°C) offers effortless wildlife visibility across Khao Yai National Park, final vineyard tastings, and serene Makha Bucha forest rituals.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Dry, sunlit plateau weather (15°C–31°C) offers effortless wildlife visibility across Khao Yai National Park, final vineyard tastings, and serene Makha Bucha forest rituals. At Maison Mystique Khao Yai, linger amid glass-domed butterflies and antique botanical plates over hand-blended floral teas, pistachio pastries, and sunlit February garden views.",
+      "oneTimeEvents": [
+        {
+          "title": "GranMonte Harvest Finale & Makha Bucha Forest Monastery Candles",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-21",
+          "note": "Final vineyard tastings precede Makha Bucha (Feb 21) candlelit meditations at hilltop Wat Pa Phu Hai Long."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vintage Botanical Afternoon Tea at The Botanist's Bible",
+          "scope": "on-property",
+          "detail": "Linger amid glass-domed butterflies and antique botanical plates over hand-blended floral teas, pistachio pastries, and sunlit February garden views."
+        },
+        {
+          "title": "Khao Yai UNESCO Rainforest Dawn Safari & Hilltop Wat Pa Phu Hai Long",
+          "scope": "concierge-access",
+          "detail": "Venture into Thailand's oldest national park for morning gibbon calls before gazing 360 degrees from the misty hilltop monastery."
+        },
+        {
+          "title": "Khao Yai UNESCO Wildlife Dawn Drive & Wat Pa Phu Hai Long Hilltop Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Spot white-handed gibbons singing from dry-season canopy crowns and great hornbills swooping across Khao Yai National Park, then ascend Wat Pa Phu Hai Long's 360-degree forest summit."
+        }
+      ],
+      "insiderTip": "The Vivarium Dining Room's soaring glass ceiling glows most ethereally at 08:00 morning breakfast and 17:30 dusk blue-hour—book both into your stay."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm dry mornings (18°C–34°C) stay fresher than Bangkok's concrete heat—prime for dawn hornbill watching, private vineyard cellars, and uncrowded art-museum visits.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Warm dry mornings (18°C–34°C) stay fresher than Bangkok's concrete heat—prime for dawn hornbill watching, private vineyard cellars, and uncrowded art-museum visits. At Maison Mystique Khao Yai, explore hidden corridors, jewel-toned alcoves, and storybook garden follies in crisp morning light before smoked botanical cocktails at Bar Mystère.",
+      "oneTimeEvents": [
+        {
+          "title": "Khao Yai Great Hornbill Nesting Season & Art Museum Spring Show",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Male great hornbills actively ferry wild figs to nesting hollows along park trails—prime season for guided wildlife photography."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Curated Symmetry & Secret Archways Photography Walk + Bar Mystère Mixology",
+          "scope": "on-property",
+          "detail": "Explore hidden corridors, jewel-toned alcoves, and storybook garden follies in crisp morning light before smoked botanical cocktails at Bar Mystère."
+        },
+        {
+          "title": "Khao Yai Art Museum & Contemporary Sculpture Gardens",
+          "scope": "concierge-access",
+          "detail": "Extend your design-lover itinerary at Khao Yai Art Museum's serene lakeside galleries and outdoor Thai sculpture lawns."
+        },
+        {
+          "title": "Khao Yai Art Museum Sculpture Park & Hornbill Fig-Tree Trail",
+          "scope": "nearby-cultural",
+          "detail": "Explore over 100 works by Thai national artists inside Khao Yai Art Museum's cool lakeside galleries after a dawn ranger trek watching great hornbills feed near Nong Pak Chi watchtower."
+        }
+      ],
+      "insiderTip": "Every suite at Maison Mystique carries a distinct whimsical theme and bespoke antique palette—browse specific room names before booking rather than picking a generic category."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month on the plateau (20°C–35°C) with busy Thai Songkran holiday traffic from Bangkok, softened by cool natural limestone springs and first late-April thunderheads.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Hottest month on the plateau (20°C–35°C) with busy Thai Songkran holiday traffic from Bangkok, softened by cool natural limestone springs and first late-April thunderheads. At Maison Mystique Khao Yai, hide out in whimsical calm away from April's road-trip rush, sipping chilled elderflower and Khao Yai passionfruit infusions inside the cool glasshouse.",
+      "oneTimeEvents": [
+        {
+          "title": "Pak Chong & Khao Yai Countryside Songkran",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Bangkok families flock to Khao Yai for cooler highland evenings, temple merit-making, and playful Songkran water blessings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Storybook Manor Escape From Songkran Crowds & Botanical Garden Cocktails",
+          "scope": "on-property",
+          "detail": "Hide out in whimsical calm away from April's road-trip rush, sipping chilled elderflower and Khao Yai passionfruit infusions inside the cool glasshouse."
+        },
+        {
+          "title": "Ban Tha Chang Emerald Natural Spring Swim",
+          "scope": "concierge-access",
+          "detail": "Beat April's midday heat in naturally chilled limestone spring water surrounded by shaded forest trees."
+        },
+        {
+          "title": "Ban Tha Chang Natural Spring Emerald Pool & Countryside Songkran",
+          "scope": "nearby-cultural",
+          "detail": "Dip into Ban Tha Chang's crystal-clear, spring-fed turquoise forest stream—kept naturally cool year-round by limestone aquifers—to beat April's 35°C midday peak."
+        }
+      ],
+      "insiderTip": "Because Maison Mystique sits slightly tucked off Pak Chong's busiest strip, it stays remarkably serene even during April's bustling Songkran weekend."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Refreshing May showers revive Khao Yai's emerald valleys (21°C–33°C), opening quiet low-season resort rates and exhilarating wild-elephant and deer sightings.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Refreshing May showers revive Khao Yai's emerald valleys (21°C–33°C), opening quiet low-season resort rates and exhilarating wild-elephant and deer sightings. At Maison Mystique Khao Yai, watch May cloudbursts stream down The Vivarium's tall glass panes while the kitchen plates vibrant green-season local mushrooms, herbs, and organic highland produce.",
+      "oneTimeEvents": [
+        {
+          "title": "Visakha Bucha Day & First-Rain Wild Orchid Awakening",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-20",
+          "note": "May rains turn Khao Yai's grasslands emerald overnight, drawing wild sambar deer and elephants toward salt licks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "First-Rain Greenhouse Glow & Seasonal Foraged Tasting Menu",
+          "scope": "on-property",
+          "detail": "Watch May cloudbursts stream down The Vivarium's tall glass panes while the kitchen plates vibrant green-season local mushrooms, herbs, and organic highland produce."
+        },
+        {
+          "title": "Khao Yai Park Night-Spotting Wildlife Drive",
+          "scope": "concierge-access",
+          "detail": "Embark on a guided ranger safari at dusk as May rains lure wild elephants and sambar deer onto green meadows."
+        },
+        {
+          "title": "Khao Yai Night-Spotting Wildlife Safari & Nong Pak Chi Salt-Lick Dawn",
+          "scope": "nearby-cultural",
+          "detail": "Join an official park-ranger twilight spotlighting safari as fresh May rains revive emerald grass and draw wild elephants, porcupines, and civets out after dusk."
+        }
+      ],
+      "insiderTip": "Non-resident diners often visit The Vivarium for lunch on weekends; stay overnight so you enjoy the botanical gardens, hidden corridors, and pools completely alone before 10:00 AM."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool green-season mornings (21°C–31°C) fill waterfalls and summon clouds of forest butterflies, delivering tranquil highland luxury just 2.5 hours from Bangkok.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Cool green-season mornings (21°C–31°C) fill waterfalls and summon clouds of forest butterflies, delivering tranquil highland luxury just 2.5 hours from Bangkok. At Maison Mystique Khao Yai, uncover Maison Mystique's whispered secret—slipping behind concealed doors into Hidden Adam for rare Japanese and Scottish malts on cool June evenings.",
+      "oneTimeEvents": [
+        {
+          "title": "Khao Yai Green-Season Waterfall & Butterfly Peak",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Thousands of iridescent butterflies puddle along damp Khao Yai forest streams while Haew Suwat Waterfall regains full voice."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Invitation-Only Rare Whisky Flight at Hidden Adam & Conservatory Brunch",
+          "scope": "on-property",
+          "detail": "Uncover Maison Mystique's whispered secret—slipping behind concealed doors into Hidden Adam for rare Japanese and Scottish malts on cool June evenings."
+        },
+        {
+          "title": "Haew Suwat Waterfall & Pak Chong Artisanal Dairy-Cheese Farms",
+          "scope": "concierge-access",
+          "detail": "Combine misty June waterfall trails with tastings of locally aged Khao Yai cheeses and sweet seasonal custard apples."
+        },
+        {
+          "title": "Haew Suwat Waterfall Mist & Organic Pak Chong Custard-Apple Orchards",
+          "scope": "nearby-cultural",
+          "detail": "Hike misty jungle stairs down to thunderous Haew Suwat Waterfall before sampling Pak Chong's famed creamy June custard apples (noi na) and organic dairy cheeses."
+        }
+      ],
+      "insiderTip": "Ask the bartender at Bar Mystère to craft a bespoke smoked cocktail using local Khao Yai herbs and fruits harvested from the property's gardens."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Dramatic highland mist and peak waterfalls (21°C–30°C) wrap Khao Yai in moody, cool rainforest theater—ideal for storybook retreats, wine cellars, and bat-exodus dusk views.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dramatic highland mist and peak waterfalls (21°C–30°C) wrap Khao Yai in moody, cool rainforest theater—ideal for storybook retreats, wine cellars, and bat-exodus dusk views. At Maison Mystique Khao Yai, july fog transforms the manor's manicured gardens and archways into a gothic-whimsical dreamscape made for long afternoons inside The Botanist's Bible.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha & Khao Phansa Forest-Monastery Rains Retreat",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "Khao Yai's renowned forest-tradition monasteries begin three months of quiet monsoon meditation; misty trails teem with roaring waterfalls."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Monsoon Fairy-Tale Mist & Slow Salon de Thé Immersion",
+          "scope": "on-property",
+          "detail": "July fog transforms the manor's manicured gardens and archways into a gothic-whimsical dreamscape made for long afternoons inside The Botanist's Bible."
+        },
+        {
+          "title": "Haew Narok Monsoon Cascade & Two-Million-Bat Twilight Sky",
+          "scope": "concierge-access",
+          "detail": "Marvel at peak-flow 150m waterfalls before witnessing Khao Luk Chang's unforgettable dusk bat exodus."
+        },
+        {
+          "title": "Haew Narok Three-Tiered Monsoon Waterfall & Khao Luk Chang Bat Exodus",
+          "scope": "nearby-cultural",
+          "detail": "Watch the roaring 150-meter plunge of Haew Narok Waterfall at full monsoon power, then stand near Khao Luk Chang cave at 17:45 as over two million wrinkle-lipped bats stream across the twilight sky like black smoke."
+        }
+      ],
+      "insiderTip": "Pack moody editorial outfits if you love photography—July's mist rolling over the European manor facades makes every archway look straight out of a Wes Anderson frame."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool mist-cloaked hills (21°C–30°C, frequent showers) deliver dramatic green landscapes, cozy indoor lounges, and abundant wild deer sightings across quiet roads.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Cool mist-cloaked hills (21°C–30°C, frequent showers) deliver dramatic green landscapes, cozy indoor lounges, and abundant wild deer sightings across quiet roads. At Maison Mystique Khao Yai, unwind in quirky designer suites filled with bespoke antiques before learning smoked herb-and-spirit alchemy with Bar Mystère's mixologists.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Monsoon Mist & Wild Elephant Rain-Trail Season",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "Rolling valley fog and booming waterfalls turn Khao Yai into Thailand's lushest cool-weather summer escape."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Botanical Aromatherapy Soak & Smoked Infusion Masterclass at Bar Mystère",
+          "scope": "on-property",
+          "detail": "Unwind in quirky designer suites filled with bespoke antiques before learning smoked herb-and-spirit alchemy with Bar Mystère's mixologists."
+        },
+        {
+          "title": "PB Valley Barrel-Room Tasting & Sai Sorn Reservoir Mist",
+          "scope": "concierge-access",
+          "detail": "Sip aged Khao Yai reds inside stone cellars during passing August rains, followed by serene deer-spotting drives."
+        },
+        {
+          "title": "PB Valley Rainy-Day Barrel Tasting & Sai Sorn Reservoir Mist",
+          "scope": "nearby-cultural",
+          "detail": "Sip aged Khao Yai Reserve Shiraz inside stone winery barrel rooms as August rain sweeps the hills, then drive past Sai Sorn Reservoir where sambar deer graze in mist."
+        }
+      ],
+      "insiderTip": "The Botanist's Bible tea salon shines brightest during passing August afternoon showers—order the full tiered afternoon tea at 14:30."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak wettest month (21°C–30°C, heavy tropical rains and soggy trails) favors self-contained architectural cocoons, spa rituals, and scenic winery drives over long hikes.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak wettest month (21°C–30°C, heavy tropical rains and soggy trails) favors self-contained architectural cocoons, spa rituals, and scenic winery drives over long hikes. At Maison Mystique Khao Yai, embrace September's dramatic rainstorms from inside the warm floral conservatory—zero need to leave the manor when every room feels like a living film set.",
+      "oneTimeEvents": [
+        {
+          "title": "Khao Yai Peak Rainfall & Rainforest Moss-Forest Bloom",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Statistically Khao Yai's wettest month; leech socks are essential on park foot trails, making indoor fine dining, spa sanctuaries, and scenic drives the smartest rhythm."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak-Rain Manor Cocoon: Glasshouse Dining & Fireside Whisky",
+          "scope": "on-property",
+          "detail": "Embrace September's dramatic rainstorms from inside the warm floral conservatory—zero need to leave the manor when every room feels like a living film set."
+        },
+        {
+          "title": "Pha Diao Dai Cloud-Sea Overlook & Pak Chong Specialty Cacao",
+          "scope": "concierge-access",
+          "detail": "Enjoy atmospheric car-based viewpoints between September showers and warm up over bean-to-bar Thai hot chocolate."
+        },
+        {
+          "title": "Scenic Park Drive to Pha Diao Dai Cliff & Artisan Chocolate-Coffee Houses",
+          "scope": "nearby-cultural",
+          "detail": "Stay dry driving Khao Yai's dramatic cloud-wrapped summit road to Pha Diao Dai overlook when breaks in September clouds open sudden abyssal canyon views, paired with Pak Chong's famed cacao ateliers."
+        }
+      ],
+      "insiderTip": "September is statistically Khao Yai's wettest month, making Maison Mystique's rich indoor spaces (Vivarium, Botanist's Bible, Hidden Adam) one of the region's best rain-proof stays."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Rains recede dramatically by mid-October (19°C–30°C), uniting still-thundering monsoon waterfalls with emerald trails and crisp returning highland air.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "festivals"
+      ],
+      "seasonalHighlights": "Rains recede dramatically by mid-October (19°C–30°C), uniting still-thundering monsoon waterfalls with emerald trails and crisp returning highland air. At Maison Mystique Khao Yai, stroll refreshed emerald botanical parterres as October skies brighten, toasting dusk under glowing glasshouse chandeliers.",
+      "oneTimeEvents": [
+        {
+          "title": "Ok Phansa & Migratory Raptor Passage Over Khao Yai Ridges",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-31",
+          "note": "Clearing post-monsoon thermals carry migrating northern eagles and honey buzzards over Khao Yai's emerald valleys as cool nights return."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Clearing Autumn Garden Blooms & Golden-Hour Conservatory Aperitifs",
+          "scope": "on-property",
+          "detail": "Stroll refreshed emerald botanical parterres as October skies brighten, toasting dusk under glowing glasshouse chandeliers."
+        },
+        {
+          "title": "Post-Monsoon Waterfalls & Migratory Eagle Watch",
+          "scope": "concierge-access",
+          "detail": "Catch October's dramatic combo of roaring green-season falls and crisp clearing blue skies."
+        },
+        {
+          "title": "Post-Monsoon Waterfalls at Peak Clarity & Wat Thep Phithak Giant White Buddha",
+          "scope": "nearby-cultural",
+          "detail": "Catch October's magic overlap: Haew Narok and Haew Suwat waterfalls still roar from September rains while skies clear brilliant blue and cool 19°C breezes arrive."
+        }
+      ],
+      "insiderTip": "Mid-to-late October brings vibrant post-rain flower beds throughout the manor grounds with far quieter weekday occupancy than December."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, crisp dry perfection (16°C–29°C) ushers in golden sunflower valleys, serene lakeside Loy Krathong nights, and effortless wildlife trekking.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cool, crisp dry perfection (16°C–29°C) ushers in golden sunflower valleys, serene lakeside Loy Krathong nights, and effortless wildlife trekking. At Maison Mystique Khao Yai, celebrate November 14 with poetic botanical lanterns across the manor's reflecting pools under crisp 16°C starlit highland skies.",
+      "oneTimeEvents": [
+        {
+          "title": "Khao Yai Loy Krathong Lakeside Lanterns & Sunflower-Field Opening",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "Serene candlelit lake krathongs on Nov 13 coincide with vast golden sunflower fields blooming across neighboring Muak Lek and Saraburi hills."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Enchanted Garden Loy Krathong & Clear Full-Moon Terrace Supper",
+          "scope": "on-property",
+          "detail": "Celebrate November 14 with poetic botanical lanterns across the manor's reflecting pools under crisp 16°C starlit highland skies."
+        },
+        {
+          "title": "Muak Lek Golden Sunflower Fields & Crisp National Park Trails",
+          "scope": "concierge-access",
+          "detail": "Pair morning rainforest walks with golden sunflower valleys blooming across neighboring hills."
+        },
+        {
+          "title": "Muak Lek Golden Sunflower Valleys & Crisp Khao Yai Dawn Wildlife Walk",
+          "scope": "nearby-cultural",
+          "detail": "Wake to 16°C mist for dry-trail gibbon and hornbill walks inside Khao Yai National Park, then drive 30 minutes to golden sunflower fields glowing against limestone ridges."
+        }
+      ],
+      "insiderTip": "Check sunset timing (around 17:45 in November) and start at the botanical garden follies before transitioning directly into Bar Mystère for twilight aperitifs."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Khao Yai's undisputed peak (12°C–27°C, crystal blue skies): sweater-weather mornings, Jim Thompson Farm's annual opening, vineyard firesides, and dazzling winter stars.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 27,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Khao Yai's undisputed peak (12°C–27°C, crystal blue skies): sweater-weather mornings, Jim Thompson Farm's annual opening, vineyard firesides, and dazzling winter stars. At Maison Mystique Khao Yai, experience Thailand's most cinematic European-winter fantasy—crisp morning fog curling around topiaries, roaring evening warmth, and festive menus at The Vivarium.",
+      "oneTimeEvents": [
+        {
+          "title": "Jim Thompson Farm Annual Winter Opening & Big Mountain Music Buzz",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "Once-a-year Jim Thompson Farm opens its silk villages and pumpkin fields in early Dec, alongside Thailand's beloved Big Mountain Music Festival mid-month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12°C Winter Manor Magic, Mulled Spices & Storybook Festive Gala",
+          "scope": "on-property",
+          "detail": "Experience Thailand's most cinematic European-winter fantasy—crisp morning fog curling around topiaries, roaring evening warmth, and festive menus at The Vivarium."
+        },
+        {
+          "title": "Jim Thompson Farm Annual Opening & Festive Wine-Country Drive",
+          "scope": "concierge-access",
+          "detail": "Immerse in December's vibrant Isan silk heritage and pumpkin harvests before returning to Hidden Adam's whisky hearth."
+        },
+        {
+          "title": "Jim Thompson Farm Silk Harvest, Stargazing & 12°C Vineyard Fireside Evenings",
+          "scope": "nearby-cultural",
+          "detail": "Experience Thailand's closest answer to Tuscany-in-winter: crisp 12°C evenings around outdoor wine-country firepits, crystal-clear dark-sky stargazing, and vibrant Isan silk heritage."
+        }
+      ],
+      "insiderTip": "Bring a stylish coat or knit shawl for December—12°C highland evenings make outdoor garden walks feel authentically European."
+    }
+  }
+}

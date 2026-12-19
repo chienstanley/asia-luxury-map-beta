@@ -1,0 +1,556 @@
+{
+  "hotelId": 113,
+  "hotelName": "Signiel Busan",
+  "city": "Busan",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    12
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Occupying floors 3 to 19 of Busan's landmark LCT Tower directly above the eastern end of Haeundae Beach, Signiel Busan delivers private ocean-balcony suites, the MICHELIN-selected 1920s Hong Kong-inspired Chaoran Cantonese dining room, The View's panoramic seafood theater, Salon de Signiel complimentary champagne lounge, and an all-season heated infinity pool overlooking the Korea Strait. April–May and September–November pair crystal coastal weather with BIFF red carpets and Dalmaji cherry blossoms, while winter shines with steaming infinity swims and Haeundae's sunrise glow.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny maritime winter (0–8°C, low rain)—much milder than Seoul, famed for Haeundae New Year sunrise crowds, winter snow crab, and steaming sea-view thermal spas.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Join Busan's iconic winter tradition as thousands cheer the January sunrise over Haeundae Bay and brave swimmers plunge into brisk 12°C surf. At Signiel Busan, watch Korea's first January sun lift directly over Mipo headland from the steaming heated infinity pool before warming up with complimentary Champagne in Salon de Signiel.",
+      "oneTimeEvents": [
+        {
+          "title": "Haeundae Polar Bear Festival & New Year Sunrise",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-10",
+          "note": "Thousands greet Korea's first sunrise along Haeundae Beach, followed by the joyful winter Polar Bear ocean plunge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heated Outdoor Infinity Pool Sunrise & Salon de Signiel Champagne",
+          "scope": "on-property",
+          "detail": "Watch Korea's first January sun lift directly over Mipo headland from the steaming heated infinity pool before warming up with complimentary Champagne in Salon de Signiel."
+        },
+        {
+          "title": "Busan X the SKY 100F Observatory Right Upstairs",
+          "scope": "concierge-access",
+          "detail": "Step into the adjacent LCT Landmark Tower elevator to shoot 100 stories up for January's crispest winter panoramas and the world's highest Starbucks."
+        },
+        {
+          "title": "Haeundae New Year Sunrise & Polar Bear Festival",
+          "scope": "nearby-cultural",
+          "detail": "Join Busan's iconic winter tradition as thousands cheer the January sunrise over Haeundae Bay and brave swimmers plunge into brisk 12°C surf."
+        }
+      ],
+      "insiderTip": "Book a Premier Double Ocean View or Signiel Premier Suite facing south-west so your private balcony catches both Haeundae's curve and Dongbaekseom Island in crisp January light."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry late-winter clarity (2–10°C) with brilliant cobalt seas, Seollal coastal feasts (Feb 6–9), and early camellias blooming on Dongbaekseom Island.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Walk the pine-scented coastal loop past Nurimaru APEC House where fiery crimson camellias drop onto oceanfront trails during February's Seollal holiday. At Signiel Busan, celebrate Seollal (Feb 6–9) inside Chaoran's sumptuous 1920s Hong Kong salon—crispy roasted duck, abalone dim sum, and rare Chinese teas crafted with Master Chef Lee's flair.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Dongbaekseom Camellia Bloom",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Korean Lunar New Year holiday paired with red camellias framing the coastal boardwalk around Nurimaru APEC House."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MICHELIN-Selected Chaoran Lunar New Year Cantonese Banquet",
+          "scope": "on-property",
+          "detail": "Celebrate Seollal (Feb 6–9) inside Chaoran's sumptuous 1920s Hong Kong salon—crispy roasted duck, abalone dim sum, and rare Chinese teas crafted with Master Chef Lee's flair."
+        },
+        {
+          "title": "Mipo Station Blueline Park Sky Capsule 3-Minute Walk",
+          "scope": "concierge-access",
+          "detail": "Walk 3 minutes east to Mipo Station—the starting point of Busan's iconic pastel Sky Capsules gliding above rocky coves toward Cheongsapo."
+        },
+        {
+          "title": "Dongbaekseom Island Winter Camellias & Seollal Folk Games",
+          "scope": "nearby-cultural",
+          "detail": "Walk the pine-scented coastal loop past Nurimaru APEC House where fiery crimson camellias drop onto oceanfront trails during February's Seollal holiday."
+        }
+      ],
+      "insiderTip": "Reserve Chaoran at least 2 weeks ahead over Seollal week (Feb 6–9) and order their signature crispy roasted duck paired with Hong Kong-style botanical cocktails."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Rapid coastal warming (6–14°C) brings late-March cherry blossoms along Dalmaji-gil Hill and neighboring Jinhae—one of Korea's earliest spring displays.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites southern Korea's earliest cherry-blossom wave from Dalmaji-gil's ocean bluffs across to Jinhae's legendary 360,000-tree harbor festival. At Signiel Busan, slide open floor-to-ceiling balcony doors to crisp March sea air while savoring seasonal Korean strawberry mille-feuille and ocean-horizon breakfasts at The View.",
+      "oneTimeEvents": [
+        {
+          "title": "Jinhae Gunhangje Cherry Blossom Festival Opens",
+          "startDate": "2027-03-26",
+          "endDate": "2027-04-04",
+          "note": "Korea's grandest cherry blossom festival unfolds 50 minutes west of Busan along Yeojwacheon Stream and Gyeonghwa Station."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Ocean Balcony Spring Awakening & Pastry Salon",
+          "scope": "on-property",
+          "detail": "Slide open floor-to-ceiling balcony doors to crisp March sea air while savoring seasonal Korean strawberry mille-feuille and ocean-horizon breakfasts at The View."
+        },
+        {
+          "title": "Private Chauffeur to Jinhae Gunhangje Cherry Blossoms",
+          "scope": "concierge-access",
+          "detail": "Beat spring tour buses with a dawn private hotel car 50 minutes west to Jinhae's Yeojwacheon romance bridge and Gyeonghwa railway cherry tunnels."
+        },
+        {
+          "title": "Jinhae Gunhangje & Dalmaji Early Spring Blossoms",
+          "scope": "nearby-cultural",
+          "detail": "Late March ignites southern Korea's earliest cherry-blossom wave from Dalmaji-gil's ocean bluffs across to Jinhae's legendary 360,000-tree harbor festival."
+        }
+      ],
+      "insiderTip": "Walk 3 minutes to Mipo Station by 9:00 AM in March—booking Haeundae Blueline Sky Capsules online 2 weeks ahead guarantees an oceanfront window ride without sellouts."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak coastal spring (10–18°C): cherry petals snow over Dalmaji-gil and Oncheoncheon Stream, Haeundae Blueline Sky Capsules glide over turquoise surf, and spring flounder peaks.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April turns Busan's eastern hill roads and riverside parks into fluttering pink corridors crowned by blue Korea Strait vistas. At Signiel Busan, step onto your private balcony overlooking both Haeundae's golden crescent and pink cherry canopies draping Dalmaji Hill, toasted at dusk with Bar Lounge craft cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "Dalmaji-gil Moontan Road Cherry Blossoms & Blueline Spring",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-12",
+          "note": "Busan's famed ocean-view cherry tunnel arcs directly above Haeundae's eastern headland."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dalmaji Cherry-Blossom Panorama & Terrace Aperitifs",
+          "scope": "on-property",
+          "detail": "Step onto your private balcony overlooking both Haeundae's golden crescent and pink cherry canopies draping Dalmaji Hill, toasted at dusk with Bar Lounge craft cocktails."
+        },
+        {
+          "title": "Dalmaji-gil Moontan Road & Cheongsapo Grilled Clam Lunch",
+          "scope": "concierge-access",
+          "detail": "Walk straight uphill from Mipo into Dalmaji-gil's blooming April cherry canopy before descending to Cheongsapo fishing village for charcoal-grilled buttered clams."
+        },
+        {
+          "title": "Dalmaji-gil Cherry Blossoms & Oncheoncheon Stream Walk",
+          "scope": "nearby-cultural",
+          "detail": "April turns Busan's eastern hill roads and riverside parks into fluttering pink corridors crowned by blue Korea Strait vistas."
+        }
+      ],
+      "insiderTip": "Request a high floor (16F–19F) on the Mipo/Dalmaji side in April to frame blooming cherry trees right below your balcony alongside endless Korea Strait blue."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunlit 14–22°C perfection: Haeundae Sand Festival sculptures rise on the shore, Samgwangsa Temple lights 40,000 Buddha's Birthday lanterns (May 13), and Suyeong Bay yachting shines.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "May pairs Samgwangsa's breathtaking mountainside lantern sea for Buddha's Birthday (May 13) with giant sculpted sand art spanning Haeundae Beach. At Signiel Busan, watch international sculptors carve colossal sand masterpieces right beneath LCT Tower before unwinding with botanical Swiss facials at Korea's sole Chantecaille Spa.",
+      "oneTimeEvents": [
+        {
+          "title": "Buddha's Birthday 40,000 Lanterns at Samgwangsa & Haeundae Sand Festival",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-24",
+          "note": "Samgwangsa Temple's CNN-famed hillside lantern canyon peaks for Buddha's Birthday (May 13), followed by international sand sculptures on Haeundae Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chantecaille Spa & Sand-Festival Beachfront Vantage",
+          "scope": "on-property",
+          "detail": "Watch international sculptors carve colossal sand masterpieces right beneath LCT Tower before unwinding with botanical Swiss facials at Korea's sole Chantecaille Spa."
+        },
+        {
+          "title": "Suyeong Bay Yacht Charter & Haedong Yonggungsa Cliff Temple",
+          "scope": "concierge-access",
+          "detail": "Pair a private golden-hour catamaran cruise past Gwangan Bridge with a 20-minute coastal drive to Haedong Yonggungsa—Korea's dramatic seaside Buddhist temple."
+        },
+        {
+          "title": "Samgwangsa Temple 40,000 Lanterns & Haeundae Sand Festival",
+          "scope": "nearby-cultural",
+          "detail": "May pairs Samgwangsa's breathtaking mountainside lantern sea for Buddha's Birthday (May 13) with giant sculpted sand art spanning Haeundae Beach."
+        }
+      ],
+      "insiderTip": "Remember EVERY Signiel Busan guest receives complimentary access to Salon de Signiel (8F)—stop in at 5:00 PM in May for free-flowing Champagne and evening bites before sunset."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (18–25°C) with Haeundae Beach officially opening June 1 and coastal blue hydrangeas blooming across Taejongdae before late-June Jangma monsoon arrives.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June drapes Busan's southern volcanic headlands in vivid hydrangea clusters while Haeundae's swimming season officially opens. At Signiel Busan, feast on live-grilled Busan shellfish, snow crab, and sashimi overlooking June's vivid turquoise bay before afternoon swims in the breezy elevated infinity deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Taejongdae Coastal Hydrangea Season & Haeundae Beach Opening",
+          "startDate": "2027-06-15",
+          "endDate": "2027-07-05",
+          "note": "Cliffside Taejongsa Temple bursts into thousands of vivid blue and violet hydrangeas overlooking the Korea Strait."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The View Early-Summer Seafood Grill & Infinity Cabanas",
+          "scope": "on-property",
+          "detail": "Feast on live-grilled Busan shellfish, snow crab, and sashimi overlooking June's vivid turquoise bay before afternoon swims in the breezy elevated infinity deck."
+        },
+        {
+          "title": "Taejongdae Coastal Hydrangeas & Songdo Marine Cable Car",
+          "scope": "concierge-access",
+          "detail": "Explore southern Busan's blooming June hydrangea cliffs at Taejongdae combined with crystal-floor cable-car rides over turquoise Songdo Bay."
+        },
+        {
+          "title": "Taejongdae Cliffside Hydrangeas & Early Summer Coast",
+          "scope": "nearby-cultural",
+          "detail": "June drapes Busan's southern volcanic headlands in vivid hydrangea clusters while Haeundae's swimming season officially opens."
+        }
+      ],
+      "insiderTip": "Book Korea's only Chantecaille Spa at Signiel Busan on a quiet June weekday—its Swiss botanical facials are a rare treat after salty coastal mornings."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Busan's wettest Jangma monsoon month (22–28°C, high rain and sea fog)—shift toward ocean-view spas, Centum City galleries, and steaming Milmyeon or Jagalchi seafood halls.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July's dramatic sea fog and summer showers spotlight Busan's booming contemporary art halls, vinyl cafés, and legendary cold wheat noodle (Milmyeon) kitchens. At Signiel Busan, turn July's dramatic Jangma rain and swirling Haeundae sea fog into pure indoor indulgence—alternating hot ocean-view saunas, Chaoran's truffle dim sum, and afternoon Champagne.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Sea Fog (Haemu) & Indoor Museum/Spa Season",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-25",
+          "note": "Dramatic summer sea mist drifts between Haeundae skyscrapers during Jangma rains—making Shinsegae Centum City and F1963 cultural halls ideal refuges."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sea-Fog Sanctuary: Chaoran Dim Sum, Sauna & Salon Lounge",
+          "scope": "on-property",
+          "detail": "Turn July's dramatic Jangma rain and swirling Haeundae sea fog into pure indoor indulgence—alternating hot ocean-view saunas, Chaoran's truffle dim sum, and afternoon Champagne."
+        },
+        {
+          "title": "Shinsegae Centum City & F1963 Wire-Factory Cultural Complex",
+          "scope": "concierge-access",
+          "detail": "Beat July's Jangma rains 10 minutes away inside the Guinness-record Shinsegae Centum City, Museum 1 media art, and F1963's Terarosa coffee & bamboo-grove library."
+        },
+        {
+          "title": "Jangma Monsoon Sea Mist & Busan Museum of Art / F1963",
+          "scope": "nearby-cultural",
+          "detail": "July's dramatic sea fog and summer showers spotlight Busan's booming contemporary art halls, vinyl cafés, and legendary cold wheat noodle (Milmyeon) kitchens."
+        }
+      ],
+      "insiderTip": "On foggy or rainy July days, head straight to the 6th-floor indoor-outdoor heated pool and ocean-view dry sauna—watching sea mist swallow LCT Tower from a hot bath is surreal."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak Korean summer beach energy (24–31°C): Haeundae's iconic parasol sea, Busan Sea Festival, and Gwangalli drone shows—hot and crowded with occasional typhoon watches.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "August electrifies Busan's coastline with open-air beach stages, night markets, and synchronized Saturday drone choreography over Gwangan Bridge. At Signiel Busan, enjoy front-row views of Korea's most famous summer beach carnival without battling shoreline crowds—retreating to shaded poolside daybeds and chilled Korean pear bingsu.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Sea Festival & Gwangalli M Drone Light Show",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-07",
+          "note": "Nightly beach concerts along Haeundae and Dadaepo plus Saturday evening drone constellations hovering above Gwangan Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Elevated Escape Above August's Iconic Haeundae Parasol Sea",
+          "scope": "on-property",
+          "detail": "Enjoy front-row views of Korea's most famous summer beach carnival without battling shoreline crowds—retreating to shaded poolside daybeds and chilled Korean pear bingsu."
+        },
+        {
+          "title": "Songjeong Surf Cove & Gijang Sea-View Architect Cafés",
+          "scope": "concierge-access",
+          "detail": "Escape Haeundae's peak August crowds 15 minutes northeast along Gijang's rocky coast for gentle surf breaks and striking Brutalist ocean-cliff bakeries."
+        },
+        {
+          "title": "Busan Sea Festival & Gwangalli Drone Light Show",
+          "scope": "nearby-cultural",
+          "detail": "August electrifies Busan's coastline with open-air beach stages, night markets, and synchronized Saturday drone choreography over Gwangan Bridge."
+        }
+      ],
+      "insiderTip": "Use the hotel's quiet beachfront access gate early (before 8:30 AM) in August to stroll Haeundae's sands before 100,000 summer beachgoers and parasols arrive."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Post-summer bliss (20–27°C): sweltering humidity lifts, beach crowds vanish, Chuseok full-moon tides sparkle (Sep 14–16), and autumn gizzard shad (Jeoneo) arrives in markets.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September's Harvest Moon (Sep 14–16) honors Dalmaji-gil's historic name ('Moon-Viewing Hill') while coastal ports brim with fatty autumn gizzard shad. At Signiel Busan, toast the luminous September 15 Harvest Moon from your private sea-facing terrace as cooling ocean breezes return and Chaoran unveils autumn hairy-crab and dim sum specials.",
+      "oneTimeEvents": [
+        {
+          "title": "Chuseok Harvest Moon (Sep 14–16) & Autumn Gizzard Shad Season",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Korea's Harvest Festival turns Dalmaji-gil Moon-Viewing Pavilion magical under the full moon as savory autumn Jeoneo sashimi peaks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chuseok Harvest Moon Over the Korea Strait (Sep 14–16)",
+          "scope": "on-property",
+          "detail": "Toast the luminous September 15 Harvest Moon from your private sea-facing terrace as cooling ocean breezes return and Chaoran unveils autumn hairy-crab and dim sum specials."
+        },
+        {
+          "title": "Gamcheon Culture Village & Jagalchi Dawn Fish Auction",
+          "scope": "concierge-access",
+          "detail": "Take a crisp September morning drive to Busan's pastel hillside labyrinth in Gamcheon before tasting live autumn flounder and snow crab at iconic Jagalchi Market."
+        },
+        {
+          "title": "Chuseok Harvest Moon at Dalmaji & Autumn Seafood Season",
+          "scope": "nearby-cultural",
+          "detail": "September's Harvest Moon (Sep 14–16) honors Dalmaji-gil's historic name ('Moon-Viewing Hill') while coastal ports brim with fatty autumn gizzard shad."
+        }
+      ],
+      "insiderTip": "Plan an evening walk up Dalmaji-gil's Moontan Road during Chuseok full moon (Sep 14–16)—the coastal pine path was literally named for moonlight viewing over the strait."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Busan's undisputed golden crown (14–22°C, crisp blue skies): the Busan International Film Festival (BIFF) brings global cinema royalty to Haeundae and Centum City.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October transforms Haeundae and Centum City into Asia's cinema capital—outdoor screenings, star talks, and crisp ocean breezes. At Signiel Busan, stay at the epicenter of Busan International Film Festival glamour—rubbing shoulders with visiting directors in Salon de Signiel and sipping Hong Kong-inspired cocktails at Chaoran Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan International Film Festival (BIFF 2027)",
+          "startDate": "2027-10-06",
+          "endDate": "2027-10-15",
+          "note": "Asia's premier film festival fills Busan Cinema Center and Haeundae BIFF Village with red-carpet premieres, outdoor screenings, and director talks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "BIFF Red-Carpet Hub & Chaoran Late-Night Film Cocktails",
+          "scope": "on-property",
+          "detail": "Stay at the epicenter of Busan International Film Festival glamour—rubbing shoulders with visiting directors in Salon de Signiel and sipping Hong Kong-inspired cocktails at Chaoran Bar."
+        },
+        {
+          "title": "BIFF Busan Cinema Center Tickets & Centum City Red Carpet",
+          "scope": "concierge-access",
+          "detail": "Tap Signiel's concierge to navigate October BIFF screenings at Coop Himmelb(l)au's cantilevered Busan Cinema Center and late-night Haeundae film parties."
+        },
+        {
+          "title": "Busan International Film Festival (BIFF) & Marine Arts",
+          "scope": "nearby-cultural",
+          "detail": "October transforms Haeundae and Centum City into Asia's cinema capital—outdoor screenings, star talks, and crisp ocean breezes."
+        }
+      ],
+      "insiderTip": "Book rooms 4–6 months ahead for October's Busan International Film Festival (BIFF)—Signiel Busan hosts international talent and sells out faster than any hotel in Busan."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sparkling crisp skies (8–17°C, low rain): the thunderous Busan Fireworks Festival lights up Gwangan Bridge while ancient Beomeosa Temple blazes crimson and gold.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November's crisp skies unite Korea's grandest maritime fireworks over Gwangan Bay with brilliant crimson maples framing ancient Beomeosa Temple. At Signiel Busan, savor November's crystalline visibility stretching all the way to Tsushima Island on clear mornings, followed by steaming twilight dips and autumn-menu tastings at The View.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Fireworks Festival over Gwangan Bridge",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-06",
+          "note": "Korea's grandest maritime pyrotechnic spectacle synchronized with music across Gwangan Bridge and Gwangalli Bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Fireworks-Month Clear Horizons & Heated Pool Twilight",
+          "scope": "on-property",
+          "detail": "Savor November's crystalline visibility stretching all the way to Tsushima Island on clear mornings, followed by steaming twilight dips and autumn-menu tastings at The View."
+        },
+        {
+          "title": "Beomeosa Temple Autumn Foliage & Gwangan Fireworks Boat",
+          "scope": "concierge-access",
+          "detail": "Combine fiery November maple canopies at 7th-century Beomeosa mountain monastery with a chartered harbor yacht for the thunderous Busan Fireworks Festival."
+        },
+        {
+          "title": "Busan Fireworks Festival & Beomeosa Mountain Foliage",
+          "scope": "nearby-cultural",
+          "detail": "November's crisp skies unite Korea's grandest maritime fireworks over Gwangan Bay with brilliant crimson maples framing ancient Beomeosa Temple."
+        }
+      ],
+      "insiderTip": "Take a 10-minute ride to Gwangan Bay or charter a hotel-recommended yacht for November's Busan Fireworks Festival; traffic around Haeundae locks up from 3:00 PM onward."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Sunny, invigorating winter coast (2–10°C, dry): Haeundae Light Festival illuminates Gunam-ro and the sands, paired with steaming sea-view pools and winter yellowtail (Bang-eo).",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December turns Haeundae's sands into a glowing ocean of winter light sculptures while nearby Gijang Market steams peak-season sweet snow crab. At Signiel Busan, watch Haeundae's winter light installations sparkle beneath your balcony before celebrating December with festive seafood feasts at The View and live-music New Year's toasts.",
+      "oneTimeEvents": [
+        {
+          "title": "Haeundae Light Festival & Year-End Coastal Countdown",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Millions of ocean-wave LED installations glow nightly down Gunam-ro promenade onto Haeundae Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Haeundae Light-Festival Panorama & Year-End Champagne Gala",
+          "scope": "on-property",
+          "detail": "Watch Haeundae's winter light installations sparkle beneath your balcony before celebrating December with festive seafood feasts at The View and live-music New Year's toasts."
+        },
+        {
+          "title": "Haeundae Traditional Market Winter Street Food & Light Walk",
+          "scope": "concierge-access",
+          "detail": "Stroll 8 minutes down Gunam-ro beneath December's glowing light tunnels to warm up on hotteok (honey-nut pancakes), eomuk fishcake skewers, and spicy tteokbokki."
+        },
+        {
+          "title": "Haeundae Light Festival & Winter Gijang Snow Crab",
+          "scope": "nearby-cultural",
+          "detail": "December turns Haeundae's sands into a glowing ocean of winter light sculptures while nearby Gijang Market steams peak-season sweet snow crab."
+        }
+      ],
+      "insiderTip": "Visit the outdoor heated infinity pool around 5:00 PM in December—the 36°C water steams dramatically against crisp 5°C dusk air while Haeundae Light Festival switches on below."
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "hotelId": 286,
+  "hotelName": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+  "city": "Ginoza",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Set on Okinawa's quiet, undeveloped east coast where the Yambaru forest meets the Pacific Ocean, this intimate 19-room gastronomic resort features a 3-Toque Gault & Millau French restaurant, cliffside infinity pool, and private-jet-bath villas. Its serene rhythm peaks in crisp, sunny spring and autumn, while winter brings sunrise-facing tranquility and summer carries Pacific typhoon risk.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild subtropical winter days (14 to 19°C, moderate rain) offer tranquil sunrise Pacific views, newly expanded à la carte French dining, and northern sakura access.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "Effective January 23, 2027, the 3-Toque French Restaurant introduces a new à la carte dinner menu alongside its signature seven-course tasting menu, plus a flexible semi-buffet breakfast. Northern Okinawa's early cherry blossoms bloom 30 minutes north.",
+      "oneTimeEvents": [
+        {
+          "title": "Nago Cherry Blossom Festival",
+          "startDate": "2027-01-30",
+          "endDate": "2027-01-31",
+          "note": "20,000 early-blooming dark-pink cherry trees at Nago Castle Park, 30 minutes north."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "3-Toque French Tasting Dinner & Wine Pairing",
+          "scope": "on-property",
+          "detail": "Savor seasonal French haute cuisine crafted with winter Okinawan seafood and Yambaru produce."
+        },
+        {
+          "title": "Private Villa Jet-Bath Sunrise Soak",
+          "scope": "on-property",
+          "detail": "Watch the sun rise directly over the Pacific Ocean from your heated outdoor terrace jet bath."
+        },
+        {
+          "title": "Lounge Bar Aged Kusu Awamori Tasting",
+          "scope": "on-property",
+          "detail": "Sample rare vintage Okinawan awamori and Japanese whiskies after dinner."
+        }
+      ],
+      "insiderTip": "Book a Villa Suite if you want the option to order Chura Shima Agu pork shabu-shabu via in-room dining—an exclusive perk for villa guests."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, uncrowded days (14 to 20°C, moderate rain) pair quiet east-coast luxury with peak northern whale watching and Nakijin Castle sakura.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "cherry-blossom",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Ginoza hosts Hanshin Tigers pro-baseball spring training nearby, bringing lively daytime energy to the village while the resort's forested peninsula remains hushed and private.",
+      "oneTimeEvents": [
+        {
+          "title": "Nakijin Cherry Blossom Festival",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "Illuminated winter sakura lining historic castle walls, 45 minutes north."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "New Semi-Buffet Sunrise Breakfast",
+          "scope": "on-property",
+          "detail": "Enjoy freshly baked pastries, seasonal smoothies, and Okinawan dishes facing the morning Pacific."
+        },
+        {
+          "title": "Private Villa Agu Pork Shabu-Shabu",
+          "scope": "on-property",
+          "detail": "Dine in total seclusion on prized Chura Shima Agu pork delivered directly to your villa."
+        }
+      ],
+      "insiderTip": "Rent a car at Naha Airport (70 minutes via Okinawa Expressway), as Ginoza's tranquil east coast has limited taxi availability."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warming spring sunshine (16 to 21°C, moderate rain) illuminates the Yambaru forest and Pacific horizon with mild breezes and serene resort occupancy.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Spring herbs, freshly harvested local vegetables, and Pacific seafood brighten the French tasting menu. Comfortable 20°C air makes terrace lounging and Yambaru forest walks effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yambaru Forest & Coastal Nature Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Okinawa's lush northern subtropical woods and quiet east-coast coves."
+        },
+        {
+          "title": "Café & Terrace Ocean-Breeze Lunch",
+          "scope": "on-property",
+          "detail": "Enjoy casual Okinawan-French lunch plates and crisp white wine overlooking the infinity pool."
+        }
+      ],
+      "insiderTip": "Request a Private Pool Villa Suite for unobstructed east-facing Pacific sunrises and a heated private pool."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (19 to 24°C, moderate rain) deliver ideal infinity-pool lounging, clear turquoise shallows, and peaceful east-coast ambiance before May rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Calm spring skies turn the Pacific reef below Hiramatsu vivid emerald and cobalt. Outdoor terrace breakfasts and afternoon infinity-pool swims hit their stride.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Cliffside Infinity Pool Lounging",
+          "scope": "on-property",
+          "detail": "Swim in the sleek oceanfront infinity pool framed by wild Yambaru greenery."
+        },
+        {
+          "title": "Seven-Course Spring French Degustation",
+          "scope": "on-property",
+          "detail": "Pair Hiramatsu's celebrated Parisian technique with vibrant spring Okinawan ingredients."
+        }
+      ],
+      "insiderTip": "Book dinner reservations at least 2 weeks ahead, as the 3-Toque restaurant also welcomes non-staying gourmet diners."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm tropical weather (22 to 27°C, high rain) shines in early May before Okinawa's tsuyu rainy season brings passing showers from mid-month.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Brief tropical showers nourish the surrounding Yambaru forest, creating misty, verdant views from the restaurant and spa between bright sunny spells.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hiramatsu Spa Botanical Treatment",
+          "scope": "on-property",
+          "detail": "Unwind during passing May showers with restorative island-botanical massages."
+        },
+        {
+          "title": "Kanna Dam & Mangrove Kayaking",
+          "scope": "nearby-cultural",
+          "detail": "Paddle calm, sheltered mangrove estuaries in Ginoza just 10 minutes from the hotel."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5); mid-May weekdays offer maximum privacy across the 19-room estate."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, bright days (25 to 30°C, high rain) see tsuyu clear by late June, unlocking dazzling Pacific blue skies and peak Okinawan mango season.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Once rainy season clears around June 20, vivid summer sun illuminates the east coast and sweet local mangoes and pineapples star in Hiramatsu's French desserts.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Post-Tsuyu Infinity Pool & Beach Walk",
+          "scope": "on-property",
+          "detail": "Enjoy quiet mornings by the pool and strolls along the natural reef below the resort."
+        },
+        {
+          "title": "Summer Seafood & Mango French Course",
+          "scope": "on-property",
+          "detail": "Taste peak-season tropical fruit desserts and chilled summer consommés."
+        }
+      ],
+      "insiderTip": "Late June is a high-value window for bright summer skies before July and August's peak rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Intense tropical heat (27 to 32°C, high rain) and rising Pacific typhoon risk make midday outdoor activities taxing, though the quiet east coast avoids west-coast crowds.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Brilliant summer sun turns the Pacific horizon electric blue, while Hiramatsu's shaded terrace, private villa pools, and air-conditioned dining room provide cool refinement.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Pool Swim & Breakfast",
+          "scope": "on-property",
+          "detail": "Swim in cool dawn light before enjoying the semi-buffet breakfast facing the Pacific."
+        },
+        {
+          "title": "Evening Champagne & À La Carte Dinner",
+          "scope": "on-property",
+          "detail": "Keep summer dining light with chilled Champagne and freshly introduced à la carte French plates."
+        }
+      ],
+      "insiderTip": "Take advantage of the resort's new à la carte dining option on multi-night stays so you don't feel locked into heavy 7-course dinners every night."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Peak typhoon season and sweltering humidity (27 to 32°C, high rain) carry the highest risk of Pacific squalls and Naha Airport flight disruptions.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Because Ginoza faces the open Pacific, summer typhoons bring dramatic surf. Clear evenings offer brilliant stargazing free from west-coast resort light pollution.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Starlit Terrace Jet-Bath Soak",
+          "scope": "on-property",
+          "detail": "Admire unpolluted summer constellations above the Pacific from your private balcony."
+        },
+        {
+          "title": "Indoor Culinary & Spa Retreat",
+          "scope": "on-property",
+          "detail": "Stay cool indoors with leisurely lunches, spa treatments, and cellar wine tastings."
+        }
+      ],
+      "insiderTip": "Purchase flexible flights and travel insurance in August, as typhoons frequently pause Naha Airport operations."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm seas and hushed occupancy (26 to 31°C, high rain) are offset by peak typhoon frequency along Okinawa's Pacific coast.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Between passing storms, September offers quiet, restorative luxury and the transition toward richer early-autumn French tasting courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn French Degustation",
+          "scope": "on-property",
+          "detail": "Enjoy unhurried service and refined wine pairings in the serene ocean-view dining room."
+        },
+        {
+          "title": "Quiet Infinity Pool Afternoon",
+          "scope": "on-property",
+          "detail": "Have the cliffside pool nearly to yourself on calm, sunny September afternoons."
+        }
+      ],
+      "insiderTip": "Monitor typhoon tracks 5 days out; the villa's spacious indoor living areas make riding out a brief storm comfortable."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy, sunny days (23 to 28°C, moderate rain), warm infinity-pool weather, and fading typhoon risk make October Ginoza's premier luxury month.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Gentle autumn sunshine, calm Pacific breezes, and peak autumn ingredients elevate both outdoor terrace lounging and 3-Toque French dining.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Pool Swim & Gourmet Breakfast",
+          "scope": "on-property",
+          "detail": "Greet clear October sunrises over the Pacific before a leisurely morning meal."
+        },
+        {
+          "title": "Autumn French Tasting & Vintage Pairing",
+          "scope": "on-property",
+          "detail": "Pair autumn Japanese delicacies and Okinawan Wagyu with cellar-aged Burgundy or Bordeaux."
+        }
+      ],
+      "insiderTip": "October is the ideal month to combine Hiramatsu Ginoza's east-coast solitude with warm swimming weather."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, dry autumn days (20 to 25°C, low rain) deliver crisp Pacific visibility, serene Yambaru forest walks, and deeply peaceful gastronomy.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Low-humidity breezes make open-air terrace dining and private jet-bath soaking effortless from morning through starry nights.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Villa Agu Pork & Wine Evening",
+          "scope": "on-property",
+          "detail": "Dine privately on Chura Shima Agu pork shabu-shabu under crisp November stars."
+        },
+        {
+          "title": "Yanbaru National Park Scenic Drive",
+          "scope": "nearby-cultural",
+          "detail": "Explore northern Okinawa's UNESCO-listed subtropical forests in dry 23°C weather."
+        }
+      ],
+      "insiderTip": "Mid-November offers the best balance of dry skies, low occupancy, and prime dining reservations."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, crisp winter days (16 to 21°C, low rain) offer festive 3-Toque holiday dining and warm terrace jet-bath soaking with serene east-coast calm.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "The French Restaurant celebrates the festive season with special winter holiday tasting menus and rare cellar vintages, while the surrounding forest remains lush and evergreen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive 3-Toque French Holiday Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate winter holidays with refined French-Okinawan courses and Champagne pairings."
+        },
+        {
+          "title": "Crisp Winter Sunrise & Jet Bath",
+          "scope": "on-property",
+          "detail": "Warm up in your private outdoor jet bath as clear December light breaks over the Pacific."
+        }
+      ],
+      "insiderTip": "Target early-to-mid December for peaceful pre-holiday rates before New Year's week sells out."
+    }
+  }
+}

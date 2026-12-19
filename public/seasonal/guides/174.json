@@ -1,0 +1,512 @@
+{
+  "hotelId": 174,
+  "hotelName": "The Grand Hotel",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Crowning Yuanshan Hill above the Keelung River in 14 stories of soaring vermilion pillars and golden glazed palace roofs, The Grand Hotel (est. 1952) is Taipei's most storied historical monument—famous for its Cold War underground escape slide tunnels, Golden Dragon Cantonese Restaurant's century-old bronze dragon fountain, and Madame Chiang Kai-shek's beloved red-bean songgao cake at Yuan Yuan. October–December and March–April offer crisp balcony views straight toward Taipei 101 and Taipei Fine Arts Museum, while summer unlocks front-row panoramic perches over Dadaocheng's river fireworks.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, atmospheric Taipei winter mist (13°C–19°C, moderate rain) pairs Cold War secret-tunnel history and warming Yuan Yuan Northern Chinese banquets with bustling pre-Lunar New Year Dihua Street.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "January mist curling around Yuanshan Hill makes The Grand Hotel's crimson eaves look like a forbidden palace floating above Taipei. Downhill, Shilin Official Residence blooms with winter plum blossoms and Dihua Street erupts into Taipei's lively Lunar New Year dry-goods bazaar, while inside guests descend into the hotel's legendary concrete underground escape tunnels.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided East & West Secret Underground Escape Tunnel Tour",
+          "scope": "on-property",
+          "detail": "Descend beneath the palace lobby into the 1973 Cold War emergency passages—including the famous 20-meter terrazzo spiral slide designed for visiting dignitaries and the lush Kong Er Garden exit."
+        },
+        {
+          "title": "Madame Chiang's Red-Bean Songgao & Northern Banquets at Yuan Yuan",
+          "scope": "on-property",
+          "detail": "Savor Jiangzhe and Northern Chinese classics—steaming lion's-head meatballs, handmade dumplings, and the iconic warm red-bean rice sponge cake once reserved for state banquets."
+        },
+        {
+          "title": "Pre-Lunar New Year Dihua Street Market & Dalongdong Baoan Temple",
+          "scope": "nearby-cultural",
+          "detail": "Just 10 minutes away, browse crimson lantern-draped shophouses selling mullet roe and dried scallops before visiting UNESCO-awarded Baoan Temple's intricate Koji pottery."
+        }
+      ],
+      "insiderTip": "Book a 'Qilin Wing' (Kylin Wing) or high-floor South-Facing Prestige Room with a wraparound balcony—not all budget rooms have windows or city views, whereas south-facing balconies command Taipei 101 and Songshan Airport runways."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Festive late-winter air (14°C–20°C, moderate rain) fills the crimson palace lobby with Lunar New Year lion dances, traditional guzheng recitals, and Taipei Lantern Festival cheer.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "No hotel in Taiwan embodies Lunar New Year grandeur like The Grand Hotel: monumental red-lacquer columns, giant hanging palace lanterns, live classical music echoing off the coffered ceiling, and Golden Dragon's festive Poon Choi banquets create pure theatrical heritage. Just downhill, Shilin Official Residence hosts Taipei's vibrant annual Tulip Show.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year Palace Festivities & Shilin Tulip Show",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "Festive lobby recitals at The Grand Hotel alongside tens of thousands of blooming Dutch tulips at nearby Shilin Official Residence."
+        },
+        {
+          "title": "Taipei International Book Exhibition",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "Asia's premier literary fair at Taipei World Trade Center, easily reached via Yuanshan MRT."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Golden Dragon Cantonese Dim Sum Beside the 1919 Bronze Three-Clawed Dragon",
+          "scope": "on-property",
+          "detail": "Dine in the glass-walled dining room overlooking Keelung River while admiring the century-old gilded dragon fountain originally saved from the Japanese-era Taiwan Grand Shrine."
+        },
+        {
+          "title": "Shilin Official Residence Annual Tulip Show & Chiang Heritage Gardens",
+          "scope": "nearby-cultural",
+          "detail": "Just 10 minutes north, stroll European-style formal parterres bursting with colorful February tulips and tour the historic timber residence of Chiang Kai-shek."
+        },
+        {
+          "title": "Taipei Confucius Temple & Taipei Lantern Festival Evening Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Visit the tranquil Ming-style Confucius Temple at the foot of Yuanshan before hopping the Red Line MRT into downtown Taipei's glowing Lantern Festival zones."
+        }
+      ],
+      "insiderTip": "Reserve the East Secret Tunnel tour (which opens into the historic Kong Er Garden and former First Lady's residence) separately from the West Slide Tunnel—both require advance slot booking through the hotel concierge."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, flower-filled spring days (16°C–22°C, moderate rain) open rose blooms at nearby Taipei Rose Garden, crisp hikes up Jiantan Mountain, and lively Shilin Night Market evenings.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March brings fresh floral radiance right to the foot of Yuanshan Hill: the sprawling Taipei Rose Garden inside Xinsheng Park erupts with over 800 heritage rose varieties (5 minutes away), while neighboring Taipei Fine Arts Museum launches its spring contemporary exhibitions and mild evening breezes invite open-balcony tea above the glowing city.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Taipei Rose Garden Spring Bloom & Lin An Tai Historical House",
+          "scope": "nearby-cultural",
+          "detail": "Walk or ride 5 minutes downhill to stroll Taiwan's largest public rose garden right beside a meticulously preserved 18th-century Minnan courtyard mansion."
+        },
+        {
+          "title": "Jiantan Mountain 'Old Place' Viewing Deck Dawn Hike (Right Behind the Hotel)",
+          "scope": "nearby-cultural",
+          "detail": "Start directly behind The Grand Hotel's hillside grounds on a shaded 40-minute ridge walk to watch planes take off from Songshan Airport with Taipei 101 glittering behind."
+        },
+        {
+          "title": "First Lady Coffee Afternoon Tea & Grand Lobby Architectural Walk",
+          "scope": "on-property",
+          "detail": "Sip hand-poured Taiwanese Alishan coffee and signature red-bean cake beneath the hotel's iconic plum-blossom ceiling coffer symbolizing unity and endurance."
+        }
+      ],
+      "insiderTip": "Take advantage of the hotel's complimentary shuttle bus running every 20–30 minutes directly to Yuanshan MRT and Jiantan MRT—saving the steep uphill walk back to the palace."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy spring breezes (19°C–26°C, moderate rain) make balcony sunset-watching, National Palace Museum art mornings, and Dalongdong Baoan Temple's Baosheng Cultural Festival shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April is pure heritage theater around Yuanshan: nearby Dalongdong Baoan Temple stages the celebrated Baosheng Cultural Festival—featuring traditional Taiwanese opera troupes performing nightly in the courtyard, ancient ritual dances, and colorful fire-lion blessings—while Taipei Fine Arts Museum and the National Palace Museum sit 5 to 15 minutes away in opposite directions.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dalongdong Baoan Temple Baosheng Cultural Festival & Courtyard Opera",
+          "scope": "nearby-cultural",
+          "detail": "Experience two months of authentic Taiwanese heritage opera, folk processions, and incense-scented temple rituals just 8 minutes from the hotel."
+        },
+        {
+          "title": "National Palace Museum Morning Imperial Treasures & Zhishan Garden",
+          "scope": "concierge-access",
+          "detail": "Arrive at 9:00 AM opening (15 minutes away) to view Song dynasty landscape scrolls and Ming porcelain before resting inside the classical lakeside Zhishan Garden."
+        },
+        {
+          "title": "MEET Bar Historic Cocktail & Balcony Plane-Spotting at Dusk",
+          "scope": "on-property",
+          "detail": "Toast Taipei's skyline with locally inspired cocktails named after visiting mid-century statesmen as jets descend across Keelung River against pink spring skies."
+        }
+      ],
+      "insiderTip": "Even if you stay at another Taipei hotel, The Grand Hotel's Golden Dragon Restaurant dim sum + East/West Secret Tunnel tour combo is an iconic half-day heritage ritual—overnight guests enjoy early-morning tunnel access before tour groups."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early plum-rain clouds (22°C–29°C, high rain) lend dramatic misty grandeur to the vermilion palace roofs alongside Taipei Dangdai art fair and indoor museum depth.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "May brings international art collectors to Taipei for Taipei Dangdai Art & Ideas, while Taipei Fine Arts Museum (just across Keelung River) and the neighboring Taipei Performing Arts Center (Rem Koolhaas's spherical 'Silver Orb' at Jiantan) showcase bold contemporary programming within minutes of The Grand Hotel's timeless classical silhouette.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Taipei Fine Arts Museum (TFAM) & Rem Koolhaas's Taipei Performing Arts Center",
+          "scope": "nearby-cultural",
+          "detail": "Contrast 1950s classical palace architecture with Taiwan's vanguard contemporary art museum and Koolhaas's audacious suspended-sphere theater just one MRT stop apart."
+        },
+        {
+          "title": "Rainy-Day Heritage Vault & State-Banquet Wine Cellar Guided Experience",
+          "scope": "on-property",
+          "detail": "Explore The Grand Hotel's curated archives of visits by Dwight Eisenhower, Margaret Thatcher, and Nelson Mandela alongside its commemorative aged Gaoliang spirits."
+        },
+        {
+          "title": "Grand Garden Restaurant Cantonese-Taiwanese Seasonal Bamboo Menu",
+          "scope": "on-property",
+          "detail": "Sample crisp May Taipei green bamboo shoots and chilled Shaoxing drunken chicken while plum rain curtains the hillside trees."
+        }
+      ],
+      "insiderTip": "Book a high-floor balcony room facing south in May—watching monsoon storm fronts roll across the entire Taipei Basin from beneath a deep crimson palace eave is dramatically cinematic."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Hot, humid early summer (25°C–32°C, high rain) brings thrilling Keelung River Dragon Boat Races at Dajia Riverside Park right below Yuanshan Hill.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "June delivers Taipei's biggest Dragon Boat spectacle literally right below The Grand Hotel: the Taipei International Dragon Boat Championships take over Dajia Riverside Park along the Keelung River (June 7–9, 2027), while the hotel's massive Olympic-sized retro outdoor swimming pool at Yuanshan Club opens full summer swing.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei International Dragon Boat Championships at Dajia Riverside Park",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "Held directly along the Keelung River waterfront below The Grand Hotel—easily reached in 10 minutes."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Taipei International Dragon Boat Races on the Keelung River",
+          "scope": "nearby-cultural",
+          "detail": "Cheer international and local paddling crews racing beneath the crimson silhouette of The Grand Hotel, paired with riverside folk crafts and egg-balancing traditions."
+        },
+        {
+          "title": "Morning Laps at the Historic Yuanshan Club Olympic-Sized Outdoor Pool",
+          "scope": "on-property",
+          "detail": "Swim at Taipei's iconic 1950s members-club pool—once frequented by diplomats and socialites—framed by lush banyan trees and golden palace roofs."
+        },
+        {
+          "title": "Steakhouse at The Grand & Chilled Summer Lychee Cocktails",
+          "scope": "on-property",
+          "detail": "Escape midday 32°C heat inside the hotel's vintage-glamour dry-aged steakhouse featuring Taiwan's first dedicated Himalayan salt-brick aging room."
+        }
+      ],
+      "insiderTip": "Note that hotel guests receive complimentary access to the sprawling Yuanshan Club Olympic outdoor swimming pool—pack a swim cap, as Taiwanese lap pools strictly enforce swim-cap rules."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Steamy summer heat and typhoon season (26°C–34°C, high rain) reward late-night Shilin Night Market adventures and hillside balcony views of Dadaocheng's July river fireworks.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "July gives The Grand Hotel one of Taipei's best-kept summer perches: elevated high on Yuanshan Hill, west- and south-facing suites look out toward the Tamsui River for the weekly Dadaocheng Summer Festival fireworks—followed by breezy late-night strolls into neighboring Shilin Night Market for mango shaved ice and pepper buns.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hilltop Balcony Viewing of Dadaocheng Summer River Fireworks",
+          "scope": "on-property",
+          "detail": "Watch vibrant Wednesday-night fireworks bloom over western Taipei from your elevated vermilion balcony without braving humid riverfront crowds."
+        },
+        {
+          "title": "Late-Evening Shilin Night Market Culinary Crawl (5 Min Away)",
+          "scope": "nearby-cultural",
+          "detail": "Venture out after 8:00 PM to Taipei's most famous night market for Michelin Bib Gourmand herbal pork-rib soup, charcoal pepper buns, and fresh mango snow ice."
+        },
+        {
+          "title": "Cool Underground Cold War Tunnel Walk & Afternoon Dim Sum",
+          "scope": "on-property",
+          "detail": "Beat peak 34°C midday humidity inside the naturally cool subterranean concrete escape tunnels before relaxing over chilled jasmine tea and dim sum."
+        }
+      ],
+      "insiderTip": "If you plan to visit Shilin Night Market in July, go after 8:30 PM on a weekday and take the hotel shuttle to Jiantan MRT—just a 3-minute walk from the main stalls."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat and typhoon watch (26°C–34°C, high rain) shine for air-conditioned imperial-museum days, Dadaocheng's Qixi Valentine fireworks finale, and nostalgic palace hospitality.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "August culminates in Taipei's grand Qixi (Chinese Valentine's Day) fireworks finale over Dadaocheng Wharf, while Taipei's air-conditioned cultural triangle—National Palace Museum, Taipei Fine Arts Museum, and the Taipei Performing Arts Center's summer Arts Festival—keeps stormy or sweltering days effortlessly rich.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Taipei Arts Festival Performances at Koolhaas's Taipei Performing Arts Center",
+          "scope": "nearby-cultural",
+          "detail": "Attend bold contemporary theater, dance, and multimedia premieres inside the iconic spherical Jiantan theater just one stop from Yuanshan."
+        },
+        {
+          "title": "Qixi Valentine's Fireworks Finale & Golden Dragon Romantic Banquet",
+          "scope": "on-property",
+          "detail": "Celebrate Chinese Valentine's Day with Cantonese seafood specialties overlooking the illuminated Keelung River and distant riverfront pyrotechnics."
+        },
+        {
+          "title": "MAJI Square Weekend Craft & Live-Music Courtyard at Yuanshan Expo Park",
+          "scope": "nearby-cultural",
+          "detail": "Browse shaded evening artisanal markets, Taiwanese craft-beer taps, and indie acoustic sets right at the base of the hill."
+        }
+      ],
+      "insiderTip": "Avoid the windowless 'Standard' room category—especially in stormy August when natural light matters—and always choose a Deluxe or Prestige Balcony Room."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Easing summer humidity (24°C–31°C, moderate rain) invites Mid-Autumn moon-viewing from sweeping palace balconies and Taiwan's solemn Confucius Birthday dawn ritual nearby.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "September brings one of Taipei's most extraordinary, little-known cultural ceremonies just 8 minutes from The Grand Hotel: on September 28 (Confucius's Birthday), the Taipei Confucius Temple stages the solemn 6:00 AM 'Shidian' imperial sacrifice complete with 64 yellow-robed dancers performing ancient Bayi Feather Dances—followed by Mid-Autumn mooncake boxes prized across Taiwan.",
+      "oneTimeEvents": [
+        {
+          "title": "Mid-Autumn Palace Balcony Moon Viewing",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Enjoy The Grand Hotel's famed collector-tin mooncakes and aged oolong on your private skyline terrace."
+        },
+        {
+          "title": "Annual Confucius Birthday 'Shidian' Ceremony & Bayi Dance",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "Ancient imperial-court ritual performed at dawn at Taipei Confucius Temple, 8 minutes away; reserve free viewing passes ahead."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Confucius Birthday 'Shidian' Imperial Ritual & Bayi Dance (Sept 28)",
+          "scope": "nearby-cultural",
+          "detail": "Witness Ming-dynasty bronze bells, ceremonial flutes, and synchronized feather dances at Taipei Confucius Temple—an ancient rite preserved intact in Taiwan."
+        },
+        {
+          "title": "Mid-Autumn Palace Terrace Mooncake & Aged Oolong Tasting",
+          "scope": "on-property",
+          "detail": "Sample The Grand Hotel's coveted classic Cantonese lotus-paste mooncakes on your crimson-railed balcony as the harvest moon climbs above Taipei 101."
+        },
+        {
+          "title": "Keelung River Sunset Cycling from Dajia Riverside Park to Dadaocheng",
+          "scope": "nearby-cultural",
+          "detail": "Pedal flat waterfront bikeways as September winds cool Taipei, watching the palace's golden roofs glow dramatically behind you."
+        }
+      ],
+      "insiderTip": "To attend the rare September 28 Confucius Birthday dawn ceremony inside Taipei Confucius Temple, ask the concierge to help secure official admission tickets in early September."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, breezy autumn comfort (21°C–27°C, moderate rain) marks The Grand Hotel's historic Double Tenth National Day heritage aura, autumn crab menus, and serene balcony views.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "October resonates deeply with The Grand Hotel's founding history: around Double Tenth National Day (October 10), Taiwan's flagship diplomatic palace glows with patriotic flags and commemorative state-banquet menus, while cool 22°C breezes make hillside walks, National Palace Museum special autumn exhibitions, and Golden Dragon autumn-crab feasts effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Double Tenth Commemorative State-Banquet Dishes at Golden Dragon & Yuan Yuan",
+          "scope": "on-property",
+          "detail": "Taste archival presidential-banquet recipes—paired with prized seasonal autumn hairy crab and warm ginger tea—celebrating Taiwan's culinary diplomacy."
+        },
+        {
+          "title": "National Palace Museum Special Autumn Painting & Calligraphy Blockbusters",
+          "scope": "concierge-access",
+          "detail": "October is traditionally when the NPM rotates its rarest, light-sensitive Song and Yuan dynasty master scrolls out of storage for strictly limited 40-day viewings."
+        },
+        {
+          "title": "Beitou Hot Spring Festival Excursion (20 Min Up the Red Line)",
+          "scope": "nearby-cultural",
+          "detail": "Hop straight onto the MRT north to pair your palace stay with Beitou's autumn mikoshi shrine parade and steaming volcanic valleys."
+        }
+      ],
+      "insiderTip": "Check the National Palace Museum's October 'Limited-Display National Treasures' calendar—masterpieces like Fan Kuan's Travelers Among Mountains and Streams are only exhibited briefly in crisp autumn months."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, invigorating late-autumn air (18°C–24°C, moderate rain) brings Shilin Official Residence's grand Chrysanthemum Show, Taipei's Golden Horse Film Festival, and Nuit Blanche.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November crowns northern Taipei with floral and cinematic prestige: minutes up Zhongshan North Road, Shilin Official Residence unveils its famed Annual Chrysanthemum Show featuring sculpted floral cascades and towering thousand-bloom prize chrysanthemums, while downtown cinemas host the prestigious Golden Horse Film Festival and all-night Nuit Blanche Taipei art installations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shilin Official Residence Annual Chrysanthemum Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at horticultural artistry—single-stem plants trained into cascading waterfalls of over 1,000 golden chrysanthemums—just 10 minutes from Yuanshan."
+        },
+        {
+          "title": "Taipei Golden Horse Film Festival & Zhongshan Indie-Design Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Catch acclaimed Asian cinema premieres before wandering the leafy boutiques and retro coffeehouses of Chifeng Street and Zhongshan North Road."
+        },
+        {
+          "title": "Twilight Photography From the Crimson Palace Terrace & Cocktail Hour",
+          "scope": "on-property",
+          "detail": "Capture The Grand Hotel's sweeping vermilion balustrades framing dusk blue-hour lights across Taipei 101 and the Keelung River."
+        }
+      ],
+      "insiderTip": "Ask the concierge for a room on floors 7–10 facing Taipei 101 in November—low enough to appreciate the dramatic upturned palace eaves in frame, yet high enough for panoramic skyline views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brisk, festive winter ambiance (15°C–21°C, moderate rain) turns the elevated south-facing balconies into Taipei's grandest panoramic amphitheater for Taipei 101 New Year's Eve fireworks.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December brings Taipei's most dramatic holiday sightline to Yuanshan Hill: while hundreds of thousands pack Xinyi's streets below, guests on The Grand Hotel's elevated south-facing palace balconies watch Taipei 101's legendary midnight New Year's Eve fireworks erupt cleanly across the entire basin skyline—paired with festive lobby recitals and warming winter banquets.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei 101 New Year's Eve Fireworks Viewed From Yuanshan Hill",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "Unobstructed elevated skyline panorama of Taipei 101 fireworks straight from the hotel's south-facing balconies and terrace."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "New Year's Eve Palace Countdown Gala & Taipei 101 Fireworks Panorama",
+          "scope": "on-property",
+          "detail": "Celebrate midnight beneath soaring crimson palace columns with live jazz, champagne toasts, and unobstructed elevated fireworks views miles above the street crush."
+        },
+        {
+          "title": "Winter Solstice Hearty Northern Chinese Hot Pot at Yuan Yuan",
+          "scope": "on-property",
+          "detail": "Warm up on brisk 15°C evenings with classic pickled-cabbage pork belly copper hot pot and freshly steamed sesame-paste tangyuan."
+        },
+        {
+          "title": "Dahu Park & Shilin Winter Bald Cypress Stroll",
+          "scope": "concierge-access",
+          "detail": "Venture 20 minutes east to photograph Taipei's iconic moon-arch bridge framed by fiery copper-red bald cypresses reflecting on still lake water."
+        }
+      ],
+      "insiderTip": "South-facing Prestige Balcony Rooms for December 31 sell out 6 months in advance—if fully booked, purchase tickets to The Grand Hotel's 12th-floor Grand Ballroom New Year's Eve countdown party with dedicated terrace viewing."
+    }
+  }
+}

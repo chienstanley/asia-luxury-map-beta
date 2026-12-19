@@ -1,0 +1,506 @@
+{
+  "hotelId": 230,
+  "hotelName": "Capella Taipei",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Opened in April 2025 along Taipei's leafy Dunhua North Road boulevard, André Fu's 86-key 'modern mansion' earned immediate MICHELIN Key acclaim for its residential poise, Capella Culturists, lunar-cycle Capella Spa, and five destination venues: Rong Ju (modern Cantonese), Mizue (ryokan-style hinoki omakase), Ember 28 (28-day dry-aged fire grill), Atelier Plume patisserie, and The Glasshouse multi-level music bar. Crisp autumn and spring invite curated walks into neighboring Minsheng Community, Songshan Cultural Park, and Dadaocheng, while winter and summer shine inside Taipei's finest new culinary-and-spa cocoon.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, misty Taipei winter air (13°C–19°C, moderate rain) pairs Capella Culturist pre-Lunar New Year Dadaocheng market immersions with warming Cantonese claypots at Rong Ju.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "January sets Dunhua North Road's banyan-canopied boulevard aglow with crisp winter hush while historic Dadaocheng erupts into Taipei's aromatic Lunar New Year bazaar. Inside Capella Taipei, guests retreat from northern drizzle into The Living Room's afternoon Taiwanese high-mountain tea rituals and Rong Ju's Michelin-recognized winter Cantonese broths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Capella Culturist Pre-Lunar New Year Dihua Street Artisan Immersion",
+          "scope": "concierge-access",
+          "detail": "Join a Capella Culturist on a private morning route through century-old herbalists, hand-cut mullet roe stalls, and woodblock printmakers before afternoon crowds pack Dadaocheng."
+        },
+        {
+          "title": "Winter Cantonese Claypots & Dim Sum at Rong Ju",
+          "scope": "on-property",
+          "detail": "Dine beneath André Fu's dramatic terracotta-tiled vaults on double-boiled winter abalone soups, crispy roast goose, and aged pu-erh tea pairings."
+        },
+        {
+          "title": "Minsheng Community Indie Coffee & Winter Bookstore Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes into Taipei's leafiest residential enclave along Fujin Street to browse Japanese-inspired select shops and warm pour-over roasters."
+        }
+      ],
+      "insiderTip": "Book Mizue's intimate hinoki-wood omakase counter at least 4–6 weeks ahead—with minimal seating and seasonal Kyushu seafood flights, January winter seats vanish quickly among Taipei locals."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Mild late-winter air (14°C–20°C, moderate rain) brings Lunar New Year temple incense, the Taipei International Book Exhibition, and Pingxi sky-lantern releases.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February weaves Taipei's grandest cultural calendar around Capella's tranquil mansion walls: Lunar New Year lion-drum blessings give way to the Taipei International Book Exhibition (Feb 16–21, 2027), Pingxi's glowing sky lanterns (Feb 20 & 27, 2027), and early crimson sakura across Yangmingshan and inner-city LOHAS Park.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year & Taipei Lantern Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "Major family holiday followed by citywide lantern districts; reserve Rong Ju private dining rooms months ahead."
+        },
+        {
+          "title": "Taipei International Book Exhibition & Pingxi Sky Lantern Nights",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-27",
+          "note": "Book fair runs Feb 16–21 at TWTC; Pingxi mass lantern releases take place Feb 20 and Feb 27."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Chauffeur Excursion to Pingxi Sky Lantern Release & Jiufen Tea House",
+          "scope": "concierge-access",
+          "detail": "Let Capella Culturists handle mountain logistics for the February Lantern Festival nights—pairing paper-lantern calligraphy with misty mountain oolong overlooking the Pacific."
+        },
+        {
+          "title": "Winter-to-Spring Seafood Omakase at Mizue",
+          "scope": "on-property",
+          "detail": "Experience serene ryokan-inspired Japanese minimalism right in Songshan as chefs serve late-winter sweet shrimp, snow crab, and seasonal Taiwanese coastal catch."
+        },
+        {
+          "title": "The Living Room Lunar New Year Tea Salon & Calligraphy Encounter",
+          "scope": "on-property",
+          "detail": "Gather exclusively as house guests for complimentary afternoon artisanal tea service, festive turnip cakes, and bespoke brush-ink blessings."
+        }
+      ],
+      "insiderTip": "Request a high-floor Taipei 101-Facing Premier Room or Capella Suite—February's clear post-rain evenings frame Taipei 101 glowing beyond Dunhua North Road's treetops."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, flower-scented spring days (16°C–22°C, moderate rain) make Dunhua Boulevard cycling, Songshan Cultural Park exhibitions, and Ember 28's wood-fired terrace shine.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "March reveals Capella Taipei's neighborhood soul at its gentlest: Dunhua North Road's famous tree-lined median turns luminous green, Taipei Rose Garden and Tamsui Tianyuan Temple sakura peak within 20–40 minutes, and crisp 20°C evenings beckon guests to The Glasshouse's multi-level cocktail and vinyl lounge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "28-Day Dry-Aged Cuts & Open-Fire Gastronomy at Ember 28",
+          "scope": "on-property",
+          "detail": "Settle into André Fu's sultry dining salon for wood-fired prime ribeye, charred spring Taiwanese bamboo shoots, and bold Napa-meets-Burgundy pairings."
+        },
+        {
+          "title": "After-Hours Songshan Cultural Park & Taiwan Design Museum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore the 1937 Baroque tobacco-factory complex (10 minutes away), browsing cutting-edge Taiwanese industrial design, Eslite Spectrum's 24-hour bookstore, and tranquil lotus courtyards."
+        },
+        {
+          "title": "The Glasshouse Three-Level Cocktail & Live Acoustic Night",
+          "scope": "on-property",
+          "detail": "Move through Taipei's chicest new multi-story bar enclave—spanning botanical aperitifs, curated jazz/vinyl sets, and late-night spirits."
+        }
+      ],
+      "insiderTip": "Because Capella Taipei sits just 7 minutes from Songshan Airport (TSA), March business-and-leisure travelers flying in from Tokyo Haneda or Shanghai Hongqiao can be in their suite within 20 minutes of touchdown."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy spring breezes (19°C–26°C, moderate rain) celebrate Capella Taipei's spring opening anniversary alongside Zhuzihu calla lilies and private gallery previews.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "April is pure residential perfection in Taipei: warm 24°C afternoons unlock Capella's rare Private Pool Terrace Rooms for outdoor lounging amid green treetops, while Taipei's contemporary gallery corridor and Yangmingshan's snow-white Zhuzihu calla lily valleys sit within effortless chauffeur reach.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Pool Terrace Afternoon & Atelier Plume Artisanal Patisserie",
+          "scope": "on-property",
+          "detail": "Order delicate Taiwanese oolong-and-citrus pastries from Plume straight to your secluded terrace lounger as spring breezes stir Dunhua's camphor trees."
+        },
+        {
+          "title": "Capella Culturist Private Contemporary Gallery & Ceramic Studio Tour",
+          "scope": "concierge-access",
+          "detail": "Meet Taipei's leading ceramicists and contemporary art dealers behind closed doors across Neihu and Da'an before evening aperitifs."
+        },
+        {
+          "title": "Raohe Street Night Market & Songshan Ciyou Temple Mazu Pilgrimage Season",
+          "scope": "nearby-cultural",
+          "detail": "Head 10 minutes east during Mazu's spring birthday month to see ornate lantern-draped Ciyou Temple before sampling Michelin Bib Gourmand charcoal pepper buns."
+        }
+      ],
+      "insiderTip": "Splurge on one of Capella Taipei's rare Private Pool Terrace Rooms in April or October—having a private outdoor plunge terrace in central Taipei is virtually unheard of."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Early plum-rain clouds (22°C–29°C, high rain) coincide with Taipei Dangdai Art & Ideas fair, turning Capella's Living Room into a collector hub.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "May draws Asia-Pacific's art elite to Taipei for Taipei Dangdai Art & Ideas at Nangang Exhibition Center (20 minutes east). Between gallery VIP previews and passing plum-rain showers, Capella Taipei's lunar-phase Capella Spa and calm André Fu interiors feel like a private collector's townhouse.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Taipei Dangdai Art Fair VIP Preview & Collector Concierge Routing",
+          "scope": "concierge-access",
+          "detail": "Pair international gallery booths at Nangang with Culturist-arranged visits to Taipei's private art foundations and studio salons."
+        },
+        {
+          "title": "Capella Spa Lunar-Phase Holistic Ritual & Thermal Suite",
+          "scope": "on-property",
+          "detail": "Align restorative bodywork, herbal steam, and sound healing to the current lunar cycle inside Capella's hushed vaulted sanctuary."
+        },
+        {
+          "title": "Spring First-Flush High-Mountain Tea Pairing at The Living Room",
+          "scope": "on-property",
+          "detail": "Taste newly harvested May Alishan and Lishan oolongs steeped by resident tea sommeliers as spring rain glistens on Dunhua's foliage."
+        }
+      ],
+      "insiderTip": "Book May stays well ahead if visiting during Taipei Dangdai week—international gallerists and collectors heavily favor Capella's 86-key boutique intimacy."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid summer onset (25°C–32°C, high rain) shifts focus to the outdoor resort-style lap pool, Keelung River Dragon Boat races, and Michelin-caliber indoor dining.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "June brings blazing tropical warmth and Taipei's high-energy International Dragon Boat Championships along Keelung River (10 minutes north), while Capella's 14th-floor outdoor swimming pool framed by manicured hedges and Taipei 101 sightlines becomes an irresistible urban resort oasis.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei International Dragon Boat Festival (Dajia Riverside)",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "Vibrant riverside races and cultural festivities just 10 minutes north of Dunhua North Road."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Swim at the Elevated Outdoor Pool Facing Taipei 101",
+          "scope": "on-property",
+          "detail": "Catch crisp early sun and breeze beside European-inspired travertine loungers before afternoon humidity rises."
+        },
+        {
+          "title": "Summer Lychee & Mango Patisserie Tasting at Atelier Plume",
+          "scope": "on-property",
+          "detail": "Savor jewel-like French-Taiwanese summer pastries crafted with Dashu Yuhebao lychees and Pingtung Irwin mangoes."
+        },
+        {
+          "title": "Dajia Riverside Dragon Boat Races & Chilled Craft Tea Escape",
+          "scope": "nearby-cultural",
+          "detail": "Watch rhythmic morning dragon-boat heats along Keelung River before retreating to cool mansion calm for lunch."
+        }
+      ],
+      "insiderTip": "Don't miss the complimentary daily 'Capella Ritual' in The Living Room each late afternoon—a rotating cultural or mixology showcase celebrating Taiwanese craft distillers, tea masters, or heritage snacks."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Steamy urban summer heat (26°C–34°C, high rain) favors air-conditioned museum excursions, Dadaocheng's weekly fireworks, and hushed sanctuary lounging.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "July's tropical intensity invites Taipei's nocturnal rhythm: linger over unhurried indoor spa treatments and Michelin-caliber Cantonese cooling broths by day, then venture out after dusk to Dadaocheng's weekly summer river fireworks or Taipei Arena's headline international concerts right next door.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rong Ju Summer Cooling Winter-Melon Broth & Chilled Mango Sago",
+          "scope": "on-property",
+          "detail": "Experience classic Cantonese summer culinary balance inside André Fu's serene dining room when street temperatures hit 34°C."
+        },
+        {
+          "title": "Wednesday Evening Dadaocheng Summer Fireworks & Riverfront Craft Beer",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car to Dadaocheng's historic wharf containers for twilight breezes and river fireworks."
+        },
+        {
+          "title": "Air-Conditioned Museum Pairing: National Palace Museum & MoCA Taipei",
+          "scope": "concierge-access",
+          "detail": "Balance imperial Chinese treasures in Shilin with edgy contemporary installations inside MoCA's historic 1921 red-brick schoolhouse."
+        }
+      ],
+      "insiderTip": "Check Taipei Arena's July concert calendar (a 3-minute walk away)—major Mandopop and K-pop arena residencies can spike room occupancy suddenly on weekends."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat and typhoon-watch period (26°C–34°C, high rain) make Capella Taipei's all-under-one-roof dining, spa, and vinyl bar ecosystem a stress-free haven.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "August's afternoon thunderstorms and typhoon watches highlight why Taipei's newest ultra-luxury mansion excels: you can move effortlessly from morning swim to Capella Spa, Mizue sushi lunch, afternoon tea in The Living Room, and late-night cocktails at The Glasshouse without braving a drop of rain.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Day Rain-Proof Culinary & Spa Immersion Across Five Venues",
+          "scope": "on-property",
+          "detail": "Pair a 2-hour lunar restorative spa ritual with Mizue's summer seafood omakase and vintage jazz vinyl pours at The Glasshouse."
+        },
+        {
+          "title": "Minsheng Community Hidden Speakeasies & Rainy-Evening Cafés",
+          "scope": "nearby-cultural",
+          "detail": "Duck into Fujin Street's serene timber-lined coffeehouses and intimate craft-cocktail dens steps from the hotel once evening rains clear."
+        },
+        {
+          "title": "Qixi Valentine's Romantic Tasting at Ember 28",
+          "scope": "on-property",
+          "detail": "Celebrate Chinese Valentine's Day over wood-fired lobster, dry-aged steak, and grower Champagne in candlelit residential intimacy."
+        }
+      ],
+      "insiderTip": "Keep August travel flexible and utilize Capella's concierge for Songshan/Taoyuan flight monitoring—if a storm cancels an island side-trip, Capella's five restaurants keep you richly occupied."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Softening late-summer heat (24°C–31°C, moderate rain) ushers in crisp Mid-Autumn mooncake rituals, quiet neighborhood walks, and lower shoulder-season rates.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September brings a breath of early-autumn ease to Dunhua North Road: humid peaks recede, Atelier Plume unveils covetable Mid-Autumn artisanal mooncake gift boxes, and Songshan Cultural Park kicks off Taipei's vibrant autumn design and fashion exhibitions.",
+      "oneTimeEvents": [
+        {
+          "title": "Mid-Autumn Artisanal Tea & Mooncake Ritual at Capella Taipei",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Limited-edition hotel mooncakes paired with rare Taiwanese oolongs in The Living Room."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mid-Autumn Wood-Fired Feast at Ember 28",
+          "scope": "on-property",
+          "detail": "Reimagine Taiwan's beloved Mid-Autumn barbecue gathering through 28-day dry-aged prime beef, smoked seasonal mushrooms, and fine reds."
+        },
+        {
+          "title": "Taipei Fashion Week & Songshan Cultural Park Autumn Design Shows",
+          "scope": "nearby-cultural",
+          "detail": "Walk or ride 10 minutes to catch Taiwan's emerging couturiers and architectural pop-ups inside the restored historic tobacco warehouses."
+        },
+        {
+          "title": "Private Evening Oolong Blending With a Songshan Tea Master",
+          "scope": "concierge-access",
+          "detail": "Explore charcoal-roasting techniques with an independent third-generation Taiwanese tea artisan curated by your Capella Culturist."
+        }
+      ],
+      "insiderTip": "Pre-order Capella Taipei's limited-edition Mid-Autumn mooncake box through your Culturist in early September—Taipei's luxury hotel mooncakes sell out weeks before the full moon."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn temperatures (21°C–27°C, moderate rain) make walking Minsheng Community, tasting Rong Ju autumn crab, and outdoor terrace lounging effortless.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "October opens Taipei's finest cultural and culinary season: balmy 24°C afternoons invite long walks beneath Dunhua North Road's golden-lit trees, Art Taipei welcomes Asia's leading galleries to Xinyi's World Trade Center (12 minutes away), and Rong Ju celebrates prized autumn hairy crab alongside Nuit Blanche preparations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Art Taipei International Art Fair & Culturist Private Collection Access",
+          "scope": "concierge-access",
+          "detail": "Attend Asia's longest-running contemporary art fair at TWTC complemented by private gallery dinners arranged through Capella."
+        },
+        {
+          "title": "Rong Ju Autumn Hairy-Crab & Aged Huadiao Wine Tasting",
+          "scope": "on-property",
+          "detail": "Indulge in rich steamed autumn crab roe over hand-pulled noodles and delicate crab-meat dumplings crafted by Rong Ju's Hong Kong master chefs."
+        },
+        {
+          "title": "Cycling Dunhua Boulevard to Minsheng Park & Fujin Street Cafés",
+          "scope": "nearby-cultural",
+          "detail": "Pedal crisp tree-shaded streets during Taipei's most walkable month, pausing at artisanal bakeries and Japanese-style kissaten coffee counters."
+        }
+      ],
+      "insiderTip": "October is peak business and Art Taipei season—book Premier Taipei 101 View Rooms and Rong Ju's private dining room 4–6 weeks ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, invigorating late-autumn air (18°C–24°C, moderate rain) coincides with Taipei's Golden Horse Film Festival, all-night Nuit Blanche art, and peak omakase fish season.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November pulses with Taipei's deepest creative energy: Nuit Blanche Taipei transforms an entire district into an all-night open-air museum on the first weekend of November, followed by the prestigious Golden Horse Film Festival. At Capella, cooler winter seas enrich Mizue's omakase counter with fatty bluefin, ankimo, and sweet Japanese crab.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nuit Blanche Taipei Overnight Art Walk & Late-Night Glasshouse Nightcap",
+          "scope": "nearby-cultural",
+          "detail": "Roam Taipei's annual all-night public light projections and live performances before returning to The Glasshouse for a serene post-midnight digestif."
+        },
+        {
+          "title": "Late-Autumn Omakase Peak at Mizue",
+          "scope": "on-property",
+          "detail": "Experience cold-water Hokkaido uni, fatty autumn bonito, and seasonal matsutake broth at Capella's serene hinoki counter."
+        },
+        {
+          "title": "Golden Horse Film Festival Screenings & Dadaocheng Twilight Craft Stroll",
+          "scope": "concierge-access",
+          "detail": "Combine Mandarin cinema's premier annual festival with an atmospheric evening walk through Dadaocheng's red-brick tea warehouses."
+        }
+      ],
+      "insiderTip": "Pair a 3-night November stay at Capella Taipei with a half-day chauffeur excursion up to Yangmingshan's golden silvergrass trails and Beitou's steaming valleys—just 30 minutes away."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brisk, festive winter ambiance (15°C–21°C, moderate rain) transforms Dunhua North Road into a fairy-lit boulevard leading to Taipei 101's world-famous New Year's Eve fireworks.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December dresses Dunhua Boulevard in shimmering winter lights while Taipei's festive dining hits fever pitch. Guests in Capella's Taipei 101-facing suites toast December 31 with an elevated, crowd-free view of the iconic skyscraper's midnight fireworks—followed by chilled grower Champagne and vinyl sets inside The Glasshouse.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei 101 New Year's Eve Fireworks & Capella Countdown",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "Prime Taipei 101-facing rooms and suites enjoy direct skyline fireworks views without Xinyi's street crowds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "New Year's Eve Tasting Gala at Ember 28 & In-Suite 101 Fireworks Toast",
+          "scope": "on-property",
+          "detail": "Dine on winter white-truffle dry-aged steaks and Champagne before retreating to your private Taipei 101-facing sanctuary for midnight pyrotechnics."
+        },
+        {
+          "title": "Festive Stollen, Panettone & High-Mountain Tea at Atelier Plume",
+          "scope": "on-property",
+          "detail": "Indulge in artisanal holiday bakes infused with Taiwanese candied citrus and roasted oolong inside André Fu's luminous salon."
+        },
+        {
+          "title": "Taipei Marathon Weekend Energy & Winter Beitou Thermal Day Trip",
+          "scope": "concierge-access",
+          "detail": "Experience Taipei's crisp mid-December festive buzz before slipping 30 minutes north for a restorative winter volcanic hot-spring afternoon."
+        }
+      ],
+      "insiderTip": "Taipei 101-facing rooms for December 31 book out 4–6 months ahead; if visiting mid-December (Dec 5–20), you enjoy full festive lights and culinary specials with much calmer availability."
+    }
+  }
+}

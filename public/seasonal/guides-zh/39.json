@@ -1,0 +1,554 @@
+{
+  "hotelId": 39,
+  "hotelName": "京都 Ace 酒店 (Ace Hotel Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "由隈研吾操刀改造建於 1926 年的紅磚歷史建築「舊京都中央電話局」並融入新風館（ShinPuhKan）複合空間，京都 Ace 酒店是這座古都的設計、黑膠唱片、精品咖啡與潮流餐飲聚落。地下直通烏丸御池地鐵站，全年皆是徒步探索錦市場、祇園祭與獨立藝廊的絕佳都會據點。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的冬日（1–9°C）在 1 月 3 日後人潮稀少，探索市中心獨立咖啡館、黑膠酒吧與美術館無比輕鬆。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "新年參拜過後，陽光灑落的紅銅與原木大廳聚滿品飲 Stumptown Coffee 的在地創意人。樓上 Mr. Maurice's Italian 端出窯烤冬日披薩與手工麵，地下直通地鐵更讓冬日移動毫無負擔。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，搭計程車約 12 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Stumptown Coffee 與大廳建築美學沉浸",
+          "scope": "on-property",
+          "detail": "於日本唯一的 Stumptown 咖啡館開啟冬日早晨，細賞隈研吾木格柵與柚木沙彌郎織品藝術。"
+        },
+        {
+          "title": "客房黑膠唱盤與深邃泡澡時光",
+          "scope": "on-property",
+          "detail": "結束微寒古寺漫步後，在房內播放精選日本爵士與 City Pop 黑膠徹底放鬆。"
+        },
+        {
+          "title": "錦市場與京都文化博物館晨間漫步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行 5 至 10 分鐘，品嚐京都冬季漬物、烤麻糬並尋訪在地工藝。"
+        }
+      ],
+      "insiderTip": "強烈建議指定保留 1926 年吉田鐵郎紅磚原建築的「歷史翼客房（Historic Wing）」，坐擁挑高天花板與迷人建築細節。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（1–10°C）結合京都全年最靜謐的月份、熱鬧的室內 DJ 之夜與 Kōsa 創意餐酒。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日節分儀式與月底二條城、京都御苑（步行 15 分鐘）綻放的梅林點亮冬日。入夜後則以 Kōsa 的塔可與梅茲卡爾酒（Mezcal）酒吧及週末大廳 DJ 演出最受歡迎。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kōsa 塔可與梅茲卡爾雞尾酒",
+          "scope": "on-property",
+          "detail": "在微寒冬夜品嚐名廚 Wes Avila 揉合京都食材的創意塔可與奔放梅茲卡爾調酒。"
+        },
+        {
+          "title": "新風館設計選物與獨立電影院午後",
+          "scope": "nearby-cultural",
+          "detail": "下樓即可逛遍日本精選生活風格品牌，並於 Uplink Kyoto 欣賞藝術電影。"
+        },
+        {
+          "title": "京都御苑梅林散策",
+          "scope": "nearby-cultural",
+          "detail": "二月下旬往北步行 15 分鐘，於清幽御苑中欣賞粉白交織的暗香梅林。"
+        }
+      ],
+      "insiderTip": "京都 Ace 酒店不設水療或泳池，建議善用地下直通烏丸御池站的便利，輕鬆前往體驗京都傳統錢湯文化。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 4–14°C 春日搭配適中降雨，為鄰近二條城帶來早櫻，並重現中庭花園的熱絡春意。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著春意回暖，酒店綠意盎然的中央中庭擠滿手捧咖啡的在地人與旅人。往西步行 15 分鐘的二條城亦於三月下旬啟動夜間「櫻花之夜」光雕點燈。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展，距離僅數分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "中庭手沖咖啡與春日都會觀察",
+          "scope": "on-property",
+          "detail": "點一杯 Stumptown 手沖咖啡，於隈研吾打造的綠意中庭感受京都春日脈動。"
+        },
+        {
+          "title": "二條城櫻花之夜光雕點燈",
+          "scope": "nearby-cultural",
+          "detail": "三月下旬往西步行 15 分鐘，欣賞點燈夜櫻與古城牆投影藝術。"
+        },
+        {
+          "title": "Mr. Maurice's Italian 露台春季晚宴",
+          "scope": "on-property",
+          "detail": "於陽光灑落的三樓露台品嚐名廚 Marc Vetri 的手工義大利麵與京都春蔬。"
+        }
+      ],
+      "insiderTip": "三月下旬起熱愛設計的春季旅人湧現，歷史翼客房與榻榻米套房務必提早預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候將鄰近木屋町運河的滿開櫻花與樓下直通地鐵的無敵交通優勢完美結合。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "四月上旬滿開櫻花沿木屋町運河與鴨川河岸（往東步行 10 分鐘）綿延綻放，京都各大美術館亦推出春季重磅特展。樓下地鐵更讓您徹底避開京都櫻花季著名的公車塞車惡夢。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展，往東約 10 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "木屋町運河與鴨川夜櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "黃昏往東步行 10 分鐘，欣賞點燈櫻枝低垂於歷史運河之上的詩意景致。"
+        },
+        {
+          "title": "週末大廳黑膠 DJ 之夜與調酒",
+          "scope": "on-property",
+          "detail": "與在地黑膠選樂師及精釀調酒一同沉浸於京都當代創意能量。"
+        },
+        {
+          "title": "京都市中心春日單車漫遊",
+          "scope": "nearby-cultural",
+          "detail": "於附近租借單車北上騎行至京都御苑與下鴨神社。"
+        }
+      ],
+      "insiderTip": "四月前往京都車站或東山時，善用飯店正下方的烏丸御池地鐵站，輕鬆避開水洩不通的路面交通。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，14–24°C 的晴暖日子讓三樓露天露台用餐與街區散步格外迷人。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月帶來 22°C 理想氣候，最適合於 Mr. Maurice's 露天露台用餐，並細逛中京區獨立烘焙咖啡館與選物店。5 月 15 日「葵祭」儀仗隊伍即從酒店北側不遠處出發。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mr. Maurice's Italian 露天露台午宴",
+          "scope": "on-property",
+          "detail": "在清朗春日陽光下，於綠意環繞的三樓露台享用義式午間美饌。"
+        },
+        {
+          "title": "鴨川納涼床川床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "往東步行 12 分鐘至先斗町，體驗剛開幕的露天河畔川床料理。"
+        },
+        {
+          "title": "葵祭平安朝廷儀仗觀禮",
+          "scope": "nearby-cultural",
+          "detail": "5 月 15 日往北步行 12 分鐘，觀賞平安時代華服隊伍自京都御所出發。"
+        }
+      ],
+      "insiderTip": "避開日本黃金週（4 月 29 日–5 月 5 日）；五月中下旬擁有最佳露台氣候與豐富的在地藝廊開幕展。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）凸顯酒店地下直通地鐵與活潑室內餐酒空間的絕大優勢。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "梅雨季讓新風館有頂迴廊、地下地鐵連通道與房內黑膠唱盤成為極佳亮點。於寬敞大廳手捧咖啡靜看細雨籠罩中央庭園，愜意等候陣雨停歇。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨日黑膠與精品咖啡時光",
+          "scope": "on-property",
+          "detail": "於大廳瀏覽精選黑膠唱片，佐以 Stumptown 濃縮咖啡悠閒度過陣雨。"
+        },
+        {
+          "title": "地鐵直達岡崎公園美術館群",
+          "scope": "nearby-cultural",
+          "detail": "自樓下直接搭乘東西線前往京都當代美術館，全程不淋一滴雨。"
+        },
+        {
+          "title": "Kōsa 雨夜塔可與自然酒",
+          "scope": "on-property",
+          "detail": "暴風雨之夜無須踏出大門，即可於館內享受輕快音樂與濃郁拉丁美饌。"
+        }
+      ],
+      "insiderTip": "六月是入住京都 Ace 酒店的高 CP 值空檔，房價較親民且 Kōsa 與 Mr. Maurice's 皆容易現場入座。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "酷熱高濕（24–31°C）體感強烈，惟酒店正座落於祇園祭山鉾巡行的核心門戶。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "京都 Ace 酒店距離祇園祭心臟僅數步之遙：巨型山鉾花車就在鄰近烏丸與室町街區組裝（7 月 10–16 日、18–23 日），7 月 17 日與 24 日的盛大巡行更直接轉入酒店門外的御池通。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園祭山鉾鑑賞與巡行觀禮",
+          "scope": "nearby-cultural",
+          "detail": "7 月 14–17 日與 21–24 日步出大門兩分鐘，即刻身處京都最盛大祭典的核心街區。"
+        },
+        {
+          "title": "Stumptown 冰萃咖啡與冷氣大廳避暑",
+          "scope": "on-property",
+          "detail": "在祭典漫步空檔隨時閃回冷氣舒爽的大廳，以冰萃咖啡與精釀汽水降溫。"
+        },
+        {
+          "title": "Kōsa 宵山後深夜微醺",
+          "scope": "on-property",
+          "detail": "宵山夜遊結束後，於館內以梅茲卡爾酒與塔可延續祭典熱情。"
+        }
+      ],
+      "insiderTip": "若專程為祇園祭（7 月 14–17 日）而來，請務必提前 6 個月訂房——御池通巡行第一排地利讓客房極早售罄。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "京都最酷熱的月份（25–33°C），悶熱濕氣與偶發颱風陣雨讓正午戶外步行格外耗神。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「五山送火」照亮夜空，往東步行 12 分鐘至鴨川河岸即可輕鬆觀賞。鄰近的寺町通與新京極有頂商店街則提供冷氣開放的避暑逛街路線。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鴨川河岸觀賞五山送火",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日往東步行 12 分鐘，直擊大文字篝火在群山間點燃。"
+        },
+        {
+          "title": "獨立影廳與冷氣選物店避暑",
+          "scope": "nearby-cultural",
+          "detail": "正午 33°C 高溫時段留守新風館精選店鋪與 Uplink Kyoto 影廳。"
+        },
+        {
+          "title": "Mr. Maurice's 酒吧沁涼餐前酒",
+          "scope": "on-property",
+          "detail": "黃昏時分以義式氣泡開胃酒與小點消解暑氣。"
+        }
+      ],
+      "insiderTip": "善用飯店正下方的地鐵站穿梭於冷氣美術館與咖啡館之間，避免於正午烈日下長距離步行。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸趨溫和（20–28°C），月初雖有颱風降雨風險，但九月下旬街景清幽且快閃藝文活動豐富。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "隨著月底暑濕漸退，新風館中庭重新迎來露天小憩人潮與輪替登場的設計快閃店、現場音樂之夜。鄰近先斗町亦於 9 月 30 日前迎來鴨川納涼床最終週。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末鴨川納涼床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "九月下旬往東步行 12 分鐘，於微涼晚風中把握露天川床的最後幾週。"
+        },
+        {
+          "title": "中京區獨立咖啡與古著尋寶",
+          "scope": "nearby-cultural",
+          "detail": "避開旺季人潮，從容探索周邊獨立烘焙咖啡館與質感古著店。"
+        },
+        {
+          "title": "大廳秋夜黑膠與調酒",
+          "scope": "on-property",
+          "detail": "遇秋雨飄落時，於大廳伴隨在地 DJ 選樂品飲季節雞尾酒。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、歷史翼客房較易預訂，且房價相對親民。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 氣候搭配適中降雨，造就理想漫步條件並坐擁時代祭第一排地利。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "10 月 22 日「時代祭」歷史服飾大遊行直接沿著酒店旁的御池通壯闊行進。和煦秋陽讓 Mr. Maurice's 露天露台用餐與探索京都秋季藝術展無比愜意。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "時代祭歷史大遊行",
+          "scope": "nearby-cultural",
+          "detail": "10 月 22 日步出大門直上御池通，近距離觀賞 2,000 名歷代盛裝隊伍。"
+        },
+        {
+          "title": "Mr. Maurice's Italian 秋季露台晚宴",
+          "scope": "on-property",
+          "detail": "於清朗十月夜空下品嚐秋季手工義大利麵與義大利佳釀。"
+        },
+        {
+          "title": "京都國際漫畫博物館與中京藝廊散策",
+          "scope": "nearby-cultural",
+          "detail": "在 18°C 暖陽下往北步行 5 分鐘，探索京都獨具個性的當代文化地標。"
+        }
+      ],
+      "insiderTip": "十月週末客房與 Mr. Maurice's 露台席次請提前至少 2 個月預訂，尤以 10 月 22 日時代祭前後最為搶手。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 8–17°C 日子與京都極盛紅葉，搭配樓下直通地鐵的都會樞紐優勢相得益彰。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬京都古寺燃起緋紅楓海，樓下的烏丸御池地鐵站讓您輕鬆直奔南禪寺、東福寺與嵐山，徹底避開塞車公車。入夜後則可在 Kōsa 與溫潤原木大廳感受熱絡暖意。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨地鐵直奔南禪寺與永觀堂賞楓",
+          "scope": "nearby-cultural",
+          "detail": "直接自樓下搭乘東西線，開門時分搶先抵達京都最負盛名的緋紅楓剎。"
+        },
+        {
+          "title": "秋夜塔可、梅茲卡爾酒與大廳 DJ",
+          "scope": "on-property",
+          "detail": "入夜後暫別莊嚴古寺，於溫暖燈光、輕快節奏與濃郁風味中徹底放鬆。"
+        },
+        {
+          "title": "Stumptown 中庭秋日咖啡",
+          "scope": "on-property",
+          "detail": "在 10°C 清冽晨間手捧現萃義式咖啡，欣賞新風館中庭漸次轉紅的秋葉。"
+        }
+      ],
+      "insiderTip": "十一月中旬請提前 4 至 6 個月訂房；若對烏丸通車流聲較敏感，建議指定面向中庭的客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合節慶中庭點燈、熱鬧的歲末餐酒與便捷的冬日地鐵交通。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "新風館中央中庭點亮溫馨冬日燈海，京都 Ace 酒店亦舉辦聖誕市集、DJ 之夜並於 Mr. Maurice's 推出節慶晚宴。12 月 31 日夜裡，京都市中心迴盪著莊嚴的除夜之鐘。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mr. Maurice's 歲末義式節慶饗宴",
+          "scope": "on-property",
+          "detail": "以柴火窯烤料理、冬季松露與熱絡氛圍歡慶歲末佳節。"
+        },
+        {
+          "title": "新風館與寺町通冬日選物採購",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳即可挑揀極具品味的京都設計禮品與職人手作。"
+        },
+        {
+          "title": "跨年夜大廳倒數與古寺除夜之鐘",
+          "scope": "on-property",
+          "detail": "先於酒店享受節慶音樂，午夜前再步行至鄰近古剎聆聽除夜之鐘。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 8–22 日）氣氛歡愉、人潮較少，且能以跨年前較親民的房價獨享節慶中庭燈海。"
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 13,
+  "hotelName": "Mandarin Oriental, Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Rising across floors 30–38 of Nihonbashi Mitsui Tower above Tokyo's historic merchant quarter, Forbes Five-Star Mandarin Oriental, Tokyo is a culinary powerhouse housing Signature, Sense, 8-seat Tapas Molecular Bar, The Pizza Bar on 38th, and Sushi Shin by Miyakawa alongside its sky-high 37th-floor Spa. Its elevated perch peaks during Nihonbashi's illuminated sakura spring and golden autumn, while dry winter skies reveal crystal-clear Mt. Fuji views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver razor-sharp Mt. Fuji views from the 38th-floor Oriental Lounge and K'shiki alongside calm post-holiday dining.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-capped Mt. Fuji directly from west-facing suites and the 37th-floor Spa vitality pools. Historic Fukutoku Shrine right downstairs welcomes New Year Hatsumode prayers for good fortune.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "8-Seat Theatrical Dinner at Tapas Molecular Bar",
+          "scope": "on-property",
+          "detail": "Experience avant-garde molecular gastronomy crafted live across two nightly seatings (ages 12+)."
+        },
+        {
+          "title": "37th-Floor Spa Vitality Pool & Dry Sauna",
+          "scope": "on-property",
+          "detail": "Soak above the winter Tokyo skyline in floor-to-ceiling thermal pools (note: no lap pool)."
+        },
+        {
+          "title": "Nihonbashi Heritage & Mitsukoshi Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly downstairs to visit Fukutoku Shrine and Japan's oldest luxury department store, Nihonbashi Mitsukoshi."
+        }
+      ],
+      "insiderTip": "Note that Mandarin Oriental, Tokyo does not have a swimming lap pool—its 37th-floor Spa shines instead for sky-high thermal vitality pools, saunas, and treatments."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) maintain peak Mt. Fuji clarity and offer the year's easiest reservations at the coveted 8-seat Pizza Bar on 38th and Sushi Shin by Miyakawa.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Oriental Lounge serves seasonal winter strawberry afternoon tea overlooking Tokyo Skytree, while Sushi Shin by Miyakawa highlights peak winter Hokkaido seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "8-Seat Omakase at The Pizza Bar on 38th",
+          "scope": "on-property",
+          "detail": "Reserve via concierge for Tokyo's most celebrated wood-fired omakase pizza counter."
+        },
+        {
+          "title": "Weekend Dim Sum Brunch at Sense",
+          "scope": "on-property",
+          "detail": "Savor handcrafted Cantonese dim sum and fine teas on the 37th floor facing Tokyo Skytree."
+        }
+      ],
+      "insiderTip": "Email the concierge at least 60 days ahead if you want seats at The Pizza Bar on 38th or Tapas Molecular Bar."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) kick off the Nihonbashi Sakura Festival right outside the tower with pink-lit Edo streets and artisanal food stalls.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-March launches the beloved Nihonbashi Sakura Festival directly downstairs along Edo Sakura-dori and COREDO Muromachi, turning historic stone facades soft pink at dusk.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Edo Sakura-dori Evening Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly outside Mitsui Tower beneath blooming cherry trees and pink-lit historic columns."
+        },
+        {
+          "title": "Spring French Tasting at Signature",
+          "scope": "on-property",
+          "detail": "Dine 37 floors above Nihonbashi on refined contemporary French cuisine."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, and request a west-facing room for Imperial Palace and Mt. Fuji views."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura along Nihonbashi's historic avenues and effortless walking access to Tokyo Station and Ginza.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms along Edo Sakura-dori and the Sumida River, while The Mandarin Oriental Gourmet Shop downstairs showcases spring sakura pastries and Kumo cloud cakes.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Signature Kumo Cake at The Gourmet Shop",
+          "scope": "on-property",
+          "detail": "Arrive early at the ground-floor café to snag the limited-daily seasonal Kumo cloud-shaped pastry."
+        },
+        {
+          "title": "Mitsui Memorial Museum Spring Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Step next door into the historic 1929 Mitsui Main Building to view National Treasure tea-ceremony art."
+        }
+      ],
+      "insiderTip": "Use the hotel's direct underground connection to Mitsukoshimae Station (Ginza and Hanzomon lines) to zip across Tokyo in minutes."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes strolling Nihonbashi's centuries-old craft shops and historic river bridges effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mild May skies invite exploring Nihonbashi's 300-year-old washi paper, knife, and dashi ateliers on foot, followed by live jazz at the 37th-floor Mandarin Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nihonbashi Artisan Craft & Dashi Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit historic Edo-era purveyors like Ozu Washi, Kiya knives, and Ninben dashi within 5 minutes."
+        },
+        {
+          "title": "Evening Live Jazz at Mandarin Bar",
+          "scope": "on-property",
+          "detail": "Sip Japanese-botanical cocktails to live jazz performed Monday through Saturday 37 floors up."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm dining counters and easy spa appointments."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) often veil the 38th-floor windows in clouds, though direct underground subway access keeps commuting dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct underground tunnels link Nihonbashi Mitsui Tower to Mitsukoshimae Station, COREDO Muromachi, and Nihonbashi Mitsukoshi completely umbrella-free.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Spa at Mandarin Oriental Time Ritual",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon in sky-high treatment suites with bespoke holistic therapies and vitality pools."
+        },
+        {
+          "title": "Indoor Art Aquarium Museum & Mitsukoshi",
+          "scope": "nearby-cultural",
+          "detail": "Explore Nihonbashi's indoor cultural complexes and food halls completely sheltered from June rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing coveted counter seats at The Pizza Bar on 38th noticeably easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though Nihonbashi's ECO EDO goldfish-and-yukata summer traditions add local charm.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Nihonbashi celebrates its annual ECO EDO Nihonbashi festival from July through August, decorating streets with chiming wind-bells (furin), goldfish lanterns, and chilled summer sweets.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ECO EDO Nihonbashi Wind-Bell Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the shaded Fukutoku Shrine forest path lined with hundreds of chiming glass Edo wind-bells."
+        },
+        {
+          "title": "Summer Italian Lunch at K'shiki",
+          "scope": "on-property",
+          "detail": "Cool down 38 floors up with handmade pasta and panoramic views across Tokyo."
+        }
+      ],
+      "insiderTip": "Use the underground Mitsukoshimae passageways during midday July heat to reach Ginza and Tokyo Station in air-conditioned comfort."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the hotel's nine dining venues into a cool indoor gastronomic retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "With Nihonbashi's financial offices quiet during mid-August Obon, the 37th-floor Spa and Oriental Lounge offer serene air-conditioned refuge.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Omakase at Sushi Shin by Miyakawa",
+          "scope": "on-property",
+          "detail": "Indulge in precision Edomae sushi on the 38th floor with chilled regional sake."
+        },
+        {
+          "title": "Afternoon Tea at Oriental Lounge",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with seasonal fruit pastries and 20+ artisanal teas overlooking Tokyo."
+        }
+      ],
+      "insiderTip": "Book a Mandarin Grand Room for spacious corner seating areas and soaking tubs with skyline views."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Sense's Mid-Autumn mooncakes and autumn menus shine indoors.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Sense celebrates Mid-Autumn Festival with refined Cantonese specialties and mooncakes, while Signature introduces early-autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cantonese Autumn Dinner at Sense",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Cantonese delicacies and rare Chinese teas overlooking the glowing Tokyo Skytree."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces on rainy September afternoons 15 minutes away."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts if planning Shinkansen departures from nearby Tokyo Station (an 8-minute walk or 3-minute taxi)."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) restores clear Mt. Fuji visibility and makes exploring historic Nihonbashi and Ginza effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Nihonbashi's historic stone bridges and artisan streets, while Signature and Tapas Molecular Bar unveil rich autumn tasting menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Gastronomy at Signature",
+          "scope": "on-property",
+          "detail": "Pair contemporary French autumn courses with rare cellar vintages 37 floors above Nihonbashi."
+        },
+        {
+          "title": "Nihonbashi River Cruise & Bridge Walk",
+          "scope": "nearby-cultural",
+          "detail": "Board a historic boat from Nihonbashi Pier 5 minutes away to cruise Tokyo's canals in crisp sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury leisure and business travel in Tokyo."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden ginkgo foliage, crystal-clear Mt. Fuji views, and early winter illuminations across Nihonbashi and Marunouchi.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Clear, low-humidity skies frame snow-dusted Mt. Fuji from the 38th floor, while Nihonbashi's historic avenues and neighboring Marunouchi switch on their champagne-gold winter lights.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Afternoon Tea at Oriental Lounge",
+          "scope": "on-property",
+          "detail": "Savor seasonal chestnut and autumn-fruit pastries while watching crisp sunsets over the city."
+        },
+        {
+          "title": "Nihonbashi to Marunouchi Foliage & Light Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west through golden ginkgo avenues and sparkling evening illuminations."
+        }
+      ],
+      "insiderTip": "Request a west-facing Deluxe Premier Room in November to watch sunsets silhouette snow-capped Mt. Fuji."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver razor-sharp Mt. Fuji clarity, festive menus at Tapas Molecular Bar (Dec 18–Jan 3), and sparkling Nihonbashi lights.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The hotel celebrates Festive Season with special holiday menus across Signature, Sense, and Tapas Molecular Bar (festive seating Dec 18–Jan 3), plus artisanal holiday cakes at The Gourmet Shop.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Molecular Menu at Tapas Molecular Bar",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve with an exclusive holiday molecular tasting menu."
+        },
+        {
+          "title": "Clear-Sky Winter Breakfast at K'shiki",
+          "scope": "on-property",
+          "detail": "Start cloudless December mornings 38 floors up with panoramic views of snow-draped Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive illuminations and crisp Mt. Fuji views before December 23–31 peak holiday rates."
+    }
+  }
+}

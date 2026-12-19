@@ -1,0 +1,493 @@
+{
+  "hotelId": 22,
+  "hotelName": "東京康萊德酒店 (Conrad Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "聳立於汐留並俯瞰江戶時期濱離宮恩賜庭園與東京灣、距銀座步行約10分鐘，東京康萊德酒店（Conrad Tokyo）將寬敞套房與水月水療中心（Mizuki Spa）25公尺採光泳池、28樓 TwentyEight 酒吧酒廊、法式餐廳 Collage、中餐 China Blue 與日式餐廳 Kazahana 相結合；海灣地段在春櫻與秋楓時節最盛，乾燥冬日則可享海灣景致與跨年派對。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來 TwentyEight 東京灣與彩虹大橋景致、水月水療晨間時光與假期後較平穩人潮。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "海灣景客房正下方濱離宮恩賜庭園於一月二日至三日舉行傳統新年放鷹示範，Kazahana 呈獻冬日懷石，TwentyEight 亦推出季節草莓下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "水月水療中心 25 公尺泳池與熱浴設施",
+          "scope": "on-property",
+          "detail": "於29樓暢遊後，在檜木桑拿與活力池中暖身。"
+        },
+        {
+          "title": "China Blue 粵式冬日晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰東京灣與彩虹大橋燈火，品味精緻粵菜與珍稀茶飲。"
+        },
+        {
+          "title": "濱離宮恩賜庭園新年散步與抹茶",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘，於松林環抱的潮入池茶屋品嚐抹茶。"
+        }
+      ],
+      "insiderTip": "建議優先挑選海灣景（Bay View）客房，可俯瞰濱離宮恩賜庭園與彩虹大橋，市景房則面向汐留商辦大樓。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供清晰海灣視野、下方濱離宮油菜花海與從容的 Collage 餐飲。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "二月下旬酒店下方濱離宮恩賜庭園約30萬株金黃油菜花與早開梅花綻放，自海灣景套房即可欣賞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "濱離宮恩賜庭園金黃油菜花散步",
+          "scope": "nearby-cultural",
+          "detail": "下樓步行即可穿梭於油菜花田與汐留摩天樓交織的景致中。"
+        },
+        {
+          "title": "Collage 現代法式晚宴",
+          "scope": "on-property",
+          "detail": "於28樓品味創意當代法式料理與精選葡萄酒。"
+        }
+      ],
+      "insiderTip": "若希望享有行政酒廊早餐、下午茶與晚間飲品禮遇，可考慮37樓行政海灣景客房。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓下方濱離宮兼具油菜花與櫻花，步行約10分鐘即可抵達銀座。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月下旬酒店下方濱離宮恩賜庭園可見金黃油菜花與櫻花同框的春日景致。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約15分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "濱離宮恩賜庭園櫻花與油菜花散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘，欣賞粉紅櫻花與金黃油菜花相映。"
+        },
+        {
+          "title": "TwentyEight 春季下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰春意海濱庭園，享用季節糕點與康萊德小熊。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬海灣景客房熱門，建議提前4至6個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來濱離宮八重櫻，並可自庭園碼頭搭水上巴士前往淺草。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "重瓣八重櫻讓濱離宮賞櫻期延續至四月中旬，住客亦可自庭園碼頭搭乘隅田川水上巴士前往淺草。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "濱離宮碼頭搭乘水上巴士前往淺草",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘至碼頭，沿隅田川航行於春景橋樑之間。"
+        },
+        {
+          "title": "銀座與歌舞伎座午後行程",
+          "scope": "nearby-cultural",
+          "detail": "往北步行約12分鐘進入銀座，逛逛旗艦店並體驗單幕歌舞伎。"
+        }
+      ],
+      "insiderTip": "築地場外市場距此步行約12分鐘，適合安排清晨海鮮早餐後再回海灣套房休息。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的海濱春日展現濱離宮綠意與牡丹花姿，晚間 TwentyEight 亦有現場音樂。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月初至中旬濱離宮牡丹園綻放色彩，晚間 TwentyEight 自19:20起亦提供現場酒廊音樂。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約15分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "TwentyEight 現場音樂與調酒",
+          "scope": "on-property",
+          "detail": "俯瞰彩虹大橋，伴隨現場音樂品嚐手工調酒。"
+        },
+        {
+          "title": "Kazahana 壽司與鐵板燒",
+          "scope": "on-property",
+          "detail": "俯瞰翠綠海濱庭園，享用春旬日式海鮮與和牛。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的水月水療與餐飲時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響海濱散步，但地下通道直通汐留站與新橋站讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下通道直接連接汐留站（大江戶線與百合海鷗號）及新橋站，雨天無須撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "水月水療中心雨日護理",
+          "scope": "on-property",
+          "detail": "於29樓體驗私人泡湯套房、檜木按摩與25公尺泳池。"
+        },
+        {
+          "title": "Cerise 週末甜點自助吧",
+          "scope": "on-property",
+          "detail": "於28樓明亮空間享用季節主題糕點。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，希爾頓榮譽客會（Hilton Honors）高階會員升等海灣景套房的機會相對較佳。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣銀座逛街、室內泳池與晚間海灣景致。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "TwentyEight 推出夏日熱帶果物下午茶，China Blue 亦呈獻冰涼夏旬粵式麵食與海鮮。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "TwentyEight 晚間海景調酒",
+          "scope": "on-property",
+          "detail": "於28樓搭配現場音樂與冰涼特調，欣賞東京灣夏夜。"
+        },
+        {
+          "title": "豐洲 teamLab Planets 行程",
+          "scope": "nearby-cultural",
+          "detail": "自樓下汐留站搭乘百合海鷗號前往豐洲體驗數位藝術。"
+        }
+      ],
+      "insiderTip": "七月正午高溫時段可利用汐留至新橋地下通道往返。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，28至37樓則提供涼爽海濱避暑。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間汐留商辦區較為安靜，25公尺室內泳池與37樓行政酒廊氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37樓行政酒廊全日避暑",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於酒廊享用冰涼飲品、輕食與東京灣全景。"
+        },
+        {
+          "title": "29樓室內泳池與冷水舒緩",
+          "scope": "on-property",
+          "detail": "於室內泳池暢遊，俯瞰夏日海灣天際線。"
+        }
+      ],
+      "insiderTip": "八月正午往返銀座（車程約5分鐘）建議搭乘計程車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但 China Blue 中秋餐飲與秋季特展增添看頭。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "China Blue 於中秋時節推出精緻粵菜，Kazahana 亦加入初秋菇蕈與沿岸魚鮮。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約15分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "China Blue 初秋粵式晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰霧氣海灣，搭配佳釀品味當令粵菜。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約15分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月遇颱風預報時，百合海鷗號或水上巴士行程建議保留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓下方濱離宮波斯菊花海與銀座散步十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月海灣景客房正下方濱離宮恩賜庭園綻放粉白秋波斯菊，Collage 與 Kazahana 亦推出秋季套餐。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "濱離宮恩賜庭園秋波斯菊散步",
+          "scope": "nearby-cultural",
+          "detail": "下樓步行約5分鐘，於摩天樓映襯下欣賞秋花。"
+        },
+        {
+          "title": "Collage 秋季法式美饌",
+          "scope": "on-property",
+          "detail": "於28樓搭配酒窖佳釀，享用現代法式秋旬套餐。"
+        }
+      ],
+      "insiderTip": "十月為銀座與汐留旅遊旺季，海灣景客房建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日讓下方濱離宮染上紅楓與金黃銀杏，海灣視野亦清晰。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "自28至37樓可俯瞰下方濱離宮潮入池畔紅楓與金黃銀杏，銀座旗艦店亦於月中旬起陸續點亮冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "濱離宮恩賜庭園紅葉與茶屋",
+          "scope": "nearby-cultural",
+          "detail": "欣賞紅楓倒映於江戶潮入池後，步行前往銀座。"
+        },
+        {
+          "title": "Kazahana 秋季懷石料理",
+          "scope": "on-property",
+          "detail": "俯瞰清爽晚間海灣，品味秋旬海產與菇蕈。"
+        }
+      ],
+      "insiderTip": "十一月若想同時捕捉濱離宮秋色與彩虹大橋夕照，可留意高樓層海灣景套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來清晰海灣景致、十二月十八日至二十六日聖誕晚宴與跨年香檳派對。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月十八日至二十六日 China Blue、TwentyEight 與 Cerise 推出聖誕限定晚宴，十二月三十一日則於 TwentyEight 舉行白中白香檳跨年派對，China Blue 亦舉辦唐培里儂假面跨年活動。",
+      "oneTimeEvents": [
+        {
+          "title": "TwentyEight 跨年派對 (Countdown Party at TwentyEight)",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "於28樓舉行的跨年活動，包含瑞納特白中白香檳（Ruinart Blanc de Blancs）暢飲與現場音樂。"
+        },
+        {
+          "title": "China Blue 假面跨年派對 (Masquerade Countdown Party at China Blue)",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "於中餐廳舉行的坐席假面跨年活動，包含唐培里儂香檳暢飲（限20歲以上）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "China Blue 或 TwentyEight 節慶聖誕晚宴",
+          "scope": "on-property",
+          "detail": "十二月二十四日至二十五日享用節慶套餐、香檳與限量康萊德小熊。"
+        },
+        {
+          "title": "俯瞰東京灣跨年倒數",
+          "scope": "on-property",
+          "detail": "於 28 樓高空遠眺彩虹大橋，以香檳迎接 2027 年。"
+        }
+      ],
+      "insiderTip": "跨年派對靠窗席位較熱門，建議提早預約；十二月上旬至中旬房價則較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

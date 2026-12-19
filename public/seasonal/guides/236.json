@@ -1,0 +1,457 @@
+{
+  "hotelId": 236,
+  "hotelName": "SHIGUCHI",
+  "city": "Niseko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "Conceived by Shouya Grigg in a secluded Hanazono forest clearing, SHIGUCHI is a gallery-stay of five meticulously restored 150-year-old kominka villas, each featuring museum-grade art and a private natural stone and hinoki onsen fed by pure volcanic spring water. Anchored by Chef Sato's French-Hokkaido dining at SOMOZA and the Godai-inspired SHIGUCHI SPA, it shines across deep winter snows, cool summer harvests, and golden October birches.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero snowy days (-10 to -2C, high snowfall) cocoon the five ancient kominka villas in deep powder with steaming pure volcanic onsen.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Two meters of pristine January powder silence the surrounding forest while pure, undiluted SOMOZA volcanic hot-spring water steams in each villa's private stone-and-hinoki bath and winter Hokkaido ingredients anchor SOMOZA's dining room.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Pure-Source Volcanic Onsen Soak",
+          "scope": "on-property",
+          "detail": "Sink into undiluted geothermal spring water framed by ancient cypress beams and silent falling snow."
+        },
+        {
+          "title": "Winter French-Hokkaido Tasting at SOMOZA",
+          "scope": "on-property",
+          "detail": "Dine on Chef Sato's creative winter courses in a 150-year-old relocated kominka overlooking the snowy valley."
+        },
+        {
+          "title": "Private Chauffeured Skiing at Hanazono",
+          "scope": "concierge-access",
+          "detail": "Take a short private transfer to Niseko Hanazono Resort for untracked January tree-run powder."
+        }
+      ],
+      "insiderTip": "With only five freestanding kominka villas (Earth, Water, Fire, Wind, and Sky), book January stays 9-12 months ahead and arrange private airport transfers."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, deep-winter weather (-10 to -1C, high snowfall) pairs bottomless Niseko powder with intimate tea ceremonies and Godai spa rituals.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Deep winter snowbanks frame the sculptural architecture while SOMOZA's minimalist steel tea room hosts contemporary tea rituals and the subterranean gallery showcases ancient Jomon pottery and contemporary Japanese craft.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Contemporary Tea Ceremony in SOMOZA's Steel Tea Room",
+          "scope": "on-property",
+          "detail": "Experience a meditative modern tribute to Japanese tea traditions surrounded by snow-covered woods."
+        },
+        {
+          "title": "Godai Five-Elements Ritual at SHIGUCHI SPA",
+          "scope": "on-property",
+          "detail": "Restore ski-weary muscles with bespoke therapies inspired by earth, water, fire, wind, and the void."
+        },
+        {
+          "title": "Guided Backcountry Snowshoeing",
+          "scope": "concierge-access",
+          "detail": "Explore silent winter birch trails directly from the estate with a private naturalist guide."
+        }
+      ],
+      "insiderTip": "Set aside an unhurried afternoon to explore SOMOZA's subterranean art gallery and each villa's curated library of books, vinyl, and Japanese crafts."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier winter days (-6 to 3C, moderate snowfall) reveal dramatic Mount Yotei vistas, spring skiing, and calmer villa availability.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Bluebird March mornings illuminate the timber engawa corridors and valley views while Hanazono's slopes offer soft spring snow and minimal lift lines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Morning Skiing at Hanazono",
+          "scope": "concierge-access",
+          "detail": "Enjoy sunny spring groomers and panoramic volcanic views before returning to SHIGUCHI's quiet forest."
+        },
+        {
+          "title": "Private Yoga & Meditation Session",
+          "scope": "on-property",
+          "detail": "Practice guided mindfulness in your open-plan shoji-partitioned kominka bathed in bright winter-spring light."
+        },
+        {
+          "title": "Niseko Distillery & Sake Brewery Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a short afternoon drive to taste small-batch Hokkaido craft gin, whisky, and spring-pressed sake."
+        }
+      ],
+      "insiderTip": "March offers a compelling value drop from peak January-February rates while retaining deep snow around your private outdoor bath."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow and muddy forest trails (-1 to 9C, moderate rain) coincide with Hanazono ski lift closures on April 11.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "As Hanazono's ski season concludes in early April, SHIGUCHI becomes a deeply quiet artist's retreat ideal for pure onsen immersion, reading, and early-spring Hokkaido cuisine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "All-Day Private Kominka & Onsen Immersion",
+          "scope": "on-property",
+          "detail": "Unplug in utter off-season stillness, alternating between your hinoki-and-stone bath and curated art library."
+        },
+        {
+          "title": "Spring-Transition Dinner at SOMOZA",
+          "scope": "on-property",
+          "detail": "Taste the first wild mountain sprouts and cold-water Hokkaido seafood of spring."
+        }
+      ],
+      "insiderTip": "Treat April as a self-contained art, spa, and gastronomy hideaway—confirm SOMOZA's seasonal schedule when booking shoulder-season dates."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings late valley cherry blossoms, though high mountain trails remain snowbound.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Late Hokkaido sakura bloom in early-to-mid May around Kutchan and Makkari against a snowcapped Mount Yotei, while fresh green asparagus debuts at SOMOZA.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Yotei Sakura & Scenic Foothills Drive",
+          "scope": "concierge-access",
+          "detail": "Tour blooming cherry groves in Kutchan and Makkari framed by lingering volcanic snow."
+        },
+        {
+          "title": "Spring Asparagus & Valley-View Lunch at SOMOZA",
+          "scope": "on-property",
+          "detail": "Savor sweet local asparagus and delicate French-Hokkaido plates as the forest awakens."
+        }
+      ],
+      "insiderTip": "Rent a car in May to explore Otaru, Yoichi, and Lake Toya while enjoying peaceful off-season villa availability."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry forest days (9 to 20C, low rain) escape mainland Japan's monsoon with lush emerald birches and al fresco terrace dining.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Hokkaido's dry June opens SOMOZA's panoramic al fresco terrace overlooking the green valley, paired with crisp 10C mornings for outdoor soaking and Shiribetsu River rafting.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Al Fresco Terrace Dining at SOMOZA",
+          "scope": "on-property",
+          "detail": "Enjoy Chef Sato's seasonal French-Hokkaido menu outdoors with sweeping views of emerald valley and peaks."
+        },
+        {
+          "title": "Shiribetsu River Spring Rafting",
+          "scope": "concierge-access",
+          "detail": "Navigate clear, snowmelt-fed rapids through silent birch valleys with a private local guide."
+        },
+        {
+          "title": "Morning Birdsong & Volcanic Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in crisp June morning air surrounded by blooming forest undergrowth and birdsong."
+        }
+      ],
+      "insiderTip": "June is a hidden gem for escaping Tokyo and Kyoto's rainy season at far calmer rates while enjoying cool soaking temperatures."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) offer a serene alpine sanctuary with peak summer uni and cool forest nights.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "July unlocks Shakotan Peninsula's legendary summer sea urchin (uni) harvest, blooming wildflower meadows, and Bruce Munro's Mountain Lights illumination minutes away at Hanazono.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shakotan Peninsula Coastal & Uni Day Trip",
+          "scope": "concierge-access",
+          "detail": "Drive 70 minutes northwest for cobalt-blue sea cliffs and coastal fishing-village sea urchin lunches."
+        },
+        {
+          "title": "Summer Harvest Tasting at SOMOZA",
+          "scope": "on-property",
+          "detail": "Indulge in peak summer Hokkaido produce, sweet uni, and natural wines on the open-air valley terrace."
+        },
+        {
+          "title": "Evening Gondola Over Hanazono Mountain Lights",
+          "scope": "nearby-cultural",
+          "detail": "Ride 10 minutes to Hanazono after dusk to glide above 180,000 illuminated fiber-optic stems."
+        }
+      ],
+      "insiderTip": "Keep sliding shoji and screen doors closed after dusk in summer so forest moths are not drawn to your illuminated kominka."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Refreshing mountain warmth (15 to 25C, moderate rain) makes SHIGUCHI an idyllic summer retreat for art, hiking, and cool twilight soaking.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak summer sweet corn, Yubari melons, and Niseko tomatoes star at SOMOZA, while crisp 16C forest nights keep each villa's private volcanic bath inviting even in mid-August.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Hike to Shinsen-numa Subalpine Marsh",
+          "scope": "concierge-access",
+          "detail": "Walk wooden boardwalks through misty alpine wetlands surrounded by Niseko's volcanic peaks."
+        },
+        {
+          "title": "Godai Summer Renewal at SHIGUCHI SPA",
+          "scope": "on-property",
+          "detail": "Rebalance after mountain hikes with botanical oils and meditative bodywork."
+        },
+        {
+          "title": "Starlit Private Volcanic Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind in pure mineral water as forest temperatures dip to a refreshing 16C."
+        }
+      ],
+      "insiderTip": "Plan arrival by 3 PM to enjoy a leisurely tea ceremony and forest soak before your evening tasting at SOMOZA."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) deliver Hokkaido's bountiful autumn harvest, Yoichi winery tours, and serene villa privacy.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Hokkaido's autumn harvest arrives with fresh salmon roe, pumpkins, wild mushrooms, and Yoichi grape harvests just as crisp soaking temperatures return.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yoichi Wine Country & Nikka Whisky Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private driver 60 minutes north to visit boutique Pinot Noir wineries and Nikka's historic distillery."
+        },
+        {
+          "title": "Autumn Harvest Tasting at SOMOZA",
+          "scope": "on-property",
+          "detail": "Pair Chef Sato's early-autumn Hokkaido dishes with rare local Yoichi wines."
+        },
+        {
+          "title": "Private Gallery & Tea Room Afternoon",
+          "scope": "on-property",
+          "detail": "Spend a tranquil September afternoon exploring ancient ceramics and contemporary crafts in SOMOZA's gallery."
+        }
+      ],
+      "insiderTip": "September is a dream month for wine-and-art travelers—pair Yoichi's harvest season with SHIGUCHI's quietest luxury rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, invigorating days (3 to 14C, moderate rain) bathe SHIGUCHI's surrounding birch forest in luminous gold and crimson foliage.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Peak koyo foliage turns the forest around the five kominka villas radiant gold in mid-October, paired with crisp 5C evenings for steaming volcanic baths and autumn mushroom menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Golden Birch Foliage Volcanic Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in pure mineral spring water while yellow birch leaves drift past your private stone-and-hinoki bath."
+        },
+        {
+          "title": "Niseko Panorama Line Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Wind over the mountain pass past glowing red rowan trees, golden birches, and steaming volcanic vents."
+        },
+        {
+          "title": "Autumn Mushroom & Game Dinner at SOMOZA",
+          "scope": "on-property",
+          "detail": "Celebrate peak autumn with wild Hokkaido mushrooms, seasonal game, and fine red wines."
+        }
+      ],
+      "insiderTip": "Book October 5-20 well in advance for peak birch foliage; note that the Niseko Panorama Line closes for winter in late October."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn foliage gone and ski lifts closed until November 28.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Bare birch trunks and early snow flurries create a stark, poetic wabi-sabi backdrop as the estate prepares for winter ski season.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Wabi-Sabi Kominka & Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Retreat from sleety November weather into warm timber interiors, steaming volcanic baths, and curated books."
+        },
+        {
+          "title": "Early-Winter Tasting at SOMOZA",
+          "scope": "on-property",
+          "detail": "Enjoy warming broths, root vegetables, and cold-water Hokkaido seafood in serene privacy."
+        }
+      ],
+      "insiderTip": "Skip November if you want skiing or foliage; winter snow tires are mandatory on all Hokkaido rental cars by early November."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) blanket the kominka roofs in fresh powder and open Hanazono's ski slopes.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh December snow transforms the five kominka villas into a monochrome winter painting as Hanazono ski lifts operate daily and winter crab and Hokkaido wagyu anchor festive menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Season Powder Skiing at Hanazono",
+          "scope": "concierge-access",
+          "detail": "Take a short private transfer to Hanazono's slopes for fresh December powder turns."
+        },
+        {
+          "title": "Festive Winter Tasting at SOMOZA",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Hokkaido crab, wagyu, and celebratory champagnes."
+        },
+        {
+          "title": "Snowy Nighttime Soak in Your Private Onsen",
+          "scope": "on-property",
+          "detail": "Watch silent December snow accumulate on dark volcanic rocks from the warmth of your pure-source bath."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-15) offers calmer availability and lower rates before Christmas-to-New-Year's peak pricing kicks in."
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 6,
+  "hotelName": "The Capitol Hotel Tokyu",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Designed by Kengo Kuma with soaring hinoki-wood kumiko latticework directly beside sacred Hie Shrine in Nagatacho, Forbes Five-Star The Capitol Hotel Tokyu blends serene Japanese architecture with water-garden kaiseki at Suiren, Chinese dining at Star Hill, and Carju Raja Tiado spa. Its calm, leafy sanctuary peaks during spring blossoms and autumn foliage, while direct four-line subway access makes it effortlessly navigable year-round.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) pair tranquil Hatsumode visits to adjacent Hie Shrine with warming Vital Spa salt baths and winter kaiseki at Suiren.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Adjacent Hie Shrine—guardian shrine of Edo Castle—welcomes New Year's Hatsumode worshippers through its vermilion torii tunnel. Inside, Japanese Restaurant Suiren serves winter kaiseki overlooking its tranquil water garden.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hie Shrine Winter Hatsumode Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside the hotel to ascend the peaceful vermilion torii path of historic Hie Shrine."
+        },
+        {
+          "title": "Carju Raja Tiado Vital Spa & Saishoku Kenbi",
+          "scope": "on-property",
+          "detail": "Warm up in the mineral-rich salt bath before an aromatic Japanese oil massage and hotel lunch (closed Mondays)."
+        },
+        {
+          "title": "Winter Kaiseki & Teppanyaki at Suiren",
+          "scope": "on-property",
+          "detail": "Dine beside the serene pond garden on seasonal winter seafood and prime Wagyu."
+        }
+      ],
+      "insiderTip": "Request a Club Floor room (27th–29th floor) for access to The Capitol Lounge, offering peaceful skyline views and evening cocktails."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded luxury, seasonal Strawberry Selection desserts at ORIGAMI, and crisp views of Mt. Fuji from upper floors.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Lounge ORIGAMI launches its beloved seasonal Strawberry Selection parfaits and afternoon teas framed by Kengo Kuma's timber lobby, while Star Hill serves warming shark-fin soba and Cantonese winter classics.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Strawberry Selection at Lounge ORIGAMI",
+          "scope": "on-property",
+          "detail": "Sample seasonal Japanese strawberry pastries and percolator coffee overlooking the garden pond."
+        },
+        {
+          "title": "15th-Floor Indoor Pool & Fitness Club",
+          "scope": "on-property",
+          "detail": "Swim in the sunlit 20-meter indoor pool overlooking Nagatacho's quiet greenery."
+        }
+      ],
+      "insiderTip": "Take home ORIGAMI's famous signature banana bread from the pastry counter—it frequently sells out by late afternoon."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Akasaka, Benkeibashi Moat, and Chidorigafuchi.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry trees along the outer palace moat at Benkeibashi (10 minutes away) and Akasaka Sacas begin blooming in late March, while Suiren's spring kaiseki highlights bamboo shoots and sea bream.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Benkeibashi & Akasaka Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to see weeping cherry trees reflected in the historic Edo castle moat."
+        },
+        {
+          "title": "The Capitol Afternoon Tea at ORIGAMI",
+          "scope": "on-property",
+          "detail": "Enjoy spring wagashi and French pastries served on artisanal Suruga bamboo-craft stands."
+        }
+      ],
+      "insiderTip": "Use the direct basement connection to Kokkai-gijidomae and Tameike-Sanno stations (4 subway lines) to reach Ginza, Shibuya, and Roppongi in minutes."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Nagatacho and Akasaka alongside serene water-garden dining at Suiren.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Blossoms peak across Hie Shrine's hilltop approach and nearby Chidorigafuchi Moat in early April, while Nagatacho's diplomatic-district calm keeps the hotel blissfully tranquil.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Suiren Private Pond-View Kaiseki",
+          "scope": "on-property",
+          "detail": "Reserve a water-garden-facing private room for spring kaiseki surrounded by fresh greenery."
+        },
+        {
+          "title": "Suntory Museum of Art & Roppongi Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi to Tokyo Midtown's acclaimed Japanese art museum and sakura promenade."
+        }
+      ],
+      "insiderTip": "Book April rooms 4 to 6 months ahead, and request a room facing Hie Shrine's lush forest canopy for a serene green outlook."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, pleasant weather (16 to 24°C, moderate rain) highlights vibrant emerald greenery around Hie Shrine once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Lush May foliage envelops the hotel's bamboo-and-water garden, making morning walks through Hie Shrine and classic ORIGAMI breakfasts overlooking the pond especially peaceful.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "All-Day Dining ORIGAMI Classic Breakfast",
+          "scope": "on-property",
+          "detail": "Savor the hotel's iconic fluffy German apple pancake or Japanese breakfast beside the sunlit pond."
+        },
+        {
+          "title": "The Capitol Bar Evening Whisky",
+          "scope": "on-property",
+          "detail": "Unwind in the intimate, wood-paneled bar with rare Japanese whiskies and seasonal fruit cocktails."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Nagatacho streets and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor walking, though adjacent Hie Shrine's historic Sanno Matsuri festival brings rare cultural vibrancy.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Adjacent Hie Shrine celebrates the Sanno Matsuri in mid-June—one of Tokyo's three great Edo festivals—with traditional kagura dances, tea ceremonies, and festive lanterns right beside the hotel.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hie Shrine Sanno Matsuri Cultural Events",
+          "scope": "nearby-cultural",
+          "detail": "Step next door in mid-June to experience sacred Shinto rituals, folk dances, and traditional market stalls."
+        },
+        {
+          "title": "Rainy-Day Carju Raja Tiado Spa Retreat",
+          "scope": "on-property",
+          "detail": "Escape June downpours with a mineral salt bath and aromatic Japanese oil body treatment."
+        }
+      ],
+      "insiderTip": "Use the hotel's direct underground subway access to stay completely dry while commuting across Tokyo during June rains."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday exploring taxing, favoring air-conditioned dining at Star Hill, Suiren, and nearby museums.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled summer noodle specials at ORIGAMI and refreshing summer kaiseki at Suiren offer cool culinary relief, while Akasaka's lively dining district is a 5-minute walk down the hill.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cantonese Dim Sum & Cold Noodles at Star Hill",
+          "scope": "on-property",
+          "detail": "Enjoy refined Chinese summer specialties in cool, serene surroundings."
+        },
+        {
+          "title": "Mori Art Museum & Roppongi Hills Visit",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to explore air-conditioned contemporary art galleries."
+        }
+      ],
+      "insiderTip": "Schedule any outdoor walks through Hie Shrine before 8:00 AM in July to beat midday humidity."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Nagatacho's quiet summer pace keeps the hotel peaceful.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With government and corporate offices quiet during mid-August Obon, The Capitol Hotel Tokyu feels like an unusually tranquil urban retreat.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Capitol Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat on the 27th floor enjoying afternoon tea, champagne, and skyline views."
+        },
+        {
+          "title": "Suiren Sushi Counter Summer Omakase",
+          "scope": "on-property",
+          "detail": "Cool down at the intimate cypress sushi counter with seasonal summer fish and chilled sake."
+        }
+      ],
+      "insiderTip": "Book a Deluxe King or Premier Corner room with deep soaking tubs and shoji sliding screens for a restful summer indoor retreat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum exhibitions and harvest menus begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early autumn mushrooms, chestnuts, and seasonal Pacific fish return to Suiren's kaiseki menu, while The National Art Center opens its major autumn European masterpieces exhibition 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki at Suiren",
+          "scope": "on-property",
+          "detail": "Savor the transition to matsutake mushrooms and autumn flavors beside the tranquil water garden."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Visit The National Art Center, Tokyo on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep subway-accessible indoor plans handy in September in case typhoon bands bring heavy afternoon rain."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Hie Shrine, Akasaka, and the Imperial Palace effortless alongside peak autumn gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Kengo Kuma's warm timber lobby and water garden, while Suiren celebrates peak matsutake mushroom season.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake Dinner at Suiren",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal kaiseki and teppanyaki highlighting Japan's prized autumn harvest."
+        },
+        {
+          "title": "Akasaka Palace State Guest House Tour",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi to tour Japan's opulent Neo-Baroque royal guest palace in mild October sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for both diplomatic and luxury leisure travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues near the National Diet, fiery maples at Hie Shrine, and traditional Shichi-Go-San ceremonies.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Throughout November, families dressed in vibrant kimono visit adjacent Hie Shrine for Shichi-Go-San blessings beneath golden ginkgos and crimson maples, while Suiren hosts celebratory family kaiseki.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hie Shrine Autumn Foliage & Shichi-Go-San Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll next door to see crimson maples and children in traditional kimono celebrating autumn blessings."
+        },
+        {
+          "title": "Meiji Jingu Gaien Ginkgo Avenue Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Ginza Line 2 stops west to walk Tokyo's iconic golden ginkgo boulevard."
+        }
+      ],
+      "insiderTip": "Request an upper-floor west-facing room in November to enjoy golden autumn sunsets and occasional Mt. Fuji views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring festive Capitol Christmas dining, artisanal holiday cakes at ORIGAMI, and crisp skyline clarity.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The hotel celebrates 'The Capitol Christmas' with festive menus across ORIGAMI, Suiren, and Star Hill, alongside coveted Christmas cakes and breads and tranquil year-end rituals at Hie Shrine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Capitol Christmas Dinner at ORIGAMI or Star Hill",
+          "scope": "on-property",
+          "detail": "Celebrate winter holidays with refined seasonal tasting courses and vintage wines."
+        },
+        {
+          "title": "Roppongi & Midtown Winter Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi to stroll Tokyo's most dazzling December light displays."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers calm luxury and full holiday ambiance before New Year's week surges."
+    }
+  }
+}

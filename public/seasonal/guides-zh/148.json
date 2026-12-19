@@ -1,0 +1,554 @@
+{
+  "hotelId": 148,
+  "hotelName": "普吉島基馬拉度假村 (Keemala)",
+  "city": "普吉島",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "隱身於卡馬拉村上方翠綠雨林樹冠之間的奇瑪拉度假村，是普吉最具奇幻想像力的建築傑作——三十八座泳池別墅以四大遠古傳說部落為靈感（土屋、帳篷、樹屋與懸空鳥巢別墅）。由於其核心魅力在於山林雲霧、Mala 身心水療與有機健康料理而非海浪，全年皆宜：十一至四月晴朗明快，五至十月雨季更添仙境般的熱帶雨林詩意。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽東北季風吹拂普吉西岸，安達曼海灣平靜如鏡，是遊艇巡航與跳島浮潛的黃金月份。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "漫步他朗路粉彩中葡騎樓街區，並體驗普吉一年一度最熱鬧的查龍寺傳統音樂市集廟會。 回到普吉島基馬拉度假村，一月涼爽清晨於手工編織木構鳥巢中甦醒，靜看薄霧自雨林谷底緩緩升起、遠眺安達曼海平線。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼海能見度巔峰：斯米蘭與蘇林群島黃金開島季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "東北季風吹拂出如鏡平靜海面，斯米蘭與蘇林群島水下能見度突破 20 公尺，堪稱全年出海巔峰。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鳥巢泳池別墅樹冠日出與卡馬拉晨霧",
+          "scope": "on-property",
+          "detail": "一月涼爽清晨於手工編織木構鳥巢中甦醒，靜看薄霧自雨林谷底緩緩升起、遠眺安達曼海平線。"
+        },
+        {
+          "title": "免費接駁直達乾季平靜卡馬拉沙灘",
+          "scope": "concierge-access",
+          "detail": "一月清晨下山十分鐘即可暢遊平緩清澈的卡馬拉灣，午後再回到靜謐雨林高地小憩。"
+        },
+        {
+          "title": "普吉老城娘惹建築與查龍寺年度廟會（一月下旬）",
+          "scope": "nearby-cultural",
+          "detail": "漫步他朗路粉彩中葡騎樓街區，並體驗普吉一年一度最熱鬧的查龍寺傳統音樂市集廟會。"
+        }
+      ],
+      "insiderTip": "鳥巢泳池別墅最具代表性且視野開闊可遠眺海灣，一月旺季務必提前四個月以上鎖定。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴空萬里、海水清澈平穩，普吉西岸海岬每晚皆上演澄紅與紫金交織的乾季日落。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "緊接 2 月 6 日春節展開全城掛燈的峇峇娘惹老城嘉年華，2 月 21 日更可參與萬佛節繞寺。 回到普吉島基馬拉度假村，在二月清朗星空下細品採摘自園區農園的食用花草、蔬食創意料理與地道南泰咖哩。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉老城峇峇娘惹春節文化祭與萬佛節（2/21）",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "中葡風格他朗老街高掛紅燈籠、上演華麗娘惹傳統遊行，2 月 21 日更有莊嚴萬佛節古寺燭光。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mala 餐廳有機香草餐桌與泰南古韻料理",
+          "scope": "on-property",
+          "detail": "在二月清朗星空下細品採摘自園區農園的食用花草、蔬食創意料理與地道南泰咖哩。"
+        },
+        {
+          "title": "普吉老城元宵燈會與百年閩南茶室巡禮",
+          "scope": "concierge-access",
+          "detail": "二月探訪點亮燈籠的中葡騎樓老街，品嚐老派拉茶與酥點後重返山林樹冠懷抱。"
+        },
+        {
+          "title": "普吉老城元宵文化節（2027/2）與萬佛節（2/21）",
+          "scope": "nearby-cultural",
+          "detail": "緊接 2 月 6 日春節展開全城掛燈的峇峇娘惹老城嘉年華，2 月 21 日更可參與萬佛節繞寺。"
+        }
+      ],
+      "insiderTip": "奇瑪拉屬於山林雨林秘境、不直接臨海，二月行程最推薦採「三晚奇瑪拉＋三晚海濱飯店」雙拼。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾季氣溫漸升，清晨海況極佳、能見度高，適合晨間出海、午後轉入海濱樹蔭小憩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "觀賞紀念 1785 年守衛他朗古城的歷史聲光大秀，並品嚐泰南傳統市集小吃與工藝。 回到普吉島基馬拉度假村，體驗結合泰式經絡按壓、藏式頌缽共振與有機雨林草本的招牌深度身心平衡療程。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉雙女英雄歷史紀念祭（Heroines Festival）",
+          "startDate": "2027-03-13",
+          "endDate": "2027-03-15",
+          "note": "普吉島年度最具在地情感的歷史盛典，以大型戶外聲光史詩劇致敬 1785 年保衛家園的雙女英雄。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mala Spa 四大部落五行全人療癒儀式",
+          "scope": "on-property",
+          "detail": "體驗結合泰式經絡按壓、藏式頌缽共振與有機雨林草本的招牌深度身心平衡療程。"
+        },
+        {
+          "title": "普吉倫理大象庇護所自然觀察行",
+          "scope": "concierge-access",
+          "detail": "深入島嶼東北山谷，在零騎乘、零表演的模範保育園區靜靜觀察退休象群自在漫步。"
+        },
+        {
+          "title": "普吉女英雄紀念慶典（三月中旬）",
+          "scope": "nearby-cultural",
+          "detail": "觀賞紀念 1785 年守衛他朗古城的歷史聲光大秀，並品嚐泰南傳統市集小吃與工藝。"
+        }
+      ],
+      "insiderTip": "三月黃昏於林間露台小酌建議備妥天然防蚊液，客房紗門完備且山谷微風通透涼爽。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "普吉全年最炎熱的月份，上午晴朗海水平靜，午後偶現熱對流雷雨帶來短暫清涼。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "上午在老城觀禮莊嚴浴佛與長輩灑水祝福，午後感受全島歡騰水戰與泰式宮廷冰飯（Khao Chae）。 回到普吉島基馬拉度假村，四月泰式新年清晨參與林間涼亭高僧祈福，午後退守綠蔭環抱的懸空無邊際私人泳池。",
+      "oneTimeEvents": [
+        {
+          "title": "宋干節潑水祈福與斯米蘭休島前最終衝刺月",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "感受普吉老城與海濱宋干節潑水歡慶，同時把握 5 月 16 日斯米蘭群島年度休島前的最後黃金出海期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宋干節山林祈福與懸空泳池避暑",
+          "scope": "on-property",
+          "detail": "四月泰式新年清晨參與林間涼亭高僧祈福，午後退守綠蔭環抱的懸空無邊際私人泳池。"
+        },
+        {
+          "title": "卡圖古村落道地宋干祈福與手工藝體驗",
+          "scope": "concierge-access",
+          "detail": "翻越山丘即抵歷史悠久的卡圖谷地，感受比海灘更具人情味的在地傳統新年灑水儀式。"
+        },
+        {
+          "title": "普吉宋干節灑水祈福與老城古早味（2027/4/13–15）",
+          "scope": "nearby-cultural",
+          "detail": "上午在老城觀禮莊嚴浴佛與長輩灑水祝福，午後感受全島歡騰水戰與泰式宮廷冰飯（Khao Chae）。"
+        }
+      ],
+      "insiderTip": "四月宋干酷暑期間，建議請 Mala Spa 客製小黃瓜、蘆薈與班蘭葉冰鎮敷體療程降溫。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南季風月中報到，5 月 15 日起斯米蘭與蘇林群島封園，西岸沙灘開始湧起衝浪長浪。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "參與佛誕燭火祈福，並在拉威海岸見證原住民部落於農曆六月滿月放流祈福木舟。 回到普吉島基馬拉度假村，雙層繭型樹屋在五月陣雨中別具魔力，雨珠滑落曲線屋頂、園區天然瀑布水勢磅礴。",
+      "oneTimeEvents": [
+        {
+          "title": "斯米蘭與蘇林國家海洋公園年度生態休島期開始",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
+          "note": "自 5 月 15 日起至 10 月 14 日外海海洋公園依法封島保育珊瑚，內海攀牙灣奇岩則全年風平浪靜照常開放。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "五月雨季樹屋奇境：聽雨打彎頂與林間飛瀑",
+          "scope": "on-property",
+          "detail": "雙層繭型樹屋在五月陣雨中別具魔力，雨珠滑落曲線屋頂、園區天然瀑布水勢磅礴。"
+        },
+        {
+          "title": "五月避風首選：攀牙灣海上喀斯特與獨木舟",
+          "scope": "concierge-access",
+          "detail": "當西岸起浪時轉往東岸受庇護的攀牙灣，乘獨木舟穿梭靜謐紅樹林與海蝕秘洞。"
+        },
+        {
+          "title": "衛塞節燭光繞寺（2027/5/20）與拉威海吉普賽放舟祭",
+          "scope": "nearby-cultural",
+          "detail": "參與佛誕燭火祈福，並在拉威海岸見證原住民部落於農曆六月滿月放流祈福木舟。"
+        }
+      ],
+      "insiderTip": "五至十月其實是奇瑪拉最具仙氣的攝影季：雨勢讓園區天然瀑布奔騰、樹冠綠意飽滿迷人。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南浪潮吸引衝浪好手齊聚卡馬拉與卡塔海灘，陣雨與陽光交替讓山林翠綠動人。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "欣賞身著手工刺繡可巴雅與鳳冠的新人隊伍在鼓樂簇擁下巡遊普吉老城中葡老街。 回到普吉島基馬拉度假村，於六月翠綠山林涼亭舒展瑜伽與呼吸，隨後細品現打薑黃生薑活氧特調。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉老城傳統峇峇娘惹婚禮文化祭與西岸衝浪季",
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-20",
+          "note": "百年娘惹金繡婚服隊伍穿越普吉中葡老街，同時西南季風為卡塔與卡馬拉海灘帶來絕佳衝浪浪況。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cha-La 池畔草本特調與雨林晨間空中瑜伽",
+          "scope": "on-property",
+          "detail": "於六月翠綠山林涼亭舒展瑜伽與呼吸，隨後細品現打薑黃生薑活氧特調。"
+        },
+        {
+          "title": "六月峇峇娘惹傳統婚禮巡遊與藍染工坊",
+          "scope": "concierge-access",
+          "detail": "親歷普吉老城盛大熱鬧的海峽華人婚嫁遊行，順道拜訪在地手繪蠟染工作室。"
+        },
+        {
+          "title": "普吉峇峇娘惹傳統婚禮文化節（六月）",
+          "scope": "nearby-cultural",
+          "detail": "欣賞身著手工刺繡可巴雅與鳳冠的新人隊伍在鼓樂簇擁下巡遊普吉老城中葡老街。"
+        }
+      ],
+      "insiderTip": "六月入住優先指定高海拔樹屋或鳥巢別墅，睜眼即見雲海霧氣在雨林樹梢緩緩流淌。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清晨常有明亮日照空檔、午後偶降驟雨；西岸多插紅旗禁泳，重心轉向水療、美食與老城。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "於查龍寺見證守夏節供燭大典，並探訪榮獲聯合國美食城市底蘊的卡圖閩南泰式小吃。 回到普吉島基馬拉度假村，七月雨後漫步永續菜園採集蝶豆花、辣木葉與南薑，與主廚親手烹調無負擔泰菜。",
+      "oneTimeEvents": [
+        {
+          "title": "阿薩哈布差節（三寶節）守夏節（7/18–20）與雨林瀑布豐水季",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "查龍寺舉行莊嚴守夏供燭典禮，綠季雨量讓島上原始雨林與瀑布盎然奔騰、頂級度假村房價也最迷人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奇幻有機農園採摘與主廚泰式慢煮工坊",
+          "scope": "on-property",
+          "detail": "七月雨後漫步永續菜園採集蝶豆花、辣木葉與南薑，與主廚親手烹調無負擔泰菜。"
+        },
+        {
+          "title": "卡圖瀑布雨季健行與老礦村福建麵尋味",
+          "scope": "concierge-access",
+          "detail": "七月豐沛雨量喚醒鄰近卡圖瀑布群，晨間踏青後大啖卡圖老字號炭火福建炒麵。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）、守夏節（2027/7/18–20）與卡圖老街尋味",
+          "scope": "nearby-cultural",
+          "detail": "於查龍寺見證守夏節供燭大典，並探訪榮獲聯合國美食城市底蘊的卡圖閩南泰式小吃。"
+        }
+      ],
+      "insiderTip": "七月入住即記得向櫃檯索取每週免費養生課表，包含晨間瑜珈、皮拉提斯與藏式音療冥想。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "旺盛西南風讓開闊海灘浪勢強勁，卻帶來全年最綠意的山巒景致與靜謐高 CP 值假期。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "普吉閩南華裔獨有傳統——八月在三德宮與傳統市場堆滿巨型鮮紅紅龜粿祭祖祈福。 回到普吉島基馬拉度假村，順應盛夏雨林充沛能量，安排結合熱草藥球、音療靜心與溫熱藥浴的綠季淨化之旅。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉百年閩南「普渡節（Por Tor）」紅龜粿文化祭",
+          "startDate": "2027-08-16",
+          "endDate": "2027-09-02",
+          "note": "極具南洋閩南特色的普吉老城傳統祭典，廟宇與古早味市場擺滿鮮紅喜氣的手工大紅龜粿祈求長壽平安。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "八月滿月水晶缽音療與草藥球深度排毒",
+          "scope": "on-property",
+          "detail": "順應盛夏雨林充沛能量，安排結合熱草藥球、音療靜心與溫熱藥浴的綠季淨化之旅。"
+        },
+        {
+          "title": "八月普渡紅龜粿廟宇文化與週末文創夜市",
+          "scope": "concierge-access",
+          "detail": "探訪普吉華人宮廟壯觀的鮮紅壽龜祭品，傍晚漫步在地手作與美食雲集的夜市。"
+        },
+        {
+          "title": "普吉中元「普渡紅龜粿節」（Por Tor）與母親節（8/12）",
+          "scope": "nearby-cultural",
+          "detail": "普吉閩南華裔獨有傳統——八月在三德宮與傳統市場堆滿巨型鮮紅紅龜粿祭祖祈福。"
+        }
+      ],
+      "insiderTip": "Mala 餐廳的蔬食與海鮮料理功力極高，八月不妨預約隱藏版有機農園主廚品味菜單。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "普吉全年雨量最豐沛的月份，海面風浪大，最適合全天候沉浸於頂級別墅、水療與餐飲。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "在市集品嚐泰南傳統祭祖椰香拉絲甜餅（Khanom La），並見證各華人宮廟為九皇齋節豎起高聳竹燈篙。 回到普吉島基馬拉度假村，當西岸沙灘浪大禁泳，雲霧輕繞的奇瑪拉樹冠別墅與林間飛瀑卻化作全島最夢幻避風港。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼雨季高峰：私密別墅水療、米其林食藝與攀牙灣避浪航行",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "西岸海灘常插紅旗禁泳，正是窩在無邊際泳池別墅聽雨泡澡、朝聖普吉星級餐廳或巡航靜謐攀牙灣的最佳時節。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月雨季終極山林秘境：霧鎖鳥巢獨享靜謐",
+          "scope": "on-property",
+          "detail": "當西岸沙灘浪大禁泳，雲霧輕繞的奇瑪拉樹冠別墅與林間飛瀑卻化作全島最夢幻避風港。"
+        },
+        {
+          "title": "九月雨季文藝漫遊：當代畫廊與泰北單品茶館",
+          "scope": "concierge-access",
+          "detail": "在細雨綿綿的午後巡禮普吉獨立藝廊，品飲來自清萊高山的精品手沖茶與甜點。"
+        },
+        {
+          "title": "泰南十月祭祖節與九皇爺立燈篙暖身",
+          "scope": "nearby-cultural",
+          "detail": "在市集品嚐泰南傳統祭祖椰香拉絲甜餅（Khanom La），並見證各華人宮廟為九皇齋節豎起高聳竹燈篙。"
+        }
+      ],
+      "insiderTip": "九月房價為全年最甜，卻完全不減其核心魅力——雨聲、霧氣、私人泳池與 Mala 水療更添意境。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "十月季風漸緩，外海國家海洋公園 10 月 15 日重開，雨後暮色常見震撼火燒雲奇景。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "亞洲最震撼的九日道教慶典於水碓堂與網寮宮盛大展開，鞭炮巡遊與頂級閩南素齋絕不容錯過。 回到普吉島基馬拉度假村，憑藉飯店深厚的蔬食烹飪功底，於普吉齋節端出層次驚豔的無肉無五辛泰南佳餚。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉九皇齋節盛典（9/30–10/8）與斯米蘭 10/15 重新開島",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-15",
+          "note": "震撼全亞洲的道教白衣神輿巡境與九日素食街宴登場，緊接著 10 月 15 日斯米蘭與蘇林群島正式重啟。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九皇齋節 Mala 創意全素泰式饗宴（9/30–10/8）",
+          "scope": "on-property",
+          "detail": "憑藉飯店深厚的蔬食烹飪功底，於普吉齋節端出層次驚豔的無肉無五辛泰南佳餚。"
+        },
+        {
+          "title": "十五分鐘直達九皇齋節發源地「卡圖宮」（9/30–10/8）",
+          "scope": "concierge-access",
+          "detail": "由在地嚮導帶領走訪百年卡圖祖廟——全普吉九皇齋節的歷史起點，感受最純正儀式。"
+        },
+        {
+          "title": "普吉九皇齋節（2027/9/30–10/8）與 10/15 外海開園",
+          "scope": "nearby-cultural",
+          "detail": "亞洲最震撼的九日道教慶典於水碓堂與網寮宮盛大展開，鞭炮巡遊與頂級閩南素齋絕不容錯過。"
+        }
+      ],
+      "insiderTip": "距離僅十五分鐘的卡圖宮是 1825 年普吉九皇齋節發源地，9/30–10/8 強烈建議由嚮導帶訪。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "十一月中旬東北風回歸撫平海浪，透明藍綠海面重現，迎接水燈節與乾季序幕。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "於奈漢湖與西岸海灣施放滿月水燈，清爽十一月亦迎來亞洲經典國際鐵人三項賽事。 回到普吉島基馬拉度假村，與永續團隊以天然花葉手作水燈，在滿月夜點亮園區靜謐倒影池與瀑布溪流。",
+      "oneTimeEvents": [
+        {
+          "title": "滿月水燈節（11/13）與安達曼乾季海面重歸如鏡",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-13",
+          "note": "乾爽東北季風撫平安達曼海浪，11 月 13 日滿月夜於沙灘與海灣共放手工蓮花水燈，宣告黃金旺季正式回歸。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "11/13 永續水燈工坊與林間水池滿月放燈",
+          "scope": "on-property",
+          "detail": "與永續團隊以天然花葉手作水燈，在滿月夜點亮園區靜謐倒影池與瀑布溪流。"
+        },
+        {
+          "title": "卡馬拉海灘社區水燈節與蘇林岬角夕陽",
+          "scope": "concierge-access",
+          "detail": "結合園區瀑布放燈與山下卡馬拉沙灘熱鬧的在地水燈慶典，一次體驗兩種滿月氛圍。"
+        },
+        {
+          "title": "水燈節滿月祈福（2027/11/13）與樂古浪鐵人三項",
+          "scope": "nearby-cultural",
+          "detail": "於奈漢湖與西岸海灣施放滿月水燈，清爽十一月亦迎來亞洲經典國際鐵人三項賽事。"
+        }
+      ],
+      "insiderTip": "11 月 13 日水燈節記得參加午後天然花葉手作工坊，夜晚於園區瀑布水池點亮靜謐燭火。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "典型普吉旺季巔峰——夜晚舒爽、帆船賽季海風穩健，西岸各海灣澄澈平靜如畫。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "仰望數百艘國際龍骨帆船於卡塔與西南岬角乘風競速，揭開普吉最華麗的冬季航季。 回到普吉島基馬拉度假村，迎著乾季清爽夜風在燈火搖曳的雨林餐廳舉杯，伴隨現場弦樂迎接聖誕與新年。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉泰皇盃國際帆船賽（King's Cup Regatta）與歲末乾季巔峰",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-11",
+          "note": "亞洲最具威望的國際帆船賽點亮西南海灣白帆奇景，隨後迎來全年最乾爽璀璨的聖誕跨年海島嘉年華。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月星光樹冠歲末晚宴與有機氣泡佳釀",
+          "scope": "on-property",
+          "detail": "迎著乾季清爽夜風在燈火搖曳的雨林餐廳舉杯，伴隨現場弦樂迎接聖誕與新年。"
+        },
+        {
+          "title": "十二月山海雙享：私人遊艇出海皇帝島浮潛",
+          "scope": "concierge-access",
+          "detail": "在乾季巔峰以豪華快艇暢遊南方透明珊瑚礁，晚上回歸奇瑪拉奇幻雨林別墅。"
+        },
+        {
+          "title": "普吉國王盃國際帆船賽（十二月初）與國慶暨父親節（12/5）",
+          "scope": "nearby-cultural",
+          "detail": "仰望數百艘國際龍骨帆船於卡塔與西南岬角乘風競速，揭開普吉最華麗的冬季航季。"
+        }
+      ],
+      "insiderTip": "十二月假期請提早預訂並安排飯店專車接機，優雅避開旺季西岸濱海公路的擁擠車流。"
+    }
+  }
+}

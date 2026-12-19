@@ -1,0 +1,417 @@
+{
+  "hotelId": 336,
+  "hotelName": "Casa CABaN HAYAMA",
+  "city": "葉山",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "作為 Tomorrowland 首間獨立營運的酒店，由派翠西亞·烏爾奎奧拉（Patricia Urquiola）操刀於葉山森戶海岸打造，將編織觸感室內美學、住客專屬海濱泳池與景觀屋頂露台，與主餐廳三浦半島料理及 Ashitaba 板前懷石料理相融；乾爽冬日可隔著相模灣欣賞清晰富士山剪影，溫和春秋則適合海濱休憩與鎌倉行程。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "3～11°C清爽晴朗的海岸冬日，帶來全年數一數二清晰的相模灣雪頂富士山景。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "乾燥冬空讓富士山自森戶海岸對岸清晰現身，酒廊酒吧與屋頂露台視野開闊，主餐廳與 Ashitaba 亦呈獻三浦冬蘿蔔、相模灣海鮮與葉山石井牛等冬旬美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "酒廊酒吧與屋頂露台黃金時刻賞富士山",
+          "scope": "on-property",
+          "detail": "品嚐房內酒窖珍釀或手工調酒，於冬日暮色中欣賞相模灣上方白雪富士山剪影。"
+        },
+        {
+          "title": "Ashitaba 私密冬季板前晚宴",
+          "scope": "on-property",
+          "detail": "近賞主廚烹調當令日式套餐，細品冬旬三浦半島魚鮮與根菜。"
+        },
+        {
+          "title": "森戶大明神新年參拜",
+          "scope": "nearby-cultural",
+          "detail": "沿著礁岩海岸步行數分鐘，走訪可眺望江之島與富士山的歷史海濱神社。"
+        }
+      ],
+      "insiderTip": "本館刻意不設傳統水療中心，以推崇「無所事事（Far Niente）」的慢活海濱哲學為主；冬日黃昏於屋頂露台賞景請備妥保暖喀什米爾外套。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "3～12°C晴朗溫和的海岸冬日人潮較少，三浦早開河津櫻與富士山景致皆具魅力。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月中旬起，鄰近三浦半島有逾千株亮麗粉紅河津櫻與金黃油菜花綻放，並搭配清澈的冬日富士山海平線。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三浦海岸早開河津櫻行程",
+          "scope": "concierge-access",
+          "detail": "往南車程約30分鐘，較東京提早約兩個月漫步於粉紅櫻花與油菜花田間。"
+        },
+        {
+          "title": "主餐廳三浦豐饒晚宴",
+          "scope": "on-property",
+          "detail": "於派翠西亞·烏爾奎奧拉明亮客廳風格餐廳中，享用葉山石井牛與冬日相模灣海產。"
+        }
+      ],
+      "insiderTip": "二月是從容感受設計師空間美學並逛逛館內 CABaN 選品店（涼鞋與包款）的安靜月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "6～15°C溫和微風的春日迎來生吻仔魚開季，鄰近鎌倉亦於三月下旬見早開櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "相模灣知名生吻仔魚漁季於三月十一日展開，鎌倉段葛櫻花亦於三月下旬陸續開花。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季相模灣生吻仔魚品嚐",
+          "scope": "on-property",
+          "detail": "於主餐廳與 Ashitaba 品味新鮮上岸的春旬吻仔魚與三浦春高麗菜。"
+        },
+        {
+          "title": "神奈川縣立近代美術館 葉山館海岸參訪",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約5分鐘，於一色海岸旁欣賞當代藝術展。"
+        }
+      ],
+      "insiderTip": "可搭乘 JR 橫須賀線至逗子站（自東京約1小時），再轉乘約15分鐘海岸計程車前往。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "11～20°C宜人春日帶來鎌倉櫻花盛景，屋頂露台亦吹拂清爽海風。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬鄰近鎌倉鶴岡八幡宮與葉山海岸山坡櫻花盛開，溫和海風亦適合泳池畔開胃小酌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鎌倉清晨賞櫻與寺院行程",
+          "scope": "concierge-access",
+          "detail": "7:30左右往北沿海車行約20分鐘，趁東京一日遊人潮前走訪櫻花花徑。"
+        },
+        {
+          "title": "池畔酒吧午後開胃小酌",
+          "scope": "on-property",
+          "detail": "於住客專屬泳池畔，伴隨森戶海岸春風放鬆。"
+        }
+      ],
+      "insiderTip": "四月週末建議提前3至4個月預訂，東京設計旅人常於此時前來葉山度假。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖晴朗的海岸春日，在黃金週後呈現泳池休憩、葉山碼頭帆船與海濱旬味。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾爽明亮的五月陽光讓相模灣閃耀碧藍光澤，適合於葉山碼頭出海與泳池畔放鬆。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "葉山碼頭私人帆船行程",
+          "scope": "concierge-access",
+          "detail": "距飯店約10分鐘車程，於五月晴空下包船航行經過江之島與由比濱。"
+        },
+        {
+          "title": "泳池畔與屋頂露台全日休憩",
+          "scope": "on-property",
+          "detail": "伴隨輕柔浪聲，於私人泳池畔享用海岸調酒與輕食。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週國道134號車流，改選五月中旬至下旬以享從容海濱節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與雲霧，較易遮蔽富士山並限制泳池休憩。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "往北約20分鐘車程外的鎌倉明月院與長谷寺繡球花綻放深藍花色，Casa CABaN 織物空間則提供安靜的雨天休憩處。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鎌倉繡球花寺院晨間散步",
+          "scope": "concierge-access",
+          "detail": "於雨中造訪明月院藍花徑後，再回到葉山靜謐海岸。"
+        },
+        {
+          "title": "雨日酒廊酒吧與房內酒窖靜休",
+          "scope": "on-property",
+          "detail": "於派翠西亞·烏爾奎奧拉舒適沙發上，欣賞梅雨掠過相模灣。"
+        }
+      ],
+      "insiderTip": "六月平日訂房較為從容，適合設計、餐飲與鎌倉賞花行程。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "23～30°C溫暖潮濕的海岸夏日迎來森戶海灘與夏季泳池氛圍，但富士山視野多雲霧。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "森戶海岸海之家於夏季開放游泳，七月下旬亦有葉山海岸花火大會，館內專屬泳池則提供較公共沙灘清幽的空間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人泳池與池畔酒吧夏日午後",
+          "scope": "on-property",
+          "detail": "遠離沙灘人潮，於住客專屬海濱泳池消暑。"
+        },
+        {
+          "title": "屋頂露台觀賞葉山海岸煙火",
+          "scope": "on-property",
+          "detail": "於專屬屋頂露台欣賞七月下旬於森戶灣施放的海岸煙火。"
+        }
+      ],
+      "insiderTip": "夏日濕氣常使富士山較不明顯，可多利用泳池，海灘散步則建議安排於清晨或黃昏。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "24～31°C溫暖晴朗的海灘夏日充滿度假活力與池畔小酌，惟下旬需留意颱風潛勢。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三浦西瓜、甜玉米與相模灣海鮮點亮主餐廳，傍晚海風則讓池畔酒吧飲品更顯清爽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "森戶海岸日出立式划槳",
+          "scope": "nearby-cultural",
+          "detail": "趁正午紫外線與海風增強前，於平靜晨間水面划行。"
+        },
+        {
+          "title": "Ashitaba 夏季板前晚宴",
+          "scope": "on-property",
+          "detail": "於涼爽空間搭配冰涼白酒，品味冰鎮相模灣生魚片。"
+        }
+      ],
+      "insiderTip": "八月週末建議提早預約，盂蘭盆節期間國道134號行車請預留較充裕時間。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "21～28°C溫暖海日偶有颱風陣雨，隨暑假結束與秋旬登場而轉為清幽。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月過後海之家拆除，森戶海岸重回靜謐，主餐廳亦迎來秋無花果與沿岸魚鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "森戶海灘暑後靜謐夕陽散步",
+          "scope": "nearby-cultural",
+          "detail": "於較柔和的九月光線下，漫步於漸趨安靜的海岸線。"
+        },
+        {
+          "title": "主餐廳初秋三浦收穫晚宴",
+          "scope": "on-property",
+          "detail": "品味新上岸的秋旬魚鮮與在地果物。"
+        }
+      ],
+      "insiderTip": "九月下旬銀週過後，泳池畔氣溫仍舒適且人潮較少。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～23°C清爽舒適的秋日讓白雪富士山景致逐步回歸，適合海岸散步。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月富士山常迎來初雪，屋頂露台夕照剪影漸趨鮮明，秋旬海產亦處於美味期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "屋頂露台黃金時刻開胃小酌",
+          "scope": "on-property",
+          "detail": "於十月琥珀色暮色中，眺望相模灣上方的富士山。"
+        },
+        {
+          "title": "Ashitaba 秋季板前割烹",
+          "scope": "on-property",
+          "detail": "搭配手工清酒，品味濃郁相模灣魚鮮與野菇。"
+        }
+      ],
+      "insiderTip": "十月適合結合葉山海岸放鬆與鄰近鎌倉清爽的寺院散步。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～18°C涼爽晴朗的天候帶來耀眼的雪頂富士山景，鎌倉亦於十一月下旬迎來紅葉。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月晴空讓富士山視野清晰，往北約20分鐘車程外的鎌倉長谷寺與圓覺寺亦於十一月下旬染上紅楓。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鎌倉晚秋紅葉寺院行程",
+          "scope": "concierge-access",
+          "detail": "往北驅車約20分鐘，於十一月下旬欣賞禪寺與火紅楓葉。"
+        },
+        {
+          "title": "主餐廳葉山石井牛與紅酒晚宴",
+          "scope": "on-property",
+          "detail": "於清爽海岸散步後，以在地和牛與酒窖佳釀暖身。"
+        }
+      ],
+      "insiderTip": "十一月中旬至下旬是自東京出發的熱門週末行程，富士山能見度佳，建議提早預約。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "5～13°C微寒乾燥的初冬，結合清晰富士山日出與私密節慶餐飲。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月具備全年數一數二的晴空富士山能見度，主餐廳亦推出冬季節慶菜單，海濱散步安靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "主餐廳或 Ashitaba 節慶假期晚宴",
+          "scope": "on-property",
+          "detail": "搭配香檳，以三浦半島冬旬美饌歡慶聖誕與年末。"
+        },
+        {
+          "title": "森戶海岸冬晨散步",
+          "scope": "nearby-cultural",
+          "detail": "於清幽沙灘上，欣賞晨光灑落白雪覆頂的富士山。"
+        }
+      ],
+      "insiderTip": "聖誕與跨年夜檔期訂房較為熱門，建議提早預約。"
+    }
+  }
+}

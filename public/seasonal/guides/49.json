@@ -1,0 +1,486 @@
+{
+  "hotelId": 49,
+  "hotelName": "The Ritz-Carlton, Osaka",
+  "city": "Osaka",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Osaka's sole Forbes Five-Star hotel blends 18th-century Georgian aristocratic grandeur with Michelin-starred French gastronomy at La Baie and traditional Japanese dining at Hanagatami in the heart of Umeda. Its seamless rail connectivity makes it an effortless base for Kansai's cherry blossom, autumn foliage, and winter culinary seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (3-10C, low rain) offer quiet luxury, New Year kaiseki traditions, and easy access to Kyoto.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Traditional New Year osechi and ozoni breakfasts open the month at Hanagatami, followed by Toka Ebisu (Jan 9-11). Winter Matsuba crab, fugu, and black truffle menus highlight La Baie and Hanagatami.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major Edo art exhibition at Nakanoshima Museum of Art, 10 minutes south of Umeda."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Kaiseki at Hanagatami",
+          "scope": "on-property",
+          "detail": "Savor seasonal crab, yellowtail, and hot-pot courses inside a serene Japanese garden-inspired dining room."
+        },
+        {
+          "title": "Osaka Heritage Sake Spa Ritual",
+          "scope": "on-property",
+          "detail": "Unwind from winter chill with the spa's signature treatment incorporating locally crafted Osaka sake."
+        },
+        {
+          "title": "Rare Malt Whisky Tasting at The Bar",
+          "scope": "on-property",
+          "detail": "Sample from over 100 malt whiskies beside a warm wood-paneled hearth with live evening jazz."
+        }
+      ],
+      "insiderTip": "Upgrade to The Ritz-Carlton Club Level (34th floor) for five daily culinary presentations, including warm afternoon scones and evening sake pairings."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry weather (3-10C, low rain) brings low rates, cozy fireplace ambiance, and celebrated strawberry buffets.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Splendido's famous seasonal strawberry afternoon buffet draws gourmands across Kansai, while early plum blossoms open at Osaka Castle and Kitano Tenmangu in Kyoto (30 minutes away by JR from Osaka Station).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Michelin-Starred Winter Tasting at La Baie",
+          "scope": "on-property",
+          "detail": "Experience classic French technique with peak Japanese winter shellfish and truffles at Osaka's one-star institution."
+        },
+        {
+          "title": "English Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal strawberry pastries and fine teas accompanied by live grand piano in an 18th-century salon setting."
+        },
+        {
+          "title": "Day Trip to Kyoto's Plum Blossom Shrines",
+          "scope": "concierge-access",
+          "detail": "Use JR Osaka Station, a 7-minute underground walk away, to reach Kitano Tenmangu's blooming plum groves in 45 minutes."
+        }
+      ],
+      "insiderTip": "Check La Baie's weekly closure days when planning a short February stay, and reserve dinner at least two weeks ahead."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring air (6-14C, moderate rain) pairs Osaka's Grand Sumo tournament with early cherry blossoms.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The 15-day Grand Sumo Spring Tournament (Haru Basho) energizes mid-to-late March, while spring bamboo shoots (takenoko), sea bream, and clam dishes debut at Hanagatami and Xiang Tao.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Grand Sumo Spring Tournament VIP Excursion",
+          "scope": "concierge-access",
+          "detail": "Let the concierge arrange box seats and a private chauffeur to Edion Arena for Osaka's annual March sumo basho."
+        },
+        {
+          "title": "Tempura & Sushi Counter at Hanagatami",
+          "scope": "on-property",
+          "detail": "Sit counter-side for crisp spring mountain vegetables (sansai) and fresh Seto Inland Sea seafood."
+        },
+        {
+          "title": "Cantonese Dim Sum & Tea Pairing at Xiang Tao",
+          "scope": "on-property",
+          "detail": "Enjoy refined Cantonese seasonal specialties and rare Chinese teas in an opulent dining room."
+        }
+      ],
+      "insiderTip": "Request a high-floor room on the south or east side (floors 30-37) for sweeping views across Umeda and toward Osaka Castle."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Ideal spring temperatures (11-20C, moderate rain) showcase peak cherry blossoms across Osaka, Kyoto, and Nara.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Full sakura bloom along the Okawa River and Osaka Castle in early April, followed by the Osaka Mint Bureau's late-blooming yaezakura corridor in mid-April. Spring sakura-themed teas and pastries grace The Lobby Lounge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Chauffeur Sakura Tour of Kyoto & Nara",
+          "scope": "concierge-access",
+          "detail": "Beat the train crowds by departing Umeda at 7 AM with a hotel-arranged driver to hidden cherry blossom temples."
+        },
+        {
+          "title": "Osaka Mint Bureau Cherry Blossom Corridor",
+          "scope": "nearby-cultural",
+          "detail": "Take a short 10-minute taxi east to stroll beneath over 300 rare late-blooming sakura trees."
+        },
+        {
+          "title": "Spring Champagne & Tasting Menu at La Baie",
+          "scope": "on-property",
+          "detail": "Pair vintage champagnes with spring Loire asparagus and Japanese white fish after a day of hanami."
+        }
+      ],
+      "insiderTip": "Book April stays 5-6 months in advance; Umeda's direct underground connection to JR Osaka Station makes early-morning Kyoto departures effortless."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy days (16-25C, moderate rain) offer lush green gardens and relaxed touring after Golden Week.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-summer shincha (first-harvest green tea) and sweetfish (ayu) arrive on Kansai menus, while Nakanoshima Rose Garden and Expo '70 Commemorative Park bloom vibrantly.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sumibiyaki Charcoal Grill at Hanagatami",
+          "scope": "on-property",
+          "detail": "Savor early-summer Kansai delicacies and prime wagyu grilled over binchotan charcoal."
+        },
+        {
+          "title": "Umeda Sky Building & Koji Kinutani Tenku Art Museum",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north to admire vibrant 3D frescoes and open-air sunset views over Osaka Bay."
+        },
+        {
+          "title": "Kobe Sake Brewery Private Tasting",
+          "scope": "concierge-access",
+          "detail": "Take a 30-minute ride west to the historic Nada district for private cellar tastings arranged by the concierge."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May after Golden Week ends for noticeably quieter Club Lounge hours and better suite upgrade availability."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy season brings persistent showers and muggy air (20-28C, high rain), best suited for indoor dining and spa stays.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Hydrangea gardens flourish at temples across Kansai, and Sumiyoshi Taisha celebrates the Otaue Rice Planting Festival on June 14. Umeda's vast underground shopping and dining network keeps guests completely sheltered.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Indoor Heated Pool & ESPA Thermal Circuit",
+          "scope": "on-property",
+          "detail": "Spend rainy afternoons alternating between the Roman-style indoor pool, dry sauna, and outdoor jet bath."
+        },
+        {
+          "title": "Italian Lunch Buffet at Splendido",
+          "scope": "on-property",
+          "detail": "Enjoy Tuscan-inspired seasonal dishes and artisanal desserts without stepping out into monsoon rain."
+        },
+        {
+          "title": "Underground Umeda Department Store Depachika Tour",
+          "scope": "nearby-cultural",
+          "detail": "Walk directly underground to Hankyu Umeda's famed basement food hall for seasonal wagashi and rare fruits."
+        }
+      ],
+      "insiderTip": "Use the hotel's direct basement access to Herbis Plaza and the Umeda underground network to reach Osaka Station and department stores completely dry."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Intense heat and humidity (24-32C, high rain) challenge daytime sightseeing, offset by the electric Tenjin Matsuri.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Tenjin Matsuri (July 24-25) fills the Okawa River with lantern-lit boats and fireworks, while Kyoto's Gion Matsuri parades are an easy 30-minute train ride away. Summer hamo (pike conger) peaks at Hanagatami.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tenjin Matsuri Concierge Viewing Package",
+          "scope": "concierge-access",
+          "detail": "Secure reserved viewing seats along the Okawa River for the July 25 boat procession and dedication fireworks."
+        },
+        {
+          "title": "Kyoto Gion Matsuri Yamaboko Parade Day Trip",
+          "scope": "concierge-access",
+          "detail": "Depart early from Umeda for Kyoto's grand July 17 float procession before returning to air-conditioned comfort."
+        },
+        {
+          "title": "Craft Martini Flight at The Bar",
+          "scope": "on-property",
+          "detail": "Cool down after dusk with a selection from The Bar's menu of 110 classic and seasonal martinis."
+        }
+      ],
+      "insiderTip": "Reserve a Japanese Suite with tatami living space if traveling with family, and schedule spa treatments during peak 1-4 PM heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25-34C, moderate rain) and typhoon potential make indoor cultural venues and evening dining essential.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Naniwa Yodogawa Fireworks Festival lights up the northern sky in early August, visible from select north-facing rooms. Obon week brings festive bon-odori dances and chilled summer kaiseki courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Naniwa Yodogawa Fireworks Viewing",
+          "scope": "on-property",
+          "detail": "Enjoy Osaka's premier summer fireworks from high-floor north-facing suites without braving the riverside heat."
+        },
+        {
+          "title": "Teppanyaki Wagyu Dinner at Hanagatami",
+          "scope": "on-property",
+          "detail": "Watch master chefs sear marbled Kobe and Miyazaki beef paired with chilled summer vegetables."
+        },
+        {
+          "title": "Ritz Kids Night Safari Experience",
+          "scope": "on-property",
+          "detail": "Keep young travelers engaged indoors during summer heat with an in-room luxury camping setup and treasure hunt."
+        }
+      ],
+      "insiderTip": "Request a north-facing room on the 33rd floor or higher if staying during the early-August Yodogawa Fireworks Festival."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm temperatures and typhoon risk (21-29C, high rain) ease by late September as autumn harvest menus launch.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Splendido launches its celebrated autumn chestnut, fig, and mushroom buffets in September, while the Kishiwada Danjiri Festival thrills crowds in mid-September and Tsukimi moon-viewing sweets appear.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Harvest Afternoon Buffet at Splendido",
+          "scope": "on-property",
+          "detail": "Indulge in Mont Blanc, muscat grape tarts, and truffle risotto as Osaka's autumn culinary season begins."
+        },
+        {
+          "title": "Kishiwada Danjiri Festival Guided Visit",
+          "scope": "concierge-access",
+          "detail": "Experience the adrenaline of Osaka's famous wooden float festival with concierge-arranged transport and viewing tips."
+        },
+        {
+          "title": "Private Gallery Tour in Nakanoshima",
+          "scope": "nearby-cultural",
+          "detail": "Escape early-autumn showers with a short taxi ride to the Nakanoshima Museum of Art and Oriental Ceramics Museum."
+        }
+      ],
+      "insiderTip": "Late September offers a sweet spot of autumn culinary menus before October's foliage-driven room rates climb."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable days (15-23C, moderate rain) make October ideal for Kansai excursions and peak autumn gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "Matsutake mushrooms, Hokkaido scallops, and autumn chestnuts headline La Baie and Hanagatami. Kyoto's Jidai Matsuri (Oct 22) and Kurama Fire Festival are easily reached from nearby Osaka Station.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake Kaiseki at Hanagatami",
+          "scope": "on-property",
+          "detail": "Celebrate Japan's most prized autumn mushroom steamed in earthen dobin-mushi broth and grilled over charcoal."
+        },
+        {
+          "title": "Jidai Matsuri Day Trip to Kyoto",
+          "scope": "concierge-access",
+          "detail": "Take the rapid JR train from Umeda to witness Kyoto's October 22 historical costume procession."
+        },
+        {
+          "title": "Artisanal Pastry & Champagne Pairing at Gourmet Shop",
+          "scope": "on-property",
+          "detail": "Pick up seasonal chestnut pastries and sommelier-selected champagnes for an in-suite autumn aperitif."
+        }
+      ],
+      "insiderTip": "Book La Baie's weekend lunch or dinner well in advance during October, as autumn truffle and game menus draw loyal local diners."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, sunny weather (9-17C, low rain) delivers peak autumn maple foliage and glowing Umeda winter illuminations.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak koyo autumn foliage blankets Minoo Park, Osaka Castle, and Kyoto temples, while Grand Wish Christmas in Umeda (from early Nov) and Midosuji Illumination (Nov 3-Dec 31) brighten the evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Autumn Foliage Tour of Minoo & Katsuo-ji",
+          "scope": "concierge-access",
+          "detail": "Visit the daruma-filled mountain temple of Katsuo-ji and Minoo Waterfall at peak crimson maple season."
+        },
+        {
+          "title": "French Autumn Game & Truffle Menu at La Baie",
+          "scope": "on-property",
+          "detail": "Dine on Michelin-starred French autumn classics paired with aged Burgundy vintages."
+        },
+        {
+          "title": "Umeda & Midosuji Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll from Grand Front Osaka's illuminated tree down Midosuji Avenue's golden ginkgo corridor."
+        }
+      ],
+      "insiderTip": "Reserve November stays 4-6 months ahead; using Umeda as a base lets you enjoy Kyoto's foliage by day and five-star dining without Kyoto's peak hotel surcharges."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Brisk, dry days (5-12C, low rain) showcase lavish holiday decor and Umeda Christmas markets, with brief early-month spa maintenance.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "The hotel's grand European lobby transforms with towering Christmas trees and gingerbread displays, complemented by Umeda Sky Building and Hankyu Umeda Christmas Markets (until Dec 25) and OSAKA Light Renaissance (Dec 11-25).",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major Edo art exhibition at Nakanoshima Museum of Art, 10 minutes south of Umeda."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Italian Christmas Dinner at Splendido",
+          "scope": "on-property",
+          "detail": "Celebrate the festive season with Chef Masayuki Aoshima's traditional Italian holiday tasting menu."
+        },
+        {
+          "title": "Umeda Christmas Markets & Light Walks",
+          "scope": "nearby-cultural",
+          "detail": "Browse German-style holiday stalls at Umeda Sky Building and Hankyu Department Store within walking distance."
+        },
+        {
+          "title": "Festive Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Savor holiday pastries and mulled-spice teas beside the crackling fireplace and grand Christmas tree."
+        }
+      ],
+      "insiderTip": "Note that the Spa & Fitness Center undergoes brief annual maintenance in early December (resuming Dec 10, 2026); plan wellness visits for mid-to-late month."
+    }
+  }
+}

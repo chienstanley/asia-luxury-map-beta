@@ -1,0 +1,555 @@
+{
+  "hotelId": 161,
+  "hotelName": "Amanoi",
+  "city": "永熙灣",
+  "country": "Vietnam",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    1,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    11
+  ],
+  "annualOverview": "坐落於聯合國教科文組織生物圈保護區主山國家公園（Núi Chúa）內、俯瞰寧順永熙灣的安縵諾怡（Amanoi），由 Jean-Michel Gathy 以越南傳統亭堂（Đình）飛簷語彙揉合壯闊海岸花崗岩懸崖打造。得益於獨特的半乾燥雨影微氣候，二至八月為絕佳晴朗海灣與浮潛旺季；旅人可深度探訪波克朗加萊占婆古塔與巴祝陶藝村，並於蓮花湖畔獨享俄式桑拿或土耳其浴私人水療別墅。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "東北季風帶來涼爽微風與漸趨晴朗的天氣，一月非常適合海岸健行、占婆古塔巡禮與養生靜修，唯海面仍偶有湧浪。",
+      "seasonalHighlights": "與濕冷的北越截然不同，越南中南部半乾燥海岸一月便率先放晴，氣溫涼爽介於21至28°C。海岬微風拂過雨後翠綠的山徑，沿海漁村也開始懸掛紅金燈籠迎接農曆新年。山嵐輕繞蓮花湖亭閣之際，安縵諾怡兩座獨立的俄式桑拿與土耳其浴水療別墅化為絕世秘境，並可趁放晴空檔登頂 Goga 岩峰俯瞰灣景。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆年前漁村與占婆市集",
+          "startDate": "2027-01-20",
+          "endDate": "2027-01-31",
+          "note": "潘朗與芽莊沿海市集湧現黃梅花、薑糖與手作方形粽，洋溢濃厚越式年節氛圍。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "永熙灣珊瑚礁探索與海灣漁排巡航",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "乾燥晴空、漸趨平靜的碧藍海灣與寧順、慶和兩省的越式新年慶典，帶來極致的海岸靜謐體驗。",
+      "seasonalHighlights": "二月迎來越南最乾燥的海岸微氣候，幾乎無雨且海面日漸平靜。農曆新年期間，佛寺與沿海村落盛開金黃梅花，避風海灣化為如鏡碧水，最適合晨間獨木舟與珊瑚礁浮潛。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "越南農曆新年（Tết）海岸慶典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-11",
+          "note": "舞獅祈福、書法春聯、古塔上香與沿海龍舟競渡熱鬧迎接新年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "年後人潮退去，清澈水下能見度、平靜海灣與尚未酷熱的乾爽晴日完美交會。",
+      "seasonalHighlights": "三月堪稱中南部海岸最均衡的黃金月份：冬季湧浪完全平息，水下能見度突破15公尺，日間高溫維持在舒適的30°C。沿海漁社紛紛舉辦求漁節，祈願春季漁獲豐收。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "求漁節（鯨魚神祭典）",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-19",
+          "note": "中南部漁民世代傳承的鯨魚神祭典，包含彩繪木船海上巡遊與傳統叢劇演出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "如鏡般平靜的海面、巔峰珊瑚礁能見度與盛大的婆那加占婆塔廟會，交織出難忘的海岸文化之旅。",
+      "seasonalHighlights": "四月的永熙灣與寧凡灣清晨平靜無波，離岸數槳即可俯瞰完整桌狀珊瑚與熱帶魚群。文化層面上，占族與越族信眾齊聚古塔籌備婆那加廟會，寧順半乾燥山坡亦綻放海岸野花。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "婆那加占婆塔廟會",
+          "startDate": "2027-04-28",
+          "endDate": "2027-05-01",
+          "note": "於芽莊八世紀紅磚占婆塔盛大舉行，以傳統占族舞蹈、雙簧管樂與花燈祭祀土地女神婆伊那那加。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "當北越與南越進入雨季時，這片雨影海岸依舊陽光普照、風平浪靜，且正值盛夏果物與潛水旺季。",
+      "seasonalHighlights": "五月充分展現長山山脈雨影區的奇蹟：當西貢與會安開始下起午後雷陣雨，寧順與慶和依然保有鈷藍晴空與28°C暖海。果園滿載芒果、火龍果與葡萄，且度假村人潮稀少靜謐。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "寧順葡萄與芒果豐收季",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-31",
+          "note": "越南日照最充足的省份迎來青葡萄、芒果與沿海日曬海鹽的採收高峰。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "晴朗乾燥的夏日與極佳海水能見度，使六月成為私人木帆船出海、水肺潛水與現撈龍蝦饗宴的絕佳時節。",
+      "seasonalHighlights": "六月為黑島與永熙灣花崗岩珊瑚礁帶來年度最高水下能見度。清晨海面金光閃爍，極適合立槳與林間觀察野生動物；午後則可於陰涼海濱細品現撈龍蝦與海膽料理。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "芽莊海洋節與珊瑚保育週",
+          "startDate": "2027-06-06",
+          "endDate": "2027-06-14",
+          "note": "慶和海灣舉行海上彩船遊行、傳統圓形竹籃船競速與海岸燈光展演。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "陽光充沛的乾爽天候延續高能見度，帶來無風海灣划船與澄澈的半乾燥海岸星空。",
+      "seasonalHighlights": "七月在東南亞普遍進入雨季之際，越南中南部海岬依然乾燥明亮。清晨造訪鄰近鹽田可見斗笠鹽農收成晶亮海鹽，黃昏海灣則風平浪靜，適合揚帆追日與觀星。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "寧順海鹽採收巔峰",
+          "startDate": "2027-07-05",
+          "endDate": "2027-07-25",
+          "note": "黎明時分，壩王與芳舊鹽田堆起宛如白雪金字塔般的傳統手工海鹽丘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "ratingReason": "乾季晴空與平靜海況的最後黃金月，並融入盂蘭盆節放燈祈福與夏末龍蝦漁獲饗宴。",
+      "seasonalHighlights": "八月為漫長乾季畫下湛藍句點，海灣溫暖澄澈，浮潛條件依然一流。農曆七月望月之際，當地佛寺舉行溫馨莊嚴的盂蘭盆節報孝儀式，信眾佩帶玫瑰並於暮色中施放水燈。在安縵諾怡，永熙灣海濱俱樂部的珊瑚礁清澈見底，最適合導覽浮潛與雙體帆船航行；而懸浮於峭壁之上的無邊際泳池更彷彿與南海天際融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "越南盂蘭盆節（報孝節）",
+          "startDate": "2027-08-16",
+          "endDate": "2027-08-16",
+          "note": "農曆七月十五日，寺院點亮蓮花燈並備辦蔬食齋宴，感念雙親與先祖恩德。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "靜謐平季高 CP 值，上午晴朗、午後偶有陣雨，並伴隨溫馨的中秋提燈節慶。",
+      "seasonalHighlights": "九月褪去暑期人潮，迎來清幽平季：上午陽光依舊明媚適合下水，短暫午後陣雨則洗淨花崗岩山林。中秋佳節期間，鄰近海濱城鎮響起麒麟舞鑼鼓與星形竹燈遊行。山嵐輕繞蓮花湖亭閣之際，安縵諾怡兩座獨立的俄式桑拿與土耳其浴水療別墅化為絕世秘境，並可趁放晴空檔登頂 Goga 岩峰俯瞰灣景。",
+      "oneTimeEvents": [
+        {
+          "title": "越南中秋節（望月提燈夜）",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "孩童手提五角星竹編燈籠巡遊，搭配舞獅鼓聲與蓮蓉月餅共賞秋月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "秋雨開始間歇造訪，但十月迎來中南部最具深度的占族卡特豐年祭，文化魅力無可取代。",
+      "seasonalHighlights": "十月象徵東北季風雨季漸近，山岬轉為翠綠、雲海翻湧，最適合沉浸式水療養生。文化上更迎來無可比擬的占族卡特節，數千名身著白紅傳統禮服的占族人齊聚紅磚古塔擊鼓起舞。安縵諾怡文化禮賓團隊可安排貴賓深入波克朗加萊古塔近距離見證占族卡特節，並造訪東南亞最古老的手捏陶村落巴祝（Bàu Trúc）體驗古法製陶。",
+      "oneTimeEvents": [
+        {
+          "title": "占族卡特節（Katê Festival）",
+          "startDate": "2027-10-10",
+          "endDate": "2027-10-12",
+          "note": "占族最神聖的年度盛典：信眾伴隨雙面鼓、手鼓與扇舞，恭迎神袍登上十三世紀波克朗加萊紅磚古塔。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "占族卡特節古塔盛典與巴祝古法製陶體驗",
+          "scope": "nearby-cultural",
+          "detail": "隨安縵文史學者前往十三世紀波克朗加萊古塔見證卡特節擊鼓遊行，並於巴祝村向占族國寶匠師學習不用拉坯機的徒手繞行製陶術。"
+        },
+        {
+          "title": "私人木造遊艇浮潛與懸崖炭烤龍蝦宴",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "ratingReason": "東北季風雨量與海面風浪達年度高峰，出海與浮潛受限，僅適合純粹待在別墅與水療館靜修。",
+      "seasonalHighlights": "十一月為中南部海岸雨量與風浪最強的月份，南海熱帶低壓頻繁造訪。出海與浮潛常因湧浪取消，但巨浪拍擊花崗岩峭壁的壯闊景象，正適合窩在別墅進行深度水療與靜心閱讀。山嵐輕繞蓮花湖亭閣之際，安縵諾怡兩座獨立的俄式桑拿與土耳其浴水療別墅化為絕世秘境，並可趁放晴空檔登頂 Goga 岩峰俯瞰灣景。",
+      "oneTimeEvents": [
+        {
+          "title": "季風養生與越式廚藝沉浸季",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "海況轉強之際，度假村轉以多日俄式桑拿、土耳其浴、草藥蒸氣與越式發酵料理課程為主軸。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "蓮花湖私人俄式桑拿或土耳其浴水療別墅半日療程",
+          "scope": "on-property",
+          "detail": "預訂俯瞰蓮花湖的獨立水療別墅（Thuy Hoa 土耳其浴或 An Son 俄式桑拿），沉浸於樺木葉蒸氣拍打、冰水池與草本泥敷療程。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "主亭占族祈福儀式與越式御膳品茗",
+          "scope": "concierge-access",
+          "detail": "於懸崖主亭參與當地占族長老主持的祈福祝禱，隨後細品寧順高山茗茶與主廚特製越式傳統宮廷風味套餐。"
+        }
+      ],
+      "insiderTip": "十一月雨季建議直接預訂蓮花湖畔養生泳池別墅，足不出戶即可於房內獨享私人蒸氣、桑拿或土耳其浴設施。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "festivals",
+        "art-design"
+      ],
+      "ratingReason": "十二月中旬後雨勢明顯趨緩，迎來涼爽微風的節慶天空與壯闊海景，唯海面仍略帶冬日湧浪。",
+      "seasonalHighlights": "十二月由月初零星陣雨迅速轉為清爽明朗的節慶晴日，氣溫宜人介於21至28°C。國家公園山林正值全年最蔥鬱時刻，歲末懸崖晚宴在清涼海風與濤聲中格外迷人。山嵐輕繞蓮花湖亭閣之際，安縵諾怡兩座獨立的俄式桑拿與土耳其浴水療別墅化為絕世秘境，並可趁放晴空檔登頂 Goga 岩峰俯瞰灣景。",
+      "oneTimeEvents": [
+        {
+          "title": "歲末海濱燈火盛宴",
+          "startDate": "2027-12-24",
+          "endDate": "2027-12-31",
+          "note": "私密沙灘燭光晚宴、越式傳統絲竹樂團演奏與懸崖跨年煙火秀。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Goga 岩峰日出健行與主山國家公園生態導覽",
+          "scope": "on-property",
+          "detail": "清晨 5:45 隨生態導覽員穿越巨型花崗岩與海岸旱生林登頂 Goga 岩峰，飽覽永熙灣日出與主亭飛簷全景。"
+        },
+        {
+          "title": "波克朗加萊占婆古塔與巴祝陶藝村深度文化行",
+          "scope": "nearby-cultural",
+          "detail": "驅車 45 分鐘深入寧順占族文化核心，探訪紅磚波克朗加萊神殿、巴祝手捏陶藝村與美業（Mỹ Nghiệp）手工錦緞織布坊。"
+        },
+        {
+          "title": "永熙灣珊瑚礁探索與海灣漁排巡航",
+          "scope": "concierge-access",
+          "detail": "自海濱俱樂部搭乘安縵專屬木船深入主山海洋保護區探索桌狀珊瑚花園，傍晚於海濱享用現烤潘朗青龍蝦與海膽料理。"
+        }
+      ],
+      "insiderTip": "建議提前 48 小時預訂主亭東側露台日落席位，並請主廚特製菜單外的永熙灣當日現釣羅望子烤海鱸。"
+    }
+  }
+}

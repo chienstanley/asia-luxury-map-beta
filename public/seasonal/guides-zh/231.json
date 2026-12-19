@@ -1,0 +1,472 @@
+{
+  "hotelId": 231,
+  "hotelName": "御宿 竹林亭 (Onyado Chikurintei)",
+  "city": "武雄",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "隱身於佐賀縣佔地 15 萬坪的江戶時代池泉迴遊式名園「御船山樂園」之中，御宿 竹林亭是一座僅設 11 間數寄屋造套房的頂級旅館，以皇室御用、絲滑柔潤的武雄「美肌之湯」鹼性溫泉，以及佐賀牛與有明海懷石聞名。住客獨享姊妹館御船山樂園酒店內 teamLab 常設光影藝術的免費入場禮遇，於春櫻、五月杜鵑與十一月夜楓點燈時節最為璀璨。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽冬日（1–10°C）降雨稀少，帶來靜謐的御船山樂園清晨與正值巔峰的冬季佐賀懷石。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "白雪偶爾輕覆御船山壯麗斷崖，姊妹館御船山樂園酒店內的 teamLab「呼應燈森林」亦換上冬季「雪與冬椿」色調。冬季懷石主打鮮甜有明海貝類、寒鰤與油花細緻的佐賀和牛。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "24 小時免費暢遊 teamLab 呼應燈森林與 EN TEA HOUSE",
+          "scope": "on-property",
+          "detail": "享住客專屬免費禮遇，欣賞冬日色調的燈海奇景並體驗茶碗中花朵無限綻放的幻花亭茶道。"
+        },
+        {
+          "title": "私人武雄鹼性「美肌之湯」暖浴",
+          "scope": "on-property",
+          "detail": "浸潤於套房專屬露天風呂，感受武雄著名的碳酸氫鈉泉帶來絲滑柔嫩的膚觸。"
+        },
+        {
+          "title": "冬季佐賀牛與有明海懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密客房內品嚐以博物館級有田燒與唐津燒盛裝的佐賀冬季珍饈。"
+        }
+      ],
+      "insiderTip": "建議預訂坐擁私人庭園與露天風呂的旗艦「秀水亭」套房，並善用自 JR 武雄溫泉站（西九州新幹線）出發僅 5 分鐘的計程車接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（2–11°C）結合武雄全年最靜謐的月份，以及御船山樂園內盛開的 3,000 株梅林。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "二月中下旬，御船山樂園歷史悠久的「梅林」在竹林亭林間小徑外綻放 3,000 株粉白梅花，暗香浮動。靜謐的冬日亦最適合驅車向西 20 分鐘前往有田從容尋訪名窯磁器。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "御船山梅林清晨私密散策",
+          "scope": "on-property",
+          "detail": "趁日間遊客入園前，直接自旅館步入 3,000 株梅樹盛開的芬芳花海。"
+        },
+        {
+          "title": "有田燒與伊萬里燒百年窯元私人探訪",
+          "scope": "concierge-access",
+          "detail": "搭乘私人專車向西 20 分鐘，於無春季人潮干擾下細賞傳承 400 年的磁器名窯。"
+        },
+        {
+          "title": "武雄神社與 3,000 年大楠古木參拜",
+          "scope": "nearby-cultural",
+          "detail": "前往 5 分鐘車程外的武雄神社後方，仰望充滿神聖靈氣的三千年巨型神木。"
+        }
+      ],
+      "insiderTip": "二月是在較短預訂期內最容易入手竹林亭 11 間套房的月份，極適合搭配有田磁器採購之旅。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 5–15°C 春日搭配適中降雨，喚醒御船山樂園 2,000 株櫻花並揭開九州最大夜櫻點燈序幕。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月中下旬，御船山樂園「花祭」點亮 2,000 株盛開櫻花，花影在御船山斷崖映襯下倒映於古池之中。鮮嫩春筍與有明海春季海味亦陸續登上竹林亭懷石菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "御船山樂園夜櫻點燈鑑賞",
+          "scope": "on-property",
+          "detail": "晚宴後自套房直接漫步入園，欣賞 2,000 株點燈櫻花倒映於江戶古池的夢幻絕景。"
+        },
+        {
+          "title": "有田燒盛裝春季佐賀懷石",
+          "scope": "on-property",
+          "detail": "於私密榻榻米客房內品嚐鮮嫩春筍、櫻鯛與頂級佐賀牛。"
+        },
+        {
+          "title": "武雄溫泉朱紅樓門與百年大浴場散策",
+          "scope": "nearby-cultural",
+          "detail": "於清朗春陽下前往 5 分鐘車程外，細賞辰野金吾於 1915 年設計的經典朱紅樓門。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月套房請提前 5 至 6 個月預訂——入住竹林亭可享清晨搶在觀光巴士抵達前獨步御船山樂園的珍貴特權。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 10–20°C 氣候自四月初滿開櫻花無縫過渡至 20 萬株繽紛杜鵑花海。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月是御船山樂園百花齊放的最高潮：上旬由滿開櫻花主導，中旬起則由 20 萬株紅、粉、白三色杜鵑鋪滿御船山腳下的整片山谷。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "杜鵑花谷清晨私密散策",
+          "scope": "on-property",
+          "detail": "清晨 6:30 步入 15 萬坪名園，於靜謐晨光中獨享 20 萬株盛開杜鵑。"
+        },
+        {
+          "title": "圍牆庭園露天風呂與午後抹茶",
+          "scope": "on-property",
+          "detail": "正午花祭人潮高峰時退回私密套房，浸潤溫泉並品飲現刷抹茶。"
+        },
+        {
+          "title": "有田陶器市搶先尋寶（四月下旬）",
+          "scope": "nearby-cultural",
+          "detail": "4 月 29 日起前往西側 20 分鐘車程處，朝聖全日本規模最大的有田陶器市。"
+        }
+      ],
+      "insiderTip": "除非專程參加有田陶器市，否則建議避開 4 月 29 日至 5 月 5 日的黃金週，屆時周邊道路與鐵路將達年度最擁擠高峰。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "晴暖的 14–24°C 日子月初仍可見最後一波杜鵑與 170 年古紫藤，黃金週後則轉為清幽新綠。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "五月初展現御船山樂園 170 年樹齡的大藤棚與季末杜鵑，並銜接有田陶器市（至 5 月 5 日止）。5 月 6 日過後則由透亮的新綠青楓與靜謐套房犒賞平季旅人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "170 年古紫藤棚與新綠庭園散策",
+          "scope": "on-property",
+          "detail": "於 22°C 清朗陽光下漫步於垂瀑般的紫藤花與翡翠新楓之下。"
+        },
+        {
+          "title": "私人庭園溫泉與佐賀名酒品飲",
+          "scope": "on-property",
+          "detail": "浸潤絲滑鹼性美肌泉後，細品享譽國際的佐賀純米大吟釀。"
+        },
+        {
+          "title": "武雄市圖書館與嬉野茶屋探訪",
+          "scope": "nearby-cultural",
+          "detail": "造訪著名的武雄市建築美學圖書館，並品飲鄰近的嬉野玉綠茶。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有清幽的園區步道與竹林亭 11 間套房最從容的訂房空間。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 18–26°C 九州梅雨季豪雨限制庭園漫步，惟煙雨青苔與室內 teamLab 藝術依然迷人。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月豪雨將御船山樂園的古老巨岩、300 年大楠木與青苔小徑浸潤得充滿靈氣。賓客可全程留守乾爽室內，享受私人溫泉與 teamLab 常設的廢墟光影及呼應燈展。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日 teamLab 廢墟大浴場與呼應燈沉浸體驗",
+          "scope": "on-property",
+          "detail": "於充滿神秘氛圍的廢棄浴場遺跡與燈海森林中探索互動數位藝術。"
+        },
+        {
+          "title": "遮雨竹林露天風呂暖浴",
+          "scope": "on-property",
+          "detail": "聆聽梅雨輕敲竹簷，浸潤於柔滑的武雄天然礦泉。"
+        },
+        {
+          "title": "初夏有明海懷石晚宴",
+          "scope": "on-property",
+          "detail": "無須踏出房門，細品佐賀季節海味與冰鎮高湯佳餚。"
+        }
+      ],
+      "insiderTip": "六月房價為全年最親民時段，若偏好室內藝術與泡湯宅度假，CP 值極高。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 23–31°C 氣候伴隨月初豪雨令白天步行吃力，惟七月中旬揭開 teamLab 經典的夜間神明森林展。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "monsoon-risk",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "七月中旬起，享譽全球的年度大展「teamLab：神明居住之森」於日落後照亮御船山樂園 50 萬平方公尺原始森林，將巨石、古池與峭壁化作奇幻數位藝術。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "teamLab「神明居住之森」夏夜漫遊",
+          "scope": "on-property",
+          "detail": "日落後直接自竹林亭步入九州最負盛名的戶外光影數位森林。"
+        },
+        {
+          "title": "正午套房靜修與冰鎮嬉野冷泡茶",
+          "scope": "on-property",
+          "detail": "於 31°C 正午高溫時段留守涼爽榻榻米套房，俯瞰濃蔭竹林。"
+        },
+        {
+          "title": "夏季佐賀牛與冰鎮清酒懷石",
+          "scope": "on-property",
+          "detail": "以爽口冰鎮佐賀清酒搭配季節夏季美饌。"
+        }
+      ],
+      "insiderTip": "夜間漫步 teamLab 森林步道務必攜帶防蚊液並穿著舒適包鞋。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱的 24–32°C 白晝伴隨颱風風險需妥善安排室內避暑，但每晚登場的 teamLab「神明居住之森」令夏夜無比魔幻。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "八月以黃昏為主角：正午於 32°C 高溫時退守涼爽室內，日落後則漫遊御船山樂園發光的數位瀑布、錦鯉投影古池與巨石光影。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深度沉浸 teamLab「神明居住之森」",
+          "scope": "on-property",
+          "detail": "親賞古池水面流動的發光錦鯉與傾瀉於神聖巨石上的數位瀑布。"
+        },
+        {
+          "title": "EN TEA HOUSE 幻花亭冰茶儀式",
+          "scope": "on-property",
+          "detail": "於涼爽室內凝望冰鎮綠茶碗中無限綻放的數位花朵。"
+        },
+        {
+          "title": "深夜私人美肌溫泉星夜泡湯",
+          "scope": "on-property",
+          "detail": "結束夜遊歸來後，於盛夏星空下浸潤柔滑鹼性泉徹底放鬆。"
+        }
+      ],
+      "insiderTip": "八月請密切留意九州颱風預報——強風豪雨可能導致戶外 teamLab 展區臨時暫停開放。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–28°C），月初雖有颱風風險，但九月下旬於微風中漫步 teamLab 森林格外舒適。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕消退，漫步「teamLab：神明居住之森」較八月涼爽且人潮稀少許多。佐賀初秋新米與秋茸亦相繼進入廚房。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋風微涼的 teamLab 森林夜遊",
+          "scope": "on-property",
+          "detail": "趁平季遊客稀少，從容沉浸於點燈古池與巨石光影之間。"
+        },
+        {
+          "title": "初秋佐賀新米與和牛懷石",
+          "scope": "on-property",
+          "detail": "品嚐剛收割的佐賀新米、初秋蕈菇與油花豐美的佐賀牛。"
+        },
+        {
+          "title": "秋夜晴空下的武雄美肌溫泉",
+          "scope": "on-property",
+          "detail": "伴隨微涼九月下旬晚風，浸潤於絲滑天然泉水中。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風機率大減，更是整季 teamLab 夜遊體感最舒適的黃金空檔。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，結合 teamLab 戶外森林展最終週與豐盛的佐賀秋日美饌。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月為「teamLab：神明居住之森」（通常展至十一月初）帶來全年最完美的乾爽秋夜，白晝則可悠閒漫步御船山樂園並品嚐極品松茸與佐賀牛懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "teamLab「神明居住之森」最終展期夜遊",
+          "scope": "on-property",
+          "detail": "於 16°C 清朗無蚊蟲的完美秋夜中，盡情探索光影森林。"
+        },
+        {
+          "title": "秋季松茸與佐賀牛懷石晚宴",
+          "scope": "on-property",
+          "detail": "於百年有田燒磁器上細品佐賀盛秋山海珍味。"
+        },
+        {
+          "title": "唐津城與祐德稻荷神社秋日兜風",
+          "scope": "nearby-cultural",
+          "detail": "於和煦秋陽下駕車 30 至 40 分鐘，探訪佐賀海濱古城與壯麗朱紅山腰神社。"
+        }
+      ],
+      "insiderTip": "十月週末請提前 4 至 6 個月訂房——這是能同時享有乾爽秋氣與戶外 teamLab 大展的夢幻交會期。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 8–17°C 日子將 170 年大楓樹與 15 萬坪御船山樂園點燃成九州最壯觀的夜楓點燈。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月初至十二月初，御船山樂園舉辦全日本規模最大的夜楓點燈，竹林亭大門外的緋紅楓海與 170 年樹齡巨型紅楓璀璨發光。住客更享有清晨獨步園區的特權。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "御船山樂園盛大夜楓點燈鑑賞",
+          "scope": "on-property",
+          "detail": "步出大門即置身九州最負盛名的夜楓奇景，紅楓倒映江戶古池美不勝收。"
+        },
+        {
+          "title": "開園前清晨私密賞楓散策",
+          "scope": "on-property",
+          "detail": "在無任何外來遊客的晨光中，獨享 170 年巨型紅楓的靜謐震撼。"
+        },
+        {
+          "title": "夜楓歸來後的私人武雄溫泉與佐賀地酒",
+          "scope": "on-property",
+          "detail": "結束微寒秋夜漫步後，浸入絲滑礦泉徹底回暖。"
+        }
+      ],
+      "insiderTip": "全館僅設 11 間套房，十一月中下旬紅葉祭期間極速售罄，務必提前 6 至 9 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合十二月初殘存夜楓、靜謐冬日溫泉與節慶佐賀懷石。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "御船山樂園的夜楓點燈延續至十二月首週，隨後 teamLab 呼應燈森林於 12 月 7 日換上冬季「雪與冬椿」夢幻色調。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晚秋夜楓點燈最終章（十二月初）",
+          "scope": "on-property",
+          "detail": "捕捉緋紅落葉鋪滿園徑的最後幾夜璀璨點燈。"
+        },
+        {
+          "title": "teamLab 呼應燈森林冬季限定色調",
+          "scope": "on-property",
+          "detail": "12 月 7 日起欣賞燈海化作靜謐優雅的冬日山茶花色系。"
+        },
+        {
+          "title": "霜冷空氣中的私人溫泉與冬季懷石",
+          "scope": "on-property",
+          "detail": "感受清冷十二月空氣與柔滑武雄熱湯、暖心佐賀和牛的極致療癒。"
+        }
+      ],
+      "insiderTip": "十二月初（12 月 1–10 日）是隱藏版甜蜜期——既能趕上晚楓點燈尾聲，人潮又遠較十一月中旬稀少。"
+    }
+  }
+}

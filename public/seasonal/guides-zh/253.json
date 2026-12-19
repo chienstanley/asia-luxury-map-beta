@@ -1,0 +1,447 @@
+{
+  "hotelId": 253,
+  "hotelName": "紅屋 古楓湯殿 (Beniya Kofuyuden)",
+  "city": "蘆原",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於福井歷史悠久的蘆原溫泉田園間，紅屋 古楓湯殿（Beniya Kofuyuden）是一座靜謐的17間客房現代旅館，每間套房皆配半露天浴池，引流自四座自家庭園泉源、水溫約70°C的百分之百源泉掛流溫泉；冬季傳奇的越前蟹季（十一月至三月）、春日賞櫻與鄰近永平寺禪宗文化及東尋坊斷崖，構成其最具魅力的月份。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "1～7°C覆雪清冽的冬日伴隨較高降雪與降水，是蘆原熱氣泉湯與越前蟹季的巔峰時段。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "福井代表性黃標日本海松葉蟹「越前蟹（十一月六日至三月二十日）」進入鮮甜高峰，搭配若狹牛與四座自家泉源引流的熱氣浴池。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全席越前蟹懷石料理",
+          "scope": "on-property",
+          "detail": "以生食、炭烤、水煮與高湯鍋物等多重方式，品味黃標福井越前蟹。"
+        },
+        {
+          "title": "雙泉源天然溫泉泡湯體驗",
+          "scope": "on-property",
+          "detail": "比較套房半露天浴池與大型大浴場（開放時間15:00～翌日10:00）各自引流的不同泉源特色。"
+        },
+        {
+          "title": "雪景永平寺禪宗參訪",
+          "scope": "concierge-access",
+          "detail": "往東南車程約35分鐘，於白雪杉木迴廊間走訪曹洞宗大本山。"
+        }
+      ],
+      "insiderTip": "冬季建議搭乘北陸新幹線直達蘆原溫泉站（距旅館約10分鐘車程）而非雪地自駕，越前蟹方案亦請提前數月預約。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "1～8°C寒冷多雪的日本海冬日帶來越前蟹盛宴與安靜的雪景泡湯體驗。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "越前蟹季持續進行，二月最後週末鄰近勝山另有熱鬧的左義長火與太鼓祭典，東尋坊斷崖亦可見冬浪拍岸。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "越前蟹與福井清酒佐餐晚宴",
+          "scope": "on-property",
+          "detail": "以黑龍（Kokuryu）、梵（Born）等知名福井清酒搭配冬蟹與若狹牛。"
+        },
+        {
+          "title": "東尋坊斷崖冬浪觀景",
+          "scope": "nearby-cultural",
+          "detail": "往海岸車程約15分鐘，欣賞玄武岩柱狀節理峭壁迎擊日本海冬浪。"
+        },
+        {
+          "title": "勝山左義長祭行程",
+          "scope": "concierge-access",
+          "detail": "二月最後週末前往鄰近勝山，見證太鼓鼓聲與高聳篝火儀式。"
+        }
+      ],
+      "insiderTip": "若偏好西式床鋪而非傳統榻榻米舖床，預訂時可洽詢附設起居空間的床鋪房型。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～12°C涼爽漸暖的春日帶來三月二十日前的越前蟹季尾聲，人潮較為從容。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "越前蟹季於三月二十日結束，早春甜蝦、竹筍與溫和海風則讓三國港一帶適合散步。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末越前蟹懷石料理",
+          "scope": "on-property",
+          "detail": "於三月二十日季終前，把握品嚐福井冬蟹的最後機會。"
+        },
+        {
+          "title": "三國湊歷史港町散步",
+          "scope": "nearby-cultural",
+          "detail": "往西車程約15分鐘，探訪保存完好的北前船商人町家與咖啡館。"
+        },
+        {
+          "title": "深夜大浴場與庭園景致",
+          "scope": "on-property",
+          "detail": "利用大浴場15:00至翌日10:00的開放時段，享受靜謐深夜泡湯。"
+        }
+      ],
+      "insiderTip": "想吃越前蟹建議三月二十日前造訪；三月下旬房價較平穩，亦可順遊福井恐龍博物館。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～18°C溫和宜人的春日讓鄰近丸岡城與足羽川染上櫻花。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "車程約20分鐘外的現存十二天守之一丸岡城於四月上旬為400株櫻花環繞，福井市足羽川櫻花隧道亦同步綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "丸岡城櫻花祭",
+          "scope": "nearby-cultural",
+          "detail": "欣賞日本現存最古老天守閣之一浮現於粉紅櫻花海之上的景致。"
+        },
+        {
+          "title": "春季福井懷石與若狹牛晚宴",
+          "scope": "on-property",
+          "detail": "細品春筍、甜蝦與油花細緻的若狹和牛。"
+        },
+        {
+          "title": "晨光半露天浴池泡湯",
+          "scope": "on-property",
+          "detail": "伴隨春晨鳥鳴，於套房天然泉湯中放鬆。"
+        }
+      ],
+      "insiderTip": "四月上旬賞櫻週末建議提前3至4個月預訂，亦可安排清晨造訪永平寺。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C溫暖晴日迎來歷史三國祭巨型武者山車與海岸崖景。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "北陸三大祭之一的三國祭（五月十九日至二十一日）於鄰近三國港舉行，六座高約6公尺、飾有武者人偶的山車巡行街區。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三國祭武者山車巡遊（五月十九日至二十一日）",
+          "scope": "nearby-cultural",
+          "detail": "欣賞五月十九日晚間點燈山車與五月二十日自三國神社出發的日間盛大遊行。"
+        },
+        {
+          "title": "東尋坊斷崖與雄島海岸散步",
+          "scope": "nearby-cultural",
+          "detail": "於五月陽光下跨過朱紅橋樑走訪林木環抱的雄島。"
+        },
+        {
+          "title": "金津創作之森玻璃與藝術參訪",
+          "scope": "nearby-cultural",
+          "detail": "距蘆原約15分鐘車程，走訪林間當代藝術空間與吹製玻璃工坊。"
+        }
+      ],
+      "insiderTip": "若為三國祭而來可鎖定五月十九日至二十日，此時蘆原溫泉田園兼具節慶活力與從容步調。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "18～26°C梅雨帶來陣雨與悶熱空氣，適合室內泡湯與越前傳統工藝。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "蘆原田園旁繡球花綻放，越前和紙之里與武生打刃物工坊則提供雨天室內工藝體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日自家泉源半露天浴池靜休",
+          "scope": "on-property",
+          "detail": "於有頂半露天浴池中聆聽雨落庭園，享受源泉掛流名湯。"
+        },
+        {
+          "title": "越前和紙與武生打刃物行程",
+          "scope": "concierge-access",
+          "detail": "雨天午後走訪福井知名造紙職人與刀具工坊。"
+        }
+      ],
+      "insiderTip": "六月平日房價較為平穩，適合安靜沉澱的溫泉假期。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～30°C高溫潮濕讓泡湯較暖，但夏季若狹鮑魚與福井恐龍博物館具看頭。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "夏季若狹鮑魚、香魚與冰涼越前蘿蔔泥蕎麥麵（Oroshi Soba）為夏日餐桌帶來清爽滋味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季海產與若狹牛懷石料理",
+          "scope": "on-property",
+          "detail": "於涼爽空間享用日本海生魚片、烤香魚與若狹和牛。"
+        },
+        {
+          "title": "福井縣立恐龍博物館室內行程",
+          "scope": "concierge-access",
+          "detail": "往東車程約50分鐘，於冷氣展館中探索世界級古生物館藏。"
+        }
+      ],
+      "insiderTip": "七月建議將私人浴池泡湯安排於清晨或晚間，微風吹拂時更為舒適。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～32°C暑氣讓日間走動較吃力，但三國花火大會增添壯觀夏夜。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月十一日三國花火大會於鄰近三國日落海灘施放逾15,000發煙火，包含知名水中煙火，蘆原夏夜亦伴隨浴衣散步氛圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三國花火大會晚間行程（八月十一日）",
+          "scope": "concierge-access",
+          "detail": "見證北陸代表性海濱煙火於日本海上綻放。"
+        },
+        {
+          "title": "深夜泉湯與冰涼福井清酒",
+          "scope": "on-property",
+          "detail": "入夜後於套房半露天浴池中放鬆。"
+        }
+      ],
+      "insiderTip": "八月十一日三國花火大會與盂蘭盆節期間建議提早預約並安排專車接送。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～27°C溫暖天候偶有颱風陣雨，隨晚間轉涼與福井新米、蕎麥登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "福井知名新品種新米「一譽（Ichihomare）」、秋梨與沿岸魚鮮陸續登場，四泉源浴池亦更顯宜人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋福井收穫懷石料理",
+          "scope": "on-property",
+          "detail": "品味新收穫一譽米、秋菇與日本海海鮮。"
+        },
+        {
+          "title": "永平寺晨間禪意散步",
+          "scope": "concierge-access",
+          "detail": "趁賞楓人潮前，於九月靜謐空氣中走訪青苔杉木庭院。"
+        }
+      ],
+      "insiderTip": "九月下旬兼具溫和泡湯水溫與較彈性的訂房選擇。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～21°C清爽舒適的秋日適合東尋坊夕陽遊船、永平寺散步與秋旬懷石。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月秋陽映照東尋坊柱狀節理峭壁，晚間懷石則以松茸、若狹牛與新釀秋酒為亮點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "東尋坊斷崖夕陽遊船與海岸散步",
+          "scope": "nearby-cultural",
+          "detail": "於十月金黃暮色中欣賞火山海崖景致。"
+        },
+        {
+          "title": "秋季松茸與若狹牛懷石料理",
+          "scope": "on-property",
+          "detail": "享用香氣秋菇、當令魚鮮與軟嫩福井和牛。"
+        },
+        {
+          "title": "蘆原溫泉屋台村（Yukemuri Yokocho）晚間散步",
+          "scope": "nearby-cultural",
+          "detail": "於燈籠點綴的小巷中品嚐串燒與福井清酒。"
+        }
+      ],
+      "insiderTip": "十月約18°C白天氣溫適合結合蘆原溫泉與福井禪寺及海岸風光。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "8～16°C涼爽清爽的秋日結合永平寺火紅楓葉，以及十一月六日越前蟹開季。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "福井傳奇越前蟹與短暫產季的勢子蟹（Seiko-gani，雌蟹，十一月至十二月）於十一月六日開季，恰逢永平寺紅楓盛期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季越前蟹與勢子蟹盛宴",
+          "scope": "on-property",
+          "detail": "迎來黃標越前蟹與珍貴勢子蟹內子膏黃登場。"
+        },
+        {
+          "title": "永平寺極致紅葉巡禮",
+          "scope": "concierge-access",
+          "detail": "十一月上旬至中旬於火紅楓葉相伴下漫步古意禪寺殿堂。"
+        },
+        {
+          "title": "清爽秋夜私人溫泉泡湯",
+          "scope": "on-property",
+          "detail": "當蘆原秋夜轉涼，浸入水溫約70°C泉源引流的溫潤泉湯。"
+        }
+      ],
+      "insiderTip": "十一月七日以後的住宿建議提前4至6個月預約，永平寺紅葉與越前蟹開季是福井最具代表性的時節。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "3～10°C微寒具冬意的初冬帶來四泉源熱湯、越前蟹盛宴與勢子蟹尾聲旬味。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "初雪輕覆田園，十二月可把握勢子蟹產季尾聲並享用豐盛越前蟹懷石料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬季越前蟹與勢子蟹懷石料理",
+          "scope": "on-property",
+          "detail": "於勢子蟹年末產季結束前，品味福井雌雄雪蟹美饌。"
+        },
+        {
+          "title": "初雪雙泉源泡湯體驗",
+          "scope": "on-property",
+          "detail": "於套房半露天浴池與靜謐大浴場間交替享受熱湯。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期建議提前半年以上預訂，並及早預約前往蘆原溫泉站的北陸新幹線車票。"
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 10,
+  "hotelName": "The Peninsula Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Commanding a standalone corner in Marunouchi directly opposite the Imperial Palace Gardens and Hibiya Park—and three minutes from Ginza—Forbes Five-Star The Peninsula Tokyo pairs timeless residential suites with 24th-floor Peter grill and bar, Suzhou-inspired Cantonese dining at Hei Fung Terrace, Kyoto Tsuruya kaiseki, and The Peninsula Spa. Its grand urban rhythm peaks during spring blossoms and golden autumn foliage, while direct underground subway access keeps winter and rainy-day stays seamless.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views over the Imperial Palace Gardens, warming Cantonese dim sum at Hei Fung Terrace, and calm post-holiday occupancy.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Imperial Palace welcomes visitors for the New Year's Public Greeting on January 2 just across the moat. Inside, Kyoto Tsuruya serves celebratory winter kaiseki, while Marunouchi Naka-dori glows with champagne-gold winter lights.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Cantonese Dim Sum & Tea at Hei Fung Terrace",
+          "scope": "on-property",
+          "detail": "Dine in a tranquil Suzhou-garden-inspired setting on handcrafted winter dim sum and roasted meats."
+        },
+        {
+          "title": "The Peninsula Spa Thermal Suite & 20m Pool",
+          "scope": "on-property",
+          "detail": "Swim overlooking the Imperial Palace Gardens and warm up in aromatic steam rooms and dry saunas."
+        },
+        {
+          "title": "The Peninsula Academy Sake Brewery or Washi Tour",
+          "scope": "concierge-access",
+          "detail": "Arrange private cultural access to an 1857 sake brewery or master washi-paper atelier."
+        }
+      ],
+      "insiderTip": "Request a Deluxe Park View Room facing the Imperial Palace Gardens and Hibiya Park for serene green vistas in the heart of Tokyo."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded luxury, iconic strawberry afternoon tea in The Lobby, and easy strolls into Ginza's flagship boutiques.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Lobby's legendary Afternoon Tea celebrates peak Japanese winter strawberries accompanied by live strings from the balcony, while The Peninsula Boutique & Café showcases handmade Valentine's chocolates.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Strawberry Afternoon Tea at The Lobby",
+          "scope": "on-property",
+          "detail": "Savor tiered seasonal pastries and scones beneath the soaring chandelier-lit ceiling with live music."
+        },
+        {
+          "title": "Winter Kaiseki at Kyoto Tsuruya",
+          "scope": "on-property",
+          "detail": "Experience refined Kyoto-style seasonal dishes prepared from an open kitchen."
+        }
+      ],
+      "insiderTip": "Take advantage of Peninsula Time—flexible check-in and check-out—which shines during calm February stays."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to adjacent Hibiya Park and the Imperial Palace moat right outside the front doors.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry trees along Hibiya Park and the Imperial Palace moat begin blooming in late March, while Peter on the 24th floor pairs grilled spring specialties with sweeping green-and-pink park views.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hibiya Park & Imperial Palace Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross the street directly from the hotel to stroll beneath blooming spring cherry trees."
+        },
+        {
+          "title": "24th-Floor Sunset Cocktails at Peter: The Bar",
+          "scope": "on-property",
+          "detail": "Sip Tokyo-inspired craft cocktails overlooking the illuminated Imperial Palace Gardens."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 6 months ahead, and use the hotel's complimentary Rolls-Royce chauffeur offer if staying in a top suite."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around the Imperial Palace and effortless walking access to Ginza, Hibiya, and Marunouchi.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across the Imperial Palace Gardens and Hibiya Park, while The Lobby celebrates spring with sakura-themed afternoon tea and live chamber music.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peninsula Academy Historic Dojo Karate Lesson",
+          "scope": "concierge-access",
+          "detail": "Arrange a private cultural immersion with a master instructor through the 24-hour concierge."
+        },
+        {
+          "title": "Ginza & Kabukiza Theatre Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east into Ginza for flagship shopping and a traditional single-act kabuki performance."
+        }
+      ],
+      "insiderTip": "Use the hotel's two distinct entrances—one opening toward the Imperial Palace Gardens, the other leading straight into Ginza."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery across Hibiya Park and the Imperial Palace once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Hibiya Park's rose gardens bloom in mid-May directly across the avenue, and mild evenings make strolling Marunouchi Naka-dori's leafy cafes effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hibiya Park Rose Garden Morning Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk across the street in fresh morning air to admire blooming spring roses and historic fountains."
+        },
+        {
+          "title": "24th-Floor Grill Dinner at Peter",
+          "scope": "on-property",
+          "detail": "Savor prime Japanese Wagyu and seasonal seafood overlooking the verdant palace canopy."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm dining rooms and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor strolling, though direct underground access to Hibiya and Yurakucho stations keeps commuting dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct basement connections link The Peninsula Tokyo to four subway lines and Hibiya Midtown without an umbrella, while hydrangeas bloom across Hibiya Park.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Peninsula Spa Asian-Inspired Ritual",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June storms to private suites with yukimi shoji screens, heated beds, and ice fountains."
+        },
+        {
+          "title": "The Peninsula Boutique & Café Mango Pudding",
+          "scope": "on-property",
+          "detail": "Sample the hotel's iconic mango pudding and artisanal chocolates in the cozy basement café."
+        }
+      ],
+      "insiderTip": "Use the direct underground B1F connection to reach Ginza's department stores and Hibiya Station completely dry."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking grueling, favoring air-conditioned Ginza shopping, spa afternoons, and 24th-floor evening cocktails.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled summer Cantonese specialties at Hei Fung Terrace and refreshing seasonal kaiseki at Kyoto Tsuruya offer refined shelter from Tokyo's humid July afternoons.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Cocktails at Peter: The Bar",
+          "scope": "on-property",
+          "detail": "Cool down 24 floors above Hibiya with bespoke cocktails and panoramic summer night views."
+        },
+        {
+          "title": "Indoor Ginza Six & Art Gallery Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Duck into Ginza's air-conditioned flagship complexes just 5 minutes east."
+        }
+      ],
+      "insiderTip": "Take advantage of the hotel's complimentary morning bikes or early-morning park walks before 8:00 AM to beat July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the hotel's spacious suites and spa into a cool urban oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Mid-August Obon calms Marunouchi's corporate bustle, making the 20-meter indoor pool and family-friendly connecting suites especially appealing for summer stays.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "20-Meter Heated Pool & Thermal Circuit",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat swimming overlooking the Imperial Palace Gardens."
+        },
+        {
+          "title": "In-Room Breakfast & Slow Morning",
+          "scope": "on-property",
+          "detail": "Enjoy freshly baked pastries or Japanese breakfast in your residential-style suite."
+        }
+      ],
+      "insiderTip": "Traveling with family? The Peninsula's entry-level rooms are among Tokyo's largest and easily connect for multi-generational comfort."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum exhibitions and harvest menus begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Hei Fung Terrace celebrates Mid-Autumn Festival with coveted Peninsula egg-custard mooncakes, while Kyoto Tsuruya introduces early-autumn mushrooms and seasonal fish.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mid-Autumn Mooncakes & Tea at Hei Fung Terrace",
+          "scope": "on-property",
+          "detail": "Taste The Peninsula's world-famous mini egg-custard mooncakes alongside refined Cantonese dining."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Pre-order Peninsula mooncakes from The Peninsula Boutique & Café early in September—they sell out every year."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Hibiya Park, Ginza, and the Imperial Palace effortless alongside peak autumn dining.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Marunouchi and Ginza, while Kyoto Tsuruya celebrates peak matsutake mushroom season and Peter unveils rich autumn grill courses.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake Kaiseki at Kyoto Tsuruya",
+          "scope": "on-property",
+          "detail": "Indulge in Kyoto-style autumn delicacies prepared live in the open kitchen."
+        },
+        {
+          "title": "Marunouchi & Ginza Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly from the hotel through historic brick courtyards and sleek Ginza flagship towers."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travel in Marunouchi and Ginza."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues in Hibiya Park and Marunouchi right outside the hotel alongside early winter illuminations.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hibiya Park's towering ginkgo trees turn brilliant gold directly across the street, while Marunouchi Naka-dori switches on its champagne-gold winter lights in mid-November.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hibiya Park Golden Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step outside to walk beneath glowing yellow ginkgo leaves and Marunouchi's champagne-gold trees."
+        },
+        {
+          "title": "Autumn Afternoon Tea at The Lobby",
+          "scope": "on-property",
+          "detail": "Warm up after crisp autumn walks with seasonal chestnut pastries and live strings."
+        }
+      ],
+      "insiderTip": "Request a Park View Suite in November to overlook the entire golden canopy of Hibiya Park and the Imperial Palace."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring The Peninsula's iconic towering lobby Christmas tree, festive dining at Peter, and glittering Marunouchi illuminations.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Peninsula Tokyo's grand lobby transforms into a beloved holiday landmark with its towering Christmas tree, festive afternoon tea, and celebratory Christmas and New Year's Eve menus at Peter and Hei Fung Terrace.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Afternoon Tea Beneath the Lobby Tree",
+          "scope": "on-property",
+          "detail": "Experience one of Tokyo's most cherished holiday traditions with live festive music."
+        },
+        {
+          "title": "Holiday Gala Dinner at Peter",
+          "scope": "on-property",
+          "detail": "Celebrate December 24 floors up overlooking the sparkling lights of Marunouchi and Ginza."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full holiday decor and Marunouchi illuminations before December 23–31 peak rates."
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "hotelId": 259,
+  "hotelName": "飛驒高山倭乃里 (Wanosato)",
+  "city": "高山",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "坐落於高山往南車程約20分鐘、清澈宮川畔，這座僅設八間客房的羅萊夏朵（Relais & Châteaux）旅館以擁有160年歷史的茅草合掌造農家為核心，搭配下沉式圍爐裏（Irori）餐飲、檜木浴池與溪畔露天風呂；深冬雪景、高山祭與深秋溪谷紅葉構成其最具魅力的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "-6～2°C零下雪季天候（高降雪）為160年茅草屋頂覆上厚雪，帶來溪畔雪景泡湯與白川鄉點燈體驗。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "飛驒降雪讓倭乃里茅草合掌造農家宛如童話畫卷，世界遺產白川鄉亦於週日晚間舉行冬季點燈活動。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "圍爐裏飛驒牛與溪魚晚宴",
+          "scope": "on-property",
+          "detail": "圍坐於炭火熊熊燃燒的下沉式圍爐裏旁，享用烤岩魚、油花細緻的飛驒牛與飛驒山豬鍋。"
+        },
+        {
+          "title": "雪景溪畔露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣露天泉湯中，聆聽宮川溪水在雪岸旁奔流。"
+        },
+        {
+          "title": "白川鄉冬雪合掌村行程",
+          "scope": "concierge-access",
+          "detail": "往西北車程約55分鐘，於清冽冬日中漫步白雪覆蓋的合掌造村落。"
+        }
+      ],
+      "insiderTip": "本館維持傳統大浴場與溪畔露天風呂模式（客房不設私人溫泉），冬季建議搭乘免費接駁車往返 JR 高山站，避免山區結冰道路自駕。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "-6～3°C積雪清冽的天候（高降雪）延續深冬雪景、白川鄉點燈尾聲與高山酒藏冬釀品鑑。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "高山七座歷史江戶酒藏於一月至二月開放品嚐新榨新酒，回到倭乃里則可在圍爐裏火光旁享用暖心晚餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "高山三町歷史酒藏導覽",
+          "scope": "nearby-cultural",
+          "detail": "漫步於覆雪江戶商家街道，於百年酒藏品嚐冬釀純米酒。"
+        },
+        {
+          "title": "新穗高空中纜車雪壁景致",
+          "scope": "concierge-access",
+          "detail": "往東車程約60分鐘搭乘日本唯一雙層纜車，走過高聳雪壁並眺望北日本阿爾卑斯山脈。"
+        },
+        {
+          "title": "圍爐裏飛驒清酒與鄉土款待",
+          "scope": "on-property",
+          "detail": "於圍爐裏火光旁搭配在地飛驒清酒，享受從容款待。"
+        }
+      ],
+      "insiderTip": "全館僅設8間客房（本館茅草屋4間與溪畔別墅4間），冬日週末建議提前6個月以上預約。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-2～9°C漸暖晴朗的天候（適中降雨／降雪）帶來較從容的溪畔泡湯時光，冬雪亦逐步消融。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "冬日人潮漸退，圍爐裏開始出現蕗之薹等早春山菜芽，高山朝市亦展現道地風貌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮川朝市與高山陣屋參訪",
+          "scope": "nearby-cultural",
+          "detail": "沿著河畔選購飛驒漬物、味噌與工藝品，隨後走訪江戶代官所高山陣屋。"
+        },
+        {
+          "title": "清幽檜木浴池與露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在較少住客的時段，於清香檜木浴池與溪畔露天池放鬆。"
+        }
+      ],
+      "insiderTip": "三月山區仍可能有晚冬降雪，請備妥防水靴履，若租車請確認雪胎配備。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "3～16°C清爽宜人的春日（適中降雨）迎來知名的春高山本祭（四月十四日至十五日）與滿開櫻花。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "列入聯合國教科文組織非物質文化遺產的春高山山王祭（2027年4月14日至15日）於老街巡行12座華麗屋台與機關人偶，宮川櫻花亦同步盛開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春高山山王祭與夜間屋台巡遊（四月十四日至十五日）",
+          "scope": "nearby-cultural",
+          "detail": "欣賞精雕江戶屋台與點燈夜祭行列（多為立席觀賞，無指定席位）。"
+        },
+        {
+          "title": "臥龍櫻樹齡1,100年枝垂櫻",
+          "scope": "nearby-cultural",
+          "detail": "四月中旬至下旬於距倭乃里數分鐘的一之宮，欣賞古老巨大的枝垂櫻。"
+        },
+        {
+          "title": "春山菜與飛驒牛圍爐裏懷石",
+          "scope": "on-property",
+          "detail": "於下沉式圍爐裏旁品味現採飛驒山菜與炭烤牛肉。"
+        }
+      ],
+      "insiderTip": "四月十四日至十五日住宿建議提前6至9個月預訂，若遇大雨屋台可能暫停巡行，可改至屋台會館參觀。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "9～22°C溫和晴朗的山間春日（適中降雨）展現翠綠溪谷，並便於前往已開放的上高地。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "明亮新綠覆蓋宮川山谷，往東車程約60分鐘外的上高地亦在覆雪穗高連峰映襯下全面開放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "上高地高山溪谷一日遊",
+          "scope": "concierge-access",
+          "detail": "沿著清澈冰河溪流漫步，眺望北日本阿爾卑斯山脈雪峰。"
+        },
+        {
+          "title": "晨間溪畔露天風呂與鳥鳴",
+          "scope": "on-property",
+          "detail": "於五月新綠映照奔流溪水的景致中泡湯。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週假期人潮，改選五月中旬至下旬以享靜謐山谷氛圍。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "14～25°C梅雨帶來山間陣雨與霧氣（高降雨），高山能見度較受限。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢讓茅草屋頂四周苔原更顯翠綠，宮川香魚季亦於六月展開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日圍爐裏與香魚懷石料理",
+          "scope": "on-property",
+          "detail": "在雨聲落於160年茅草屋頂的氛圍中，享用鹽烤宮川香魚與飛驒牛。"
+        },
+        {
+          "title": "高山祭屋台會館參訪",
+          "scope": "nearby-cultural",
+          "detail": "於室內輪流欣賞列入聯合國教科文組織名錄的祭典屋台。"
+        }
+      ],
+      "insiderTip": "六月適合安靜、自給自足的旅館度假，老街散步請備妥防水鞋履。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～29°C山谷日間略暖（高降雨），但鄰近上高地山風涼爽，新鮮溪魚亦處於產季。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "月中旬梅雨緩和後，飛驒夏蔬與炭烤宮川香魚美味可口，晚間溪谷微風亦為溪畔別墅帶來涼意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季香魚與飛驒時蔬晚宴",
+          "scope": "on-property",
+          "detail": "於炭火旁享用現烤溪魚與爽脆高山夏蔬。"
+        },
+        {
+          "title": "飛驒民俗村（飛驒之里）晨間參訪",
+          "scope": "nearby-cultural",
+          "detail": "趁早晨較涼爽時，走訪逾30棟傳統合掌造農家建築。"
+        }
+      ],
+      "insiderTip": "夏季晚間請隨手關緊拉門與紗門，避免溪畔昆蟲飛入木造別墅。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "20～30°C夏季山谷日間較暖（適中降雨），但溪畔夜晚涼爽，並有飛驒水蜜桃與高山行程。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "飛驒高山八月有中橋周邊燈籠夜與盂蘭盆舞，倭乃里林蔭溪畔則提供避開正午日照的靜謐環境。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暮色溪畔露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "當涼爽山風沿宮川山谷吹下，於熱氣泉湯中放鬆。"
+        },
+        {
+          "title": "飛驒古川白壁水道散步",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約30分鐘，沿著錦鯉悠游的渠道與傳統蠟燭工坊散步。"
+        }
+      ],
+      "insiderTip": "建議避開八月中旬盂蘭盆節車流高峰，並可優先挑選獨立溪畔別墅以享較高私密性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～25°C溫和清爽的秋氣（高降雨）迎來飛驒新米、秋菇與較清幽的山谷步道。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "一之宮周邊稻田轉金，飛驒越光米新米、栗子與早秋野菇陸續登上圍爐裏餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋收穫圍爐裏懷石",
+          "scope": "on-property",
+          "detail": "品味新收穫飛驒米、野生山菇與飛驒和牛。"
+        },
+        {
+          "title": "金黃稻田旁白川鄉參訪",
+          "scope": "concierge-access",
+          "detail": "趁紅葉人潮前，欣賞茅草屋頂與金黃稻穗交織的田園景致。"
+        }
+      ],
+      "insiderTip": "九月下旬位於暑假人潮與十月祭典紅葉高峰之間，節奏較為從容。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "8～19°C清爽晴朗的秋日（適中降雨）迎來知名的秋高山本祭（十月九日至十日）與山區紅葉。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "列入聯合國教科文組織名錄的秋高山八幡祭（十月九日至十日）於老街巡行11座屋台，隨後上高地、新穗高與宮川山谷亦迎來紅葉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋高山八幡祭（十月九日至十日）",
+          "scope": "nearby-cultural",
+          "detail": "欣賞精巧機關人偶演出與燈火點綴的宵祭屋台行列。"
+        },
+        {
+          "title": "秋季松茸與飛驒牛圍爐裏晚宴",
+          "scope": "on-property",
+          "detail": "於炭火旁搭配飛驒清酒，盡享秋季旬味。"
+        },
+        {
+          "title": "上高地與新穗高紅葉行程",
+          "scope": "concierge-access",
+          "detail": "於北日本阿爾卑斯山脈初雪映襯下，欣賞金黃落葉松與火紅楓葉。"
+        }
+      ],
+      "insiderTip": "十月九日至十日住宿建議提前6至9個月預訂，祭典觀賞多為立席，機關人偶演出建議提早卡位。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "2～12°C涼爽清爽的秋日（低降雨）讓倭乃里溪畔林木與高山寺院染上火紅紅葉。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上旬至中旬宮川山谷與茅草屋周邊迎來紅葉盛期，約3°C清冽晨間最適合享受熱氣露天風呂。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "紅葉相伴的溪畔露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣泉湯中泡湯，看著火紅楓葉飄落河畔巨石。"
+        },
+        {
+          "title": "東山遊步道秋日寺院散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步高山山坡寺院小徑，欣賞晚秋楓葉與金黃銀杏。"
+        }
+      ],
+      "insiderTip": "山谷紅葉建議鎖定十一月一日至十八日，另請留意上高地於十一月十五日後進入冬季封閉。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-3～5°C寒冷清幽的初冬（高降雪）為茅草屋頂覆上初雪，並帶來圍爐裏暖意。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月中旬起一之宮常迎來較明顯的冬雪，溪畔泡湯與飛驒鍋物為歲末增添暖意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "覆雪圍爐裏冬日晚宴",
+          "scope": "on-property",
+          "detail": "圍坐炭火旁，享用冬日根菜、飛驒牛與溫熱在地清酒。"
+        },
+        {
+          "title": "初雪大浴場與露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣泉湯中欣賞十二月雪花飄落宮川溪面。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期建議提前6個月以上預訂，冬季建議自名古屋搭乘 JR 飛驒號特急前往，避免山區雪路自駕。"
+    }
+  }
+}

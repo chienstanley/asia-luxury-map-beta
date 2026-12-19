@@ -1,0 +1,472 @@
+{
+  "hotelId": 61,
+  "hotelName": "札幌洲際酒店 (InterContinental Sapporo)",
+  "city": "札幌",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    2,
+    6,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    4,
+    11
+  ],
+  "annualOverview": "俯瞰中島公園靜謐池畔與林蔭步道的札幌旗艦奢華酒店，將優雅的公園建築美學與 AuBlanc 法式風味料理、SAWAKA 當代北海道懷石饗宴，以及 Norva 的 Nikka 威士忌品飲儀式完美融合。二月札幌雪祭、乾爽涼夏與十月火紅公園紅葉是其全年最璀璨的篇章。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽多雪的冬日（-7至-1°C，降雪豐沛）將中島公園化為靜謐銀白仙境，適合漫步藝廊與暖心美饌。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店門外的中島公園積雪步道開放免費越野滑雪體驗，館內 Norva 推出「SNOWFALL 純白下午茶」（至1月14日），SAWAKA 則迎來北海道冬蟹巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Norva「SNOWFALL」純白下午茶",
+          "scope": "on-property",
+          "detail": "於 1 月 14 日前俯瞰白雪覆蓋的中島公園，細品以北海道冬雪為靈感的純白甜點與茗茶。"
+        },
+        {
+          "title": "SAWAKA 當代北海道冬季懷石套餐",
+          "scope": "on-property",
+          "detail": "品嚐「緣」、「匠」或「雅」三款主廚套餐，盡享北海道冬季鮮蟹與海味。"
+        },
+        {
+          "title": "中島公園越野滑雪體驗",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店大門即可沿著環繞菖蒲池的壓雪林道，優雅滑行於都會雪林間。"
+        }
+      ],
+      "insiderTip": "請留意 SAWAKA 每週二、三公休（含 2027 年 1 月 7 日）；推薦預訂洲際行政俱樂部客房，在雪景陪伴下享受傍晚雞尾酒與睡前微醺時光。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "深冬清冽雪景（-7至0°C，降雪豐沛）迎來舉世聞名的札幌雪祭，距酒店僅兩站地鐵之遙。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "札幌雪祭（2027年2月4日至11日）以巨型雪雕與冰雕點亮大通公園及鄰近薄野，搭火車短程即可順遊浪漫的小樽雪燈之路。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "札幌雪祭大通與薄野夜間散步",
+          "scope": "nearby-cultural",
+          "detail": "向北步行 10 分鐘即可欣賞薄野璀璨冰雕，並一路漫步至大通公園的壯觀雪雕群。"
+        },
+        {
+          "title": "Norva Lounge & Bar「NIKKA Highball 樂園」",
+          "scope": "on-property",
+          "detail": "在寒夜賞冰雕歸來後，體驗量身打造的北海道 Nikka 威士忌 Highball 調酒。"
+        },
+        {
+          "title": "小樽雪燈之路私人一日遊",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 45 分鐘，欣賞點點玻璃浮球燭光漂浮於小樽歷史運河之上。"
+        }
+      ],
+      "insiderTip": "2 月 4 日至 11 日雪祭期間務必提前至少 6 個月訂房；建議攜帶套入式簡易冰爪，以便在中島公園與薄野間的結冰人行道安心行走。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪泥濘與結冰路面（-3至4°C，雨雪適中）正值冬季祭典與春季花季之間的尷尬空窗期。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 4,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "隨著雪祭人潮散去與積雪消融，緊鄰中島公園的札幌音樂廳 Kitara 與酒店室內餐廳迎來無比從容的靜謐時光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "札幌音樂廳 Kitara 交響樂之夜",
+          "scope": "nearby-cultural",
+          "detail": "步行 3 分鐘進入中島公園，在日本頂尖聲學殿堂聆賞世界級古典樂演出。"
+        },
+        {
+          "title": "AuBlanc 主廚精選晚間套餐",
+          "scope": "on-property",
+          "detail": "在溫暖室內細品北海道法式時令佳餚與 Wenz 烤爐新鮮出爐的手工麵包。"
+        },
+        {
+          "title": "札幌手稻滑雪場季末一日暢滑",
+          "scope": "concierge-access",
+          "detail": "預約 40 分鐘專車直達手稻奧運級雪道，無須離開札幌也能享受晴空春滑。"
+        }
+      ],
+      "insiderTip": "三月白天融雪、夜間結冰易形成濕滑泥濘路面，務必穿著具強效防滑底紋的防水靴。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "微寒陰鬱的換季氣候（3至12°C，降雨適中）介於融雪與五月櫻花之間，中島公園樹梢尚顯蕭瑟。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "中島公園與 1880 年明治時期迎賓館「豐平館」的積雪終於消融，四月下旬起初春北海道海鮮與蘆筍陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歷史名勝豐平館與日本庭園漫步",
+          "scope": "nearby-cultural",
+          "detail": "走訪中島公園內這座群青與純白交織的明治木造洋館。"
+        },
+        {
+          "title": "AuBlanc 不限時午間自助饗宴",
+          "scope": "on-property",
+          "detail": "俯瞰初醒的公園景致，從容品嚐北海道起司、爐烤肉類與手工烘焙麵包。"
+        },
+        {
+          "title": "莫埃來沼公園野口勇建築藝術之旅",
+          "scope": "concierge-access",
+          "detail": "向東北搭車 25 分鐘，朝聖雕塑大師野口勇打造的玻璃金字塔與大地藝術。"
+        }
+      ],
+      "insiderTip": "四月擁有札幌全年最親民的奢華房價，若行程重心在美食、威士忌酒吧與美術館而非賞花，實為高 CP 值之選。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗明媚的春光（8至17°C，降雨偏低）迎來北海道晚櫻盛開與芬芳的札幌紫丁香祭。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "五月初中島公園與圓山公園的櫻花步入滿開，緊接著五月中下旬札幌紫丁香祭登場，逾 400 株紫丁香綻放並伴隨北海道葡萄酒品飲會。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中島公園晨間賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳即能漫步垂櫻樹下，欣賞粉嫩花影倒映於菖蒲池面。"
+        },
+        {
+          "title": "札幌紫丁香祭與葡萄酒花園",
+          "scope": "nearby-cultural",
+          "detail": "五月中旬前往大通公園，在盛開的紫色丁香花海下品嚐北海道葡萄酒與戶外爵士樂。"
+        },
+        {
+          "title": "SAWAKA 春季旬味懷石",
+          "scope": "on-property",
+          "detail": "以鮮甜綠蘆筍、毛蟹與細緻時令生魚片，慶賀北海道的晚春來臨。"
+        }
+      ],
+      "insiderTip": "五月初賞櫻請留意黃金週提早訂房；五月下旬則可享受紫丁香花季與明顯清幽的街道氛圍。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴朗乾爽且氣候宜人（13至22°C，降雨偏低），札幌避開本州梅雨季，洋溢 YOSAKOI 索朗祭的熱力。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月初熱血沸騰的 YOSAKOI 索朗祭與歷史悠久的北海道神宮例祭（札幌祭，6月14日至16日）接力登場，熱鬧的祭典屋台就設在酒店門外的中島公園內。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "北海道神宮例祭與中島公園燈籠夜",
+          "scope": "nearby-cultural",
+          "detail": "於 6 月 14 至 16 日步出大門，親身感受札幌百年神轎遊行與熱鬧的公園祭典。"
+        },
+        {
+          "title": "YOSAKOI 索朗祭舞蹈大遊行",
+          "scope": "nearby-cultural",
+          "detail": "六月初於大通公園欣賞數千名盛裝舞者充滿爆發力的傳統民謠舞陣。"
+        },
+        {
+          "title": "Norva Lounge & Bar 暮色微醺調酒",
+          "scope": "on-property",
+          "detail": "俯瞰蔥鬱公園綠意，以北海道植物特製調酒敬乾爽悠長的六月夏夜。"
+        }
+      ],
+      "insiderTip": "6 月 14 至 16 日中島公園內人潮熱絡、氣氛歡騰，建議指定高樓層客房以居高臨下享受寧靜視野。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖微風且低濕度的天氣（17至25°C，降雨適中）使札幌成為理想避暑地，並結合大通啤酒節與富良野薰衣草。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "札幌夏祭（七月中旬至八月中旬）將大通公園化作全日本最大的露天啤酒花園；富良野薰衣草花海與積丹夏季海膽亦皆在當日來回車程內。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "富良野與美瑛薰衣草私人包車一日遊",
+          "scope": "concierge-access",
+          "detail": "預約專車司機前往富良野，在七月盛花期飽覽紫色薰衣草丘陵與美瑛青池。"
+        },
+        {
+          "title": "大通公園夏季露天啤酒花園之夜",
+          "scope": "nearby-cultural",
+          "detail": "在晴朗夏夜下大口暢飲冰涼的 Sapporo Classic 生啤酒與北海道成吉思汗烤羊肉。"
+        },
+        {
+          "title": "SAWAKA 夏季海鮮與海膽饗宴",
+          "scope": "on-property",
+          "detail": "在清涼優雅的空間裡，細品鮮甜的積丹海膽與沁涼夏季懷石料理。"
+        }
+      ],
+      "insiderTip": "七月中旬前往富良野賞薰衣草建議預約私人專車，並於上午 7:30 前出發以避開午間高速公路車潮。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的夏日暖意（19至26°C，降雨適中）避開本州酷暑，以薄野祭、盆舞大會與夏季哈密瓜點亮城市。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "八月初的薄野祭在酒店向北步行 10 分鐘處上演華麗花魁道中與神轎遊行，大通公園則響起北海盆舞鼓聲，夕張哈密瓜亦正值顛峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "薄野祭與夜色美食漫步",
+          "scope": "nearby-cultural",
+          "detail": "向北步行欣賞熱力四射的夏季神轎遊行，隨後前往禮賓部代訂的薄野名店居酒屋。"
+        },
+        {
+          "title": "札幌藝術之森戶外雕塑散步",
+          "scope": "concierge-access",
+          "detail": "向南搭車 25 分鐘，漫步林間步道欣賞 74 件氣勢磅礴的戶外雕塑作品。"
+        },
+        {
+          "title": "AuBlanc 週末晚間自助饗宴",
+          "scope": "on-property",
+          "detail": "盡情品嚐當令北海道甜玉米、哈密瓜與現烤季節美饌。"
+        }
+      ],
+      "insiderTip": "札幌八月入夜後氣溫降至舒適的 19 至 20°C，非常適合從薄野沿著中島公園林蔭漫步回酒店。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的舒適日子（14至22°C，降雨適中）迎來為期近一個月的札幌秋季豐收節，盡享北海道美食。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "札幌秋季豐收節（Sapporo Autumn Fest）於九月進駐大通公園長達三週，集結全北海道最頂級的拉麵、葡萄酒、牡蠣與和牛，館內 AuBlanc 與 SAWAKA 亦同步推出秋季新菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "札幌秋季豐收節美食巡禮",
+          "scope": "nearby-cultural",
+          "detail": "橫跨八個街區大快朵頤北海道各地鄉土佳餚、精釀啤酒與余市葡萄酒。"
+        },
+        {
+          "title": "余市酒莊與 Nikka 威士忌私人之旅",
+          "scope": "concierge-access",
+          "detail": "於葡萄採收季向西北驅車 60 分鐘，品鑑北海道精品酒莊與單一麥芽威士忌。"
+        },
+        {
+          "title": "AuBlanc 秋季品鑑晚宴",
+          "scope": "on-property",
+          "detail": "細品地中海結合北海道風味的秋季小酒館料理與 Wenz 烤爐現烤麵包。"
+        }
+      ],
+      "insiderTip": "建議於平日上午（10:00至11:30）造訪札幌秋季豐收節，免去週末排隊即可從容品嚐北海道極品牡蠣與美酒。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清朗微涼的晴日（7至16°C，降雨適中）將門外的中島公園化為札幌最耀眼的賞楓勝地之一。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月中下旬中島公園的垂柳、火紅楓樹與金黃銀杏步入巔峰，倒映於酒店正前方的菖蒲池面，北海道大學著名的銀杏並木亦同步轉金。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中島公園晨曦賞楓散步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分步出大廳，捕捉火紅楓葉倒映於鏡面般池水的絕美晨景。"
+        },
+        {
+          "title": "定山溪溫泉峽谷賞楓專車之旅",
+          "scope": "concierge-access",
+          "detail": "向南搭乘 50 分鐘專車，漫步紅葉環繞的吊橋並體驗溫暖的溫泉足湯。"
+        },
+        {
+          "title": "SAWAKA 秋季懷石晚宴",
+          "scope": "on-property",
+          "detail": "以北海道松茸、鮮甜鮭魚卵與時令清酒佐餐，頌讚深秋味覺巔峰。"
+        }
+      ],
+      "insiderTip": "建議指定 10 樓以上面向公園的客房，將中島公園十月如火燃燒的秋色樹冠盡收眼底。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪的初冬氣候（1至8°C，雨雪適中），秋葉已盡而積雪未深，但下旬起冬日點燈陸續展開。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "札幌白色燈樹節與慕尼黑聖誕市集於十一月下旬在大通公園浪漫揭幕，館內 Norva 亦搶先推出冬季「SNOWFALL 純白下午茶」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "札幌白色燈樹節與慕尼黑聖誕市集",
+          "scope": "nearby-cultural",
+          "detail": "十一月下旬起於閃耀的大通公園燈海下，逛德國聖誕飾品攤位並啜飲溫熱香料紅酒。"
+        },
+        {
+          "title": "Norva 冬季純白下午茶",
+          "scope": "on-property",
+          "detail": "在溫暖室內細品以初雪為題的北海道精緻甜點與珍稀茗茶。"
+        },
+        {
+          "title": "洲際行政酒廊傍晚調酒與睡前小酌",
+          "scope": "on-property",
+          "detail": "望著初冬細雪飄過公園，悠閒享用免費晚間美酒與北海道點心。"
+        }
+      ],
+      "insiderTip": "若於十一月造訪，建議鎖定最後一週以趕上札幌白色燈樹節與慕尼黑聖誕市集開幕。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪點綴的節慶冬日（-4至2°C，降雪豐沛）閃耀著札幌白色燈樹節、聖誕市集與溫馨威士忌酒廊。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "札幌白色燈樹節與慕尼黑聖誕市集（至12月25日）點亮大通公園，SAWAKA 特於節慶期間加開營業日（12月23日與30日），冬蟹亦正值肥美巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "慕尼黑聖誕市集與白色燈樹節漫步",
+          "scope": "nearby-cultural",
+          "detail": "於大通公園感受濃郁德式節慶攤位、糖炒杏仁香氣與雪中璀璨燈飾。"
+        },
+        {
+          "title": "AuBlanc 或 SAWAKA 節慶晚宴",
+          "scope": "on-property",
+          "detail": "以北海道冬季海鮮、頂級和牛與香檳，歡度聖誕與歲末佳節。"
+        },
+        {
+          "title": "Norva 跨年夜 Nikka 威士忌祝酒",
+          "scope": "on-property",
+          "detail": "俯瞰白雪覆蓋的中島公園，以珍稀北海道威士忌與創意調酒迎接新年。"
+        }
+      ],
+      "insiderTip": "SAWAKA 的節慶特別營業日（12月23日與30日）及 AuBlanc 聖誕晚宴請務必於十一月中旬前完成預訂。"
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "hotelId": 256,
+  "hotelName": "BYAKU Narai",
+  "city": "Narai",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "Woven into four 200-year-old Edo-era townhouses along the preserved Nakasendo post town of Narai-juku, BYAKU Narai pairs museum-worthy timber suites with Zaiyu Hasegawa-supervised regional dining at Restaurant kura, freshly pressed sake at Suginomori Brewery, and mountain-spring soaking at SAN-SEN. Crisp spring and autumn hiking seasons over Torii Pass and snowy winter post-town stillness define its magic.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, snow-draped winter days (-7 to 2C, moderate snowfall) turn Narai-juku's kilometer-long Edo street into a hushed monochrome postcard.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 2,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Snow dusts the dark cedar eaves of Japan's longest preserved post town while Suginomori Brewery pours freshly pressed winter narai sake and Restaurant kura serves warming Kiso Valley mountain courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Regional Course at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Dine inside a 200-year-old renovated sake brewery on Zaiyu Hasegawa-supervised Kiso Valley winter cuisine."
+        },
+        {
+          "title": "Freshly Pressed Sake at TASTING BAR suginomori",
+          "scope": "on-property",
+          "detail": "Sample rare, unpasteurized Shinshu sakes brewed next door inside a historic miso warehouse."
+        },
+        {
+          "title": "Mountain-Spring Bathing at SAN-SEN",
+          "scope": "on-property",
+          "detail": "Warm up in pure heated spring water drawn from the headwaters of the Shinano River (open 3 PM-midnight and 6-10 AM)."
+        }
+      ],
+      "insiderTip": "Take the JR Chuo Line directly to Narai Station (a 5-minute walk from the inn) in winter; note that SAN-SEN uses pure mountain spring water rather than volcanic onsen, and rooms 113 and 115 feature private mountain-view open-air baths."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sub-zero snowy days (-7 to 3C, moderate snowfall) highlight the enchanting Narai-juku Ice Candle Festival glowing along the wooden street.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "art-design"
+      ],
+      "seasonalHighlights": "The annual Narai-juku Ice Candle Festival (early February, Setsubun evening) lines the entire Edo-era post town with over 2,000 hand-carved glowing ice lanterns beneath winter stars.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Narai-juku Ice Candle Festival Evening Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside to walk a kilometer of flickering ice lanterns reflecting off snowy Edo facades."
+        },
+        {
+          "title": "Kiso Lacquerware Discovery at Hoihoi Gallery",
+          "scope": "on-property",
+          "detail": "Explore centuries-old local woodwork and lacquer craft inside BYAKU's curated artisan gallery."
+        },
+        {
+          "title": "Winter Sake & Hearthside Dinner at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Pair warming Kiso Valley game, root vegetables, and fermented delicacies with Suginomori Brewery pours."
+        }
+      ],
+      "insiderTip": "Book early February well in advance for the Ice Candle Festival, and remember BYAKU Narai is an adults-focused (18+) quiet heritage property."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, brightening days (-3 to 8C, moderate rain/snow) offer serene off-season post-town wandering before spring Nakasendo hikers arrive.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Snow slowly melts from the Kiso Valley while Narai's historic Nakamura Residence and lacquerware workshops remain wonderfully uncrowded.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Historic Nakamura Residence & Post-Town Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Tour a preserved 1830s comb merchant's townhouse to see Edo-era craftsmanship up close."
+        },
+        {
+          "title": "Private Open-Air Mountain Bathing",
+          "scope": "on-property",
+          "detail": "Unwind in a Shimamoya suite's open-air bath overlooking quiet snow-patched Kiso slopes."
+        }
+      ],
+      "insiderTip": "Torii Pass on the Nakasendo Trail can remain icy or muddy in March—check trail conditions with the concierge before attempting the hike to Yabuhara."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, pleasant spring days (2 to 15C, moderate rain) open the Nakasendo hiking season alongside late-April Kiso Valley cherry blossoms.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom around Narai's Shizume Shrine and Kiso River bridges in mid-to-late April as Nakasendo hikers return to the Torii Pass trail.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nakasendo Trail Hike Over Torii Pass",
+          "scope": "nearby-cultural",
+          "detail": "Walk the scenic 6-kilometer stone-paved samurai road from Yabuhara over Torii Pass straight into Narai-juku."
+        },
+        {
+          "title": "Spring Mountain Vegetable Dinner at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Celebrate spring with freshly foraged Kiso sansai, river char, and Den-inspired playful presentation."
+        },
+        {
+          "title": "Post-Hike Mountain-Spring Soak at SAN-SEN",
+          "scope": "on-property",
+          "detail": "Soothe trail-weary legs in pure heated Shinano River headwater baths."
+        }
+      ],
+      "insiderTip": "Submit any dietary restrictions at least 7 days before arrival, and book your Restaurant kura dinner seating (6:00-7:30 PM) when reserving."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny mountain days (8 to 20C, moderate rain) deliver peak Nakasendo hiking weather through glowing emerald cedar forests.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Radiant emerald shinryoku foliage blankets the surrounding Kiso mountains, making May the premier month for walking between Narai, Yabuhara, Tsumago, and Magome.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Walk Down Empty Edo-Era Narai-juku",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at 6:30 AM before day-trippers arrive to hear only mountain birds and flowing mizuba water troughs."
+        },
+        {
+          "title": "Kiso Hirasawa Lacquerware District Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Walk or ride 10 minutes north to meet master urushi lacquer artisans in their centuries-old workshops."
+        },
+        {
+          "title": "Suginomori Sake Flight & Evening Tasting",
+          "scope": "on-property",
+          "detail": "Pair bright spring-pressed narai sakes with seasonal mountain cuisine at Restaurant kura."
+        }
+      ],
+      "insiderTip": "Book May stays 4-6 months ahead—Nakasendo hiking demand is intense, especially during early-May Golden Week."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and slick Nakasendo trails (13 to 23C, high rain), though the early-June Shukuba Matsuri shines.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Narai-juku Shukuba Matsuri & Kiso Lacquerware Festival (first weekend of June) recreates an Edo-era tea-jar procession in period costume, followed by misty monsoon weeks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Narai-juku Shukuba Matsuri Procession (Early June)",
+          "scope": "nearby-cultural",
+          "detail": "Witness the historic Ocha-tsubo Dochu feudal procession and browse Kiso lacquerware stalls."
+        },
+        {
+          "title": "Rainy-Day Timber Architecture & Sake Tasting",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain on 200-year-old cedar roofs while savoring Suginomori Brewery sakes."
+        }
+      ],
+      "insiderTip": "If visiting in June, target the first weekend for the Shukuba Matsuri and pack waterproof footwear for rain-slicked cobblestones."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm valley days (18 to 27C, high rain) stay noticeably cooler than Tokyo or Kyoto at 940 meters elevation, with lush shaded cedar trails.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Narai's 940-meter elevation keeps nights cool and breezy while Kiso River sweetfish (ayu) and crisp mountain vegetables star at Restaurant kura.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Torii Pass Shaded Forest Hike",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath towering Kiso cypress canopies before midday warmth builds."
+        },
+        {
+          "title": "Summer Kiso Valley Course at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Enjoy chilled Shinshu summer dishes, grilled river fish, and crisp chilled narai sake."
+        }
+      ],
+      "insiderTip": "Because the buildings are historic wooden restorations, keep voices low in the evening to preserve the serene post-town atmosphere."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant mountain warmth (19 to 28C, moderate rain) offers a breezy highland retreat highlighted by Shizume Shrine's summer festival.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Shizume Shrine Summer Festival (August 11-12) parades sacred mikoshi shrines down Narai-juku's historic street, accompanied by cool 19C evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shizume Shrine Summer Festival (Aug 11-12)",
+          "scope": "nearby-cultural",
+          "detail": "Watch traditional portable shrines carried through Narai's Edo streetscape in celebration of summer."
+        },
+        {
+          "title": "Matsumoto Castle & Art Museum Day Trip",
+          "scope": "concierge-access",
+          "detail": "Take a 45-minute train or drive north to visit Japan's iconic black 'Crow Castle' and Yayoi Kusama's museum."
+        }
+      ],
+      "insiderTip": "Take advantage of the 940-meter elevation—Narai-juku cools dramatically after sunset, making evening yukata strolls delightful."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, crisp days (14 to 24C, moderate rain) welcome autumn soba harvests, Nagano grapes, and quieter Nakasendo trails.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Kiso Valley's famous autumn soba fields bloom white before harvest, while early wild mushrooms and Shinshu grapes arrive at Restaurant kura.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kiso Harvest Dinner at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Taste newly harvested mountain ingredients and playful regional plates supervised by Den's Zaiyu Hasegawa."
+        },
+        {
+          "title": "Nakasendo Post-Town Hop to Tsumago & Magome",
+          "scope": "concierge-access",
+          "detail": "Ride the JR Chuo Line south to explore the Kiso Valley's other famed wooden post towns."
+        }
+      ],
+      "insiderTip": "Late September offers ideal hiking temperatures and easier suite availability before October's foliage rush."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, sunny autumn days (7 to 17C, moderate rain) bathe Torii Pass and Narai-juku's surrounding ridges in fiery crimson and gold.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak koyo foliage blankets the Kiso mountains from mid-to-late October while fragrant Nagano matsutake mushrooms, chestnuts, and freshly harvested soba peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Hike Over Torii Pass",
+          "scope": "nearby-cultural",
+          "detail": "Trek the ancient stone Nakasendo trail beneath blazing red maples and golden beech trees."
+        },
+        {
+          "title": "Autumn Matsutake & Sake Pairing at Restaurant kura",
+          "scope": "on-property",
+          "detail": "Celebrate Kiso Valley's finest gastronomic month with wild mushrooms and Suginomori Brewery sakes."
+        },
+        {
+          "title": "Crisp Evening Soak at SAN-SEN",
+          "scope": "on-property",
+          "detail": "Warm up in steaming Shinano headwater baths as brisk 8C autumn night air settles over the valley."
+        }
+      ],
+      "insiderTip": "Book October stays 5-6 months in advance—especially the limited suites with private mountain-view open-air baths in Shimamoya."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, crisp days (2 to 11C, low rain) showcase late blazing maples in early November and crystal-clear, quiet post-town mornings.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early-to-mid November holds glowing crimson foliage along the Narai River and Shizume Shrine, paired with freshly milled shin-soba (new-crop buckwheat noodles) and crisp mountain air.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shizume Shrine & Narai-Ohashi Bridge Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross the arching hinoki timber bridge framed by late-autumn maples and cypress woods."
+        },
+        {
+          "title": "New-Crop Shin-Soba & Suginomori Sake Tasting",
+          "scope": "on-property",
+          "detail": "Pair local autumn buckwheat specialties with small-batch Kiso Valley sakes."
+        }
+      ],
+      "insiderTip": "Target November 1-15 for peak lower-valley autumn color; pack a warm coat as nighttime temperatures dip near freezing."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, peaceful early-winter days (-4 to 5C, moderate snowfall) dust Narai's dark cedar roofs in snow with intimate year-end dining.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "First snowfalls silence the post town while Suginomori Brewery begins winter brewing and Restaurant kura serves warming year-end Kiso Valley courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Dusted Edo Street Twilight Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Watch warm paper-lantern light spill onto freshly fallen snow along Narai's historic wooden storefronts."
+        },
+        {
+          "title": "Year-End Kaiseki & Fresh Winter Sake",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays in 200-year-old timber warmth with seasonal Shinshu cuisine and newly brewed sake."
+        }
+      ],
+      "insiderTip": "Check-in closes at 7:00 PM (with final dinner seating at 7:30 PM)—plan winter train arrivals from Nagoya or Matsumoto with plenty of buffer."
+    }
+  }
+}

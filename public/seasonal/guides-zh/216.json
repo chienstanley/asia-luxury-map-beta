@@ -1,0 +1,556 @@
+{
+  "hotelId": 216,
+  "hotelName": "Six Senses Krabey Island",
+  "city": "Koh Rong",
+  "country": "Cambodia",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "獨佔柬埔寨南岸雲壤外海30英畝花崗岩熱帶雨林私島，乘專屬快艇僅15分鐘即達，克拉貝島六善酒店（Six Senses Krabey Island）坐擁40座隱於濃蔭與巨岩間的永續泳池別墅，俯瞰湛藍泰國灣。館內亮點包含主打高棉有機農園美饌的Tree餐廳、西岸岬角Sunset Bar日落酒吧、以傳統高棉草藥學（Khmer Chbab）為核心的2,000平方米六善水療、Earth Lab永續工坊、星空露天電影院，以及乘快艇暢遊高龍群島珊瑚礁、藍眼淚夜划與貢布有機胡椒莊園的豐富海陸體驗。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "23至31°C晴朗無雨、泰國灣如鏡平靜且珊瑚礁能見度極佳，入夜更有璀璨藍眼淚海灣奇景，堪稱私島巔峰。",
+      "seasonalHighlights": "一月迎來克拉貝島全年最璀璨巔峰：東北微風令泰國灣平如明鏡，極適合乘快艇跳島探訪高龍撒冷島原始珊瑚礁，新月之夜更能在靜謐私灣親見耀眼如星河的藍眼淚奇觀。",
+      "oneTimeEvents": [
+        {
+          "title": "高龍群島藍眼淚奇觀與珊瑚礁最佳能見度季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "1月上旬新月無光害夜裡，於私島岸邊划行獨木舟即可觸碰發光星海般的夜光藻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新月夜划透明獨木舟追尋藍眼淚星海",
+          "scope": "on-property",
+          "detail": "自私島碼頭划入零光害靜灣，每一下槳影皆激起如銀河般閃耀的電光藍夜光藻。"
+        },
+        {
+          "title": "私人快艇高龍群島原始珊瑚礁浮潛與無人沙灘野餐",
+          "scope": "concierge-access",
+          "detail": "在澄澈見底的熱帶海水中暢泳珊瑚花園，隨後於潔白無人沙洲享用冰鎮香檳野餐。"
+        },
+        {
+          "title": "煉金工坊（Alchemy Bar）草藥手作與高棉Chbab水療",
+          "scope": "on-property",
+          "detail": "親手調配香茅薑黃磨砂膏，並於海景水療室體驗承襲古法的高棉草藥舒壓療程。"
+        }
+      ],
+      "insiderTip": "強烈建議指定西岸花崗岩岬角海景泳池別墅（21至30號），直面無遮蔽泰國灣壯麗夕陽；一月旺季請提前4個月以上預訂。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "ratingReason": "乾爽晴空（24至31°C）與平靜湛藍海域，完美結合跳島浮潛、貢布有機胡椒初收與白馬市現捕花蟹海岸小旅行。",
+      "seasonalHighlights": "二月近乎零降雨，Sunset Bar懸崖夕陽美得屏息。鄰近本土的貢布頂級胡椒園正迎來紅胡椒初收期，安排快艇接專車造訪La Plantation有機胡椒莊園與白馬市（Kep）海濱螃蟹市場，鮮香難忘。",
+      "oneTimeEvents": [
+        {
+          "title": "貢布有機胡椒初收季與白馬市青胡椒炒花蟹盛宴",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "枝頭現採鮮嫩青貢布胡椒進入最佳風味期，配白馬市現撈藍花蟹堪稱高棉海味之最。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "貢布有機胡椒莊園品鑑與白馬市螃蟹市場海味之旅",
+          "scope": "concierge-access",
+          "detail": "乘快艇返岸穿越鹽田，現採品嚐青紅黑貢布胡椒，並大啖現炒貢布青胡椒花蟹。"
+        },
+        {
+          "title": "星空露天電影院（Cinema Paradiso）與免費手工冰淇淋",
+          "scope": "on-property",
+          "detail": "在無雲二月夜空下倚靠海風躺椅，配免費有機手工冰淇淋與氣泡酒享受私島星夜電影。"
+        },
+        {
+          "title": "雲壤國家公園紅樹林生態水道與海鵰巡航",
+          "scope": "concierge-access",
+          "detail": "隨駐島生態專家探訪紅樹林秘境水道，尋找白腹海鵰與原生態海岸奇景。"
+        }
+      ],
+      "insiderTip": "別錯過主泳池畔每日免費無限享用的手工冰淇淋吧，逾20款輪替熱帶口味中，烤貢布胡椒黑巧克力與班蘭椰奶更是必試招牌。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "溫暖晴朗（25至32°C）且海水清澈見底，迎來珍稀貢布紅胡椒採收高峰與極度寧靜的無人海灣。",
+      "seasonalHighlights": "三月高龍群島依舊乾爽晴朗、浪平水暖（水溫29°C），極適合清晨環島立槳探索花崗岩礁岸，夜晚則於Tree餐廳大啖正值採收高峰的貢布紅胡椒與私島有機菜園美饌。",
+      "oneTimeEvents": [
+        {
+          "title": "貢布紅胡椒採收高峰與海岸鹽田鏡面奇景",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "乾季陽光將貢布古法海鹽田曬出如鏡倒影，成熟紅胡椒亦迎來全年最香甜時刻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨環島立槳（SUP）穿越花崗岩海岬與珊瑚淺灘",
+          "scope": "on-property",
+          "detail": "划行於清澈如玻璃的私島礁岩海域，耳畔迴盪雨林樹冠間犀鳥清脆鳴聲。"
+        },
+        {
+          "title": "Tree餐廳私島有機農園與貢布紅胡椒高棉品味晚宴",
+          "scope": "on-property",
+          "detail": "在海風吹拂的古老海樹下，享用永續捕撈泰國灣鯛魚、島上現摘香草與鮮採紅胡椒料理。"
+        },
+        {
+          "title": "私人遊艇全日巡航高龍撒冷島秘境海灣",
+          "scope": "concierge-access",
+          "detail": "於馬蹄形純淨海灣下錨浮潛，船上現烤海鮮午餐並迎著落日餘暉優雅返航。"
+        }
+      ],
+      "insiderTip": "務必預約下午5:45的Sunset Bar懸崖第一排沙發位，三月無雲海平面讓泰國灣落日呈現純金與緋紅漸層。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "ratingReason": "海水最溫暖（30°C），在私島獨享優雅版柬埔寨新年慶典（4月14至16日）與月末清涼海風。",
+      "seasonalHighlights": "四月海風柔化熱帶暖意，克拉貝島舉辦充滿儀式感而不失優雅的柬埔寨新年慶典——包含僧侶灑水祈福、海濱傳統民俗遊戲與日落海鮮饗宴，月末偶見短暫雷陣雨帶來清新海氣。",
+      "oneTimeEvents": [
+        {
+          "title": "克拉貝私島柬埔寨新年祈福與星夜海濱燒烤",
+          "startDate": "2027-04-14",
+          "endDate": "2027-04-16",
+          "note": "私島舉行高僧祈福儀式、趣味高棉新年傳統遊戲與燭光海岸海鮮盛宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私島高棉新年祈福與赤腳海濱龍蝦燒烤夜",
+          "scope": "on-property",
+          "detail": "在海浪輕拍聲中品嚐現烤泰國灣龍蝦、青芒果沙拉，度過優雅版高棉新年。"
+        },
+        {
+          "title": "Earth Lab零廢棄永續工坊與有機菇寮探索",
+          "scope": "on-property",
+          "detail": "揭祕私島如何自製礦化玻璃瓶飲水、栽培有機平菇並將回收玻璃化為建築磨石。"
+        },
+        {
+          "title": "高塔基夫島（Koh Ta Kiev）靜灣珊瑚花園晨間浮潛",
+          "scope": "concierge-access",
+          "detail": "趁正午暑氣來臨前躍入30°C暖水，與海扇、海葵及成群熱帶魚共游。"
+        }
+      ],
+      "insiderTip": "四月極適合將暹粒吳哥宋干節與克拉貝島私島假期串聯，暹粒直飛西哈努克港僅不到一小時。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "ratingReason": "西南季風初啟令30英畝雨林綻放濃翠生機，迎來極度私密的淡季獨享感與戲劇張力十足的雲彩落日。",
+      "seasonalHighlights": "五月展開克拉貝島詩意綠季：短暫陣雨滋潤野生蘭花與高聳龍腦香雨林，清晨海域常仍平靜適合獨木舟與海釣，傍晚積雨雲更在Sunset Bar海面上演震撼人心的紫金落日秀。",
+      "oneTimeEvents": [
+        {
+          "title": "私島雨林野生蘭花盛放與犀鳥生態甦醒季",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "初夏甘霖喚醒30英畝私島野生蘭花、彩蝶與樹冠鳥鳴，木棧道漫步處處驚喜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六善生物指標身心檢測與三日客製排毒好眠計畫",
+          "scope": "on-property",
+          "detail": "透過專業身心檢測量身規劃高棉草藥蒸氣、瑜珈睡眠術與島嶼潔淨飲食療程。"
+        },
+        {
+          "title": "雨後晨曦樹冠露台空中瑜珈與林間木棧道健行",
+          "scope": "on-property",
+          "detail": "於懸空雨林瑜珈亭俯瞰晨霧海景，在鳥語花香中喚醒身心。"
+        },
+        {
+          "title": "私島有機農園康普茶發酵與草本無酒精特調課",
+          "scope": "on-property",
+          "detail": "親手採摘島上四萬平方米農園香草，學習釀製益生菌康普茶與天然草本飲。"
+        }
+      ],
+      "insiderTip": "五月起綠季房價大幅親民，是入手雙臥海濱豪宅（Beach Retreat）或海景泳池套房別墅最具CP 值的聰明時機。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "西南季風帶來較強海風與陣雨，外島出海行程較受海況影響，轉為極致隱世的雨林別墅靜養模式。",
+      "seasonalHighlights": "六月讓克拉貝島化作煙雨迷濛的隱世雨林。雖然外海跳島船班需視當日浪況而定，但往返本土15分鐘的遮蔽航道依然順暢，待在原木泳池別墅聽雨泡澡、沉浸水療格外療癒。",
+      "oneTimeEvents": [
+        {
+          "title": "六善雨季駐島療癒大師與身心靈靜修季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "酒店邀請客座頌缽音療師、阿育吠陀醫師與呼吸法專家駐島，打造靜謐年中重啟假期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "2,000平方米雨林水療草藥蒸氣與冷熱水療循環",
+          "scope": "on-property",
+          "detail": "於香茅草藥蒸氣、活力水療池與冰浴間交替循環，徹底喚醒免疫與循環系統。"
+        },
+        {
+          "title": "雨夜別墅專屬高棉砂鍋酸魚湯（Samlor Machu）私廚晚宴",
+          "scope": "on-property",
+          "detail": "於遮雨海景露台大啖熱氣騰騰的高棉酸湯與酥脆春捲，聽海浪與雨聲交織。"
+        },
+        {
+          "title": "雨季豐收有機農園與永續生態深度導覽",
+          "scope": "on-property",
+          "detail": "走訪綠季碩果累累的永續菜園，認識高棉翼豆、聖羅勒與百香果原生生態。"
+        }
+      ],
+      "insiderTip": "六至九月季風期建議選擇背風山坡的Hideaway泳池別墅，即使西側海風吹拂，私人泳池露台依然安穩寧靜。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "季風降雨與湧浪影響浮潛能見度，但15分鐘平穩跨海接駁讓貢布田園之旅與全套六善水療體驗暢行無阻。",
+      "seasonalHighlights": "七月豐沛雨水令私島雨林濃綠欲滴，鄰近波哥國家公園（Bokor）瀑布奔騰壯麗。推薦將克拉貝島作為純粹的身心靈歸隱地，結合雨林健行、高棉廚藝與探訪雲霧縹緲的波哥山法式殖民廢墟。",
+      "oneTimeEvents": [
+        {
+          "title": "波哥山（Bokor）雲霧瀑布與1920年代法式山城遺址季",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "海拔1,080米波哥高原波波維爾瀑布水量最壯觀，雲霧輕鎖百年殖民賭場與教堂遺址。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "波哥高原雲霧探秘：1925法式廢墟與奔騰瀑布",
+          "scope": "concierge-access",
+          "detail": "登上海拔千米清涼雲霧高原，探訪神秘的1925年波哥皇宮遺址、老教堂與壯麗瀑布。"
+        },
+        {
+          "title": "雨林廚房高棉海岸咖哩手作廚藝課",
+          "scope": "on-property",
+          "detail": "親手採收島上鮮嫩薑黃、南薑與青檸葉，學習正宗柬埔寨南岸海鮮料理。"
+        },
+        {
+          "title": "空中絲綢吊床與西藏頌缽海浪音療",
+          "scope": "on-property",
+          "detail": "在雨林露台無重力懸浮於絲質吊床，讓頌缽泛音與季風海濤共振療癒。"
+        }
+      ],
+      "insiderTip": "七月入住建議以水療與慢活為主軸，並請禮賓部留意每日清晨短暫放晴平浪的空檔，隨時展開立槳或輕舟活動。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "柬埔寨南岸全年降雨最高峰，最適合專注深層水療、睡眠修復與雨林獨處的靜修旅人。",
+      "seasonalHighlights": "八月是泰國灣西南季風極盛期，海濤拍岸、雨林雲霧繚繞。少了海灘喧囂，克拉貝島展現最純粹的隱世療癒本質，適合投入多日阿育吠陀計畫、發酵養生課與燭光雨林晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "六善深度睡眠修復與雨林排毒靜修月",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "雨林聽雨的極致靜謐，完美契合六善招牌睡眠科學追蹤與草本好眠療程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六善科學好眠計畫（Sleep With Six Senses）",
+          "scope": "on-property",
+          "detail": "透過專業睡眠追蹤、鎂鹽溫浴與草本助眠儀式，在雨聲白噪音中找回深層睡眠。"
+        },
+        {
+          "title": "煉金工坊天然精油蒸餾與香茅椰油手工皂體驗",
+          "scope": "on-property",
+          "detail": "雨日午後親手製作天然椰油香茅沐浴油與草藥球，將私島氣息帶回家。"
+        },
+        {
+          "title": "私島酒窖自然動力佳釀與高棉創意小點品酩",
+          "scope": "on-property",
+          "detail": "在侍酒師引領下細品有機自然酒，搭配煙燻貢布胡椒精緻小食。"
+        }
+      ],
+      "insiderTip": "若以晴空跳島與清澈浮潛為首要目標，建議鎖定11月至3月；八月則專屬於熱愛雨林聽雨與深層水療的靜養行家。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "季風陣雨持續並適逢柬埔寨亡人節，以翠綠雨林步道與高棉員工溫厚人情味款待靜謐旅人。",
+      "seasonalHighlights": "九月私島依舊濃綠靜謐，月底雨勢漸現緩和跡象。亡人節期間，溫暖的高棉團隊會與住客分享傳統節慶米食與敬祖故事，讓雨季夜晚洋溢真摯人文溫度。",
+      "oneTimeEvents": [
+        {
+          "title": "克拉貝私島亡人節傳統高棉香蕉葉粽饗宴",
+          "startDate": "2027-09-29",
+          "endDate": "2027-10-01",
+          "note": "島上主廚親手包製傳統節慶糯米粽與家鄉古早味，邀旅人共品高棉敬祖飲食文化。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "亡人節香蕉葉粽手作與高棉文化說書時光",
+          "scope": "on-property",
+          "detail": "隨在地團隊學習摺疊包製傳統糯米粽，聆聽亡人節背後的溫馨家族故事。"
+        },
+        {
+          "title": "私島雨林藥用植物與原生態自然觀察健行",
+          "scope": "on-property",
+          "detail": "深入雨後生機勃發的島嶼步道，認識珍稀彩蝶、澤巨蜥與高棉原生草藥。"
+        },
+        {
+          "title": "Sunset Bar壯闊積雨雲紫紅晚霞調酒時刻",
+          "scope": "on-property",
+          "detail": "啜飲煙燻生薑草本特調，欣賞雨季雲層在海面折射出的戲劇性紫紅夕照。"
+        }
+      ],
+      "insiderTip": "雨季原木與花崗岩步道較濕滑，建議備妥防滑涼鞋；豪雨時隨時可召喚全天候待命的島上電動高爾夫球車接駁。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "beach-weather"
+      ],
+      "ratingReason": "十月中下旬季風顯著趨緩，海灣重回清澈平靜，雨林則保有全年最鮮亮的翡翠色澤。",
+      "seasonalHighlights": "十月是克拉貝島的黃金轉折點：西南湧浪於中旬後明顯平息，海灣迅速恢復松石藍清澈度，30英畝雨林滿目蒼翠，卻仍享有十一月旺季來臨前的從容與靜謐。",
+      "oneTimeEvents": [
+        {
+          "title": "季風尾聲平浪與高龍群島珊瑚礁重啟清澈窗",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-31",
+          "note": "風向轉換使海面轉平，前往高龍撒冷島與周邊礁岩的快艇浮潛全面恢復順暢。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十月下旬私島專屬碼頭清澈珊瑚礁浮潛",
+          "scope": "on-property",
+          "detail": "趁風平浪靜直接由木棧碼頭下水，探訪重現高能見度的海葵與熱帶魚群。"
+        },
+        {
+          "title": "黃昏花崗岩海岬獨木舟與Sunset Bar香檳日落",
+          "scope": "on-property",
+          "detail": "迎著晚霞划行於巨岩海域，隨後登上西岸懸崖酒吧細品冰鎮香檳。"
+        },
+        {
+          "title": "貢布河雨季尾聲紅樹林螢火蟲星夜小舟",
+          "scope": "concierge-access",
+          "detail": "黃昏乘小舟逆流貢布河，欣賞雨後豐沛生態孕育的滿樹紅樹林螢火蟲點點微光。"
+        }
+      ],
+      "insiderTip": "瞄準10月18至31日最為超值：氣候與海況已逼近旺季水準，房價卻仍維持平季優勢。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "乾爽東北信風輕拂翠綠懸崖（24至31°C），海面平如湛藍寶石，結合璀璨藍眼淚與滿月送水節水燈之夜。",
+      "seasonalHighlights": "十一月以雨後猶翠的山林揭開乾季華章。海面平靜湛藍最適合遊艇跳島與浮潛，露天電影院夜空繁星如鑽；滿月送水節之夜更於私島碼頭施放手工香蕉葉水燈，與月光海面相映成詩。",
+      "oneTimeEvents": [
+        {
+          "title": "克拉貝私島滿月送水節水燈祈福與海岸盛宴",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-15",
+          "note": "於滿月海灣施放香蕉葉祈福水燈、品嚐高棉傳統拜月扁米與現烤海味。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人遊艇直奔高龍島七公里純白長灘（Long Beach）",
+          "scope": "concierge-access",
+          "detail": "乘十一月平靜海面造訪如麵粉般細白的原始長灘，並於西側礁岩暢泳潛水。"
+        },
+        {
+          "title": "送水節私島碼頭手作萬壽菊香蕉葉水燈施放",
+          "scope": "on-property",
+          "detail": "與高棉團隊手折花瓣水燈，於滿月清輝中將祝福送入靜謐海灣。"
+        },
+        {
+          "title": "私島零光害觀星露台望遠鏡天文探索",
+          "scope": "on-property",
+          "detail": "透過高倍天文望遠鏡飽覽土星光環與乾季純淨海島銀河。"
+        }
+      ],
+      "insiderTip": "十一月極適合在金邊送水節或吳哥古蹟巡禮之後，以4晚克拉貝島私島赤腳假期作為完美壓軸。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "ratingReason": "全年最涼爽乾爽的海島微風（23至30°C）、清澈見底的潛水海域與優雅赤腳歲末慶典，成就十二月終極度假天堂。",
+      "seasonalHighlights": "十二月賦予克拉貝島童話般的完美氣候：日間30°C晴朗乾爽、夜晚23°C微風清涼，全高龍群島海水清澈見底。告別擁擠海灘派對，在火把照耀的花崗岩海岬、私人日落遊艇與滿天星辰下迎接優雅赤腳新年。",
+      "oneTimeEvents": [
+        {
+          "title": "克拉貝私島赤腳歲末節慶與星空跨年海岸盛宴",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "匯聚海濱龍蝦饗宴、客座療癒名師、兒童永續探險與零光害海灣星空跨年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人木造遊艇十二月清澈珊瑚潛水與香檳夕陽航",
+          "scope": "concierge-access",
+          "detail": "把握15米以上絕佳水下能見度暢遊珊瑚礁，傍晚於甲板細品高棉生魚薄片與香檳。"
+        },
+        {
+          "title": "火把花崗岩海灣歲末貢布胡椒龍蝦星夜盛宴",
+          "scope": "on-property",
+          "detail": "在璀璨星空與海風樂音中大啖炭烤龍蝦與私島有機美饌。"
+        },
+        {
+          "title": "23°C清涼晨曦雨林棧道慢跑與水療冰浴喚醒",
+          "scope": "on-property",
+          "detail": "破曉奔馳於花香木棧道，歸來以冰浴與現榨熱帶果昔開啟活力一天。"
+        }
+      ],
+      "insiderTip": "聖誕跨年檔期（12月22日至1月3日）常提前8至10個月客滿；若鎖定12月1至18日，既享同等完美晴空與平靜海域，又多了一份包島般的極致靜謐。"
+    }
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "hotelId": 69,
+  "hotelName": "The Hiramatsu Hotels & Resorts Sengokuhara",
+  "city": "Hakone",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "An intimate 20-room gastronomic retreat in highland Sengokuhara, Hiramatsu blends fine Italian dining by Executive Chef Kenichiro Sasaki with continuous-flow Shin-Ubako Onsen baths in every suite. Its elevated valley setting shines during golden pampas grass autumn and crisp winter skies, while summer rains bring dense highland mist.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, clear highland air (-2 to 6°C, low rain) is ideal for private hot spring soaking and winter Italian gastronomy, though snow and black ice affect highland roads.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Executive Chef Kenichiro Sasaki crafts winter Italian tasting menus using Sagami Bay seafood, winter truffles, and sweet highland root vegetables. The surrounding Sengokuhara valley is hushed and occasionally dusted with snow.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Pola Museum of Art's Monet centenary showcase, just 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Italian Degustation & Wine Pairing",
+          "scope": "on-property",
+          "detail": "Savor Chef Sasaki's seasonal Italian course paired with cellar-aged Italian and French vintages."
+        },
+        {
+          "title": "Shin-Ubako Onsen Window Soak",
+          "scope": "on-property",
+          "detail": "Relax in continuous-flow hot spring water while gazing out at frosted Sengokuhara peaks."
+        },
+        {
+          "title": "Pola Museum of Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Pair the hotel's fine-art interior with Asia's premier Monet collection minutes away."
+        }
+      ],
+      "insiderTip": "Take a taxi from Odawara Station (50 minutes) rather than self-driving in January unless your vehicle is equipped with winter tires."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Quiet, frosty days (-1 to 7°C, low rain) offer peak privacy and unhurried dining, though sub-zero nights and occasional snowstorms limit outdoor excursions.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Sengokuhara's high altitude brings crisp, starry nights and quiet museum galleries. The restaurant highlights late-winter citrus, slow-braised meats, and freshly baked breakfast breads served with mountain views.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Uncrowded winter viewing of Monet masterpieces at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Main Building Art & Lounge Afternoon",
+          "scope": "on-property",
+          "detail": "Admire the hotel's curated fine art collection with an espresso before your 5:30 PM dinner seating."
+        },
+        {
+          "title": "Hakone Lalique Museum Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore René Lalique's glasswork and the historic Orient Express tea salon just 5 minutes away."
+        }
+      ],
+      "insiderTip": "Remember that the hotel restaurant does not serve lunch; plan a midday meal at a nearby Sengokuhara museum café or order room service between 12:00 and 2:00 PM."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild temperatures (2 to 11°C, moderate rain) and the dramatic Sengokuhara controlled grass burn make March a distinctive, uncrowded cultural window.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "In mid-to-late March (weather permitting), Sengokuhara hosts the dramatic Yamayaki controlled burning of the pampas grass fields to nourish spring growth. Chef Sasaki's kitchen transitions to early spring vegetables and bright seafood pastas.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Final weeks to see the Monet centenary exhibition at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sengokuhara Yamayaki Grass Burning",
+          "scope": "nearby-cultural",
+          "detail": "Watch the historic hillside controlled burn that clears winter reeds for spring renewal."
+        },
+        {
+          "title": "Spring Italian Tasting Menu",
+          "scope": "on-property",
+          "detail": "Enjoy freshly sourced spring herbs, local vegetables, and sommelier-selected white wines."
+        }
+      ],
+      "insiderTip": "Book the Main Building if you want wide-windowed mountain views from your bath, or the Annex for a more secluded, separate bathhouse feel."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Comfortable spring weather (6 to 15°C, moderate rain) brings late-blooming highland sakura and fresh seasonal produce, with Sengokuhara remaining calmer than Gora.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom across Sengokuhara and nearby Lake Ashi in mid-to-late April. The restaurant's morning Western breakfast—featuring home-baked bread, seasonal soups, and local vegetables—shines as spring sunlight floods the dining room.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Pola Museum 25th-anniversary showcase featuring Monet, Kusama, and Richter, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lake Ashi & Onshi-Hakone Park Sakura",
+          "scope": "nearby-cultural",
+          "detail": "View late-blooming cherry blossoms framed by Lake Ashi and Mt. Fuji on clear mornings."
+        },
+        {
+          "title": "Hiramatsu Sommelier Wine Pairing Dinner",
+          "scope": "on-property",
+          "detail": "Experience fine-dining Italian cuisine rooted in spring Kanagawa and Shizuoka ingredients."
+        }
+      ],
+      "insiderTip": "Book at least 30 days in advance to access Hiramatsu's preferred advance-booking rate for dinner-and-breakfast plans."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Fresh highland greenery and pleasant temperatures (11 to 19°C, moderate rain) excel in mid-to-late May once Golden Week traffic clears.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Hakone Botanical Garden of Wetlands in Sengokuhara bursts into bloom with rare alpine and marsh flora. Crisp, verdant mornings make open-window soaking in Shin-Ubako Onsen especially refreshing.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "25th-anniversary exhibition at Pola Museum of Art, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hakone Botanical Garden of Wetlands",
+          "scope": "nearby-cultural",
+          "detail": "Stroll wooden boardwalks through 1,700 species of blooming wetland and alpine plants."
+        },
+        {
+          "title": "Pola Museum Forest Promenade",
+          "scope": "nearby-cultural",
+          "detail": "Walk the museum's 1-kilometer beech forest trail surrounded by brilliant May greenery."
+        }
+      ],
+      "insiderTip": "Note that all rooms at Hiramatsu Sengokuhara feature twin beds; request bed-joining arrangements in advance if traveling as a couple."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Frequent rain and dense highland fog (14 to 21°C, high rain) obscure valley vistas, making this strictly an indoor culinary and onsen retreat.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rainy-season mists drift dramatically across the Sengokuhara plateau, creating an atmospheric backdrop for museum-hopping and leisurely multi-course Italian dinners.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Indoor Impressionist and contemporary art showcase at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sengokuhara Art Museum Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Spend a rainy afternoon indoors at the Pola Museum of Art and Hakone Venetian Glass Museum."
+        },
+        {
+          "title": "Unhurried Onsen & Gastronomy Stay",
+          "scope": "on-property",
+          "detail": "Embrace the slow rhythm of private hot spring soaking followed by a 2.5-hour Italian dinner."
+        }
+      ],
+      "insiderTip": "If you prioritize serene dining over sightseeing, June's low occupancy makes securing a peaceful table effortless."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Humid, rainy conditions (18 to 25°C, high rain) linger into late July and hide mountain peaks, though Sengokuhara's elevation stays cooler than Tokyo.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Chef Sasaki's summer menu spotlights bright tomatoes, local highland herbs, and chilled seafood starters. Lake Ashi's summer fireworks begin on July 31, a 15-minute drive south.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Cool, curated gallery experience at Pola Museum of Art, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Highland Italian Dinner",
+          "scope": "on-property",
+          "detail": "Taste vibrant summer vegetables sourced directly from regional producers by Chef Sasaki."
+        },
+        {
+          "title": "Lake Ashi Fireworks Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head to Motohakone Bay on July 31 for the opening night of Lake Ashi's six-day fireworks."
+        }
+      ],
+      "insiderTip": "Book a 5:30 PM dinner seating if you plan to attend the 8:00 PM Lake Ashi fireworks on July 31."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak summer holiday crowds, humidity, and typhoon risk (19 to 26°C, high rain) limit outdoor appeal, though evenings are noticeably cooler than coastal cities.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "Highland Sengokuhara serves as a breezy escape from Tokyo's heat. Lake Ashi's Kojiri Ryujin-sai Fireworks (August 4) and Torii-yaki Fireworks (August 5) are easily reached from the hotel.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Pola Museum 25th-anniversary exhibition, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kojiri Bay Fireworks Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Watch fireworks echo off the surrounding mountains at Kojiri Bay on August 4."
+        },
+        {
+          "title": "Hakone Venetian Glass Museum",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the shimmering crystal-glass gardens just 5 minutes from Hiramatsu."
+        }
+      ],
+      "insiderTip": "Because the hotel has only 20 rooms and one private dining room (non-reservable), book August Obon dates months ahead."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisper temperatures (15 to 22°C, high rain) signal the arrival of pampas grass season, though typhoon bands remain a primary weather caveat.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "The iconic Sengokuhara Susuki Grass Fields—just minutes from the hotel—begin their transformation into billowing silver plumes in late September. Early autumn mushrooms and figs enter the Italian dinner menu.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Pola Museum of Art's major 25th-anniversary exhibition, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Morning Susuki Field Walk",
+          "scope": "nearby-cultural",
+          "detail": "Beat the tour buses with a quiet morning walk through Sengokuhara's silver pampas grass."
+        },
+        {
+          "title": "Early-Autumn Italian Tasting Menu",
+          "scope": "on-property",
+          "detail": "Enjoy Chef Sasaki's transition to richer autumn sauces, porcini, and regional game."
+        }
+      ],
+      "insiderTip": "Ship large luggage ahead from Tokyo via takkyubin to arrive light, especially if traveling during rainy September weather."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny highland days (10 to 17°C, moderate rain) coincide with peak golden pampas grass right outside the hotel, making October Sengokuhara's signature month.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Sengokuhara's vast pampas grass fields glow brilliant gold under October sunlight, drawing photographers and nature lovers. Hiramatsu's dining room celebrates peak autumn harvest with truffles, chestnuts, and robust red wine pairings.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Pola Museum 25th-anniversary showcase amidst Sengokuhara's autumn colors."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Golden Hour at Sengokuhara Susuki Fields",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the glowing golden pampas grass trails minutes from the hotel before dinner."
+        },
+        {
+          "title": "Autumn Truffle & Wine Degustation",
+          "scope": "on-property",
+          "detail": "Indulge in Chef Sasaki's autumn Italian menu paired with Barolo or Brunello from the cellar."
+        }
+      ],
+      "insiderTip": "Visit the Susuki Grass Fields before 9:00 AM or after 4:00 PM to avoid midday tour-bus crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brilliant autumn foliage and dry, crisp air (4 to 13°C, low rain) create breathtaking views from every suite bath, though weekend roads are heavily congested.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crimson maples and golden ginkgo trees frame the Sengokuhara valley and nearby Lake Ashi. Crisp, low-humidity mornings offer prime visibility of snow-capped Mt. Fuji from the Hakone Ropeway.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Final month of Pola Museum's 25th-anniversary exhibition, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Window Bathing",
+          "scope": "on-property",
+          "detail": "Soak in hot Shin-Ubako spring water framed by fiery red and gold highland trees."
+        },
+        {
+          "title": "Lake Ashi Autumn Cruise",
+          "scope": "nearby-cultural",
+          "detail": "Glide past crimson-forested shores with clear views of Mt. Fuji rising above the caldera."
+        }
+      ],
+      "insiderTip": "Reserve a midweek stay in November to enjoy the foliage without the multi-hour weekend traffic backups on Route 138."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny winter days (0 to 8°C, low rain) deliver clear skies and festive Italian dining, with crowds remaining low until the final week of the year.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Sengokuhara settles into tranquil winter stillness, making Hiramatsu's warm, art-filled dining room feel especially intimate. Festive December menus spotlight winter seafood, rich pastas, and celebratory Champagne pairings.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Pola Museum of Art's Monet centenary exhibition, 8 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Winter Italian Course",
+          "scope": "on-property",
+          "detail": "Celebrate the season with Chef Sasaki's winter tasting menu and curated wine pairings."
+        },
+        {
+          "title": "Clear-Sky Owakudani Ropeway",
+          "scope": "nearby-cultural",
+          "detail": "Take advantage of dry December air for unobstructed views of snow-covered Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Pack warm layers for stepping outside, as Sengokuhara sits at 650 meters and drops near freezing right after sunset."
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "hotelId": 329,
+  "hotelName": "Rosewood Bangkok",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Sculpted by Kohn Pedersen Fox into an unmistakable twisting tower inspired by Thailand's graceful wai greeting right beside BTS Ploenchit, Rosewood Bangkok marries Celia Chu's residential opulence with direct skybridge transit, 19F Art Deco Chinese dining at Nan Bei, the iconic 30F Lennon's speakeasy housing 6,000+ vinyl records, Lakorn European brasserie, and Sense, A Rosewood Spa. Crisp Nov–Feb illuminates its sky-high waterfall atrium, while Mar–Oct rewards vinyl-lit nights and effortless rain-free BTS access.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest, driest Bangkok month—crisp mornings across Ploenchit, Siam, and Phrom Phong with balmy open-air rooftop nights.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Ride BTS from your doorstep to Charoen Krung, Song Wat, and Siam's cutting-edge Design Week exhibitions in crisp winter air. Back at Rosewood Bangkok, swim through crisp January morning light beneath the dramatic 10-story interior waterfall atrium and semi-outdoor saltwater lap pool sculpted into Ploenchit's skyline.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Design Week 2027",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-07",
+          "note": "Citywide creative pavilions, light installations, and heritage shophouse showcases across Charoen Krung, Song Wat, Talat Noi, and Phra Nakhon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Architectural Wai-Tower Light & 9F Indoor-Outdoor Saltwater Pool",
+          "scope": "on-property",
+          "detail": "Swim through crisp January morning light beneath the dramatic 10-story interior waterfall atrium and semi-outdoor saltwater lap pool sculpted into Ploenchit's skyline."
+        },
+        {
+          "title": "Direct Covered Bridge to BTS Ploenchit & Design Week",
+          "scope": "concierge-access",
+          "detail": "Step straight from Rosewood's 3rd-floor walkway onto BTS Ploenchit—reaching Charoen Krung's January Design Week piers and Siam galleries in minutes."
+        },
+        {
+          "title": "Bangkok Design Week (Late Jan–Early Feb) & Creative Sukhumvit",
+          "scope": "nearby-cultural",
+          "detail": "Ride BTS from your doorstep to Charoen Krung, Song Wat, and Siam's cutting-edge Design Week exhibitions in crisp winter air."
+        }
+      ],
+      "insiderTip": "Book one of Rosewood's signature Houses (Nara, Thara, or Bannakarn Sky Pool Villas) for special occasions—private cantilevered plunge pools 20+ floors above Ploenchit are extraordinary."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry sunny skies and pleasant twilight breezes make sky-high infinity pools, vinyl lounges, and Chinatown festival nights effortless.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Immerse in Chinatown's scarlet dragon parades and gilded street feasts, followed by candlelit Wian Tian spirals ascending Golden Mount. Back at Rosewood Bangkok, celebrate February's Lunar New Year inside Bangkok's most glamorous Chinese dining room—applewood-roasted Peking duck, delicate northern dumplings, and southern seafood beneath shimmering Art Deco lanterns.",
+      "oneTimeEvents": [
+        {
+          "title": "Yaowarat Lunar New Year Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-07",
+          "note": "Crimson lantern canopies, royal-attended lion and dragon dances, and festive street banquets along Yaowarat Road."
+        },
+        {
+          "title": "Makha Bucha Day Candlelit Processions",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "Evening Wian Tian lotus-candle processions ascending Wat Saket (Golden Mount) and surrounding Bangkok's royal monasteries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nan Bei 19F Lunar New Year Peking Duck & Art Deco Feast",
+          "scope": "on-property",
+          "detail": "Celebrate February's Lunar New Year inside Bangkok's most glamorous Chinese dining room—applewood-roasted Peking duck, delicate northern dumplings, and southern seafood beneath shimmering Art Deco lanterns."
+        },
+        {
+          "title": "Central Embassy Next Door & Yaowarat Lunar New Year",
+          "scope": "concierge-access",
+          "detail": "Walk 2 minutes straight into Central Embassy's luxury galleries and Open House bookshop before a chauffeured limousine drives you to February's glowing Chinatown parades."
+        },
+        {
+          "title": "Yaowarat Lunar New Year (Feb 6) & Makha Bucha at Wat Saket (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Immerse in Chinatown's scarlet dragon parades and gilded street feasts, followed by candlelit Wian Tian spirals ascending Golden Mount."
+        }
+      ],
+      "insiderTip": "Reserve Nan Bei at least two weeks ahead for February's Lunar New Year and pre-order their wood-roasted Peking duck, which requires advance preparation."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot-season warmth pushes past 35°C by midday—pair air-conditioned BTS skybridges with Michelin tasting lunches and royal Khao Chae.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "extreme-heat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae alongside sweet-tart Mayongchid desserts. Back at Rosewood Bangkok, leave March's 35°C glare behind inside AvroKO's wood-paneled 30th-floor speakeasy—selecting classic jazz or soul pressings from 6,000+ vinyl records paired with vintage-inspired cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid Culinary Season",
+          "startDate": "2027-03-15",
+          "endDate": "2027-04-30",
+          "note": "Fleeting six-week hot-season tradition when Bangkok's finest Thai kitchens serve jasmine-iced royal Khao Chae and sweet-tart Marian plum desserts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lennon's 30F 6,000-Vinyl Speakeasy & Rare Spirits Escape",
+          "scope": "on-property",
+          "detail": "Leave March's 35°C glare behind inside AvroKO's wood-paneled 30th-floor speakeasy—selecting classic jazz or soul pressings from 6,000+ vinyl records paired with vintage-inspired cocktails."
+        },
+        {
+          "title": "Nai Lert Park Heritage Home & Wireless Road Morning Walk",
+          "scope": "concierge-access",
+          "detail": "Walk 5 minutes along Wireless Road into century-old Nai Lert Park Heritage Home before March's midday heat tops 35°C."
+        },
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid (Marian Plum) Six-Week Season",
+          "scope": "nearby-cultural",
+          "detail": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae alongside sweet-tart Mayongchid desserts."
+        }
+      ],
+      "insiderTip": "Arrive at 30F Lennon's right at 7:00 PM in March to browse its 6,000-record vinyl library and hand your favorite LP to the DJ before peak lounge crowds fill the booths."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month of Bangkok's calendar (up to 37°C); intense sun turns Siam Songkran plazas, shaded saltwater pools, and rooftop sanctuaries essential.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 37,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Pair reverent morning royal Buddha bathing at Sanam Luang with Siam Square and Central World's jubilant afternoon Songkran concerts. Back at Rosewood Bangkok, rise above April's Songkran street splashes inside Lakorn's sunlit 7th-floor brasserie—enjoying seasonal mango-and-Champagne afternoon tea towers and quiet residential-style suites.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Thai New Year & Royal Phra Phuttha Sihing Bathing",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Reverent morning Buddha bathing at Sanam Luang paired with jubilant car-free water celebrations along Silom Road, Siam Square, and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lakorn European Brasserie & Songkran High-Rise Refuge",
+          "scope": "on-property",
+          "detail": "Rise above April's Songkran street splashes inside Lakorn's sunlit 7th-floor brasserie—enjoying seasonal mango-and-Champagne afternoon tea towers and quiet residential-style suites."
+        },
+        {
+          "title": "Central World & Siam Songkran Two-Stop BTS Access",
+          "scope": "concierge-access",
+          "detail": "Glide one or two BTS stops from Ploenchit straight to Central World and Siam Square's April 13–15 Songkran concerts, returning cleanly upstairs above the crowds."
+        },
+        {
+          "title": "Siam Square & Central World Songkran Plazas & Sanam Luang Bathing (Apr 13–15, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Pair reverent morning royal Buddha bathing at Sanam Luang with Siam Square and Central World's jubilant afternoon Songkran concerts."
+        }
+      ],
+      "insiderTip": "Use the hotel's private 3rd-floor air-conditioned walkway straight onto BTS Ploenchit during April's Songkran street closures—zero heat, zero traffic."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Southwest monsoon brings sharp late-afternoon showers that cool central Bangkok and wash resort gardens and park canopies emerald green.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Rosewood Bangkok, listen to May's first tropical cloudbursts from the hushed sanctuaries of Sense Spa—reviving rare ancient Thai healing traditions with warmed poultices and botanical oils.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-20",
+          "note": "Ancient Brahmin rice-harvest prophecy ceremony at Sanam Luang in early May, followed by candlelit Visakha Bucha vigils on May 20."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sense, A Rosewood Spa Lost-Remedy Rituals Amid May Rains",
+          "scope": "on-property",
+          "detail": "Listen to May's first tropical cloudbursts from the hushed sanctuaries of Sense Spa—reviving rare ancient Thai healing traditions with warmed poultices and botanical oils."
+        },
+        {
+          "title": "Ruamrudee Café Crawl & Lumphini Dawn Walk",
+          "scope": "concierge-access",
+          "detail": "Cross Ploenchit into leafy Soi Ruamrudee for artisan coffee roasters and independent bistros, or stroll down Wireless Road to Lumphini Park before May showers."
+        },
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+        }
+      ],
+      "insiderTip": "Book Sense, A Rosewood Spa's 'Lost Remedies' ritual in May; its therapists revive centuries-old Thai royal botanical poultices you will not find on standard spa menus."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Sunny mornings alternate with brief afternoon showers—prime value for Michelin fine dining, Bangkok Pride on Rama I, and boutique spas.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "Join Southeast Asia's grandest Pride parade marching along Rama I Road past Siam Paragon, paired with BACC contemporary art exhibitions. Back at Rosewood Bangkok, start peaceful June mornings at G&O with cold-pressed Thai superfood bowls and artisanal coffee right off the pool deck before serene mid-week vinyl evenings at Lennon's.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Pride Festival & Parade on Rama I",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Southeast Asia's largest Pride parade sweeping down Rama I Road past Siam Paragon and Central World alongside BACC art exhibitions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "G&O Organic Wellness Café & June Green-Season Calm",
+          "scope": "on-property",
+          "detail": "Start peaceful June mornings at G&O with cold-pressed Thai superfood bowls and artisanal coffee right off the pool deck before serene mid-week vinyl evenings at Lennon's."
+        },
+        {
+          "title": "Rama I Bangkok Pride & BACC Rain-Free Skytrain Hop",
+          "scope": "concierge-access",
+          "detail": "Ride one BTS stop from your private skybridge to cheer June's joyous Bangkok Pride parade along Rama I and browse BACC's contemporary summer exhibitions."
+        },
+        {
+          "title": "Bangkok Pride Parade on Rama I (June) & BACC Summer Exhibitions",
+          "scope": "nearby-cultural",
+          "detail": "Join Southeast Asia's grandest Pride parade marching along Rama I Road past Siam Paragon, paired with BACC contemporary art exhibitions."
+        }
+      ],
+      "insiderTip": "Try G&O on the 9th floor for a quiet June lunch—its farm-to-table Thai-organic bowls overlooking the cascading indoor waterfall are a favorite local secret."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Predictable late-afternoon rain showers clear into dramatic violet twilight over Bangkok's glittering Sukhumvit and Siam skylines.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at Rosewood Bangkok, pair July's late-afternoon downpours with handcrafted truffle dim sum and fragrant oolong teas on the 19th floor as violet clouds part above Ploenchit's skyline.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-28",
+          "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nan Bei Dim Sum & Post-Monsoon Twilight Over Ploenchit",
+          "scope": "on-property",
+          "detail": "Pair July's late-afternoon downpours with handcrafted truffle dim sum and fragrant oolong teas on the 19th floor as violet clouds part above Ploenchit's skyline."
+        },
+        {
+          "title": "Ploenchit & Langsuan Craft Cocktail Circuit",
+          "scope": "concierge-access",
+          "detail": "Walk 7 minutes west or south into Langsuan and Velaa Sindhorn Village between July tropical showers for Bangkok's acclaimed Michelin Bib Gourmand kitchens."
+        },
+        {
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
+        }
+      ],
+      "insiderTip": "Ask for an outdoor terrace table at 19F Nan Bei on dry July twilight nights—the sweeping skyline view over Ploenchit after a passing shower is electric."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Humid green-season days punctuated by intense tropical showers; direct BTS links, indoor museums, and Japanese-Thai gastronomy excel.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House's lush teak pavilions. Back at Rosewood Bangkok, honor August's Mother's Day weekend in Lakorn's rose-and-marble salon with themed botanical patisserie, or gather in Rosewood's sculptural Sky Pool Villas.",
+      "oneTimeEvents": [
+        {
+          "title": "Queen Mother's Day (Thailand Mother's Day)",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Fragrant white jasmine garlands honor mothers citywide, accompanied by special floral afternoon teas and silk heritage displays."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Queen Mother's Day Couture Afternoon Tea & Family Suites",
+          "scope": "on-property",
+          "detail": "Honor August's Mother's Day weekend in Lakorn's rose-and-marble salon with themed botanical patisserie, or gather in Rosewood's sculptural Sky Pool Villas."
+        },
+        {
+          "title": "Jim Thompson House & Queen Mother's Day Silk Heritage",
+          "scope": "concierge-access",
+          "detail": "Take three direct BTS stops from Ploenchit to National Stadium on rainy August afternoons for tranquil guided tours of Jim Thompson's traditional teak compound."
+        },
+        {
+          "title": "Queen Mother's Day (Aug 12, 2027) & Jim Thompson House Silk Heritage",
+          "scope": "nearby-cultural",
+          "detail": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House's lush teak pavilions."
+        }
+      ],
+      "insiderTip": "Check out the hotel's curated contemporary Thai art collection across the lobby and Lakorn on rainy August afternoons; Rosewood highlights leading Bangkok sculptors and weavers."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Bangkok's wettest month with heavy evening cloudbursts and rush-hour gridlock—direct BTS skybridges and destination in-house dining become gold.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "World-class ballet, opera, and orchestras take center stage at Thailand Cultural Centre while Bangkok's finest hotels unveil artisanal Mid-Autumn mooncakes. Back at Rosewood Bangkok, conquer September's heaviest monsoon gridlock without ever opening an umbrella—direct covered link to BTS Ploenchit upstairs, Nan Bei's prized artisanal mooncakes, and nightly vinyl warmth.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok's International Festival of Dance & Music",
+          "startDate": "2027-09-05",
+          "endDate": "2027-10-15",
+          "note": "World-class visiting ballet troupes, opera companies, and symphony orchestras performing at Thailand Cultural Centre alongside hotel Mid-Autumn mooncake season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zero-Rain Direct BTS Sanctuary & Artisanal Mooncakes",
+          "scope": "on-property",
+          "detail": "Conquer September's heaviest monsoon gridlock without ever opening an umbrella—direct covered link to BTS Ploenchit upstairs, Nan Bei's prized artisanal mooncakes, and nightly vinyl warmth."
+        },
+        {
+          "title": "100% Rain-Free BTS Corridor & Cultural Centre Opera",
+          "scope": "concierge-access",
+          "detail": "Ride directly from Rosewood's covered walkway to Central Embassy, Gaysorn, and Siam Paragon during September downpours, plus chauffeur service to Thailand Cultural Centre."
+        },
+        {
+          "title": "Bangkok International Festival of Dance & Music & Artisanal Mooncakes",
+          "scope": "nearby-cultural",
+          "detail": "World-class ballet, opera, and orchestras take center stage at Thailand Cultural Centre while Bangkok's finest hotels unveil artisanal Mid-Autumn mooncakes."
+        }
+      ],
+      "insiderTip": "Pre-order Nan Bei's bespoke Mid-Autumn mooncakes by early September—their jewel-box presentation and delicate custard fillings sell out quickly."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Monsoon rains taper after mid-October as cooler northern air arrives and Bangkok's Vegetarian Festival and Art Biennale peak.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines. Back at Rosewood Bangkok, experience Bangkok's Nine Emperor Gods week through exquisite northern-and-southern Chinese plant-based banquet dishes—braised morel mushrooms, handmade tofu, and truffle dumplings.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nan Bei Vegetarian Festival Chinese Delicacies (Sep 30–Oct 8)",
+          "scope": "on-property",
+          "detail": "Experience Bangkok's Nine Emperor Gods week through exquisite northern-and-southern Chinese plant-based banquet dishes—braised morel mushrooms, handmade tofu, and truffle dumplings."
+        },
+        {
+          "title": "Bangkok Autumn Art Galleries & Yaowarat Vegetarian Tasting",
+          "scope": "concierge-access",
+          "detail": "Explore October's contemporary Biennale works at nearby Central Embassy and Ratchaprasong shrines before a private guided Vegetarian Festival tasting in Yaowarat."
+        },
+        {
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines."
+        }
+      ],
+      "insiderTip": "During early-October Vegetarian Festival week, ask Nan Bei's chef for their seasonal plant-based dim sum and braised mushroom specials."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp dry northeast air transforms the city—low humidity, clear blue skies, and breezy full-moon evenings for Loy Krathong.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Float handcrafted banana-leaf krathongs across Lumphini or Benjasiri Park lakes under November's full moon, plus nightly Vijit Chao Phraya river lights. Back at Rosewood Bangkok, celebrate dry November's return from Lennon's glowing 30th-floor lounge and Nan Bei's airy outdoor terrace overlooking the full moon above central Bangkok.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Loy Krathong 30F Full-Moon Vinyl & Crisp Terrace Breeze (Nov 13)",
+          "scope": "on-property",
+          "detail": "Celebrate dry November's return from Lennon's glowing 30th-floor lounge and Nan Bei's airy outdoor terrace overlooking the full moon above central Bangkok."
+        },
+        {
+          "title": "Lumphini Park Loy Krathong & Vijit Chao Phraya Riverboat",
+          "scope": "concierge-access",
+          "detail": "Stroll down Wireless Road to Lumphini Lake on November 13 for full-moon krathong launching, or ride BTS straight to Saphan Taksin Pier for Vijit Chao Phraya's river lights."
+        },
+        {
+          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 13, 2027) & Vijit Chao Phraya",
+          "scope": "nearby-cultural",
+          "detail": "Float handcrafted banana-leaf krathongs across Lumphini or Benjasiri Park lakes under November's full moon, plus nightly Vijit Chao Phraya river lights."
+        }
+      ],
+      "insiderTip": "On Nov 14 Loy Krathong, walk 10 minutes down leafy Wireless Road to Lumphini Lake by 6:30 PM, then return upstairs to toast the full moon with vinyl jazz at Lennon's."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook cool-season perfection—mild 22°C mornings, sparkling sunsets, and glittering Christmas lights from Siam to EM District.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Enjoy December's mild 22°C evenings—free Sunday Royal Symphony concerts in Lumphini Park, dazzling mall holiday illuminations, and midnight fireworks. Back at Rosewood Bangkok, close December in ultra-curated style—festive vintage Champagne tastings, caviar-paired Peking duck at Nan Bei, and an intimate vinyl-spun New Year's Eve overlooking citywide fireworks.",
+      "oneTimeEvents": [
+        {
+          "title": "Concert in the Park (Lumphini) & Bangkok Countdown Fireworks",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "Free Sunday sunset Royal Bangkok Symphony concerts in Lumphini Park all month, culminating in dazzling Dec 31 fireworks at ICONSIAM and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sculptural Christmas Artistry & Dec 31 Lennon's Countdown",
+          "scope": "on-property",
+          "detail": "Close December in ultra-curated style—festive vintage Champagne tastings, caviar-paired Peking duck at Nan Bei, and an intimate vinyl-spun New Year's Eve overlooking citywide fireworks."
+        },
+        {
+          "title": "Central Embassy & Central World Christmas Lights & Lumphini Symphony",
+          "scope": "concierge-access",
+          "detail": "Step 2 minutes into Central Embassy's designer holiday wonderland and walk to Central World's Christmas plazas, balanced by free Sunday Royal Symphony concerts in Lumphini Park."
+        },
+        {
+          "title": "Festive Light Spectacles, Lumphini Symphony & Dec 31 Countdown Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy December's mild 22°C evenings—free Sunday Royal Symphony concerts in Lumphini Park, dazzling mall holiday illuminations, and midnight fireworks."
+        }
+      ],
+      "insiderTip": "Reserve Lennon's 30th-floor window booths months early for December 31—intimate 6,000-record sound, vintage cigars on the humidor terrace, and panoramic Bangkok fireworks."
+    }
+  }
+}

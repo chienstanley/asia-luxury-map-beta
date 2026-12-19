@@ -1,0 +1,507 @@
+{
+  "hotelId": 246,
+  "hotelName": "The Tokyo Station Hotel",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Housed inside the 1915 red-brick Important Cultural Property of Tokyo Station Marunouchi Building, The Tokyo Station Hotel blends European Classic grandeur with unmatched rail convenience, featuring iconic skylight breakfasts at The Atrium, Blanc Rouge, Bar Oak, Bar & Café Camellia, and SPA TOKIONE's carbonated bath. Its landmark perch peaks during spring cherry blossoms and golden autumn ginkgo foliage along Gyoko-dori, while winter shines with festive lights and strawberry-chocolate sweets.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) pair The Lobby Lounge's Strawberry & Chocolate Sweets Collection with warming SPA TOKIONE carbonated baths and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Lobby Lounge serves its seasonal Strawberry & Chocolate Sweets Collection and Afternoon Tea (Dec 26–Mar 31), while the Imperial Palace directly down Gyoko-dori welcomes New Year's Public Greeting visitors on January 2.",
+      "oneTimeEvents": [
+        {
+          "title": "Strawberry & Chocolate Sweets Collection",
+          "startDate": "2026-12-26",
+          "endDate": "2027-03-31",
+          "note": "On-property winter-to-spring strawberry and chocolate pastries and afternoon tea at The Lobby Lounge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Guests-Only Skylight Breakfast at The Atrium",
+          "scope": "on-property",
+          "detail": "Dine beneath the 9-meter central dome skylight on 100+ Japanese and Western morning specialties."
+        },
+        {
+          "title": "SPA TOKIONE Carbonated Bath & Sauna",
+          "scope": "on-property",
+          "detail": "Warm up in the basement sanctuary's artificial carbonated bath and dry sauna after crisp winter walks."
+        },
+        {
+          "title": "Classic Tokyo Station Cocktail at Bar Oak",
+          "scope": "on-property",
+          "detail": "Sip the historic ruby-red 'Tokyo Station' cocktail surrounded by 1915 exposed red-brick walls."
+        }
+      ],
+      "insiderTip": "Book a Dome Side Room to peer directly down into the ornate octagonal reliefs of Tokyo Station's restored North or South Dome."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to Tokyo Station Gallery, peak winter French gastronomy at Blanc Rouge, and fragrant plum blossoms at the Imperial Palace.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early plum blossoms perfume the Imperial Palace East Gardens just 8 minutes west, while The Lobby Lounge's Strawberry & Chocolate Afternoon Tea peaks for Valentine's season.",
+      "oneTimeEvents": [
+        {
+          "title": "Strawberry & Chocolate Sweets Collection",
+          "startDate": "2026-12-26",
+          "endDate": "2027-03-31",
+          "note": "On-property seasonal strawberry and rich chocolate collection at The Lobby Lounge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter French Gastronomy at Blanc Rouge",
+          "scope": "on-property",
+          "detail": "Savor refined Japanese-accented French cuisine paired with rare cellar vintages in classic elegance."
+        },
+        {
+          "title": "Tokyo Station Gallery Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 2 minutes along the historic brick corridor to view curated exhibitions inside the North Dome."
+        }
+      ],
+      "insiderTip": "Note that The Tokyo Station Hotel does not have a swimming pool; use SPA TOKIONE's carbonated bath and steam sauna for winter recovery."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to Yaesu Sakura-dori and the Imperial Palace moat right outside the station.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites Yaesu Sakura-dori (across the station) and Chidorigafuchi Moat with blooming cherry trees, while The Lobby Lounge wraps up its Strawberry & Chocolate Collection on March 31.",
+      "oneTimeEvents": [
+        {
+          "title": "Strawberry & Chocolate Sweets Collection",
+          "startDate": "2026-12-26",
+          "endDate": "2027-03-31",
+          "note": "Final month of the seasonal strawberry and chocolate afternoon tea at The Lobby Lounge."
+        },
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Imperial Palace & Yaesu Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside the red-brick facade to walk beneath blooming cherry trees lining the moat."
+        },
+        {
+          "title": "Heritage Tour of the 1915 Station Building",
+          "scope": "on-property",
+          "detail": "Join a hotel heritage walk to admire century-old masonry, dome sculptures, and literary history."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 6 months ahead, as staying directly inside Tokyo Station is unbeatable for sakura-season Shinkansen trips."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak cherry blossoms across the Imperial Palace Gardens and effortless walking to Ginza and Nihonbashi.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across the Imperial Palace East Gardens and Marunouchi's brick courtyards, while Bar & Café Camellia pours bright spring sparkling cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mitsubishi Ichigokan Museum & Marunouchi Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes south to explore leafy brick courtyards, cafés, and spring art exhibitions."
+        },
+        {
+          "title": "Afternoon Aperitif at Bar & Café Camellia",
+          "scope": "on-property",
+          "detail": "Unwind in casual European elegance with seasonal cocktails and light Japanese-Western bites."
+        }
+      ],
+      "insiderTip": "Request a Maisonette Suite for dramatic two-story loft ceilings and tall arched windows overlooking Marunouchi Plaza."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery along Gyoko-dori and effortless Ginza strolling once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh May greenery frames the historic red-brick station facade, while KITTE's rooftop garden right across the plaza offers free panoramic views of arriving Shinkansen.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "KITTE Rooftop Garden & Shinkansen Spotting",
+          "scope": "nearby-cultural",
+          "detail": "Cross the street to enjoy mild May breezes overlooking Tokyo Station's red-brick roof and bullet trains."
+        },
+        {
+          "title": "Spring French Lunch at Blanc Rouge",
+          "scope": "on-property",
+          "detail": "Savor seasonal Japanese spring produce prepared with classic French culinary artistry."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Tokyo Station is at peak congestion; mid-to-late May weekdays are smooth and relaxed."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen plaza walks, though direct indoor access to Tokyo Station's vast underground network keeps you completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Being physically inside Tokyo Station lets you access Shinkansen platforms, JR lines, Marunouchi Line, and kilometers of underground shopping arcades without ever opening an umbrella.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day SPA TOKIONE Bath & Massage",
+          "scope": "on-property",
+          "detail": "Retreat downstairs during June storms for carbonated mineral soaking and holistic body treatments."
+        },
+        {
+          "title": "Underground Marunouchi & Gransta Food Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Explore Tokyo's premier artisan bento, wagashi, and craft shops completely sheltered from rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing sought-after Dome Side rooms much easier than peak spring or autumn."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday outdoor walks grueling, favoring air-conditioned underground transit and cool evening cocktails at Bar Oak.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled seasonal fruit pastries at The Lobby Lounge and crisp summer cocktails at Bar & Café Camellia offer timeless European-style refuge from Tokyo's humid July afternoons.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chilled Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Cool down in soaring European-classic elegance with seasonal Japanese fruit sweets and iced teas."
+        },
+        {
+          "title": "Evening Whisky & Martinis at Bar Oak",
+          "scope": "on-property",
+          "detail": "Escape street-level humidity inside the dark-wood, red-brick bar after sunset."
+        }
+      ],
+      "insiderTip": "Use Tokyo Station's air-conditioned underground corridors to walk all the way to Otemachi or Ginza without facing midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Champagne Afternoon Tea at Camellia adds indoor summer glamour.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Bar & Café Camellia typically hosts its popular Champagne Afternoon Tea from August through October, pairing free-flow Champagne with French-inspired savories in cool indoor comfort.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Champagne Afternoon Tea at Bar & Café Camellia",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled Champagne and French savories in air-conditioned comfort."
+        },
+        {
+          "title": "Slow Morning at The Atrium Breakfast",
+          "scope": "on-property",
+          "detail": "Linger over Tokyo's most celebrated hotel breakfast beneath the sunlit central skylight."
+        }
+      ],
+      "insiderTip": "Monitor Shinkansen weather advisories 48 hours ahead in August if departing from Tokyo Station during typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn sweets and Tokyo's museum season begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat eases in late September, The Lobby Lounge unveils its Autumn Sweets Collection featuring Japanese chestnuts and figs, while Tokyo's major autumn exhibitions open.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Sweets Collection at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Sample seasonal chestnut and autumn-fruit pastries in classic Marunouchi style."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Shinkansen departure times flexible in September in case passing typhoons temporarily slow Tokaido lines."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) pairs Bar & Café Camellia's Autumn Cocktail Collection with effortless walking to the Imperial Palace and Ginza.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Bar & Café Camellia launches its Autumn Cocktail Collection (Oct 1–Nov 30), while crisp 20°C sunshine illuminates the red-brick facade and Marunouchi Naka-dori's leafy cafés.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Cocktail Collection at Camellia",
+          "scope": "on-property",
+          "detail": "Sip seasonal autumn cocktails after strolling Marunouchi and Ginza in crisp October sun."
+        },
+        {
+          "title": "Imperial Palace East Gardens Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk straight down Gyoko-dori to explore Edo Castle's historic stone ramparts and gardens."
+        }
+      ],
+      "insiderTip": "Book October stays 4 months ahead, as autumn is peak season for both leisure and business travelers centered on Tokyo Station."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo trees lining Gyoko-dori directly outside the hotel alongside Marunouchi's champagne-gold winter lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Gyoko-dori—the grand boulevard stretching directly from the hotel's front doors to the Imperial Palace—blazes with golden ginkgo trees, while Marunouchi Illumination switches on its champagne-gold lights mid-month.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gyoko-dori Golden Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside to photograph glowing golden ginkgos against the historic red-brick station."
+        },
+        {
+          "title": "Autumn French Dinner at Blanc Rouge",
+          "scope": "on-property",
+          "detail": "Indulge in peak autumn Japanese mushrooms, game, and fine French vintages."
+        }
+      ],
+      "insiderTip": "Request a Palace Side room facing Gyoko-dori in November to overlook the golden ginkgo boulevard right from your window."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring dazzling Marunouchi illuminations, Teppanyaki Christmas Dinners, and the launch of the Strawberry & Chocolate Sweets Collection.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The hotel celebrates December with Teppanyaki Christmas Dinners featuring Oki Wagyu and Ise spiny lobster, festive holiday decor, and the December 26 launch of The Lobby Lounge's Strawberry & Chocolate Sweets Collection.",
+      "oneTimeEvents": [
+        {
+          "title": "Strawberry & Chocolate Sweets Collection",
+          "startDate": "2026-12-26",
+          "endDate": "2027-03-31",
+          "note": "On-property seasonal strawberry and chocolate afternoon tea and pastries at The Lobby Lounge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Teppanyaki Christmas Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays with Oki Wagyu beef and Ise spiny lobster grilled live."
+        },
+        {
+          "title": "Marunouchi Naka-dori Christmas Lights Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes west to stroll Tokyo's most romantic champagne-gold winter avenue."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Marunouchi illuminations and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

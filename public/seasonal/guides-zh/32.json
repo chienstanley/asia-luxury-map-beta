@@ -1,0 +1,554 @@
+{
+  "hotelId": 32,
+  "hotelName": "京都六善酒店 (Six Senses Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "座落於歷史悠久的東山區、妙法院正對面並緊鄰京都國立博物館，京都六善酒店將平安時代民間傳說、日本二十四節氣與深度全人養生融為一體。其中央青苔中庭、水中療癒池（Watsu）與日式湯屋四季皆宜，春秋櫻楓時節更顯文化光彩。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（1–9°C）降雨稀少，將清幽的東山古剎與深度水療湯屋療程完美結合。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "鄰近豐國神社初詣（1 月 1–3 日）過後，「節氣（Sekki）」餐廳以暖胃高湯、冬季根莖蔬果與京都發酵食材呼應小寒與大寒節氣。步行 3 分鐘即可直達京都國立博物館。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，步行僅 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Watsu 水中療癒與日式湯屋循環",
+          "scope": "on-property",
+          "detail": "於京都唯一的專屬 Watsu 水療池驅散冬寒，隨後享受溫熱礦物浴與桑拿。"
+        },
+        {
+          "title": "節氣（Sekki）冬季微季節饗宴",
+          "scope": "on-property",
+          "detail": "品嚐呼應日本傳統冬季曆法、零浪費理念的極致時令京料理。"
+        },
+        {
+          "title": "晨訪三十三間堂",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘即可在淡季的莊嚴靜謐中，仰望 1,001 尊金色千手觀音像。"
+        }
+      ],
+      "insiderTip": "建議預訂「中庭套房」或「尊貴庭園客房」，獨享中央青苔楓林秘境的寧靜視野，避開臨街房型。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清幽的氣候（1–10°C）最適合室內生物駭客（Biohacking）修復、煉金酒吧手作坊與清靜逛展。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "二月初迎來「立春」節氣與鄰近寺院的節分儀式。微寒冬日午後最適合於煉金酒吧（Alchemy Bar）調配草本浴鹽、在地球實驗室（Earth Lab）體驗永續手作，並輕鬆漫步京都國立博物館。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，步行僅 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "煉金酒吧（Alchemy Bar）京都草本調配坊",
+          "scope": "on-property",
+          "detail": "運用京都在地香草、柚子與山茶花油，親手調製專屬冬日浴鹽與磨砂膏。"
+        },
+        {
+          "title": "六善生物駭客（Biohacking）與睡眠修復療程",
+          "scope": "on-property",
+          "detail": "透過氣壓恢復靴、紅光療法與引導式呼吸，徹底消除冬季長途飛行疲勞。"
+        },
+        {
+          "title": "京都國立博物館午後賞藝",
+          "scope": "nearby-cultural",
+          "detail": "跨街步行 3 分鐘即可悠閒鑑賞皇室國寶，完全免去旺季排隊。"
+        }
+      ],
+      "insiderTip": "善用每日免費養生課程（包含頌缽音療與晨間瑜珈），二月淡季即使臨時預約也相當容易。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和漸長的春日（4–14°C）伴隨適中降雨，迎來東山早櫻與生機盎然的春季節氣美饌。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "隨著「春分」降臨，東山與鄰近鴨川畔的早開枝垂櫻陸續甦醒。節氣餐廳端出京都春筍、野生香草與鮮嫩春蔬，Nine Tails 酒吧則以自製發酵草本調酒點亮春夜。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨徒步清水寺",
+          "scope": "nearby-cultural",
+          "detail": "沿幽靜的東山住宅巷弄上坡步行 15 分鐘，於春櫻初綻之際率先抵達清水寺。"
+        },
+        {
+          "title": "地球實驗室（Earth Lab）零浪費工藝與品茗",
+          "scope": "on-property",
+          "detail": "透過升級再造在地素材的手作課程，深入探索京都的永續工藝智慧。"
+        },
+        {
+          "title": "Nine Tails 草本工藝調酒",
+          "scope": "on-property",
+          "detail": "結束古寺漫步後，於隱密感十足的酒吧品飲自製發酵果醋與日本烈酒調酒。"
+        }
+      ],
+      "insiderTip": "三月下旬起春季住房率急升，建議提前 4 至 6 週預訂水療療程與節氣餐廳晚餐。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候為東山帶來極盛櫻花，而酒店中央庭園則提供鬧中取靜的世外桃源。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬鄰近的清水寺、智積院與鴨川河岸盡數披上粉櫻盛裝。旅人可輕鬆前往祇園觀賞「都踊」春季公演，歸來後則沉浸於平安風韻石景與春花交織的靜謐中庭。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展，步行 3 分鐘。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "智積院與豐國神社清晨賞櫻",
+          "scope": "nearby-cultural",
+          "detail": "於正午觀光巴士湧入前，步行數分鐘獨享鄰近古剎的清幽櫻景。"
+        },
+        {
+          "title": "節氣（Sekki）春季饗宴與自然酒搭餐",
+          "scope": "on-property",
+          "detail": "以極致在地京都春收食材搭配自然動力葡萄酒，慶賀春日極盛。"
+        },
+        {
+          "title": "禮賓部安排東山子院私人禪修",
+          "scope": "concierge-access",
+          "detail": "暫別賞櫻人潮，於鄰近東山古寺子院體驗私密靜心冥想。"
+        }
+      ],
+      "insiderTip": "京都六善座落於南東山，既可輕鬆步行至清水寺與三十三間堂，又能巧妙避開二年坂門外最擁擠的觀光人流。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週結束後，14–24°C 的晴暖日子與翠綠庭園展現迷人風采。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月，鄰近智積院著名的杜鵑與楓樹庭園化作一片生機翡翠。Café Sekki 的現烤烘焙與康普茶最適合午後中庭小憩，西側步行 10 分鐘即達剛開幕的鴨川納涼床。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展，步行 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "智積院皋月杜鵑庭園漫步",
+          "scope": "nearby-cultural",
+          "detail": "五月中旬往南步行 5 分鐘，欣賞盛開的皋月杜鵑與江戶時代名畫障壁畫。"
+        },
+        {
+          "title": "養生工坊頌缽音療與空中瑜珈",
+          "scope": "on-property",
+          "detail": "於靜謐的地下養生聖地透過引導式音療重置身心頻率。"
+        },
+        {
+          "title": "鴨川納涼床黃昏晚宴",
+          "scope": "nearby-cultural",
+          "detail": "傍晚往西步行 10 分鐘，於微涼晚風中體驗露天河畔川床料理。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後），享有最宜人的漫步氣候、鄰近盛開的杜鵑與較充裕的水療預約時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）讓京都六善宏偉的室內水療設施與博物館地利大放異彩。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "六月細雨將中央中庭的青苔與飛石洗滌得澄澈發亮。憑藉室內溫水泳池、Watsu 水療池、日式湯屋與近在咫尺的京都國立博物館，雨天午後反而成為旅程亮點。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展，步行僅 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "半日全人水療與室內泳池靜修",
+          "scope": "on-property",
+          "detail": "雨天午後交替體驗室內溫水泳池、桑拿、冷水池與客製化身體療程。"
+        },
+        {
+          "title": "京都國立博物館雨日賞藝",
+          "scope": "nearby-cultural",
+          "detail": "跨街步行 3 分鐘即可躲雨兼細賞狩野派名家鉅作。"
+        },
+        {
+          "title": "Café Sekki 草本茶與發酵點心",
+          "scope": "on-property",
+          "detail": "佐以自家釀製的植物茶飲，靜看細雨在中央庭園激起漣漪。"
+        }
+      ],
+      "insiderTip": "六月是專程前來養生靜修的聰明之選：房價相對親民，且室內水療與博物館體驗毫無折扣。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24–31°C）加上祇園祭洶湧人潮，白天外出觀光相當耗神。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "往北步行 15 分鐘即達祇園祭核心，7 月 14–17 日與 21–24 日滿街花車與宵山燈火熱鬧非凡。館內則以冰鎮京都時蔬、鱧魚與自家釀製康普茶演繹消暑夏季微季節菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處，步行 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冷熱交替療法：桑拿與冷水池",
+          "scope": "on-property",
+          "detail": "於地下日式湯屋與沁涼冷水池中，徹底驅散京都 31°C 的悶熱濕氣。"
+        },
+        {
+          "title": "祇園祭宵山夜遊",
+          "scope": "nearby-cultural",
+          "detail": "7 月 14–16 日日落後往北漫步，感受滿街祭典燈籠與傳統祇園囃子樂聲。"
+        },
+        {
+          "title": "Nine Tails 沁涼草本調酒",
+          "scope": "on-property",
+          "detail": "躲進微光酒吧，品飲以紫蘇、柚子與小黃瓜調製的清爽夏夜雞尾酒。"
+        }
+      ],
+      "insiderTip": "建議清晨 7:00 參訪戶外古寺，正午至下午 5:00 則於室內泳池、水療中心與京都國立博物館間從容輪替。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最炎熱的月份（25–33°C），悶熱濕氣與偶發颱風陣雨令戶外觀光倍感吃力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「五山送火」照亮京都群山送別先祖；鄰近的六道珍皇寺亦於 8 月 7–10 日舉行充滿神秘氛圍的「六道參拜」迎靈鐘儀式。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "六道珍皇寺「六道參拜」迎靈鐘儀式",
+          "scope": "nearby-cultural",
+          "detail": "八月上旬往北步行 10 分鐘，親手拉響京都著名的盂蘭盆節迎靈古鐘。"
+        },
+        {
+          "title": "Watsu 水中漂浮冥想",
+          "scope": "on-property",
+          "detail": "於恆溫水療中心體驗無重力水中療癒，徹底忘卻八月酷暑。"
+        },
+        {
+          "title": "貴船川床料理專車行程",
+          "scope": "concierge-access",
+          "detail": "委託禮賓部安排私人專車北上，於冰涼山溪上方品嚐消暑懷石。"
+        }
+      ],
+      "insiderTip": "善用客房免費的助眠備品與晝夜節律照明系統，有效恢復盛夏高溫帶來的體能消耗。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–28°C），月初雖有颱風降雨風險，但九月下旬提供極佳的平季價值。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "「秋分」節氣標誌著節氣餐廳轉向初秋收穫，端出香甜無花果、丹波栗與京都松茸。較稀少的人潮讓步行前往清水寺與祇園比十月悠閒許多。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "節氣（Sekki）秋分微季節菜單",
+          "scope": "on-property",
+          "detail": "透過極致時令蔬菜、蕈菇與發酵醬汁，細味京都初秋的溫柔轉場。"
+        },
+        {
+          "title": "禮賓部安排東山職人私房工坊",
+          "scope": "concierge-access",
+          "detail": "雨天午後走訪鄰近東山陶藝家或製香職人的私密工作室。"
+        },
+        {
+          "title": "傍晚漫步建仁寺",
+          "scope": "nearby-cultural",
+          "detail": "在九月下旬微涼晚風中往北步行 12 分鐘，於清幽禪庭中靜心賞景。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風機率顯著降低、餐廳訂位從容，且房價仍低於十月秋季旺季。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 氣候搭配適中降雨，造就探索東山與秋季重磅祭典的理想條件。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "清朗的十月晨光最適合漫步鄰近豐國神社與清水寺，步行 3 分鐘的京都國立博物館亦揭開秋季武士重磅特展。10 月 22 日京都迎來盛大的時代祭。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展，步行 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "京都國立博物館秋季特別展",
+          "scope": "nearby-cultural",
+          "detail": "開館時分步行 3 分鐘入場，搶先鑑賞島津氏八百年珍貴甲冑與藝術珍品。"
+        },
+        {
+          "title": "節氣（Sekki）秋季微季節晚宴",
+          "scope": "on-property",
+          "detail": "品嚐當令京都松茸、丹波栗與炭烤秋根蔬菜，佐以精選日本清酒。"
+        },
+        {
+          "title": "東山秘境巷弄晨間導覽",
+          "scope": "concierge-access",
+          "detail": "於 18°C 和煦秋陽下探索隱藏版社區神社與傳統陶藝小徑。"
+        }
+      ],
+      "insiderTip": "十月週末住房率高，務必提早預約京都六善招牌水療療程與節氣餐廳晚餐席次。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 8–17°C 日子與鄰近東福寺、清水寺的極盛緋紅楓海，令十一月無可取代。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十一月中下旬將南東山——包含往南 10 分鐘即達的東福寺通天橋與清水寺山谷——染成一片緋紅楓海。酒店中央中庭的楓樹亦在節氣餐廳落地窗外燃起耀眼紅光。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展，步行 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨搶訪東福寺通天橋紅葉",
+          "scope": "nearby-cultural",
+          "detail": "上午 8:00 搶先抵達往南 10 分鐘車程的京都第一楓谷，避開尖峰排隊人龍。"
+        },
+        {
+          "title": "夜楓巡禮後的日式湯屋暖浴",
+          "scope": "on-property",
+          "detail": "結束微寒的東山古寺夜楓賞景後，浸入熱礦物浴與蒸氣室徹底舒緩。"
+        },
+        {
+          "title": "Café Sekki 秋楓中庭下午茶",
+          "scope": "on-property",
+          "detail": "佐以栗子與柿子季節甜點，靜賞酒店中庭獨有的璀璨紅楓。"
+        }
+      ],
+      "insiderTip": "十一月中旬請提前 6 個月訂房，並善用南東山地利於清晨直奔東福寺與清水寺，搶在觀光巴士抵達前獨享楓海。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合十二月初殘楓、靜謐養生靜修與歲末京都傳統。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "智積院與東福寺的晚楓延續至十二月初，隨後冬日靜謐降臨。冬至（12 月 21 日前後）以傳統柚子湯與暖身節氣料理揭開歲末序曲，並在 12 月 31 日的除夜之鐘聲中迎接新年。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展，步行 3 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬至柚子湯屋儀式",
+          "scope": "on-property",
+          "detail": "依循日本冬至傳統，在滿室柑橘清香的熱湯與冬季水療中祈願安康。"
+        },
+        {
+          "title": "節氣（Sekki）歲末節慶晚宴",
+          "scope": "on-property",
+          "detail": "以京都冬季海鮮、根莖蔬果與自然動力香檳歡慶佳節。"
+        },
+        {
+          "title": "東山古剎除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日步行前往鄰近古寺，在 108 聲莊嚴鐘響中迎接新年。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 8–22 日）人潮稀少且房價尚未因跨年飆升，是完整體驗六善養生計畫的絕佳空檔。"
+    }
+  }
+}

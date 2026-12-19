@@ -1,0 +1,554 @@
+{
+  "hotelId": 320,
+  "hotelName": "喀比悅榕莊 (Banyan Tree Krabi)",
+  "city": "喀比",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "依傍翠綠山坡層疊而下、直面洪島群島與寧靜圖卡海灘的喀比悅榕莊，所有泳池套房與海濱別墅皆擁喀斯特海景，更坐擁樹冠鳥巢餐廳（Bird's Nest）與喀比唯一的熱帶雨林水療設施。十一月至四月最適合跳島浮潛與平靜海灘；五月至十月則化身為霧繞山林的溫泉水療與靜心秘境。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽東北季風帶來清澈低濕空氣與平靜翡翠海面，是安達曼喀斯特岩島與珊瑚礁能見度最佳的月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "趁一月涼爽清晨六點半前攀登石灰岩階梯，在金色晨光中俯瞰喀比喀斯特山群與雲海。 回到喀比悅榕莊，置身懸於雨林樹梢的編織鳥巢座艙，在一月澄澈無雲的黃昏直望洪島夕照與滿天星斗。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼海澄澈巔峰：洪島、洛克島與達魯島最佳跳島季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "乾爽無浪的湛藍海況完美打開喀比喀斯特外海秘境、洛克島與麗貝島珊瑚花園能見度最高峰。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bird's Nest 樹冠鳥巢餐亭夕陽私宴",
+          "scope": "on-property",
+          "detail": "置身懸於雨林樹梢的編織鳥巢座艙，在一月澄澈無雲的黃昏直望洪島夕照與滿天星斗。"
+        },
+        {
+          "title": "清晨七點四十五圖卡海灘直航洪島與拉丁秘境灣",
+          "scope": "concierge-access",
+          "detail": "直接由飯店沙灘登船，搶在人潮前獨享拉丁島（Lao Lading）翠綠袖珍海灣。"
+        },
+        {
+          "title": "虎窟寺（Wat Tham Sua）1,260 級晨霧朝聖",
+          "scope": "nearby-cultural",
+          "detail": "趁一月涼爽清晨六點半前攀登石灰岩階梯，在金色晨光中俯瞰喀比喀斯特山群與雲海。"
+        }
+      ],
+      "insiderTip": "鳥巢餐廳僅有三座高空樹冠座艙，一月旺季務必提前兩週預約 17:45 黃金日落時段。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴朗乾爽、海水平靜如鏡，水下能見度極佳，傍晚常見澄金與紫紅交織的無雲日落。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "延續 2 月 6 日農曆新年喜氣，於萬佛節隨在地信眾手持蓮花燭火繞行純白大理石大殿。 回到喀比悅榕莊，於悅榕莊招牌泰式餐廳細品喀比軟殼蟹、藍花蟹咖哩與泰南古種香米飯。",
+      "oneTimeEvents": [
+        {
+          "title": "萬佛節燭光祈福（2/21）與喀比石灰岩攀岩黃金月",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "萬里無雲的二月最適合萊利半島峭壁攀岩與長尾船夕陽巡航，2 月 21 日可感受溫馨在地萬佛節古寺燭火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Saffron 尚坊當代泰南料理饗宴",
+          "scope": "on-property",
+          "detail": "於悅榕莊招牌泰式餐廳細品喀比軟殼蟹、藍花蟹咖哩與泰南古種香米飯。"
+        },
+        {
+          "title": "二月四島與萊利海蝕洞私人快艇跳島",
+          "scope": "concierge-access",
+          "detail": "在乾季晴朗海況下串聯波達島、雞島與萊利半島石灰岩拱門浮潛。"
+        },
+        {
+          "title": "玉佛白寺萬佛節繞寺（2027/2/21）與喀比鎮春節燈景",
+          "scope": "nearby-cultural",
+          "detail": "延續 2 月 6 日農曆新年喜氣，於萬佛節隨在地信眾手持蓮花燭火繞行純白大理石大殿。"
+        }
+      ],
+      "insiderTip": "二月建議選擇較高樓層的尊貴海景泳池套房，可毫無遮擋直視夕陽沉入洪島群峰。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾季氣溫漸升但清晨海面依舊平靜無波，最適合清晨搶先出海，午後轉入樹蔭與涼亭避暑。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "乘長尾船穿越喀比河標誌性雙石灰岩峭壁，探訪以手工木造長尾船模型與蠟染聞名的漁村。 回到喀比悅榕莊，在三月平靜潮汐與柔和海風相伴下，於臨海無邊際池畔品味泰式香草特調。",
+      "oneTimeEvents": [
+        {
+          "title": "蘭塔老城多元文化節（Laanta Lanta）與澄藍暖海季",
+          "startDate": "2027-03-05",
+          "endDate": "2027-03-07",
+          "note": "融合海上吉普賽人、泰南穆斯林與華人百年風情的蘭塔老城祭典，搭配溫暖平靜的安達曼碧海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kredkaew 濱海酒吧日落調酒與 Naga 炭烤",
+          "scope": "on-property",
+          "detail": "在三月平靜潮汐與柔和海風相伴下，於臨海無邊際池畔品味泰式香草特調。"
+        },
+        {
+          "title": "步行即達龍脊山國家公園雨林登頂健行",
+          "scope": "concierge-access",
+          "detail": "從度假村旁步道口啟程，穿越雙翅果樹林登頂飽覽安達曼壯闊山海。"
+        },
+        {
+          "title": "考卡納南雙岩洞與 Koh Klang 穆斯林工藝漁村",
+          "scope": "nearby-cultural",
+          "detail": "乘長尾船穿越喀比河標誌性雙石灰岩峭壁，探訪以手工木造長尾船模型與蠟染聞名的漁村。"
+        }
+      ],
+      "insiderTip": "鄰近龍脊山步道三月正午酷熱，務必 06:30 前著防滑鞋出發並備妥防曬與足量飲水。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "全年最炎熱的季節，上午海況平穩澄澈，午後偶見海上熱對流閃電與短暫雷陣雨。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "在喀比鎮馬哈拉路參與泰南風格宋干慶典，欣賞金佛巡遊與茉莉花水灑福儀式。 回到喀比悅榕莊，四月新年清晨參與溫馨灑水祝福儀式，午後在海風迴廊品嚐爽口海鮮柚子沙拉。",
+      "oneTimeEvents": [
+        {
+          "title": "宋干節潑水盛會與外海國家公園休島前最後黃金月",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "體驗喀比與拷叻熱情宋干節慶，並把握 5 月 16 日洛克島、斯米蘭與外海珊瑚礁封島保育前的最終潛水窗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宋干節高僧祈福與臨海清爽柚子早午餐",
+          "scope": "on-property",
+          "detail": "四月新年清晨參與溫馨灑水祝福儀式，午後在海風迴廊品嚐爽口海鮮柚子沙拉。"
+        },
+        {
+          "title": "圖卡海灘日落立槳滑水（SUP）",
+          "scope": "concierge-access",
+          "detail": "趁四月雨季前平靜如鏡的黃昏海面，划行立槳直面夕陽與洪島剪影。"
+        },
+        {
+          "title": "喀比宋干節浴佛祈福（2027/4/13–15）",
+          "scope": "nearby-cultural",
+          "detail": "在喀比鎮馬哈拉路參與泰南風格宋干慶典，欣賞金佛巡遊與茉莉花水灑福儀式。"
+        }
+      ],
+      "insiderTip": "四月宋干節氣溫達 35°C，白天穿著透氣亞麻並安排午後「熱帶雨林」水療冷熱循環最消暑。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南季風於月中轉強，外海國家海洋公園自 5 月 15 日起封園休養，午後陣雨為海岸降溫。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "festivals"
+      ],
+      "seasonalHighlights": "參與寺廟衛塞節夜間繞行，並見證五月雨季喚醒考帕農本查國家公園多層瀑布的磅礴水勢。 回到喀比悅榕莊，五月雨季來襲時躲進全喀比獨一無二的水療空間，依序體驗雨林步徑、草本蒸氣與冰泉池。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼外海國家公園年度休島保育期（5/15–10/15）",
+          "startDate": "2027-05-16",
+          "endDate": "2027-10-14",
+          "note": "洛克島、斯米蘭與達魯島外圍礁群依法休島休養，內海石灰岩潟湖、熱帶雨林秘境與頂級水療依舊迷人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "喀比獨家「熱帶雨林」水療水力循環",
+          "scope": "on-property",
+          "detail": "五月雨季來襲時躲進全喀比獨一無二的水療空間，依序體驗雨林步徑、草本蒸氣與冰泉池。"
+        },
+        {
+          "title": "奧塔蘭（Ao Thalane）背風紅樹林峽谷獨木舟",
+          "scope": "concierge-access",
+          "detail": "五月外海起風時轉往天然峽谷紅樹林划船，觀察懸崖食蟹獼猴與翠鳥。"
+        },
+        {
+          "title": "衛塞節燭光法會（2027/5/20）與考帕農本查雨林瀑布",
+          "scope": "nearby-cultural",
+          "detail": "參與寺廟衛塞節夜間繞行，並見證五月雨季喚醒考帕農本查國家公園多層瀑布的磅礴水勢。"
+        }
+      ],
+      "insiderTip": "5 月 15 日起外海多個國家公園封園，但正對飯店的洪島內湖在晴朗清晨依然可乘船造訪。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南長浪拍打西向海灘，熱帶雨林山坡在陣雨與陽光交替下呈現最濃郁的翠綠層次。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "雨季午後轉入內陸低地雨林，沉浸於攝氏 42 度天然礦物溫泉溪流與透亮翡翠水潭。 回到喀比悅榕莊，在六月雨後雲霧掠過海面群峰的瞬間，於高地私人泳池悠然享用豐盛漂浮早餐。",
+      "oneTimeEvents": [
+        {
+          "title": "翡翠池、熱帶雨林溫泉豐水期與海島極致幽靜淡季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "初雨讓喀比翡翠池、天然叢林溫泉與考索國家公園水量充沛翠綠，度假村沙灘享受罕見包場靜謐。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山坡泳池套房漂浮早餐與雲霧喀斯特景致",
+          "scope": "on-property",
+          "detail": "在六月雨後雲霧掠過海面群峰的瞬間，於高地私人泳池悠然享用豐盛漂浮早餐。"
+        },
+        {
+          "title": "內陸熱帶雨林天然溫泉與翡翠池一日療癒",
+          "scope": "concierge-access",
+          "detail": "雨季上午專車探訪空統天然熱泉溪與翡翠潭，回程順遊喀比鎮特色咖啡館。"
+        },
+        {
+          "title": "翡翠池（Sra Morakot）與空統天然林間溫泉溪",
+          "scope": "nearby-cultural",
+          "detail": "雨季午後轉入內陸低地雨林，沉浸於攝氏 42 度天然礦物溫泉溪流與透亮翡翠水潭。"
+        }
+      ],
+      "insiderTip": "六月陣雨後山坡步道較濕滑，上下高處套房建議直接呼叫專屬電動接駁車接送。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "雨季中段常有清晨放晴空檔，外海礁區封閉期間重心轉往雨林瀑布、紅樹林與室內療癒。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "觀賞喀比居民將精雕蜂蠟巨燭供奉予僧侶的傳統儀式，揭開三個月雨季安居序幕。 回到喀比悅榕莊，七月靜謐雨季午後以溫熱薑油與古法木槌震動療癒深度放鬆筋膜與旅途疲憊。",
+      "oneTimeEvents": [
+        {
+          "title": "阿薩哈布差節（三寶節）守夏節（7/18–20）與雨林懸崖水療靜養季",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "造訪在地古寺參與守夏供燭，在雲霧繚繞的石灰岩奇峰間專注泰式水療、泰南廚藝與雨林慢旅。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "泰式敲筋療法（Tok Sen）與生薑草本去角質",
+          "scope": "on-property",
+          "detail": "七月靜謐雨季午後以溫熱薑油與古法木槌震動療癒深度放鬆筋膜與旅途疲憊。"
+        },
+        {
+          "title": "Ban Na Teen 永續椰殼工藝與手工蠟染村",
+          "scope": "concierge-access",
+          "detail": "深入喀比在地穆斯林社區，親手體驗椰殼雕刻、班蘭葉編織與冷壓鮮椰油。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）與守夏節蠟燭遊行（2027/7/18–20）",
+          "scope": "nearby-cultural",
+          "detail": "觀賞喀比居民將精雕蜂蠟巨燭供奉予僧侶的傳統儀式，揭開三個月雨季安居序幕。"
+        }
+      ],
+      "insiderTip": "七月綠季住房方案常附贈熱帶雨林水療體驗，強烈建議安排於正式按摩前進行六十分鐘循環。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "間歇性西南驟雨與浪湧讓開闊海灘懸掛紅旗，內陸叢林溪流與瀑布則迎來全年最豐沛水量。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "避開外海西南浪湧，划行於靜謐石灰岩紅樹林峽谷水道，近距離觀察翠鳥與史前岩畫。 回到喀比悅榕莊，親手採摘山坡香草園的檸檬葉與香茅，學習熬製道地瑪莎曼與安達曼黃咖哩。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國母親節（8/12）與避風紅樹林石灰岩峽谷獨木舟",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "溫馨慶祝母親節，避開外海風浪深入風平浪靜的奧塔蓮（Ao Thalane）紅樹林峽谷划行獨木舟探秘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Saffron 主廚私房泰南料理實作課",
+          "scope": "on-property",
+          "detail": "親手採摘山坡香草園的檸檬葉與香茅，學習熬製道地瑪莎曼與安達曼黃咖哩。"
+        },
+        {
+          "title": "八月泰南山竹紅毛丹果園與雨林瀑布巡禮",
+          "scope": "concierge-access",
+          "detail": "正值泰南熱帶水果盛產季節，結合叢林瀑布戲水與產地直送鮮果品嚐。"
+        },
+        {
+          "title": "奧塔蘭（Ao Thalane）紅樹林峽谷獨木舟與母親節（8/12）",
+          "scope": "nearby-cultural",
+          "detail": "避開外海西南浪湧，划行於靜謐石灰岩紅樹林峽谷水道，近距離觀察翠鳥與史前岩畫。"
+        }
+      ],
+      "insiderTip": "八月正值喀比在地山竹與紅毛丹產季，可請禮賓從孔孟早市採買現摘鮮果送入客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "安達曼全年降雨最集中的月份，風浪較大、遊客稀少，卻是獨享極致靜謐與低房價的秘境期。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "體驗泰南獨有的農曆十月祭祖文化，品嚐象徵孝道與分享的手工拉絲甜餅 Khanom La。 回到喀比悅榕莊，當九月季風雲層籠罩海灣，在山林露台伴隨藏式頌缽低頻共鳴與溫熱香草茶沉澱身心。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼季風極致靜修月：懸崖聽雨、私人泳池與年度最優房價",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "在全年降雨最多的九月以最超值房價隱居懸崖或海濱泳池別墅，伴隨奔騰浪濤與雲霧山巒徹底放空。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月雨季頌缽音療與草本靜心冥想",
+          "scope": "on-property",
+          "detail": "當九月季風雲層籠罩海灣，在山林露台伴隨藏式頌缽低頻共鳴與溫熱香草茶沉澱身心。"
+        },
+        {
+          "title": "古生代貝殼化石岸與喀比玉佛白寺建築巡禮",
+          "scope": "concierge-access",
+          "detail": "把握九月陣雨空檔造訪四千萬年化石海岸與純白大理石山丘佛寺。"
+        },
+        {
+          "title": "泰南十月祭祖節（Sart Thai）與傳統椰香拉絲甜點（Khanom La）",
+          "scope": "nearby-cultural",
+          "detail": "體驗泰南獨有的農曆十月祭祖文化，品嚐象徵孝道與分享的手工拉絲甜餅 Khanom La。"
+        }
+      ],
+      "insiderTip": "九月傍晚易起陣雨，若想體驗鳥巢座艙建議改訂 12:30 午餐時段欣賞戲劇雲海最穩妥。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "十月季風逐步轉弱，外海國家公園於 10 月 15 日重新開園，雨後黃昏常見壯麗火燒雲。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "喀比鎮華人廟宇掛滿黃旗展開九日素食與乩童巡遊，10 月 15 日外海潛點正式重新開放。 回到喀比悅榕莊，於 9/30–10/8 齋節期間推出以蓮藕、腰果與在地野菇入菜的精緻無肉泰南料理。",
+      "oneTimeEvents": [
+        {
+          "title": "泰南九皇齋節（9/30–10/8）與外海國家公園 10/15 重啟",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-15",
+          "note": "見證泰南虔誠震撼的九皇齋節素食祭典，緊接著 10 月 15 日洛克島、斯米蘭與麗貝外海珊瑚礁盛大重啟。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九皇齋節尚坊限定泰式蔬食套餐",
+          "scope": "on-property",
+          "detail": "於 9/30–10/8 齋節期間推出以蓮藕、腰果與在地野菇入菜的精緻無肉泰南料理。"
+        },
+        {
+          "title": "10/15 皮皮島與竹子島重開首航雙體帆船",
+          "scope": "concierge-access",
+          "detail": "迎接十月中旬外海解封，乘豪華雙體船搶先造訪休養生息後的透明白沙礁灣。"
+        },
+        {
+          "title": "喀比九皇齋節（2027/9/30–10/8）與外海國家公園重開（10/15）",
+          "scope": "nearby-cultural",
+          "detail": "喀比鎮華人廟宇掛滿黃旗展開九日素食與乩童巡遊，10 月 15 日外海潛點正式重新開放。"
+        }
+      ],
+      "insiderTip": "9/30–10/8 九皇齋節期間，Saffron 可依要求特製不含五辛的道地泰式純素（Jay）菜單。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "十一月中旬東北季風回歸，海浪迅速撫平、海水恢復透亮藍綠，迎來水燈節與乾季序幕。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "在滿月潮汐與石灰岩剪影下，於喀比河畔施放手工香蕉葉與萬壽菊水燈祈福。 回到喀比悅榕莊，跟隨度假村永續團隊製作全天然香蕉葉水燈，於十一月平靜海面點亮祈福星河。",
+      "oneTimeEvents": [
+        {
+          "title": "滿月水燈節（11/13）與海上吉普賽人「放神舟（Loy Ruea）」古禮",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-14",
+          "note": "除了浪漫滿月水燈，蘭塔島與麗貝島更上演極為珍稀的海上吉普賽原住民三日傳統歌舞與放神舟祈福大典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "11/13 永續水燈手作與圖卡海灘滿月施放",
+          "scope": "on-property",
+          "detail": "跟隨度假村永續團隊製作全天然香蕉葉水燈，於十一月平靜海面點亮祈福星河。"
+        },
+        {
+          "title": "喀比河畔水燈節民俗市集夜遊",
+          "scope": "concierge-access",
+          "detail": "結合飯店海灘放水燈與喀比鎮河岸熱鬧民俗舞蹈、花車與泰南夜市美食。"
+        },
+        {
+          "title": "喀比河與奧南滿月水燈節（2027/11/13）",
+          "scope": "nearby-cultural",
+          "detail": "在滿月潮汐與石灰岩剪影下，於喀比河畔施放手工香蕉葉與萬壽菊水燈祈福。"
+        }
+      ],
+      "insiderTip": "11 月 13 日務必參加 16:00 環保水燈工坊，全程不採保麗龍與金屬針，守護圖卡海灣生態。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "典型安達曼旺季巔峰——涼爽夜風、極高水下能見度與燦爛乾季夕陽交織出完美海島氣候。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "走訪罕見古生代貝殼化石岩岸，並趁十二月澄澈乾季海況暢遊洪島翡翠內湖。 回到喀比悅榕莊，在清爽乾季海風中享受現場爵士樂、安達曼龍蝦炭烤與沙灘火舞慶典。",
+      "oneTimeEvents": [
+        {
+          "title": "乾季巔峰喀斯特夕照與星光沙灘歲末盛典",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "全年最無懈可擊的碧海藍天與涼爽海風，在壯觀石灰岩奇峰與星光燈籠映照下迎接難忘聖誕與跨年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月星光海灘跨年盛宴與別墅炭烤",
+          "scope": "on-property",
+          "detail": "在清爽乾季海風中享受現場爵士樂、安達曼龍蝦炭烤與沙灘火舞慶典。"
+        },
+        {
+          "title": "十二月安達曼海釣與現切生魚片夕陽巡航",
+          "scope": "concierge-access",
+          "detail": "隨在地船長於平靜冬季海域手釣紅鯛，返抵 Naga 廚房即時化作海味刺身晚宴。"
+        },
+        {
+          "title": "四千萬年貝殼化石墓地與乾季洪島群島巡航",
+          "scope": "nearby-cultural",
+          "detail": "走訪罕見古生代貝殼化石岩岸，並趁十二月澄澈乾季海況暢遊洪島翡翠內湖。"
+        }
+      ],
+      "insiderTip": "十二月聖誕新年期間海濱泳池別墅最搶手，推門即踏入平靜白沙與 28°C 溫潤晨海。"
+    }
+  }
+}

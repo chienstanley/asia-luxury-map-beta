@@ -1,0 +1,511 @@
+{
+  "hotelId": 88,
+  "hotelName": "The Ritz-Carlton, Fukuoka",
+  "city": "Fukuoka",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Occupying the upper floors of Fukuoka Daimyo Garden City in Tenjin, The Ritz-Carlton, Fukuoka pairs Hakata-ori textile artistry with sweeping Hakata Bay views, a 24th-floor ESPA spa and indoor pool, and five Kyushu-driven dining venues. Its walkable urban perch shines during spring cherry blossoms, autumn festivals, and crisp winter gastronomy, while offering effortless access to Ohori Park, Nakasu yatai, and Dazaifu.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp winter days (3–10°C) with low rainfall bring post-New Year calm, peak Genkai Sea winter seafood, and cozy 24th-floor spa views.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After Hatsumode shrine visits at Kushida Shrine and Dazaifu Tenmangu (January 1–3), Fukuoka settles into crisp winter gastronomy. Genjyu highlights fatty winter yellowtail, fugu, and Iki Island wagyu on Karatsu ware, while Diva showcases peak Fukuoka Amaou strawberry afternoon tea.",
+      "oneTimeEvents": [
+        {
+          "title": "The Creative Origins of Mamoru Hosoda",
+          "startDate": "2027-01-22",
+          "endDate": "2027-03-28",
+          "note": "Special anime art exhibition at Fukuoka Art Museum in Ohori Park, 15 minutes on foot."
+        },
+        {
+          "title": "Mei: The Practice of Naming Tea Utensils",
+          "startDate": "2027-01-13",
+          "endDate": "2027-03-28",
+          "note": "Matsunaga Memorial tea ceremony collection exhibition at Fukuoka Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Kaiseki & Sushi at Genjyu",
+          "scope": "on-property",
+          "detail": "Savor peak-season Genkai Sea seafood and Iki Island wagyu served on handcrafted Kyushu ceramics."
+        },
+        {
+          "title": "24F ESPA Spa & Bay-View Indoor Pool",
+          "scope": "on-property",
+          "detail": "Escape winter chill with an Itazuke Restore rice-and-mugwort ritual and heated laps overlooking Hakata Bay."
+        },
+        {
+          "title": "Nagahama: Ocean to Table Fish Market Tour",
+          "scope": "concierge-access",
+          "detail": "Witness lively winter morning auctions at Nagahama Fish Market followed by a pristine seafood lunch."
+        }
+      ],
+      "insiderTip": "Book a Hakata Bay View room on the 20th–23rd floor for crisp winter sunsets over the sea, or add 24F Club Lounge access for Saturday live jazz."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (4–11°C) pairs Fukuoka's quietest month with 6,000 blooming plum trees at Dazaifu Tenmangu.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals at Kushida Shrine (February 3) feature a towering traditional Otafuku mask gate, followed by 6,000 fragrant plum trees blooming at Dazaifu Tenmangu Shrine. Indoors, Diva's Amaou strawberry parfaits and on-site Hakata craft workshops shine.",
+      "oneTimeEvents": [
+        {
+          "title": "The World of Yamato-e",
+          "startDate": "2027-02-09",
+          "endDate": "2027-03-31",
+          "note": "Classical Japanese painting exhibition at Fukuoka Art Museum, 15 minutes on foot."
+        },
+        {
+          "title": "Tomita Keisen: 90th Memorial Exhibition",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Modern Japanese painting retrospective at Fukuoka Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dazaifu Tenmangu Plum Blossom Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Nishitetsu train 45 minutes from nearby Tenjin Station to see 6,000 plum trees in fragrant bloom."
+        },
+        {
+          "title": "Hakata Magemono Wooden Bento Workshop",
+          "scope": "on-property",
+          "detail": "Spend a brisk winter afternoon crafting a traditional bent-cedar bento box with a certified local artisan."
+        },
+        {
+          "title": "Yame Tea Tasting Experience",
+          "scope": "on-property",
+          "detail": "Explore Fukuoka's prized shaded gyokuro teas poured in curated Kyushu vessels."
+        }
+      ],
+      "insiderTip": "February offers the easiest availability for Genjyu's intimate sushi counter and Dazaifu private car transfers."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 7–15°C days with moderate rain bring early-to-late March cherry blossoms at neighboring Maizuru Park and Ohori Park.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fukuoka is among Japan's earliest major cities to bloom: Maizuru Park (Fukuoka Castle Ruins) and Ohori Park—just a 15-minute stroll west—erupt in over 1,000 cherry trees by late March, accompanied by illuminated night hanami. Viridis debuts spring Kyushu bamboo shoots and sea bream.",
+      "oneTimeEvents": [
+        {
+          "title": "The Creative Origins of Mamoru Hosoda",
+          "startDate": "2027-01-22",
+          "endDate": "2027-03-28",
+          "note": "Final weeks of the special exhibition at Fukuoka Art Museum in Ohori Park."
+        },
+        {
+          "title": "The World of Yamato-e",
+          "startDate": "2027-02-09",
+          "endDate": "2027-03-31",
+          "note": "Classical Japanese painting exhibition at Fukuoka Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll at Maizuru & Ohori Parks",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes west at 7:00 AM to enjoy 1,000 blooming cherry trees framing Fukuoka Castle's stone walls."
+        },
+        {
+          "title": "The Art of Hakata-Ori Weaving Experience",
+          "scope": "on-property",
+          "detail": "Discover Fukuoka's 780-year silk weaving heritage with a hands-on cultural session."
+        },
+        {
+          "title": "Sunset Cocktails & DJs at Bay Rooftop Bar",
+          "scope": "on-property",
+          "detail": "Toast lengthening spring evenings over chargrilled Kyushu tapas overlooking Hakata Bay."
+        }
+      ],
+      "insiderTip": "Book late-March stays 4 to 6 months ahead, as Fukuoka's cherry blossoms typically peak earlier than Kyoto or Tokyo."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 11–20°C weather pairs early-April sakura petals with vibrant Kyushu farm-to-table dining and ideal coastal excursions.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Early April delivers peak sakura and fluttering petal showers across Maizuru Park and Nishi Park, followed by lush wisteria and azaleas later in the month. Warm breezes make cycling around Ohori Park and dining on Bay's rooftop terrace effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Arita Porcelain Heritage Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a private concierge-arranged day trip into neighboring Saga Prefecture to visit master porcelain kilns."
+        },
+        {
+          "title": "Sustainable Kyushu Brunch at Viridis",
+          "scope": "on-property",
+          "detail": "Celebrate spring harvests with Kyushu vegetables, oysters, and wagyu in the sunlit 18th-floor dining room."
+        },
+        {
+          "title": "Complimentary Hotel Bicycle Ride Around Ohori Park",
+          "scope": "on-property",
+          "detail": "Borrow hotel bicycles to glide past lakeside blossoms and traditional strolling gardens."
+        }
+      ],
+      "insiderTip": "Avoid April 29–May 5 (Golden Week) when Hakata Dontaku crowds swell; early-to-mid April is far more serene."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Warm, sunny 15–24°C days bring Japan's massive Hakata Dontaku festival (May 3–4), followed by calm, breezy post-Golden Week perfection.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "On May 3–4, over two million spectators gather for Hakata Dontaku—Japan's largest Golden Week parade—marching right past Tenjin with decorated floats and wooden spoon dances. After May 5, fresh green foliage and ideal 22°C rooftop weather dominate.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hakata Dontaku Port Festival Parade",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to Meiji-dori on May 3–4 to experience traditional shamoji spoon dances and festive floats."
+        },
+        {
+          "title": "Open-Air Sunset Tapas at Bay",
+          "scope": "on-property",
+          "detail": "Enjoy the year's best rooftop terrace climate overlooking Hakata Bay with live evening DJ sets."
+        },
+        {
+          "title": "Evening Yatai Street-Stall Crawl in Tenjin & Nakasu",
+          "scope": "nearby-cultural",
+          "detail": "Stroll out in mild May breezes for ramen, yakitori, and warm conversation at Fukuoka's iconic open-air stalls."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) to enjoy peak rooftop-bar weather without Golden Week hotel surcharges."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with heavy tsuyu monsoon downpours limits outdoor sightseeing, though indoor spa and dining shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kyushu's rainy season (tsuyu) hits Fukuoka hardest in June, often bringing torrential downpours that close open-air yatai stalls. Inside, the 24th-floor ESPA spa, indoor pool overlooking misty Hakata Bay, and Diva's summer afternoon tea offer refined shelter.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day 24F ESPA Spa & Indoor Pool Retreat",
+          "scope": "on-property",
+          "detail": "Swim above the rain clouds and unwind with a Botanical Revive treatment using regional Kyushu plants."
+        },
+        {
+          "title": "Seasonal Afternoon Tea at Diva",
+          "scope": "on-property",
+          "detail": "Savor jewelry-atelier-inspired pastries and Yame teas in the 18th-floor café while showers pass."
+        },
+        {
+          "title": "Private Yame Tea Tasting",
+          "scope": "on-property",
+          "detail": "Stay completely dry indoors while exploring Fukuoka's finest shaded green teas."
+        }
+      ],
+      "insiderTip": "June offers the softest room rates of the year—ideal if your priority is a culinary and spa staycation rather than outdoor island excursions."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Sweltering heat (24–31°C), heavy humidity, and late-tsuyu rain make midday touring exhausting, though Hakata Gion Yamakasa is electrifying.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "From July 1 to 15, UNESCO-listed Hakata Gion Yamakasa fills Fukuoka with towering ornate Kazariyama floats, culminating in the thrilling 4:59 AM Oiyama float race around Kushida Shrine on July 15. Retreating to the 24F pool offers instant relief.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hakata Gion Yamakasa Oiyama Dawn Race",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to Kushida Shrine before 4:59 AM on July 15 to witness teams sprint with one-ton floats."
+        },
+        {
+          "title": "Midday 24F Relaxation Pool & Steam Room",
+          "scope": "on-property",
+          "detail": "Escape peak 31°C humidity above the city skyline in the climate-controlled wellness floor."
+        },
+        {
+          "title": "Chilled Summer Kaiseki at Genjyu",
+          "scope": "on-property",
+          "detail": "Cool down indoors with Genkai Sea summer fish and crisp Kyushu sake."
+        }
+      ],
+      "insiderTip": "If visiting for Yamakasa (July 12–15), book rooms months ahead and ask the concierge to arrange a 4:00 AM taxi for the July 15 Oiyama race."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Fukuoka's hottest month (25–33°C) brings oppressive humidity, intense sun, and heightened Kyushu typhoon risk.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "While midday temperatures soar past 33°C, Fukuoka's coastal breezes cool Hakata Bay after dusk. The Ritz-Carlton's Club Lounge, subterranean Tenjin shopping arcades, and evening cocktails at Bay anchor relaxed summer itineraries.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Cocktails at Bay Overlooking Hakata Bay",
+          "scope": "on-property",
+          "detail": "Wait until sunset to step onto the 24th-floor terrace for sea breezes and chilled signature cocktails."
+        },
+        {
+          "title": "ESPA Cooling Botanical Spa Ritual",
+          "scope": "on-property",
+          "detail": "Spend peak midday heat indoors recharging in the tranquil treatment suites."
+        },
+        {
+          "title": "Air-Conditioned Tenjin Underground Shopping & Art",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to Tenjin's cool subterranean mall and nearby Fukuoka Asian Art Museum."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts closely in August and keep ferry trips to Nokonoshima or Iki Island flexible."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 21–28°C days carry early-month typhoon risk, but late September brings Hojoya Festival and pleasant breezes.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "From September 12 to 18, Hakozaki Shrine hosts Hojoya—one of Hakata's three great festivals—lining its cedar approach with hundreds of lively stalls and traditional glass champon horns. Late September sees humidity break and autumn menus debut.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hakozaki Shrine Hojoya Autumn Festival",
+          "scope": "nearby-cultural",
+          "detail": "Take a 15-minute subway ride on September 12–18 to experience Hakata's joyous harvest-gratitude festival."
+        },
+        {
+          "title": "Kyushu Tea & Whisky Flight at The Lobby Lounge & Bar",
+          "scope": "on-property",
+          "detail": "Wait out passing September showers overlooking the city skyline."
+        },
+        {
+          "title": "Late-Afternoon Walk Around Ohori Park",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy cooler late-September air strolling the lakeside paths and Japanese garden."
+        }
+      ],
+      "insiderTip": "Aim for the final ten days of September for lower typhoon risk, calm occupancy, and crisp sunset views from Bay."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny 15–23°C weather with low rainfall delivers Fukuoka's best walking, cycling, and outdoor dining conditions.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Clear autumn skies make Nokonoshima Island Park's cosmos fields and Itoshima's coastal drives shine. In Hakata's historic temple district, Jotenji Temple opens its dry-landscape Sentotei garden for rare autumn viewings alongside peak Kyushu autumn gastronomy.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Dining at Viridis & Genjyu",
+          "scope": "on-property",
+          "detail": "Savor seasonal Kyushu chestnuts, mushrooms, and autumn Genkai Sea mackerel."
+        },
+        {
+          "title": "Private Day Trip to Itoshima Peninsula",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a car 40 minutes west for coastal craft studios, salt makers, and oyster huts."
+        },
+        {
+          "title": "Evening Yatai & Craft Cocktail Pairing",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy crisp 18°C evenings strolling between Daimyo's indie bars and Tenjin's lantern-lit yatai."
+        }
+      ],
+      "insiderTip": "Book Bay's sunset terrace tables in advance for October weekends, when clear skies deliver the sharpest views across Hakata Bay."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, comfortable 10–18°C days bring Kyushu's Grand Sumo Tournament, illuminated temple gardens, and crimson maple foliage.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late November brings the 15-day Kyushu Basho Grand Sumo Tournament to Fukuoka Kokusai Center (10 minutes away), filling Tenjin with rikishi wrestlers in kimono. Simultaneously, Hakata Old Town Light-Up Walk illuminates Jotenji Temple's autumn garden and Kushida Shrine's 1,000-year-old golden ginkgo.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kyushu Basho Grand Sumo Tournament",
+          "scope": "concierge-access",
+          "detail": "Have the concierge secure box seats for Japan's thrilling November sumo tournament minutes from the hotel."
+        },
+        {
+          "title": "Hakata Old Town Autumn Light-Up Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Jotenji Temple's rarely opened Sentotei garden and historic temples illuminated at dusk."
+        },
+        {
+          "title": "Teppanyaki Dinner Featuring Iki Wagyu at Genjyu",
+          "scope": "on-property",
+          "detail": "Warm up after crisp autumn sightseeing with prized Kyushu beef cooked tableside."
+        }
+      ],
+      "insiderTip": "Book November rooms 4 to 6 months ahead—the Kyushu Grand Sumo Tournament drives high demand from both domestic and international travelers."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 5–12°C weather pairs festive Tenjin Christmas markets and illuminations with cozy winter seafood dining.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fukuoka's famous Christmas Advent markets illuminate Tenjin and Daimyo Garden City Bio Square right outside the hotel with mulled wine, lights, and live music. Winter oysters, fugu, and Amaou strawberries anchor festive menus across Viridis, Genjyu, and Diva.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Fukuoka Christmas Advent Market at Daimyo Garden City",
+          "scope": "nearby-cultural",
+          "detail": "Step straight downstairs into the glowing holiday plaza for live carols and festive stalls."
+        },
+        {
+          "title": "Festive Afternoon Tea at Diva",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal Amaou strawberry and chocolate patisserie with champagne."
+        },
+        {
+          "title": "24F Club Lounge Live Saturday Jazz",
+          "scope": "on-property",
+          "detail": "Toast the holiday season with Japanese whisky and panoramic illuminated skyline views."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) offers festive lights and easy dining access before New Year's week closures begin on December 29."
+    }
+  }
+}

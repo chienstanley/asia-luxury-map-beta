@@ -1,0 +1,513 @@
+{
+  "hotelId": 21,
+  "hotelName": "JW Marriott Hotel Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Debuting as Tokyo's first JW Marriott atop floors 23–30 of Linkpillar 1 South in Takanawa Gateway City, this Yabu Pushelberg-designed sanctuary pairs 200 rooms (including 9 JW Mindful Rooms) and an indoor lap pool with KAKŌ, Kappo Omakase SAKI, Modern Mediterranean SEFINO, Croissant Bar LE CRES, and 30th-floor pop-up bar 4-0-3. Its cultural hub peaks in spring and autumn alongside adjacent MoN Takanawa exhibitions, while crisp winter skies shine over Tokyo Bay.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) pair exclusive Dom Pérignon and Barbican-produced 'Feel the Sound' art collaborations with tranquil JW Mindful Rooms.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Through January 31, 2027, 30th-floor pop-up bar 4-0-3 (Dom Pérignon Room) offers an exclusive pairing of Dom Pérignon Vintage 2017 with tickets to adjacent MoN Takanawa's 'Feel the Sound' exhibition, while JW Bar serves paired original cocktails through March 22.",
+      "oneTimeEvents": [
+        {
+          "title": "Feel the Sound × Dom Pérignon Vintage 2017",
+          "startDate": "2026-11-20",
+          "endDate": "2027-01-31",
+          "note": "On-property 30F pop-up bar 4-0-3 pairing Dom Pérignon Vintage 2017 with MoN Takanawa's sound exhibition."
+        },
+        {
+          "title": "Feel the Sound × Original Cocktail at JW Bar",
+          "startDate": "2026-11-20",
+          "endDate": "2027-03-22",
+          "note": "Includes Barbican-produced MoN Takanawa exhibition ticket and bespoke cocktail at JW Bar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dom Pérignon & 'Feel the Sound' Art Evening",
+          "scope": "on-property",
+          "detail": "Explore MoN Takanawa's immersive sound exhibition steps away before sipping Vintage 2017 at 4-0-3."
+        },
+        {
+          "title": "Kappo Omakase SAKI Winter Counter",
+          "scope": "on-property",
+          "detail": "Experience intimate seasonal Japanese kappo craftsmanship overlooking crisp winter Tokyo."
+        },
+        {
+          "title": "Sengakuji Temple Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to the historic Edo temple resting place of the 47 Ronin in quiet winter air."
+        }
+      ],
+      "insiderTip": "Book one of the 9 dedicated JW Mindful Rooms for bespoke in-room wellness rituals, and use Takanawa Gateway Station directly downstairs for 15-minute Haneda Airport access."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded access to the Zen-inspired indoor pool, Croissant Bar LE CRES, and MoN Takanawa's immersive sound exhibition.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "JW Bar continues its 'Feel the Sound' original cocktail collaboration through March 22, while Croissant Bar LE CRES serves flaky, freshly laminated winter pastries in the Yabu Pushelberg-designed lobby.",
+      "oneTimeEvents": [
+        {
+          "title": "Feel the Sound × Original Cocktail at JW Bar",
+          "startDate": "2026-11-20",
+          "endDate": "2027-03-22",
+          "note": "Paired MoN Takanawa sound exhibition admission and signature cocktail at JW Bar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Modern Mediterranean Dinner at SEFINO",
+          "scope": "on-property",
+          "detail": "Savor sunlit Mediterranean flavors reimagined with peak winter Japanese ingredients."
+        },
+        {
+          "title": "Indoor Lap Pool & Spa Mindfulness Reset",
+          "scope": "on-property",
+          "detail": "Swim in the serene Zen-garden-inspired indoor pool before an afternoon spa treatment."
+        }
+      ],
+      "insiderTip": "February is the easiest month to book Executive Lounge rooms and secure counter seats at Kappo Omakase SAKI."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) combine the final weeks of 'Feel the Sound' with late-March cherry blossoms along Takanawa's historic Zakurozaka slope.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites Takanawa's historic sakura slopes and nearby Gotenyama Garden with blooming cherry trees, while MoN Takanawa wraps up 'Feel the Sound' on March 22.",
+      "oneTimeEvents": [
+        {
+          "title": "Feel the Sound × Original Cocktail at JW Bar",
+          "startDate": "2026-11-20",
+          "endDate": "2027-03-22",
+          "note": "Final weeks of the Barbican-produced MoN Takanawa exhibition and JW Bar cocktail pairing."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Takanawa & Zakurozaka Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll uphill from Takanawa Gateway through historic cherry-lined avenues and quiet residential gardens."
+        },
+        {
+          "title": "Morning Pastries at Croissant Bar LE CRES",
+          "scope": "on-property",
+          "detail": "Start crisp spring mornings with artisanal croissants and specialty coffee in the sunlit lobby."
+        }
+      ],
+      "insiderTip": "Walking distance to Shinagawa Shinkansen Terminal makes JW Marriott Tokyo a seamless spring base for Kyoto bullet train trips."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Shinagawa and Shiba Park alongside effortless Yamanote Line connectivity across Tokyo.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across Takanawa's temple gardens and Shiba Park (5 minutes north), while Japanese Restaurant KAKŌ highlights spring bamboo shoots and seasonal seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spring Japanese Dining at KAKŌ",
+          "scope": "on-property",
+          "detail": "Savor seasonal spring kaiseki and regional sake in a serene contemporary setting."
+        },
+        {
+          "title": "Shiba Park & Zojoji Temple Sakura Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi north to photograph weeping cherry trees framing Tokyo Tower."
+        }
+      ],
+      "insiderTip": "Book April stays 4 to 6 months ahead, as the hotel's Shinagawa/Takanawa location is prized by international cherry-blossom travelers."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes strolling Takanawa Gateway City's landscaped promenades and visiting Shirokanedai's gardens effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Lush emerald greenery blankets nearby Happo-en Japanese Garden and the Institute for Nature Study in Shirokanedai (8 minutes away), while mild evenings elevate JW Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tokyo Metropolitan Teien Art Museum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take an 8-minute taxi to the 1933 Art Deco former imperial prince residence and lush May garden."
+        },
+        {
+          "title": "Afternoon Tea at JW Lounge",
+          "scope": "on-property",
+          "detail": "Unwind in Yabu Pushelberg's calm, timber-and-stone lounge overlooking Takanawa's new skyline."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Executive Lounge hours and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor strolling, though direct covered access to Takanawa Gateway Station keeps transit completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct covered decks link Linkpillar 1 South to Takanawa Gateway Station (Yamanote and Keihin-Tohoku lines) and MoN Takanawa without stepping into June rain.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Indoor Pool & Spa Circuit",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon swimming 23+ floors up before a holistic JW Spa massage."
+        },
+        {
+          "title": "Mediterranean Lunch at SEFINO",
+          "scope": "on-property",
+          "detail": "Escape June downpours with bright Mediterranean plates and crisp coastal wines."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong Marriott Bonvoy elite upgrade odds to Executive Suites or JW Mindful Rooms."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned dining across KAKŌ and SEFINO and indoor cultural visits.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled summer Mediterranean crudo at SEFINO and refreshing seasonal kappo at SAKI offer cool sky-high refuge above Tokyo's humid July streets.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Cocktails at JW Bar",
+          "scope": "on-property",
+          "detail": "Cool down in the sleek, dimly lit bar with botanical Japanese cocktails overlooking Tokyo Bay."
+        },
+        {
+          "title": "Maxell Aqua Park Shinagawa Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk or taxi 5 minutes to Shinagawa's air-conditioned projection-mapped aquarium."
+        }
+      ],
+      "insiderTip": "Use Takanawa Gateway Station's direct Yamanote Line connection to zip to Ginza, Shibuya, or Tokyo Station in air-conditioned comfort."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the Zen-inspired 23rd–30th floors into a calm indoor sanctuary.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Shinagawa's corporate towers quiet during mid-August Obon, the indoor swimming pool and Executive Lounge offer tranquil air-conditioned relaxation.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Executive Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled drinks, light bites, and sweeping bay panoramas."
+        },
+        {
+          "title": "Summer Omakase at Kappo Omakase SAKI",
+          "scope": "on-property",
+          "detail": "Savor chilled summer Japanese delicacies and crisp regional sake at the intimate counter."
+        }
+      ],
+      "insiderTip": "Monitor Shinkansen advisories 48 hours ahead in August if departing from nearby Shinagawa Station during typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Takanawa's Edo-inspired moon-viewing traditions add seasonal charm.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Takanawa Gateway City and MoN Takanawa celebrate Takanawa's historic Edo-era 'Tsukimachi' (moon-waiting) tradition each autumn with celestial programming and moon-themed culinary specials.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at KAKŌ",
+          "scope": "on-property",
+          "detail": "Taste the transition to autumn Japanese harvest flavors in a serene sky-high setting."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Haneda Airport and Shinagawa Shinkansen transit times flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Takanawa's historic temples, Shirokanedai's gardens, and Tokyo Bay effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Takanawa Gateway City's sleek plazas, while KAKŌ and SAKI celebrate peak autumn mushrooms and seasonal Pacific seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Kappo Omakase at SAKI",
+          "scope": "on-property",
+          "detail": "Indulge in peak autumn Japanese delicacies paired with curated sake at the counter."
+        },
+        {
+          "title": "Happo-en Japanese Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take an 8-minute taxi to stroll centuries-old bonsai trees and koi ponds in crisp October sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for both leisure and international business travelers in Shinagawa."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame fiery maples in nearby Happo-en and Shiba Park alongside crisp Tokyo Bay and Rainbow Bridge views.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crimson maples glow across nearby Happo-en Garden and the Institute for Nature Study, while dry November skies deliver razor-sharp bay panoramas from the 23rd–30th floors.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shirokanedai & Happo-en Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore blazing crimson maple groves and historic tea houses just 8 minutes west."
+        },
+        {
+          "title": "Autumn Mediterranean Dinner at SEFINO",
+          "scope": "on-property",
+          "detail": "Pair seasonal coastal Mediterranean dishes with crisp Italian and French vintages."
+        }
+      ],
+      "insiderTip": "Request a high-floor Bay View room in November for crisp sunrises over Tokyo Bay and sparkling evening skyline lights."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring MoN Takanawa's Richie Hawtin sound-and-sake installation, Dom Pérignon at 4-0-3, and festive dining across SEFINO and KAKŌ.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Adjacent MoN Takanawa presents both 'Feel the Sound' and Richie Hawtin's free 'PLASTIKMAN | POLYPHONIC FERMENTATION' sake-brewery audiovisual installation (through Dec 27), paired with Dom Pérignon Vintage 2017 at 30th-floor pop-up bar 4-0-3.",
+      "oneTimeEvents": [
+        {
+          "title": "PLASTIKMAN | POLYPHONIC FERMENTATION",
+          "startDate": "2026-11-23",
+          "endDate": "2026-12-27",
+          "note": "World-premiere audiovisual sake-brewery installation by Richie Hawtin at adjacent MoN Takanawa."
+        },
+        {
+          "title": "Feel the Sound × Dom Pérignon Vintage 2017",
+          "startDate": "2026-11-20",
+          "endDate": "2027-01-31",
+          "note": "On-property 30F pop-up bar 4-0-3 pairing Dom Pérignon Vintage 2017 with MoN Takanawa's sound exhibition."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MoN Takanawa Sound Art & 4-0-3 Champagne",
+          "scope": "on-property",
+          "detail": "Experience cutting-edge audiovisual art steps away before toasting December at the Dom Pérignon Room."
+        },
+        {
+          "title": "Sengakuji Gishisai (47 Ronin Festival)",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes on December 14 to witness Tokyo's historic annual memorial festival for the 47 Ronin."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full MoN Takanawa art collaborations and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

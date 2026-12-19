@@ -1,0 +1,486 @@
+{
+  "hotelId": 19,
+  "hotelName": "東京壹酒店 (1 Hotel Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "聳立於赤坂東京世界之門赤坂（Tokyo World Gate Akasaka）高樓層，東京壹酒店（1 Hotel Tokyo）將植栽綠意牆面、回收木作、Bamford 水療中心、高空室內泳池與38樓零浪費地中海日式餐廳 NiNi、Spotted Stone 及 Neighbors 咖啡館相結合；都市綠洲氛圍在春櫻與清爽秋日最盛，乾燥冬日則可享清晰天際線。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日提供清晰赤坂天際線與 Bamford 水療護理，惟游泳池於2027年1月26日至27日進行短期保養。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日讓38樓 NiNi 餐廳窗景清晰，料理融合普羅旺斯地中海風味與冬日兵庫牛、鮪魚等永續食材，鄰近赤坂日枝神社亦迎來新年參拜人潮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "NiNi（38樓）地中海日式晚宴",
+          "scope": "on-property",
+          "detail": "於赤坂高空享用零浪費季節料理，週五至週六晚間亦有駐場 DJ 演出。"
+        },
+        {
+          "title": "Bamford 水療中心冬日植萃護理",
+          "scope": "on-property",
+          "detail": "於木石自然氛圍的水療空間中，體驗天然植物系舒緩療程。"
+        },
+        {
+          "title": "日枝神社冬日初詣散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約6分鐘，走過朱紅鳥居參拜江戶城鎮守神社。"
+        }
+      ],
+      "insiderTip": "請留意室內游泳池於2027年1月26日至27日排定短期保養休池。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容的 Bamford 水療體驗、NiNi 週末早午餐與 Spotted Stone 零浪費調酒。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "NiNi 推出週末早午餐與週三「La Vie en Rosé」暢飲時光，Spotted Stone 則運用咖啡渣與自製柑橘皮等素材創作零浪費調酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spotted Stone 零浪費創意調酒",
+          "scope": "on-property",
+          "detail": "品嚐橄欖油洗式 NiNi 馬丁尼與回收咖啡渣風味特調。"
+        },
+        {
+          "title": "NiNi 週末早午餐",
+          "scope": "on-property",
+          "detail": "於高出東京38層樓的空間，從容享用地中海日式分享菜色。"
+        }
+      ],
+      "insiderTip": "NiNi 每日下午茶（約12:00～16:30）若想眺望冬日景致，建議留意靠窗席位安排。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓相鄰方舟之丘（Ark Hills）櫻坂與赤坂靜謐街巷於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬距此約3分鐘步程的方舟之丘櫻坂與赤坂 Sacas 綻放櫻花，NiNi 亦加入東京在地農園春蔬。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "方舟之丘櫻坂晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘即可抵達，漫步於赤坂櫻花花徑下。"
+        },
+        {
+          "title": "NiNi 農場直送春季午餐",
+          "scope": "on-property",
+          "detail": "於38樓品味在地春蔬沙拉與市場海鮮生魚片。"
+        }
+      ],
+      "insiderTip": "Neighbors 咖啡館供應有機抹茶與穀麥脆片，適合晨間或散步後順道造訪。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來赤坂與六本木櫻花盛景，惟請留意2027年4月18日至19日有排定短期休館保養。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬日枝神社、弁慶濠與六本木櫻花盛開；另請留意2027年4月18日至19日酒店排定法定保養休館。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日枝神社與弁慶濠賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘，欣賞垂枝櫻倒映於江戶城外濠水面。"
+        },
+        {
+          "title": "NiNi 週三 La Vie en Rosé 時光",
+          "scope": "on-property",
+          "detail": "於38樓伴隨粉紅酒與普羅旺斯小食迎接春暮。"
+        }
+      ],
+      "insiderTip": "安排2027年4月行程時，請避開4月18日至19日的排定休館日。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後結合植栽綠意、刺子繡手作企劃與赤坂散步。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "2027年5月22日至23日酒店推出面向會員的刺子繡手作工坊，延續永續工藝理念；距此約10分鐘車程外的森美術館亦推出年度當代藝術展。",
+      "oneTimeEvents": [
+        {
+          "title": "Mission 會員刺子繡工坊 (Sashiko Gals Workshop for Mission Members)",
+          "startDate": "2027-05-22",
+          "endDate": "2027-05-23",
+          "note": "於館內舉辦的日本傳統刺子繡縫製體驗工坊。"
+        },
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約10分鐘車程外的六本木森美術館2027年度當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "刺子繡永續工藝工坊",
+          "scope": "on-property",
+          "detail": "五月二十二日至二十三日隨職人體驗傳統藍染刺子繡工藝。"
+        },
+        {
+          "title": "三得利音樂廳與方舟之丘晚間行程",
+          "scope": "nearby-cultural",
+          "detail": "於 NiNi 享用較早晚餐後，步行約3分鐘前往音樂廳。"
+        }
+      ],
+      "insiderTip": "入住前可先行加入品牌免費 Mission 會員計畫，以參與專屬文化工坊與禮遇。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響戶外散步，但鄰近山王祭與地鐵連通讓雨天移動便利。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月中旬鄰近日枝神社舉行東京傳統「山王祭」，東京世界之門赤坂地下通道亦連接溜池山王站與六本木一丁目站，雨天可免撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bamford 水療中心雨日舒緩",
+          "scope": "on-property",
+          "detail": "於六月雨天體驗天然植物身體護理與室內泳池暢遊。"
+        },
+        {
+          "title": "日枝神社山王祭文化活動",
+          "scope": "nearby-cultural",
+          "detail": "距此約6分鐘車程，感受神道祭典與江戶文化氛圍。"
+        }
+      ],
+      "insiderTip": "六月下雨時可利用東京世界之門赤坂地下通道往返地鐵站，保持乾爽。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣高空酒廊、水療與 NiNi 週末 DJ 夜。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "38樓 NiNi 搭配冰涼普羅旺斯風味生魚片、粉紅酒與週五至週六駐場 DJ 演出，帶來夏日高空氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NiNi 週五與週六駐場 DJ 之夜",
+          "scope": "on-property",
+          "detail": "於38樓伴隨夏日特調與週末音樂放鬆。"
+        },
+        {
+          "title": "森美術館與六本木新城正午避暑",
+          "scope": "nearby-cultural",
+          "detail": "距此約10分鐘車程，於午後高溫時段在室內當代展館消暑。"
+        }
+      ],
+      "insiderTip": "客房內設有過濾飲用水龍頭與可重複使用玻璃器皿，呼應品牌減塑理念。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，38樓植栽空間則提供室內避暑。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間赤坂商辦區較為安靜，室內泳池與 Bamford 水療中心氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "高空室內泳池與清涼舒緩",
+          "scope": "on-property",
+          "detail": "俯瞰赤坂天際線，於室內泳池暢遊消暑。"
+        },
+        {
+          "title": "24小時季節房內餐飲",
+          "scope": "on-property",
+          "detail": "於木質與綠植環繞的客房內，享用有機輕食與冰涼飲品。"
+        }
+      ],
+      "insiderTip": "若偏好較寬敞起居空間與轉角窗景，可考慮 Retreat 系列套房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但秋季藝文展與菜單陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬暑氣漸退，NiNi 逐步加入初秋菇蕈、柿子風味調酒與烤南瓜濃湯，鄰近國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NiNi 初秋晚宴與清酒搭配",
+          "scope": "on-property",
+          "detail": "搭配在地清酒，品味菇蕈薄片與永續海鮮。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約10分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月遇颱風外圍雲系時，可多加利用赤坂周邊地鐵連通路線。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓漫步赤坂、六本木與麻布之丘 HILLS 十分自在，NiNi 亦迎來秋旬料理。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C秋陽照亮赤坂林蔭大道，NiNi 則推出柿子主題調酒、烤南瓜與兵庫牛等秋旬菜色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NiNi 秋季收穫品嚐",
+          "scope": "on-property",
+          "detail": "於38樓品味秋季產地餐桌菜色與季節調酒。"
+        },
+        {
+          "title": "赤坂迎賓館散步",
+          "scope": "nearby-cultural",
+          "detail": "往西搭計程車約10分鐘，於十月晴空下走訪新巴洛克風格迎賓館建築。"
+        }
+      ],
+      "insiderTip": "十月是赤坂與六本木旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合日枝神社紅楓、神宮外苑銀杏與初冬燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "鄰近日枝神社可見紅葉，搭乘銀座線往西兩站即可抵達知名明治神宮外苑銀杏大道。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日枝神社與神宮外苑秋日紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "於十一月乾爽晴空下，欣賞紅楓與金黃銀杏大道。"
+        },
+        {
+          "title": "NiNi 暮色下午茶",
+          "scope": "on-property",
+          "detail": "當秋暮降臨東京，於38樓享用有機茶飲與糕點。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞夕陽與晴空視野，可留意高樓層朝西客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來冬至企劃、NiNi 節慶餐飲與赤坂及六本木冬日燈飾。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "酒店推出冬至相關企劃與永續節慶佈置，NiNi 亦呈獻節慶晚餐與週末早午餐，並可俯瞰六本木與赤坂燈火。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "NiNi 節慶晚宴與駐場 DJ",
+          "scope": "on-property",
+          "detail": "於38樓搭配香檳與地中海日式節慶菜色歡慶十二月。"
+        },
+        {
+          "title": "六本木與麻布之丘 HILLS 聖誕燈飾",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約10分鐘，欣賞東京冬日燈飾景致。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬房價較十二月二十三日至三十一日高峰平穩，亦可先留意官網冬至與節慶方案。"
+    }
+  }
+}

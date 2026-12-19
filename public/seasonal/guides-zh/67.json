@@ -1,0 +1,556 @@
+{
+  "hotelId": 67,
+  "hotelName": "箱根強羅佳久 (Hakone Gora Karaku)",
+  "city": "箱根",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "距離強羅站步行約3分鐘並坐擁箱根群山與相模灣景致，箱根強羅佳久全館70間客房皆設私人陽台露天風呂，並備有兩處景觀大浴場、三間貸切風呂與「水之露台」水鏡deck；主餐廳「睦月」（懷石）與鐵板燒「戶村」（面向明星岳大文字）全年皆具魅力。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-1～7°C乾爽山間冬日伴隨低降雨，頂樓無邊際溫泉可眺望山海景致，大廳酒廊亦提供暖心飲品。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月三日箱根驛傳人潮散去後，強羅重回靜謐山居氛圍。住客可在私人陽台湯池或頂樓無邊際風呂「蒼海（Ao no Yu）」迎著寒風眺望覆雪山稜，隨後於「睦月」享用冬季懷石或於「戶村」品味鐵板燒。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館官方合作特展，提供「Overnight with Monet」住宿方案。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「Overnight with Monet」藝術與懷石方案",
+          "scope": "on-property",
+          "detail": "結合波拉美術館莫內特展門票與主餐廳「睦月」冬季懷石料理。"
+        },
+        {
+          "title": "頂樓無邊際風呂「蒼海」晨光泡湯",
+          "scope": "on-property",
+          "detail": "在全景湯池中欣賞冬日晨光灑落相模灣與積雪群山。"
+        },
+        {
+          "title": "Gela Lounge 免費壁爐微醺時光",
+          "scope": "on-property",
+          "detail": "於微寒午後暢飲葡萄酒、日本清酒與在地小點暖身。"
+        }
+      ],
+      "insiderTip": "建議選擇東翼山景客房遠眺明星岳與相模灣，且因距強羅站僅步行約3分鐘，搭電車前往格外輕鬆。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-1～8°C寒冷多晴的天候串起箱根最幽靜的月份、三間貸切風呂與神戶牛鐵板燒。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "二月清幽節奏讓預約佳久三間風格各異的貸切風呂（岩風呂、檜木風呂、陶風呂）更加從容；晚間則以鐵板燒餐廳「戶村」現煎神戶牛與相模灣冬鮮為亮點。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年紀念特展，車程約10分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鐵板燒餐廳「戶村」神戶牛極致套餐",
+          "scope": "on-property",
+          "detail": "於鐵板吧台前近賞主廚現煎頂級神戶牛與冬季海味。"
+        },
+        {
+          "title": "貸切風呂巡禮與 Sisley 水療療程",
+          "scope": "on-property",
+          "detail": "在清冽冬日午後結合私人檜木泡湯與深層臉部或身體護理。"
+        },
+        {
+          "title": "水之露台足湯與冬夜觀星",
+          "scope": "on-property",
+          "detail": "在戶外水鏡足湯池暖足，仰望澄澈冬日星空。"
+        }
+      ],
+      "insiderTip": "二月是預訂高樓層頂級套房與「戶村」靠窗鐵板座位的輕鬆時段。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～12°C溫和春日伴隨適度降雨，為水之露台帶來早春暖意與「睦月」鮮活春菜懷石。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "春筍、山野草與相模灣真鯛登上「睦月」春季懷石菜單；午後氣溫回升，適合於水之露台與森之露台迎著初萌綠意小憩。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "主餐廳「睦月」季節懷石料理",
+          "scope": "on-property",
+          "detail": "將箱根春景化作一道道細膩講究的旬味料理。"
+        },
+        {
+          "title": "箱根雕刻之森美術館晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘登山電車一站（或步行約15分鐘）在春氣中欣賞戶外藝術。"
+        },
+        {
+          "title": "晨光私人陽台露天風呂",
+          "scope": "on-property",
+          "detail": "免預約隨時於房內陽台湯池迎著春晨暖陽泡湯。"
+        }
+      ],
+      "insiderTip": "三月下旬與四月客房建議提前4至5個月預訂，距強羅站僅步行約3分鐘使訂房相當熱門。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "7～17°C宜人氣溫帶來四月上旬至中旬強羅公園與宮城野早川堤防的滿開櫻花。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月上旬至中旬，步行約5分鐘上山的強羅公園與車程約5分鐘下山的宮城野早川堤防皆染上櫻色；柔和春夜最適合在陽台露天風呂泡湯並於 Gela Lounge 品酒。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館特展最終週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宮城野早川河畔櫻花與夜櫻點燈",
+          "scope": "nearby-cultural",
+          "detail": "步行或短程車行約5分鐘即可漫步於120株點燈櫻花河岸。"
+        },
+        {
+          "title": "水之露台黃昏足湯與小酌",
+          "scope": "on-property",
+          "detail": "於無邊際水鏡池畔搭配 Gela Lounge 飲品欣賞春暮群山。"
+        },
+        {
+          "title": "「戶村」春季鐵板燒套餐",
+          "scope": "on-property",
+          "detail": "面對明星岳山景享用現煎春旬海陸美饌。"
+        }
+      ],
+      "insiderTip": "四月二十九日至五月五日黃金週期間，強羅纜車與空中纜車排隊人潮較多，建議避開。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "五月五日黃金週過後迎來12～21°C溫暖晴日，翠綠山景與戶外露台休憩格外迷人。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月，水之露台外的箱根群山染上明亮新綠，鄰近強羅公園亦有玫瑰與杜鵑花綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館全新特展，車程約10分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "森之露台林間休憩與 Gela Lounge",
+          "scope": "on-property",
+          "detail": "在20°C春陽與新綠楓葉環繞中享受戶外悠閒時光。"
+        },
+        {
+          "title": "箱根拉利克美術館與波拉美術館巡禮",
+          "scope": "nearby-cultural",
+          "detail": "前往約10至15分鐘車程外的仙石原欣賞玻璃工藝與印象派傑作。"
+        },
+        {
+          "title": "「睦月」初夏懷石料理",
+          "scope": "on-property",
+          "detail": "品嚐鮮嫩五月山菜與沿岸鮮魚。"
+        }
+      ],
+      "insiderTip": "建議選擇五月六日至下旬入住，可享最佳露台天候與順暢的大涌谷交通。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～23°C涼爽潮濕並伴隨梅雨與濃霧，但步行約3分鐘的強羅站即是紫陽花電車終點站。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月中旬至七月，著名的箱根登山紫陽花電車即停靠於步行約3分鐘的強羅站；雨天午後則適合在有頂陽台湯池泡湯、於 Gela Lounge 小酌或體驗室內水療。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館室內藝文空間。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "箱根登山紫陽花電車體驗",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘至強羅站搭車，沿途欣賞上萬株雨中繡球花。"
+        },
+        {
+          "title": "聽雨陽台露天風呂與 Gela Lounge",
+          "scope": "on-property",
+          "detail": "在私人陽台湯池聆聽梅雨落入山林的靜謐節奏。"
+        },
+        {
+          "title": "雨日「戶村」鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "於室內享受主廚現煎美饌與美酒，免受雨勢影響。"
+        }
+      ],
+      "insiderTip": "六月平日房價較為平穩，且無需自駕即可輕鬆搭乘紫陽花電車。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "20～27°C溫熱潮濕且月初仍有梅雨，正午走動略顯悶熱，但強羅仍較東京涼爽約5°C。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "七月上旬高海拔強羅一帶仍可見繡球花盛開，七月三十一日則以蘆之湖夏祭週揭幕並施放湖畔煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館涼爽藝文空間。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山風輕拂的黃昏陽台泡湯",
+          "scope": "on-property",
+          "detail": "在日落後清爽的山間微風中享受私人露天風呂。"
+        },
+        {
+          "title": "「睦月」夏季懷石料理",
+          "scope": "on-property",
+          "detail": "品味當令河川香魚與清涼夏季美饌。"
+        },
+        {
+          "title": "波拉美術館正午避暑藝文",
+          "scope": "nearby-cultural",
+          "detail": "於車程約10分鐘外的森林美術館躲避午後暑氣。"
+        }
+      ],
+      "insiderTip": "七、八月傍晚請將陽台門窗關緊，以免山林昆蟲飛入室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "21～28°C涼爽山氣提供避暑選擇，且「戶村」與水之露台可正面觀賞八月十六日大文字燒篝火。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月十六日是箱根強羅佳久最具代表性的夏夜：箱根大文字燒祭典於明星岳燃起高達108公尺的「大」字篝火，水之露台與鐵板燒餐廳「戶村」皆坐擁絕佳觀賞視角。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館清涼避暑藝文去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "水之露台與「戶村」正面觀賞大文字燒（八月十六日）",
+          "scope": "on-property",
+          "detail": "自露台與景觀窗前近賞明星岳巨幅山火漢字與夏夜煙火。"
+        },
+        {
+          "title": "水之露台足湯與清涼地酒",
+          "scope": "on-property",
+          "detail": "在21°C清爽高原夏夜中感受水鏡露台與山風。"
+        },
+        {
+          "title": "晨間搭乘纜車前往大涌谷",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘至強羅站於清晨出發，避開午後雲霧。"
+        }
+      ],
+      "insiderTip": "八月十六日東翼山景客房與「戶村」窗邊座位建議提前半年以上預訂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "17～24°C漸涼山氣雖有月初颱風風險，但九月下旬芒草轉銀、浴池較為清幽。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "九月下旬起，約15分鐘車程外的仙石原芒草原漸染銀金秋色；「睦月」與「戶村」亦開始迎來首批松茸與相模灣秋魚。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "仙石原芒草原漫步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘巴士或計程車約15分鐘前往山坡，欣賞銀金芒草隨風搖曳。"
+        },
+        {
+          "title": "「睦月」初秋懷石料理",
+          "scope": "on-property",
+          "detail": "品味當令秋菇與神奈川在地旬味。"
+        },
+        {
+          "title": "頂樓無邊際風呂與貸切風呂清幽時光",
+          "scope": "on-property",
+          "detail": "趁淡季人潮較少之際，在「蒼海」與貸切湯池從容泡湯。"
+        }
+      ],
+      "insiderTip": "建議選擇九月最後十天造訪，颱風風險較低、東翼房型更容易預訂且房價較平穩。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "11～19°C乾爽晴朗的秋日與低降雨，帶來金黃仙石原芒草、清晰灣景與清爽露台夜色。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月晴空讓強羅山坡一路延伸至相模灣的視野格外通透，仙石原芒草呈現耀眼金黃，松茸與和牛則成為「睦月」與「戶村」的秋旬主角。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "水之露台黃昏足湯小酌",
+          "scope": "on-property",
+          "detail": "搭配 Gela Lounge 飲品欣賞明星岳十月暮色。"
+        },
+        {
+          "title": "鐵板燒餐廳「戶村」秋旬套餐",
+          "scope": "on-property",
+          "detail": "在群山輪廓映襯下品嚐現煎和牛與秋菇。"
+        },
+        {
+          "title": "大涌谷空中纜車與蘆之湖秋日巡禮",
+          "scope": "nearby-cultural",
+          "detail": "自步行約3分鐘的強羅站出發，於秋陽下遠眺富士山。"
+        }
+      ],
+      "insiderTip": "十月週末建議提前4至5個月預訂，並可優先預約「睦月」或「戶村」首輪晚餐時段。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "5～14°C乾爽秋日讓強羅山坡與鄰近箱根美術館染上極致紅葉。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中旬強羅山林化為一片丹楓火海，步行約5分鐘上山的箱根美術館苔庭紅葉尤為壯麗；自賞楓散步回到房內陽台湯池泡湯，是秋日最療癒的享受。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "開館時段造訪箱根美術館紅葉庭園",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘於開館即入園，欣賞二百株紅楓映照翠綠苔原。"
+        },
+        {
+          "title": "眺望秋山與相模灣的頂樓無邊際風呂",
+          "scope": "on-property",
+          "detail": "於「蒼海」湯池中同時飽覽十一月山林秋色與海景。"
+        },
+        {
+          "title": "「睦月」極致紅葉懷石料理",
+          "scope": "on-property",
+          "detail": "以箱根旬味與在地清酒禮讚深秋賞楓季。"
+        }
+      ],
+      "insiderTip": "十一月中旬建議提前6個月以上預訂，且搭乘電車比自駕更能避開國道1號賞楓車潮。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "1～9°C乾爽冬日結合清晰山景、陽台露天風呂與 Gela Lounge 暖心款待。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月霜晨帶來相模灣與大涌谷一帶白雪覆頂富士山的清晰視野；館內以陽台露天風呂、神戶牛鐵板燒與波拉美術館莫內特展營造溫暖冬日假期。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館官方合作特展，車程約10分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬日陽台露天風呂與「蒼海」無邊際泡湯",
+          "scope": "on-property",
+          "detail": "在寒冷山間冬日感受滾燙強羅名湯帶來的暖意。"
+        },
+        {
+          "title": "「戶村」歲末神戶牛鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "於年末時節享用現煎神戶牛、冬鮮海味與精選酒款。"
+        },
+        {
+          "title": "「Overnight with Monet」冬日藝文住宿",
+          "scope": "on-property",
+          "detail": "結合溫潤泡湯與淡季清幽的波拉美術館賞畫行程。"
+        }
+      ],
+      "insiderTip": "十二月五日至二十二日是人潮較少、房價較為平穩的冬日度假時段，適合避開年底假期溢價。"
+    }
+  }
+}

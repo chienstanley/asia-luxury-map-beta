@@ -1,0 +1,446 @@
+{
+  "hotelId": 81,
+  "hotelName": "Four Seasons Resort Okinawa",
+  "city": "Onna",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9,
+    12
+  ],
+  "annualOverview": "Scheduled to open in 2027 across a 40-hectare coastal estate in Onna Village, Four Seasons Resort and Private Residences Okinawa will feature beachfront rooms, private villas, and a dedicated beach club overlooking the East China Sea. As of December 2026 the resort is not yet open; once operational, Onna's coastal climate peaks in warm, breezy spring and autumn while summer carries high typhoon risk.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild subtropical winter days (14 to 19°C, moderate rain) offer northern Okinawa's early cherry blossoms and whale watching, though ocean water is chilly and 2027 opening dates remain pending.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Northern Okinawa bursts into deep-pink Kanhi-zakura cherry blossoms on Mount Yaedake while humpback whales migrate offshore. Onna's coastal winds favor spa retreats and cultural excursions over beach swimming.",
+      "oneTimeEvents": [
+        {
+          "title": "Motobu Yaedake Cherry Blossom Festival",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "7,000 early-blooming dark-pink cherry trees on Mount Yaedake, 45 minutes north."
+        },
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "3,000 glowing lanterns at Murasaki Mura in neighboring Yomitan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Northern Okinawa Whale Watching Charter",
+          "scope": "concierge-access",
+          "detail": "Head out from nearby Chatan or Motobu to witness migrating humpback whales."
+        },
+        {
+          "title": "Yomitan Pottery Village (Yachimun no Sato)",
+          "scope": "nearby-cultural",
+          "detail": "Browse traditional Okinawan climbing kilns and ceramic studios 25 minutes south."
+        }
+      ],
+      "insiderTip": "Verify the resort's exact 2027 opening date with Four Seasons before booking, as construction and soft-opening timelines are still being finalized."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, breezy days (14 to 20°C, moderate rain) coincide with peak whale watching and Nakijin Castle sakura, though beach swimming remains brisk.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Nakijin Castle ruins glow with illuminated winter cherry blossoms, and humpback whale sightings peak offshore along Okinawa's west coast.",
+      "oneTimeEvents": [
+        {
+          "title": "Nakijin Cherry Blossom Festival",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "Illuminated winter sakura lining historic Nakijin Castle ruins, 50 minutes north."
+        },
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "Evening lantern walk through traditional Ryukyuan village architecture in Yomitan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nakijin Castle Sakura Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Stroll UNESCO-listed stone castle walls framed by deep-pink winter blossoms."
+        },
+        {
+          "title": "Coastal Wellness & Spa Retreat",
+          "scope": "on-property",
+          "detail": "Focus on indoor hydrotherapy and Okinawan botanical treatments during breezy winter days."
+        }
+      ],
+      "insiderTip": "Confirm 2027 opening availability prior to scheduling winter travel; if open, request a wind-sheltered coastal villa."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warming spring sunshine (16 to 21°C, moderate rain) brings comfortable coastal walks and late-season whale watching ahead of Okinawa's April beach opening.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Onna Village transitions from mild winter into early beach season, with clear spring tides revealing vibrant coral reefs along the East China Sea.",
+      "oneTimeEvents": [
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "Final month of Yomitan's 3,000-lantern evening festival."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cape Manzamo Cliffside Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk Onna's iconic coral limestone promontory overlooking turquoise spring seas."
+        },
+        {
+          "title": "Kerama Islands Day Charter",
+          "scope": "concierge-access",
+          "detail": "Boat out to the crystal-clear Kerama archipelago for late-season whales and snorkeling."
+        }
+      ],
+      "insiderTip": "Check Four Seasons' official 2027 launch calendar before booking spring dates, as inaugural rates often include opening credits."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (19 to 24°C, moderate rain) mark Okinawa's official beach-opening season with clear snorkeling seas before May's rainy season.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Onna Village's beaches officially open for swimming in April, with calm, crystalline water ideal for snorkeling at Cape Maeda's Blue Cave and lounging at the resort's planned beachfront club.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Beach Club & East China Sea Lounging",
+          "scope": "on-property",
+          "detail": "Enjoy warm spring sun and gentle sea breezes along the resort's 40-hectare coastal grounds."
+        },
+        {
+          "title": "Cape Maeda Blue Cave Snorkeling",
+          "scope": "nearby-cultural",
+          "detail": "Swim into Onna's glowing sapphire sea cave in calm, clear April waters."
+        }
+      ],
+      "insiderTip": "Confirm exact 2027 opening dates before locking in non-refundable flights; April is Onna's finest spring beach window."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm beach weather (22 to 27°C, high rain) shines in early May before Okinawa's tsuyu rainy season brings passing tropical showers from mid-month.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Okinawa's rainy season (tsuyu) typically starts in mid-May, bringing brief tropical downpours that keep Onna's coastal hills lush and green between bright sunny spells.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Kayaking Along Onna Coast",
+          "scope": "concierge-access",
+          "detail": "Paddle clear coral shallows in warm 25°C water before afternoon showers roll through."
+        },
+        {
+          "title": "Okinawan Coastal Gastronomy",
+          "scope": "on-property",
+          "detail": "Explore seasonal island produce, agu pork, and freshly caught reef fish."
+        }
+      ],
+      "insiderTip": "Aim for early May outside Golden Week (May 1–5) for the sunniest pre-tsuyu beach weather."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, bright days (25 to 30°C, high rain) see tsuyu clear by late June, unlocking vivid cobalt seas and peak Okinawan mango season before July crowds.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Once rainy season clears around June 20, skies turn brilliant blue and Okinawa's prized summer mangoes and pineapples hit peak sweetness.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Post-Tsuyu Beach & Pool Days",
+          "scope": "on-property",
+          "detail": "Take advantage of dazzling late-June sunshine and warm 27°C ocean swimming."
+        },
+        {
+          "title": "Bios on the Hill Subtropical Garden",
+          "scope": "nearby-cultural",
+          "detail": "Cruise the shaded jungle lake and orchid gardens 15 minutes away."
+        }
+      ],
+      "insiderTip": "Late June delivers peak summer water clarity at calmer occupancy than July and August."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Intense tropical heat (27 to 32°C, high rain), peak summer family crowds, and early typhoon risk make midday outdoor activities taxing.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Peak summer sun turns Onna's coral reefs electric turquoise, though high UV and sudden tropical storms require early-morning water schedules.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Paddleboarding & Snorkeling",
+          "scope": "on-property",
+          "detail": "Hit the glassy morning sea before intense midday heat and UV build."
+        },
+        {
+          "title": "Sunset Beach Club Cocktails",
+          "scope": "on-property",
+          "detail": "Cool down in the evening sea breeze watching glowing East China Sea sunsets."
+        }
+      ],
+      "insiderTip": "Book a beachfront villa with shaded outdoor lounging and private plunge pool if visiting during peak summer heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak typhoon season, sweltering humidity (27 to 32°C, high rain), and Obon crowds bring the highest risk of flight disruptions and beach closures.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Okinawa's vibrant Eisa taiko-drumming season culminates in late August, filling island evenings with rhythmic energy despite peak summer heat and typhoon watches.",
+      "oneTimeEvents": [
+        {
+          "title": "All-Okinawa Eisa Festival",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "Okinawa's premier taiko drum and dance festival in Okinawa City, 35 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "All-Okinawa Eisa Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Experience thunderous island taiko drumming and traditional dance on August 27–29."
+        },
+        {
+          "title": "Indoor Spa & Culinary Escape",
+          "scope": "on-property",
+          "detail": "Retreat indoors during peak afternoon heat or passing tropical squalls."
+        }
+      ],
+      "insiderTip": "Purchase flexible flights and travel insurance in August, as typhoons frequently pause Naha Airport operations for 24–48 hours."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm swimming seas and calmer crowds (26 to 31°C, high rain) are offset by peak typhoon frequency along Okinawa's west coast.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Between passing storms, September delivers dramatic crimson sunsets and warm 28°C seas with far fewer summer crowds.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Post-Storm Sunset Beach Walk",
+          "scope": "on-property",
+          "detail": "Stroll the quiet shoreline as clearing September skies ignite the horizon."
+        },
+        {
+          "title": "Okinawan Craft & Distillery Tour",
+          "scope": "concierge-access",
+          "detail": "Visit historic awamori distilleries and Ryukyu glass workshops on breezy days."
+        }
+      ],
+      "insiderTip": "Keep your itinerary flexible around 5-day typhoon forecasts when traveling in September."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy, sunny days (23 to 28°C, moderate rain), warm 26°C ocean water, and fading typhoon risk make October Onna's premier beach month.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Gentle autumn sunshine, calm seas, and low crowds create effortless beach-club days, while Naha hosts its historic Great Tug-of-War in mid-October.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Day Beach Club & Reef Snorkeling",
+          "scope": "on-property",
+          "detail": "Swim comfortably in warm autumn seas without summer's punishing heat."
+        },
+        {
+          "title": "Sunset Coastal Dining",
+          "scope": "on-property",
+          "detail": "Dine al fresco overlooking the East China Sea in balmy October breezes."
+        }
+      ],
+      "insiderTip": "October is the standout month to experience Four Seasons Resort Okinawa once open in 2027."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, dry autumn days (20 to 25°C, low rain) deliver crisp visibility, tranquil beachfront lounging, and serene island pacing.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Clear, low-humidity skies frame golden sunsets nightly, and mild temperatures make coastal walks, golf, and Shuri Castle Revival Festival visits effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tranquil Autumn Beachfront Relaxation",
+          "scope": "on-property",
+          "detail": "Enjoy gentle midday sun and serene coastal walks with low island occupancy."
+        },
+        {
+          "title": "Shuri Castle Revival Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Witness traditional Ryukyu royal court processions in Naha in early November."
+        }
+      ],
+      "insiderTip": "Mid-November offers the best combination of dry weather, calm seas, and peaceful resort ambiance."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "closed",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "The resort is not yet open as of December 2026 (scheduled for a 2027 debut); Onna's December weather is otherwise mild and dry (16 to 21°C, low rain).",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Four Seasons Resort Okinawa remains under development as of December 2026 ahead of its planned 2027 opening. Neighboring Onna Village enjoys mild, dry winter skies and the Ryukyu Lantern Festival in Yomitan.",
+      "oneTimeEvents": [
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "3,000 lanterns illuminating Murasaki Mura in neighboring Yomitan."
+        }
+      ],
+      "topActivities": [],
+      "insiderTip": "Because the resort is not yet open in December 2026, book Halekulani Okinawa or Hoshinoya Okinawa nearby until the 2027 launch is confirmed."
+    }
+  }
+}

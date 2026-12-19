@@ -1,0 +1,417 @@
+{
+  "hotelId": 242,
+  "hotelName": "別邸 仙壽庵 (Bettei Senjuan)",
+  "city": "水上",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "隱身於群馬縣水上町蔥鬱山谷之中、正面迎向谷川岳的羅萊夏朵（Relais & Châteaux）18 間客房頂級溫泉旅館，別邸 仙壽庵每間客室皆配備源泉掛流私人露天風呂，並結合備長炭桑拿、森林閱覽室與料理長富岡光弘操刀的精緻懷石料理。其山岳節奏於隆冬雪見泡湯與深秋火紅楓海步入巔峰，而濕熱多雨的盛夏則易見山林薄霧與螞蟥。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "清冽豐沛的高山大雪（-5至3°C，降雪豐沛）帶來極致雪見露天風呂泡湯、谷川岳粉雪滑雪與濃郁冬日懷石。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "深厚白雪覆蓋庭園與谷川岳陡峭群峰，熱氣氤氳的天然溫泉注滿每間客室的私人露天風呂。富岡料理長端出以山林野味、清流溪魚與暖心高湯為主的冬季懷石，餐後更可於酒廊品飲清酒與威士忌，並備有貼心的房內宵夜點心。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪見私人露天風呂靜泡",
+          "scope": "on-property",
+          "detail": "於套房內浸泡溫熱天然源泉，靜賞新雪紛飛飄落於谷川岳壯麗山景之間。"
+        },
+        {
+          "title": "備長炭桑拿與冷水池三溫暖循環",
+          "scope": "on-property",
+          "detail": "體驗全新翻修、鋪設保溫備長炭的乾蒸桑拿，隨後以清冽冷水池喚醒身心。"
+        },
+        {
+          "title": "谷川岳冬日纜車與粉雪滑雪",
+          "scope": "nearby-cultural",
+          "detail": "向山谷上方驅車數分鐘，飽覽銀白高山全景並暢享冬季滑雪與單板樂趣。"
+        }
+      ],
+      "insiderTip": "冬季建議自東京搭乘上越新幹線至上毛高原站，並提前預約旅館免費專車接駁，免去雪中行駛山道的風險。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "深厚隆冬積雪（-5至4°C，降雪豐沛）營造寂靜壯麗的雪國秘境，最適合私密包廂懷石、備長炭桑拿與靜謐泡湯。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 4,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二月迎來水上町全年最厚降雪，將標誌性的弧形玻璃長廊與庭園化為純白畫卷；賓客可於私人包廂品嚐懷石、細賞季節織品裝飾，並享受深夜雪見溫泉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人包廂冬日懷石晚宴",
+          "scope": "on-property",
+          "detail": "於俯瞰雪白庭園的靜謐包廂內，細品富岡料理長匠心打造的多道式冬季懷石。"
+        },
+        {
+          "title": "森林閱覽室現煮咖啡與賞雪時光",
+          "scope": "on-property",
+          "detail": "落座林木環抱的閱覽室，手捧香濃現煮咖啡凝望白雪覆蓋的群峰。"
+        }
+      ],
+      "insiderTip": "推薦預訂俯瞰谷川溪流與山稜線的「特別室（SP）」或「附露台和室（B型）」。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "殘雪與早春融雪交織（-1至9°C，降雨適中）呈現清晰的谷川岳山景與清幽人潮，惟融雪略微限制庭園步道。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月山坡與庭園邊緣仍留有殘雪，初春野生山菜亦開始為懷石菜單注入清新氣息。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大廳澄澈晴空仰望谷川岳",
+          "scope": "on-property",
+          "detail": "於靜謐大廳與弧形玻璃藝廊間，細賞白雪點綴的壯闊山岳稜線。"
+        },
+        {
+          "title": "私人溫泉與迎賓葛湯和菓子時光",
+          "scope": "on-property",
+          "detail": "品嚐暖心季節葛湯與在地和菓子，隨後於私人溫泉中徹底放鬆。"
+        }
+      ],
+      "insiderTip": "館內大浴場於晚餐前後採男女湯輪替制，辦理入住時請先確認時段表以完整體驗兩座浴場。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽春氣（4至15°C，降雨適中）迎來山谷晚櫻綻放與庭園新芽初露，高海拔群峰仍點綴著白雪。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月中下旬水上町低海拔地區與溪谷兩岸迎來櫻花盛開，庭園亦隨春季懷石一同甦醒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季野生山菜懷石晚宴",
+          "scope": "on-property",
+          "detail": "品嚐鮮採春季山菜與清流溪魚，感受細膩優雅的季節調味。"
+        },
+        {
+          "title": "庭園露台下午茶點與鮮果時光",
+          "scope": "on-property",
+          "detail": "隨著春陽溫暖山谷，於下午 1:00 至 4:00 在庭園露台享用飲品與季節鮮果。"
+        }
+      ],
+      "insiderTip": "四月谷川山谷日落後氣溫仍迅速下降，建議備妥輕便保暖的洋蔥式穿搭。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "蔥鬱新綠與宜人氣溫（9至21°C，降雨適中）在黃金週過後，全面開放溪畔冥想露台與林間吊床。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "積雪完全消融的五月，讓賓客能在翠綠楓林與清新山氣中，盡情享受溪畔瑜珈冥想區、庭園吊床與森林步道。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "溪畔冥想露台與新綠庭園漫步",
+          "scope": "on-property",
+          "detail": "在溫和的五月午後於清澈山溪旁伸展身心，並於綠意盎然的庭園悠閒散步。"
+        },
+        {
+          "title": "谷川岳纜車春日群峰全景",
+          "scope": "nearby-cultural",
+          "detail": "向山谷上方短程搭乘纜車，於清朗春空下遠眺群馬壯麗山稜。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日旅館步調格外從容寧靜。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與濕氣（14至24°C，降雨偏高）常遮蔽山景並使步道泥濘，最適合館內私人泡湯與靜謐閱讀。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨滴在弧形玻璃長廊與深綠中庭楓葉上閃耀，營造出極致靜謐的館內泡湯與閱讀節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日套房私人湯屋與閱覽室靜享",
+          "scope": "on-property",
+          "detail": "於六月雨聲相伴的午後，在私人露天溫泉與林間書房徹底沉澱心靈。"
+        },
+        {
+          "title": "初夏過渡懷石與群馬地酒佐餐",
+          "scope": "on-property",
+          "detail": "於私密包廂細品細緻的初夏旬味與精選群馬清酒。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，讓臨近日期預訂週末套房變得容易許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "悶熱潮濕的山谷午後與夏雨（18至28°C，降雨偏高）易見林間蚊蟲，潮濕草地亦須留意山林螞蟥，惟利根川泛舟正夯。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "夏季懷石主打在地清流香魚與夏蔬，水上町著名的利根川亦吸引大批戶外玩家前來體驗泛舟與溯溪。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "利根川盛夏激流泛舟探險",
+          "scope": "nearby-cultural",
+          "detail": "投入水上町聞名的清涼急流盡情消暑，歸來後立刻享受私人溫泉。"
+        },
+        {
+          "title": "盛夏沁涼懷石晚宴",
+          "scope": "on-property",
+          "detail": "於涼爽包廂內細品冰鎮季節佳餚與清爽在地美酒。"
+        }
+      ],
+      "insiderTip": "七月潮濕草地易有山林螞蟥出沒，散步請務必行走於鋪設完善的步道，黃昏後則建議留守室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "暖濕天氣（19至29°C，降雨偏高）、夏季昆蟲與假期車潮降低日間舒適度，惟林蔭套房與夜風泡湯依然舒心。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日落後涼爽山風為山谷降溫，使深夜露天溫泉與酒廊小酌成為結束悶熱白天的最佳儀式。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏夜露天風呂與酒廊微醺時光",
+          "scope": "on-property",
+          "detail": "待入夜蟬鳴漸歇、山風轉涼後，於露天湯池與酒廊徹底放鬆。"
+        },
+        {
+          "title": "私密包廂盛夏和風朝食",
+          "scope": "on-property",
+          "detail": "趁正午烈日來臨前，於涼爽室內從容享用精緻朝食。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節請提前數月預訂，黃昏後請務必隨手關閉露台門窗以免林間昆蟲飛入。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "颱風旺季帶來較高降雨風險（15至24°C，降雨偏高），惟九月下旬起山夜轉涼，初秋野菇亦陸續登場。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "九月下旬山谷夜晚漸感秋意，第一批野生秋蕈與栗子亦陸續躍上富岡料理長的懷石餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋旬味懷石晚宴",
+          "scope": "on-property",
+          "detail": "搶先品味野生菇蕈與秋收山珍交織的季節轉換。"
+        },
+        {
+          "title": "清幽平日溫泉與水療靜養",
+          "scope": "on-property",
+          "detail": "趁陣雨空檔享受無人打擾的泡湯時光與靜謐山谷景致。"
+        }
+      ],
+      "insiderTip": "出發前 48 小時請留意颱風預報，並為上越新幹線班次銜接預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗秋日（9至18°C，降雨適中）將谷川岳、一之倉澤與整座山谷染成耀眼火紅與金黃。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是水上町最璀璨的賞楓黃金期：火紅與金黃秋葉自谷川岳陡峭山坡一路蔓延而下，懷石料理亦迎來秋蕈與野味的美味巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "谷川岳秋日紅葉纜車全景",
+          "scope": "nearby-cultural",
+          "detail": "於清冽十月秋空中搭乘纜車，俯瞰漫山遍野的紅金楓海。"
+        },
+        {
+          "title": "紅葉季懷石與群馬地酒佐餐",
+          "scope": "on-property",
+          "detail": "於俯瞰繽紛秋谷的私密包廂內，細品深秋頂級山海珍饈。"
+        }
+      ],
+      "insiderTip": "十月住宿請務必提前 4 至 6 個月預訂，並建議選擇平日造訪以避開週末山區塞車。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋日（3至13°C，降雨偏低）將旅館自家楓葉中庭與周遭山谷點燃成火紅金黃，搭配蒸氣溫泉美不勝收。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "庭園楓樹轉為耀眼赤紅之際，谷川岳高處常已飄落初雪——呈現經典的「紅葉與雪山同框」秋冬交會奇景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中庭火紅楓葉與雪冠谷川岳鑑賞",
+          "scope": "on-property",
+          "detail": "細賞庭園燃燒般的秋楓與遠方初雪點綴的谷川岳交相輝映。"
+        },
+        {
+          "title": "備長炭桑拿與秋夜露天風呂",
+          "scope": "on-property",
+          "detail": "隨著十一月寒夜降臨，於備長炭桑拿與露天溫泉中徹底暖身。"
+        }
+      ],
+      "insiderTip": "十一月中下旬正值庭園楓葉最盛期，請務必提前 4 至 6 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "寒峭飄雪的初冬（-2至6°C，降雨偏低）帶來節慶冬日懷石、蒸氣私人露天風呂與早季雪況，跨年週前亦較清幽。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月新雪輕灑山谷與鄰近滑雪場，富岡料理長則以冬季懷石、溫熱清酒與暖心宵夜點亮歲末。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初冬雪見溫泉與冬季懷石",
+          "scope": "on-property",
+          "detail": "於初冬細雪紛飛的山谷中，沉浸於熱氣騰騰的私人源泉。"
+        },
+        {
+          "title": "歲末節慶美饌與酒廊日本威士忌",
+          "scope": "on-property",
+          "detail": "以冬季限定懷石與珍稀日本威士忌優雅歡度十二月。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬冬韻靜謐且房價較平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+    }
+  }
+}

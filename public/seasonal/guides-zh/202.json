@@ -1,0 +1,490 @@
+{
+  "hotelId": 202,
+  "hotelName": "虹夕諾雅 沖繩 (Hoshinoya Okinawa)",
+  "city": "恩納",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "綿延於恩納南側讀谷約1公里天然海岸線，虹夕諾雅 沖繩（Hoshinoya Okinawa）以御城（Gusuku）石牆環抱100間面海獨棟客房，並設全年溫熱無邊際泳池、琉球 Gastronomia — Bellezza 餐廳與鄰近 BANTA CAFE；海島節奏在溫暖清爽的春秋兩季最盛，冬季則以蘭姆酒香氛下午茶與泡盛探索為亮點，夏季則需留意颱風風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～19°C溫和亞熱帶冬日結合溫熱無邊際泳池、冬季蘭姆酒下午茶與泡盛體驗，但下海游泳略感清涼。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "全年溫熱的無邊際泳池畔推出冬季限定以沖繩蘭姆酒調製的琥珀香氛下午茶，另有琉球發酵住宿與泡盛探索體驗；鄰近體驗王國村亦點亮3,000盞燈籠。",
+      "oneTimeEvents": [
+        {
+          "title": "琥珀香氛下午茶 (Amber-Scented Afternoon Tea)",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "於泳池畔推出的冬季下午茶，結合沖繩甘蔗蘭姆酒與香料茶飲。"
+        },
+        {
+          "title": "泡盛探索住宿方案 (Awamori Discovery Stay)",
+          "startDate": "2026-12-11",
+          "endDate": "2027-02-28",
+          "note": "兩晚冬季體驗，包含古酒品鑑、酒窖參訪與六道餐酒搭配晚宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "溫熱無邊際泳池與蘭姆酒下午茶",
+          "scope": "on-property",
+          "detail": "於面海溫熱無邊際泳池畔品嚐沖繩蘭姆酒香氛茶飲與香檳。"
+        },
+        {
+          "title": "琉球 Gastronomia — Bellezza 晚宴",
+          "scope": "on-property",
+          "detail": "以西西里料理靈感結合沖繩冬鮮海產與長壽香草呈現品嚐套餐。"
+        },
+        {
+          "title": "體驗王國村琉球燈籠祭",
+          "scope": "nearby-cultural",
+          "detail": "車程約10分鐘，於傳統琉球村落建築間漫步於3,000盞手工燈籠下。"
+        }
+      ],
+      "insiderTip": "琥珀香氛下午茶每日名額有限（約8位），建議至少提前14天於官網預約。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～20°C涼爽微風帶來從容的溫熱泳池時光、座頭鯨賞鯨季與冬季體驗尾聲。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月為冬季送至海景客房土間（Doma）的特色鮮魚早餐、琥珀香氛下午茶與琉球發酵住宿最後一個月，讀谷西海岸近海亦可見洄游座頭鯨。",
+      "oneTimeEvents": [
+        {
+          "title": "琥珀香氛下午茶 (Amber-Scented Afternoon Tea)",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "沖繩蘭姆酒泳池畔下午茶最後幾週。"
+        },
+        {
+          "title": "琉球發酵住宿方案 (Ryukyu Fermentation Stay)",
+          "startDate": "2026-09-01",
+          "endDate": "2027-02-28",
+          "note": "運用沖繩傳統發酵食材的兩晚養生體驗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "客房土間特色鮮魚早餐",
+          "scope": "on-property",
+          "detail": "於海景客房寬敞土間餐桌享用直送的沖繩冬日鮮魚早餐。"
+        },
+        {
+          "title": "晨間海岸騎馬體驗",
+          "scope": "on-property",
+          "detail": "於清爽冬晨沿著靜謐珊瑚海岸線騎馬散步。"
+        }
+      ],
+      "insiderTip": "若偏好寬敞海景露台與適合房內聚餐的土間餐桌，可考慮「Haru」或「Tin」等房型。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C漸暖春陽迎來九重葛海風下午茶與海岸散步，為海灘季暖身。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月一日起泳池畔酒廊推出九重葛海風下午茶（Ocean Breeze Afternoon Tea ~Bougainvillea~），以現代手法演繹琉球森菓子，園區九重葛亦綻放亮麗色彩。",
+      "oneTimeEvents": [
+        {
+          "title": "九重葛海風下午茶 (Ocean Breeze Afternoon Tea ~Bougainvillea~)",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "於泳池畔呈獻琉球森菓子與九重葛意象的春季下午茶。"
+        },
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "距飯店車程約10分鐘的讀谷晚間3,000盞燈籠展最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九重葛海風下午茶",
+          "scope": "on-property",
+          "detail": "在俯瞰漸暖東海的無邊際泳池畔品嚐琉球甜品。"
+        },
+        {
+          "title": "讀谷燒窯場村落 (Yachimun no Sato)",
+          "scope": "nearby-cultural",
+          "detail": "往內陸車程約15分鐘，探訪歷史登窯與陶藝工坊。"
+        }
+      ],
+      "insiderTip": "九重葛海風下午茶建議至少提前7天於星野官網預約。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日帶來舒適的無邊際泳池休憩、潮池探索與 BANTA CAFE 夕陽時光，且避開五月梅雨。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "平穩春潮讓海岸步道下方露出珊瑚潮池，溫和傍晚亦適合在道場練習琉球空手道或於海崖咖啡館賞夕陽。",
+      "oneTimeEvents": [
+        {
+          "title": "九重葛海風下午茶 (Ocean Breeze Afternoon Tea ~Bougainvillea~)",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "於泳池畔呈獻琉球甜品的春季下午茶。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "道場晨間琉球空手道體驗",
+          "scope": "on-property",
+          "detail": "在通風的開放式道場中體驗傳統呼吸與型（Kata）動作。"
+        },
+        {
+          "title": "BANTA CAFE 臨崖夕陽時光",
+          "scope": "on-property",
+          "detail": "前往相鄰海崖咖啡館，俯瞰珊瑚潟湖欣賞落日。"
+        }
+      ],
+      "insiderTip": "沿著約1公里海岸園區移動時，可多加利用館內提供的電動遊園車。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "短暫熱帶陣雨滋養海岸柑橘與扶桑花庭院，五月亦為九重葛海風下午茶最後一個月。",
+      "oneTimeEvents": [
+        {
+          "title": "九重葛海風下午茶 (Ocean Breeze Afternoon Tea ~Bougainvillea~)",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "春季琉球甜品下午茶最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "客房聚餐服務晚宴",
+          "scope": "on-property",
+          "detail": "雨夜於客房土間餐桌完成主廚備妥的沖繩料理，自在用餐。"
+        },
+        {
+          "title": "虹夕諾雅 沖繩水療植物護理",
+          "scope": "on-property",
+          "detail": "遇五月陣雨時，運用月桃與海鹽進行舒緩護理。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週人潮，改選五月中旬平日以享較清幽的泳池畔空間。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫晴朗天候在六月下旬梅雨結束後迎來湛藍海色與芒果季，且人潮較七月平穩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散後重現明亮夏空，Bellezza 菜單亦融入香甜在地芒果與鳳梨。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "梅雨後無邊際泳池與珊瑚礁散步",
+          "scope": "on-property",
+          "detail": "於六月下旬明亮陽光下在無邊際泳池暢遊並探索退潮珊瑚池。"
+        },
+        {
+          "title": "殘波岬燈塔夕陽",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約10分鐘，於沖繩最高的白色海濱燈塔旁欣賞落日。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具夏季海色與較七月暑假從容的泳池畔氛圍。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午海岸散步較吃力，但晚間泳池活動具特色。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光映照淺礁呈現地中海般的綠松石色，晚間泳池畔音樂、冰涼飲品與星光戲水則可避開正午強烈紫外線。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間海岸散步與泳池暢遊",
+          "scope": "on-property",
+          "detail": "日出後趁正午高溫前享受無邊際泳池。"
+        },
+        {
+          "title": "Olu Grill 海景晚宴",
+          "scope": "on-property",
+          "detail": "於鄰近 BANTA CAFE 的姐妹燒烤餐廳，俯瞰夕陽海景享用木火牛排。"
+        }
+      ],
+      "insiderTip": "七月旺季 Bellezza 晚餐座位熱門，確認住宿後請盡早預約。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季與悶熱濕度（27～32°C、高降雨）帶來較高的那霸機場延誤與戶外活動取消風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "沖繩太鼓祭典季於八月下旬迎來高潮，雖伴隨夏日暑氣與颱風警戒，島嶼夜色仍洋溢節慶活力。",
+      "oneTimeEvents": [
+        {
+          "title": "全島太鼓祭 (All-Okinawa Eisa Festival)",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "距飯店車程約25分鐘的沖繩市舉行，是沖繩代表性太鼓與舞蹈祭典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全島太鼓祭行程",
+          "scope": "nearby-cultural",
+          "detail": "八月二十七日至二十九日感受島嶼太鼓與傳統舞蹈魅力。"
+        },
+        {
+          "title": "夜間無邊際泳池漂浮",
+          "scope": "on-property",
+          "detail": "日落後於點燈的海景泳池中星光消暑。"
+        }
+      ],
+      "insiderTip": "八月建議備妥旅遊不便險，颱風有時會使那霸機場航班暫停24至48小時。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖泳水與較少人潮，惟颱風頻率高，且秋季琉球藝文之夜多於下旬展開。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "秋季文化企劃通常於九月下旬登場，包含泳池畔琉球古典舞蹈、菊花酒與香氛香包手作。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "泳池畔琉球藝文之夜",
+          "scope": "on-property",
+          "detail": "於黃昏時分欣賞琉球宮廷舞蹈與現場三線琴演奏。"
+        },
+        {
+          "title": "菊花香氛香包手作",
+          "scope": "on-property",
+          "detail": "調配在地乾燥菊花、月桃與香檬（Shikuwasa）打造助眠香包。"
+        }
+      ],
+      "insiderTip": "出發前五天請留意颱風預報，並保留那霸機場接送彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、漸減的颱風風險與豐富的秋季琉球文化體驗，讓十月成為具代表性的月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "泳池畔琉球藝文演出持續進行，並結合讀谷秋季盛產的紅芋（Beni-imo）推出多道式秋季甜點體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季紅芋甜點套餐",
+          "scope": "on-property",
+          "detail": "以讀谷知名紅芋打造多道式糕點品嚐體驗。"
+        },
+        {
+          "title": "夕陽無邊際泳池與琉球舞蹈",
+          "scope": "on-property",
+          "detail": "於溫和秋氣中游泳後，在泳池畔欣賞古典樂舞與菊花酒。"
+        }
+      ],
+      "insiderTip": "十月兼具溫暖海風、完整文化活動與較從容的住房率。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的秋日帶來清晰海岸夕照、海濱壺屋陶器市集與靜謐泳池時光。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "相鄰 BANTA CAFE 舉行海濱壺屋（Yachimun）市集，並於海景露台以在地手工陶器呈獻下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海濱壺屋陶器市集與下午茶",
+          "scope": "on-property",
+          "detail": "選購在地陶器，並於海景露台以壺屋器皿享用下午茶。"
+        },
+        {
+          "title": "座喜味城跡秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "往內陸車程約10分鐘，於十一月乾爽晴空下走訪世界遺產弧形石垣城跡。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽氣候、溫和正午日照與較平穩的獨棟客房房價。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C溫和清冽的冬日推出溫熱泳池畔蘭姆酒下午茶與泡盛探索住宿，氛圍寧靜。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十二月十一日至十二日起展開泡盛探索住宿與溫熱無邊際泳池畔琥珀香氛下午茶，並提供客房特色鮮魚早餐。",
+      "oneTimeEvents": [
+        {
+          "title": "琥珀香氛下午茶 (Amber-Scented Afternoon Tea)",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "於溫熱泳池畔推出的冬季下午茶，結合沖繩蘭姆酒與香料茶飲。"
+        },
+        {
+          "title": "泡盛探索住宿方案 (Awamori Discovery Stay)",
+          "startDate": "2026-12-11",
+          "endDate": "2027-02-28",
+          "note": "兩晚冬季體驗，包含古酒品鑑、酒廠參訪與六道餐酒搭配晚宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "溫熱無邊際泳池冬日夕陽",
+          "scope": "on-property",
+          "detail": "於溫熱池水中欣賞十二月清澈天色下的東海落日。"
+        },
+        {
+          "title": "泡盛探索品鑑與晚宴",
+          "scope": "on-property",
+          "detail": "深入認識琉球歷史酒釀，體驗古酒品鑑與六道餐酒搭配晚宴。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月十二日至二十二日，可體驗新啟動的冬季餐飲企劃並避開跨年假期高峰。"
+    }
+  }
+}

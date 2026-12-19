@@ -1,0 +1,486 @@
+{
+  "hotelId": 51,
+  "hotelName": "大阪華爾道夫酒店 (Waldorf Astoria Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "矗立於梅田「Grand Green Osaka」蔥鬱都會綠地之上，大阪華爾道夫酒店於孔雀廊（Peacock Alley）、月見（Tsukimi）與 Canes & Tales 間，將爵士年代的紐約華麗風華與細膩關西工藝完美融合。坐擁公園首排景致並緊鄰 JR 大阪站，於春日櫻花與秋日紅葉季節最顯耀眼。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）於孔雀廊呈現銳利澄澈的天際線景致，新年過後亦洋溢靜謐奢華氛圍。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "新年初詣參拜與熱鬧的大阪「十日戎」（1月9日至11日）揭開年度序幕；館內「月見（Tsukimi）」與 Jolie Brasserie 則以冬季松葉蟹、寒鰤魚與黑松露菜單驚豔味蕾。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於向南 10 分鐘車程的大阪中之島美術館盛大展出浮世繪與江戶繪畫巨作。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "月見（Tsukimi）壽司冬日無菜單饗宴",
+          "scope": "on-property",
+          "detail": "於俯瞰城市天際線的禪意庭園餐廳中，細品冬季極品黑鮪魚大腹與鮮甜貝類。"
+        },
+        {
+          "title": "恆溫泳池、溫熱浴池與桑拿熱療循環",
+          "scope": "on-property",
+          "detail": "在清冽的一月午後，沉浸於酒店都會度假風格的熱療浴場與全景室內泳池徹底暖身。"
+        },
+        {
+          "title": "Canes & Tales 爵士年代微醺調酒",
+          "scope": "on-property",
+          "detail": "步入燈光迷離的地下酒吧，啜飲融入日本季節柑橘的紐約華爾道夫經典調酒。"
+        }
+      ],
+      "insiderTip": "請留意月見壽司與月見鐵板燒每週一公休，建議將招牌日式晚宴安排於週二至週日。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）帶來寧靜的公園散步、具吸引力的冬季房價與草莓甜點巔峰。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日節分儀式與二月下旬大阪城早梅綻放，與孔雀廊大鐘下的草莓奶油蛋糕及冬季下午茶相映成趣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "孔雀廊（Peacock Alley）季節限定草莓下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰 Grand Green Osaka 遼闊綠意，細品日本頂級冬草莓與招牌孔雀廊特調茗茶。"
+        },
+        {
+          "title": "Jolie Brasserie 法日融合冬日小酒館晚宴",
+          "scope": "on-property",
+          "detail": "於挑高溫馨的用餐空間內，享用摩登法式小酒館經典料理與勃根地佳釀佐餐。"
+        },
+        {
+          "title": "京都賞梅私人一日遊",
+          "scope": "concierge-access",
+          "detail": "步行 7 分鐘即達 JR 大阪站，搭乘 30 分鐘快速列車直抵梅花盛開的京都北野天滿宮。"
+        }
+      ],
+      "insiderTip": "推薦預訂週五晚間 7 點至 9 點的孔雀廊席位，伴隨現場音樂演奏、香檳與公園夜景度過迷人夜晚。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來大阪大相撲春場所與梅北公園初綻的第一批櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "為期 15 天的大相撲春場所於三月中下旬點燃全城熱情，月見鐵板燒亦陸續端出春櫻鯛、鮮嫩竹筍與山菜等時令旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大相撲春場所尊榮貴賓觀賽體驗",
+          "scope": "concierge-access",
+          "detail": "委託私人禮賓顧問安排 Edion Arena 近場桝席包廂與專車接送，從容觀賞三月相撲盛事。"
+        },
+        {
+          "title": "月見（Tsukimi）春季鐵板燒板前饗宴",
+          "scope": "on-property",
+          "detail": "在米其林星級主廚吉田純一（Junichi Yoshida）指導下，欣賞主廚現煎油花細密的和牛與關西春季農產。"
+        },
+        {
+          "title": "Grand Green Osaka 晨間咖啡與公園漫步",
+          "scope": "nearby-cultural",
+          "detail": "於 Pavilion 外帶職人手工烘焙甜點，漫步大廈門外初醒的梅北公園草地。"
+        }
+      ],
+      "insiderTip": "建議指定面向公園的高樓層客房，直接俯瞰 Grand Green Osaka 的春日綠意並遠眺大阪灣。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "暖和宜人的春日氣溫（11至20°C，降雨適中）展現大川河畔與大阪造幣局的極致櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初大阪城與毛馬櫻之宮公園步入櫻花滿開，四月中旬緊接著迎來大阪造幣局八重櫻大道限定開放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "京都與奈良清晨賞櫻專車之旅",
+          "scope": "concierge-access",
+          "detail": "善用梅田鐵道樞紐或酒店安排的私人司機，於清晨八點前搶先抵達靜謐賞櫻古寺。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "向東搭計程車 10 分鐘，漫步於逾 130 種珍稀重瓣櫻花交織的粉色隧道。"
+        },
+        {
+          "title": "Pavilion 春季香檳與櫻花甜點",
+          "scope": "on-property",
+          "detail": "以酒店甜點團隊精心打造的期間限定櫻花塔與頂級香檳，優雅慶賀花見季節。"
+        }
+      ],
+      "insiderTip": "四月客房與月見板前席位請務必提前至少 4 個月預訂，梅田最新旗艦奢華酒店在賞櫻季極為搶手。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的日子（16至25°C，降雨適中）在黃金週過後展現 Grand Green Osaka 翠綠草坪與從容觀光氛圍。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "梅北公園遼闊草坪與中之島玫瑰園迎來百花齊放，初夏新茶與香魚亦陸續躍上關西餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Jolie Brasserie 招牌奢華早餐",
+          "scope": "on-property",
+          "detail": "在明媚五月晨光中，享用龍蝦班尼迪克蛋、焦糖布蕾法式吐司與京都和風朝食。"
+        },
+        {
+          "title": "梅田藍天大廈與絹谷幸二天空美術館",
+          "scope": "nearby-cultural",
+          "detail": "穿越 Grand Green Osaka 步行 5 分鐘，欣賞露天日落全景與鮮明震撼的 3D 當代濕壁畫。"
+        },
+        {
+          "title": "神戶灘五鄉清酒藏私人品鑑",
+          "scope": "concierge-access",
+          "detail": "預約 30 分鐘專車向西出發，於百年家族酒藏品嚐春季新榨清酒。"
+        }
+      ],
+      "insiderTip": "避開五月初黃金週人潮，五月中下旬氣候維持在最舒適的 22°C，且平日預約孔雀廊輕鬆無壓力。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季帶來頻繁陣雨與高濕度（20至28°C，降雨偏高），行程重心最適合轉往館內水療與美饌。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "雨潤繡球花在關西古寺間綻放，住吉大社於 6 月 14 日舉辦御田植神事；館外梅田地下街與館內華爾道夫水療則提供最乾爽的避雨去處。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "華爾道夫水療雨日芳療儀式",
+          "scope": "on-property",
+          "detail": "在雨聲相伴的午後，透過客製化芳療護理、桑拿與溫熱浴池徹底放鬆身心。"
+        },
+        {
+          "title": "孔雀廊（Peacock Alley）香檳下午茶",
+          "scope": "on-property",
+          "detail": "一邊欣賞梅雨雲霧掠過大阪天際線，一邊細品季節鹹點與溫熱司康。"
+        },
+        {
+          "title": "梅田地下百貨美食街（Depachika）尋味",
+          "scope": "nearby-cultural",
+          "detail": "經由有頂連通道漫步至阪急梅田百貨傳奇地下美食街，挑選季節和菓子與珍稀哈密瓜。"
+        }
+      ],
+      "insiderTip": "善用 Grand Green Osaka 的有頂行人天橋，前往 JR 大阪站與 Grand Front Osaka 全程免撐傘。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24至32°C，降雨偏高）使日間觀光頗為吃力，但熱血沸騰的天神祭為盛夏增添亮點。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）以百艘燈火船隊與奉納煙火點亮大川，搭火車 30 分鐘即可抵京都祇園祭；盛夏海鰻（鱧魚）亦正值美味巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭河岸專屬觀賞席位",
+          "scope": "concierge-access",
+          "detail": "由禮賓部代訂遮蔭或夜間河岸席位，從容欣賞 7 月 25 日盛大的船渡御與煙火。"
+        },
+        {
+          "title": "京都祇園祭晨間專程巡禮",
+          "scope": "concierge-access",
+          "detail": "清晨自 JR 大阪站出發觀賞 7 月 17 日京都山鉾巡行，午後返回酒店沁涼休憩。"
+        },
+        {
+          "title": "Canes & Tales 盛夏沁涼特調",
+          "scope": "on-property",
+          "detail": "逃離悶熱的七月夏夜，品飲工藝精準的日本威士忌 Highball 與植物系雞尾酒。"
+        }
+      ],
+      "insiderTip": "建議將室內泳池暢遊與水療安排於午後 1 至 4 點大阪最酷熱時段，待日落後再出門散步。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至34°C，降雨適中）與颱風風險使高空美饌、夜間煙火與室內文化場館成為首選。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月初浪速淀川煙火大會就在河對岸點亮北方夜空，館內 Pavilion 與孔雀廊則以日本白桃與哈密瓜甜點消暑解熱。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "浪速淀川煙火大會高空房內鑑賞",
+          "scope": "on-property",
+          "detail": "無須忍受河岸濕熱，於高樓層面北或面西套房輕鬆飽覽大阪最大規模夏季煙火。"
+        },
+        {
+          "title": "Pavilion 盛夏白桃與哈密瓜甜點",
+          "scope": "on-property",
+          "detail": "細品日本當季頂級水果塔，佐以冰涼單品原葉茶。"
+        },
+        {
+          "title": "月見（Tsukimi）夏夜鐵板燒與清酒",
+          "scope": "on-property",
+          "detail": "品嚐沁涼夏季前菜與備長炭炙烤和牛，搭配清爽純米大吟釀。"
+        }
+      ],
+      "insiderTip": "若於八月初浪速淀川煙火大會期間入住，請提早指定面北或面西客房，並為八月下旬颱風保留彈性行程。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）漸緩，迎來宜人秋夜與初秋豐收菜單。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭狂飆巨型木造山車，中秋賞月傳統與初秋栗子、無花果、松茸料理亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "月見（Tsukimi）壽司中秋賞月晚宴",
+          "scope": "on-property",
+          "detail": "於酒店同名日式餐廳以初秋鮮美海味慶賀日本傳統中秋賞月時節。"
+        },
+        {
+          "title": "岸和田地車祭專人導覽一日遊",
+          "scope": "concierge-access",
+          "detail": "安排私人專車南下，親眼見證大阪最令人血脈賁張的木造山車祭典。"
+        },
+        {
+          "title": "中之島美術館特區午後散步",
+          "scope": "nearby-cultural",
+          "detail": "於陣雨午後悠閒走訪大阪中之島美術館與東洋陶瓷美術館。"
+        }
+      ],
+      "insiderTip": "銀週過後的九月下旬房價較親民、濕氣消退，且能搶先品嚐秋季松露與栗子菜單。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合公園景觀休憩、關西近郊出遊與秋季美食。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "松茸、秋刀魚與秋栗成為月見與 Jolie Brasserie 的主角；京都時代祭（10月22日）與中之島秋季玫瑰盛開亦近在咫尺。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "月見鐵板燒秋季松茸與和牛饗宴",
+          "scope": "on-property",
+          "detail": "於板前細品香氣濃郁的日本國產松茸與頂級和牛。"
+        },
+        {
+          "title": "京都時代祭古裝遊行文化之旅",
+          "scope": "concierge-access",
+          "detail": "自鄰近大阪站搭乘 JR 快速列車，親睹 10 月 22 日京都盛大的平安時代古裝遊行。"
+        },
+        {
+          "title": "孔雀廊（Peacock Alley）日落開胃酒",
+          "scope": "on-property",
+          "detail": "於挑高宏偉的招牌酒廊中，欣賞清朗十月夕陽將大阪灣染成一片金黃。"
+        }
+      ],
+      "insiderTip": "十月 Jolie Brasserie 的秋收套餐深受在地饕客喜愛，週末午晚餐請務必提前兩週預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）展現極致楓紅與璀璨的梅田冬季點燈。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "箕面公園、大阪城與京都古寺迎來楓紅巔峰，梅田 Grand Wish Christmas 與御堂筋彩燈（11月3日至12月31日）亦點亮城市夜空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "箕面瀑布與勝尾寺私人賞楓之旅",
+          "scope": "concierge-access",
+          "detail": "向北搭乘 30 分鐘專車，漫步火紅楓葉峽谷並造訪滿山達摩不倒翁的勝尾寺。"
+        },
+        {
+          "title": "Jolie Brasserie 秋季野味與紅酒佐餐",
+          "scope": "on-property",
+          "detail": "賞楓歸來後，以精緻法式秋季經典料理與侍酒師精選紅酒暖身。"
+        },
+        {
+          "title": "梅田與 Grand Green Osaka 彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店大門即可漫步燈火點亮的公園步道與 Grand Front Osaka 節慶聖誕樹。"
+        }
+      ],
+      "insiderTip": "十一月住宿請提前 4 至 6 個月預訂；善用梅田直達鐵路白天暢遊京都紅葉，能完美避開京都旺季交通壅塞。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）閃耀著孔雀廊節慶下午茶、梅田聖誕市集與中之島燈海。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "梅田藍天大廈德式聖誕市集與 OSAKA 光之文藝復興（12月11日至25日）點亮冬夜，大阪華爾道夫酒店亦以節慶下午茶與跨年香檳祝酒共襄盛舉。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於向南 10 分鐘車程的大阪中之島美術館盛大展出浮世繪與江戶繪畫巨作。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "孔雀廊（Peacock Alley）節慶下午茶",
+          "scope": "on-property",
+          "detail": "於大鐘之下伴隨香檳、香料甜點與窗外閃耀的公園燈火歡慶佳節。"
+        },
+        {
+          "title": "梅田藍天大廈德式聖誕市集散步",
+          "scope": "nearby-cultural",
+          "detail": "穿越 Grand Green Osaka 步行 5 分鐘，品嚐熱紅酒、選購職人飾品並欣賞巨型聖誕樹。"
+        },
+        {
+          "title": "Canes & Tales 跨年夜香檳祝酒",
+          "scope": "on-property",
+          "detail": "於私密爵士年代氛圍中，以年份香檳與珍稀日本威士忌優雅迎接新年。"
+        }
+      ],
+      "insiderTip": "Jolie Brasserie 與月見的聖誕週晚宴極受在地常客青睞，請務必於十一月初完成預訂。"
+    }
+  }
+}

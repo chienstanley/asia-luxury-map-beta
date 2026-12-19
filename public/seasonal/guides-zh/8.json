@@ -1,0 +1,480 @@
+{
+  "hotelId": 8,
+  "hotelName": "東京麗思卡爾頓酒店 (The Ritz-Carlton Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐擁六本木中城大廈（Midtown Tower）最高九個樓層並俯瞰360度東京天際線，東京麗思卡爾頓酒店（The Ritz-Carlton Tokyo）將 Héritage by Kei Kobayashi、提供四種日式料理體驗的 Hinokizaka、主廚尼娜·梅塔耶（Nina Métayer）主理的 Nina at The Ritz-Carlton 與46樓 ESPA 水療中心相結合；高空都會節奏在檜町公園春櫻與金秋紅葉時最盛，乾燥冬日則可眺望富士山。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來45樓大廳與俱樂部酒廊清晰富士山視野，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓朝西套房、Hinokizaka 與46樓室內泳池可清晰眺望白雪覆頂的富士山；Hinokizaka 呈獻冬日松葉蟹與河豚懷石，東京中城樓下亦設有戶外溜冰場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Héritage by Kei Kobayashi 現代法式美饌",
+          "scope": "on-property",
+          "detail": "於45樓品味由米其林三星主廚小林圭監修的法式料理（多逢週二、週三公休）。"
+        },
+        {
+          "title": "46樓水療泳池與乾式桑拿",
+          "scope": "on-property",
+          "detail": "於清爽冬日天際線上方暢遊，並於 ESPA 熱浴設施中放鬆。"
+        },
+        {
+          "title": "三得利美術館冬日參訪",
+          "scope": "nearby-cultural",
+          "detail": "搭乘電梯直達東京中城，欣賞隈研吾設計的靜謐日式美術館。"
+        }
+      ],
+      "insiderTip": "若希望享有每日五場餐飲時段、專屬禮賓服務與全景富士山景致，可考慮53樓俱樂部樓層客房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度、大廳酒廊草莓系列與六本木藝文參訪便利。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "大廳酒廊以有田燒器皿呈獻季節日本草莓聖代與下午茶，世界知名甜點主廚尼娜·梅塔耶（Nina Métayer）主理的 Nina 亦推出蒙布朗與聖多諾黑等冬日甜點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nina at The Ritz-Carlton, Tokyo 手工甜點",
+          "scope": "on-property",
+          "detail": "品嚐尼娜·梅塔耶招牌蒙布朗與聖多諾黑等法式糕點。"
+        },
+        {
+          "title": "Hinokizaka 四大專區冬日晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰六本木璀璨夜景，自懷石、壽司、天婦羅或鐵板燒吧台中擇一品味。"
+        }
+      ],
+      "insiderTip": "二月房價較為平穩，Hinokizaka 壽司與天婦羅吧台席位預約亦相對彈性。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓東京中城樓下櫻花步道與檜町公園於三月下旬迎來點燈櫻花，館內亦推出春旬調酒。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月中旬至下旬東京中城櫻通與檜町公園染上點燈櫻花，Towers 亦推出櫻花早午餐，The Bar 則供應春季調酒。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此步行約5分鐘外的國立新美術館推出的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "東京中城點燈櫻花步道散步",
+          "scope": "nearby-cultural",
+          "detail": "步出塔樓即可漫步於檜町公園旁發光的櫻花樹下。"
+        },
+        {
+          "title": "The Bar 春季調酒品鑑",
+          "scope": "on-property",
+          "detail": "於45樓挑高落地窗旁，品嚐融入日式植物風味的春特調。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前6個月預訂，若偏好夜景可留意面向東京鐵塔的房型。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來六本木與赤坂櫻花盛景，步行可達多間藝文展館。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬檜町公園與鄰近青山靈園櫻花盛開，大廳酒廊亦於現場演奏伴隨下呈獻春季下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於步行約5分鐘外的國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "國立新美術館與 21_21 DESIGN SIGHT 散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘即可走訪中城庭園內安藤忠雄設計的設計美術館與當期特展。"
+        },
+        {
+          "title": "大廳酒廊春季下午茶",
+          "scope": "on-property",
+          "detail": "以專屬有田燒器皿享用春旬糕點與鹹點，伴隨現場音樂。"
+        }
+      ],
+      "insiderTip": "四月 Héritage by Kei Kobayashi 座位熱門，建議提前數週預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後展現檜町公園綠意，並適合串遊六本木藝術三角。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月中旬中城庭園與下方檜町公園池畔一片翠綠，往南步行約10分鐘外的森美術館亦推出2027年度當代藝術展。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此步行約10分鐘外的六本木新城森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六本木藝術三角步行巡禮",
+          "scope": "nearby-cultural",
+          "detail": "單日串聯三得利美術館、國立新美術館與森美術館。"
+        },
+        {
+          "title": "Towers 法式靈感早午餐",
+          "scope": "on-property",
+          "detail": "俯瞰東京鐵塔與青山、六本木翠綠樹冠享用早午餐。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的展館與水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度常讓45樓窗景多雲霧，但地下通道直通東京中城與六本木站讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下通道直接連接中城大廈、六本木站（大江戶線與日比谷線）與周邊店舖，雨天無須撐傘，46樓泳池外則見六月雲霧。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ESPA 雨日熱浴與按摩護理",
+          "scope": "on-property",
+          "detail": "於46樓水療中心體驗全身護理、乾式桑拿與高空泳池暢遊。"
+        },
+        {
+          "title": "東京中城室內逛街與三得利美術館",
+          "scope": "nearby-cultural",
+          "detail": "於中城室內探索日本工藝選品與藝術展館。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，萬豪旅享家高階會員升等俱樂部套房的機會相對較佳。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣美術館、高空餐飲與晚間小酌。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "東京中城夏季庭園設有晚間足部戲水溪流，Hinokizaka 亦呈獻香魚與星鰻等冰涼夏旬懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約10分鐘車程外的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Bar 晚間調酒與現場音樂",
+          "scope": "on-property",
+          "detail": "於45樓享用手工調酒與璀璨夜景，避開街頭濕熱。"
+        },
+        {
+          "title": "Hinokizaka 夏季天婦羅吧台",
+          "scope": "on-property",
+          "detail": "於板前享用現炸夏旬海鮮與時蔬天婦羅。"
+        }
+      ],
+      "insiderTip": "七月正午可利用六本木站地下通道或酒店計程車移動。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，45至53樓則提供安靜的高空避暑空間。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間市區商辦節奏放緩，46樓泳池與俱樂部酒廊氛圍從容，偶發夏夜雷陣雨亦具戲劇感。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "53樓俱樂部酒廊全日避暑",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於酒廊享用香檳、下午茶與360度市景。"
+        },
+        {
+          "title": "La Boutique 與 Nina 清涼夏日糕點",
+          "scope": "on-property",
+          "detail": "於中城藝廊空間中品嚐季節果物塔與冰咖啡。"
+        }
+      ],
+      "insiderTip": "若想欣賞夏日夕照與暮色變化，可留意高樓層面向東京鐵塔的豪華客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但步行可達的美術館秋季特展陸續揭幕。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "步行約5分鐘外的國立新美術館推出歐洲古典名畫展，Héritage by Kei Kobayashi 與 Hinokizaka 亦逐步加入初秋菇蕈與栗子。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此步行約5分鐘外的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘即可前往，於九月雨天午後欣賞歐洲藝術館藏。"
+        },
+        {
+          "title": "Towers 初秋法式晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰天際線，享用結合初秋食材的法式菜色。"
+        }
+      ],
+      "insiderTip": "九月遇雨時可多加利用東京中城室內餐飲與展館。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓六本木看展、檜町公園散步與 Héritage 秋旬料理皆十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C秋陽讓西側富士山方向視野漸清，Hinokizaka 迎來松茸旬味，Héritage 亦呈獻秋季法式套餐。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hinokizaka 秋季松茸懷石",
+          "scope": "on-property",
+          "detail": "搭配精選清酒，品味秋旬日式美饌與市景。"
+        },
+        {
+          "title": "根津美術館與青山秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車約10分鐘前往隈研吾設計的竹林美術館與庭園。"
+        }
+      ],
+      "insiderTip": "十月為六本木商務與休閒旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合檜町公園紅楓、銀杏大道與東京中城冬日燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月樓下檜町公園楓葉轉紅，鄰近明治神宮外苑銀杏大道亦染上金黃，東京中城亦於十一月中旬點亮星光庭園（Starlight Garden）冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "中城星光庭園與櫸坂通燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "下樓即可漫步於冬日燈飾與秋色交織的園區中。"
+        },
+        {
+          "title": "大廳酒廊秋季下午茶",
+          "scope": "on-property",
+          "detail": "於45樓高空，搭配栗子與秋果糕點欣賞暮色。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞白雪覆頂的富士山夕照與下方中城燈飾，可留意朝西客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來清晰富士山視野、中城聖誕燈飾與 Hinokizaka 跨年懷石。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "東京中城點亮聖誕燈飾並設有戶外溜冰場，Hinokizaka 亦於十二月三十一日推出包含松葉蟹、鮑魚與神戶牛的跨年夜懷石料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Héritage by Kei Kobayashi 節慶晚宴",
+          "scope": "on-property",
+          "detail": "搭配陳年香檳，享用精緻法式假期套餐。"
+        },
+        {
+          "title": "46樓泳池冬日晴空晨泳",
+          "scope": "on-property",
+          "detail": "於清冽冬空下暢遊，眺望東京鐵塔與富士山。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具中城燈飾與清晰富士山視野，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

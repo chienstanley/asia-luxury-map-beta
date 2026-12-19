@@ -1,0 +1,554 @@
+{
+  "hotelId": 44,
+  "hotelName": "Imperial Hotel, Kyoto",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Opened in spring 2026 inside the lovingly preserved 1936 Yasaka Kaikan landmark right beside Gion Kobu Kaburenjo Theater, Imperial Hotel, Kyoto brings Japan's storied grand-hotel hospitality to the heart of Hanamikoji. Its 55 heritage-inflected rooms, classic French-Japanese gastronomy, and indoor pool shine brightest during April's Miyako Odori dances and autumn foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mostly dry winter days (1–9°C) bring rare daytime quiet to Hanamikoji's lantern-lit lanes after January 3.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After New Year's Hatsumode visits to nearby Yasaka Shrine, Gion's historic Hanamikoji street outside the hotel settles into hushed winter elegance. Inside the restored 1936 terracotta-and-tile Yasaka Kaikan, classic Imperial Hotel service anchors winter French-Japanese dining and fireside cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 10 minutes south by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Stroll Down Hanamikoji Street",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out onto Gion's most iconic machiya avenue at 7:00 AM without daytime crowds."
+        },
+        {
+          "title": "Signature Imperial French-Japanese Winter Dinner",
+          "scope": "on-property",
+          "detail": "Experience timeless Imperial Hotel gastronomy spotlighting winter Kyoto produce and classic sauces."
+        },
+        {
+          "title": "Indoor Pool & Wellness Sanctuary",
+          "scope": "on-property",
+          "detail": "Escape winter chill with unhurried laps and spa treatments inside the newly restored heritage landmark."
+        }
+      ],
+      "insiderTip": "Request a heritage-wing room preserving the original 1936 Yasaka Kaikan architectural details and views toward Gion Kobu Kaburenjo."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (1–10°C) pairs Kyoto's quietest month with Setsubun festivals at Yasaka Shrine and effortless Gion dining.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals at neighboring Yasaka Shrine (February 3) feature geiko and maiko tossing lucky beans just five minutes away. Quiet February afternoons invite exploring the hotel's restored 1936 architectural details, classic afternoon tea, and nearby Kennin-ji Temple.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Setsubun Festival at Yasaka Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes on February 3 to watch traditional geiko dances and bean-throwing ceremonies."
+        },
+        {
+          "title": "Classic Imperial Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Savor refined winter pastries and Uji matcha inside the warm heritage lounge."
+        },
+        {
+          "title": "Quiet Morning at Kennin-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes south to admire Kyoto's oldest Zen temple and its Twin Dragons ceiling without crowds."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure prime seating at Gion's exclusive kaiseki counters through the Imperial Hotel's deeply connected concierge."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain bring early cherry blossoms to neighboring Shirakawa Canal and Kodai-ji Temple.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Late March awakens cherry trees along Gion's Shirakawa Canal (5 minutes north) and launches spring night illuminations at neighboring Kodai-ji Temple. Spring bamboo shoots and seasonal Kyoto seafood debut across the hotel's dining rooms.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Sakura Walk Along Shirakawa Canal",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes north in late March to see illuminated cherry trees overhanging the historic waterway."
+        },
+        {
+          "title": "Spring Gastronomy & Sommelier Wine Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate Kyoto's spring harvest with classic Imperial Hotel French-Japanese courses."
+        },
+        {
+          "title": "Kodai-ji Temple Spring Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes east after dinner to see illuminated weeping cherry trees."
+        }
+      ],
+      "insiderTip": "With only 55 rooms in Gion's most storied new landmark, book late-March and April stays 6 to 9 months in advance."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather delivers peak cherry blossoms and front-row access to Miyako Odori right next door at Gion Kobu Kaburenjo.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "April is Imperial Hotel, Kyoto's defining month: the hotel shares its grounds with Gion Kobu Kaburenjo Theater, where geiko and maiko perform the iconic Miyako Odori spring dances daily throughout April. Full-bloom sakura lines nearby Shirakawa Canal and Maruyama Park.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition, 10 minutes south."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Miyako Odori Geiko Spring Dance Performance",
+          "scope": "nearby-cultural",
+          "detail": "Step literally next door to Gion Kobu Kaburenjo Theater for Kyoto's premier April geiko dance tradition."
+        },
+        {
+          "title": "Dawn Sakura Stroll Along Hanamikoji & Maruyama Park",
+          "scope": "nearby-cultural",
+          "detail": "Explore Gion's blossoms at 6:30 AM before daytime tour groups arrive."
+        },
+        {
+          "title": "Post-Theater Champagne at the Heritage Bar",
+          "scope": "on-property",
+          "detail": "Unwind after Miyako Odori with classic cocktails in an atmospheric 1936 architectural setting."
+        }
+      ],
+      "insiderTip": "Ask the concierge to secure first-class Miyako Odori tea-ceremony and theater tickets the moment you book your April stay."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days after Golden Week (May 5) pair lush green Higashiyama gardens with Kamogawa riverside dining.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May turns neighboring Kennin-ji Temple's moss gardens vibrant green, while Kamogawa River's noryo-yuka riverside dining decks open just a 5-minute walk west. Mild evenings invite unhurried strolls through Gion.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kamogawa Noryo-Yuka Riverside Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west to Pontocho for open-air kaiseki suspended above the river."
+        },
+        {
+          "title": "Private Gion Cultural & Architectural Walk",
+          "scope": "concierge-access",
+          "detail": "Explore Gion's preserved wooden teahouses and Kennin-ji's green Zen courtyards in 22°C sunshine."
+        },
+        {
+          "title": "Evening Cocktails at the Imperial Bar",
+          "scope": "on-property",
+          "detail": "Enjoy Japan's renowned grand-hotel bartending craftsmanship after sunset strolls."
+        }
+      ],
+      "insiderTip": "Skip Golden Week (April 29–May 5); mid-to-late May offers ideal walking weather and calmer Gion streets."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain thins Gion's crowds and highlights the hotel's indoor pool, spa, and refined dining.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Rainy season lends romantic shimmer to Hanamikoji's wet stone pavers while keeping daytime crowds low. Summer pike conger (hamo) debuts across Gion's kaiseki counters, and the hotel's indoor wellness facilities provide serene rainy-day shelter.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Indoor Pool & Spa Retreat",
+          "scope": "on-property",
+          "detail": "Wait out afternoon showers with unhurried laps and restorative bodywork inside the hotel."
+        },
+        {
+          "title": "Rain-Drenched Visit to Kennin-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes south to see glistening Zen moss gardens with minimal tourist noise."
+        },
+        {
+          "title": "Gion Michelin Kaiseki Reservation",
+          "scope": "concierge-access",
+          "detail": "Use June's quieter calendar to secure coveted seats at neighboring Gion counters."
+        }
+      ],
+      "insiderTip": "June is a smart value window to experience Kyoto's newest grand heritage hotel with easier suite availability."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (24–31°C), heavy humidity, and intense Gion Matsuri crowds around Yasaka Shrine make daytime touring exhausting.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Imperial Hotel, Kyoto sits in the heart of Gion Matsuri, minutes from Yasaka Shrine's mikoshi processions (July 17 and 24) and Shijo-dori's lantern-lit Yoiyama evenings (July 14–16). Air-conditioned grand-hotel interiors offer welcome respite.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gion Matsuri Evening Yoiyama & Mikoshi Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Walk minutes from the hotel after sunset on July 14–17 to experience festival floats and shrine rituals."
+        },
+        {
+          "title": "Midday Indoor Pool & Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Escape peak 31°C heat indoors before heading out for evening festivities."
+        },
+        {
+          "title": "Chilled Summer French-Japanese Dinner",
+          "scope": "on-property",
+          "detail": "Dine in cool elegance on seasonal Kyoto vegetables, hamo, and crisp white wines."
+        }
+      ],
+      "insiderTip": "Expect road closures along Shijo-dori and Hanamikoji on July 14–17; plan walking-distance dinners and confirm station transfer routes with the bell desk."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25–33°C), stifling humidity, and occasional typhoon squalls make midday sightseeing strenuous.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Gozan Okuribi mountain bonfires light up the night sky, easily viewed from the Kamogawa River 5 minutes west. Neighboring Kodai-ji Temple hosts cooling summer evening illuminations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Gozan Okuribi Bonfire Viewing Along the Kamogawa",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west on August 16 to watch the Daimonji bonfire glow across the hills."
+        },
+        {
+          "title": "Kibune Kawadoko Mountain Stream Dining",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car north to dine over icy mountain rapids."
+        },
+        {
+          "title": "Evening Cocktails at the Imperial Bar",
+          "scope": "on-property",
+          "detail": "Cool down after dusk with classic martinis and Japanese whiskies."
+        }
+      ],
+      "insiderTip": "Schedule temple visits for 7:00 AM and spend noon to 5:00 PM enjoying the indoor pool and air-conditioned museums."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 20–28°C days carry early-month typhoon rain risk, but late September brings calm Gion streets and closing riverside dining.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September brings the final weeks of Kamogawa noryo-yuka riverside dining (through September 30) five minutes west, alongside harvest moon tea ceremonies at neighboring Kodai-ji Temple. Early autumn figs and matsutake mushrooms debut on Gion menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Closing-Season Kamogawa Yuka Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west in late September for breezy open-air riverside dining."
+        },
+        {
+          "title": "Harvest Moon Tea Ceremony at Kodai-ji",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes east during the mid-autumn full moon for lantern-lit gardens."
+        },
+        {
+          "title": "Early Autumn Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Sample Kyoto's first autumn mushrooms and seasonal produce in classic Imperial style."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier suite availability, and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal Gion walking conditions and autumn gastronomy.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October evenings bring a romantic glow to Hanamikoji's wooden teahouses right outside the hotel. Kyoto's Jidai Matsuri unfolds on October 22, and late October opens Kodai-ji Temple's autumn night illuminations minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Gion Ochaya Geiko Dinner",
+          "scope": "concierge-access",
+          "detail": "Leverage the Imperial Hotel concierge for an intimate autumn evening of geiko hospitality steps away."
+        },
+        {
+          "title": "Kodai-ji Temple Autumn Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes east in late October to see early-turning maples mirrored in Garyuchi Pond."
+        },
+        {
+          "title": "Kyoto National Museum Autumn Samurai Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi south to explore centuries of Shimadzu clan armor and art."
+        }
+      ],
+      "insiderTip": "Book October rooms and concierge-arranged Gion dining at least 4 to 6 months ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days and peak crimson maples across Higashiyama make November Kyoto's most sought-after season.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-to-late November ignites neighboring Higashiyama temples—including Kiyomizu-dera, Kodai-ji, and Nanzen-ji—in scarlet maples. Returning from crowded temple illuminations to Imperial Hotel, Kyoto's warm 1936 heritage halls feels timeless and restorative.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Excursion to Kiyomizu-dera & Tofuku-ji Maples",
+          "scope": "nearby-cultural",
+          "detail": "Set out early to see Kyoto's most famous crimson-maple valleys before peak-season tour buses arrive."
+        },
+        {
+          "title": "Autumn Afternoon Tea in the Heritage Lounge",
+          "scope": "on-property",
+          "detail": "Unwind over roasted chestnut and persimmon patisserie inside the restored Yasaka Kaikan."
+        },
+        {
+          "title": "Evening Cocktails & Classic Dining",
+          "scope": "on-property",
+          "detail": "Warm up with Japanese single-malt whisky and peak-season autumn gastronomy after chilly twilight walks."
+        }
+      ],
+      "insiderTip": "Reserve mid-November rooms 8 to 10 months in advance; this new Gion landmark sells out early for autumn foliage."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs festive grand-hotel traditions with Gion's Kotohajime and New Year's Eve bell-ringing.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "On December 13, Gion celebrates Kotohajime right outside the hotel on Hanamikoji as geiko and maiko exchange formal New Year greetings. Festive Imperial Hotel holiday menus and December 31 bell-ringing at nearby Chion-in Temple anchor the month.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gion Kotohajime Morning Stroll on Hanamikoji",
+          "scope": "nearby-cultural",
+          "detail": "Step outside on December 13 to witness geiko and maiko in formal kimono delivering New Year greetings."
+        },
+        {
+          "title": "Festive Imperial Holiday Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate the season with classic French-Japanese holiday courses and vintage champagne."
+        },
+        {
+          "title": "Joya no Kane Bell Ringing at Chion-in Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes northeast on December 31 to witness 17 monks swing Japan's largest temple bell."
+        }
+      ],
+      "insiderTip": "Mid-December (December 10–22) is a hidden luxury sweet spot—catching Kotohajime in Gion with festive decor and lower crowds."
+    }
+  }
+}

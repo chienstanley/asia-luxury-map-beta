@@ -1,0 +1,493 @@
+{
+  "hotelId": 347,
+  "hotelName": "日月潭涵碧樓 (The Lalu, Sun Moon Lake)",
+  "city": "南投",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    4,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "雄踞昔日蔣公行館舊址涵碧半島制高點，建築大師 Kerry Hill 以柚木格柵、花崗石與極致水平線條，將日月潭凝鍊成一幅流動的東方潑墨畫，更以全台最具代表性的 60 公尺無邊際湖景泳池聞名於世。10 至 11 月秋高氣爽且逢花火音樂嘉年華，2 月櫻花點燃半島與九族文化村，4 至 5 月桃米與頭社盆地星螢飛舞，9 月更迎來萬人泳渡日月潭盛典。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬晨薄霧繚繞湖面（10°C–19°C、低降雨），最能體會 Kerry Hill 水墨建築美學，並適逢信義鄉梅海盛開與江浙冬令名菜。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "一月是建築美學迷最鍾情的季節：冷冽山氣與溫潤潭水交會，清晨的日月潭籠罩在如夢似幻的銀白薄霧裡，令恆溫 60 公尺無邊際泳池宛如懸浮雲端。鄰近信義鄉梅林雪白綻放，館內湖光軒則獻上承襲行館歷史底蘊的暖胃江浙冬令佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "涵碧步道晨霧漫步與蔣公碼頭紅燈籠倒影",
+          "scope": "nearby-cultural",
+          "detail": "清晨直接由飯店下方踏入 1.5 公里半島秘徑，趁遊艇尚未開航前靜賞昔日行館專屬木構碼頭與育樂亭的水墨意境。"
+        },
+        {
+          "title": "湖光軒中餐廳冬令蔣府名菜與江浙慢火饗宴",
+          "scope": "on-property",
+          "detail": "品嚐招牌紹興東坡肉、日月潭總統魚（曲腰魚）與溫潤砂鍋芽白雞，回味半島傳奇歷史風華。"
+        },
+        {
+          "title": "信義鄉風櫃斗、烏松崙雪白梅海與梅子夢工廠巡禮",
+          "scope": "concierge-access",
+          "detail": "驅車 50 分鐘南下南投梅鄉，在滿山素白梅香中漫步並品飲陳年南投青梅酒。"
+        }
+      ],
+      "insiderTip": "預訂 A 館 5 至 7 樓湖景套房視野最為絕佳——高度恰好越過前緣杉木樹梢，推開柚木陽台便能將拉魯島與慈恩塔端正收進冬霧畫框。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴朗微涼（11°C–21°C、低降雨），迎來日月潭櫻花季與獲日本櫻花協會認證的九族文化村萬株粉櫻盛典。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月將翠玉潭畔染成一片嫣紅：魚池山坡、暨南大學草坪與全台唯一獲日本櫻花協會海外認證的九族文化村超過五千株櫻花齊放。賞花歸來回到靜謐半島，在茶藝館細啜帶有天然薄荷肉桂香的台茶 18 號紅玉紅茶，動靜相宜。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節與日月潭櫻花季",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "九族文化村夜櫻與環湖櫻花步道進入最盛花期，春節房型與專屬車導建議提早數月預訂。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日月潭纜車凌空賞櫻與九族文化村夜櫻巡禮",
+          "scope": "concierge-access",
+          "detail": "搭乘高空纜車越過翠綠山稜直抵花海，穿梭於八重櫻與富士櫻隧道之間並體驗夢幻燈光夜櫻。"
+        },
+        {
+          "title": "涵碧樓茶藝館台茶 18 號紅玉紅茶品茗",
+          "scope": "on-property",
+          "detail": "在砂岩柱廊與平靜潭影之間，細品魚池鄉單一莊園紅玉紅茶獨有的淡雅薄荷與肉桂尾韻。"
+        },
+        {
+          "title": "黃昏私人電動遊艇巡航拉魯島",
+          "scope": "concierge-access",
+          "detail": "搭乘零噪音電動遊艇靜靜滑過碧波，近觀邵族祖靈聖地拉魯島並遙望暮色中點燈的文武廟。"
+        }
+      ],
+      "insiderTip": "二月櫻花季週末水社碼頭周邊極易壅塞，建議搭高鐵至台中轉乘飯店專屬禮車入住，環湖行程一律以電動包船或單車銜接。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春光溫煦澄澈（13°C–23°C、中等降雨），人潮退去後最適合晨騎 CNN 評選全球最美環湖單車道並體驗建築導覽。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月展現日月潭最從容雅致的春日步調：水社至向山段單車道尚有晚櫻零星飄落水面，日本建築師團紀彥打造的清水模向山遊客中心與涵碧樓的 Kerry Hill 柚木極簡美學隔水呼應，堪稱建築迷的夢幻雙重奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清晨 7 點獨享水上單車道與向山遊客中心建築巡禮",
+          "scope": "nearby-cultural",
+          "detail": "趁旅遊團抵達前騎過貼水而建的永結橋與同心橋，在柔和晨光中欣賞向山清水模弧線與鏡面水池。"
+        },
+        {
+          "title": "Lalu SPA 招牌長推式芳療舒壓",
+          "scope": "on-property",
+          "detail": "體驗涵碧樓經典不間斷律動長推手法，以模擬潭水輕拍半島的柔緩節奏徹底釋放身心壓力。"
+        },
+        {
+          "title": "涵碧樓建築美學與百年行館歷史館內導覽",
+          "scope": "on-property",
+          "detail": "由館內導覽員解密 Kerry Hill 運用緬甸柚木百葉、水鏡倒影與光影軸線的匠心，並一覽 1901 年至今的珍貴歷史影像。"
+        }
+      ],
+      "insiderTip": "務必於早晨 7:00 向飯店借用免費單車出發——上午 10:00 後向山木棧道遊人如織，唯獨黎明時分屬於白鷺、薄霧與無遮蔽湖景。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "春夜溫暖濕潤（16°C–25°C、中等降雨），迎來桃米、頭社與大竹湖盛大的日月潭星光螢火蟲季與春茶揉製體驗。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月是日月潭生態最靈動的季節：環繞潭區的頭社活盆地、桃米生態村與大竹湖湧現數以萬計黑翅螢與黃緣螢，點亮星光螢火蟲季。白晝則可深入魚池百年紅茶廠體驗春茶揉捻，傍晚回到恆溫無邊際泳池賞晚霞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "桃米生態村或頭社活盆地星光賞螢夜行",
+          "scope": "concierge-access",
+          "detail": "入夜後由專業生態解說員帶路踏入泥炭濕地秘徑，欣賞數千隻螢火蟲在野薑花與蘆葦間流轉飛舞。"
+        },
+        {
+          "title": "日月老茶廠（1959 年）懷舊製茶與紅玉手揉體驗",
+          "scope": "concierge-access",
+          "detail": "走訪保留日治木構萎凋室的經典茶廠，親手揉製春採台茶 18 號紅茶並認識魚池阿薩姆百年風土。"
+        },
+        {
+          "title": "60 公尺恆溫無邊際泳池暮色暢遊",
+          "scope": "on-property",
+          "detail": "在與日月潭翡翠水色精準呼應的深色磁磚泳池中漂浮，凝望四月粉紫晚霞沉落群山。"
+        }
+      ],
+      "insiderTip": "四月賞螢夜建議提早於 17:30 在湖光軒用完晚餐，確保 18:45 前抵達桃米或大竹湖步道，精準捕捉螢火蟲發光最密集的黃金 45 分鐘。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨雲煙賦予湖面濃郁山水詩意（18°C–27°C、高降雨），月初尚有尾聲螢火蟲，埔里美人腿筊白筍正鮮甜。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "甘甜高峰，雨天順遊水里蛇窯更添藝文雅趣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "水里蛇窯百年柴燒陶藝手作巡禮",
+          "scope": "nearby-cultural",
+          "detail": "趁雨日午後驅車 30 分鐘拜訪創於 1927 年的台灣最古老柴燒蛇窯，手拉茶器並鑑賞溫潤自然落灰釉作品。"
+        },
+        {
+          "title": "館內九重花間日本餐廳聽雨旬味懷石",
+          "scope": "on-property",
+          "detail": "隔著溫潤木格窗欣賞雨打湖面，品嚐以埔里鮮筍、高山鱒魚入饌的雅致京風料理。"
+        },
+        {
+          "title": "桃米紙教堂建築與埔里職人 Bean-to-Bar 巧克力品鑑",
+          "scope": "concierge-access",
+          "detail": "參訪日本建築師坂茂設計的堅韌紙管建築，並於埔里品嚐屢獲國際金獎的台灣產地精品巧克力。"
+        }
+      ],
+      "insiderTip": "五月最推薦入住「庭園別墅（Courtyard Pool Villa）」——即使午後飄起梅雨，獨棟圍牆庭園、私人泳池與發呆亭也能把雨天化為極致避世享受。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "初夏溫暖多午後雷雨（20°C–28°C、高降雨），但海拔 748 公尺的清晨水面如鏡，是月牙灣日出立槳的夢幻時段。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月清晨的日月潭展現出令人屏息的鏡面寧靜：海拔近 750 公尺讓湖畔較平地舒爽，趁上午八點機動遊艇尚未啟航前於月牙灣滑行立槳（SUP）堪稱台灣最美水上體驗；午後陣雨來襲時則可造訪車埕懷舊木業小鎮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清晨 5:30 月牙灣鏡面湖水日出立槳（SUP）",
+          "scope": "concierge-access",
+          "detail": "趕在機動船班開航前划入薄霧瀰漫的玫瑰金色湖心，感受四面青山倒映腳下的絕對寧靜。"
+        },
+        {
+          "title": "車埕懷舊林業貯木池與木工文化村漫遊",
+          "scope": "nearby-cultural",
+          "detail": "35 分鐘車程下探水里溪谷，走訪集集支線最美終點站、日式木構老廠房與翡翠貯木池。"
+        },
+        {
+          "title": "東方餐廳紅玉紅茶英式午茶與湖畔慢讀",
+          "scope": "on-property",
+          "detail": "品嚐紅玉司康與百香果塔，在遮蔭露台靜看夏日積雨雲於水社大山翻湧。"
+        }
+      ],
+      "insiderTip": "六月所有水上活動（SUP 或電動包船）請一律安排在清晨日出時段——商業渡輪 8:30 開航且午後雷雨幾乎固定於下午 2 點報到。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏暑假與颱風旺季（20°C–29°C、高降雨），水社碼頭週末熱鬧非凡，建議善用平日入住並深入伊達邵邵族文化。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "七月盛夏吸引眾多旅人上山避暑，對岸伊達邵老街飄散著阿薩姆紅茶霜淇淋、小米麻糬與烤山豬肉香氣；而門禁森嚴的涵碧半島依然如世外桃源般靜謐，夜晚 20°C 的清涼湖風令人徹底忘卻城市酷暑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "包船跨湖探訪伊達邵邵族部落與原味風味午宴",
+          "scope": "nearby-cultural",
+          "detail": "乘專船直抵台灣人數最稀少原住民族「邵族」聚落，品嚐竹筒飯、奇力魚與傳統小米酒料理。"
+        },
+        {
+          "title": "慈恩塔森林石階晨登 360 度環湖全景",
+          "scope": "nearby-cultural",
+          "detail": "沿綠蔭蔽天的 570 公尺步道登上蔣公為紀念慈母興建的九層古塔，俯瞰拉魯島位於日月交界的中軸線。"
+        },
+        {
+          "title": "暮色無邊際泳池暢遊與陽台冰釀台灣精釀啤酒",
+          "scope": "on-property",
+          "detail": "午後驟雨退去後回到私人柚木露台臥榻，聽蟬鳴漸歇、吹著涼爽晚風靜賞湖面漁火。"
+        }
+      ],
+      "insiderTip": "七月強烈建議安排週一至週四入住——暑假週末台 21 線與水社碼頭車流擁擠，而平日早晨的半島與湖面幾乎專屬於住客。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "颱風高風險期與午後驟雨交替（20°C–29°C、高降雨），卻能欣賞磅礴雲瀑並邂逅邵族傳統祖靈祭（Lus'an）杵音文化。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月的日月潭在耀眼晴晨與豪邁午後雷雨間流轉，雨後山巒洗滌得翠亮欲滴。文化上八月底至九月鄰近邵族最神聖的「祖靈祭（Lus'an）」歲時祭儀，獨樹一幟的長短木杵擊石「邵族杵音」承載著千年湖畔記憶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "邵族傳統杵音文化鑑賞與伊達邵工藝坊巡禮",
+          "scope": "nearby-cultural",
+          "detail": "聆聽昔日迴盪整座潭面的古老複音木杵節奏，深入了解邵族與拉魯島相依千年的神話傳說。"
+        },
+        {
+          "title": "全日半島隱居療癒：Lalu SPA、三溫暖與水鏡庭園",
+          "scope": "on-property",
+          "detail": "任憑八月雨勢掠過潭心，在檜木乾蒸三溫暖、芳療護膚與靜思水鏡中廊間切換徹底放鬆。"
+        },
+        {
+          "title": "埔里中台世界博物館佛教石刻與唐代碑林藝術行",
+          "scope": "concierge-access",
+          "detail": "25 分鐘車程即可躲進亞洲頂尖佛教藝術殿堂，細賞歷代石窟造像、鎏金佛像與珍貴歷代書法碑拓。"
+        }
+      ],
+      "insiderTip": "若遇八月颱風逼近台灣，可在風雨登陸前安排埔里中台世界博物館室內行程，並提前與飯店確認氣象彈性改期機制。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "早秋晴空回歸（18°C–27°C、中等降雨），迎來年度盛事「萬人泳渡日月潭」與澄澈動人的中秋潭月。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "九月帶來日月潭全年最具辨識度的奇觀——歷史悠久的「日月潭國際萬人泳渡嘉年華」，超過兩萬名泳客拖著橘色魚雷浮標橫渡 3 公里碧水，從涵碧樓高樓層陽台俯瞰壯觀無比；其餘日子則轉入清幽舒朗的早秋佳季。",
+      "oneTimeEvents": [
+        {
+          "title": "日月潭中秋滿月賞月夜",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "秋高月明映照拉魯島，於半島湖畔草坪品嚐紅玉紅茶與手作月餅靜賞銀月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私密陽台鳥瞰萬人泳渡日月潭壯麗水上長龍",
+          "scope": "on-property",
+          "detail": "在泳渡清晨免去碼頭人擠人，端著現沖高山咖啡於陽台悠閒欣賞數萬橘色浮標橫越翡翠湖面的世界級盛景。"
+        },
+        {
+          "title": "文武廟 366 階年梯步道落日拾級與祈福風鈴",
+          "scope": "nearby-cultural",
+          "detail": "沿刻有歷史名人與農曆節氣的 366 階湖畔石梯登上金碧輝煌的文武廟，飽覽九月金紅暮色。"
+        },
+        {
+          "title": "中秋湖畔星夜烤宴與南投 OMAR 單一麥芽威士忌品飲",
+          "scope": "on-property",
+          "detail": "結合台灣中秋團圓賞月情懷，細品炭烤在地食材與屢獲世界金獎的南投酒廠風味桶威士忌。"
+        }
+      ],
+      "insiderTip": "預訂九月行程前務必先查明當年度萬人泳渡日期——若非參賽泳客，建議避開該週日上午至下午兩點的環湖交管，或乾脆整日留守飯店盡享私密設施。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽秋陽與玻璃海般清透水色（16°C–25°C、低降雨），迎來日月潭花火音樂嘉年華，在泳池露台獨享頭排煙火倒影。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月公認為涵碧樓的王者月份：毫無暑氣與霾霧的澄澈藍天把翠綠群山映進潭心，年度「日月潭 Come!BikeDay 花火音樂嘉年華」更在數個秋末週末登場，交響樂聲與燦爛高空煙火在飯店 60 公尺無邊際泳池前方綻放出雙倍水鏡倒影。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "涵碧樓無邊際泳池與私密陽台頭排獨享花火音樂會",
+          "scope": "on-property",
+          "detail": "徹底告別碼頭擁擠人海，在自家柚木陽台或泳池露台靜賞與交響樂同步升空的湖面立體煙火。"
+        },
+        {
+          "title": "乾爽 22°C 秋陽環湖單車與向山光影攝影",
+          "scope": "nearby-cultural",
+          "detail": "在全年氣候最舒適的十月馳騁全球十大最美單車道，收錄無比通透的秋水長天。"
+        },
+        {
+          "title": "魚池秋茶莊園品鑑與南投酒廠 OMAR 威士忌威士忌窖藏探訪",
+          "scope": "concierge-access",
+          "detail": "串聯魚池秋採紅茶品茗與南投酒廠專人導覽，品嚐以台灣荔枝、青梅酒桶熟成的限定單一麥芽威士忌。"
+        }
+      ],
+      "insiderTip": "十月花火音樂會場次的週六湖景套房務必提前 3 至 4 個月卡位，並指定面西或面南的高樓層房型，不出房門即可欣賞完整煙火倒影。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清朗乾爽深秋（13°C–23°C、低降雨），向山湖畔落羽松轉為耀眼金紅，與花火音樂節壓軸場相映成趣。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月為日月潭披上濃郁的油畫秋色：向山單車道與水社壩沿線成排落羽松轉為耀眼橘紅與焦糖金，倒映在無風如鏡的碧綠湖水上，清晨 13°C 的清涼山氣更令熱茶與陽光灑落的石柱廊道顯得格外動人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "向山與水社壩晨霧金紅落羽松步道漫步",
+          "scope": "nearby-cultural",
+          "detail": "於晨光最柔美的時段走過烈焰般的濱湖落羽松林，拍下日月潭深秋最具代表性的倒影奇景。"
+        },
+        {
+          "title": "黃昏私人遊艇巡航與花火音樂嘉年華壓軸夜",
+          "scope": "concierge-access",
+          "detail": "傍晚乘專船飽覽湖光秋色後返岸，迎接十一月壓軸登場的星空交響與璀璨湖畔花火。"
+        },
+        {
+          "title": "湖光軒深秋埔里香菇、蜜芋與慢火江浙美饌",
+          "scope": "on-property",
+          "detail": "以南投山產鮮菇、綿密秋芋與經典江浙老菜佐搭陳年舊世界紅酒，溫暖微涼秋夜。"
+        }
+      ],
+      "insiderTip": "十一月務必至少設一次 6:15 的鬧鐘——薄霧、火紅落羽松與初昇金陽同時灑落 60 公尺無邊際泳池，是涵碧樓全年最經典的絕美瞬間。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "澄明冷冽冬日（11°C–20°C、低降雨），深紅落羽松、清晨白霧恆溫泳池與水社、伊達邵跨年雙主場煙火令人難忘。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "十二月的涵碧半島清冷高雅：濱湖落羽松進入最深沉濃烈的紅褐色調，清晨 28°C 恆溫無邊際泳池在 11°C 空氣中升騰如仙境；壓軸的 12 月 31 日午夜更由水社與伊達邵雙碼頭同步施放跨年煙火，半島視野堪稱全台無雙。",
+      "oneTimeEvents": [
+        {
+          "title": "日月潭水社、伊達邵雙主場跨年煙火秀",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "跨年午夜於湖面兩端同步施放高空煙火，涵碧樓半島陽台可將雙側倒影盡收眼底。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬晨 7 點霧中恆溫無邊際泳池晨泳",
+          "scope": "on-property",
+          "detail": "在清冽冬日躍入溫暖的 60 公尺深色泳池，置身飄渺水氣中凝望對岸層疊青山甦醒。"
+        },
+        {
+          "title": "跨年夜星光晚宴與私密陽台雙碼頭倒數煙火",
+          "scope": "on-property",
+          "detail": "手舉香檳於專屬湖景露台迎接新年鐘聲，無死角飽覽雙碼頭煙火照亮整座潭心。"
+        },
+        {
+          "title": "金龍山冬日低海拔琉璃光日出與雲海攝影",
+          "scope": "concierge-access",
+          "detail": "黎明前驅車 20 分鐘登上台灣三大日出聖地之一的魚池金龍山，守候十二月機率最高的翻湧雲海與村落琉璃光。"
+        }
+      ],
+      "insiderTip": "跨年檔期須提前 4 至 6 個月預訂；若選在 12 月 1 至 20 日平日造訪，既能獨享深紅落羽松與清澈琉璃光日出，房價與人潮也從容許多。"
+    }
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "hotelId": 352,
+  "hotelName": "Regent Taipei",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Anchoring Taipei's diplomatic and fashion boulevard along leafy Zhongshan North Road, Regent Taipei is Taiwan's quintessential culinary-and-luxury powerhouse—housing the Michelin-recognized Silks House (famed for tableside Australian lobster-rice soup and autumn crab), Robin's Grill & Teppanyaki, Taipei's legendary Brasserie buffet, Regent Galleria high-fashion boutiques, and a rooftop heated pool hosting open-air cinema nights. Step directly outside into Chifeng Street's indie-design alleys, SPOT-Taipei Film House, MoCA Taipei, and Ningxia Night Market.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool winter drizzle (13°C–19°C, moderate rain) rewards Regent's legendary indoor culinary empire—from Silks House lobster-rice soup to Regent's award-winning beef noodles—minutes from Dihua Street.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "January surrounds Regent Taipei with vintage Taipei charm: Zhongshan North Road's camphor trees frame quiet misty sidewalks leading straight to Dihua Street's bustling Lunar New Year dry-goods market (10 minutes west), while inside guests warm up over Silks House's sizzling Western Australian lobster crispy-rice broth and Azie's renowned Champion Beef Noodle Soup.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Silks House (Jinghua Xuan) Tableside Lobster Crispy-Rice Soup & Cantonese Classics",
+          "scope": "on-property",
+          "detail": "Watch chefs pour steaming golden crustacean broth over toasted puffed rice and sweet Western Australian lobster at one of Taipei's hardest-to-book Cantonese tables."
+        },
+        {
+          "title": "Pre-Lunar New Year Dihua Street & Ningxia Night Market Heritage Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes west to browse historic Dadaocheng dry-goods arcades by day, then taste Michelin Bib Gourmand taro balls and oyster omelets at Ningxia Night Market after dusk."
+        },
+        {
+          "title": "Wellspring Spa Four-Hand Balinese Warm-Stone Ritual",
+          "scope": "on-property",
+          "detail": "Retreat to the top-floor spa sanctuary for deeply warming aromatic treatments overlooking misty Zhongshan Park before dipping into the heated rooftop pool."
+        }
+      ],
+      "insiderTip": "Book a Tai Pan Residence & Club room on floors 18–19 for 24-hour butler service, quiet private check-in, and access to Taipei's coziest all-day library lounge—an oasis above the lively lobby."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Festive late-winter air (14°C–20°C, moderate rain) fills Zhongshan North Road with Lunar New Year reunion feasts, Lantern Festival strolls, and Taipei's renowned pastry-chef collaborations.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "February puts Regent Taipei at the center of Taiwan's festive culinary calendar: Taiwanese families flock for Regent's famous takeaway and dine-in Lunar New Year banquets, Regent Galleria launches spring couture trunks, and historic Zhongshan Park next door blooms with early crimson cherry trees alongside Taipei Lantern Festival installations.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year Banquets & Taipei Lantern Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "Major holiday dining at Silks House and Robin's; nearby Zhongshan and Ximending glow with lantern art."
+        },
+        {
+          "title": "Taipei International Book Exhibition",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "Direct Red Line MRT access from Zhongshan Station (5-minute walk from Regent)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Robin's Teppanyaki Winter Wagyu & Flambéed Dessert Counter",
+          "scope": "on-property",
+          "detail": "Take a seat at Taipei's beloved heritage teppanyaki institution for seared Miyazaki strip loin, buttery Hokkaido scallops, and interactive tableside crêpes."
+        },
+        {
+          "title": "SPOT-Taipei Film House (Former 1926 US Ambassador's Residence)",
+          "scope": "nearby-cultural",
+          "detail": "Walk 4 minutes to this luminous white neo-classical mansion tucked behind banyan trees for art-house cinema, independent Taiwanese design books, and courtyard coffee."
+        },
+        {
+          "title": "Linsen North Road 'Tiaotong' Japanese Izakaya & Showa-Era Alley Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step just east of Regent into Taipei's atmospheric former Japanese-era residential grid—famed for unagi-don specialists, yakitori counters, and nostalgic vinyl bars."
+        }
+      ],
+      "insiderTip": "Explore Regent's famed 'Regent Academy' culinary tours—the concierge arranges guided Tiaotong Japanese-heritage food walks and bespoke Taipei market tastings exclusively for guests."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, walkable spring days (16°C–22°C, moderate rain) make Chifeng Street's indie boutiques, Taipei Rose Garden, and Regent's rooftop cinema nights shine.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "March brings Taipei's most stylish neighborhood strolls right to Regent's doorstep: neighboring Chifeng Street—once a gritty auto-parts alley—hums with sunlit Japanese-style kissaten cafés, ceramic ateliers, and indie fashion labels, while 10 minutes north Taipei Rose Garden erupts in 800 rose varieties.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chifeng Street Indie Design, Vintage Fashion & Artisan Bakery Walk",
+          "scope": "nearby-cultural",
+          "detail": "Wander 5 minutes west through Taipei's trendiest creative enclave—discovering handmade leather studios, matcha dessert salons, and architectural bookstores."
+        },
+        {
+          "title": "Rooftop Heated Pool & Starry 'City Cinema' Evening Screening",
+          "scope": "on-property",
+          "detail": "Float or lounge poolside high above Zhongshan North Road as Regent projects classic films under mild 19°C spring skies."
+        },
+        {
+          "title": "Azie Grand Atrium Champion Beef Noodle Soup & Live Classical Strings",
+          "scope": "on-property",
+          "detail": "Order Taipei's celebrated International Beef Noodle Festival champion bowl (braised or clear broth) beneath soaring glass skylights."
+        }
+      ],
+      "insiderTip": "Request a Park-Facing Room overlooking Linsen and Kang-Le Parks—you enjoy rare uninterrupted green treetop vistas in central Taipei and whisper-quiet nights."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy spring breezes (19°C–26°C, moderate rain) pair effortless Zhongshan–Dadaocheng cultural walks with MoCA Taipei exhibitions and Robin's spring charcoal-grill feasts.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "April is pure urban delight around Zhongshan: mild 24°C days link Museum of Contemporary Art (MoCA Taipei), Dalongdong Baoan Temple's lively spring opera festival, and Dadaocheng's riverside tea merchants—with Regent's eight restaurants ready to anchor every meal.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Museum of Contemporary Art (MoCA Taipei) & Historic 1921 Red-Brick Courtyard",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south to Taiwan's pioneering contemporary art museum housed inside a beautifully preserved Japanese colonial elementary school."
+        },
+        {
+          "title": "Robin's Grill Charcoal-Seared Ribeye & Taipei's Famous Salad Bar",
+          "scope": "on-property",
+          "detail": "Pair prime dry-aged steaks with Robin's legendary organic Taiwanese vegetable salad bar and artisanal dessert table."
+        },
+        {
+          "title": "Dadaocheng Heritage Tea Merchants & Xiahai City God Temple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Follow the scent of charcoal-roasted oolong along historic Guisui and Dihua streets, stopping at Taipei's beloved matchmaking shrine."
+        }
+      ],
+      "insiderTip": "Use Regent's direct access to the Red and Green MRT lines at Zhongshan Station (5-minute walk)—linking you seamlessly to Taipei 101, Beitou hot springs, Ximending, and Chiang Kai-shek Memorial Hall."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Early plum-rain clouds (22°C–29°C, high rain) highlight Regent Galleria's rain-free luxury shopping, guest Michelin chef pop-ups, and Taipei Dangdai art week.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "May brings Taipei Dangdai Art Fair and frequent spring showers—making Regent Taipei's extraordinary indoor ecosystem shine: underground Regent Galleria houses Chanel, Hermès, Bulgari, and Harry Winston right beneath Taiwan's most vibrant lineup of celebrity-chef pop-ups and pastry collaborations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Regent Galleria Private Luxury Styling & Michelin Guest-Chef Pop-Up",
+          "scope": "on-property",
+          "detail": "Browse Taipei's premier luxury-boutique arcade without stepping into May rain, and check Regent's famed monthly international star-chef or patisserie residency."
+        },
+        {
+          "title": "Mihan Honke (Sanfan Benjia) Japanese Shabu-Shabu & Sukiyaki Lunch",
+          "scope": "on-property",
+          "detail": "Warm up during spring drizzle inside Regent's refined underground Japanese hot-pot sanctuary featuring marbled wagyu and tender Taiwanese spring bamboo."
+        },
+        {
+          "title": "Taipei Fine Arts Museum & Zhongshan Linear Park Rain-Break Walk",
+          "scope": "nearby-cultural",
+          "detail": "Hop two MRT stops north to TFAM for bold contemporary exhibitions, pausing at shaded cafés along Zhongshan's landscaped promenade."
+        }
+      ],
+      "insiderTip": "Check Regent Taipei's rotating international pastry-chef and Michelin guest-chef pop-up calendar before you arrive—Regent brings world-famous Tokyo, Seoul, and Paris chefs more frequently than any hotel in Taiwan."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid summer onset (25°C–32°C, high rain) showcases Brasserie's famed seafood buffet, rooftop summer twilight swims, and Keelung River Dragon Boat energy.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "June sets summer energy in motion across Regent: families and food lovers pack the iconic Brasserie buffet for summer seafood and seasonal mango desserts, Silks House releases coveted Dragon Boat rice dumplings, and the rooftop pool turns into a breezy open-air sunset lounge above Zhongshan.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei International Dragon Boat Festival (Dajia Riverside)",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "Easily reached 15 minutes north along the Keelung River."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Brasserie (Bailiting) Legendary Seafood & Seasonal Mango Buffet",
+          "scope": "on-property",
+          "detail": "Experience Taipei's most famous luxury hotel buffet—live sashimi counters, freshly seared steaks, and towering June Irwin mango desserts."
+        },
+        {
+          "title": "Twilight Swim & Open-Air Movie Night at the Rooftop Pool",
+          "scope": "on-property",
+          "detail": "Cool down high above humid Zhongshan streets as dusk breezes sweep across the pool deck."
+        },
+        {
+          "title": "Huashan 1914 Creative Park Summer Exhibitions & Indie Cinema",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute ride to Taipei's historic 1914 sake-winery turned cultural complex for air-conditioned design shows and SPOT-Huashan film screenings."
+        }
+      ],
+      "insiderTip": "Brasserie buffet (especially weekend afternoon tea and dinner) is legendary among Taipei locals—reserve your seating at least 2–3 weeks in advance even as an in-house guest."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Steamy summer heat (26°C–34°C, high rain) makes Regent's proximity to Dadaocheng's weekly summer river fireworks and air-conditioned dining powerhouse effortless.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "July places Regent Taipei just 10 minutes from Taipei's hottest summer attraction: the Dadaocheng Summer Festival along the Tamsui River, with weekly Wednesday night fireworks, craft-beer shipping-container bars, and warm river breezes—paired with Regent's famous chilled mango snow ice and cool indoor luxury.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dadaocheng Wharf Wednesday Summer Fireworks & Pier 5 Night Breeze",
+          "scope": "nearby-cultural",
+          "detail": "Head 10 minutes west at sunset for local craft brews, riverside music, and dazzling reflections of July fireworks across the Tamsui River."
+        },
+        {
+          "title": "Silks House Summer Cooling Cantonese Winter-Melon & Crispy Duck",
+          "scope": "on-property",
+          "detail": "Escape 34°C humidity for delicate carved winter-melon seafood soup and Silks House's crisp roast duck carved tableside."
+        },
+        {
+          "title": "Tiaotong Late-Night Japanese Unagi & Highball Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Wait until 8:30 PM when temperatures ease to savor charcoal-grilled freshwater eel at historic neighborhood legends like Fei Qian Wu or Kyoto-style izakayas."
+        }
+      ],
+      "insiderTip": "July summer family packages at Regent often bundle complimentary children's creative workshops and rooftop cinema access—check direct booking perks if traveling with family."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat and typhoon-watch period (26°C–34°C, high rain) shine for Regent's vast indoor dining-and-shopping complex and Dadaocheng's Qixi Valentine fireworks.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "August culminates in Taipei's grand Qixi Valentine's fireworks finale at nearby Dadaocheng Wharf, while afternoon tropical storms turn Regent's expansive indoor realm—eight restaurants, Regent Galleria boutiques, and Wellspring Spa—into an effortless, rain-proof playground.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Qixi Valentine's Fireworks Finale & Robin's Romantic Teppan Dinner",
+          "scope": "on-property",
+          "detail": "Pair sizzling wagyu and lobster teppanyaki with a short twilight taxi to Dadaocheng's grand Qixi riverfront fireworks show."
+        },
+        {
+          "title": "Rainy-Afternoon Wellspring Spa Herbal Compress & Sauna Reset",
+          "scope": "on-property",
+          "detail": "Unwind inside Balinese-inspired private spa suites while summer rain sweeps across Zhongshan North Road."
+        },
+        {
+          "title": "National Taiwan Museum & Dadaocheng Covered Arcades Heritage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Taipei's 1908 neo-classical natural history museum and covered baroque shophouse corridors without getting caught in midday showers."
+        }
+      ],
+      "insiderTip": "Use Regent's underground connection to Regent Galleria and neighboring Shin Kong Mitsukoshi Nanxi (5 minutes away) to navigate Zhongshan's shopping district smoothly during August squalls."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Softening late-summer humidity (24°C–31°C, moderate rain) ushers in Regent's iconic pineapple-custard mooncakes, cooler Ningxia market nights, and Taipei's quiet autumn pivot.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September brings mellow shoulder-season elegance to Zhongshan: Regent unveils its prized Mid-Autumn Phoenix-Pastry & Cantonese mooncake collections, evening breezes cool Ningxia Night Market and Chifeng Street, and Tai Pan Club rooms offer relaxed availability.",
+      "oneTimeEvents": [
+        {
+          "title": "Mid-Autumn Artisanal Mooncakes & Rooftop Moon Viewing",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Enjoy Regent's famed Mid-Autumn pastries and crisp autumn skies from the rooftop terrace."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Regent Mid-Autumn Mooncake & Phoenix-Pastry Tasting at Gallery Lounge",
+          "scope": "on-property",
+          "detail": "Sample Regent's beloved flaky salted-egg-yolk pineapple pastries and Cantonese lotus mooncakes paired with roasted oolong beneath live piano music."
+        },
+        {
+          "title": "Ningxia Night Market Michelin Bib Gourmand Evening Food Tour",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes west as September temperatures ease to taste Liu Yu Zi fried taro balls, Fang Chia shredded chicken rice, and warm peanut soup."
+        },
+        {
+          "title": "Tai Pan Lounge Evening Champagne & Taipei Skyline Reading",
+          "scope": "on-property",
+          "detail": "Wind down over curated single malts, canapés, and hushed butler service high above Zhongshan's illuminated avenues."
+        }
+      ],
+      "insiderTip": "Regent's signature 'Phoenix Pastry' (salted-egg-yolk pineapple cake) sold at the 1F Regent Gift Shop makes Taiwan's most crowd-pleasing luxury edible souvenir."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, breezy autumn perfection (21°C–27°C, moderate rain) launches Silks House's legendary autumn crab feasts alongside Art Taipei and vibrant Zhongshan street life.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "October turns Silks House into Taipei's hottest dining reservation: Hong Kong culinary director Wu Hai-ming unveils prized seasonal Wanli flower crab, hairy crab, and fragrant sand-ginger delicacies—perfectly timed with crisp 23°C strolling weather through Chifeng Street and Zhongshan's flourishing café scene.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Silks House Autumn Crab Extravaganza (Taiwanese Wanli Crab & Hairy Crab)",
+          "scope": "on-property",
+          "detail": "Experience Taipei's finest Cantonese crab craftsmanship—from flower crab steamed with aged Huadiao and chicken oil to crab-roe rice soup."
+        },
+        {
+          "title": "Dadaocheng International Festival of Arts (Tua-Tiu-Tiann)",
+          "scope": "nearby-cultural",
+          "detail": "Every October, historic 1920s Dadaocheng stages nostalgic roaring-twenties parades, vintage dress strolls, and avant-garde theater inside old tea warehouses 10 minutes away."
+        },
+        {
+          "title": "Beitou Hot Spring Festival Hop Straight Up the Red Line MRT",
+          "scope": "nearby-cultural",
+          "detail": "Board at Zhongshan Station for a seamless 25-minute ride north into Beitou's autumn hot-spring parades and volcanic valleys."
+        }
+      ],
+      "insiderTip": "Don't miss the Dadaocheng International Festival of Arts (Tua-Tiu-Tiann) in October—hundreds of locals dress in 1920s cheongsams and suits for a joyful vintage parade just 10 minutes west of Regent."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, invigorating late-autumn air (18°C–24°C, moderate rain) brings Golden Horse Film Festival energy to nearby SPOT-Taipei, peak Japanese-style hot pot, and crisp sightseeing.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "November pulses with cinematic elegance right around Regent: neighboring SPOT-Taipei Film House and Zhongshan's historic cinemas screen Golden Horse Film Festival premieres, cool 18°C evenings make Mihan Honke's wagyu sukiyaki irresistible, and Regent's iconic three-story Atrium Christmas Tree lights up in late November.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Golden Horse Film Festival Screenings & SPOT-Taipei Film House Discussion",
+          "scope": "nearby-cultural",
+          "detail": "Walk 4 minutes to catch acclaimed Asian art-house cinema and browse Taiwan's finest film-book collection inside the historic white ambassador's mansion."
+        },
+        {
+          "title": "Mihan Honke Autumn-Winter Wagyu Sukiyaki & Matsutake Shabu-Shabu",
+          "scope": "on-property",
+          "detail": "Savor melt-in-the-mouth Japanese wagyu dipped in organic Taiwanese egg yolk inside Regent's refined underground Japanese sanctuary."
+        },
+        {
+          "title": "Regent Iconic Three-Story Atrium Christmas Tree Lighting Ceremony",
+          "scope": "on-property",
+          "detail": "Witness a beloved 30-year Taipei holiday tradition as Regent illuminates its soaring 15-meter European Christmas tree inside the grand glass atrium."
+        }
+      ],
+      "insiderTip": "Late November brings Regent's famous Atrium Christmas Tree lighting—book an upper-atrium Gallery Lounge afternoon tea table for festive choral performances and sparkling views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brisk, festive holiday glow (15°C–21°C, moderate rain) fills the soaring 15-meter Christmas tree atrium with choral cheer, roasted-turkey banquets, and vibrant Zhongshan lights.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December is Regent Taipei's nostalgic high point: the towering three-story Christmas tree sparkling at the heart of Azie Atrium is one of Taipei's most cherished winter landmarks, Zhongshan Linear Park glows with holiday light tunnels, and Silks House and Robin's host spirited year-end celebrations.",
+      "oneTimeEvents": [
+        {
+          "title": "Regent Taipei Iconic 15-Meter Christmas Tree & Year-End Gala",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Daily holiday ambiance beneath Taipei's most famous indoor Christmas tree, culminating in festive New Year's Eve buffets and countdown toasts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Holiday Champagne & Festive Roast Dinner Beneath the 15-Meter Christmas Tree",
+          "scope": "on-property",
+          "detail": "Dine in Azie Atrium or Robin's Grill surrounded by glittering holiday ornaments, live string quartets, and warm spiced mulled wine."
+        },
+        {
+          "title": "Zhongshan Linear Park Winter Light Walk & Chifeng Street Holiday Markets",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 5 minutes through twinkling fairy-lit boulevards packed with indie gift pop-ups, artisan candles, and hot chocolate stalls."
+        },
+        {
+          "title": "Winter Solstice Warm Sesame Tangyuan & Silks House Roast Goose",
+          "scope": "on-property",
+          "detail": "Embrace Taipei's beloved mid-winter culinary comforts on crisp 15°C evenings without braving crowds."
+        }
+      ],
+      "insiderTip": "Take the direct Red Line MRT from Zhongshan Station straight to Taipei 101 if heading to the New Year's Eve countdown—and pack comfortable walking shoes since Xinyi roads close to taxis after 8:00 PM."
+    }
+  }
+}

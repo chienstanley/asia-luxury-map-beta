@@ -1,0 +1,417 @@
+{
+  "hotelId": 74,
+  "hotelName": "Arcana Izu (Arcana Izu)",
+  "city": "伊豆",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "隱身於湯島狩野川畔林間的16間套房美食旅宿，Arcana Izu 將每間套房的私人露天風呂與以伊豆山海食材打造的法式料理相結合；山谷景致在春日花木與深秋紅葉時節最為動人，夏季梅雨則營造幽靜煙雨氛圍。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "0～9°C清冽晴朗的山谷空氣適合溪畔露天風呂與冬季法式饗宴，且冬日人潮較少。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "開放式廚房吧台餐廳獻上駿河灣冬鮮、伊豆柑橘與天城野味（Gibier），並搭配酒窖陳年法國佳釀；狩野川溪水在熱氣蒸騰的私人檜木浴池下方奔流。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開放式廚房法式晚宴",
+          "scope": "on-property",
+          "detail": "於溪畔吧台前近賞主廚現作多道冬季伊豆法式料理。"
+        },
+        {
+          "title": "溪畔露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在湯島天然泉湯中聆聽狩野川潺潺水聲。"
+        },
+        {
+          "title": "淨蓮瀑布冬日散步",
+          "scope": "nearby-cultural",
+          "detail": "前往約10分鐘車程外，造訪25公尺高的玄武岩瀑布與湧泉山葵梯田。"
+        }
+      ],
+      "insiderTip": "全館採成人取向且刻意不設電視與時鐘，建議攜帶愛書享受慢調冬日午後。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "1～10°C涼爽乾燥天氣結合溪畔泡湯與伊豆半島早開河津櫻行程。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "往南車程約35分鐘的河津自二月中旬起迎來八千株深粉紅河津櫻綻放；回到館內，冬季松露、甘甜根菜與在地鹿肉構成法式品嚐菜單亮點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "河津櫻一日遊",
+          "scope": "nearby-cultural",
+          "detail": "翻越天城山隘南下，造訪日本最具代表性的早開櫻花祭典。"
+        },
+        {
+          "title": "套房水療與泡湯午後",
+          "scope": "on-property",
+          "detail": "將房內芳療按摩與俯瞰靜謐林景的長湯結合。"
+        }
+      ],
+      "insiderTip": "線上預約通常提前3個月開放，電話或電子郵件則可提前6個月洽詢，二月河津櫻週末建議及早聯絡。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～14°C溫和氣溫與初萌林木綠意，在四月高峰前營造安靜且重美食的理想時節。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "春筍、山菜與駿河灣櫻花蝦為法式品嚐菜單注入春意；溫和晨間亦適合在溪畔享用現烤麵包與在地食材早餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "早春伊豆法式品嚐與美酒佐餐",
+          "scope": "on-property",
+          "detail": "以法式烹調手法演繹細緻春草、現磨山葵與駿河灣海味。"
+        },
+        {
+          "title": "天城舊隧道與森林散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪川端康成《伊豆的舞孃》背景所在的歷史石造隧道與青苔杉木步道。"
+        }
+      ],
+      "insiderTip": "若想在露天風呂中獲得更開闊的河景與潺潺水聲，可優先挑選河景套房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～18°C舒適春日帶來狩野川沿岸山櫻綻放與鮮活當令法式料理。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月上旬至中旬，野生山櫻點綴湯島山谷與鄰近修善寺，溪畔餐廳敞開窗扉迎來清爽春風。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "溪畔法式早餐與烘焙點心",
+          "scope": "on-property",
+          "detail": "俯瞰初綻山林，以多道式法式早餐展開春晨。"
+        },
+        {
+          "title": "修善寺賞櫻與竹林行程",
+          "scope": "nearby-cultural",
+          "detail": "驅車約20分鐘北上，沿著櫻花夾道的桂川散步。"
+        }
+      ],
+      "insiderTip": "可搭乘新幹線至三島站，轉乘伊豆箱根鐵道至修善寺站後再搭約20分鐘計程車抵達。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～22°C明亮新綠與溫和氣溫，在五月黃金週車潮過後呈現蔥蘢森林秘境。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "天城群山染上五月新綠，狩野川溪水清澈迎來香魚季，露台休憩與露天泡湯皆十分寫意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "翠綠林間露台泡湯",
+          "scope": "on-property",
+          "detail": "在五月新綠與鳥鳴環繞的溪畔享受泡湯時光。"
+        },
+        {
+          "title": "伊豆山葵梯田參訪",
+          "scope": "nearby-cultural",
+          "detail": "於春綠最盛之際走訪湯島湧泉石砌山葵田。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月平日以享較高私密性與用餐彈性。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "16～24°C梅雨使戶外行程較受限，但湯島晚間螢火蟲祭典為夏夜添彩。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月上旬至中旬，距飯店數分鐘的出合橋一帶舉行天城螢火蟲祭，成千上萬源氏螢火蟲於狩野川畔飛舞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "出合橋螢火蟲觀賞散步",
+          "scope": "nearby-cultural",
+          "detail": "晚餐後步行至河川交會處，欣賞六月發光的螢火蟲。"
+        },
+        {
+          "title": "雨霧山林溫泉療癒時光",
+          "scope": "on-property",
+          "detail": "在有頂浴池露台欣賞雨中林木與升騰溪霧。"
+        }
+      ],
+      "insiderTip": "前往河畔賞螢步道時建議穿著防水鞋履。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "20～28°C高濕度與夏雨讓正午走動略顯悶熱，但林蔭河谷仍較東京涼爽。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "夏季法式菜單凸顯香甜狩野川香魚、冰涼時蔬清湯與伊豆海鮮，並搭配清冽白酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季香魚與駿河灣法式晚宴",
+          "scope": "on-property",
+          "detail": "以河川香魚與在地旬味食材細品夏日法式料理。"
+        },
+        {
+          "title": "瀑布水霧清涼散步",
+          "scope": "nearby-cultural",
+          "detail": "於溫暖七月晨間感受淨蓮瀑布帶來的清涼水氣。"
+        }
+      ],
+      "insiderTip": "夏季傍晚請將露台紗門關緊，避免溪谷昆蟲靠近燈光。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "21～29°C暑氣、盂蘭盆節車流與颱風風險限制戶外舒適度，適合以林間靜休為主。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "茂密山林與潺潺溪水為湯島帶來天然蔭涼，入夜後星空格外清朗，適合從容享用多道式法式晚餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星光溪畔露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "待入夜山風吹涼山谷後，於私人浴池中放鬆。"
+        },
+        {
+          "title": "侍酒師香檳與夏旬品嚐",
+          "scope": "on-property",
+          "detail": "於開放式廚房吧台以冰涼香檳搭配夏日伊豆食材。"
+        }
+      ],
+      "insiderTip": "全館僅16間套房，八月盂蘭盆節檔期建議提前6個月以電子郵件洽詢。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "18～25°C處於颱風季且仍有餘溫，但人潮較少且九月下旬迎來初秋菇蕈。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月下旬氣溫轉涼，廚房逐步加入初秋菇蕈、無花果與較濃郁醬汁，並迎來秋季開啟的伊豆伊勢龍蝦。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋法式品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品味秋林菇蕈與現撈伊豆伊勢龍蝦的季節轉換。"
+        },
+        {
+          "title": "慢步調水療與閱讀住宿",
+          "scope": "on-property",
+          "detail": "於九月清幽平日，在無電視干擾的溪畔套房中徹底放空。"
+        }
+      ],
+      "insiderTip": "出發前三日請留意伊豆天候預報，颱風豪雨可能使狩野川水位暫時升高。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "12～20°C清爽舒適的秋日帶來極致秋旬饗宴與理想泡湯天氣，並避開十一月高峰人潮。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月迎來伊豆伊勢龍蝦、野菇、栗子與天城野味等秋旬食材，涼爽夜晚讓溪畔熱湯格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋收吧台晚宴",
+          "scope": "on-property",
+          "detail": "近賞主廚烹調當令伊勢龍蝦與秋菇，並搭配勃根地佳釀。"
+        },
+        {
+          "title": "天城森林健行",
+          "scope": "nearby-cultural",
+          "detail": "於溫和秋氣中走訪天城山隘周邊清爽杉木步道。"
+        }
+      ],
+      "insiderTip": "十月兼顧極致秋旬料理、清爽泡湯與較順暢的伊豆路況。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "7～16°C乾爽秋日搭配火紅與金黃紅葉，讓狩野川山谷化為動人秋景。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "紅葉染紅狩野川沿岸與鄰近修善寺自然公園（十一月中旬至十二月上旬），玻璃帷幕餐廳與露天浴池皆框入鮮明秋色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "紅葉溪畔泡湯體驗",
+          "scope": "on-property",
+          "detail": "在熱湯中看著紅黃楓葉隨狩野川水流飄過。"
+        },
+        {
+          "title": "修善寺紅葉林行程",
+          "scope": "nearby-cultural",
+          "detail": "驅車約20分鐘北上，漫步於千株火紅楓樹之間。"
+        }
+      ],
+      "insiderTip": "十一月中旬至下旬建議提前6個月以電子郵件預約，並盡量安排平日以避開國道414號週末車潮。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～11°C乾爽冬日讓十二月初仍留有谷底紅葉，並獻上安靜林間的節慶法式饗宴。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "十二月上旬溪谷避風處常仍留有秋楓餘韻，隨後迎來清冽冬寂；節慶菜單聚焦冬鮮海味、松露與佳釀。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "節慶冬日法式品嚐晚宴",
+          "scope": "on-property",
+          "detail": "搭配精選法國酒款，享用駿河灣冬鮮與松露美饌迎佳節。"
+        },
+        {
+          "title": "清冽冬晨泡湯與早餐",
+          "scope": "on-property",
+          "detail": "於熱氣露天風呂暖身後，從容享用溪畔法式早餐。"
+        }
+      ],
+      "insiderTip": "十二月一日至十五日是房價較平穩且氛圍安靜的時段，可避開年底最後一週假期溢價。"
+    }
+  }
+}

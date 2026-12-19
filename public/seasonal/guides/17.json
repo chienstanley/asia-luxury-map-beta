@@ -1,0 +1,493 @@
+{
+  "hotelId": 17,
+  "hotelName": "Bellustar Tokyo, a Pan Pacific Hotel",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Rising across floors 39–47 of Tokyu Kabukicho Tower in Shinjuku, Bellustar Tokyo pairs panoramic 7-meter floor-to-ceiling windows and five 47th-floor sky penthouses with Restaurant Bellustar, Teppan Ten-yu, Sushi JIN-È, Bar Bellustar, and SPA sunya. Its serene sky-high sanctuary peaks during spring sakura in nearby Shinjuku Gyoen and crisp autumn foliage, while dry winter skies reveal razor-sharp Mt. Fuji views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver the year's clearest views of snow-capped Mt. Fuji from the 45th floor alongside calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-capped Mt. Fuji directly from west-facing suites and 45th-floor dining rooms. SPA sunya offers its seasonal Holiday Gift therapist bath-salt collections through January 31, while Hanazono Shrine (10 minutes away) welcomes New Year Hatsumode visitors.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "45th-Floor French Tasting at Restaurant Bellustar",
+          "scope": "on-property",
+          "detail": "Dine in the intimate 36-seat sky restaurant overlooking Shinjuku's crystal-clear winter nightscape."
+        },
+        {
+          "title": "SPA sunya Sky-High Botanical Treatment",
+          "scope": "on-property",
+          "detail": "Unwind 45 floors up with Japanese seasonal botanical therapies and panoramic winter skyline views."
+        },
+        {
+          "title": "Hanazono Shrine Winter Hatsumode Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east to Shinjuku's historic vermilion shrine for quiet winter prayers."
+        }
+      ],
+      "insiderTip": "Request a west-facing Studio or Corner Suite in winter for unobstructed sunrise-to-sunset views of snow-capped Mt. Fuji."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) maintain peak Mt. Fuji clarity and offer the year's easiest reservations at 45th-floor Teppan Ten-yu and Sushi JIN-È.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Bar Bellustar crafts artisanal Japanese-botanical winter cocktails overlooking sparkling Shinjuku, while Sushi JIN-È showcases peak winter Toyosu seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Omakase at Sushi JIN-È",
+          "scope": "on-property",
+          "detail": "Savor seasonal Edomae sushi crafted live 45 floors above Kabukicho's neon glow."
+        },
+        {
+          "title": "Craft Cocktails at Bar Bellustar",
+          "scope": "on-property",
+          "detail": "Reserve a window-side sofa to watch crisp winter twilight settle over western Tokyo."
+        }
+      ],
+      "insiderTip": "Note that Bellustar Tokyo does not have a swimming pool; focus on SPA sunya treatments and in-room skyline soaking tubs."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Shinjuku Gyoen National Garden and Kanda River.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's 1,000+ cherry trees burst into bloom in late March (a 15-minute walk or 5-minute taxi south), while Restaurant Bellustar introduces vibrant spring Japanese-French tasting courses.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Dawn Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at 9:00 AM opening to stroll beneath dozens of blooming cherry tree varieties."
+        },
+        {
+          "title": "Spring Wagyu Teppanyaki at Teppan Ten-yu",
+          "scope": "on-property",
+          "detail": "Watch chefs grill prime Japanese beef and spring mountain vegetables against panoramic views."
+        }
+      ],
+      "insiderTip": "Reserve Shinjuku Gyoen timed-entry tickets online ahead of late-March and early-April weekends."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak late-blooming Yaezakura cherry blossoms in Shinjuku Gyoen alongside serene 45th-floor afternoon teas.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Double-petalled Yaezakura cherry trees extend blossom viewing in Shinjuku Gyoen well into mid-April, while Bellustar's sky-high perch keeps you blissfully insulated from street-level Kabukicho energy.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Weekend Afternoon Tea at Bar Bellustar",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal spring pastries and Japanese teas framed by soaring 7-meter windows."
+        },
+        {
+          "title": "Omoide Yokocho & Golden Gai Evening Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore Shinjuku's atmospheric lantern-lit alleyways just 5 minutes on foot in mild spring air."
+        }
+      ],
+      "insiderTip": "Use the direct Airport Limousine Bus stop at the base of Tokyu Kabukicho Tower for effortless luggage-free transit to Haneda or Narita."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery across Meiji Shrine and Shinjuku Gyoen's rose garden once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's French Formal Garden blooms with over 100 varieties of fragrant spring roses in mid-May, while mild evenings invite strolling Shinjuku's historic jazz kissa and cocktail bars.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Spring Rose Garden",
+          "scope": "nearby-cultural",
+          "detail": "Wander fragrant rose beds in mild 22°C sunshine before returning to your sky-high sanctuary."
+        },
+        {
+          "title": "Meiji Jingu & Yoyogi Forest Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi south to walk Tokyo's sacred evergreen forest in fresh May air."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm dining rooms and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season clouds and high humidity (19 to 26°C, high rain) frequently veil the 45th-floor windows in mist, favoring indoor spa treatments and Kabukicho entertainment downstairs.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Atmospheric rain clouds drift past your 7-meter windows while Tokyu Kabukicho Tower's cinema, theater, and food hall downstairs keep rainy days effortlessly entertaining.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SPA sunya Rainy-Day Ritual",
+          "scope": "on-property",
+          "detail": "Retreat to the 45th-floor sky spa for bespoke Japanese aromatherapy and quiet mist views."
+        },
+        {
+          "title": "109 Cinemas Premium Shinjuku",
+          "scope": "nearby-cultural",
+          "detail": "Take the elevator down inside the same tower for Ryuichi Sakamoto-engineered acoustics and luxury seating."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing upgrades to high-floor Corner Suites noticeably easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make daytime Shinjuku exploring grueling, favoring air-conditioned sky dining and evening cocktails.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled summer seafood courses at Restaurant Bellustar and Sushi JIN-È offer cool sky-high refuge above Shinjuku's humid summer streets.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Cocktails at Bar Bellustar",
+          "scope": "on-property",
+          "detail": "Cool down 45 floors up with chilled seasonal fruit cocktails and dazzling neon panoramas."
+        },
+        {
+          "title": "Isetan Shinjuku Depachika Food Hall",
+          "scope": "nearby-cultural",
+          "detail": "Explore Tokyo's premier luxury food hall 10 minutes away in air-conditioned comfort."
+        }
+      ],
+      "insiderTip": "Use taxis directly from the tower's private Bellustar arrival entrance during midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make midday outdoor walks exhausting, turning the 39th–47th floors into a quiet sky-high retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dramatic summer thunderstorms light up the Kanto Plain from your panoramic windows while the soundproofed upper floors remain blissfully hushed.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Room Breakfast & Sky-High Lounging",
+          "scope": "on-property",
+          "detail": "Enjoy leisurely mornings beside your 7-meter windows before midday heat peaks."
+        },
+        {
+          "title": "Summer Teppanyaki at Teppan Ten-yu",
+          "scope": "on-property",
+          "detail": "Savor chilled white wines and seared Japanese beef in cool 45th-floor comfort."
+        }
+      ],
+      "insiderTip": "Book a Penthouse Suite on the 47th floor if traveling with family for private butler service and exclusive Tenku Lounge access."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable visibility, though autumn harvest menus and museum exhibitions begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Post-typhoon September evenings occasionally yield dazzling sunset clarity over western Tokyo, while Restaurant Bellustar transitions to early-autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn French Dinner at Restaurant Bellustar",
+          "scope": "on-property",
+          "detail": "Savor seasonal Japanese-French courses paired with cellar wines 45 floors up."
+        },
+        {
+          "title": "SOMPO Museum of Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to view Van Gogh's 'Sunflowers' on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Monitor typhoon advisories if planning day trips to Hakone or Kawaguchiko from nearby Shinjuku Station."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) restores clear western horizons toward Mt. Fuji and makes exploring Shinjuku and Meiji Shrine effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October mornings frequently reveal Mt. Fuji's first snow dusting from the 45th floor, while Shinjuku Gyoen's autumn rose garden blooms in mild 20°C sunshine.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Golden-Hour Sushi at Sushi JIN-È",
+          "scope": "on-property",
+          "detail": "Enjoy peak-season autumn Edomae sushi as crisp sunset light paints the western skyline."
+        },
+        {
+          "title": "Shinjuku Gyoen Autumn Rose & Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the historic imperial garden in comfortable 20°C autumn sun."
+        }
+      ],
+      "insiderTip": "Book October rooms 3 to 4 months ahead, as autumn is peak season for luxury travelers in Shinjuku."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples in Shinjuku Gyoen and Hanazono Shrine's Tori-no-Ichi rake fairs with crystal-clear Mt. Fuji views.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nearby Hanazono Shrine hosts Tokyo's most vibrant Tori-no-Ichi (Rooster Day) lantern-lit good-luck rake markets on select November nights, while Shinjuku Gyoen blazes with red maples.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hanazono Shrine Tori-no-Ichi Night Market",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east to experience hundreds of glowing lanterns and traditional kumade rake stalls."
+        },
+        {
+          "title": "Shinjuku Gyoen Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Admire crimson Japanese maples and golden ginkgos reflected in tranquil garden ponds."
+        }
+      ],
+      "insiderTip": "Request a high-floor west-facing room in November to watch sunsets silhouette snow-capped Mt. Fuji."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver razor-sharp Mt. Fuji views, Restaurant Bellustar's Noël menus, and Bar Bellustar's Krug & caviar New Year's Eve countdown.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Restaurant Bellustar serves its Menu Noël on December 24–25, Bar Bellustar hosts festive weekend afternoon teas (Dec 5–30), and December 31 culminates in a 45th-floor Krug Grande Cuvée and Oscietra caviar countdown.",
+      "oneTimeEvents": [
+        {
+          "title": "Restaurant Bellustar Menu Noël",
+          "startDate": "2026-12-24",
+          "endDate": "2026-12-25",
+          "note": "On-property 45th-floor French Christmas lunch and dinner with Champagne pairings."
+        },
+        {
+          "title": "Bar Bellustar New Year's Eve 2026 Countdown",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "On-property 45th-floor countdown with Krug Grande Cuvée, Oscietra caviar, and live music."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Weekend Afternoon Tea at Bar Bellustar",
+          "scope": "on-property",
+          "detail": "Savor winter snow crab savories and holiday pastries overlooking crisp December skies."
+        },
+        {
+          "title": "Clear-Sky Winter Breakfast Overlooking Mt. Fuji",
+          "scope": "on-property",
+          "detail": "Start cloudless December mornings 45 floors up with snow-draped Mt. Fuji on the horizon."
+        }
+      ],
+      "insiderTip": "Book guaranteed window-side seating for Christmas or New Year's Eve at Bar Bellustar well before the 6:00 PM prior-day cutoff."
+    }
+  }
+}

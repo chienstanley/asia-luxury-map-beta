@@ -1,0 +1,417 @@
+{
+  "hotelId": 341,
+  "hotelName": "扉溫泉明神館 (Tobira Onsen Myojinkan)",
+  "city": "松本",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "創立於1931年並坐落於松本上方海拔約1,050公尺的靜謐山谷溪谷，這座羅萊夏朵（Relais & Châteaux）暨米其林一星鑰旅館，以直面森林的胸深立湯「雪月花（Setsugekka）」及 Nature French「Sai」與信州 Dining TOBIRA 雙餐飲聞名；深冬雪景、五月新綠與十月至十一月溪谷紅葉構成其亮眼時段。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "-7～2°C零下雪季山間天候，讓標誌性的雪月花立湯在白雪林谷間更添靜謐。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 2,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "白雪覆蓋24小時開放的雪月花立湯外陡峭林谷，Nature French「Sai」與信州 Dining TOBIRA 亦呈獻長野冬日根菜、野味與在地清酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪月花雪景立湯體驗",
+          "scope": "on-property",
+          "detail": "於刻意維持約38～40°C溫和溫度的鹼性泉水中胸深站立，正面凝望白雪覆蓋的靜謐溪谷。"
+        },
+        {
+          "title": "Sai 宏觀自然法式晚宴",
+          "scope": "on-property",
+          "detail": "搭配長野葡萄酒，品味主廚高畑太郎以「身土不二」理念打造的冬日蔬果與帶骨肉品套餐。"
+        },
+        {
+          "title": "Salon 1050 晚間長野清酒與葡萄酒",
+          "scope": "on-property",
+          "detail": "雪景泡湯後，於以海拔命名的酒廊俯瞰結霜溪流暖身。"
+        }
+      ],
+      "insiderTip": "晚餐須於訂房時選定法式「Sai」或日式「TOBIRA」，冬季建議搭乘自松本站東口發車的免費接駁車（多為15:15或16:30班次），避免自駕行駛結冰溪谷道路。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "-7～3°C積雪清冽的高山冬日延續靜謐泡湯氛圍，人潮較一月緩和，松本城視野亦常清晰。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "深冬寧靜包圍山谷，淺躺浴池「空山（Kuzan）」可仰望松林上方飄過的雪雲，Natura 水療室亦提供溫泉水護理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三浴池溫泉巡禮（雪月花、白龍與空山）",
+          "scope": "on-property",
+          "detail": "於胸深立湯、溪畔白龍露天風呂與仰望天空的空山躺浴間交替放鬆。"
+        },
+        {
+          "title": "TOBIRA 信州日式懷石料理",
+          "scope": "on-property",
+          "detail": "品味主廚內山哲也的長野發酵旬味與細緻冬日高湯。"
+        }
+      ],
+      "insiderTip": "旅館位置清幽（距最近便利商店車程約20分鐘）且不設日歸泡湯，建議連住兩晚即可體驗 Sai 與 TOBIRA 雙餐飲。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-3～8°C漸暖山間春日提供安靜的平季泡湯，冬雪亦逐步消融。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "日照漸長照亮溪谷，松本中町工藝街與松本市美術館草間彌生常設展在三月維持較清幽的參觀節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "松本城與草間彌生美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "搭乘15:15接駁車前，走訪國寶松本城與松本出身的草間彌生作品展。"
+        },
+        {
+          "title": "Natura 植物水療與泡湯午後",
+          "scope": "on-property",
+          "detail": "於 Salon 1050 享受從容的溫泉水護理與靜謐閱讀。"
+        }
+      ],
+      "insiderTip": "若希望房內附設私人浴池可避開僅設淋浴的山科房型，建議考慮禪熊野或檜之木等附私人露天溫泉套房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "2～15°C清爽漸暖的春日，於四月中旬讓松本城護城河染上櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月中旬松本城約300株櫻花綻放（並有夜櫻點燈），館內廚房亦開始迎來首批長野山菜芽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "松本城護城河賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "於北日本阿爾卑斯山脈雪峰映襯下，欣賞黑瓦天守與粉紅櫻花。"
+        },
+        {
+          "title": "信州 Dining TOBIRA 早春山菜品嚐",
+          "scope": "on-property",
+          "detail": "品味現採野生長野山菜與在地溪魚。"
+        }
+      ],
+      "insiderTip": "Nature French「Sai」不接待5人以上團體或未滿小學生，家庭旅客可多加利用 TOBIRA 安排。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "8～20°C清爽晴朗的高山春日，讓溪谷染上明亮新綠，並便於前往已開放的上高地。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "明亮的楓葉與山毛櫸新綠環繞雪月花立湯，往西車程約75分鐘外的上高地亦在覆雪穗高連峰映襯下展現高山風光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "翠綠林谷雪月花立湯體驗",
+          "scope": "on-property",
+          "detail": "於38～40°C溫和泉水中，伴隨五月新綠與溪流聲放鬆。"
+        },
+        {
+          "title": "上高地高山溪谷一日遊",
+          "scope": "concierge-access",
+          "detail": "沿著清澈冰河溪流漫步，眺望日本阿爾卑斯山脈雪峰。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週車流，改選五月中旬至下旬以享明亮新綠與較易預約的房型。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "13～23°C梅雨帶來山間陣雨與霧氣，高山健行較受限。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "山霧輕籠陡峭林谷，有頂立湯外即是雨霧景致，讓明神館化為安靜的雨天避風港。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨霧溪谷泉湯與 Salon 1050 靜休",
+          "scope": "on-property",
+          "detail": "於有頂雪月花立湯中，聆聽梅雨落入林木的聲響。"
+        },
+        {
+          "title": "Sai 初夏宏觀自然套餐",
+          "scope": "on-property",
+          "detail": "於室內搭配自然酒，品味現採長野有機蔬果。"
+        }
+      ],
+      "insiderTip": "六月適合以泡湯與餐飲為主的安靜行程，平日訂房較為從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "17～26°C海拔約1,050公尺的清爽山間空氣，在月中旬雨勢緩和後成為逃離東京酷暑的避暑去處。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "海拔約1,050公尺較平地涼爽，刻意維持約38～40°C溫和溫度的立湯即使在夏日也能從容浸泡。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "林蔭下空山躺浴體驗",
+          "scope": "on-property",
+          "detail": "枕著木質頭枕躺臥，欣賞林谷上方夏日氣流與樹影。"
+        },
+        {
+          "title": "大王芥末農場與安曇野單車行程",
+          "scope": "concierge-access",
+          "detail": "往西北車程約45分鐘，於清爽山谷微風中走訪湧泉芥末田。"
+        }
+      ],
+      "insiderTip": "泉溫約38～40°C溫和宜人，即使在七月午後也能自在久泡。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "18～27°C清爽山間夏溫，迎來松本城太鼓祭與小澤征爾松本音樂節。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月一日至二日松本城太鼓祭於點燈天守前演出，八月中旬至九月初另有小澤征爾松本音樂節交響樂演出。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "松本城太鼓祭晚間行程（八月一日至二日）",
+          "scope": "nearby-cultural",
+          "detail": "於倒映護城河的點燈黑城前，感受太鼓演出氣勢。"
+        },
+        {
+          "title": "小澤征爾松本音樂節音樂會行程",
+          "scope": "concierge-access",
+          "detail": "於松本欣賞古典音樂會後，回到海拔約1,050公尺的靜謐山谷。"
+        }
+      ],
+      "insiderTip": "若為音樂節而來請提早預約，溪谷晚間氣溫約18°C，建議備妥輕薄外套。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C清爽舒適的秋氣迎來長野香印麝香葡萄收穫、野菇與較清幽的山徑。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "長野葡萄、信州蘋果與早秋野生菇蕈陸續登上 Sai 與 TOBIRA 餐桌，秋意亦漸漸走進溪谷。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nature French「Sai」初秋收穫晚宴",
+          "scope": "on-property",
+          "detail": "搭配鹽尻葡萄酒，品味新收穫長野菇蕈、葡萄與有機根菜。"
+        },
+        {
+          "title": "美原高原與維納斯路線兜風",
+          "scope": "concierge-access",
+          "detail": "駛上溪谷上方景觀路線，眺望360度日本阿爾卑斯山脈全景。"
+        }
+      ],
+      "insiderTip": "九月下旬位於暑假人潮與十月紅葉高峰之間，節奏從容。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "7～17°C清爽晴朗的秋日讓雪月花立湯外整座林谷染上火紅與金黃紅葉。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中旬至下旬，立湯外陡峭林坡迎來紅葉盛期，並搭配信州松茸與清爽山間空氣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪月花紅葉溪谷立湯體驗",
+          "scope": "on-property",
+          "detail": "於溫和泉水中胸深站立，正面欣賞火紅與金黃秋林。"
+        },
+        {
+          "title": "TOBIRA 秋季松茸與信州和牛晚宴",
+          "scope": "on-property",
+          "detail": "搭配在地清酒，以香氣野菇與優質牛肉禮讚長野秋旬。"
+        }
+      ],
+      "insiderTip": "十月中旬至下旬建議提前5至6個月預訂，是明神館相當具代表性的賞楓時段。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "2～11°C涼爽清爽的秋日可在十一月初捕捉溪谷下段晚楓，並享清澈日本阿爾卑斯山脈視野。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月初溪谷下段與松本城仍可見秋楓餘韻，隨後迎來現磨信州新蕎麥與清朗冬夜星空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "十一月初白龍露天風呂晚秋泡湯",
+          "scope": "on-property",
+          "detail": "於奔流山澗旁泡湯，欣賞飄落的丹楓葉影。"
+        },
+        {
+          "title": "信州新蕎麥與松本工藝街散步",
+          "scope": "nearby-cultural",
+          "detail": "於歷史中町通品嚐現磨秋蕎麥麵。"
+        }
+      ],
+      "insiderTip": "若想欣賞溪谷紅葉建議鎖定十一月一日至十五日，另請留意上高地於十一月十五日後進入冬季封閉。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-4～5°C寒冷清幽的初冬為海拔約1,050公尺溪谷覆上初雪，並帶來法式與日式節慶晚宴。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "初冬降雪讓溪谷歸於沉靜，松本城亦點亮冬日燈飾，館內則推出歲末法式與日式套餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪月花初雪立湯體驗",
+          "scope": "on-property",
+          "detail": "於鹼性泉水中，欣賞十二月飄落溪谷的靜謐雪花。"
+        },
+        {
+          "title": "Nature French「Sai」歲末晚宴",
+          "scope": "on-property",
+          "detail": "搭配精選葡萄酒，以長野冬旬美饌歡慶聖誕與跨年夜。"
+        }
+      ],
+      "insiderTip": "聖誕週與跨年夜檔期建議提前6個月以上預訂，冬季可利用松本站免費接駁車免去雪地自駕顧慮。"
+    }
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "hotelId": 282,
+  "hotelName": "天草 TAYUTA (TAYUTA)",
+  "city": "天草",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "座落於雲仙天草國立公園內靜謐的樋合島上，TAYUTA 是一座極致私密的全套房海濱聖地，每間套房皆坐擁俯瞰天草群島與遊艇碼頭的專屬天然礦物溫泉。搭配 Restaurant U 以手拉天草磁器盛裝伊勢龍蝦、海膽與黑鮑魚的「天草款待美學」料理，於春、秋微風徐徐的海濱季節最為耀眼。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和清朗的海濱冬日（4–12°C）降雨稀少，帶來平靜海面、私人溫泉暖意與極品天草冬日海鮮。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "天草溫和的海洋氣候明顯較熊本內陸暖和。Restaurant U 的「天草冬日美饌」端出清甜車蝦、冬季生蠔、黑鮑魚與幻之地雞「天草大王」，並以在地天草白磁盛裝。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restaurant U 天草冬日海味晚宴",
+          "scope": "on-property",
+          "detail": "於手拉島嶼白磁上，細品現撈天草海鮮、在地柑橘與頂級和牛。"
+        },
+        {
+          "title": "俯瞰遊艇碼頭的私人天然溫泉與桑拿",
+          "scope": "on-property",
+          "detail": "於完全私密的空間浸潤絲滑硫磺鈉鹽泉，靜賞冬日光影灑落平靜海灣。"
+        },
+        {
+          "title": "野生瓶鼻海豚賞鯨豚遊船",
+          "scope": "nearby-cultural",
+          "detail": "天草海域全年棲息著約 200 頭野生海豚，平靜的冬日清晨能見度格外清澈。"
+        }
+      ],
+      "insiderTip": "追求極致奢華首選 119 平方公尺、附私人無邊際泳池、桑拿與露天溫泉的「AMAKUSA 套房」，或選擇直面遊艇碼頭的「HARBOR SAUNA 套房」。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的海濱氣候（5–13°C）結合天草全年最靜謐的月份、私人磁器窯元探訪與極甜冬季柑橘。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "天草著名的凸頂柑（Dekopon）與椪柑於二月甜度達巔峰。靜謐冬日午後最適合探訪鄰近的天草磁器窯元——日本最頂級白磁陶石的產地——並從容享受私人溫泉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天草磁器窯元與職人工作室私訪",
+          "scope": "concierge-access",
+          "detail": "拜訪運用天草珍貴白磁陶石為 TAYUTA 打造訂製器皿的在地陶藝家。"
+        },
+        {
+          "title": "全套房慢活靜修與 24 小時私人溫泉",
+          "scope": "on-property",
+          "detail": "於靜謐冬日午後在酒廊靜讀，隨時浸潤天然礦泉。"
+        },
+        {
+          "title": "天草五橋跨海景觀自駕",
+          "scope": "nearby-cultural",
+          "detail": "於清朗無車潮的冬日陽光下，馳騁串聯天草諸島的壯麗跨海大橋。"
+        }
+      ],
+      "insiderTip": "天草群島景點較為分散，建議自熊本機場或熊本車站租車自駕前來，最能從容探索海岸風光。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 8–17°C 海岸春日搭配適中降雨，正式揭開天草珍貴的春季「紫海膽」季與海濱春櫻。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "三月迎來天草享譽盛名的「紫海膽（Murasaki-uni）」解禁季——甘甜濃郁、自鄰近海域現撈直送 Restaurant U。三月下旬亦可見春櫻點綴翡翠群島。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restaurant U 春季「紫海膽」極品晚宴",
+          "scope": "on-property",
+          "detail": "品嚐現採天草紫海膽搭配春季島蔬與熊本精選清酒。"
+        },
+        {
+          "title": "AMAKUSA 套房海景露台與露天溫泉",
+          "scope": "on-property",
+          "detail": "於陽光灑落的海濱躺椅上迎接溫柔春風。"
+        },
+        {
+          "title": "崎津聚落世界遺產「潛伏切支丹」教堂兜風",
+          "scope": "nearby-cultural",
+          "detail": "於和煦春氣中往南自駕，造訪矗立於靜謐漁港畔的哥德式木造教堂。"
+        }
+      ],
+      "insiderTip": "若想品嚐春季限定的天草紫海膽，建議提前 3 至 4 個月預訂春季客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "宜人的 12–21°C 海岸氣候帶來波光粼粼的群島海景、巔峰春季紫海膽與順暢的環島公路。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月上旬將海濱櫻花與平靜陽光的蔚藍海域完美結合，最適合出海巡航賞海豚。Restaurant U 亦持續慶賀巔峰紫海膽、櫻鯛與島嶼香草的春日豐收。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天草群島跳島與野生海豚巡航",
+          "scope": "nearby-cultural",
+          "detail": "於 20°C 暖陽下滑過平靜翡翠海域，近距離邂逅野生瓶鼻海豚。"
+        },
+        {
+          "title": "SUNSET 套房露台落日開胃酒",
+          "scope": "on-property",
+          "detail": "於私人露台靜賞金色夕陽緩緩融進有明海。"
+        },
+        {
+          "title": "Restaurant U 春季海味饗宴",
+          "scope": "on-property",
+          "detail": "於訂製島嶼磁器上細品現撈貝類與天草和牛。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時天草五橋將面臨年度最嚴重的連假車潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "5 月 5 日黃金週過後，16–25°C 的晴暖日子造就絕佳私人泳池畔日光浴、海上獨木舟與澄澈海天。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月擁有全年最棒的私人泳池氣候，澄澈藍天下最適合於 AMAKUSA 套房池畔放空，並划船穿梭雲仙天草國立公園松林密布的諸多小島。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "AMAKUSA 套房私人泳池與日光浴床靜修",
+          "scope": "on-property",
+          "detail": "於 24°C 舒爽午後交替享受私人泳池、桑拿與天然溫泉。"
+        },
+        {
+          "title": "松島群島海上獨木舟體驗",
+          "scope": "nearby-cultural",
+          "detail": "於雲仙天草國立公園平靜澄澈的內海划行，穿梭松影小島。"
+        },
+        {
+          "title": "Restaurant U 初夏黑鮑魚與海味晚宴",
+          "scope": "on-property",
+          "detail": "以五月豐盛的黑鮑魚、天草大王地雞與島蔬歡慶初夏。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有最理想的私人泳池水溫與順暢的環島公路。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 20–27°C 九州梅雨季豪雨限制出海與落日景致，惟天草最珍稀的夏季「赤海膽」正式解禁。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "儘管六月豪雨常令群島籠罩薄霧，行家饕客深知六月正是天草最珍稀夢幻的「赤海膽（Aka-uni）」解禁季——較春季海膽更為甘甜稀少——於 Restaurant U 即可搶鮮品嚐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restaurant U 珍稀夏季「赤海膽」品鑑",
+          "scope": "on-property",
+          "detail": "品嚐自天草近海現採、全年最頂級稀有的夢幻赤海膽。"
+        },
+        {
+          "title": "聽雨私人溫泉與桑拿",
+          "scope": "on-property",
+          "detail": "聆聽梅雨輕敲遊艇碼頭，浸潤於柔滑天然礦泉。"
+        },
+        {
+          "title": "酒廊靜讀與在地品茗午後",
+          "scope": "on-property",
+          "detail": "留守室內細賞天草木作工藝與手工白磁。"
+        }
+      ],
+      "insiderTip": "若您的首要目標是品嚐夢幻赤海膽而非晴朗出海行程，六月是極具內行品味且清幽的美食空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 24–31°C 氣候伴隨月初梅雨令正午觀光略顯悶熱，惟私人泳池與極品赤海膽依然亮眼。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月正值赤海膽與黑鮑魚的極盛美味期。待月初梅雨放晴，波光粼粼的夏日海面最適合於 AMAKUSA 套房的私人泳池享受黃昏戲水。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛夏極品赤海膽與黑鮑魚晚宴",
+          "scope": "on-property",
+          "detail": "於 Restaurant U 盡享天草全年最豐饒的夏季貝類饗宴。"
+        },
+        {
+          "title": "暮色私人泳池與碼頭晚風",
+          "scope": "on-property",
+          "detail": "日落時分於泳池畔吹拂海風，俯瞰璀璨群島。"
+        },
+        {
+          "title": "清晨首班賞海豚遊船",
+          "scope": "nearby-cultural",
+          "detail": "趁正午烈日前搭乘清晨首航，於平靜夏海邂逅野生海豚。"
+        }
+      ],
+      "insiderTip": "所有海岸觀光請排在上午 10:00 前，正午烈日時段則退回冷氣套房與私人泳池消暑。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱的 25–32°C 海島白晝伴隨海風，適合池畔度假並迎來八月下旬「伊勢龍蝦」解禁，惟仍需留意颱風。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "八月下旬迎來天草舉島歡慶的「伊勢龍蝦（Ise-ebi）」捕撈解禁季（通常為 8 月 21 日），於 Restaurant U 揭開九州最頂級的海岸美食盛宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "解禁首週天草「伊勢龍蝦」盛宴",
+          "scope": "on-property",
+          "detail": "搶先於八月下旬品嚐肉質彈牙鮮甜的天草現撈伊勢龍蝦。"
+        },
+        {
+          "title": "私人泳池與星夜溫泉度假",
+          "scope": "on-property",
+          "detail": "白天沉醉於私人池畔，入夜則於繁星下浸潤絲滑礦泉。"
+        },
+        {
+          "title": "妙見浦海蝕斷崖黃昏兜風",
+          "scope": "nearby-cultural",
+          "detail": "於黃金時刻飽覽東海壯闊夕陽與海蝕奇岩。"
+        }
+      ],
+      "insiderTip": "八月請密切關注九州颱風預報——強風可能臨時取消賞海豚遊船與海岸渡輪。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（21–28°C），月初雖有颱風風險，但九月下旬將伊勢龍蝦祭與平靜海面完美結合。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月是全島盛大舉行的「天草伊勢龍蝦祭」黃金月，Restaurant U 端出龍蝦刺身、炭烤龍蝦尾與濃郁龍蝦濃湯，伴隨逐漸消散的暑濕格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restaurant U 天草伊勢龍蝦極品晚宴",
+          "scope": "on-property",
+          "detail": "預訂 TAYUTA 專屬伊勢龍蝦方案，盡享多道式島嶼奢華美饌。"
+        },
+        {
+          "title": "平靜群島之上的日落露天風呂",
+          "scope": "on-property",
+          "detail": "於九月下旬微涼晚風中享受私人露天泡湯。"
+        },
+        {
+          "title": "天草切支丹館與歷史教堂靜遊",
+          "scope": "nearby-cultural",
+          "detail": "趁暑假人潮散去，深入探索天草深邃的 16 世紀潛伏切支丹歷史。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、伊勢龍蝦正值巔峰且碼頭清晨格外寧靜。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的 15–23°C 海岸晴日降雨稀少，帶來極致銳利的群島落日與巔峰伊勢龍蝦美饌。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "乾爽澄澈的十月晴空將天草群島的每場夕陽化作流動液態金。Restaurant U 的伊勢龍蝦季亦達全盛，佐以秋日島蔬與熊本葡萄酒相得益彰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restaurant U 盛秋伊勢龍蝦晚宴",
+          "scope": "on-property",
+          "detail": "於手拉島嶼白磁上細品鮮甜飽滿的天草伊勢龍蝦。"
+        },
+        {
+          "title": "黃金時刻私人露台與露天溫泉",
+          "scope": "on-property",
+          "detail": "於專屬湯池靜賞澄澈十月夕陽將群島染成深紅。"
+        },
+        {
+          "title": "天草磁器窯元海岸巡禮",
+          "scope": "concierge-access",
+          "detail": "於 20°C 和煦秋陽下沿海岸公路拜訪在地陶藝大師。"
+        }
+      ],
+      "insiderTip": "澄澈落日與伊勢龍蝦季交會的十月是 TAYUTA 最搶手的黃金月份，週末務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 10–19°C 海岸日子帶來澄澈觀星夜空、季末伊勢龍蝦與從容的私人溫泉時光。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "低濕度、極澄澈的十一月夜空讓樋合島上空繁星閃耀，天草伊勢龍蝦季亦延續至深秋。溫和海濱氣溫讓露天泡湯與環島自駕無比愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "澄澈秋夜觀星露天溫泉與桑拿",
+          "scope": "on-property",
+          "detail": "於清澈十一月星空下浸潤絲滑天然礦泉。"
+        },
+        {
+          "title": "深秋伊勢龍蝦與天草和牛晚宴",
+          "scope": "on-property",
+          "detail": "於 Restaurant U 歡慶秋末豐饒海味。"
+        },
+        {
+          "title": "搭乘跨海渡輪串聯島原與雲仙賞楓",
+          "scope": "nearby-cultural",
+          "detail": "結合天草海濱寧靜與 30 分鐘渡輪航程，順道探訪雲仙岳秋楓。"
+        }
+      ],
+      "insiderTip": "極力推薦透過僅 30 分鐘的「鬼池—口之津」渡輪，將兩晚天草 TAYUTA 與雲仙「旅亭 半水盧」串聯成完美的九州山海奢華之旅。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和清朗的 6–14°C 海岸冬日，結合潛伏切支丹歷史教堂的聖誕點燈、冬季海鮮與熱騰騰私人溫泉。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "十二月天草歷史悠久的潛伏切支丹教堂——包含崎津教堂與大江天主堂——點亮溫馨聖誕燈飾，Restaurant U 亦轉入冬季生蠔、車蝦與節慶晚宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天草歷史教堂聖誕夜間點燈",
+          "scope": "nearby-cultural",
+          "detail": "黃昏往南兜風，欣賞世界遺產崎津教堂於漁港畔靜靜綻放聖誕微光。"
+        },
+        {
+          "title": "Restaurant U 冬季海味節慶晚宴",
+          "scope": "on-property",
+          "detail": "以清甜天草冬季貝類、和牛與精選美酒溫暖歲末。"
+        },
+        {
+          "title": "私人溫泉與碼頭冬日晨曦",
+          "scope": "on-property",
+          "detail": "於寧靜冬晨浸潤天然溫泉，俯瞰平靜如鏡的海灣。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）兼享靜謐海岸與溫馨教堂聖誕點燈，且完全避開旺季人潮。"
+    }
+  }
+}

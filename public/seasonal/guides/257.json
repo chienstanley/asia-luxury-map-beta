@@ -1,0 +1,432 @@
+{
+  "hotelId": 257,
+  "hotelName": "Fufu Karuizawa Yoko no Kaze",
+  "city": "Karuizawa",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    4,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "annualOverview": "Set in sunlit Nagakura woodland in Karuizawa, Fufu Karuizawa Yoko no Kaze equips every suite with natural Tateshina Onsen baths and gently heated ganbanyoku hot-stone beds, anchored by Karuizawa Cuisine 'Yōga' and a plant-filled FUFU Lounge. Radiant May greenery, cool highland summers, and fiery October foliage define its prime seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Bitterly cold, icy highland days (-8 to 2C, low rain/snow) keep many town cafes closed, favoring purely indoor onsen and hot-stone retreats.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Crisp, sunny winter mornings frame snow-dusted pines outside your suite while Tateshina Onsen baths, hot-stone beds, and warming snow-crab kamameshi at Karuizawa Cuisine 'Yōga' soothe the chill.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "In-Suite Tateshina Onsen & Hot-Stone Bed Ritual",
+          "scope": "on-property",
+          "detail": "Alternate between steaming natural mineral water and your suite's warming ganbanyoku stone bed on sub-zero afternoons."
+        },
+        {
+          "title": "Winter Japanese Tasting at Karuizawa Cuisine Yōga",
+          "scope": "on-property",
+          "detail": "Savor silver cod saikyo-yaki with yuzu cream and fluffy snow-crab kamameshi crafted from winter harvests."
+        },
+        {
+          "title": "Twilight Fire Pit & Free-Flow Wine at FUFU Lounge",
+          "scope": "on-property",
+          "detail": "Sip complimentary Nagano wines and herbal teas beside the outdoor fire pit as crisp winter dusk falls."
+        }
+      ],
+      "insiderTip": "Arrive via Hokuriku Shinkansen (1 hour from Tokyo) and arrange a taxi from Karuizawa Station rather than driving on icy highland roads."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Sub-zero mountain mornings (-8 to 3C, low rain/snow) keep Karuizawa wintry and quiet, with dry air and minimal crowds.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Clear blue winter skies reveal snowcapped Mount Asama while Karuizawa Prince Snow Resort operates nearby and botanical aromatherapy treatments warm the on-site SPA.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Botanical Aromatherapy Treatment at Fufu SPA",
+          "scope": "on-property",
+          "detail": "Counteract dry highland winter air with bespoke plant-oil bodywork followed by a private in-suite soak."
+        },
+        {
+          "title": "Karuizawa Prince Snow Resort Day Skiing",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy groomed, snow-machine-supported runs 10 minutes away under reliable Nagano winter sunshine."
+        }
+      ],
+      "insiderTip": "February offers some of the year's calmest suite availability; reserve counter seats at Karuizawa Cuisine 'Yōga' for an interactive dinner."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, transitional weather (-4 to 8C, moderate rain/snow) sits between winter skiing and spring bloom with bare larch forests.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Snow slowly recedes from the sunlit Nagakura woods while early Nagano mountain sprouts begin appearing at Karuizawa Cuisine 'Yōga' and local museums prepare for spring.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Spring Counter Dinner at Karuizawa Cuisine Yōga",
+          "scope": "on-property",
+          "detail": "Taste the first wild Shinshu mountain vegetables and wood-fired regional dishes."
+        },
+        {
+          "title": "Hiroshi Senju Museum Karuizawa Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk minutes away to view luminous waterfall paintings inside Ryue Nishizawa's sunlit glass museum."
+        }
+      ],
+      "insiderTip": "Sudden March snow flurries are common at 1,000 meters elevation; keep winter tires if renting a car."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, brightening spring days (1 to 14C, moderate rain) welcome Karuizawa's late mountain cherry blossoms in the final week of April.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Karuizawa's high-elevation sakura bloom in late April—nearly a month after Tokyo—while Harunire Terrace's cafes and riverside boardwalks awaken.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Stone Church & Karuizawa Kogen Church Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore organic stone-and-glass architecture and budding woodland paths five minutes away in Naka-Karuizawa."
+        },
+        {
+          "title": "Spring Breakfast & Morning Onsen Soak",
+          "scope": "on-property",
+          "detail": "Wake up to sunlight streaming into your private Tateshina Onsen bath followed by a nourishing Nagano breakfast."
+        }
+      ],
+      "insiderTip": "Aim for the final week of April to catch Karuizawa's late cherry blossoms before Golden Week traffic arrives."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny highland days (6 to 19C, moderate rain) bathe Karuizawa's forests in radiant emerald shinryoku greenery.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh neon-green larch and maple leaves fill the hotel's sunlit gardens while Picchio Wild Bird Forest bursts with spring songbirds and fresh Shinshu asparagus peaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Picchio Wild Bird Forest Guided Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Naka-Karuizawa's protected woodland sanctuary to spot migratory spring birds and giant flying squirrels."
+        },
+        {
+          "title": "Spring Shinshu Harvest Dinner at Yōga",
+          "scope": "on-property",
+          "detail": "Celebrate Nagano's emerald season with wood-fired spring vegetables and local mountain fish."
+        },
+        {
+          "title": "Breezy Open-Window Soak & Hot-Stone Relaxation",
+          "scope": "on-property",
+          "detail": "Open your suite's bath windows to let fragrant May forest breezes drift over steaming Tateshina mineral water."
+        }
+      ],
+      "insiderTip": "Avoid early May's Golden Week congestion; mid-to-late May offers peak emerald foliage and serene lounge evenings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent highland mist and steady downpours (12 to 22C, high rain), limiting outdoor cycling and mountain views.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Misty highland fog wraps the sunlit Nagakura pines, turning Fufu's private baths, hot-stone beds, and botanical spa into a quiet rainy-day cocoon.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Onsen, Ganbanyoku & SPA Circuit",
+          "scope": "on-property",
+          "detail": "Spend a misty June afternoon alternating between mineral soaking, heated stone lounging, and botanical massage."
+        },
+        {
+          "title": "Harunire Terrace Umbrella Walk & Coffee",
+          "scope": "nearby-cultural",
+          "detail": "Browse riverside bakeries and Maruyama Coffee beneath Harunire's umbrella-canopied boardwalk."
+        }
+      ],
+      "insiderTip": "June delivers the year's softest green-season rates—ideal if your goal is pure in-suite wellness and gastronomy."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, refreshing highland temperatures (16 to 25C, moderate rain) make Karuizawa Tokyo's premier summer sanctuary once rains clear mid-month.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Sitting at 1,000 meters elevation, Karuizawa stays 8-10C cooler than Tokyo, offering shaded forest cycling, Shiraito Falls mist, and peak Nagano summer berries and highland vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Excursion to Shiraito Waterfall",
+          "scope": "concierge-access",
+          "detail": "Feel cool spring mist rising from Karuizawa's curved curtain waterfall surrounded by lush ferns."
+        },
+        {
+          "title": "Summer Highland Dinner at Karuizawa Cuisine Yōga",
+          "scope": "on-property",
+          "detail": "Taste crisp Nagano summer produce, river sweetfish, and chilled local white wines."
+        },
+        {
+          "title": "Twilight Wine & Herbal Tea at FUFU Lounge",
+          "scope": "on-property",
+          "detail": "Unwind outdoors in refreshing 18C mountain air as evening settles over the sunlit trees."
+        }
+      ],
+      "insiderTip": "Book July-August stays 4-6 months ahead, and pack a light cardigan for cool 16C highland evenings."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant, breezy mountain warmth (17 to 26C, moderate rain) delivers peak summer highland living with candlelit church nights and cool forest shade.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Karuizawa Kogen Church illuminates the woods with 2,000 lanterns during its Summer Candle Night throughout August, while Nagano white peaches, sweet corn, and highland golf peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Karuizawa Kogen Church Summer Candle Night",
+          "scope": "nearby-cultural",
+          "detail": "Walk through a pine forest glowing with thousands of lantern flames minutes from the hotel."
+        },
+        {
+          "title": "Shaded Highland Golf & Post-Round Onsen",
+          "scope": "concierge-access",
+          "detail": "Play 18 holes on Karuizawa's historic courses in 24C mountain air before soaking in your suite."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) when Karuizawa's main roads gridlock; early and late August are noticeably calmer."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, crisp days (13 to 22C, high rain) bring peaceful post-summer woods, Nagano grape harvests, and occasional early-autumn showers.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Summer crowds vanish as Nagano's Shine Muscat grapes, apples, and wild mushrooms debut at Yōga and crisp soaking temperatures return.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tomi & Chikuma River Valley Wine Tasting",
+          "scope": "concierge-access",
+          "detail": "Take a 40-minute private drive west during grape harvest to taste boutique Nagano Pinot Noir and Chardonnay."
+        },
+        {
+          "title": "Early-Autumn Mushroom & Grape Menu at Yōga",
+          "scope": "on-property",
+          "detail": "Savor newly foraged Shinshu forest mushrooms and sweet autumn fruits."
+        }
+      ],
+      "insiderTip": "Late September after Silver Week offers quiet lounge hours and effortless reservations before October foliage surges."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, sunny autumn days (6 to 16C, moderate rain) ignite Karuizawa's maples and golden larches in one of Japan's finest foliage displays.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kumoba Pond mirrors blazing scarlet maples from mid-to-late October while golden larch needles drift around the Nagakura forest and Shinshu matsutake mushrooms peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Foliage Reflection Walk at Kumoba Pond",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at 7 AM to photograph fiery red maples mirrored in glassy water before day-trippers arrive."
+        },
+        {
+          "title": "Autumn Matsutake & Wagyu Course at Yōga",
+          "scope": "on-property",
+          "detail": "Celebrate Nagano's peak autumn larder with fragrant mushrooms, chestnuts, and wood-fired Shinshu beef."
+        },
+        {
+          "title": "Crisp Autumn Fire Pit & Wine Evening",
+          "scope": "on-property",
+          "detail": "Warm up beside FUFU Lounge's glowing flames with Nagano red wines under starry October skies."
+        }
+      ],
+      "insiderTip": "Book mid-to-late October 5-6 months ahead; choose a Luxury Suite or FUFU Luxury Premium Suite for expansive autumn-canopy windows."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, clear days (0 to 10C, low rain) catch late golden larch foliage in early November before shifting into crisp, quiet early winter.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early November sustains final golden larch foliage around Harunire Terrace and Kumoba Pond, followed by crystal-clear Mount Asama views and cozy onsen soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-November Golden Larch Forest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk carpeted trails of fallen amber needles in crisp, dry highland air."
+        },
+        {
+          "title": "Post-Walk Tateshina Onsen & Hot-Stone Soak",
+          "scope": "on-property",
+          "detail": "Warm up as nighttime temperatures dip toward freezing."
+        }
+      ],
+      "insiderTip": "Target November 1-10 for lingering autumn color; pack a warm winter coat for evening strolls."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, dry, festive days (-5 to 5C, low rain/snow) sparkle with Karuizawa Kogen Church's Christmas Candle Night and intimate holiday dining.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Karuizawa Kogen Church hosts its magical Christmas Candle Night throughout December alongside festive illuminations at Harunire Terrace and winter crab courses at Yōga.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Christmas Candle Night at Karuizawa Kogen Church",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through snow-dusted pines lit by thousands of warm winter candles five minutes away."
+        },
+        {
+          "title": "Festive Winter Tasting at Karuizawa Cuisine Yōga",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas or New Year's Eve with snow-crab kamameshi, Shinshu wagyu, and champagne."
+        }
+      ],
+      "insiderTip": "Reserve Christmas week and New Year's Eve stays early, and bundle up in full winter gear for evening walks."
+    }
+  }
+}

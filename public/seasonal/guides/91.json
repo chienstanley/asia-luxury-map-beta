@@ -1,0 +1,472 @@
+{
+  "hotelId": 91,
+  "hotelName": "Kamenoi Besso",
+  "city": "Yufuin",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "One of Yufuin's legendary 'Big Three' ryokans, Kamenoi Besso occupies a 30,000-square-meter forested estate directly beside Lake Kinrin, featuring 15 standalone villas, six main-building rooms, and timeless Oita hospitality. Its iconic Tenjosajiki cafe (turning into Bar Neko at dusk), rustic Yunotake-an dining, and mossy forest rotenburo shine across autumn foliage, winter mist, and spring blossoms.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold winter days (-2–7°C) with low rain bring thick dawn mist directly outside your gate at Lake Kinrin and steaming forest rotenburo.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Stepping out of Kamenoi Besso's gate at dawn puts you instantly on Lake Kinrin's banks as thick winter mist swirls over warm spring waters. Inside, hearth-warmed Oita kaiseki features Bungo beef, wild boar hotpots, and local river fish.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Mist Walk Around Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Walk literally one minute from the ryokan gate at 6:30 AM to witness Yufuin's famous winter asagiri mist."
+        },
+        {
+          "title": "Steaming Forest Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Submerge in mineral-rich natural hot-spring water beneath snow-dusted cedars and maples."
+        },
+        {
+          "title": "Evening Whisky & Classical Music at Bar Neko",
+          "scope": "on-property",
+          "detail": "Warm up inside the relocated Edo-period sake brewery with Gregorian chants, jazz, and rare Japanese whiskies."
+        }
+      ],
+      "insiderTip": "Book a standalone villa (Hanare) with a private outdoor bath rather than a 2nd-floor Main Building room (which requires stairs) for maximum winter privacy."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (-1–9°C) pairs Yufuin's quietest month with effortless availability at Yunotake-an and cozy cafe afternoons.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Quiet February afternoons are made for lingering inside Tenjosajiki—the ryokan's atmospheric wooden cafe—over Mont Yufu cream cheese cake and hand-dripped coffee, followed by browsing artisanal Oita jams and crafts at Kagiya.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Coffee & Mont Yufu Cake at Tenjosajiki",
+          "scope": "on-property",
+          "detail": "Listen to classical music inside the Edo-era timber loft while winter light filters through tall pines."
+        },
+        {
+          "title": "Rustic Oita Lunch at Yunotake-an",
+          "scope": "on-property",
+          "detail": "Enjoy charcoal-grilled Bungo beef, braised local chicken, and seasonal mountain vegetables."
+        },
+        {
+          "title": "Artisanal Shopping at Kagiya",
+          "scope": "on-property",
+          "detail": "Pick up house-made yuzu kosho, Oita jams, and curated Kyushu ceramics right on the estate."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure a last-minute cancellation at Kamenoi Besso, which normally books out months in advance."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 2–14°C days with moderate rain awaken early spring buds across the 30,000-sqm estate and late-March sakura along the Oita River.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings pink cherry blossoms and yellow rapeseed to Yufuin's riverside paths while wild mountain vegetables (sansai) and bamboo shoots debut in Kamenoi Besso's seasonal kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Oita Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor freshly foraged mountain vegetables, spring sea bream from the Bungo Channel, and charcoal-grilled Bungo beef."
+        },
+        {
+          "title": "Late-March Sakura Walk Along the Oita River",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes from the estate to see cherry trees and yellow rapeseed framing Mt. Yufu."
+        },
+        {
+          "title": "Morning Communal Forest Bath",
+          "scope": "on-property",
+          "detail": "Soak in crisp spring air surrounded by mossy stones and birdsong across the expansive grounds."
+        }
+      ],
+      "insiderTip": "Arrive by 3:00 PM to enjoy Tenjosajiki before it closes for daytime guests and transitions into Bar Neko at dusk."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–19°C weather delivers peak early-April cherry blossoms beside Lake Kinrin while the walled estate stays whisper-quiet.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April wraps Lake Kinrin and Kamenoi Besso's forested grounds in blooming sakura. While Yunotsubo Street bustles with midday day-trippers, the ryokan's 30,000-sqm sanctuary remains a hushed world apart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll Around Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at 6:30 AM to enjoy cherry blossoms mirrored in the still lake completely free of crowds."
+        },
+        {
+          "title": "Private Villa Onsen & Engawa Lounging",
+          "scope": "on-property",
+          "detail": "Spend peak midday hours relaxing on your villa veranda overlooking spring foliage."
+        },
+        {
+          "title": "Evening Cocktails at Bar Neko",
+          "scope": "on-property",
+          "detail": "End warm spring evenings with classic cocktails inside the atmospheric timber loft."
+        }
+      ],
+      "insiderTip": "Book April villas 6 months ahead and avoid April 29–May 5 (Golden Week), when narrow roads around Lake Kinrin back up with day-tripper traffic."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–23°C days after Golden Week (May 5) turn the 30,000-sqm estate into a luminous fresh-green forest.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After Golden Week traffic clears on May 6, fresh-green maples (shinryoku) canopy Kamenoi Besso's mossy paths and outdoor baths. Crisp 20°C sunshine makes walking to Yufuin's independent craft shops effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shinryoku Forest Bathing & Estate Walk",
+          "scope": "on-property",
+          "detail": "Wander the 30,000-square-meter wooded grounds beneath vibrant emerald maple leaves."
+        },
+        {
+          "title": "Lunch on the Terrace at Yunotake-an",
+          "scope": "on-property",
+          "detail": "Enjoy grilled Bungo beef and Oita seasonal sides overlooking the sunlit forest."
+        },
+        {
+          "title": "Morning Walk to Unagihime Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through quiet rural Yufuin lanes surrounded by flooded spring rice paddies."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for smooth driving access, serene grounds, and peak fresh-green foliage."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (16–25°C) with heavy Kyushu tsuyu rain limits outdoor touring, though moss gardens and fireflies glow.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Steady June rains turn Kamenoi Besso's ancient moss gardens and stone lanterns electric green while keeping day-trippers away. Wild fireflies flicker along the streams feeding Lake Kinrin on humid evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain pattering on maple leaves from the sheltered forest rotenburo."
+        },
+        {
+          "title": "Afternoon Coffee & Reading at Tenjosajiki",
+          "scope": "on-property",
+          "detail": "Wait out heavy downpours in the warm timber cafe listening to classical vinyl."
+        },
+        {
+          "title": "Dusk Firefly Walk Near Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Step outside after dinner to spot fireflies glowing along the misty lakeside streams."
+        }
+      ],
+      "insiderTip": "June is a poetic, lower-crowd window to secure Kamenoi Besso's most coveted standalone villas."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid days (20–29°C) with heavy early-month rain make midday walks muggy, though shaded forest grounds stay cooler than lowland cities.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Dense forest shade cools Kamenoi Besso's wooden villas during humid July afternoons. Summer kaiseki highlights Bungo Channel sweetfish (ayu), chilled Oita vegetables, and refreshing yuzu-infused courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Ayu & Bungo Seafood Kaiseki",
+          "scope": "on-property",
+          "detail": "Cool down in your tatami dining room with seasonal river fish and chilled Oita sake."
+        },
+        {
+          "title": "Early-Morning Lakeside Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll around Lake Kinrin at 6:30 AM before midday humidity rises."
+        },
+        {
+          "title": "Chilled Drinks at Bar Neko",
+          "scope": "on-property",
+          "detail": "Unwind after sunset with Oita kabosu gin cocktails in the timber loft."
+        }
+      ],
+      "insiderTip": "Keep villa shoji and screen doors closed at dusk to keep summer forest insects outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 21–30°C highland days feel noticeably cooler than lowland Kyushu, though summer holiday crowds and typhoon risk require planning.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Shaded by towering cedars beside Lake Kinrin, Kamenoi Besso offers a classic highland summer retreat. Late August brings the independent Yufuin Film Festival to town.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yufuin Film Festival Screenings",
+          "scope": "nearby-cultural",
+          "detail": "Catch independent Japanese cinema and filmmaker Q&As in late August."
+        },
+        {
+          "title": "Shaded Estate Stroll & Iced Coffee at Tenjosajiki",
+          "scope": "on-property",
+          "detail": "Escape midday sun beneath the ryokan's dense forest canopy."
+        },
+        {
+          "title": "Evening Open-Air Onsen Under Summer Stars",
+          "scope": "on-property",
+          "detail": "Enjoy refreshing 21°C highland nights from your private villa bath."
+        }
+      ],
+      "insiderTip": "Book August Obon week (mid-August) months ahead, and monitor Kyushu typhoon forecasts for train/road updates."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 16–26°C days carry early-month typhoon risk, but late September brings calm lanes and early morning mist.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As humidity breaks in late September, early morning mist returns to Lake Kinrin right outside the gate. Oita's aromatic green kabosu citrus and early autumn mushrooms debut in the ryokan's kitchen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Oita Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor fresh kabosu-scented dashi, autumn mushrooms, and charcoal-grilled Bungo beef."
+        },
+        {
+          "title": "Quiet Morning at Lake Kinrin & Tenso Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk one minute to the lakeside torii gate as early autumn mist lifts off the water."
+        },
+        {
+          "title": "Evening Jazz & Whisky at Bar Neko",
+          "scope": "on-property",
+          "detail": "Unwind during passing September showers inside the historic timber lounge."
+        }
+      ],
+      "insiderTip": "Aim for the final ten days of September for lower typhoon risk, thinner crowds, and easier villa reservations."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 10–20°C weather with low rainfall brings prime morning mist on Lake Kinrin and glowing early autumn foliage.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Cool October nights trigger reliable sunrise mist (asagiri) across Lake Kinrin steps from your villa. Golden pampas grass shimmers on Mt. Yufu while autumn chestnuts and mushrooms anchor the kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Mist Photography at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at dawn to capture golden light piercing steam over the lakeside torii gate."
+        },
+        {
+          "title": "Autumn Kaiseki & Oita Sake Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate autumn harvests with matsutake, Bungo beef, and regional Kyushu sake."
+        },
+        {
+          "title": "Afternoon Coffee at Tenjosajiki",
+          "scope": "on-property",
+          "detail": "Watch crisp October light filter through turning maple leaves."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead, and plan arrival before 4:00 PM to avoid sunset traffic around Yunotsubo."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 4–15°C days ignite Kamenoi Besso's maple-filled estate and Lake Kinrin in peak crimson foliage.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November is Kamenoi Besso's crowning season: blazing scarlet maples canopy the 30,000-sqm estate and mirror in Lake Kinrin's steaming dawn mist right outside the gate. Staying overnight lets you experience the lake in solitude before day-trippers arrive.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Foliage & Mist Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Walk out at 6:30 AM to see crimson maples reflected through morning mist completely free of tour buses."
+        },
+        {
+          "title": "Steaming Forest Rotenburo Under Scarlet Maples",
+          "scope": "on-property",
+          "detail": "Soak in natural hot-spring water while red autumn leaves drift across the mossy garden."
+        },
+        {
+          "title": "Peak-Autumn Dinner & Bar Neko Nightcap",
+          "scope": "on-property",
+          "detail": "Savor seasonal Oita kaiseki followed by single-malt whisky in the historic sake-brewery loft."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November villas 6 to 9 months ahead—this is one of Kyushu's most coveted autumn ryokan stays."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 0–9°C weather pairs thick winter mist on Lake Kinrin with steaming forest baths and quiet pre-New Year hospitality.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Frosty December mornings produce the thickest mist of the year over Lake Kinrin. Inside, Kamenoi Besso's warm wooden villas, hearth-style winter kaiseki, and traditional New Year's Eve toshikoshi soba create timeless winter charm.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Dawn Mist Stroll at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Experience dramatic steaming lake views in crisp sub-zero morning air."
+        },
+        {
+          "title": "Private Villa Onsen & Winter Kaiseki",
+          "scope": "on-property",
+          "detail": "Contrast frosty mountain air with piping-hot natural mineral water and hearty Oita winter fare."
+        },
+        {
+          "title": "Fireside Evening at Bar Neko",
+          "scope": "on-property",
+          "detail": "Sip aged Japanese whisky to classical music in the historic timber loft."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) offers serene winter mist and easier availability before New Year's week surcharges."
+    }
+  }
+}

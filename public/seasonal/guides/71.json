@@ -1,0 +1,417 @@
+{
+  "hotelId": 71,
+  "hotelName": "Asaba",
+  "city": "Izu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A legendary 500-year-old Relais & Châteaux ryokan in Shuzenji Onsen, Asaba centers on its 19th-century Gekkeiden Noh stage floating over a spring-fed pond framed by towering bamboo. Its cultural peak spans spring's Asaba Cultural Journey performances and late autumn's fiery Shuzenji maple foliage, while humid summer rains bring quieter, misty stillness.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (1 to 10°C, low rain) deliver serene open-air onsen soaking and winter Suruga Bay kaiseki with minimal crowds after New Year's week.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Shuzenji's mild Izu climate avoids heavy snow while keeping the air crisp enough for steaming baths in the Nozomi-no-Yu open-air cypress pool. Winter kaiseki celebrates Izu spiny lobster (ise-ebi), golden-eye snapper (kinmedai), and freshly grated Amagi wasabi.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nozomi-no-Yu Pondside Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in the iconic outdoor cypress bath gazing across the misty pond toward the Gekkeiden Noh stage."
+        },
+        {
+          "title": "Winter Suruga Bay Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor peak-season Izu spiny lobster, sweet winter radish, and local sake served privately in your tatami suite."
+        },
+        {
+          "title": "Shuzenji Temple Hatsumode Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to the 1,200-year-old Zen temple for quiet winter prayers along the Katsura River."
+        }
+      ],
+      "insiderTip": "Mid-to-late January is one of the easiest times to secure a pond-facing suite overlooking the Noh stage without booking 6 months ahead."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, dry weather (2 to 11°C, low rain) coincides with the Izu Peninsula's famous early Kawazu cherry blossoms and Shuzenji's blooming plum groves.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "While central Japan remains wintry, Shuzenji Plum Grove blooms with 1,000 fragrant plum trees and nearby Kawazu bursts into early-blooming deep-pink sakura from mid-February. Asaba's kitchen pairs late-winter seafood with the first hints of spring.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shuzenji Plum Grove Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through hillside red and white plum blossoms with views toward snow-capped Mt. Fuji on clear mornings."
+        },
+        {
+          "title": "Kawazu-zakura Private Chauffeur Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private car south to see 8,000 early-blooming Kawazu cherry trees lining the riverbanks."
+        }
+      ],
+      "insiderTip": "Request the private reservable family bath (Kashi-kiri) at dusk for an intimate soak before your in-room kaiseki dinner."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (5 to 14°C, moderate rain) launch Asaba's revered Cultural Journey performances alongside emerging mountain greenery.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Asaba's annual Cultural Journey season opens on the torchlit Gekkeiden stage, featuring Living National Treasures in traditional Noh, Kyogen, and Buyo dance. Spring bamboo shoots (takenoko) and wild mountain vegetables anchor the seasonal kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Torchlit Gekkeiden Stage Performance",
+          "scope": "on-property",
+          "detail": "Watch classical Japanese performing arts unfold across the water directly from your tatami room or gallery."
+        },
+        {
+          "title": "Bamboo Path (Chikurin no Komichi) Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk Shuzenji's tranquil riverside bamboo grove in crisp morning air before day-trippers arrive."
+        }
+      ],
+      "insiderTip": "Asaba Cultural Journey nights require advance registration via OMAKASE; monitor official announcements in early February to secure performance-night stays."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring days (9 to 19°C, moderate rain) bring peak cherry blossoms along the Katsura River and marquee Noh and Shinnai performances at the ryokan.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Somei Yoshino cherry trees bloom around Shuzenji Temple and the vermilion Katsura Bridge in early April, while Asaba's pond reflects fresh green maples and spring performances by master Noh and Shinnai artists.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Katsura River Sakura & Bridge Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross Shuzenji's five red bridges beneath drifting cherry petals just steps from Asaba's gate."
+        },
+        {
+          "title": "Spring Kaiseki & Salon Afternoon",
+          "scope": "on-property",
+          "detail": "Enjoy tea and seasonal wagashi in the minimalist architectural salon overlooking the bamboo hillside."
+        }
+      ],
+      "insiderTip": "Book 6 months in advance for April stays, and request a second-floor room (such as Hagi or Asagi) for elevated perspectives of the Noh stage."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Vibrant fresh greenery and comfortable temperatures (14 to 22°C, moderate rain) shine after Golden Week, with late-spring Kyogen and Kyomai recitals.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Lush emerald bamboo and young maple leaves surround the Gekkeiden stage. Late-spring cultural performances continue on select dates, and local Amagi sweetfish (ayu) begin appearing on the kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Lush Forest Onsen & Salon Reading",
+          "scope": "on-property",
+          "detail": "Unwind between open-air baths with art books and green tea in Asaba's serene modernist lounge."
+        },
+        {
+          "title": "Izu Wasabi Terrace Excursion",
+          "scope": "concierge-access",
+          "detail": "Visit historic spring-fed wasabi fields in nearby Amagi, a UNESCO Globally Important Agricultural Heritage System."
+        }
+      ],
+      "insiderTip": "Skip Apr 29–May 5 (Golden Week) and aim for mid-to-late May weekdays for tranquil ryokan pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rains and rising humidity (17 to 25°C, high rain) limit outdoor sightseeing, though rain-slicked bamboo and evening fireflies create quiet magic.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Raindrops ripple across Asaba's pond beneath mist-veiled bamboo, while Genji fireflies glow along Shuzenji's clean mountain streams in early-to-mid June. Chilled summer dashi and river sweetfish refresh the evening menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Firefly Viewing Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll along the quiet riverside paths after dinner to spot glowing June fireflies."
+        },
+        {
+          "title": "Rainy-Day Indoor Cypress Bathing",
+          "scope": "on-property",
+          "detail": "Listen to steady rain on the eaves while soaking in the fragrant indoor cypress bath."
+        }
+      ],
+      "insiderTip": "June is ideal if you seek pure ryokan stillness and easier last-minute availability rather than dry sightseeing weather."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "High heat and humidity (21 to 29°C, high rain) make midday exploration uncomfortable, though Asaba's shaded bamboo valley offers a cool architectural refuge.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer kaiseki peaks with charcoal-grilled local ayu (sweetfish), chilled abalone, and crisp summer vegetables served on antique glass and lacquerware.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Ayu & Abalone Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy delicate summer delicacies plated on cool seasonal ceramics in your air-conditioned suite."
+        },
+        {
+          "title": "Early-Morning Shuzenji Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore the shaded bamboo path at 7:00 AM before midday humidity builds."
+        }
+      ],
+      "insiderTip": "Reserve the Tenko-no-Ma suite if you want a spacious private deck and indoor-outdoor flow during warm summer evenings."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering temperatures (22 to 30°C, high rain), Obon holiday crowds, and typhoon risk reduce comfort, despite festive Shuzenji summer fireworks.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Shuzenji hosts its annual Kobodaishi Summer Festival and fireworks on August 20–21, illuminating the temple valley with traditional lanterns and river reflections.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shuzenji Summer Festival Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch fireworks echo off the surrounding hills during the late-August temple festival."
+        },
+        {
+          "title": "Midnight Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak after dark when mountain breezes cool the valley and cicadas quiet down."
+        }
+      ],
+      "insiderTip": "Take the Odoriko Limited Express directly from Tokyo Station to Shuzenji Station (2 hours 10 minutes) to avoid summer coastal highway traffic."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak typhoon season brings heavy rain risk and lingering warmth (19 to 26°C, high rain), though autumn harvest flavors begin emerging late in the month.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, Otsukimi (harvest moon viewing) reflects off Asaba's pond, and early autumn mushrooms and chestnuts enter the kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Harvest Moon Pond Viewing",
+          "scope": "on-property",
+          "detail": "Admire the autumn full moon reflected beside the Gekkeiden Noh stage with evening sake."
+        },
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste the first matsutake mushrooms and autumn Suruga Bay fish prepared with minimalist precision."
+        }
+      ],
+      "insiderTip": "Keep travel plans flexible around typhoon forecasts, as Izu railway lines can pause during severe storms."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant, cooling days (13 to 21°C, moderate rain) offer ideal walking weather and rich autumn gastronomy before November's peak foliage surge.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Shuzenji's forested hillsides stay verdant through October while kaiseki reaches peak autumn richness with matsutake dobin-mushi, Izu spiny lobster (season opens in autumn), and grilled autumn fish.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake & Ise-Ebi Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate Izu's autumn harvest with freshly caught spiny lobster and aromatic matsutake broth."
+        },
+        {
+          "title": "Shuzenji Onsen Town Craft Walk",
+          "scope": "nearby-cultural",
+          "detail": "Browse local soba shops, bamboo artisans, and historic Tokko-no-Yu footbath in mild autumn air."
+        }
+      ],
+      "insiderTip": "October is the sweet spot for dining-focused travelers who want prime autumn ingredients without November's peak foliage crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, dry autumn weather (8 to 16°C, low rain) ignites Shuzenji's famous crimson maple groves and frames the Noh stage in blazing red and gold.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Shuzenji Nature Park Momiji Autumn Foliage Festival runs from mid-November through early December, illuminating 1,000 crimson maple trees and the riverside Bamboo Path nightly until 11:00 PM.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shuzenji Nature Park Momiji Forest",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath 1,000 blazing red maples just 10 minutes by taxi from Asaba."
+        },
+        {
+          "title": "Illuminated Bamboo Path Evening Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the softly lit Katsura River bamboo grove after dinner in crisp autumn air."
+        }
+      ],
+      "insiderTip": "Reserve late-November dates the moment booking opens (6 months ahead), as Shuzenji's foliage peaks later than Kyoto and Tokyo."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny early-winter days (3 to 12°C, low rain) extend Shuzenji's late autumn foliage into the first week, followed by tranquil, crystal-clear onsen weather.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early December catches the grand finale of Shuzenji's late-turning crimson maples (through December 7). Mid-December brings peaceful winter stillness, yuzu-scented solstice traditions, and rich winter kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Foliage Pondside Bathing",
+          "scope": "on-property",
+          "detail": "Soak in Nozomi-no-Yu during the first week of December as crimson leaves drift onto the pond."
+        },
+        {
+          "title": "Winter Solstice Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy warming winter broths, Suruga Bay seafood, and freshly cooked clay-pot rice."
+        }
+      ],
+      "insiderTip": "Target December 1–15 for lingering autumn color, low crowds, and significantly easier availability than late November."
+    }
+  }
+}

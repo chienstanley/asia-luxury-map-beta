@@ -1,0 +1,506 @@
+{
+  "hotelId": 230,
+  "hotelName": "台北嘉佩樂酒店 (Capella Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "於 2025 年 4 月進駐林蔭蒼翠的敦化北路林蔭大道，國際設計名家傅厚民（André Fu）以「現代雅居」語彙雕琢 86 間奢華客房與罕見私人泳池露台套房，甫開幕即摘下米其林星鑰肯定。以嘉佩樂文化大使（Culturists）深度策劃的在地文化漫遊、依循月相療癒的 Capella Spa，以及榕居現代粵菜、Mizue 檜木板前割烹、焰 28 乾式熟成直火牛排與三層樓音樂酒吧 The Glasshouse 驚豔亞洲。春秋舒爽最宜漫步民生社區與大稻埕，冬夏則堪稱台北最迷人的美食與水療私邸。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "台北冬日微涼細雨（13°C–19°C、中等降雨），最宜隨嘉佩樂文化大使私訪迪化街年貨職人，歸來品味榕居暖胃冬令粵湯。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "一月微寒冬霧為敦化北路林蔭增添靜謐私宅氣息，西城大稻埕則已飄滿烏魚子與中藥乾貨年香。下榻台北嘉佩樂，既能由文化大使私房引路避開人潮深入百年老舖，更能躲進「客廳（The Living Room）」細品高山冬茶與榕居米其林推薦暖湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "嘉佩樂文化大使私人領路：迪化街年貨百年工藝與老藥行巡禮",
+          "scope": "concierge-access",
+          "detail": "趁午後採買人海湧入前，於清晨深入百年南北貨、手工烏魚子與傳統活版印刷工坊，聽見鮮為人知的台北商賈故事。"
+        },
+        {
+          "title": "榕居（Rong Ju）冬令廣式老火燉湯與脆皮燒鵝饗宴",
+          "scope": "on-property",
+          "detail": "在傅厚民以手工紅磚瓦片構築的優雅拱頂下，細嚐冬令鮑魚燉湯、手工港點與陳年普洱。"
+        },
+        {
+          "title": "步行 8 分鐘民生社區富錦街冬日選物與手沖咖啡漫步",
+          "scope": "nearby-cultural",
+          "detail": "走進台北最具生活感的綠蔭住宅巷弄，穿梭日系風格選物店與職人烘焙咖啡館。"
+        }
+      ],
+      "insiderTip": "館內隱密檜木板前日料 Mizue 席次極少且嚴選九州冬季漁獲，台北老饕預約熱烈，一月務必提前 4 至 6 週訂位。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "早春微涼（14°C–20°C、中等降雨），串聯農曆新春儀式、台北國際書展（2/16–21）與平溪天燈節（2/20、2/27）專車體驗。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月將台北最富人文張力的節慶一次匯聚：春節祈福後緊接台北國際書展與璀璨的平溪萬盞天燈夜，內湖樂活公園與陽明山夜櫻同時綻放；回到僅 86 房的嘉佩樂私邸，更能享受專屬於住客的新春茶席與書法雅趣。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "重大傳統年節與全城花燈展區；榕居包廂與年節席次須提早數月預訂。"
+        },
+        {
+          "title": "台北國際書展與平溪天燈節主場夜",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-27",
+          "note": "書展於 2/16–21 在世貿登場；平溪天燈節主活動為 2/20 與 2/27 兩晚。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "文化大使專屬規劃：平溪天燈節祈福與九份山城品茗專車",
+          "scope": "concierge-access",
+          "detail": "免去山路交通奔波，由飯店專車優雅銜接九份霧中山海茶屋與萬盞天燈齊飛夜空的震撼時刻。"
+        },
+        {
+          "title": "Mizue 檜木板前冬末初春懷石割烹（雪蟹與現流海味）",
+          "scope": "on-property",
+          "detail": "在日式旅館般的靜謐木構空間裡，細品冬末最肥美的日本甜蝦、松葉蟹與台灣近海鮮魚。"
+        },
+        {
+          "title": "「客廳」住客專屬春節工夫茶席與揮毫祈福",
+          "scope": "on-property",
+          "detail": "在傅厚民打造的溫潤私宅客廳享用免費精緻午茶、應景蘿蔔糕與客製書藝春聯。"
+        }
+      ],
+      "insiderTip": "指定高樓層面向台北 101 的尊榮客房或嘉佩樂套房——二月雨後放晴的夜裡，台北 101 在敦北林梢之上清晰閃耀。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春意舒爽（16°C–22°C、中等降雨），敦化北路林蔭抽發嫩綠，最適合漫遊松菸設計館、品嚐焰 28 直火牛排與 The Glasshouse 微醺之夜。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "三月展現敦化北路最優雅的台北春日節奏：微風拂過翡翠林蔭，台北玫瑰園與淡水天元宮吉野櫻相繼盛放；入夜後漫步鄰近松菸文創園區或走進館內三層樓酒吧 The Glasshouse 聽黑膠爵士，處處皆是都會品味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "焰 28（Ember 28）28 天乾式熟成直火炭烤牛排晚宴",
+          "scope": "on-property",
+          "detail": "在深沉迷人的餐廳空間大啖龍眼木直火烙烤熟成肋眼、炙燒台灣春筍與布根地紅酒。"
+        },
+        {
+          "title": "松山文創園區、台灣設計館與誠品 24 小時書店設計散步",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘走進 1937 年巴洛克古蹟菸廠，探索台灣新銳工藝設計、荷花生態池與深夜閱讀文化。"
+        },
+        {
+          "title": "The Glasshouse 三層樓微醺空間與黑膠音樂之夜",
+          "scope": "on-property",
+          "detail": "層層探索台北最炙手可熱的精品酒店酒吧，從植萃開胃調酒一路微醺至深夜珍稀烈酒。"
+        }
+      ],
+      "insiderTip": "因距台北松山機場（TSA）僅 7 分鐘車程，三月自東京羽田或上海虹橋飛抵的旅人落地不到 20 分鐘即可從容步入客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春暖和煦（19°C–26°C、中等降雨），迎來飯店開幕週年與極珍稀的私人泳池露台房最佳享受季，順訪竹子湖海芋與私房畫廊。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月是入住台北嘉佩樂最無懈可擊的春日甜區：24°C 的乾爽暖陽讓台北極為罕見的「私人泳池露台客房」發揮滿分魅力，外出行走則可由文化大使牽線拜訪當代陶藝家工作室或上山欣賞雪白竹子湖海芋。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人泳池露台午後慢享 Atelier Plume 法式台茶甜點",
+          "scope": "on-property",
+          "detail": "在台北市中心難得一見的私密戶外露台伴著樟樹微風，品嚐融合烏龍茶與柑橘清香的精緻法點。"
+        },
+        {
+          "title": "嘉佩樂文化大使引薦：當代畫廊私密預覽與陶藝職人對談",
+          "scope": "concierge-access",
+          "detail": "推開一般旅人難以踏入的藝術家工作室與私人收藏空間，深度感受台北蓬勃的當代美學。"
+        },
+        {
+          "title": "松山慈祐宮媽祖誕辰慶典與饒河街夜市胡椒餅巡禮",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘東行，在農曆三月媽祖生熱鬧燈海中參拜百年古廟，順道大啖炭烤必比登胡椒餅。"
+        }
+      ],
+      "insiderTip": "四月與十月是入住嘉佩樂罕見「泳池露台房」的絕佳氣候——在台北市中心擁有自己的半戶外戲水露台幾乎獨一無二。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季節（22°C–29°C、高降雨）適逢亞太重量級「台北當代藝術博覽會」，嘉佩樂私邸成為國際藏家聚會與月相水療首選。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月讓台北成為亞太藝術焦點——「台北當代藝術博覽會（Taipei Dangdai）」於南港展覽館揭幕，距嘉佩樂僅 20 分鐘。看展與陣雨空檔間，回到月相主題 Capella Spa 與「客廳」品嚐五月新採高山春茶，極盡優雅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北當代藝術博覽會貴賓預展與私人美術館動線規劃",
+          "scope": "concierge-access",
+          "detail": "由文化大使協助銜接南港主展場、周邊獨立畫廊酒會與台北私人藝術基金會參訪。"
+        },
+        {
+          "title": "Capella Spa 月相能量全人療癒與芳療水療體驗",
+          "scope": "on-property",
+          "detail": "依循當下月相週期量身調配精油按摩、草本蒸氣與頌缽音療，在拱形靜謐空間重啟能量。"
+        },
+        {
+          "title": "「客廳」五月頭採梨山與阿里山高山春茶侍茶品鑑",
+          "scope": "on-property",
+          "detail": "窗外梅雨細落敦北綠蔭之際，由駐店茶師沖泡當年最新鮮清雅的高山頭採春烏龍。"
+        }
+      ],
+      "insiderTip": "台北當代藝博會週期吸引大量國際畫廊主與藏家指名入住這座 86 房精品酒店，五月該週務必提前兩個月卡位。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "盛夏初啟（25°C–32°C、高降雨），14 樓坐望台北 101 的歐風戶外泳池、大佳河濱端午龍舟與當季玉荷包甜點大放異彩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "六月暑氣升溫，正凸顯台北嘉佩樂 14 樓綠籬環抱、直望台北 101 的戶外泳池宛如都會莊園的清涼魅力；往北 10 分鐘則可親臨大佳河濱公園感受台北國際龍舟賽的沸騰鼓聲。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際龍舟錦標賽（大佳河濱公園）",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "基隆河畔熱血龍舟競技與端午民俗體驗，距敦化北路僅 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "14 樓高空綠籬戶外泳池晨泳直望台北 101",
+          "scope": "on-property",
+          "detail": "趁午後陣雨與炙熱尚未逼近，在歐式石材躺椅與綠意之間享受難得的都會度假感。"
+        },
+        {
+          "title": "Atelier Plume 六月限定大樹玉荷包與愛文芒果法式珠寶盒甜點",
+          "scope": "on-property",
+          "detail": "細嚐將南台灣最頂級夏果轉化為輕盈塔點與冰沙的精品甜點午茶。"
+        },
+        {
+          "title": "大佳河濱公園端午國際龍舟賽事觀戰",
+          "scope": "nearby-cultural",
+          "detail": "早晨赴基隆河畔欣賞精采龍舟激戰後，迅速返回清涼私邸享用悠閒午宴。"
+        }
+      ],
+      "insiderTip": "每天傍晚別錯過「客廳」住客限定的「嘉佩樂入夜儀式（Capella Ritual）」——輪番呈現台灣工藝琴酒、茶道或復古零嘴故事。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏炙熱與颱風觀察期（26°C–34°C、高降雨），適合白天故宮與當代館吹冷氣、週三夜訪大稻埕煙火與榕居清潤夏湯。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月盛夏自然切換為台北迷人的「晝靜夜熱」模式：白晝留在涼爽的榕居品嚐消暑廣式冬瓜盅或造訪冷氣美術館，入夜後散步 3 分鐘赴台北小巨蛋看巨星演唱會，或搭專車赴大稻埕吹河風看週三煙火。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "榕居盛夏廣式養生：清燉八寶冬瓜盅與楊枝甘露",
+          "scope": "on-property",
+          "detail": "在街頭飆破 34°C 之際，以經典粵菜清補湯品優雅消暑。"
+        },
+        {
+          "title": "大稻埕夏日節週三河岸煙火與貨櫃市集晚風微醺",
+          "scope": "concierge-access",
+          "detail": "由禮賓安排晚間專車前往淡水河畔，在精釀啤酒香中仰望盛夏花火。"
+        },
+        {
+          "title": "雙美術館冷氣藝術日：國立故宮博物院與台北當代藝術館",
+          "scope": "concierge-access",
+          "detail": "串聯千年宮廷文物與 1921 年紅磚古蹟校舍內的前衛當代策展。"
+        }
+      ],
+      "insiderTip": "台北小巨蛋就在步行 3 分鐘處，七月預訂前不妨留意小巨蛋重量級演唱會檔期——熱門週末房況常瞬間客滿。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑與颱風旺季（26°C–34°C、高降雨），正考驗飯店館內完整度——嘉佩樂五大餐廳、月相水療與三層酒吧足不出戶依然精彩。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月午後雷雨與颱風觀察期恰恰讓台北嘉佩樂「全館自成世界」的優勢發光：從晨泳、Capella Spa、Mizue 午間割烹、客廳品茶到 The Glasshouse 深夜爵士調酒，全程無須撐傘淋雨即可享受頂級都會假期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日零淋雨奢華館內巡禮：月相水療、Mizue 割烹與黑膠微醺",
+          "scope": "on-property",
+          "detail": "在傅厚民細膩層次空間裡串聯兩小時深層芳療、頂級壽司午宴與入夜精選烈酒。"
+        },
+        {
+          "title": "雨歇民生社區隱密地下酒吧與深夜職人咖啡探索",
+          "scope": "nearby-cultural",
+          "detail": "趁晚間雨停漫步富錦街溫潤木質咖啡店與低調預約制調酒吧。"
+        },
+        {
+          "title": "焰 28 七夕情人節燭光直火龍蝦與獨立香檳晚宴",
+          "scope": "on-property",
+          "detail": "在低調私密氛圍中以炭烤龍蝦、乾式熟成牛排與小農香檳慶祝七夕。"
+        }
+      ],
+      "insiderTip": "八月若因天候調整花東或離島行程，可善用嘉佩樂文化大使即時改排台北室內私房藝文與美食地圖，絲毫不減旅程厚度。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "暑熱漸消、房況舒緩（24°C–31°C、中等降雨），迎來 Atelier Plume 限量中秋月餅、台北時裝週與松菸秋季設計大展。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月為敦化北路送來久違的初秋涼風，Atelier Plume 推出台北收藏家爭相搶購的手工藝術月餅禮盒，鄰近松菸文創園區亦迎來台北時裝週與多檔設計大展，且避開十月商務高峰。",
+      "oneTimeEvents": [
+        {
+          "title": "台北嘉佩樂中秋藝術月餅與台灣珍稀烏龍品茶會",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "於「客廳」品嚐館內限量手作月餅與熟成高山茶韻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "焰 28 中秋頂級直火炭烤饗宴",
+          "scope": "on-property",
+          "detail": "以 28 天乾式熟成牛排、煙燻秋季野菇與佳釀優雅致敬台灣中秋烤肉文化。"
+        },
+        {
+          "title": "台北時裝週與松菸秋季設計展覽巡禮",
+          "scope": "nearby-cultural",
+          "detail": "近距離欣賞台灣新生代設計師大秀與古蹟倉庫內的工藝快閃空間。"
+        },
+        {
+          "title": "文化大使私約：松山第三代製茶職人炭焙烏龍體驗",
+          "scope": "concierge-access",
+          "detail": "拜訪台北在地的炭焙老茶師，親手調配專屬風味的秋季焙火烏龍。"
+        }
+      ],
+      "insiderTip": "嘉佩樂限量中秋月餅禮盒極早售罄，計畫九月入住務必於月初請文化大使先行預留。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C、中等降雨），結合亞太指標「台北國際藝術博覽會」、榕居金秋大閘蟹與敦北林蔭單車漫遊。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月全面點燃台北最迷人的藝文與味蕾雙重高潮：亞洲歷史最悠久的「台北國際藝術博覽會（Art Taipei）」於信義世貿登場，榕居香港名廚同步獻上膏黃滿溢的金秋蟹宴，24°C 的乾爽林蔭街道更是全年最宜散步的時光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Art Taipei 台北國際藝術博覽會與文化大使私人藏家導覽",
+          "scope": "concierge-access",
+          "detail": "暢覽亞太重量級畫廊精選新作，並串聯嘉佩樂策劃的藝廊私宴體驗。"
+        },
+        {
+          "title": "榕居金秋肥美大閘蟹佐陳年花雕粵菜盛宴",
+          "scope": "on-property",
+          "detail": "細嚐蟹粉撈麵、清蒸大閘蟹與手作蟹粉灌湯餃的極致秋味。"
+        },
+        {
+          "title": "敦北林蔭單車與民生公園、富錦街秋陽咖啡巡禮",
+          "scope": "nearby-cultural",
+          "detail": "在全年最清爽的秋風中漫騎林蔭街道，探訪人氣歐式麵包坊與昭和風喫茶店。"
+        }
+      ],
+      "insiderTip": "十月為台北商務與藝博會雙旺季，台北 101 景觀客房與榕居包廂務必提前 4 至 6 週鎖定。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "涼爽深秋（18°C–24°C、中等降雨），全城沸騰於台北白晝之夜、金馬影展與 Mizue 冷水冬季旬魚巔峰季。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月展現台北最深邃迷人的創意靈魂：月初週末全城化身通宵美術館的「台北白晝之夜（Nuit Blanche）」與接棒登場的「金馬影展」吸引各地藝文愛好者；館內 Mizue 則隨日本海域轉冷迎來肥美黑鮪、安康魚肝與北海道海膽巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北白晝之夜通宵藝術漫步與 The Glasshouse 深夜微醺",
+          "scope": "nearby-cultural",
+          "detail": "感受整座城市在十一月微涼夜色中化作無牆美術館的狂想魅力，返館小酌收尾。"
+        },
+        {
+          "title": "Mizue 深秋初冬冷水旬魚板前懷石巔峰體驗",
+          "scope": "on-property",
+          "detail": "品嚐油脂飽滿的秋鰹、北海道馬糞海膽與香氣馥郁的松茸土瓶蒸。"
+        },
+        {
+          "title": "金馬影展口碑強片與大稻埕紅磚茶行黃昏散步",
+          "scope": "concierge-access",
+          "detail": "把華語影壇年度盛會與百年河港夕陽建築美學優雅串聯。"
+        }
+      ],
+      "insiderTip": "十一月入住台北嘉佩樂三晚時，強烈推薦抽半天請專車上陽明山賞金銀芒草並赴北投泡湯，單程僅 30 分鐘。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冷節慶氛圍（15°C–21°C、中等降雨），敦化北路燈海璀璨，面 101 套房更坐擁遠離人海的優雅台北 101 跨年煙火視角。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月把敦化林蔭點亮成浪漫星河，Atelier Plume 推出融入台灣糖漬柑橘的歐式聖誕史多倫與潘娜朵妮；跨年夜在面 101 高樓層套房一邊品味香檳一邊欣賞午夜煙火，隨後下樓到 The Glasshouse 續攤，堪稱台北最頂級的跨年儀式。",
+      "oneTimeEvents": [
+        {
+          "title": "台北 101 跨年煙火與台北嘉佩樂歲末私宅慶典",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "面 101 尊榮房與套房可直望跨年煙火全景，完全避開信義區散場擁擠人潮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "焰 28 白松露乾式熟成跨年晚宴與房內 101 煙火香檳夜",
+          "scope": "on-property",
+          "detail": "以珍稀冬日白松露熟成牛排揭開跨年夜序幕，午夜回到私密空間舉杯迎接滿天花火。"
+        },
+        {
+          "title": "Atelier Plume 節慶限定台柑潘娜朵妮與焙火烏龍午茶",
+          "scope": "on-property",
+          "detail": "在傅厚民明亮優雅的甜點空間裡品嚐充滿台灣柑橘與茶香的歐式聖誕烘焙。"
+        },
+        {
+          "title": "台北馬拉松全城熱力與北投冬日名湯半日療癒",
+          "scope": "concierge-access",
+          "detail": "感受十二月中旬台北街道的節慶朝氣，午後輕鬆北上北投浸泡暖呼呼青白磺溫泉。"
+        }
+      ],
+      "insiderTip": "12 月 31 日面 101 房型通常提前 4 至 6 個月即告罄；若選在 12 月 5 至 20 日造訪，同樣擁有完整聖誕燈飾與節慶佳餚卻從容得多。"
+    }
+  }
+}

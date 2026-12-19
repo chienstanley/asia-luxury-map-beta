@@ -1,0 +1,457 @@
+{
+  "hotelId": 60,
+  "hotelName": "Park Hyatt Niseko Hanazono",
+  "city": "Niseko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "Set ski-in/ski-out at the foot of Niseko Hanazono Resort with sweeping views of Mount Yotei, Park Hyatt Niseko Hanazono elevates alpine luxury with 11 dining venues—including Molière Montagne, Sushi Mitsukawa, Robata, and China Kitchen—plus a 25-meter indoor pool and private onsen suites. Deep winter powder and cool, art-lit summers are its standout seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero temperatures (-10 to -2C, high snowfall) deliver waist-deep Hanazono powder, vibrant apres-ski, and peak Hokkaido winter dining.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Relentless powder storms refresh Hanazono's renowned tree runs and heated 10-person Symphony Gondola daily, while winter crab, uni, and wagyu headline Molière Montagne, Robata, and China Kitchen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ski-In/Ski-Out Powder & Valet Access",
+          "scope": "on-property",
+          "detail": "Glide straight from the hotel's private ski valet onto Hanazono's heated lifts for untracked January Japow."
+        },
+        {
+          "title": "Kanazawa-Style Winter Omakase at Sushi Mitsukawa",
+          "scope": "on-property",
+          "detail": "Savor Michelin-pedigree winter sushi crafted from peak Hokkaido and Hokuriku seafood."
+        },
+        {
+          "title": "Tosa Bincho Charcoal Grill at Robata",
+          "scope": "on-property",
+          "detail": "Warm up over sizzling Hokkaido wagyu T-bone steaks, fresh shellfish, and curated local sakes."
+        }
+      ],
+      "insiderTip": "Book a Residence Suite with an in-room natural mineral onsen for private post-ski soaking, and check each restaurant's weekly winter closure days (e.g., China Kitchen closes Wednesdays in Jan)."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, snow-laden days (-10 to -1C, high snowfall) pair consistent deep powder with festive Lunar New Year dining and Pierre Hermé teas.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Deep winter snowpack peaks alongside Lunar New Year banquets at China Kitchen, weekend Dim Sum brunch, and the nearby Sapporo Snow Festival (Feb 4-11).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Weekend Dim Sum Brunch at China Kitchen",
+          "scope": "on-property",
+          "detail": "Refuel mid-mountain with an order-to-table Cantonese and Sichuan dim sum feast."
+        },
+        {
+          "title": "Pierre Hermé Paris Afternoon Tea at The Lounge",
+          "scope": "on-property",
+          "detail": "Indulge in signature macarons and winter pastries beside floor-to-ceiling windows framing snow-draped peaks."
+        },
+        {
+          "title": "Rare Whisky & Cigar Evening at The Bar & Cigar Lounge",
+          "scope": "on-property",
+          "detail": "Unwind after dark with aged Japanese single malts in a sleek, dimly lit alpine sanctuary."
+        }
+      ],
+      "insiderTip": "Reserve Molière Montagne, Sushi Mitsukawa, and private ski instructors 6 months in advance for February's peak Lunar New Year and winter break weeks."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier ski weather (-6 to 3C, moderate snowfall) brings bluebird Mount Yotei panoramas and lighter crowds on Hanazono's slopes.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Bright spring sunshine illuminates Hanazono's snow parks and wide groomers, while French-Hokkaido tasting menus shine at Molière Montagne.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "French-Hokkaido Gastronomy at Molière Montagne",
+          "scope": "on-property",
+          "detail": "Experience three-Michelin-star chef Hiroshi Nakamichi's alpine outpost celebrating seasonal Hokkaido produce."
+        },
+        {
+          "title": "Sunny Spring Laps on Hanazono's Upper Bowls",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded morning corduroy and panoramic Mount Yotei views from the top of the gondola."
+        },
+        {
+          "title": "25-Meter Indoor Pool & Natural Onsen Recovery",
+          "scope": "on-property",
+          "detail": "Alternate laps in the sunlit indoor pool with restorative soaks in the mineral-rich onsen."
+        }
+      ],
+      "insiderTip": "Verify March restaurant closure days when booking—Robata closes Thursdays and Fridays and China Kitchen closes Tuesdays and Wednesdays in March."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow and muddy terrain (-1 to 9C, moderate rain) coincide with Hanazono ski lift closures in early April and reduced seasonal restaurant hours.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Hanazono's winter lifts wrap up in early April, shifting the resort into a tranquil off-season pause ideal for spa treatments and unhurried onsen soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bespoke Spa & Thermal Sanctuary Day",
+          "scope": "on-property",
+          "detail": "Enjoy near-private access to the natural mineral onsen, sauna, and spa treatment suites during spring thaw."
+        },
+        {
+          "title": "Italian Comfort Dining at Olivio",
+          "scope": "on-property",
+          "detail": "Savor wood-fired pizzas and seasonal Hokkaido pastas overlooking the quiet, melting slopes."
+        }
+      ],
+      "insiderTip": "Several specialty restaurants reduce schedules during April's shoulder lull; confirm opening dates for Molière Montagne and Sushi Mitsukawa before booking."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings valley cherry blossoms, though alpine trails remain snow-covered.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hokkaido's late cherry blossoms bloom in early-to-mid May around Kutchan, while Hanazono Golf opens for the green season and Bruce Munro's Mountain Lights installation typically illuminates evenings from late spring.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Season Tee Time at Hanazono Golf",
+          "scope": "nearby-cultural",
+          "detail": "Play 18 scenic holes framed by snowcapped Mount Yotei as valley fairways green up."
+        },
+        {
+          "title": "Late-Spring Sakura Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Tour blooming cherry groves in Kutchan and Makkari with dramatic snowy volcanic backdrops."
+        }
+      ],
+      "insiderTip": "Rent a car in May to explore Otaru, Shakotan, and Lake Toya while enjoying dramatic off-season suite savings at Park Hyatt."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry mountain days (9 to 20C, low rain) escape mainland Japan's monsoon, opening rafting, cycling, and fresh Hokkaido asparagus season.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Dry, breezy June days launch Hanazono's full summer adventure program—rafting, zip-lining, and golf—while sweet green asparagus and fresh dairy star across the hotel's kitchens.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hanazono Zipflight & Tree Trekking",
+          "scope": "nearby-cultural",
+          "detail": "Soar across Asia's longest dual zip-line right outside the hotel above lush green birch forests."
+        },
+        {
+          "title": "Shiribetsu River Rafting Adventure",
+          "scope": "concierge-access",
+          "detail": "Ride clear snowmelt rapids through serene mountain valleys with a private guide."
+        },
+        {
+          "title": "Teppanyaki Dinner at Teppan",
+          "scope": "on-property",
+          "detail": "Watch chefs sear Hokkaido wagyu and peak-season June asparagus at the intimate grill counter."
+        }
+      ],
+      "insiderTip": "June is a phenomenal value window at Park Hyatt Niseko—room rates drop sharply from winter while the weather is crisp and dry."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy days (14 to 24C, moderate rain) make Hanazono a cool alpine escape with summer uni, Mountain Lights, and outdoor adventures.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Bruce Munro's Mountain Lights illuminates the ski slopes after dusk with over 180,000 glowing fiber-optic stems, while Shakotan summer sea urchin (uni) and sweet corn peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Gondola Ride Over Mountain Lights",
+          "scope": "nearby-cultural",
+          "detail": "Glide silently above Hanazono's illuminated fiber-optic art landscape as twilight falls over the mountain."
+        },
+        {
+          "title": "Private Shakotan Peninsula Uni Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 70 minutes northwest for Hokkaido's celebrated summer sea urchin harvest and emerald sea cliffs."
+        },
+        {
+          "title": "Summer Afternoon Tea at The Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal melon and berry Pierre Hermé creations overlooking sun-drenched mountain meadows."
+        }
+      ],
+      "insiderTip": "Bring a light jacket for the evening gondola ride over Mountain Lights, as mountain temperatures dip to 14C after sunset."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Refreshing mountain warmth (15 to 25C, moderate rain) offers ideal conditions for hiking, golf, cycling, and family-friendly alpine luxury.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hanazono's summer calendar peaks with Mountain Lights, Saturday summer fireworks, Yubari melons, and cool alpine golf far from Tokyo's sweltering heat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Mount Yotei Foothills Cycling",
+          "scope": "concierge-access",
+          "detail": "Ride scenic country roads past blooming potato fields and artisanal gelato farms in refreshing 23C air."
+        },
+        {
+          "title": "Championship Golf at Hanazono Golf",
+          "scope": "nearby-cultural",
+          "detail": "Play 18 manicured holes framed by birch forests and volcanic peaks right down the road."
+        },
+        {
+          "title": "Evening Charcoal Grill at Robata",
+          "scope": "on-property",
+          "detail": "Dine on sweet Hokkaido summer corn, grilled scallops, and wagyu after watching Saturday summer fireworks."
+        }
+      ],
+      "insiderTip": "Book August stays early if traveling during Japan's Obon holiday week (mid-August), when domestic families flock to Hokkaido."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) deliver autumn harvest menus, Yoichi winery tours, and quiet green-season trails.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Autumn salmon, fresh ikura, pumpkins, and Yoichi orchard harvests arrive on resort menus, while Mountain Lights enters its final weeks beneath crisp starry skies.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yoichi Wine Country & Nikka Distillery Tour",
+          "scope": "concierge-access",
+          "detail": "Arrange a private driver north to taste acclaimed Hokkaido Pinot Noirs and single-malt whiskies."
+        },
+        {
+          "title": "Autumn Tasting Menu at Molière Montagne",
+          "scope": "on-property",
+          "detail": "Celebrate Hokkaido's September harvest with refined French courses built around root vegetables and wild mushrooms."
+        },
+        {
+          "title": "Quiet Morning Onsen & Pool Session",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded thermal baths and mountain views as summer crowds depart."
+        }
+      ],
+      "insiderTip": "September offers effortless reservations at Molière Montagne and Sushi Mitsukawa alongside prime Yoichi wine-harvest weather."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, clear days (3 to 14C, moderate rain) showcase glowing golden birch and crimson maple foliage across Hanazono's slopes.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Peak koyo foliage sweeps across Mount Annupuri and Shinsen-numa Marsh in early-to-mid October, with early snow dusting Mount Yotei's peak while Mountain Lights concludes for the year.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Niseko Panorama Line & Shinsen-numa Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Drive through fiery autumn mountain passes to walk the marsh boardwalks at peak crimson and gold."
+        },
+        {
+          "title": "Autumn Sushi & Sake at Sushi Mitsukawa",
+          "scope": "on-property",
+          "detail": "Pair seasonal Hokkaido ikura, scallops, and autumn fish with crisp local sakes."
+        },
+        {
+          "title": "Fireside Cocktails at The Bar & Cigar Lounge",
+          "scope": "on-property",
+          "detail": "Warm up on crisp 5C October evenings with smoky Japanese whiskies."
+        }
+      ],
+      "insiderTip": "Aim for the first half of October to catch peak foliage before Hanazono Golf and mountain passes close for winter."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn leaves gone and ski lifts not yet open until late November or early December.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "A quiet pre-winter transition as early snowstorms dust the peaks and the resort prepares its ski valet and full winter dining roster for December.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Pre-Winter Spa & Natural Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Unwind in steaming mineral baths, dry saunas, and the 25-meter heated indoor pool."
+        },
+        {
+          "title": "Comfort Italian & Pastry Indulgence",
+          "scope": "on-property",
+          "detail": "Enjoy unhurried meals at Olivio and Pierre Hermé pastries from the Deli while early snow falls outside."
+        }
+      ],
+      "insiderTip": "Avoid November if skiing is your goal; winter tires are mandatory for all Hokkaido driving by early November."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) open Hanazono's ski season in early December, building to full holiday cheer by Christmas.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Hanazono's ski lifts and heated gondola open in early December, while festive Christmas dinners, Champagne sabering, and New Year's Eve fireworks over the slopes energize late December.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Season Powder Skiing & Gondola Access",
+          "scope": "on-property",
+          "detail": "Be among the first to carve fresh December storms with seamless ski-in/ski-out valet service."
+        },
+        {
+          "title": "Festive Dinner at Molière Montagne",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Hokkaido winter truffles, crab, and vintage champagnes."
+        },
+        {
+          "title": "New Year's Eve Torchlight Parade & Fireworks",
+          "scope": "on-property",
+          "detail": "Watch skiers descend Hanazono's slopes carrying torches followed by midnight fireworks right outside the lobby."
+        }
+      ],
+      "insiderTip": "Check December's staggered restaurant closure days (e.g., China Kitchen closes Tuesdays/Wednesdays except holiday Tuesdays) and book Christmas/NYE stays 6-9 months ahead."
+    }
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "hotelId": 7,
+  "hotelName": "虹夕諾雅 東京 (Hoshinoya Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "矗立於大手町的 17 層當代塔樓式溫泉旅館，賓客於檜木玄關脫鞋踏上全館榻榻米長廊，享有每樓層專屬的「茶之間（Ochanoma Lounge）」、創新日本料理（Nippon Cuisine），以及引自東京地下 1,500 公尺的 17 樓露天天然「大手町溫泉」。其江戶文化節奏於春秋步入巔峰，而清冽冬空則讓頂樓露天溫泉與限定冬季專案更顯非凡。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（2至10°C，降雨偏低）讓 17 樓露天大手町溫泉的寒空泡湯令人難忘，並搭配專屬冬季開運住宿專案。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "引自地下 1,500 公尺、富含鹽分與礦物質的天然溫泉於 17 樓露天冬空下蒸氣氤氳；冬季限定體驗包含「溫泉開運之旅」（至 2 月 2 日）、「湯後甘味」微苦抹茶手工冰淇淋（至 2 月 28 日）以及主餐廳 2026 冬季限定菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "溫泉開運之旅（Onsen Fortune Stay）",
+          "startDate": "2026-12-21",
+          "endDate": "2027-02-02",
+          "note": "館內以江戶文化淨化身心、迎接新年好運的冬季限定住宿體驗。"
+        },
+        {
+          "title": "湯後甘味（Post-Bath Delight）",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "泡完天然溫泉後享用的微苦抹茶手工冰淇淋冬季限定禮遇。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "17 樓頂樓露天「大手町溫泉」泡湯",
+          "scope": "on-property",
+          "detail": "浸泡於地下 1,500 公尺湧出的天然溫泉，感受清冽冬風自挑高露天中庭輕拂而過。"
+        },
+        {
+          "title": "主餐廳冬日「失落的家庭風味」日本料理",
+          "scope": "on-property",
+          "detail": "品嚐以當代技法重新演繹日本傳統家庭料理與冬季海味的創新 Nippon Cuisine。"
+        },
+        {
+          "title": "屋頂「天空劍術」晨間體驗",
+          "scope": "on-property",
+          "detail": "於離地 160 公尺的冬日高空屋頂，練習江戶時代傳統劍術與深層呼吸法。"
+        }
+      ],
+      "insiderTip": "主餐廳晚宴與晨間天空劍術席次極為有限，訂房確認後請務必立即透過虹夕諾雅官方系統預約。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（3至11°C，降雨偏低）結合巔峰頂樓露天泡湯與「虹夕諾雅 東京 招牌春季之旅」浪漫登場。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "2027 年 2 月 1 日盛大推出「招牌春季之旅（Signature Spring Stay）」，包含江戶傳統蔥鮪鍋（Negima-nabe）、武者小路千家私人茶會、桐木箱春花插花與頂樓溫泉專屬包場體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "招牌春季之旅（Signature Spring Stay）",
+          "startDate": "2027-02-01",
+          "endDate": "2027-03-14",
+          "note": "館內早春文化沉浸專案，包含私人茶道與頂樓天然溫泉包場體驗。"
+        },
+        {
+          "title": "湯後甘味（Post-Bath Delight）",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "泡湯後享用微苦抹茶手工冰淇淋之最終月份。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "招牌春季之旅私人茶席與包場溫泉",
+          "scope": "on-property",
+          "detail": "親手於桐木箱中佈置早春花藝，並獨享頂樓天然溫泉的靜謐冥想時光。"
+        },
+        {
+          "title": "暮色江戶風味（Taste of Edo at Dusk）",
+          "scope": "on-property",
+          "detail": "每晚於榻榻米酒廊免費品嚐季節清酒與江戶靈感精緻小點。"
+        }
+      ],
+      "insiderTip": "「招牌春季之旅」每日僅限一組（1至3人），請務必至少提前 21 天預訂。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）結合自鄰近日本橋碼頭啟航的江戶運河遊船與三月下旬皇居護城河櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "「招牌春季之旅」持續至 3 月 14 日，隨後三月下旬日本橋與步行僅 10 分鐘的皇居千鳥淵護城河迎來粉櫻綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "招牌春季之旅（Signature Spring Stay）",
+          "startDate": "2027-02-01",
+          "endDate": "2027-03-14",
+          "note": "早春私人茶會與頂樓溫泉包場專案之最後兩週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "人力車私人賞櫻巡禮",
+          "scope": "concierge-access",
+          "detail": "直接自旅館正門搭乘專屬人力車，優雅穿梭於歷史悠久的日本橋與皇居櫻花大道。"
+        },
+        {
+          "title": "江戶香道（Kodo）品香與溫泉體驗",
+          "scope": "on-property",
+          "detail": "體驗傳統日本香道藝術，隨後泡湯舒壓並獲贈專屬香囊伴手禮。"
+        }
+      ],
+      "insiderTip": "推薦預訂空間最寬敞的轉角「菊（Kiku）」客室，享有充裕榻榻米起居區與舒適沙發，極適合春季連住。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）最適合搭乘露天東京運河遊船穿梭櫻花河岸，歸來則沉浸於榻榻米旅館的極致寧靜。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初神田川與隅田川迎來櫻花滿開，搭乘自鄰近日本橋碼頭出發的虹夕諾雅私人運河遊船正是最佳賞櫻方式。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "英國 V&A 博物館聯手策劃的大型特展，於國立新美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋碼頭江戶運河賞櫻遊船",
+          "scope": "concierge-access",
+          "detail": "乘船滑過歷史古橋與盛開河岸櫻花，同時品嚐神田與人形町的江戶老舖美味。"
+        },
+        {
+          "title": "雅樂與傳統樂器之夜",
+          "scope": "on-property",
+          "detail": "免費聆賞現場演奏的古老日本祭典與神道傳統樂器演出。"
+        }
+      ],
+      "insiderTip": "每層樓專屬的「茶之間（Ochanoma Lounge）」24 小時免費供應季節和菓子、抹茶與茶點，晨間賞櫻歸來小憩最為愜意。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週過後，最適合屋頂晨間天空劍術與露天運河遊船。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "晴朗五月天讓 160 公尺高空的屋頂劍術體驗格外暢快，鄰近皇居東御苑亦被璀璨五月新綠全面覆蓋。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "森美術館 2027 年度重磅當代藝術特展，位於六本木。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "榻榻米靜心日本茶道工作坊",
+          "scope": "on-property",
+          "detail": "於寧靜榻榻米空間親手刷製抹茶，細細品味季節和菓子美學。"
+        },
+        {
+          "title": "季節盆景微縮庭園手作體驗",
+          "scope": "on-property",
+          "detail": "於旅館內親手打造專屬自己的江戶靈感日式微縮庭園。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日茶之間酒廊與頂樓溫泉格外清幽。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）影響戶外觀光，但自給自足的塔樓式溫泉旅館堪稱最詩意的雨日避世聖殿。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨滴輕柔飄落於 17 樓露天溫泉的天井之中，無須踏出大門一步即可享受深具禪意的雨日溫泉假期。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉辦的絕佳雨日藝文亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "江戶美人養生之旅與水療護理",
+          "scope": "on-property",
+          "detail": "於雨日午後體驗江戶時期傳統養生伸展與深層修復水療療程。"
+        },
+        {
+          "title": "雨日 17 樓深石露天風呂靜泡",
+          "scope": "on-property",
+          "detail": "於深色石材打造的 17 樓大浴場中，靜聽梅雨淅瀝迴盪。"
+        }
+      ],
+      "insiderTip": "辦理入住後不妨立即換上館內提供的和服風居家服——全館（包含主餐廳）皆可輕鬆穿著漫步。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間步行吃力，但清涼藺草榻榻米與傍晚運河微風帶來經典江戶消暑韻味。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "清涼的藺草榻榻米自然調節室內舒爽感，主餐廳亦推出沁涼夏季日本料理與清爽清酒佐餐。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館享受冷氣開放的當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋夏夜涼風運河遊船",
+          "scope": "concierge-access",
+          "detail": "日落後自日本橋碼頭登上露天遊船，迎著清涼河風欣賞東京夜景。"
+        },
+        {
+          "title": "深夜星光大手町溫泉泡湯",
+          "scope": "on-property",
+          "detail": "待深夜氣溫降涼後造訪 17 樓天然溫泉，感受靜謐夜空。"
+        }
+      ],
+      "insiderTip": "七月正午酷暑期間，善用緊鄰旅館的大手町站冷氣地下連通道輕鬆移動。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，靜謐的榻榻米塔樓則是絕佳的沁涼室內隱居之所。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節大手町金融區格外安靜，「數位排毒住宿（Digital Detox Stay）」與房內水療成為極致療癒的都會避暑選擇。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館展出的年度大型當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "數位排毒住宿與北辰一刀流劍術",
+          "scope": "on-property",
+          "detail": "暫別電子裝置，沉浸於江戶劍術修習與純粹的榻榻米靜心時光。"
+        },
+        {
+          "title": "暮色冰鎮清酒與江戶小點",
+          "scope": "on-property",
+          "detail": "於涼爽館內免費品飲冰鎮日本各地清酒與季節茶點。"
+        }
+      ],
+      "insiderTip": "八月推薦預訂直送房內的和風朝食，於涼爽靜謐的清晨享受慢活早餐時光。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）影響運河遊船穩定度，但館內秋收美味與傳統文化之夜依然精彩。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑氣漸褪，中秋賞月傳統與初秋野菇陸續融入主餐廳的 Nippon Cuisine 品鑑菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "主餐廳初秋日本料理晚宴",
+          "scope": "on-property",
+          "detail": "於私密地下餐廳細品秋季鮮魚、時蔬與職人高湯交織的當代日料。"
+        },
+        {
+          "title": "秋雨夜香道品香與溫泉靜泡",
+          "scope": "on-property",
+          "detail": "於九月雨夜結合江戶品香體驗與溫熱天然溫泉，徹底舒緩身心。"
+        }
+      ],
+      "insiderTip": "九月颱風大雨可能暫停日本橋碼頭遊船，預訂運河行程時請保持彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）將屋頂劍術、露天運河遊船與 17 樓露天溫泉體驗推向巔峰。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "轉涼的十月夜晚讓 17 樓天然溫泉倍感療癒，主餐廳亦以日本深秋豐收食材演繹極致美味。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "秋日江戶運河遊船巡禮",
+          "scope": "concierge-access",
+          "detail": "於 20°C 清朗陽光下自日本橋碼頭啟航，品嚐歷史老舖風味並暢遊運河。"
+        },
+        {
+          "title": "屋頂「天空劍術」秋日晨練",
+          "scope": "on-property",
+          "detail": "於 160 公尺高空迎接清冽秋晨，透過劍術與呼吸法喚醒身心。"
+        }
+      ],
+      "insiderTip": "虹夕諾雅 東京僅設 84 間客室且深秋需求極高，十月住宿請務必提前 4 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋日（10至17°C，降雨偏低）完美結合皇居御苑火紅楓葉與最宜人的頂樓露天溫泉氣候。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "低濕澄澈的晴空映襯鄰近丸之內金黃銀杏與皇居東御苑火紅楓葉，散步歸來泡入頂樓熱湯格外舒暢。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "皇居與日本橋秋楓人力車巡禮",
+          "scope": "concierge-access",
+          "detail": "蓋上溫暖毛毯搭乘人力車，悠然穿行金黃銀杏與歷史商街之間。"
+        },
+        {
+          "title": "秋夜露天溫泉與在地清酒微醺",
+          "scope": "on-property",
+          "detail": "賞完丸之內初冬彩燈歸來，於富含鹽分的天然溫泉徹底暖身。"
+        }
+      ],
+      "insiderTip": "強烈建議於清晨 6:00 開放第一時間造訪 17 樓溫泉，獨享毫無他人的靜謐秋日晨空。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾冷清冽的冬日（5至12°C，降雨偏低）正式啟動冬季「湯後甘味」與「溫泉開運之旅」，頂樓泡湯氛圍達到巔峰。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月推出主餐廳 2026 冬季限定菜單、「湯後甘味」（12月2日至2月28日），以及 12 月 21 日登場的「溫泉開運之旅」，為新年淨化身心。",
+      "oneTimeEvents": [
+        {
+          "title": "溫泉開運之旅（Onsen Fortune Stay）",
+          "startDate": "2026-12-21",
+          "endDate": "2027-02-02",
+          "note": "館內以江戶文化淨化身心、迎接新年好運的冬季限定住宿體驗。"
+        },
+        {
+          "title": "湯後甘味（Post-Bath Delight）",
+          "startDate": "2026-12-02",
+          "endDate": "2027-02-28",
+          "note": "泡完天然溫泉後享用的微苦抹茶手工冰淇淋冬季限定禮遇。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬日頂樓溫泉與抹茶冰淇淋儀式",
+          "scope": "on-property",
+          "detail": "步出蒸氣氤氳的 17 樓天然溫泉，立即品嚐「湯後甘味」微苦抹茶手工冰淇淋。"
+        },
+        {
+          "title": "歲末「失落的家庭風味」日本料理晚宴",
+          "scope": "on-property",
+          "detail": "以主餐廳冬季限定菜單細細品味溫潤動人的歲末旬味。"
+        }
+      ],
+      "insiderTip": "鎖定十二月上旬至中旬入住，既能享有靜謐冬日泡湯體驗，又能避開 12 月 28 日至 1 月 3 日的跨年高價。"
+    }
+  }
+}

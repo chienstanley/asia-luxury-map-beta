@@ -1,0 +1,487 @@
+{
+  "hotelId": 24,
+  "hotelName": "The Strings by InterContinental Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Occupying floors 26–32 of Shinagawa East One Tower with direct covered access to Shinagawa Station's Shinkansen and Haneda Airport lines, The Strings by InterContinental Tokyo centers on a soaring 7-story atrium housing Italian Grill Melodia, China Shadow, Teppanyaki Kazane, Rhythmos, and Club InterContinental. Its sleek urban sanctuary peaks in spring blossoms and crisp autumn, while dry winter skies deliver sparkling Tokyo Bay views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver sparkling Tokyo Bay and Shinkansen-corridor views, China Shadow's Winter Dim Sum Soiree, and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "China Shadow serves its seasonal 'Winter Dim Sum Winter Soiree' course featuring handcrafted winter dumplings and Japanese beef cheek, while Rhythmos pours seasonal cocktails beneath the sunlit 26th-floor atrium.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Dim Sum Soiree at China Shadow",
+          "scope": "on-property",
+          "detail": "Choose from handcrafted steamed and fried winter dim sum paired with XO fried rice on the 26th floor."
+        },
+        {
+          "title": "Club InterContinental Afternoon Tea & Cocktails",
+          "scope": "on-property",
+          "detail": "Upgrade to a Club room for bespoke breakfast, tiered afternoon tea, and evening Champagne."
+        },
+        {
+          "title": "Sengakuji Temple Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi north to visit the historic Edo temple resting place of the 47 Ronin."
+        }
+      ],
+      "insiderTip": "Note that The Strings by InterContinental does not have a swimming pool—its strength lies in unmatched 1-minute Shinagawa Shinkansen access and its Club InterContinental Lounge."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer crisp views over Tokyo Bay and Rainbow Bridge, seasonal strawberry afternoon teas at Melodia, and uncrowded luxury.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Italian Grill Melodia and Café & Bar Rhythmos showcase popular winter Japanese strawberry afternoon teas and parfaits beneath the dramatic 27-meter-high sunlit atrium.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Strawberry Afternoon Tea at Melodia",
+          "scope": "on-property",
+          "detail": "Savor seasonal strawberry sweets and freshly baked scones in the airy 26th-floor atrium."
+        },
+        {
+          "title": "Teppanyaki Counter Dinner at Kazane",
+          "scope": "on-property",
+          "detail": "Watch chefs sear prime Japanese Wagyu and winter seafood live at the intimate teppan grill."
+        }
+      ],
+      "insiderTip": "Request an east-facing Bay View room on floors 30–32 for panoramic views of Tokyo Bay, Rainbow Bridge, and Haneda flight paths."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Takanawa's Zakurozaka slope and Gotenyama Garden right across Shinagawa Station.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Late March ignites Takanawa's sakura slopes and historic Gotenyama Garden (10 minutes west) with blooming cherry trees, making Shinagawa an effortless spring hub for Kyoto Shinkansen travelers.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gotenyama Garden & Takanawa Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross Shinagawa Station to stroll historic Edo-era cherry-viewing hills and quiet gardens."
+        },
+        {
+          "title": "Spring Italian Grill Dinner at Melodia",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal spring Italian courses and fine wines in the soaring 26th-floor atrium."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, as Shinagawa is Tokyo's premier bullet-train gateway for cherry blossom itineraries."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Meguro River (10 minutes away) and Shiba Park alongside seamless rail connectivity.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms along the iconic Meguro River (just 2 stops on the Yamanote Line from Shinagawa) and Takanawa's temple gardens.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Meguro River Dawn Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Hop 2 stops on the Yamanote Line at 7:00 AM to photograph overarching cherry boughs without crowds."
+        },
+        {
+          "title": "Evening Cocktails at Café & Bar Rhythmos",
+          "scope": "on-property",
+          "detail": "Unwind beneath the softly lit 7-story atrium with Japanese-botanical spring cocktails."
+        }
+      ],
+      "insiderTip": "Use the Keikyu Line from Shinagawa Station directly downstairs to reach Haneda Airport International Terminal in just 13 minutes."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes exploring Tennoz Isle's waterfront art galleries and Shirokanedai's gardens effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Neighboring Tennoz Isle (a 15-minute waterfront walk or 5-minute taxi east) buzzes with canal-side craft breweries, WHAT Museum contemporary art, and mild May breezes.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tennoz Isle Waterfront Art & Brewery Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore contemporary art warehouses and canal-side decks just east of Shinagawa."
+        },
+        {
+          "title": "Weekend Brunch at Melodia",
+          "scope": "on-property",
+          "detail": "Enjoy sunlit Italian grill specialties and free-flowing prosecco in the grand atrium."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Shinagawa Shinkansen platforms are at peak congestion; mid-to-late May weekdays are smooth."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen canal walks, though the direct covered skyway to Shinagawa Station keeps transit completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "A 1-minute covered walkway connects Shinagawa East One Tower directly to Shinagawa Station's JR, Shinkansen, and Keikyu platforms without ever opening an umbrella.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Chinese Afternoon Tea at China Shadow",
+          "scope": "on-property",
+          "detail": "Savor seasonal dim sum, coconut-almond tofu sweets, and fine Chinese teas on the 26th floor."
+        },
+        {
+          "title": "Maxell Aqua Park Shinagawa Indoor Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk across the station to experience projection-mapped jellyfish galleries sheltered from June rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong IHG One Rewards upgrade odds to spacious Corner Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned atrium dining and quick Yamanote Line hops to museums.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Rhythmos and Melodia serve chilled summer fruit parfaits and tropical afternoon teas beneath the air-conditioned 7-story glass atrium.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Parfait & Iced Tea at Rhythmos",
+          "scope": "on-property",
+          "detail": "Cool down 26 floors up with elaborate seasonal Japanese fruit parfaits."
+        },
+        {
+          "title": "Evening Teppanyaki at Kazane",
+          "scope": "on-property",
+          "detail": "Pair chilled white wines with live-grilled summer seafood and prime Wagyu."
+        }
+      ],
+      "insiderTip": "Use Shinagawa Station's air-conditioned concourse and Yamanote Line during midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though the 26th–32nd floors remain a quiet, cool business-district oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Shinagawa's corporate offices quiet during mid-August Obon, Club InterContinental Lounge feels calm and unhurried.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Club InterContinental All-Day Lounge Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled Champagne, canapés, and sweeping bay panoramas."
+        },
+        {
+          "title": "In-Room Dining & Skyline Soak",
+          "scope": "on-property",
+          "detail": "Relax in deep city-view soaking tubs with chilled room-service specialties."
+        }
+      ],
+      "insiderTip": "Monitor Shinkansen advisories 48 hours ahead in August if departing from Shinagawa Station during typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum shows and early-autumn menus open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "China Shadow celebrates Mid-Autumn Festival with refined Cantonese specialties, while Melodia transitions to early-autumn chestnut and mushroom Italian courses.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Cantonese Dinner at China Shadow",
+          "scope": "on-property",
+          "detail": "Savor seasonal Cantonese delicacies and rare teas in sleek 26th-floor comfort."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Haneda and Shinkansen transit times flexible in September during passing typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Tennoz Isle, Takanawa, and Shirokanedai effortless alongside peak autumn dining.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Tokyo Bay and Tennoz Isle's canal walkways, while Melodia and Kazane unveil rich autumn harvest tasting menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tokyo Metropolitan Teien Art Museum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take an 8-minute taxi to the 1933 Art Deco former imperial prince residence and autumn gardens."
+        },
+        {
+          "title": "Autumn Italian Dinner at Melodia",
+          "scope": "on-property",
+          "detail": "Pair seasonal truffles, mushrooms, and grilled meats with fine Italian vintages."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as Shinagawa's corporate and leisure demand peaks in autumn."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples in nearby Happo-en with China Shadow's coveted seasonal Shanghai Crab courses.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "China Shadow launches its prized seasonal Shanghai Crab lunch and dinner courses on November 1, while crimson maples glow at nearby Happo-en and Institute for Nature Study.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seasonal Shanghai Crab Dinner at China Shadow",
+          "scope": "on-property",
+          "detail": "Indulge in steamed Shanghai crab, crab-filled dim sum, and Ezo abalone fried rice."
+        },
+        {
+          "title": "Happo-en & Shirokanedai Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore blazing crimson maple groves and historic tea houses just 10 minutes away."
+        }
+      ],
+      "insiderTip": "Request an upper-floor Bay View room in November for crisp sunrises over Tokyo Bay and sparkling evening skyline lights."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring China Shadow's Shanghai Crab (through Dec 25) and Winter Dim Sum Soiree, festive atrium decor, and sparkling bay views.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "China Shadow serves both its Shanghai Crab courses (through Dec 25) and newly launched Winter Dim Sum Soiree, while the 7-story atrium glows with festive Christmas trees and holiday afternoon teas.",
+      "oneTimeEvents": [
+        {
+          "title": "Shanghai Crab Lunch and Dinner Courses",
+          "startDate": "2026-11-01",
+          "endDate": "2026-12-25",
+          "note": "On-property seasonal steamed Shanghai crab and crab-miso dim sum at 26F China Shadow."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Shanghai Crab & Dim Sum at China Shadow",
+          "scope": "on-property",
+          "detail": "Celebrate December with prized seasonal Shanghai crab before the menu concludes on December 25."
+        },
+        {
+          "title": "Sengakuji Gishisai (47 Ronin Festival)",
+          "scope": "nearby-cultural",
+          "detail": "Visit nearby Sengakuji Temple on December 14 for Tokyo's historic annual memorial festival."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive atrium decor and Shanghai Crab dining before December 23–31 peak holiday rates."
+    }
+  }
+}

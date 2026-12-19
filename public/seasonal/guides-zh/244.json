@@ -1,0 +1,480 @@
+{
+  "hotelId": 244,
+  "hotelName": "K5",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於日本橋兜町1923年落成的歷史銀行建築內，由瑞典設計團隊 Claesson Koivisto Rune 操刀改造，這座20間客房微型聚落將靛染布幔、黑膠唱機與煥新的餐飲夜生活空間——CAFE DANCE、MARUYAMA、AKAI BAR 與地下室 Brooklyn Brewery 精釀啤酒吧 B——相融合。創意街區在春櫻與清爽秋日最盛，冬日則適合黑膠與調酒夜話。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日（低降雨）帶來較從容的兜町咖啡散步、AKAI BAR 與 B 的愜意夜色，假期後房價亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "兜町歷史金融街區在一月顯得沉靜，適合將 K5 杉木與清水混凝土客房，與鄰近手工烘焙坊（Bank、Ease）及小網神社新年參拜串聯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "AKAI BAR 晚間調酒",
+          "scope": "on-property",
+          "detail": "於 K5 深紅調性酒吧中，品嚐季節植物系調酒與精選音樂。"
+        },
+        {
+          "title": "地下室啤酒吧 B 精釀啤酒與墨西哥卷餅",
+          "scope": "on-property",
+          "detail": "前往 Brooklyn Brewery 東京旗艦吧，於1923年歷史拱頂地窖中享用現打啤酒。"
+        },
+        {
+          "title": "小網神社新年參拜",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘，前往日本橋具歷史淵源的神社祈求財運與平安。"
+        }
+      ],
+      "insiderTip": "K5 餐飲陣容自2025年起煥新為 CAFE DANCE、MARUYAMA、AKAI BAR 與 B，晚餐建議提前預約 MARUYAMA。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空（低降雨）提供從容的精品住宿、K5 Loft 黑膠聆聽時光，並便於前往日本橋歷史百貨。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "K5 周邊的職人巧克力店（如 teal 與 Ease）於二月情人節檔期展現巧思，CAFE DANCE 亦於植栽環繞的銀行大廳供應手沖咖啡。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "CAFE DANCE 晨間咖啡與糕點",
+          "scope": "on-property",
+          "detail": "於綠意盎然的1923年銀行大廳中，以精品咖啡展開冬晨。"
+        },
+        {
+          "title": "兜町烘焙坊與巧克力散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約2分鐘即可走訪 Patisserie Ease、Bank 烘焙坊與 teal 巧克力店。"
+        }
+      ],
+      "insiderTip": "若偏好挑高空間、獨立浴缸與黑膠唱片收藏，可留意頂樓約80平方公尺的 K5 Loft。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣（適中降雨）迎來步行約8分鐘外日本橋櫻花祭與江戶櫻通粉紅燈景。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月中旬至下旬，日本橋江戶櫻通歷史石柱染上粉紅燈光，鄰近日本橋川與隅田川河畔亦見櫻花綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約20分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋櫻花祭晚間散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約8分鐘，欣賞櫻花與點燈歷史地標。"
+        },
+        {
+          "title": "MARUYAMA 春季晚宴",
+          "scope": "on-property",
+          "detail": "於一樓餐廳品味融合日式巧思的春季菜色。"
+        }
+      ],
+      "insiderTip": "全館僅設20間客房，三月下旬至四月上旬賞櫻檔期建議提前4個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日（適中降雨）帶來隅田川櫻花盛景，並便於探索清澄白河運河咖啡館與藝廊。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬隅田川畔與往東約10分鐘車程外的清澄庭園櫻花盛開，K5 適合作為探索東京東側設計與咖啡文化的基地。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清澄白河咖啡與美術館散步",
+          "scope": "nearby-cultural",
+          "detail": "跨越隅田川，走訪東京都現代美術館與獨立自家烘焙咖啡館。"
+        },
+        {
+          "title": "房內黑膠與靛染布幔休憩",
+          "scope": "on-property",
+          "detail": "於木質與設計感客房中聆聽黑膠，享受春日午間沉澱。"
+        }
+      ],
+      "insiderTip": "步行約3分鐘可至茅場町站，約5分鐘可至日本橋站，搭地鐵往返銀座、六本木與淺草皆便利。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候（適中降雨）在黃金週後適合漫步兜町街巷與日本橋百年工藝店舖。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫和五月晚間讓兜町自然酒酒吧、精釀啤酒吧與運河步道充滿活力。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約20分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋 300 年歷史工藝店舖巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘內走訪和紙、刀具與柴魚等傳統老舖。"
+        },
+        {
+          "title": "AKAI BAR 晚間黑膠與調酒",
+          "scope": "on-property",
+          "detail": "於1923年銀行酒廊中，以特調飲品結束五月日間行程。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的咖啡晨光與 MARUYAMA 訂位。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度（高降雨）影響街頭散步，但館內咖啡館、餐廳、酒吧與精釀啤酒吧讓雨天依然豐富。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "CAFE DANCE、MARUYAMA、AKAI BAR 與 B 齊聚同一棟歷史建築，讓六月雨天成為從容的建築與餐飲體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Artizon 美術館美術館 (Artizon Museum) 雨日參訪",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘至京橋，欣賞印象派與日本現代藝術館藏。"
+        },
+        {
+          "title": "K5 館內一站式餐飲巡禮",
+          "scope": "on-property",
+          "detail": "自 CAFE DANCE 咖啡至 B 精釀啤酒與 AKAI BAR 小酌，免去外出淋雨。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，是爭取 K5 Loft 或小型套房的好時機。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕（高降雨）讓正午步行較吃力，但鄰近日本橋夏日風鈴與地下啤酒吧 B 涼爽宜人。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "鄰近日本橋夏日常見玻璃風鈴與金魚燈籠布置，K5 地下拱頂啤酒吧 B 亦維持涼爽氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "啤酒吧 B 冰涼精釀啤酒與墨西哥卷餅",
+          "scope": "on-property",
+          "detail": "於地下酒窖中享用 Brooklyn Brewery 啤酒消暑。"
+        },
+        {
+          "title": "日本橋夏日風鈴散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約8分鐘，於福德神社周邊聆聽風鈴聲。"
+        }
+      ],
+      "insiderTip": "七月前往周邊烘焙坊建議安排於9:30前，避開正午高溫。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢（高降雨）讓正午戶外散步較吃力，但八月中旬盂蘭盆節期間兜町金融區較為安靜。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊證券與商辦人潮較少，20間客房與室內咖啡館氛圍沉靜。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "CAFE DANCE 冰咖啡與閱讀",
+          "scope": "on-property",
+          "detail": "於植栽與北歐日式空間中，避開午後高溫。"
+        },
+        {
+          "title": "AKAI BAR 晚間調酒與黑膠",
+          "scope": "on-property",
+          "detail": "日落後於室內酒吧品嚐夏特調。"
+        }
+      ],
+      "insiderTip": "八月正午往返銀座或東京站（車程約5分鐘）建議搭乘計程車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期（高降雨），天候較多變，但初秋菜色與鄰近特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬暑氣漸退，MARUYAMA 加入初秋季節菜色，兜町自然酒酒吧亦推出秋季酒單。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約20分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MARUYAMA 初秋晚宴",
+          "scope": "on-property",
+          "detail": "於建築感餐室中，搭配自然酒品味日式靈感秋旬料理。"
+        },
+        {
+          "title": "三井紀念美術館雨日參訪",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘至1929年三井本館，於九月雨天欣賞茶道文物。"
+        }
+      ],
+      "insiderTip": "九月若需自鄰近東京站（步行約10分鐘）搭乘新幹線，請留意颱風交通公告。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣（適中降雨）讓漫步兜町、日本橋與清澄白河十分自在，晚間酒吧亦具活力。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "約20°C秋陽照亮兜町1920年代石造立面，適合步行串聯日本橋古橋與東側藝文空間。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "兜町與人形町晚間美食散步",
+          "scope": "nearby-cultural",
+          "detail": "步行走訪江戶壽喜燒老舖、烘焙坊與現代自然酒酒吧。"
+        },
+        {
+          "title": "日本橋運河遊船",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘至日本橋碼頭，於十月晴空下巡遊市內水道。"
+        }
+      ],
+      "insiderTip": "全館僅設20間客房，十月住宿建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日（低降雨）結合清澄庭園紅葉、丸之內燈飾與黑膠調酒夜色。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "往東約10分鐘車程外的清澄庭園池畔染上秋楓，日本橋與丸之內亦於十一月中旬點亮香檳金冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清澄庭園秋楓散步",
+          "scope": "nearby-cultural",
+          "detail": "跨越隅田川，走訪明治時期池泉回遊式庭園。"
+        },
+        {
+          "title": "AKAI BAR 秋夜調酒",
+          "scope": "on-property",
+          "detail": "於清爽晚間散步後，在私密酒廊享用季節特調。"
+        }
+      ],
+      "insiderTip": "若偏好較佳自然採光，可留意高樓層 K5 客房或小型套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日（低降雨）帶來日本橋與丸之內節慶燈飾，以及 MARUYAMA、AKAI BAR 與 B 的冬日氛圍。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "兜町烘焙坊與巧克力店推出史多倫（Stollen）等節慶糕點，往西約10分鐘步程外的日本橋與丸之內亦點亮冬日燈飾。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "MARUYAMA 節慶晚宴與 AKAI BAR 小酌",
+          "scope": "on-property",
+          "detail": "於1923年歷史銀行建築中，以冬日套餐與調酒歡慶十二月。"
+        },
+        {
+          "title": "丸之內與日本橋冬日燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘，漫步於香檳金節慶大道。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶氛圍且房價較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

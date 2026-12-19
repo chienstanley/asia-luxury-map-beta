@@ -1,0 +1,505 @@
+{
+  "hotelId": 227,
+  "hotelName": "KAI Yufuin",
+  "city": "Yufuin",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "Designed by Kengo Kuma between majestic Mt. Yufu and a sweeping amphitheater of terraced rice fields (tanada), Hoshino Resorts' KAI Yufuin celebrates Oita's pastoral harvest cycle across 45 rooms, standalone rice-terrace villas, and open-air hot springs. Its dramatic Tanada Terrace transforms every season—from winter illuminations and spring mirror-paddies to golden autumn harvests.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-2–7°C) with low rain showcase the magical Winter Lights on the Rice Terraces and steaming open-air onsen.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Every evening from 6:00 PM to 9:30 PM, footpaths across the dormant terraced rice fields glow during Winter Lights on the Rice Terraces. Indoors, kaiseki highlights Oita wild boar, venison, and root vegetables alongside steaming mountain-view baths.",
+      "oneTimeEvents": [
+        {
+          "title": "Winter Lights on the Rice Terraces",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "Nightly 6:00–9:30 PM illumination of KAI Yufuin's terraced rice fields on-property."
+        },
+        {
+          "title": "Selected Works of Sumitomo Collection",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 50 minutes east."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Lights on the Rice Terraces Viewing",
+          "scope": "on-property",
+          "detail": "Gaze out from Kengo Kuma's wraparound Tanada Terrace at glowing footpaths tracing the winter paddies."
+        },
+        {
+          "title": "Open-Air Onsen Facing Snow-Dusted Mt. Yufu",
+          "scope": "on-property",
+          "detail": "Soak in soft Yufuin hot-spring water beneath open winter skies and rising mountain steam."
+        },
+        {
+          "title": "KAI Cultural Discovery: Straw-Rope Charm Braiding",
+          "scope": "on-property",
+          "detail": "Braid harvested rice straw into traditional Oita good-luck charms indoors on chilly afternoons."
+        }
+      ],
+      "insiderTip": "Book a standalone Rice Terrace Villa or Sawtooth Oak Villa with a private rotenburo for direct views of the illuminated winter paddies; winter tires are required if self-driving."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (-1–9°C) pairs Yufuin's quietest month with the final weeks of Winter Lights on the Rice Terraces.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Through February 28, the illuminated rice terraces cast a warm glow across the quiet winter valley. Daytime cultural workshops—including the Forest Hot Spring Scented Pouch Workshop—and game-meat kaiseki anchor unhurried winter stays.",
+      "oneTimeEvents": [
+        {
+          "title": "Winter Lights on the Rice Terraces",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "Final month of nightly rice-terrace illuminations on-property (6:00–9:30 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ABCs of Onsen Culture & Scented Pouch Workshop",
+          "scope": "on-property",
+          "detail": "Learn Yufuin's geothermal secrets and craft a forest-scented botanical pouch before bathing."
+        },
+        {
+          "title": "Winter Game-Meat & Mountain-Vegetable Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor rich Oita wild boar, venison, and geothermal-steamed winter roots."
+        },
+        {
+          "title": "KAI Therapeutic Massage",
+          "scope": "on-property",
+          "detail": "Pair a hot mineral soak with a nationally certified therapist's pre-dinner bodywork session."
+        }
+      ],
+      "insiderTip": "February is the easiest month to reserve KAI Yufuin's signature Firefly Room (featuring woven shichitoi straw lighting) at softer rates."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 2–14°C days with moderate rain bring early spring renewal to the rice terraces and late-March cherry blossoms in town.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As winter frost melts, the terraced fields prepare for spring flooding while late-March cherry blossoms and yellow rapeseed brighten Yufuin's riverside lanes. Spring bamboo shoots and mountain herbs debut in the dining room.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Tea on the Tanada Terrace",
+          "scope": "on-property",
+          "detail": "Sip warm Oita tea on Kengo Kuma's long farmhouse veranda watching spring light climb Mt. Yufu."
+        },
+        {
+          "title": "Oita River Sakura & Nanohana Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Head 10 minutes into town in late March for cherry trees and yellow rapeseed framing the twin peaks."
+        },
+        {
+          "title": "Horse-Drawn Carriage Ride Through Yufuin",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy Yufuin's nostalgic Tsuji-basha carriage tour past spring temples and rural lanes."
+        }
+      ],
+      "insiderTip": "Reserve the complimentary KAI Cultural Discovery straw-braiding workshop upon booking, as spring slots fill quickly."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–19°C weather delivers peak early-April cherry blossoms in Yufuin and serene, sunlit days on the Tanada Terrace.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms to Lake Kinrin and Yufuin's basin, while farmers begin preparing the terraced paddies right outside KAI Yufuin for spring planting. Crisp mountain air makes open-air soaking beneath Mt. Yufu effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Arrive before 8:00 AM to photograph lakeside blossoms before day-trippers pack central Yufuin."
+        },
+        {
+          "title": "Open-Air Onsen & Spring Sky Viewing",
+          "scope": "on-property",
+          "detail": "Soak in soft Yufuin spring water surrounded by budding mountain greenery."
+        },
+        {
+          "title": "Spring Oita Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate spring harvests with mountain vegetables, Bungo beef, and regional sake."
+        }
+      ],
+      "insiderTip": "Book April stays 4 to 6 months ahead and avoid April 29–May 5 (Golden Week), when Yufuin's town roads jam."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–23°C days after Golden Week (May 5) flood the rice terraces into breathtaking sky-reflecting mirrors.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "May is one of KAI Yufuin's most photogenic months: newly flooded rice terraces (tanada) mirror Mt. Yufu, drifting clouds, and pink sunsets directly in front of Kengo Kuma's veranda, while young green rice shoots begin to sprout.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mirror-Paddy Sunset Viewing from Tanada Terrace",
+          "scope": "on-property",
+          "detail": "Watch Mt. Yufu and twilight skies reflect across the freshly flooded rice terraces."
+        },
+        {
+          "title": "Mt. Yufu Spring Ridge Hike",
+          "scope": "nearby-cultural",
+          "detail": "Tackle the 'Bungo Fuji' trailhead nearby in clear, breezy May sunshine."
+        },
+        {
+          "title": "Post-Hike Open-Air Onsen & Cold Oita Kabosu Drink",
+          "scope": "on-property",
+          "detail": "Unwind in soft geothermal waters followed by refreshing citrus drinks in the lounge."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) to catch the flooded mirror-paddy effect without Golden Week crowds."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 16–25°C weather with heavy Kyushu tsuyu rain brings lush green rice paddies and wild fireflies, though downpours limit touring.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "June monsoon rains turn the newly planted rice terraces vibrant emerald green, and wild fireflies flicker near the water at dusk—echoing the blinking shichitoi-straw lamps inside KAI Yufuin's signature Firefly Rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Firefly Room Stay & Dusk Firefly Spotting",
+          "scope": "on-property",
+          "detail": "Pair real early-summer fireflies near the paddies with the room's signature glowing shichitoi-straw lantern."
+        },
+        {
+          "title": "Rainy-Day Open-Air Onsen & Library Lounge",
+          "scope": "on-property",
+          "detail": "Listen to rain sweeping across the green rice terraces from the sheltered bathhouse."
+        },
+        {
+          "title": "KAI Cultural Discovery: Straw-Rope Braiding",
+          "scope": "on-property",
+          "detail": "Stay dry indoors crafting traditional Oita rice-straw charms."
+        }
+      ],
+      "insiderTip": "June offers the softest rates of the year—ideal for experiencing Kengo Kuma's architecture and lush green paddies in quiet rain."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (20–29°C) with early-month rain and paddy-side insects can be muggy, though upland evenings stay cooler than lowland cities.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "By July, tall emerald rice stalks sway in highland breezes across the amphitheater of terraces. Evening chorus of frogs and crickets accompanies twilight soaking under clearing summer skies.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Breezy Twilight Onsen Overlooking Green Paddies",
+          "scope": "on-property",
+          "detail": "Soak after sunset when highland breezes ripple across the swaying green rice terraces."
+        },
+        {
+          "title": "Summer Oita Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal summer vegetables, Bungo Channel seafood, and chilled Oita sake."
+        },
+        {
+          "title": "Yamanami Highway Scenic Highland Drive",
+          "scope": "nearby-cultural",
+          "detail": "Escape midday humidity with a 30-minute drive south into the breezy Kuju plateau."
+        }
+      ],
+      "insiderTip": "Keep villa terrace doors closed at dusk in July and August, as irrigated rice paddies naturally attract summer insects."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 21–30°C highland days feel far fresher than 35°C lowland Kyushu, with lush green paddies and late August's Yufuin Film Festival.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Lush green rice terraces reach full summer height beneath clear highland skies, offering a refreshing August escape from lowland heat. Late August brings the independent Yufuin Film Festival to town.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yufuin Film Festival Screenings",
+          "scope": "nearby-cultural",
+          "detail": "Head into town in late August for Japan's oldest independent film festival."
+        },
+        {
+          "title": "Starlit Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy cool 21°C highland nights gazing up at summer constellations."
+        },
+        {
+          "title": "Morning Coffee on the Shaded Tanada Terrace",
+          "scope": "on-property",
+          "detail": "Watch morning mist lift off the towering green rice stalks before midday sun peaks."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts in August and keep JR Yufuin no Mori or highway-bus transit flexible."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 16–26°C days carry early-month typhoon risk, but late September turns the rice terraces shimmering gold.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "In mid-to-late September, the terraced rice fields ripen into heavy, shimmering ears of gold right outside Kengo Kuma's veranda—a breathtaking harvest prelude as summer humidity finally breaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Golden Rice-Terrace Viewing on Tanada Terrace",
+          "scope": "on-property",
+          "detail": "Admire waves of ripening golden rice swaying against Mt. Yufu before autumn harvest."
+        },
+        {
+          "title": "Early-Autumn Kaiseki Featuring Oita Kabosu",
+          "scope": "on-property",
+          "detail": "Taste aromatic green Oita kabosu citrus paired with early autumn mushrooms and game."
+        },
+        {
+          "title": "Quiet Afternoon at Lake Kinrin & Town Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Explore Yufuin's craft shops and cafes in thinner shoulder-season crowds."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September to catch the golden pre-harvest rice terraces with lower typhoon risk and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 10–20°C days with low rainfall bring golden harvest scenery, dawn basin mist, and ideal open-air onsen weather.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "October brings the rice harvest across the terraces alongside crisp dawn mist (asagiri) rolling through the valley. Silver pampas grass shimmers on Mt. Yufu while rich autumn kaiseki highlights Oita chestnuts, mushrooms, and game.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Mist Viewing & Open-Air Onsen",
+          "scope": "on-property",
+          "detail": "Watch golden morning mist drift across the harvested paddies while soaking in hot mineral water."
+        },
+        {
+          "title": "Autumn Harvest Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor deeply flavorful Oita game meats, root vegetables, and new-harvest rice."
+        },
+        {
+          "title": "Sagiridai Observatory & Kuju Grasslands Drive",
+          "scope": "nearby-cultural",
+          "detail": "Take a short drive to view golden autumn susuki pampas grass sweeping across the volcanic slopes."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead—standalone Rice Terrace Villas sell out fastest."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 4–15°C days ignite Mt. Yufu's flanks and Lake Kinrin in peak crimson foliage alongside dreamy dawn mist.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November paints the mountain backdrop behind the rice terraces in scarlet and amber. Crisp air makes alternating between open-air mineral baths, warm lounge teas, and dawn trips to Lake Kinrin unforgettable.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Foliage & Mist Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Head to the lake at 6:30 AM to see crimson maples mirrored through rising steam before tour buses arrive."
+        },
+        {
+          "title": "Open-Air Onsen Framing Autumn Mt. Yufu",
+          "scope": "on-property",
+          "detail": "Soak in steaming Yufuin spring water overlooking colorful autumn ridgelines."
+        },
+        {
+          "title": "KAI Cultural Discovery: Post-Harvest Straw Braiding",
+          "scope": "on-property",
+          "detail": "Use freshly harvested autumn rice straw from the terraces to craft a traditional good-luck charm."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November 6 to 9 months ahead, as Yufuin's foliage peaks earlier than Kyoto."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 0–9°C weather launches Winter Lights on the Rice Terraces (December 1) alongside steaming winter onsen.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "On December 1, KAI Yufuin switches on its signature Winter Lights on the Rice Terraces (6:00–9:30 PM nightly), tracing the dormant paddies in warm golden light beneath frosty winter skies.",
+      "oneTimeEvents": [
+        {
+          "title": "Winter Lights on the Rice Terraces",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-28",
+          "note": "Nightly 6:00–9:30 PM illumination of KAI Yufuin's terraced rice fields on-property."
+        },
+        {
+          "title": "Selected Works of Sumitomo Collection",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 50 minutes east."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Opening Month of Winter Lights on the Rice Terraces",
+          "scope": "on-property",
+          "detail": "Sip warm Oita sake on the Tanada Terrace while glowing footpaths illuminate the frosty paddies."
+        },
+        {
+          "title": "Steaming Open-Air Onsen in Frosty Air",
+          "scope": "on-property",
+          "detail": "Contrast freezing December mountain air with soft, mineral-rich Yufuin hot springs."
+        },
+        {
+          "title": "Winter Game-Meat Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Warm up with rich Oita wild boar, venison, and winter root vegetables."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) lets you enjoy the Winter Lights on the Rice Terraces with low crowds before New Year's week surcharges."
+    }
+  }
+}

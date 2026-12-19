@@ -1,0 +1,424 @@
+{
+  "hotelId": 99,
+  "hotelName": "ANA InterContinental Appi Kogen Resort",
+  "city": "Hachimantai",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    7,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    6,
+    11
+  ],
+  "annualOverview": "Crowned Japan's Best Ski Hotel 2026 at the World Ski Awards, this ultra-luxury 38-room ski-in/ski-out sanctuary in Iwate's Tohoku highlands pairs private hinoki-and-rock natural onsen baths, complimentary daily afternoon tea and apero hour, and Restaurant Shiratsuyu. Its mountain rhythm peaks during January–February 'aspirin snow' powder skiing, August's cool highland escape, and October's fiery Hachimantai autumn foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero, dry powder days (-10 to -2°C, high snow) deliver Appi Kogen's legendary ultra-light 'aspirin snow' ski-in/ski-out conditions, steaming open-air onsen, and festive Club InterContinental perks.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "January is the heart of Tohoku's powder season across Appi's 21 groomed and tree-run courses, with far fewer lift lines than Niseko. Every guest enjoys complimentary Afternoon Tea and evening Apero Hour at Bar Mocco before Iwate-terroir dinners at Restaurant Shiratsuyu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Track Ski-In/Ski-Out Powder Session",
+          "scope": "on-property",
+          "detail": "Step directly from the hotel's ski valet onto untouched, feather-light Tohoku powder runs."
+        },
+        {
+          "title": "Hinoki & Rock Natural Onsen After-Ski Soak",
+          "scope": "on-property",
+          "detail": "Melt away mountain fatigue in steaming open-air hot spring baths surrounded by deep snowdrifts."
+        },
+        {
+          "title": "Complimentary Apero Hour & Shiratsuyu Dinner",
+          "scope": "on-property",
+          "detail": "Toast the slopes with complimentary Champagne and canapés before Iwate Maesawa beef and Sanriku seafood."
+        }
+      ],
+      "insiderTip": "Book winter dinner tables at Restaurant Shiratsuyu and neighboring Appi restaurants months in advance—resort dining slots fill completely during peak ski weeks."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Deep, dry alpine snow (-10 to -1°C, high snow) maintains peak backcountry tree-run conditions and snow-monster views on Mount Maemori alongside cozy fireside luxury.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "February delivers Appi's deepest snowpack and prime snowshoeing through rime-ice beech forests, paired with warming Lavila Spa treatments and evening whisky flights at Bar Mocco.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Cat-Skiing or Tree-Run Powder Tour",
+          "scope": "concierge-access",
+          "detail": "Access pristine, uncrowded backcountry birch glades with an Appi mountain guide."
+        },
+        {
+          "title": "Lavila Spa Aprés-Ski Recovery Treatment",
+          "scope": "on-property",
+          "detail": "Soothe ski-weary muscles with bespoke herbal therapies before soaking in the natural onsen."
+        }
+      ],
+      "insiderTip": "Take the Tohoku Shinkansen from Tokyo to Morioka Station (2 hours 10 minutes), followed by a 50-minute resort shuttle or private transfer—do not self-drive in deep February snow."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sun-drenched spring skiing (-6 to 4°C, moderate rain) offers longer bluebird days and softer snow through late March before the winter season winds down.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 4,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Bluebird March skies frame panoramic views of Mount Iwate from the summit gondola, while spring ski-and-stay packages offer strong value through March 28, 2027.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Spring Cruiser Skiing",
+          "scope": "on-property",
+          "detail": "Carve wide, sunlit 5-kilometer runs under crisp blue Tohoku skies with minimal lift queues."
+        },
+        {
+          "title": "Afternoon Tea Overlooking the Slopes",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary tiered pastries and teas watching skiers glide down Mount Maemori."
+        }
+      ],
+      "insiderTip": "Book a Premier Suite with a private cypress hot-spring bath for unhurried spring-ski mornings."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow, muddy trails, and limited lift operations (-1 to 10°C, moderate rain) mark Appi's quiet transition between ski and green seasons, though lower Morioka blooms with sakura late in the month.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Ski lifts wind down in early-to-mid April and several seasonal slope restaurants close until summer. In mid-April, the famous Hachimantai Aspite Line reopens through towering 8-meter snow corridors.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hachimantai Aspite Line Snow Corridor Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 30 minutes to pass between dramatic towering snow walls once the mountain highway reopens mid-April."
+        },
+        {
+          "title": "Quiet Onsen & Culinary Reset",
+          "scope": "on-property",
+          "detail": "Enjoy the 38-room hotel in near-total solitude with daily afternoon tea and apero service."
+        }
+      ],
+      "insiderTip": "Check exact April lift and restaurant operating schedules with the concierge before booking, as Appi transitions to green season."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, breezy highland weather (5 to 17°C, moderate rain) brings emerging mountain greenery and Dragon Eye snowmelt at Hachimantai, though many resort summer activities remain closed until July.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "In late May, Hachimantai's Kagaminuma crater pond melts into the mystical turquoise 'Dragon Eye' phenomenon, while Appi's beech forests leaf out in tender spring green.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hachimantai 'Dragon Eye' Snowmelt Hike",
+          "scope": "nearby-cultural",
+          "detail": "Hike 40 minutes away in late May to witness the fleeting turquoise ring of melting alpine snow."
+        },
+        {
+          "title": "Spring Sansai Kaiseki at Shiratsuyu",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged Tohoku mountain vegetables and Sanriku coastal seafood."
+        }
+      ],
+      "insiderTip": "Pack warm layers and waterproof hiking boots in May—highland trails remain snowy and damp at upper elevations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season clouds and cool mountain fog (10 to 21°C, high rain) frequently veil the peaks, favoring quiet golf, indoor onsen soaking, and unhurried dining.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Appi Kogen Golf Club's 36 lush highland holes are open in calm June air, while misty forest rains enhance the serenity of the hotel's natural hot spring baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Appi Kogen Golf Club Highland Round",
+          "scope": "nearby-cultural",
+          "detail": "Play 18 uncrowded holes surrounded by misty white birch forests between June showers."
+        },
+        {
+          "title": "Rainy-Day Onsen & Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Relax indoors with complimentary daily sweets, Champagne apero, and mineral soaking."
+        }
+      ],
+      "insiderTip": "June's low occupancy offers the year's softest rates and effortless upgrades to spacious Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Refreshingly cool highland air (15 to 25°C, high rain) makes Appi a welcome green-season retreat from Tokyo's heat, with the summit gondola and cloud-sea viewing opening.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Summer green season launches with dawn gondola rides to Mount Maemori's summit to view the dramatic Sea of Clouds (Unkai), cool alpine golf, and forest bathing in Japan's largest secondary beech woods.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Gondola Sea of Clouds Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Ride the morning gondola to 1,304 meters for coffee above a sweeping blanket of alpine clouds."
+        },
+        {
+          "title": "Appi Beech Forest Guided Walk",
+          "scope": "concierge-access",
+          "detail": "Stroll cool, shaded trails beneath towering beech trees in refreshing 22°C highland air."
+        }
+      ],
+      "insiderTip": "Check dawn cloud-sea probability forecasts with the concierge the evening before riding the early gondola."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, breezy mountain days (16 to 26°C, moderate rain) make Appi Kogen an idyllic summer escape from lowland heatwaves, paired with Morioka's Sansa Odori festival and starry skies.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "While Tokyo swelters, Appi Kogen stays cool and breezy for highland golf, stargazing gondolas, and evening onsen soaks. Nearby Morioka hosts the Guinness-record Sansa Odori taiko-drum festival on August 1–4.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morioka Sansa Odori Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head 50 minutes south on August 1–4 to witness thousands of taiko drummers parading through Morioka."
+        },
+        {
+          "title": "Stargazing & Night Gondola Experience",
+          "scope": "nearby-cultural",
+          "detail": "Ascend Mount Maemori after dark to admire unpolluted summer Milky Way skies."
+        }
+      ],
+      "insiderTip": "Book August stays 3 months ahead, as Tohoku's summer festivals and cool alpine climate draw discerning domestic travelers."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, cooling temperatures (11 to 21°C, high rain) bring the first blush of autumn color to Hachimantai's upper peaks, though passing typhoons can bring heavy rain.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late September brings Japan's earliest mainland autumn foliage along Hachimantai's high alpine marshes, while Restaurant Shiratsuyu introduces Iwate's prized autumn matsutake mushrooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Hachimantai Marshland Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk wooden boardwalks as alpine grasses and rowan trees turn crimson and gold."
+        },
+        {
+          "title": "Iwate Matsutake & Sanriku Dinner at Shiratsuyu",
+          "scope": "on-property",
+          "detail": "Savor peak Tohoku autumn harvest paired with Iwate craft sake and fine wines."
+        }
+      ],
+      "insiderTip": "Target late September to catch the start of Hachimantai's foliage before peak October weekend traffic."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (5 to 15°C, moderate rain) ignite Appi's beech forests and the Hachimantai Aspite Line in one of Japan's most spectacular red-and-gold foliage displays.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Throughout October, golden beech forests surround the resort and the scenic Hachimantai Aspite Line blazes with crimson and amber foliage—perfectly paired with steaming open-air onsen baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hachimantai Aspite Line Foliage Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 30 minutes along Japan's premier mountain autumn-leaf highway overlooking glowing valleys."
+        },
+        {
+          "title": "Autumn Foliage Gondola & Onsen Circuit",
+          "scope": "on-property",
+          "detail": "Glide above golden-red birch slopes before soaking in steaming natural hot spring water."
+        }
+      ],
+      "insiderTip": "Book October stays 4 months ahead and rent a car from Morioka Station to explore Hachimantai's scenic autumn passes."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, bare pre-winter days (-1 to 8°C, moderate rain) bring the winter closure of the Hachimantai Aspite Line and golf course before ski slopes open in December.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Hachimantai Aspite Line closes for winter in early November and golf wraps up, leaving Appi Kogen in hushed pre-snow stillness ideal only for pure indoor onsen and dining retreats.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Quiet Pre-Winter Onsen & Spa Retreat",
+          "scope": "on-property",
+          "detail": "Unwind in near-total tranquility with daily afternoon tea, apero hour, and mineral baths."
+        },
+        {
+          "title": "Morioka Castle Park Late Foliage Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head 50 minutes south to catch lingering crimson maples in lower Morioka."
+        }
+      ],
+      "insiderTip": "Wait until December's ski opening unless you specifically want rock-bottom rates for a quiet indoor onsen reset."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Cold, snowy early-winter days (-7 to 1°C, high snow) celebrate APPI's 45th Anniversary ski season opening (Dec 5, 2026) and festive Christmas powder runs, though early-month base depth varies.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "APPI Snow Mountain Resort celebrates its 45th Anniversary in December 2026 (opening Dec 5, with a special Anniversary Event on Dec 15, 2026), followed by full winter lift-and-dining packages starting December 19.",
+      "oneTimeEvents": [
+        {
+          "title": "APPI 45th Anniversary Event",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-15",
+          "note": "Resort-wide 45th-anniversary celebration on the slopes of APPI Snow Mountain Resort."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Season First Turns & 45th Anniversary Skiing",
+          "scope": "on-property",
+          "detail": "Carve fresh December snow directly from the ski valet with early-season lift passes."
+        },
+        {
+          "title": "Festive Winter Dinner at Restaurant Shiratsuyu",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Iwate Wagyu, Sanriku seafood, and Champagne."
+        }
+      ],
+      "insiderTip": "Target December 19 onward for deeper snow coverage and full winter restaurant operations."
+    }
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "hotelId": 233,
+  "hotelName": "京都嘉佩樂酒店 (Capella Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "於 2026 年三月在京都宮川町花街的歷史舊址「新道小學」原址揭幕，由隈研吾操刀設計的京都嘉佩樂酒店融合 89 間町家風格客房、六間私人湯屋套房與深度文化禮遇。毗鄰建仁寺與宮川町歌舞練場，於四月「京踊」舞踊季與盛秋紅葉時節最為耀眼。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的冬日（1–9°C）在 1 月 3 日後人潮稀少，凸顯私人湯屋套房與靜謐的宮川町花街巷弄。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "鄰近八坂神社初詣與京都惠比壽神社「十日惠比壽」（1 月 8–12 日）過後，宮川町的木造茶屋巷弄重歸冬日寧靜。賓客可於私人湯屋套房浸浴，並在昔日校舍再生杉木樑柱下品嚐冬季京都無菜單料理。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，往南搭計程車約 8 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人湯屋套房暖浴與 Auriga 水療儀式",
+          "scope": "on-property",
+          "detail": "於六間天然溫泉套房之一或靜謐的地下 Auriga 水療中心徹底驅散冬寒。"
+        },
+        {
+          "title": "京都惠比壽神社「十日惠比壽」祈福祭典",
+          "scope": "nearby-cultural",
+          "detail": "1 月 8–12 日往南步行 3 分鐘，領取祈福竹枝並感受熱鬧的冬日商賣繁盛祭典。"
+        },
+        {
+          "title": "日本料理廳冬季無菜單晚宴",
+          "scope": "on-property",
+          "detail": "於隈研吾打造的歷史木構空間內，細品松葉蟹、寒鰤與溫潤高湯。"
+        }
+      ],
+      "insiderTip": "冬日入住建議預訂六間「私人湯屋套房」之一，並請嘉佩樂文化大使（Capella Culturist）安排早餐前的花街私密散策。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（1–10°C）結合京都全年最靜謐的月份、Capella Curates 獨家茶屋禮遇與清幽禪寺。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日鄰近八坂神社與建仁寺舉行節分儀式。靜謐的冬日午後最適合透過 Capella Curates 深入京都職人工作室，或於俯瞰坪庭青苔的法式小酒館享用暖心午宴。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，車程約 8 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「宮川町低語」私人茶屋（Ochaya）體驗",
+          "scope": "concierge-access",
+          "detail": "獲得難能可貴的專屬門路，踏入宮川町私密茶屋與藝伎暢談並體驗傳統座敷遊戲。"
+        },
+        {
+          "title": "Auriga 水療月相養生療程",
+          "scope": "on-property",
+          "detail": "於微寒午後體驗融合日本草本與自然節律的全人身心療程。"
+        },
+        {
+          "title": "建仁寺清晨靜遊",
+          "scope": "nearby-cultural",
+          "detail": "往東步行 3 分鐘，在無觀光團喧囂中仰望雙龍圖天井與枯山水禪庭。"
+        }
+      ],
+      "insiderTip": "二月淡季最容易於較短時間內預約 Capella Curates 私人職人坊參訪與私密茶屋晚宴。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 4–14°C 春日搭配適中降雨，喚醒鄰近鴨川畔的櫻花並揭開中庭春季藝能演出序幕。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬，西側步行 2 分鐘的鴨川枝垂櫻率先綻放，宮川町亦緊鑼密鼓籌備招牌春季舞踊季。酒店的露天唐破風中庭舉辦季節文化演出，餐廳則端出鮮嫩春筍菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鴨川河畔清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "三月下旬往西步行兩分鐘，細賞初綻櫻枝低垂於靜謐水岸的春色。"
+        },
+        {
+          "title": "法式小酒館春日午宴",
+          "scope": "on-property",
+          "detail": "於直通陽光坪庭青苔的空間內，品嚐京都春蔬與經典法式料理。"
+        },
+        {
+          "title": "嘉佩樂文化大使花街建築文化導覽",
+          "scope": "on-property",
+          "detail": "深入探索宮川町生生不息的藝伎文化，以及隈研吾當代町家建築的巧思。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月請提前 6 個月以上訂房，若屬意六間私人湯屋套房更須及早鎖定。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候迎來滿開櫻花，並坐擁隔壁宮川町歌舞練場「京踊」春季公演的第一排地利。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月是宮川町最具代表性的月份：毗鄰的宮川町歌舞練場由在地藝伎與舞伎獻上年度「京踊」春季公演。滿開櫻花沿鴨川與木屋町運河盛放，距離酒店障子門入口僅數步之遙。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展，往南約 8 分鐘車程。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宮川町歌舞練場「京踊」藝伎春季公演",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店數步即達，親賞宮川町著名的四月藝伎舞台藝術與茶席儀式。"
+        },
+        {
+          "title": "茶屋意象招牌美饌晚宴",
+          "scope": "on-property",
+          "detail": "於茶屋風格的招牌餐廳內，以精緻京都旬味歡慶春櫻極盛。"
+        },
+        {
+          "title": "清晨漫步東山後巷前往清水寺",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 沿幽靜的東山小徑上坡賞櫻，避開正午人潮。"
+        }
+      ],
+      "insiderTip": "確認四月訂房當下，請立即委託嘉佩樂文化大使代訂含茶席的「京踊」特等席門票。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，14–24°C 的晴暖日子在距離酒店兩分鐘處迎來鴨川納涼床川床季。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月，建仁寺禪庭化作一片翡翠新綠，宮川町對岸亦正式展開京都經典的鴨川納涼床。溫和的夜晚最適合於酒店唐破風屋簷下欣賞傳統藝能演出。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鴨川納涼床川床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "往西跨過鴨川步行兩分鐘，於水岸露天木台享用夏季京懷石。"
+        },
+        {
+          "title": "唐破風中庭露天藝能演出",
+          "scope": "on-property",
+          "detail": "在 20°C 舒爽暮色中，於優雅的唐破風屋簷下細賞傳統邦樂與舞踊。"
+        },
+        {
+          "title": "Capella Curates 私人職人工作室參訪",
+          "scope": "concierge-access",
+          "detail": "避開旺季匆忙，深入京都工藝大師的私密創作空間。"
+        }
+      ],
+      "insiderTip": "避開日本黃金週（4 月 29 日–5 月 5 日）；五月中下旬氣候理想且宮川町巷弄清幽許多。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）大幅減少人潮，令坪庭青苔與 Auriga 水療中心倍顯療癒。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "梅雨季讓酒店內部的坪庭青苔與鄰近建仁寺庭園綠意更顯深邃。日本料理廳端出夏季鱧魚料理，而 Auriga 水療中心則構築出最溫潤的雨日午後避風港。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展，車程約 8 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨中午後 Auriga 水療與湯屋循環",
+          "scope": "on-property",
+          "detail": "午後陣雨時於靜謐的地下空間享受全人身體療程與溫熱礦泉。"
+        },
+        {
+          "title": "雨訪建仁寺",
+          "scope": "nearby-cultural",
+          "detail": "往東步行 3 分鐘，於極少遊客的寧靜中細賞濕潤石景與青苔禪庭。"
+        },
+        {
+          "title": "夏季鱧魚無菜單晚宴",
+          "scope": "on-property",
+          "detail": "無須冒雨外出，於館內細品京都盛夏最具代表性的鱧魚珍饈。"
+        }
+      ],
+      "insiderTip": "六月是以較親民房價深度體驗京都嘉佩樂招牌文化禮遇與水療的理想空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24–31°C）加上鄰近四條通的祇園祭洶湧人潮，白天觀光較為吃力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "京都嘉佩樂距離祇園祭宵山夜（7 月 14–16 日）與八坂神社神輿渡御（7 月 17 日、24 日）僅數分鐘步程。穿過障子門長廊退回清涼木構空間，瞬間隔絕祭典喧囂。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園祭宵山夜遊與神輿渡御",
+          "scope": "nearby-cultural",
+          "detail": "7 月 14–17 日日落後向北出發，親身感受花車燈火與熱血抬神轎儀式。"
+        },
+        {
+          "title": "正午 Auriga 水療沁涼療程",
+          "scope": "on-property",
+          "detail": "於館內透過冰涼冷敷與舒壓按摩逃離正午 31°C 的悶熱濕氣。"
+        },
+        {
+          "title": "鴨川對岸夏夜河畔小酌",
+          "scope": "nearby-cultural",
+          "detail": "入夜後往西步行 3 分鐘，於點燈河畔吹拂晚風品味調酒。"
+        }
+      ],
+      "insiderTip": "7 月 14–17 日四條通周邊實施嚴格交通管制，建議安排步行可達的餐廳並由嘉佩樂文化大使協助規劃觀禮動線。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最炎熱的月份（25–33°C），悶熱濕氣與偶發颱風陣雨令白天觀光格外耗神。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「五山送火」點亮夜空，往西步行兩分鐘至鴨川河岸即可輕鬆觀賞。鄰近的六道珍皇寺亦於 8 月 7–10 日舉行「六道參拜」迎靈鐘儀式。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鴨川河岸觀賞五山送火",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日往西步行兩分鐘，直擊大文字篝火在群山間點燃。"
+        },
+        {
+          "title": "六道珍皇寺「六道參拜」迎靈鐘儀式",
+          "scope": "nearby-cultural",
+          "detail": "八月上旬往東南步行 5 分鐘，親手拉響盂蘭盆節迎靈古鐘。"
+        },
+        {
+          "title": "貴船溪谷川床料理專車行程",
+          "scope": "concierge-access",
+          "detail": "請酒店安排私人專車北上，於冰涼山溪上方消暑用餐。"
+        }
+      ],
+      "insiderTip": "請將所有戶外步行排在上午 9:00 前或晚上 7:00 後，正午酷熱時段留給 Auriga 水療中心或京都國立博物館。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸趨溫和（20–28°C），月初雖有颱風降雨風險，但九月下旬可把握最後納涼床與清幽街景。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月是鴨川納涼床的最後月份（至 9 月 30 日止），距離酒店僅數分鐘步程且晚風涼爽許多。初秋無花果、丹波栗與京都松茸陸續現身館內餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末鴨川納涼床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "九月下旬跨過鴨川，於微涼晚風中把握露天河畔川床的最後幾週。"
+        },
+        {
+          "title": "初秋無菜單料理與冷卸酒搭餐",
+          "scope": "on-property",
+          "detail": "品嚐京都首採松茸與秋季限定「冷卸酒（Hiyaoroshi）」。"
+        },
+        {
+          "title": "宮川町與祇園午後悠閒漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁平季人潮稀少，從容漫步於歷史悠久的花街茶屋巷弄。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、私人湯屋套房較易預訂且房價相對親民。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 氣候搭配適中降雨，造就東山漫步與深厚秋季藝文體驗的理想條件。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "清朗的十月秋夜為宮川町紙燈籠添上溫潤光暈，藝伎穿梭趕赴秋宴。10 月 22 日京都舉行時代祭，香氣馥郁的當令松茸則主導日本料理廳秋季菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「宮川町低語」秋季私人茶屋夜宴",
+          "scope": "concierge-access",
+          "detail": "於鄰近私密茶屋品嚐秋季京懷石，感受道地藝伎款待美學。"
+        },
+        {
+          "title": "京都國立博物館秋季武士特展",
+          "scope": "nearby-cultural",
+          "detail": "往南搭乘 8 分鐘計程車，細賞島津氏八百年珍貴甲冑與藝術珍品。"
+        },
+        {
+          "title": "日本料理廳秋季松茸晚宴",
+          "scope": "on-property",
+          "detail": "品嚐香氣四溢的京都松茸高湯與秋收山海珍饈。"
+        }
+      ],
+      "insiderTip": "十月週末檔期緊俏，請提前至少 6 週預訂 Capella Curates 文化體驗與館內晚餐席次。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 8–17°C 日子與東山極盛緋紅楓海，使十一月成為京都最令人嚮往的季節。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬將鄰近的清水寺、高台寺與東福寺染成熾熱緋紅。自熱鬧的古寺夜楓點燈歸來，退回京都嘉佩樂靜謐的障子長廊與私人天然溫泉浴池，療癒感無與倫比。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨搶訪清水寺與東福寺紅葉",
+          "scope": "nearby-cultural",
+          "detail": "開門時分出發，趕在觀光巴士抵達前獨攬京都最具代表性的緋紅楓谷。"
+        },
+        {
+          "title": "夜楓歸來後的溫泉暖浴與 Auriga 水療修復",
+          "scope": "on-property",
+          "detail": "結束微寒暮色賞楓後，於天然礦泉中徹底舒緩身心。"
+        },
+        {
+          "title": "坪庭青苔畔秋日法日饗宴",
+          "scope": "on-property",
+          "detail": "以炭烤栗子、野味與精選佳釀歡慶紅葉極盛期。"
+        }
+      ],
+      "insiderTip": "十一月中旬請提前 6 至 9 個月訂房；宮川町鬧中取靜的巷弄位置，讓您在東山賞楓高峰期也能隨時撤回寧靜避風港。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合宮川町「事始」傳統、歲末節慶美饌與熱氣氤氳的冬日溫泉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "12 月 13 日宮川町舉行「事始（Kotohajime）」，藝伎與舞伎身著正式和服就在酒店門外互道新年問候。歲末節慶饗宴與 12 月 31 日鄰近建仁寺、知恩院的除夜之鐘，為全年畫下靜謐句點。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宮川町「事始」晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "12 月 13 日步出大門，親睹藝伎向舞踊師匠拜早年的珍貴花街傳統。"
+        },
+        {
+          "title": "冬至溫泉與柚子芳療水療儀式",
+          "scope": "on-property",
+          "detail": "在清冷十二月空氣中享受熱氣騰騰的礦泉與季節柚子香氛。"
+        },
+        {
+          "title": "建仁寺除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日往東步行 3 分鐘，在 108 聲莊嚴鐘響中迎接新年。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 10–22 日）是隱藏版奢華甜蜜期——既能親歷宮川町事始，又享有人潮稀少與較親民的房價。"
+    }
+  }
+}

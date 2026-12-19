@@ -1,0 +1,486 @@
+{
+  "hotelId": 50,
+  "hotelName": "W Osaka",
+  "city": "Osaka",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Designed by Tadao Ando as a minimalist black monolith on Midosuji Boulevard, W Osaka conceals a neon-charged interior of playful luxury, Michelin-pedigree dining at Oh.lala..., and high-energy nightlife in Minamisenba. Prime spring and autumn months frame its boulevard views, while the outdoor WET DECK shines in warmer weather.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, clear winter days (3-10C, low rain) bring relaxed access to Shinsaibashi's dining scene, though the outdoor WET DECK is closed for winter.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Toka Ebisu (Jan 9-11) brings lively parades and lucky bamboo charms to nearby Imamiya Ebisu Shrine, while Shinsaibashi's luxury boutiques hold New Year fukubukuro sales. Winter seafood peaks at Sushi UKIYO.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major ukiyo-e showcase at Nakanoshima Museum of Art, 10 minutes north by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Omakase Counter at Sushi UKIYO",
+          "scope": "on-property",
+          "detail": "Enjoy intimate 10-seat Edomae sushi featuring peak winter fatty tuna and shellfish in a striking design-forward room."
+        },
+        {
+          "title": "Teppanyaki MYDO Osaka-Style Dinner",
+          "scope": "on-property",
+          "detail": "Experience playful, elevated Osaka kappo and teppanyaki wagyu across three distinct designer dining counters."
+        },
+        {
+          "title": "Winter Swim at Indoor WET Pool",
+          "scope": "on-property",
+          "detail": "Swim beneath neon-lit ceilings in the heated 20-meter indoor infinity pool while the outdoor deck rests for winter."
+        }
+      ],
+      "insiderTip": "The outdoor WET DECK courtyard is seasonal and closed in winter, so book a Fantastic or Marvelous Suite for extra indoor lounging space."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (3-10C, low rain) keeps rates attractive and pairs well with W Osaka's bold indoor bars and pastry collaborations.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals on February 3 animate Hozenji Temple in nearby Namba, while MIXup and LIVING ROOM roll out high-fashion Valentine's chocolate and strawberry afternoon tea collaborations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Designer Afternoon Tea at LIVING ROOM",
+          "scope": "on-property",
+          "detail": "Sample whimsical winter strawberry and chocolate creations paired with free-flow teas in the hotel's neon-accented social hub."
+        },
+        {
+          "title": "French Bistro Gastronomy at Oh.lala...",
+          "scope": "on-property",
+          "detail": "Dine on contemporary French-Japanese plates created in collaboration with Michelin-starred chef Yusuke Takada."
+        },
+        {
+          "title": "Amerikamura & Horie Design District Walk",
+          "scope": "nearby-cultural",
+          "detail": "Browse independent Japanese streetwear, vintage vinyl shops, and architectural cafes just west of Midosuji."
+        }
+      ],
+      "insiderTip": "Note that guests under 16 are not permitted in LIVING ROOM after 6 PM; plan family afternoon tea for early afternoon."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring weather (6-14C, moderate rain) aligns with Osaka's Grand Sumo tournament just 10 minutes south in Namba.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Grand Sumo Spring Tournament (Haru Basho) runs for 15 days at Edion Arena in nearby Namba, making W Osaka one of the closest luxury bases. Early cherry blossoms open along Dotonbori and Osaka Castle late in the month.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Grand Sumo Spring Tournament in Namba",
+          "scope": "concierge-access",
+          "detail": "Head 10 minutes south to Edion Arena for afternoon sumo bouts, with post-match izakaya reservations arranged by W Insider."
+        },
+        {
+          "title": "Artisanal Counter Desserts at MIXup",
+          "scope": "on-property",
+          "detail": "Watch pastry chefs plate spring strawberry and sakura-inspired desserts to order at the ground-floor patisserie."
+        },
+        {
+          "title": "DJ Nights & Craft Cocktails at LIVING ROOM",
+          "scope": "on-property",
+          "detail": "Unwind after sumo matches with live DJ sets and bold Osaka-inspired cocktails."
+        }
+      ],
+      "insiderTip": "Ask the W Insider team to book a table at an independent Minamisenba yakitori or kushikatsu counter right after the Haru Basho matches."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Balmy spring days (11-20C, moderate rain) bring peak cherry blossoms, outdoor terrace openings, and vibrant nightlife.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "Peak sakura bloom fills Osaka Castle Park and the Okawa River in early April, followed by the Osaka Mint Bureau's mid-April yaezakura corridor. Spring cocktails and open-air lounging return to the verdant WET DECK.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Sakura Photography Walk",
+          "scope": "concierge-access",
+          "detail": "Have W Insider arrange an early-morning architectural and cherry blossom walk from Osaka Castle to Nakanoshima."
+        },
+        {
+          "title": "Spring Terrace Aperitifs at WET BAR & DECK",
+          "scope": "on-property",
+          "detail": "Sip chilled champagne and botanical cocktails on the lush outdoor courtyard as spring temperatures climb."
+        },
+        {
+          "title": "Spring Tasting Menu at Oh.lala...",
+          "scope": "on-property",
+          "detail": "Enjoy bright, floral French-Kansai spring dishes celebrating bamboo shoots, sea bream, and white asparagus."
+        }
+      ],
+      "insiderTip": "Request a high-floor Spectacular Room facing Midosuji Boulevard (west) for dramatic city sunsets and vibrant street-level views."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (16-25C, moderate rain) are prime for WET DECK lounging and exploring Minamisenba once Golden Week passes.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Lush green ginkgo trees canopy Midosuji Boulevard right outside the hotel, while Nakanoshima Rose Garden blooms to the north. Early-summer matcha, citrus, and seafood specials enliven W Osaka's dining rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Afternoon Poolside Dining at WET BAR & DECK",
+          "scope": "on-property",
+          "detail": "Lounge between the neon-lit indoor infinity pool and the sunlit outdoor deck with light bites and cocktails."
+        },
+        {
+          "title": "Tadao Ando Architecture Trail",
+          "scope": "concierge-access",
+          "detail": "Start at W Osaka's black monolith facade and tour Ando's nearby Osaka landmarks including the Church of the Light."
+        },
+        {
+          "title": "Private Dotonbori & Hozenji Yokocho Food Crawl",
+          "scope": "concierge-access",
+          "detail": "Walk 15 minutes south to explore lantern-lit stone alleys and hidden local bistros with a curated foodie guide."
+        }
+      ],
+      "insiderTip": "Avoid the first week of May (Golden Week) when Shinsaibashi shopping streets are packed; mid-to-late May offers effortless style and space."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu monsoon showers and humidity (20-28C, high rain) dampen outdoor terrace use, making indoor dining and spa the focus.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rainy-season hydrangeas bloom at Sumiyoshi Taisha and Nagai Botanical Garden, while Shinsaibashi's covered shopping arcades and underground Crysta Nagahori mall keep fashion-minded guests dry.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "AWAY Spa Rainy-Day Recharge",
+          "scope": "on-property",
+          "detail": "Book a Japanese botanical body treatment and unwind in the serene spa sanctuary during afternoon downpours."
+        },
+        {
+          "title": "Covered Shinsaibashi-suji & Daimaru Shopping",
+          "scope": "nearby-cultural",
+          "detail": "Duck into Osaka's historic covered arcade and Vories-designed Daimaru department store minutes from the lobby."
+        },
+        {
+          "title": "Intimate Omakase at Sushi UKIYO",
+          "scope": "on-property",
+          "detail": "Escape the rain for a focused evening of early-summer Edomae sushi and rare sake pairings."
+        }
+      ],
+      "insiderTip": "Shinsaibashi Station on the Midosuji Line is a 3-minute walk, giving quick rain-free subway access to Umeda and Namba."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Steamy summer heat (24-32C, high rain) makes midday walking tough, though Tenjin Matsuri and lively evening pool parties shine.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Tenjin Matsuri (July 24-25) electrifies the city with riverboat processions and fireworks, while Dotonbori's Manten Lantern Festival illuminates the canal nightly throughout July and August.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tenjin Matsuri Boat Procession & Fireworks",
+          "scope": "concierge-access",
+          "detail": "Arrange private viewing access on the Okawa River for Osaka's signature July 25 summer festival."
+        },
+        {
+          "title": "Dotonbori Manten Lantern Canal Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk south after sunset to see thousands of glowing paper lanterns reflected along the Dotonbori canal."
+        },
+        {
+          "title": "Sunset DJ Sessions at WET BAR & DECK",
+          "scope": "on-property",
+          "detail": "Beat the tropical heat with chilled rosé and upbeat house music by the pool deck."
+        }
+      ],
+      "insiderTip": "Embrace Osaka's nocturnal rhythm in July—recover by the indoor WET pool at midday and save dining and nightlife for after 7 PM."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense heat (25-34C, moderate rain) and occasional typhoons favor late-night dining, spa sessions, and indoor cultural stops.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Naniwa Yodogawa Fireworks Festival lights up early August, while summer shaved ice (kakigori) and chilled tropical desserts take over MIXup and LIVING ROOM.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Peach & Mango Desserts at MIXup",
+          "scope": "on-property",
+          "detail": "Cool down with elevated Japanese summer fruit parfaits and iced specialty coffees at the patisserie counter."
+        },
+        {
+          "title": "Late-Night Teppanyaki at MYDO",
+          "scope": "on-property",
+          "detail": "Enjoy playful Osaka street-food-inspired teppanyaki courses paired with craft beers and natural wines."
+        },
+        {
+          "title": "Evening Bunraku Puppet Theater Performance",
+          "scope": "concierge-access",
+          "detail": "Visit the National Bunraku Theatre in nearby Nippombashi for UNESCO-listed traditional Japanese puppetry in cool comfort."
+        }
+      ],
+      "insiderTip": "W Osaka's in-room MixBar is stocked with local Osaka craft spirits and mixers—ideal for a private pre-dinner cocktail while cooling off."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm weather with typhoon potential (21-29C, high rain) transitions into comfortable evenings and early-autumn fashion and food launches.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "The Kishiwada Danjiri Festival brings high-energy wooden float racing to southern Osaka in mid-September, easily reached via Namba's Nankai Line. Autumn fashion collaborations debut at LIVING ROOM.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kishiwada Danjiri Festival Excursion",
+          "scope": "concierge-access",
+          "detail": "Hop on the Nankai Express from nearby Namba Station to witness Osaka's most exhilarating autumn festival."
+        },
+        {
+          "title": "Early Autumn Tasting at Oh.lala...",
+          "scope": "on-property",
+          "detail": "Savor refined French-Japanese plates incorporating early-harvest figs, chestnuts, and autumn fish."
+        },
+        {
+          "title": "Shinsaibashi Luxury & Vintage Watch Hunt",
+          "scope": "nearby-cultural",
+          "detail": "Explore Minamisenba's flagship luxury boutiques and renowned pre-owned watch galleries steps from the hotel."
+        }
+      ],
+      "insiderTip": "Late September offers milder evenings for enjoying the outdoor WET DECK before it winds down for the cooler season."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, pleasant days (15-23C, moderate rain) make October prime for exploring Minamisenba's boutiques, galleries, and autumn gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "Autumn culinary menus featuring matsutake, wagyu, and chestnut pastries peak across W Osaka's restaurants, while Halloween weekend brings lively costume energy to nearby Amerikamura and LIVING ROOM.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Omakase at Sushi UKIYO",
+          "scope": "on-property",
+          "detail": "Taste peak-season Pacific saury, Hokkaido uni, and autumn shellfish prepared right before you."
+        },
+        {
+          "title": "Minamisenba & Horie Gallery Hop",
+          "scope": "nearby-cultural",
+          "detail": "Stroll crisp autumn streets visiting independent contemporary art galleries and architectural coffee roasters."
+        },
+        {
+          "title": "Halloween Cocktail & DJ Party at LIVING ROOM",
+          "scope": "on-property",
+          "detail": "Join Osaka's most stylish crowd for late-October themed cocktails and curated electronic sets."
+        }
+      ],
+      "insiderTip": "October weekends book up quickly with fashion-forward travelers; reserve Sushi UKIYO's 10 seats at least 3-4 weeks ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, sunny weather (9-17C, low rain) delivers front-row golden ginkgo foliage and the Midosuji Illumination right outside the lobby.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Midosuji Boulevard's iconic ginkgo trees turn brilliant gold directly in front of the hotel, while Midosuji Illumination (Nov 3-Dec 31) and Namba Hikaritabi (Nov 13-Feb 14) bathe the surrounding streets in light.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Front-Row Midosuji Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly out onto Midosuji Boulevard to walk beneath golden ginkgo canopies glowing with millions of winter LEDs."
+        },
+        {
+          "title": "Osaka Castle Autumn Foliage Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi east to admire crimson maples and yellow ginkgos framing the historic castle moat."
+        },
+        {
+          "title": "Autumn Wagyu & Sake Pairing at Teppanyaki MYDO",
+          "scope": "on-property",
+          "detail": "Warm up on crisp November nights with sizzling A5 wagyu and artisanal Kansai sakes."
+        }
+      ],
+      "insiderTip": "Request a Midosuji-facing room on floors 15-25 to look straight down on the illuminated golden ginkgo trees all evening."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, dry days (5-12C, low rain) sparkle with Midosuji illuminations and festive truffle teas, though the outdoor WET DECK is closed.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Midosuji Illumination (through Dec 31) glows right outside the hotel, paired with Namba Hikaritabi and OSAKA Light Renaissance (Dec 11-25). LIVING ROOM serves its festive white-truffle Golden Glow Afternoon Tea.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major ukiyo-e showcase at Nakanoshima Museum of Art, 10 minutes north by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Golden Glow Festive Afternoon Tea at LIVING ROOM",
+          "scope": "on-property",
+          "detail": "Indulge in white truffle-inspired holiday savories and sweets in a high-energy festive lounge."
+        },
+        {
+          "title": "Holiday Tasting Dinner at Oh.lala...",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas or year-end with champagne and refined French-Japanese winter delicacies."
+        },
+        {
+          "title": "New Year's Eve Countdown Party at LIVING ROOM",
+          "scope": "on-property",
+          "detail": "Ring in the New Year with guest DJs, neon visuals, and free-flow champagne in Osaka's premier party hotel."
+        }
+      ],
+      "insiderTip": "Book festive dinners at Oh.lala... and New Year's Eve tables at LIVING ROOM by mid-November, as locals fill the venue early."
+    }
+  }
+}

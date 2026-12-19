@@ -1,0 +1,431 @@
+{
+  "hotelId": 286,
+  "hotelName": "平松酒店及度假村 宜野座 (THE HIRAMATSU HOTELS & RESORTS Ginoza)",
+  "city": "宜野座",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於沖繩靜謐且保留自然風貌的東海岸，山原森林與太平洋在此交會，這座19間客房美食度假村設有榮獲高帽餐飲評鑑（Gault & Millau）3頂高帽的法式餐廳、臨崖無邊際泳池與附私人按摩浴池別墅；節奏在晴朗溫和的春秋兩季最為迷人，冬季則具日出海景靜謐感，夏季需留意太平洋颱風風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～19°C溫和亞熱帶冬日提供太平洋日出海景、新增單點法式餐飲與北部賞櫻便利。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "自2027年1月23日起，3頂高帽法式餐廳於招牌七道式品嚐套餐之外新增單點晚餐菜單，早餐亦提供彈性半自助式選擇；車程約30分鐘北上可見早開櫻花。",
+      "oneTimeEvents": [
+        {
+          "title": "名護櫻花祭 (Nago Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-01-31",
+          "note": "距飯店車程約30分鐘北上的名護城公園有20,000株早開深粉紅櫻花。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "3頂高帽法式品嚐晚宴與葡萄酒佐餐",
+          "scope": "on-property",
+          "detail": "以沖繩冬鮮海產與山原食材打造精緻法式料理。"
+        },
+        {
+          "title": "私人別墅按摩浴池日出泡湯",
+          "scope": "on-property",
+          "detail": "於溫熱戶外露台按摩浴池中，迎向太平洋升起的冬日晨光。"
+        },
+        {
+          "title": "酒廊酒吧陳年古酒泡盛品鑑",
+          "scope": "on-property",
+          "detail": "晚餐後品嚐珍稀陳年沖繩泡盛與日本威士忌。"
+        }
+      ],
+      "insiderTip": "若希望於房內點用美羅島阿古豬涮涮鍋（Chura Shima Agu pork shabu-shabu），可優先選擇別墅套房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～20°C溫和清幽的天候結合東海岸寧靜、北部賞鯨與今歸仁城櫻花。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "cherry-blossom",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "鄰近地區有日本職棒春訓帶來日間活力，度假村所在的林木海角則維持高度私密與安靜。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "距飯店車程約45分鐘北上的歷史城跡冬櫻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全新半自助式日出早餐",
+          "scope": "on-property",
+          "detail": "面向晨間太平洋，享用現烤麵包、果昔與沖繩風味料理。"
+        },
+        {
+          "title": "私人別墅阿古豬涮涮鍋",
+          "scope": "on-property",
+          "detail": "於私密別墅中享用直送的美羅島阿古豬涮涮鍋。"
+        }
+      ],
+      "insiderTip": "東海岸計程車較少，建議自那霸機場（經沖繩自動車道約70分鐘）租車自駕前往。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C漸暖春陽照亮山原森林與太平洋海平線，微風宜人且住房率從容。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "春草香草、現採在地時蔬與太平洋海味為法式品嚐菜單增添春意；約20°C空氣適合露台休憩與山原林間散步。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山原森林與海岸自然散步",
+          "scope": "nearby-cultural",
+          "detail": "探索沖繩北部亞熱帶林木與清幽東岸海灣。"
+        },
+        {
+          "title": "咖啡廳與露台海風午餐",
+          "scope": "on-property",
+          "detail": "俯瞰無邊際泳池，享用輕盈沖繩法式午餐與白酒。"
+        }
+      ],
+      "insiderTip": "若想擁有朝東無遮蔽太平洋日出與溫熱私人泳池，可考慮私人泳池別墅套房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日帶來舒適的無邊際泳池時光、碧綠珊瑚淺灘與五月梅雨前的寧靜。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "平穩春空讓下方太平洋珊瑚礁呈現翠綠與湛藍漸層，戶外露台早餐與午後無邊際泳池戲水皆十分愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "臨崖無邊際泳池休憩",
+          "scope": "on-property",
+          "detail": "在野生山原綠意環抱中，於海景無邊際泳池暢遊。"
+        },
+        {
+          "title": "七道式春季法式品嚐饗宴",
+          "scope": "on-property",
+          "detail": "將平松法式技藝與春季沖繩食材相融合。"
+        }
+      ],
+      "insiderTip": "3頂高帽餐廳亦接待非住客饕客，建議至少提前兩週預約晚餐時段。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "短暫熱帶陣雨滋養山原森林，晴雨交錯間餐廳與水療中心皆見青翠山海景致。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "平松水療中心植物護理",
+          "scope": "on-property",
+          "detail": "遇五月陣雨時，以海島植物進行舒緩按摩。"
+        },
+        {
+          "title": "漢那水壩與紅樹林划獨木舟",
+          "scope": "nearby-cultural",
+          "detail": "距飯店約10分鐘車程，於平靜紅樹林水域划行。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月中旬平日以享全館19間客房的高私密感。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫晴朗天候在六月下旬梅雨結束後迎來太平洋藍空與芒果季。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散後，東海岸迎來明亮夏陽，香甜在地芒果與鳳梨亦登上法式甜點菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "梅雨後無邊際泳池與海岸散步",
+          "scope": "on-property",
+          "detail": "於清幽晨間泳池畔與度假村下方天然礁岸漫步。"
+        },
+        {
+          "title": "夏季海產與芒果法式套餐",
+          "scope": "on-property",
+          "detail": "品嚐當令熱帶果物甜點與冰涼夏日清湯。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具明亮夏陽與較七、八月平穩的房價。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "27～32°C強烈熱帶暑氣與初期太平洋颱風風險，使正午戶外走動較吃力，但東海岸較西海岸人潮清幽。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光讓太平洋海平線呈現地中海般的蔚藍，遮蔭露台、私人泳池與冷氣餐廳則提供涼爽雅緻的避暑空間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間泳池暢遊與早餐",
+          "scope": "on-property",
+          "detail": "於清涼晨光中游泳後，面向太平洋享用半自助式早餐。"
+        },
+        {
+          "title": "晚間香檳與單點法式晚餐",
+          "scope": "on-property",
+          "detail": "連住多晚時可善用新增單點法式菜色，搭配冰涼香檳輕鬆用餐。"
+        }
+      ],
+      "insiderTip": "連住多晚時可靈活搭配單點晚餐，讓夏日餐飲節奏更為清爽。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "颱風旺季與悶熱濕度（27～32°C、高降雨）帶來較高的太平洋陣雨與那霸機場航班延誤風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "面向開闊太平洋的宜野座在夏季颱風時浪濤較顯著，晴朗夜晚則少了西岸度假村光害，適合觀星。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星光露台按摩浴池泡湯",
+          "scope": "on-property",
+          "detail": "於私人陽台自少光害夜空下眺望太平洋。"
+        },
+        {
+          "title": "室內美饌與水療靜休",
+          "scope": "on-property",
+          "detail": "於涼爽室內安排從容午餐、水療護理與酒窖品鑑。"
+        }
+      ],
+      "insiderTip": "八月建議購買可彈性調整的機票與旅遊不便險，颱風有時會使那霸機場航班暫停。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖海溫與清幽氛圍，惟沖繩太平洋沿岸九月仍處颱風高發期。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢間歇時可享安靜療癒的度假節奏，法式品嚐菜單亦逐步轉向較醇厚的初秋風味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋法式品嚐饗宴",
+          "scope": "on-property",
+          "detail": "於海景餐廳中從容享用菜色與精選餐酒搭配。"
+        },
+        {
+          "title": "清幽無邊際泳池午後",
+          "scope": "on-property",
+          "detail": "於晴朗九月午後幾乎獨享臨崖泳池景致。"
+        }
+      ],
+      "insiderTip": "出發前五天請留意颱風路徑，別墅寬敞的室內起居空間讓短暫風雨行程依然舒適。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、宜人泳池氣候與漸減的颱風風險，讓十月成為宜野座的亮眼月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "柔和秋陽、平穩太平洋微風與當令秋旬食材，讓戶外露台休憩與3頂高帽法式料理皆十分出色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日出泳池暢遊與精緻早餐",
+          "scope": "on-property",
+          "detail": "迎著十月太平洋晨光游泳後，從容享用早餐。"
+        },
+        {
+          "title": "秋季法式品嚐與陳年酒款佐餐",
+          "scope": "on-property",
+          "detail": "將秋季旬味與沖繩和牛搭配酒窖勃根地或波爾多佳釀。"
+        }
+      ],
+      "insiderTip": "十月兼具東海岸寧靜氛圍與適合戲水的溫暖氣溫。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的秋日帶來清晰太平洋視野、山原林間散步與安靜的美食體驗。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "低濕度微風讓戶外露台用餐與私人按摩浴池泡湯自晨間至星夜皆十分自在。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人別墅阿古豬與美酒之夜",
+          "scope": "on-property",
+          "detail": "於十一月星夜下，在別墅內享用美羅島阿古豬涮涮鍋。"
+        },
+        {
+          "title": "山原國立公園景觀兜風",
+          "scope": "nearby-cultural",
+          "detail": "於乾爽23°C天氣中探索沖繩北部世界自然遺產亞熱帶森林。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽天色、較低住房率與容易預約晚餐的優勢。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C溫和清冽的冬日提供3頂高帽節慶餐飲與溫暖露台按摩浴池，東海岸氛圍寧靜。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "法式餐廳於十二月推出冬季節慶品嚐菜單與酒窖佳釀，四周山原森林亦維持常綠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "3頂高帽法式節慶晚宴",
+          "scope": "on-property",
+          "detail": "搭配香檳佐餐，以法式琉球節慶菜色歡慶冬日假期。"
+        },
+        {
+          "title": "清冽冬晨日出與按摩浴池",
+          "scope": "on-property",
+          "detail": "於私人戶外按摩浴池中，看著十二月晨光灑落太平洋。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月上旬至中旬，可享較平穩的假期前房價與氛圍。"
+    }
+  }
+}

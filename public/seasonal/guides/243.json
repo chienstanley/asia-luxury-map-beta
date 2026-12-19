@@ -1,0 +1,437 @@
+{
+  "hotelId": 243,
+  "hotelName": "Auberge Tokito",
+  "city": "Tachikawa",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A two-time MICHELIN Key luxury auberge set on a serene wooded estate in Tachikawa just one minute from Nishi-Kunitachi Station, Auberge Tokito pairs just four private-onsen suites (Shukubo) with Artisan Japanese Cuisine at Shokubo and curated tea culture at Sabo. Its tranquil garden rhythm peaks during spring blossoms and golden autumn ginkgos at nearby Showa Kinen Park, while crisp winter air elevates private hot spring soaking (note: closed every Tuesday and Wednesday).",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (0 to 9°C, low rain) deliver serene private-onsen soaking and Special New Year Dinner and Afternoon Tea offerings with calm post-holiday occupancy.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Auberge Tokito celebrates the New Year with its Special Year-End & New Year Dinner Course, New Year Lunch, and New Year Afternoon Tea (January 1–4, 2027), followed by winter Artisan Cuisine showcasing peak seasonal seafood and root vegetables alongside flowing natural hot spring baths.",
+      "oneTimeEvents": [
+        {
+          "title": "Year-End & New Year Special Offerings",
+          "startDate": "2026-12-24",
+          "endDate": "2027-01-04",
+          "note": "On-property celebratory dinner, lunch, and New Year Afternoon Tea at Shokubo and Sabo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12-Course Counter Dinner at Shokubo",
+          "scope": "on-property",
+          "detail": "Watch chefs craft seasonal Artisan Japanese Cuisine live at the intimate counter with curated pairings."
+        },
+        {
+          "title": "Private Shukubo Natural Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind in your suite's continuously flowing natural hot spring bath framed by crisp winter garden air."
+        },
+        {
+          "title": "Sabo Tea Room Seasonal Tea Flight",
+          "scope": "on-property",
+          "detail": "Immerse in modern Japanese tea aesthetics with rare single-origin leaves and seasonal wagashi."
+        }
+      ],
+      "insiderTip": "Remember that Auberge Tokito is regularly closed every Tuesday and Wednesday, and with only 4 guest suites, book weekend stays at least 2 to 3 months ahead."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (1 to 10°C, low rain) offer uncrowded four-suite exclusivity, fragrant early plum blossoms at Showa Kinen Park, and restorative private-onsen warmth.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Nearby Showa Kinen Park (10 minutes away) blooms with early plum trees and late-February yellow nanohana rapeseed fields, while Shokubo's kitchen spotlights late-winter shellfish, citrus, and game.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Showa Kinen Park Plum & Nanohana Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Tachikawa's vast national park in crisp winter sun as early spring blooms emerge."
+        },
+        {
+          "title": "In-Suite Spa & Natural Hot Spring Ritual",
+          "scope": "on-property",
+          "detail": "Pair a bespoke botanical spa treatment with unhurried soaking in your private suite bath."
+        }
+      ],
+      "insiderTip": "Take the JR Chuo Line rapid train from Shinjuku to Tachikawa (25 minutes) and a 5-minute taxi to the auberge."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild spring temperatures (4 to 14°C, moderate rain) launch Showa Kinen Park's famous Flower Festival and illuminate Tachikawa's cherry trees without central Tokyo's crowds.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Showa Kinen Park's annual Flower Festival opens in late March with 250,000 yellow nanohana and 1,500 cherry trees, while Shokubo introduces spring bamboo shoots, wild mountain vegetables, and sea bream.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Showa Kinen Park Spring Flower Festival",
+          "scope": "nearby-cultural",
+          "detail": "Wander among blooming cherry groves and golden rapeseed fields just 10 minutes from the auberge."
+        },
+        {
+          "title": "Spring Afternoon Tea at Sabo",
+          "scope": "on-property",
+          "detail": "Savor seasonal sweets and curated Japanese teas overlooking the tranquil courtyard garden."
+        }
+      ],
+      "insiderTip": "Book the counter seating at Shokubo (starting 6:00 PM or 7:00 PM) for the full 12-dish seasonal progression."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring days (9 to 19°C, moderate rain) deliver peak sakura, 260 varieties of tulips, and blue nemophila at Showa Kinen Park alongside serene four-suite calm.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid April is the visual climax of western Tokyo's spring: 1,500 cherry trees, 250,000 tulips, and sweeping blue nemophila hills bloom at Showa Kinen Park while Kunitachi's Daigaku-dori forms a cherry-blossom tunnel minutes away.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kunitachi Daigaku-dori Sakura Promenade",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to stroll one of Tokyo's most scenic, uncrowded cherry-blossom boulevards."
+        },
+        {
+          "title": "Showa Kinen Park Tulip & Nemophila Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore 260 vibrant tulip varieties along the park's winding spring stream."
+        }
+      ],
+      "insiderTip": "Reserve April stays 3 to 4 months ahead, as western Tokyo's flower season makes the four suites highly coveted."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (14 to 23°C, moderate rain) highlights bright red poppy fields at Showa Kinen Park and lush courtyard greenery once Golden Week clears.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Showa Kinen Park's Flower Hill glows with bright red Shirley poppies through late May, while fresh greenery envelops Auberge Tokito's peaceful wooden architecture.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Poppy Hill Cycling at Showa Kinen Park",
+          "scope": "nearby-cultural",
+          "detail": "Rent a bicycle inside the park to cruise past crimson poppy hills in mild May sunshine."
+        },
+        {
+          "title": "Shincha First-Harvest Tea Tasting at Sabo",
+          "scope": "on-property",
+          "detail": "Sample Japan's freshest spring green teas paired with artisanal wagashi."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5); mid-to-late May weekdays offer tranquil garden pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and rising humidity (18 to 25°C, high rain) dampen park walks, though the self-contained onsen and gastronomy estate shines as a misty cocoon.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Raindrops glisten across the courtyard garden's moss and stone pathways, while hydrangeas bloom across Showa Kinen Park and nearby Takahata Fudoson Temple.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Private Onsen & Tea Sanctuary",
+          "scope": "on-property",
+          "detail": "Embrace slow rainy afternoons alternating between your private hot spring and in-room tea box."
+        },
+        {
+          "title": "PLAY! MUSEUM Tachikawa Indoor Visit",
+          "scope": "nearby-cultural",
+          "detail": "Spend a wet afternoon at Tachikawa's playful contemporary picture-book and art museum 10 minutes away."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing last-minute weekend suites much easier than spring or autumn."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense inland summer heat and humidity (22 to 30°C, high rain) make midday park walks grueling, favoring cool indoor gastronomy and late-July Tachikawa fireworks.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Late July brings the Tachikawa Festival Showa Kinen Park Fireworks—one of western Tokyo's largest summer displays—while Shokubo serves chilled summer Artisan Cuisine featuring sweetfish and summer vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Artisan Kaiseki at Shokubo",
+          "scope": "on-property",
+          "detail": "Cool down with chilled seasonal broths, river sweetfish, and Horiguchi Kiriko glassware presentations."
+        },
+        {
+          "title": "Evening Private Onsen Soak",
+          "scope": "on-property",
+          "detail": "Relax in your private suite bath after sunset cools the wooded Tachikawa grounds."
+        }
+      ],
+      "insiderTip": "Book early for the late-July Tachikawa Fireworks Saturday, as local roads and trains get very busy."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering inland temperatures (23 to 32°C, high rain) and typhoon risk limit daytime sightseeing, turning the shaded auberge into a quiet indoor-outdoor sanctuary.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Showa Kinen Park's summer sunflower fields bloom in early-to-mid August, best visited right at 9:30 AM opening before retreating to Auberge Tokito's cool timber suites.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Sunflower Field Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit Showa Kinen Park at opening to see 50,000 bright summer sunflowers before midday heat peaks."
+        },
+        {
+          "title": "Chilled Cold-Brew Tea & Wagashi at Sabo",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with slow-steeped Japanese cold-brew teas in the serene tea room."
+        }
+      ],
+      "insiderTip": "Take advantage of the 2:00 PM check-in to unwind in air-conditioned comfort well before evening dinner."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (19 to 27°C, high rain) create unpredictable weather, though early-autumn cosmos fields and harvest menus begin emerging.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Showa Kinen Park's Autumn Cosmos Festival begins in mid-September, while Shokubo transitions to early-autumn mushrooms, chestnuts, and rich dashi broths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Tasting at Shokubo",
+          "scope": "on-property",
+          "detail": "Taste the seasonal shift toward wild mushrooms, autumn fish, and aged sake pairings."
+        },
+        {
+          "title": "Quiet Weekday Onsen & Reading Stay",
+          "scope": "on-property",
+          "detail": "Enjoy hushed four-suite tranquility during calm September weekdays."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts before traveling, as JR Chuo Line services can briefly pause during severe storms."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable autumn air (13 to 21°C, moderate rain) pairs millions of blooming cosmos flowers at Showa Kinen Park with peak autumn gastronomy and onsen soaking.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Four million pink, yellow, and white cosmos flowers blanket Showa Kinen Park's hills throughout October, while Shokubo celebrates peak matsutake mushrooms and autumn harvest delicacies.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Showa Kinen Park Autumn Cosmos Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll sweeping hills of blooming cosmos flowers in comfortable 20°C autumn sunshine."
+        },
+        {
+          "title": "Peak Autumn Matsutake Counter Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in 12 seasonal Artisan Cuisine courses paired with rare Japanese wines and sake."
+        }
+      ],
+      "insiderTip": "October offers the ideal balance of crisp private-onsen evenings, vibrant flowers, and calmer crowds than November."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (8 to 16°C, low rain) ignite Showa Kinen Park's famous twin golden ginkgo avenues and illuminated Japanese maple garden right near the auberge.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Showa Kinen Park's 200-meter Canal Ginkgo Avenue and Japanese Garden transform into one of Tokyo's most breathtaking autumn spectacles—complete with evening 'Autumn Night Walk' illuminations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Showa Kinen Park Golden Ginkgo & Night Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath glowing golden ginkgo canopies and illuminated crimson maples just 10 minutes away."
+        },
+        {
+          "title": "Autumn Onsen & Kaiseki Immersion",
+          "scope": "on-property",
+          "detail": "Return from crisp foliage walks to a steaming private hot spring and 12-course dinner."
+        }
+      ],
+      "insiderTip": "Reserve mid-to-late November stays 3 to 4 months ahead, and visit Showa Kinen Park's ginkgo avenue at 9:30 AM opening to beat crowds."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny winter days (2 to 11°C, low rain) bring MICHELIN Key celebration perks (through Dec 21) and Year-End Special Offerings alongside crisp private-onsen luxury.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Through December 21, 2026, Auberge Tokito celebrates its second consecutive MICHELIN Key with a complimentary first drink at dinner and in-room fruit and cookie platters, followed by Year-End Special Offerings starting December 24.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating Our Michelin Key Recognition",
+          "startDate": "2026-10-01",
+          "endDate": "2026-12-21",
+          "note": "On-property complimentary dinner drink and in-room fruit and cookie platter for staying guests."
+        },
+        {
+          "title": "Year-End & New Year Special Offerings",
+          "startDate": "2026-12-24",
+          "endDate": "2027-01-04",
+          "note": "On-property celebratory 9- or 12-course winter dinner at Shokubo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MICHELIN Key Celebration Dinner & Stay",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary celebratory perks and winter Artisan Cuisine before December 21."
+        },
+        {
+          "title": "Crisp Winter Onsen & Sabo Tea Ritual",
+          "scope": "on-property",
+          "detail": "Warm up in your private natural hot spring after strolling Tachikawa's quiet winter streets."
+        }
+      ],
+      "insiderTip": "Target December 10–21 to enjoy the MICHELIN Key celebration perks at calmer rates before December 24–31 holiday pricing."
+    }
+  }
+}

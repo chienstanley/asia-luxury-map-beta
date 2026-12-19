@@ -1,0 +1,514 @@
+{
+  "hotelId": 57,
+  "hotelName": "大阪灣格蘭王子大飯店 (Grand Prince Hotel Osaka Bay)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "原大阪凱悅酒店已於 2023 年更名為大阪灣格蘭王子大飯店（並於 2026 年 12 月起全面由西武王子酒店集團單一營運），這座位於南港的都會海灣度假飯店擁有寬敞客房與迷人海風，前往日本環球影城與大阪海遊館極為便捷。春秋兩季坐擁最澄澈的大阪灣景致，盛夏則開放招牌戶外度假泳池。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）帶來靜謐大阪灣夕陽，惟戶外泳池冬季關閉，且鄰近教堂拆除工程持續至 2027 年 3 月。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "澄澈冬日空氣可遠眺淡路島與神戶海岸，館內 The Cafe 推出新年冬季自助餐，鄰近海遊館亦正舉辦冬季點燈活動。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於向東北 25 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Basilico 義式冬日窯烤晚宴",
+          "scope": "on-property",
+          "detail": "於招牌義式小酒館享用柴火窯烤披薩、季節義大利麵與醇厚紅酒暖身。"
+        },
+        {
+          "title": "室內溫水泳池與乾蒸桑拿休憩",
+          "scope": "on-property",
+          "detail": "窗外港灣寒風吹拂之際，於室內溫水泳池與桑拿悠然放鬆。"
+        },
+        {
+          "title": "大阪海遊館晨間靜謐參訪",
+          "scope": "nearby-cultural",
+          "detail": "搭車 10 分鐘抵達天保山，以極少排隊人潮近距離觀賞鯨鯊與環太平洋海洋生態。"
+        }
+      ],
+      "insiderTip": "請留意毗鄰的原婚禮教堂（Le Salon Blanc）拆除工程將持續至 2027 年 3 月，建議指定遠離地面工程的高樓層海景客房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的港灣天氣（3至10°C，降雨偏低）房價極具吸引力，館內草莓甜點自助餐正夯，鄰近教堂拆除工程仍進行中。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Lobby Lounge 的冬季草莓甜點自助餐深受在地港灣居民喜愛，搭乘地鐵中央線 25 分鐘即可輕鬆直達大阪城梅林。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於向東北 25 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lobby Lounge 季節限定草莓甜點自助餐",
+          "scope": "on-property",
+          "detail": "於挑高氣派的中庭大廳，盡享豐盛日本冬草莓與各式精緻甜點。"
+        },
+        {
+          "title": "咲洲宇宙塔展望台冬日夕陽全景",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘登上 55 樓展望台，飽覽澄澈無霧的大阪灣與神戶港日落。"
+        },
+        {
+          "title": "免費直達接駁巴士前往 JR 大阪站",
+          "scope": "on-property",
+          "detail": "善用飯店 25 分鐘直達梅田的免費接駁巴士，輕鬆展開市區購物與美術館巡禮。"
+        }
+      ],
+      "insiderTip": "推薦預訂高樓層行政客房（Club Room），坐擁大阪灣全景並於行政酒廊享有免費傍晚雞尾酒。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）結合港灣暖陽、大阪大相撲春場所與日本環球影城春假熱潮。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "大阪大相撲春場所於難波熱血舉行 15 天，天保山公園春花綻放，鄰近租地拆除工程亦於 3 月 31 日正式完工。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向東北 25 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大相撲春場所觀賽專程之旅",
+          "scope": "concierge-access",
+          "detail": "搭計程車或地鐵 25 分鐘前往難波 Edion Arena，觀賞大阪年度三月相撲盛事。"
+        },
+        {
+          "title": "日本環球影城早鳥直達體驗",
+          "scope": "nearby-cultural",
+          "detail": "搭乘港灣直達接駁車或 15 分鐘計程車，搶在春假人潮湧現前率先入園。"
+        },
+        {
+          "title": "The Cafe 春季海鮮自助饗宴",
+          "scope": "on-property",
+          "detail": "於明亮面庭園的全日餐廳中，盡享關西春季時令佳餚。"
+        }
+      ],
+      "insiderTip": "春假期間前往日本環球影城與 JR 大阪站的免費接駁車極易客滿，辦理入住時請務必先確認班次與預約規定。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至20°C，降雨適中）提供舒爽港灣海風與寬敞客房，完美避開市中心賞櫻擁擠人潮。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "鄰近天保山公園與大阪城公園櫻花盛放，搭乘地鐵中央線亦可輕鬆直達四月中旬開放的大阪造幣局八重櫻大道。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向東北 25 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "天保山公園賞櫻與聖瑪麗亞號海灣遊船",
+          "scope": "nearby-cultural",
+          "detail": "漫步港灣櫻花樹下，再搭乘帆船造型觀光船暢遊大阪港。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘中央線向東直達，於四月中旬細賞逾 130 種珍稀重瓣櫻花。"
+        },
+        {
+          "title": "Basilico 港灣日落義式晚宴",
+          "scope": "on-property",
+          "detail": "結束熱鬧的市區賞櫻行程後，回到靜謐南港水岸悠閒享用道地義式料理。"
+        }
+      ],
+      "insiderTip": "四月賞櫻旺季入住這座海灣度假飯店，不僅空間遠比梅田或難波市中心寬敞，整體步調亦更為從容。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的日子（16至25°C，降雨適中）在黃金週過後最適合海濱散步與神戶近郊一日遊。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫暖海風拂過南港野鳥園與舞洲海濱公園的粉蝶花海（至五月初），飯店屋頂燒烤亦正為夏季節目暖身。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向東北 25 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "南港野鳥園晨間濕地散步",
+          "scope": "nearby-cultural",
+          "detail": "距離飯店僅數分鐘路程，沿著靜謐港灣濕地觀察春季候鳥。"
+        },
+        {
+          "title": "神戶港灣樂園與灘五鄉清酒巡禮",
+          "scope": "concierge-access",
+          "detail": "沿著海灣公路向西兜風，探訪神戶歷史清酒藏與浪漫港灣。"
+        },
+        {
+          "title": "Lobby Lounge 陽光中庭下午茶",
+          "scope": "on-property",
+          "detail": "在陽光灑落的中庭大廳，品嚐季節抹茶與初夏水果甜點。"
+        }
+      ],
+      "insiderTip": "避開五月初黃金週（Intex Osaka 展會與環球影城人潮高峰），五月中下旬格外清幽愜意。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季陣雨與濕氣（20至28°C，降雨偏高）影響港灣散步，重心轉往室內泳池與海遊館。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "位於飯店東南方僅 20 分鐘車程的住吉大社，將於 6 月 14 日舉辦伴隨傳統舞蹈的「御田植神事」。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "泰特不列顛美術館透納特展於大阪中之島美術館的最終展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "住吉大社御田植神事傳統祭典",
+          "scope": "nearby-cultural",
+          "detail": "於 6 月 14 日向東南短程出發，見證流傳數百年的神道農耕祈福儀式。"
+        },
+        {
+          "title": "雨日室內溫水泳池與健身休憩",
+          "scope": "on-property",
+          "detail": "望著梅雨灑落大阪灣，於室內溫水泳池暢遊並在桑拿中徹底放鬆。"
+        },
+        {
+          "title": "大阪海遊館全室內海洋探索",
+          "scope": "nearby-cultural",
+          "detail": "於雨日午後全程在室內欣賞世界最大級別之一的水族館巨型水槽。"
+        }
+      ],
+      "insiderTip": "請留意戶外度假泳池至七月方才開放；六月訂房前可先查詢鄰近 Intex Osaka 展覽檔期以避開商展大廳人潮。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱盛夏（24至32°C，降雨偏高）使市區觀光吃力，但飯店招牌戶外花園泳池與屋頂燒烤正式開張。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "寬闊的戶外花園泳池與夜間屋頂涼亭燒烤（Rooftop Pergola BBQ）迎來盛夏開幕，市中心亦於 7 月 24 至 25 日迎來天神祭。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "戶外度假泳池與池畔涼亭休憩",
+          "scope": "on-property",
+          "detail": "在大阪極為罕見的綠意環繞戶外酒店度假泳池中盡情消暑。"
+        },
+        {
+          "title": "夜間屋頂涼亭海風燒烤（Rooftop Pergola BBQ）",
+          "scope": "on-property",
+          "detail": "日落後於屋頂露台迎著海風，大啖炭烤肉品與冰鎮生啤酒。"
+        },
+        {
+          "title": "天神祭船渡御專程觀賞",
+          "scope": "concierge-access",
+          "detail": "於 7 月 25 日前往大阪市中心，感受經典的燈火船隊遊行與奉納煙火。"
+        }
+      ],
+      "insiderTip": "七月週末在地家庭紛紛前來度假，戶外泳池涼亭與屋頂燒烤席位請務必提前預約。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷暑（25至34°C，降雨適中）與颱風風險使度假泳池、港灣海風與夜間水岸餐飲成為主角。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "夏夜泳池、屋頂燒烤與盂蘭盆節家庭度假讓港灣洋溢活力，八月初浪速淀川煙火大會亦點亮大阪夜空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夜間星光泳池與港灣微醺飲品",
+          "scope": "on-property",
+          "detail": "避開日間強烈紫外線，於日落後在璀璨泳池燈光下悠然夜泳。"
+        },
+        {
+          "title": "The Cafe 盛夏海鮮全日自助饗宴",
+          "scope": "on-property",
+          "detail": "在沁涼冷氣中享用冰鎮夏季開胃菜、現烤佳餚與熱帶水果甜點。"
+        },
+        {
+          "title": "GLION Museum 紅磚老爺車博物館參訪",
+          "scope": "nearby-cultural",
+          "detail": "前往 10 分鐘車程外的大阪港百年紅磚倉庫，在室內細賞珍稀古董名車。"
+        }
+      ],
+      "insiderTip": "八月下旬請保留彈性行程，以防颱風暫時關閉戶外泳池或影響港灣渡輪班次。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）漸轉為舒爽港灣秋夜，戶外泳池亦結束夏季營運。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭於大阪南部熱血狂飆，館內亦同步推出秋季栗子與豐收主題自助饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "岸和田地車祭專程之旅",
+          "scope": "concierge-access",
+          "detail": "沿大阪灣南下岸和田，親身感受巨型木造山車高速甩尾的震撼。"
+        },
+        {
+          "title": "Basilico 初秋義式野菇晚宴",
+          "scope": "on-property",
+          "detail": "隨著暑氣消退，細品秋季野菇義大利麵與柴火窯烤料理。"
+        },
+        {
+          "title": "ATC 港灣木棧道日落漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘至水岸木棧平台，欣賞初秋如火燃燒的大阪灣夕陽。"
+        }
+      ],
+      "insiderTip": "戶外泳池通常於九月初結束開放；銀週過後的九月下旬房價平緩，港灣氣氛極為寧靜。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合海濱散步、堺市工藝巡禮與環球影城萬聖節。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "澄澈秋空映襯壯麗大阪灣日落，鄰近日本環球影城萬聖驚魂夜吸引大批人潮，館內 The Cafe 秋收自助餐亦正值巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "堺市傳統廚刀與千利休茶道遺產之旅",
+          "scope": "concierge-access",
+          "detail": "向南驅車 20 分鐘探訪歷史名城堺市，拜訪打刀職人與千利休茶道文化館。"
+        },
+        {
+          "title": "The Cafe 秋收海味自助晚宴",
+          "scope": "on-property",
+          "detail": "盡享當季北海道海鮮、秋季野菇與香甜栗子甜點。"
+        },
+        {
+          "title": "行政酒廊海景暮色小酌",
+          "scope": "on-property",
+          "detail": "於飯店最高樓層酒廊俯瞰港灣燈火，享受清朗十月暮色。"
+        }
+      ],
+      "insiderTip": "若計畫於十月萬聖節週末前往日本環球影城，請務必提早預約飯店免費接駁巴士或計程車。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）帶來澄澈港灣全景，並可輕鬆串聯大阪市區巔峰紅葉。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬大阪城公園與御堂筋金黃銀杏步入巔峰，御堂筋彩燈（11月3日至12月31日）與天保山冬季燈飾亦點亮夜空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大阪城與御堂筋賞楓一日遊",
+          "scope": "nearby-cultural",
+          "detail": "自鄰近宇宙廣場站搭乘地鐵中央線直達大阪城，飽覽火紅楓葉與金黃銀杏。"
+        },
+        {
+          "title": "天保山大摩天輪與港灣夜景",
+          "scope": "nearby-cultural",
+          "detail": "居高臨下欣賞璀璨秋夜下的大阪灣與明石海峽大橋燈火。"
+        },
+        {
+          "title": "Basilico 秋季北義美酒與手工麵佐餐",
+          "scope": "on-property",
+          "detail": "結束清涼十一月觀光後，以濃郁暖心的北義秋季經典料理收尾。"
+        }
+      ],
+      "insiderTip": "在十一月賞楓高峰週，大阪灣格蘭王子大飯店往往比梅田核心區酒店保有更充裕的空房與CP 值。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）閃耀著節慶港灣自助餐與海遊館點燈，惟戶外泳池冬季關閉。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "鄰近天保山港灣點亮海遊館冬季燈海，飯店亦於 2026 年 12 月 1 日起全面邁入西武王子酒店集團管理，推出豐盛節慶自助饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Cafe 節慶聖誕與歲末自助饗宴",
+          "scope": "on-property",
+          "detail": "於宏偉中庭大廳以爐烤牛肉、冬季鮮蟹與節慶蛋糕歡慶聖誕與跨年。"
+        },
+        {
+          "title": "海遊館冬季燈海港濱漫步",
+          "scope": "nearby-cultural",
+          "detail": "入夜後漫步天保山水岸，欣賞發光的海洋主題燈光雕塑。"
+        },
+        {
+          "title": "歲末桑拿與室內溫水泳池身心重啟",
+          "scope": "on-property",
+          "detail": "於溫暖室內泳池與乾蒸桑拿中，徹底釋放十二月假期的旅途疲憊。"
+        }
+      ],
+      "insiderTip": "跨年夜與元旦期間港灣周邊交通易受假期影響，請提前確認往返 JR 大阪站的接駁巴士時刻表。"
+    }
+  }
+}

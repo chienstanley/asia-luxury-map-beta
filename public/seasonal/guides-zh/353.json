@@ -1,0 +1,506 @@
+{
+  "hotelId": 353,
+  "hotelName": "台北遠東香格里拉 (Shangri-La Far Eastern, Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "高聳於大安區敦化南路林蔭大道 43 層樓高空，台北遠東香格里拉以全台最高 43 樓頂樓恆溫戶外泳池直望台北 101 聞名國際，並匯聚米其林推薦粵菜「香宮」果木烤鴨、39 樓高空「醉月樓」上海秋蟹與小籠包，以及 38 樓「馬可波羅酒廊」經典 101 求婚窗景。步出門外即達安和路亞洲五十大酒吧聚落、臨江（通化）夜市與大安森林公園，秋冬與跨年煙火夜更是全城最具指標性的雲端據點。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬晨微寒薄霧（13°C–19°C、中等降雨），在全台最高 43 樓恆溫泳池霧中晨泳直望台北 101，配 39 樓醉月樓醃篤鮮暖湯極致迷人。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月低雲輕拂台北 101 塔尖，讓遠東香格里拉的高空視角充滿電影張力：清晨躍入 43 樓 28°C 恆溫頂樓泳池看熱霧飄向敦南天際，入夜再於 39 樓醉月樓品嚐濃郁乳白醃篤鮮與香宮現片果木烤鴨，暖意十足。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全台最高 43 樓恆溫頂樓泳池冬霧晨泳直望台北 101",
+          "scope": "on-property",
+          "detail": "置身距地面 150 公尺的高空溫水之中，看 14°C 冷空氣化出繚繞白霧映襯近在眼前的台北 101。"
+        },
+        {
+          "title": "39 樓醉月樓冬令上海醃篤鮮與手摺蟹粉小籠包高空午宴",
+          "scope": "on-property",
+          "detail": "在台北最高江浙餐廳飽覽雲霧山景，品味金華火腿慢煨冬筍老湯與道地上海名點。"
+        },
+        {
+          "title": "步行 7 分鐘大安安和路亞洲五十大隱密酒吧微醺地圖",
+          "scope": "nearby-cultural",
+          "detail": "深入台北頂級調酒核心街區，推開低調門扉細品以台灣茶葉與水果演繹的世界級雞尾酒。"
+        }
+      ],
+      "insiderTip": "強烈建議預訂 34 至 36 樓面向台北 101 的「豪華閣（Horizon Club）」客房，36 樓貴賓廊的夕陽 101 景觀與傍晚香檳時光完全不輸付費觀景台。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "新春熱鬧（14°C–20°C、中等降雨），香宮新春果木烤鴨宴、鄰近世貿台北國際書展與大安森林公園早春櫻花杜鵑齊綻。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "二月洋溢宋代美學與喜慶紅燈交織的東方年味：米其林推薦香宮端出賀歲粵式名菜與果木烤鴨，車程 8 分鐘即達台北國際書展，而鄰近大安森林公園與永康街也開始綻放粉紅山櫻與早春杜鵑。",
+      "oneTimeEvents": [
+        {
+          "title": "香宮新春團圓宴與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "香宮招牌果木烤鴨與年節合菜務必提早數週預約。"
+        },
+        {
+          "title": "2027 台北國際書展（世貿一館）",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "距敦化南路僅 8 分鐘車程，逛展與高空休憩輕鬆銜接。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "米其林推薦「香宮」招牌果木片皮鴨與黑松露蝦餃皇",
+          "scope": "on-property",
+          "detail": "欣賞主廚桌邊現片油亮酥脆的蘋果木烤鴨，佐以精緻粵式點心與新春蘿蔔糕。"
+        },
+        {
+          "title": "38 樓馬可波羅酒廊「全台最美 101 窗景」冬草莓午茶",
+          "scope": "on-property",
+          "detail": "預約被譽為台北夢幻求婚聖地的絕佳轉角窗座，從午後暖陽一路看到台北 101 華燈初上。"
+        },
+        {
+          "title": "大安森林公園賞早春花木與永康街老字號牛肉麵、茶陶散策",
+          "scope": "nearby-cultural",
+          "detail": "步行 15 分鐘穿梭公園生態池，深入永康街品嚐蔥抓餅、紅燒牛肉麵並選購台灣職人茶器。"
+        }
+      ],
+      "insiderTip": "38 樓馬可波羅酒廊正對台北 101 的傳奇轉角窗座極度搶手，務必至少提前兩週致電指名預留。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春風舒爽（16°C–22°C、中等降雨），大安森林公園與台大椰林大道迎來盛大「台北杜鵑花季」，夜晚步行 8 分鐘大啖臨江夜市名攤。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月是大安區專屬的花事盛典：「台北杜鵑花季」將大安森林公園與 10 分鐘車程外的台灣大學 1928 年紅磚椰林大道鋪滿粉白桃紅花毯；入夜則可輕鬆步行至在地人最愛的臨江（通化）夜市大啖米其林冰火湯圓。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北杜鵑花季：大安森林公園與台灣大學百年椰林大道漫遊",
+          "scope": "nearby-cultural",
+          "detail": "漫步數十萬株台北市花杜鵑盛開的林蔭校園與公園步道，感受濃郁書香春意。"
+        },
+        {
+          "title": "ibuki 日本料理春季櫻鯛懷石與頂級鐵板燒",
+          "scope": "on-property",
+          "detail": "品嚐主廚以京料理手法詮釋三月旬魚櫻鯛、嫩春筍與日本和牛的雅致春宴。"
+        },
+        {
+          "title": "步行 8 分鐘臨江（通化）夜市米其林必比登老饕路線",
+          "scope": "nearby-cultural",
+          "detail": "深入在地居民廚房，必吃御品元桂花冰火湯圓、紅花麻辣鹽水雞與暖心麻油雞。"
+        }
+      ],
+      "insiderTip": "步行 8 分鐘到臨江夜市千萬別錯過獲米其林必比登肯定的「御品元冰火湯圓」——剛煮好的滾燙手作芝麻湯圓鋪在桂花清冰上，冰火交融令人驚豔。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖春宜人（19°C–26°C、中等降雨），大安森林公園生態池竟出現難得一見的「台北市區野生螢火蟲」，配 38 樓高空義宴完美無比。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月在大安區見證全台最動人的生態奇蹟——經過長年復育，每晚 18:45 至 20:00 大安森林公園生態水池畔閃耀著點點野生螢火蟲！白天順逛建國假日花市蘭花海，晚上回 38 樓馬可波羅享高空春宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大安森林公園黃昏「都市野生螢火蟲」生態奇觀散步",
+          "scope": "nearby-cultural",
+          "detail": "在繁華台北市心見證螢火蟲穿梭水岸荷花池的驚喜畫面，感受台北獨有的自然與都會共生。"
+        },
+        {
+          "title": "38 樓馬可波羅義大利餐廳春季白蘆筍高空晚宴",
+          "scope": "on-property",
+          "detail": "在 38 樓萬家燈火包圍下品味手工番紅花燉飯、春季白蘆筍與北義精選紅白酒。"
+        },
+        {
+          "title": "週末限定建國假日花市台灣蝴蝶蘭與玉市文化尋寶",
+          "scope": "nearby-cultural",
+          "detail": "步行 10 分鐘走入高架橋下綿延數百公尺的台北週末花海與古玉工藝市集。"
+        }
+      ],
+      "insiderTip": "建國假日花市與玉市僅於週六、週日營業，週日上午 10:00 前去逛花況最鮮豔且氣溫最舒爽。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨煙嵐（22°C–29°C、高降雨）為 40 樓日本資生堂海外首座 Qi Spa 與 38 樓觀雲品酒營造絕佳高空氛圍，順訪青田街日式老屋。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月梅雨為 43 層雲端視野披上戲劇雲霧——坐在 40 樓日本資生堂海外首座 Qi Spa 體驗東方氣絡按摩，或鑽進 12 分鐘外的青田街 1930 年代日式木造教授宿舍老屋品茶聽雨，詩意滿分。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "40 樓資生堂 Qi Spa 氣絡平衡療程與高空聽雨三溫暖",
+          "scope": "on-property",
+          "detail": "體驗結合日式指壓與頂級保養的專屬護膚舒壓，窗外正是雲霧繚繞的台北盆地。"
+        },
+        {
+          "title": "39 樓醉月樓初夏鮮嫩綠竹筍與花雕醉蝦高空午宴",
+          "scope": "on-property",
+          "detail": "品嚐清甜爽脆的五月綠竹筍沙拉與經典冷盤，佐以高空煙雨遠景。"
+        },
+        {
+          "title": "青田街 1930 年代日式檜木老屋茶室與台北當代藝博會",
+          "scope": "nearby-cultural",
+          "detail": "在老樹掩映的百年檜木老宅（如青田七六）避雨品茗，順遊南港國際藝術博覽會。"
+        }
+      ],
+      "insiderTip": "參訪青田街歷史木造古蹟茶屋（如青田七六）為保護百年檜木地板皆須脫鞋且穿著襪子，雨天外出別忘了多備一雙襪子。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "初夏濕熱（25°C–32°C、高降雨），但 43 樓高空微風泳池與香宮、醉月樓雙派系奢華端午粽令人消暑解饞，館內直通遠企購物中心。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "六月暑熱讓 150 公尺高空的 43 樓戶外泳池成為台北最拉風的夏日晚風泳點；端午期間館內香宮（粵式）與醉月樓（滬式）同步獻上名廚手工名粽，足不出戶還能從大廳直通遠企購物中心吹冷氣。",
+      "oneTimeEvents": [
+        {
+          "title": "香宮與醉月樓端午雙派名粽季及基隆河龍舟賽",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "一次品味粵式烤鴨鮑魚粽與滬式紅豆／五花肉湖州粽兩大流派。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "17:30 黃金時刻 43 樓頂樓泳池高空涼風暢遊",
+          "scope": "on-property",
+          "detail": "遠離路面柏油熱氣，在高空微風中迎著金紅夕陽欣賞台北 101 與象山稜線。"
+        },
+        {
+          "title": "香宮粵式裹蒸粽與醉月樓湖州鮮肉粽端午雙味賞味",
+          "scope": "on-property",
+          "detail": "一次領略廣東與上海兩大頂級中菜名廳對端午粽藝的極致詮釋。"
+        },
+        {
+          "title": "零日曬室內直通遠企購物中心與 city'super 精品超市",
+          "scope": "on-property",
+          "detail": "2 分鐘直達商場採購當季台灣頂級愛文芒果、伴手禮或設計師品牌，完全不畏午後暴雨。"
+        }
+      ],
+      "insiderTip": "飯店與遠企購物中心無縫室內連通，六月雨季臨時想買台灣鮮果、日系甜點或雨具都極為便利。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏炙熱（26°C–34°C、高降雨），白晝享受館內五廳美饌與水療避暑，傍晚轉戰象山 101 夕照與安和路深夜調酒。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月台北白晝火傘高張，最適合白天在遠東 Café 芒果甜點季、ibuki 涼感懷石與 Qi Spa 悠閒度過，傍晚 17:30 搭 10 分鐘計程車登象山拍下台北 101 經典日落明信片，入夜直奔安和路調酒吧。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "ibuki 盛夏涼感京懷石：冰鎮素麵、現流刺身與愛文芒果冰沙",
+          "scope": "on-property",
+          "detail": "以清涼雅致的夏日日式料理在 34°C 酷暑中徹底喚醒食慾。"
+        },
+        {
+          "title": "17:30 象山親山步道日落藍調拍攝台北 101 經典全景",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘抵登山口，僅需 20 分鐘石階即可站上全台北最負盛名的暮色觀景台。"
+        },
+        {
+          "title": "38 樓馬可波羅酒廊夏夜百香烏龍調酒與霓虹天際線",
+          "scope": "on-property",
+          "detail": "在高空清涼沙龍品飲融入台灣夏果的創意雞尾酒，飽覽台北燦爛夜色。"
+        }
+      ],
+      "insiderTip": "七月 43 樓露天高空紫外線極強，泳池戲水請鎖定上午 9:30 前或傍晚 17:00 後，既防曬又享絕美光線。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "高溫與颱風觀察期（26°C–34°C、高降雨），38 樓馬可波羅七夕 101 夜景浪漫無敵，40 樓室內水療更可壯觀賞風雨雲海。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月七夕情人節讓 38 樓馬可波羅酒廊的台北 101 窗景成為全城最搶手浪漫席次；遇午後雷雨時，坐在 40 樓落地窗按摩池看雷雨雲牆掃過南台北群山，亦是無可比擬的高空奇景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "38 樓馬可波羅七夕情人節五道式義宴與 101 夜景香檳夜",
+          "scope": "on-property",
+          "detail": "在台北最具浪漫傳奇色彩的高空窗畔舉杯慶祝七夕佳節。"
+        },
+        {
+          "title": "40 樓高空健身中心、三溫暖與落地窗按摩池觀雲賞雨",
+          "scope": "on-property",
+          "detail": "即便午後雷雨傾盆，依舊能在溫熱水療池裡居高臨下欣賞大安區林蔭風雲變幻。"
+        },
+        {
+          "title": "晴朗早晨貓空水晶纜車與木柵鐵觀音山間茶坊",
+          "scope": "concierge-access",
+          "detail": "車程 20 分鐘南赴貓空品嚐炭焙木柵鐵觀音，在涼爽山風中俯瞰台北盆地。"
+        }
+      ],
+      "insiderTip": "八月若逢雷陣雨或颱風警報，43 樓露天泳池將基於安全暫時關閉，但 40 樓室內三溫暖、按摩池與 Qi Spa 均照常優雅服務。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "暑氣消退（24°C–31°C、中等降雨），43 樓高空直視明月伴隨台北 101 升起，搭配醉月樓蘇式與粵式月餅韻味絕佳。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月帶來清朗秋夜，從 43 樓頂樓泳池畔或 38 樓酒廊凝望中秋滿月自台北 101 一側緩緩升起美得令人屏息；醉月樓亦搶先暖身推出鮮嫩蟹粉小籠包與桂花拉糕。",
+      "oneTimeEvents": [
+        {
+          "title": "43 樓與 38 樓雲端中秋明月伴台北 101 賞月夜",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "於全台最高戶外泳池畔或馬可波羅酒廊細品中秋月餅與高空月景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雲端中秋賞月夜：馬可波羅香檳佐香格里拉經典月餅",
+          "scope": "on-property",
+          "detail": "在清朗九月高空與摯愛共賞滿月與台北 101 同框的絕美夜景。"
+        },
+        {
+          "title": "39 樓醉月樓初秋蟹粉小籠包、東坡肉與桂花拉糕",
+          "scope": "on-property",
+          "detail": "品嚐主廚細火慢燉的經典本幫紅燒肉與滿口濃郁鮮香的手工蟹粉點心。"
+        },
+        {
+          "title": "敦化南路林蔭大道與仁愛圓環秋風藝廊散步",
+          "scope": "nearby-cultural",
+          "detail": "在舒爽初秋晚風裡漫步台北最優雅的林蔭大道，發掘獨立畫廊與老牌書店。"
+        }
+      ],
+      "insiderTip": "訂房可優先挑選 28 至 38 樓的「雅仕尊榮客房（面 101）」——經典弧形觀景落地窗把信義天際線與南山綠意盡收眼底。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C、中等降雨），39 樓醉月樓正統上海大閘蟹盛宴開跑，距 Art Taipei 台北藝博會僅 8 分鐘車程。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月是老饕為 39 樓醉月樓傾倒的黃金季節——以紫蘇葉清蒸的正宗上海大閘蟹、蟹粉獅子頭佐溫熱花雕與薑茶香氣四溢，搭配車程僅 8 分鐘的 Art Taipei 台北國際藝術博覽會與澄淨秋空，完美無瑕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "39 樓醉月樓年度盛事：正統上海大閘蟹與溫熱陳年花雕蟹宴",
+          "scope": "on-property",
+          "detail": "在台北最高江浙餐廳細品金黃飽滿的十月蟹膏、蟹粉獅子頭與清蒸大閘蟹。"
+        },
+        {
+          "title": "Art Taipei 台北藝博會與信義敦南秋日設計漫遊",
+          "scope": "nearby-cultural",
+          "detail": "短程 8 分鐘直達世貿欣賞亞太頂尖當代藝術博覽會，返程漫步清爽林蔭大道。"
+        },
+        {
+          "title": "36 樓豪華閣與 43 樓清澈秋陽夕照品酒時光",
+          "scope": "on-property",
+          "detail": "欣賞十月毫無霧霾的玫瑰金色晚霞輕撫台北 101 玻璃帷幕。"
+        }
+      ],
+      "insiderTip": "醉月樓十月大閘蟹季節的 39 樓窗邊席次極為搶手，務必至少提前三週預訂以免錯失高空品蟹絕景。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "涼爽乾朗深秋（18°C–24°C、中等降雨），38 樓馬可波羅阿爾巴白松露、大閘蟹巔峰與貓空秋風品茶交織出台北最迷人季節。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月帶來雙重極致味蕾與文化共振：39 樓醉月樓大閘蟹公蟹蟹膏達最綿密高峰，38 樓馬可波羅同步端出義大利白松露料理，而台北城內更熱鬧展開金馬影展與通宵台北白晝之夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "38 樓馬可波羅義大利白松露高空賞味套餐",
+          "scope": "on-property",
+          "detail": "在 38 層雲端品嚐桌邊現刨十一月皮埃蒙特白松露佐手工蛋黃麵與生牛肉塔塔。"
+        },
+        {
+          "title": "貓空水晶纜車深秋涼風與木柵鐵觀音日落茶席",
+          "scope": "concierge-access",
+          "detail": "趁 18°C 清爽秋陽上山啜飲溫潤炭焙鐵觀音，從山嵐高處回望遠方台北 101 剪影。"
+        },
+        {
+          "title": "台北白晝之夜與安和路深夜調酒文化巡禮",
+          "scope": "nearby-cultural",
+          "detail": "體驗全城通宵開放的公共光影藝術，再回到大安巷弄名店喝杯台灣風味調酒。"
+        }
+      ],
+      "insiderTip": "別忘了 43 樓頂樓泳池在 18°C 的十一月依然恆溫 28°C，傍晚日落時分在微涼夜風中看燈火亮起美得令人難忘。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "台北跨年煙火王者據點（15°C–21°C、中等降雨），43 樓頂樓泳池派對與面 101 客房坐享平視台北 101 午夜煙火的無雙震撼。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月迎來台北遠東香格里拉全年最傳奇的高光時刻——12 月 31 日午夜，從全台最高 43 樓頂樓泳池跨年派對、38 樓馬可波羅或面 101 景觀套房直視正對面台北 101 震撼綻放的 360 度煙火瀑布，平視震撼與尊榮感堪稱全城第一。",
+      "oneTimeEvents": [
+        {
+          "title": "43 樓全台最高頂樓泳池與 38 樓馬可波羅台北 101 跨年煙火派對",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "全台北最具指標性的高空平視 101 煙火絕佳視角，常提前 4 至 6 個月全數售罄。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "43 樓雲端泳池跨年香檳派對與平視台北 101 午夜煙火",
+          "scope": "on-property",
+          "detail": "在 150 公尺高空伴著 DJ 音樂與氣泡香檳，無死角震撼迎擊正前方台北 101 跨年大秀。"
+        },
+        {
+          "title": "大廳歐風薑餅城堡與馬可波羅聖誕夜義式盛宴",
+          "scope": "on-property",
+          "detail": "欣賞每年精心打造的溫馨節慶大廳造景，於高空享用傳統聖誕烤肉與義式果乾麵包。"
+        },
+        {
+          "title": "39 樓醉月樓冬至暖身砂鍋與手工芝麻湯圓",
+          "scope": "on-property",
+          "detail": "在 15°C 濕冷台北冬夜大啖濃香砂鍋佳餚與熱呼呼手工湯圓。"
+        }
+      ],
+      "insiderTip": "12 月 31 日面 101 景觀客房通常須連住並提前 5 至 6 個月搶訂；若選在 12 月 5 至 20 日造訪，既享完整耶誕氛圍，房價更親民一半。"
+    }
+  }
+}

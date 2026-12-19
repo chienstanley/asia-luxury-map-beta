@@ -1,0 +1,556 @@
+{
+  "hotelId": 173,
+  "hotelName": "Pangulasian Island Resort",
+  "city": "El Nido",
+  "country": "Philippines",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    6,
+    10
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Known as El Nido's 'Island of the Sun,' One-MICHELIN-Key Pangulasian Island Resort fronts a powdery 750-meter white-sand beach and thriving house coral reef in Palawan's Bacuit Bay. Its 42 contemporary Filipino villas—spanning Beach, Canopy, Pool, and Kalaw Villas—capture both sunrise and sunset vistas, complemented by private island-hopping speedboats to Big Lagoon and Snake Island, a panoramic ridge trail above the bay, and torch-lit barefoot beach dining.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp Amihan breezes (24–30°C) keep Bacuit Bay's towering limestone lagoons calm, sunlit, and crystal-clear for kayaking and reef diving.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January brings postcard-perfect dry sunshine across Bacuit Bay's 45 Jurassic limestone islets. Low humidity makes clifftop forest hikes effortless, while calm sapphire seas let resort speedboats glide into Big Lagoon and Shimizu Island right at opening. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Amihan Dry-Season Lagoon & Sea-Turtle Snorkeling Window",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Clear 15–20m visibility across Bacuit Bay's house reefs with frequent green and hawksbill sea-turtle sightings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Virtually rain-free skies (24–31°C) and mirror-flat lagoons create peak island-hopping, private sandbar picnics, and Palawan hornbill spotting.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February is pure marine perfection in El Nido: cool morning winds die down by midday into liquid-glass turquoise lagoons, ideal for paddling silently through Secret Lagoon and dining barefoot on exposed low-tide sandbars. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Low-Tide Snake Island (Vigan) Sandbar & Starlit Beach Dining Season",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "Calm dry seas expose El Nido's famous S-shaped white sandbar linking islands across crystal knee-deep turquoise water."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "El Nido's driest, glassiest month (25–32°C)—outer Cadlao and Matinloc reef walls reach peak 25m underwater visibility.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "March—including Holy Week (March 21–28, 2027)—delivers Bacuit Bay's calmest seas of the entire calendar, allowing effortless private boat passages out to Matinloc Shrine, Hidden Beach, and outer-wall dive pinnacles teeming with jacks, turtles, and soft corals. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Bacuit Bay Outer-Reef Diving & Hidden Beach Glass-Water Window",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Lowest wind chop of the year opens rare smooth-water swims into outer-facing Hidden Beach and Secret Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Blazing tropical sunshine, bath-warm 29°C emerald lagoons, and vibrant Filipino dry-summer island sunshine peak across April.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "April bathes El Nido's vertical black-marble cliffs in dazzling high-angle light that turns the lagoons electric cyan. It is peak Filipino domestic summer travel season, making private-island sanctuaries priceless havens away from mainland town crowds. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "El Nido Peak Cyan-Lagoon & Private-Island Summer Season",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-30",
+          "note": "High sun maximizes turquoise refraction inside Big Lagoon and Small Lagoon; private island resorts remain serene and uncrowded."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm glassy mornings and fading peak crowds make early-to-mid May an insider's dream before June's southwest winds arrive.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "May holds onto El Nido's radiant dry-season clarity through most of the month while visitor numbers drop sharply after April holidays. Expect calm mornings for kayaking Big Lagoon alone, followed by dramatic rose-gold sunsets as early distant thunderheads gather on the horizon. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Early-May Calm-Sea & Hawksbill Turtle Nesting Season",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-25",
+          "note": "Protected sandy coves across El Nido Managed Resource Protected Area host seasonal sea-turtle nesting monitored by resort eco-rangers."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Habagat rains turn limestone cliffs velvety green, crowds vanish, and sheltered eastern coves remain tranquil for kayaking and forest birding.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "June introduces refreshing tropical showers that paint El Nido's ancient limestone cliffs in lush jungle emerald. While outer western swell picks up occasionally, Bacuit Bay's archipelago shields inner lagoons—letting private-island guests glide into quiet coves with barely another boat in sight. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Green-Season Rainforest Canopy & Palawan Hornbill Activity",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Fruiting fig trees attract endemic Palawan hornbills, hill mynas, and flying squirrels right above the resort trails."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Active Habagat monsoon brings stronger southwest swells and squalls that can pause outer-island boat tours, favoring sheltered cove kayaking and spa seclusion.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July brings moody monsoon mist drifting across vertical karst peaks—evoking a tropical Ha Long Bay. Resort boat captains pivot effortlessly to sheltered leeward lagoons and protected house reefs on calm mornings, while afternoons invite Filipino hilot spa rituals as warm rain sweeps the bay. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Monsoon Leeward-Cove Kayaking & Marine Conservation Talks",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "Resort marine biologists lead intimate coral-nursery briefings and guided reef-ecology walks during quiet low season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak southwest monsoon rainfall makes August El Nido's quietest month—best reserved for dramatic misty karst scenery, slow luxury, and low-season value.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "August sees Bacuit Bay's highest annual precipitation, wrapping El Nido's black limestone spires in theatrical cloud veils. Direct AirSWIFT flights from Manila still operate daily (with occasional weather buffers), rewarding unhurried travelers with near-private access to world-famous islands. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Private-Island Monsoon Wellness & Hilot Healing Window",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "Lowest occupancy of the year brings tranquil spa access, private chef menus, and quiet lagoon mornings between squalls."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Late-Habagat squalls persist alongside vivid emerald landscapes and dramatic twilight skies before winds begin rotating toward dry season.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "September mirrors August's lush misty drama while offering noticeably calmer stretches toward month's end. Protected inner coves allow safe morning swims and sunset paddleboarding, while resort eco-guides spotlight endemic Palawan peacock-pheasants and macaques foraging in fruit-laden forest canopies. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Palawan Endemic Forest Birding & Reef Recovery Season",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Lush wet-season fruiting peaks across Lagen and Pangulasian's primary island forests."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Southwest winds yield rapidly in October, unveiling calm turquoise lagoons, lush rain-washed cliffs, and golden value before November's high season.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "October is El Nido's transition gem: brief passing showers fade into bright glassy afternoons, outer island-hopping routes reopen reliably after mid-month, and the karst islands gleam richer emerald than in dry March. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Post-Monsoon Outer Lagoon & Dive-Wall Reopening",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-31",
+          "note": "Flattening seas restore full access to Matinloc, Cadlao, and Miniloc's iconic lagoons with light shoulder crowds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry Amihan winds settle in (25–31°C), delivering glassy turquoise bays, lush emerald cliffs, and effortless all-day island hopping.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November kicks off El Nido's dry peak at peak visual contrast: sparkling cobalt waters frame emerald-draped limestone spires, sunsets turn fiery amber every evening, and Big Lagoon, Cudugnon Cave, and Cathedral Cave shine without December's festive surge. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Amihan Dry-Season Grand Opening & Clear Sunset Skies",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Northeast breezes usher in crisp dry days, star-filled nights, and mirror-calm lagoon mornings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest tropical evenings (24–30°C), crystalline reefs, and barefoot Filipino island Christmas carols & starlit parol lanterns create holiday magic.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December brings out legendary Filipino island warmth: hand-woven capiz parol star lanterns glow along tropical decks, resort staff serenade guests with heartfelt Christmas carols under clear skies, and dry 30°C days deliver effortless snorkeling and private-beach feasts. Pangulasian's dual sunrise-and-sunset bay exposure lets you step directly off the 750m white beach onto its thriving house reef for sea-turtle swims before sunset drinks at the viewing deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Barefoot Filipino Island Christmas & Starlit Parol Gala",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "Capiz star lanterns, traditional Noche Buena coastal feasts, choral carols by island hosts, and New Year's fireworks over Bacuit Bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "House-Reef Sea Turtle & Giant Clam Snorkel Straight Off the Beach",
+          "scope": "on-property",
+          "detail": "Swim ten meters off Pangulasian's 750m white sandbar to encounter resident green sea turtles, clownfish, and vibrant staghorn corals."
+        },
+        {
+          "title": "Early-Bird Private Speedboat to Big Lagoon & Snake Island",
+          "scope": "concierge-access",
+          "detail": "Launch ahead of El Nido town day-boats to kayak emerald limestone canyons and enjoy a chilled beach picnic on Snake Island."
+        },
+        {
+          "title": "Pangulasian Ridge Trail Sunrise Walk & Torch-Lit Beach Dinner",
+          "scope": "on-property",
+          "detail": "Hike the 20-minute forested ridge for 360-degree Bacuit Bay panoramas, then dine barefoot on grilled Palawan lobster at dusk."
+        }
+      ],
+      "insiderTip": "Book a Pool Villa (only 4 keys) or Beach Villa for instant snorkel access, and reserve AirSWIFT flights from Manila (Lio Airport) concurrently with your resort stay—island boat transfers synchronize seamlessly with arrivals."
+    }
+  }
+}

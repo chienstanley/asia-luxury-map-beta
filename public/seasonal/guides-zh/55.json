@@ -1,0 +1,514 @@
+{
+  "hotelId": 55,
+  "hotelName": "大阪柏典酒店 (Patina Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "正對大阪城公園與古老難波宮跡的大阪柏典酒店，將親自然當代建築美學與遵循七十二候的 P72 餐廳、OJAS 發燒級黑膠聆聽室，以及 1,400 平方公尺生物駭客養生樓層完美融合。公園首排的無遮蔽視野，使其在春日賞櫻與深秋賞楓季展現非凡魅力。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）呈現銳利澄澈的大阪城景致，以及 OJAS 聆聽室的靜謐晨間時光。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "靜謐的大阪城冬日護城河與鄰近大阪城光之饗宴（至二月中旬）環抱酒店，P72 則以呼應一月「小寒」與「大寒」的七十二候菜單溫暖味蕾。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於向西 15 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Listening Room by OJAS 晨間黑膠聆聽",
+          "scope": "on-property",
+          "detail": "於清冽冬日清晨（6:00至10:00，住客免費），沉浸於 Devon Turnbull 手工音響播送的精選黑膠樂音。"
+        },
+        {
+          "title": "Patina Wellness 生物駭客熱療循環",
+          "scope": "on-property",
+          "detail": "透過冷凍療法、高壓氧艙、紅外線桑拿與 20 公尺大阪城景觀泳池，在冬日全面重啟身心能量。"
+        },
+        {
+          "title": "P72 冬季七十二候微季節品鑑",
+          "scope": "on-property",
+          "detail": "體驗呼應日本傳統七十二候的永續關西微季節料理美學。"
+        }
+      ],
+      "insiderTip": "建議指定面朝大阪城的高樓層客房，清晨一睜眼即可欣賞毫無遮蔽的冬日護城河與天守閣日出。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）帶來靜謐奢華氛圍，並可就近直擊大阪城著名的 1,200 株梅林盛開。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "二月中旬起，過街即達的大阪城梅林綻放一片芬芳粉白花海，館內巴斯克直火餐廳 Iñaki 則以柴火美饌溫暖寒夜。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於向西 15 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大阪城梅林晨曦賞梅散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 7:30 直接步入對街公園，搶在日間遊客抵達前獨享逾百種梅樹盛放的清香。"
+        },
+        {
+          "title": "Iñaki 巴斯克柴火直烤晚宴",
+          "scope": "on-property",
+          "detail": "圍坐於充滿張力的開放式廚房，品嚐柴火直烤的巴斯克風味關西海鮮與肉品。"
+        },
+        {
+          "title": "Patina Wellness 紅光與氫氣療癒",
+          "scope": "on-property",
+          "detail": "於四樓全日本最先進的酒店生物駭客養生中心，徹底消除冬日疲憊。"
+        }
+      ],
+      "insiderTip": "若想享有專屬私密黑膠體驗，可預約 The Listening Room by OJAS 午後或晚間（14:00至23:00）的 2 小時包場時段。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春光（6至14°C，降雨適中）迎來大阪城公園初綻早櫻與熱血的大相撲春場所。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬大阪城 3,000 株櫻花陸續吐蕊，與大相撲春場所及 P72 春季七十二候新菜單同步登場。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向西 15 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "馬藺（Barin）春季板前鐵板燒",
+          "scope": "on-property",
+          "detail": "於私密鐵板煎台前，細品主廚現煎的頂級和牛與春季鮮嫩山菜。"
+        },
+        {
+          "title": "大相撲春場所禮賓尊榮觀賽",
+          "scope": "concierge-access",
+          "detail": "安排 Edion Arena 桝席包廂與專車接送，親身參與大阪年度三月相撲盛事。"
+        },
+        {
+          "title": "Sonata Bar 戶外露台日落調酒",
+          "scope": "on-property",
+          "detail": "在漸暖的三月傍晚，俯瞰點燈的大阪城天守閣小酌職人調酒。"
+        }
+      ],
+      "insiderTip": "柏典坐擁大阪最搶手的無遮蔽大阪城櫻花景觀，三月下旬至四月客房請務必提前 5 至 6 個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至20°C，降雨適中）讓您步出大門即可置身大阪城公園 3,000 株滿開櫻花與造幣局花海。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初對街西之丸庭園 300 株櫻花於夜間點亮浪漫夜櫻，向北 10 分鐘車程的大阪造幣局則於四月中旬開放八重櫻大道。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向西 15 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "西之丸庭園晨曦花見散步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分直接跨過馬路，在無人打擾的晨光中拍攝粉櫻映襯大阪城天守閣的經典畫面。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "向北搭車 10 分鐘，漫步於逾 130 種珍稀重瓣櫻花交織的粉色隧道。"
+        },
+        {
+          "title": "Nijiri 茶室春季單品茶席",
+          "scope": "on-property",
+          "detail": "賞櫻空檔於靜謐茶廊中，細品珍稀日本單一產區茗茶與季節和菓子。"
+        }
+      ],
+      "insiderTip": "善用緊鄰大阪城公園的地利之便，準時於上午 9 點開園即步入西之丸庭園，或夜晚悠閒散步欣賞夜櫻。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的日子（16至25°C，降雨適中）在黃金週過後展現蔥鬱大阪城綠意與愜意露台暮色。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "鮮嫩翠綠覆蓋門外的大阪城公園與難波宮跡，P72 亦以「立夏」微季節豐收與清香新茶慶賀初夏。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向西 15 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "空中瑜珈與大阪城景觀泳池冥想",
+          "scope": "on-property",
+          "detail": "俯瞰明媚五月的公園新綠，參與專業引導的身心律動與水中正念課程。"
+        },
+        {
+          "title": "難波宮跡歷史遺址晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "在溫和春日陽光下，漫步緊鄰酒店的七世紀古代皇宮遺址。"
+        },
+        {
+          "title": "Sonata Bar 露台黃金時刻開胃酒",
+          "scope": "on-property",
+          "detail": "於露天露台細品植物系調酒，靜看夕陽餘暉灑滿大阪城石垣。"
+        }
+      ],
+      "insiderTip": "黃金週過後的五月中下旬適合晨間公園慢跑，Sonata 露天露台與 P72 晚宴亦極易預約。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季陣雨與高濕度（20至28°C，降雨偏高）影響公園散步，Patina Wellness 與 OJAS 聆聽室成為絕佳聖殿。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨潤繡球花在大阪城公園綻放，住吉大社於 6 月 14 日舉辦御田植神事；館內輪展當代藝術與生物駭客療程則大放異彩。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "泰特不列顛美術館透納特展於大阪中之島美術館的最終展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Patina Wellness 全日生物駭客與水療重啟",
+          "scope": "on-property",
+          "detail": "將六月雨日午後轉化為身心修復時光，體驗水療池、紅外線桑拿與客製臉部護理。"
+        },
+        {
+          "title": "The Listening Room 雨日黑膠沉浸",
+          "scope": "on-property",
+          "detail": "望著梅雨輕灑大阪城，在手工音響播送的類比爵士與環境音樂中徹底沉澱。"
+        },
+        {
+          "title": "大阪歷史博物館室內文化巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘至隔壁場館，在室內探索等比例重建的古代難波宮殿。"
+        }
+      ],
+      "insiderTip": "善用緊鄰酒店的大阪歷史博物館，在梅雨午後輕鬆安排一場乾爽又引人入勝的文化之旅。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24至32°C，降雨偏高）使日間公園散步吃力，但大阪城北側盛大登場的天神祭極具魅力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）就在酒店向北 10 分鐘的大川盛大展開，高樓層客房視野更有機會遠眺夏夜奉納煙火。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭船渡御與煙火專屬觀賞",
+          "scope": "concierge-access",
+          "detail": "委託柏典生活美學顧問（Essentialists）安排 7 月 25 日河岸專屬觀賞席。"
+        },
+        {
+          "title": "Patina Wellness 零下冷凍療法消暑體驗",
+          "scope": "on-property",
+          "detail": "透過零下冷凍艙療程與沁涼泳池暢遊，瞬間驅散大阪七月酷暑。"
+        },
+        {
+          "title": "P72 盛夏微季節晚宴",
+          "scope": "on-property",
+          "detail": "於沁涼親自然空間中，品嚐冰鎮關西夏蔬、海鰻與清爽自然酒。"
+        }
+      ],
+      "insiderTip": "若為天神祭（7月24日至25日）而來，請提前數月預訂面北客房或套房以爭取遠眺煙火的機會。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至34°C，降雨適中）與颱風風險使館內養生設施、夜間巴斯克直火與深夜黑膠成為首選。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月帶來盂蘭盆節燈火儀式、日本水蜜桃與哈密瓜沁涼甜點，以及 1,400 平方公尺養生樓層的極致避暑聖殿。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "午間大阪城景觀室內泳池與水療避暑",
+          "scope": "on-property",
+          "detail": "無須踏入 34°C 酷暑，在 20 公尺室內泳池暢遊同時俯瞰陽光下的大阪城。"
+        },
+        {
+          "title": "Iñaki 夏夜柴火直烤海味",
+          "scope": "on-property",
+          "detail": "日落後以冰鎮巴斯克查科利（Txakoli）白酒佐配煙燻炭烤季節海鮮。"
+        },
+        {
+          "title": "國立文樂劇場夜間傳統偶戲鑑賞",
+          "scope": "concierge-access",
+          "detail": "向西南搭計程車 10 分鐘，於涼爽劇場內欣賞日本傳統文樂偶戲。"
+        }
+      ],
+      "insiderTip": "八月大阪城公園散步請嚴格安排於上午 8:30 前，其餘時段盡情享受黑膠聆聽室與水療中心。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）漸緩，迎來舒適秋夜與初秋微季節豐收。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭點燃大阪南部熱情，中秋明月倒映大阪城護城河，P72 亦步入初秋豐收菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sonata Bar 中秋賞月露台調酒",
+          "scope": "on-property",
+          "detail": "於露天露台靜賞秋月自點燈的大阪城天守閣後方緩緩升起。"
+        },
+        {
+          "title": "岸和田地車祭專人導覽一日遊",
+          "scope": "concierge-access",
+          "detail": "安排私人專車與在地嚮導，體驗大阪最令人熱血沸騰的木造山車祭典。"
+        },
+        {
+          "title": "駐館藝術家當代藝廊巡禮",
+          "scope": "on-property",
+          "detail": "探索柏典輪換展出的當代藝術企劃與潮流藝術家 Verdy 永續聯名作品。"
+        }
+      ],
+      "insiderTip": "銀週過後的九月下旬房價較為平緩，亦是 Sonata Bar 露台氣溫最宜人的時節。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合公園晨跑、秋季微季節美食與文化探索。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "秋季松茸、栗子與根莖時蔬在 P72 與馬藺大放異彩，大阪城公園廣闊林地亦悄然染上初秋色調。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "P72 秋季微季節品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以野生菇蕈、秋魚與自然動力法葡萄酒，頌讚日本「寒露」與「霜降」時節。"
+        },
+        {
+          "title": "大阪城護城河 5 公里秋日晨跑",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳即可沿著歷史石垣護城河展開清朗舒暢的晨間慢跑。"
+        },
+        {
+          "title": "馬藺（Barin）秋季鐵板燒與清酒佐餐",
+          "scope": "on-property",
+          "detail": "以頂級和牛與關西秋季農產佐配職人清酒品飲組合。"
+        }
+      ],
+      "insiderTip": "十月大阪老饕齊聚，P72 與馬藺的私密板前席位請務必提前 2 至 3 週預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）讓門外大阪城公園綻放極致火紅楓葉與金黃銀杏。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬大阪城公園著名的 300 年金黃銀杏樹與火紅楓葉步入巔峰，並伴隨大阪城光之饗宴（11月20日起）與御堂筋彩燈。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大阪城公園巔峰紅葉漫步",
+          "scope": "nearby-cultural",
+          "detail": "直接過街即可飽覽金黃銀杏大道與火紅楓葉映襯護城河的絕美秋景。"
+        },
+        {
+          "title": "箕面瀑布私人專車賞楓之旅",
+          "scope": "concierge-access",
+          "detail": "由柏典生活美學顧問安排清晨專車北上，深入箕面火紅楓葉峽谷。"
+        },
+        {
+          "title": "賞楓歸來紅外線桑拿與水療暖身",
+          "scope": "on-property",
+          "detail": "於清涼十一月觀光後，在 Patina Wellness 的熱療聖殿徹底回暖。"
+        }
+      ],
+      "insiderTip": "十一月住宿請提前 4 至 6 個月預訂，推薦指定高樓層轉角套房，同時將金黃公園樹海與天守閣盡收眼底。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）因對街大阪城光之饗宴與節慶微季節美饌而閃耀動人。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "大阪城光之饗宴就在對街西之丸庭園浪漫點燈，中之島亦舉辦 OSAKA 光之文藝復興（12月11日至25日），P72 則推出冬至節慶菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大阪城光之饗宴夜色漫步",
+          "scope": "nearby-cultural",
+          "detail": "入夜後跨過馬路，在點燈天守閣映襯下穿梭璀璨花燈裝置藝術。"
+        },
+        {
+          "title": "P72 節慶冬至品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以精緻關西冬季海味與香檳慶賀冬至與歲末佳節。"
+        },
+        {
+          "title": "Sonata Bar 歲末黑膠與威士忌之夜",
+          "scope": "on-property",
+          "detail": "俯瞰冬日燈火通明的大阪夜景，以珍稀日本威士忌向歲末致敬。"
+        }
+      ],
+      "insiderTip": "P72 與 Iñaki 的節慶晚宴請於十一月中旬前預訂；夜間步行前往西之丸庭園賞燈務必注意保暖。"
+    }
+  }
+}

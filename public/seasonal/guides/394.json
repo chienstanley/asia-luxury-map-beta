@@ -1,0 +1,554 @@
+{
+  "hotelId": 394,
+  "hotelName": "The Slate",
+  "city": "Phuket",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Masterminded by visionary architect Bill Bensley as a tribute to Phuket's 19th-century tin-mining boom, The Slate on tranquil Nai Yang Beach fuses raw riveted steel, reclaimed ironwood, and sculptural industrial artistry with lush tropical lagoons. Home to the theatrical raft-accessed Thai temple restaurant Black Ginger and suspended Coqoon Spa nests, it shines in Nov–Apr for Sirinat National Park beach calm and transforms during May–Oct into Phuket's most visually intoxicating design, culinary, and spa playground.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp northeast trade winds flatten Andaman surf into mirror-calm turquoise bays with clear dry-season skies.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "Stroll Thalang Road's pastel Sino-Portuguese shophouses and join Phuket's vibrant late-January Wat Chalong temple fair. Back at The Slate, glide across a torchlit luminescent lagoon on a hand-pulled wooden raft into Bill Bensley's charcoal-black Ayutthaya pavilion for heirloom Phuket crab curry and Moo Hong.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Andaman Glassy Seas & Similan–Surin Open Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Maximum 20m+ underwater visibility across Similan, Surin, Racha, and Phi Phi marine parks under calm northeast trade winds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Black Ginger Raft-Accessed Southern Thai Gastronomy",
+          "scope": "on-property",
+          "detail": "Glide across a torchlit luminescent lagoon on a hand-pulled wooden raft into Bill Bensley's charcoal-black Ayutthaya pavilion for heirloom Phuket crab curry and Moo Hong."
+        },
+        {
+          "title": "Sirinat National Park Coastal Pine Walk & Sea-Turtle Shore",
+          "scope": "concierge-access",
+          "detail": "Step directly onto Nai Yang's calm, reef-protected national park beach—famed for uncrowded January sunsets and natural casuarina shade."
+        },
+        {
+          "title": "Old Phuket Town Peranakan Heritage & Wat Chalong Fair",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Thalang Road's pastel Sino-Portuguese shophouses and join Phuket's vibrant late-January Wat Chalong temple fair."
+        }
+      ],
+      "insiderTip": "Reserve Black Ginger at least 7–10 days ahead in January—arrive 15 minutes early to savor the magical torchlit wooden-raft crossing at dusk."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cloudless dry weather and warm flat tides illuminate Phuket's coastal headlands and coral reefs all month.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Follow Feb 6 Lunar New Year into Old Town's lantern-lined Baba-Peranakan street festival, plus Makha Bucha candlelit rituals Feb 21. Back at The Slate, dine beneath kinetic iron sculptures on dry-aged steaks, local Andaman lobster, and smoky tin-miner signature cocktails during crisp February nights.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Old Town Festival & Baba Peranakan Lunar New Year",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Sino-Portuguese Thalang Road glows with red lanterns, Baba-Nyonya cultural parades, and Makha Bucha temple candlelight on Feb 21."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rivet & Rebar Industrial-Chic Grill & Craft Mixology",
+          "scope": "on-property",
+          "detail": "Dine beneath kinetic iron sculptures on dry-aged steaks, local Andaman lobster, and smoky tin-miner signature cocktails during crisp February nights."
+        },
+        {
+          "title": "Old Phuket Town Tin-Mining Heritage & Lantern Festival",
+          "scope": "concierge-access",
+          "detail": "Trace the real history behind Bill Bensley's design at Chinpracha House and Phuket Mining Museum during February's glowing festival."
+        },
+        {
+          "title": "Phuket Old Town Lantern Festival (Feb 2027) & Makha Bucha (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Follow Feb 6 Lunar New Year into Old Town's lantern-lined Baba-Peranakan street festival, plus Makha Bucha candlelit rituals Feb 21."
+        }
+      ],
+      "insiderTip": "Book a Pearl Bed Suite for iconic Bill Bensley riveted-metal charm, or upgrade to a Private Pool Villa for your own walled garden sanctuary."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Peak dry-season warmth delivers crystalline morning visibility and luminous golden sunsets before summer heat peaks.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Witness dramatic historical light-and-sound pageants honoring Phuket's 1785 heroines paired with Southern Thai cultural bazaars. Back at The Slate, alternate peaceful March mornings beside The Slate's sculptural adults-only infinity pool with direct walks onto shaded Nai Yang Beach.",
+      "oneTimeEvents": [
+        {
+          "title": "Thao Thep Krasattri & Thao Si Sunthon Heroines Festival",
+          "startDate": "2027-03-13",
+          "endDate": "2027-03-15",
+          "note": "Phuket's proudest local historical celebration featuring theatrical light-and-sound performances honoring the island's 1785 heroines."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Adults-Only Pulley Pool & Family Lagoon Serenity",
+          "scope": "on-property",
+          "detail": "Alternate peaceful March mornings beside The Slate's sculptural adults-only infinity pool with direct walks onto shaded Nai Yang Beach."
+        },
+        {
+          "title": "Private Yacht From Ao Po Marina to Phang Nga Bay",
+          "scope": "concierge-access",
+          "detail": "Cross 25 minutes east in calm March weather to glide among Phang Nga's dramatic limestone spires and sea caves."
+        },
+        {
+          "title": "Thao Thep Krasattri & Thao Si Sunthon Heroines Festival (Mid-March)",
+          "scope": "nearby-cultural",
+          "detail": "Witness dramatic historical light-and-sound pageants honoring Phuket's 1785 heroines paired with Southern Thai cultural bazaars."
+        }
+      ],
+      "insiderTip": "Stroll 10 minutes north along Nai Yang Beach in March to watch local fishermen mend nets under Sirinat National Park's towering casuarinas."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest pre-monsoon month; calm glassy mornings invite early swims before late-afternoon heat thunderheads roll in.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Experience morning jasmine-water elder blessings, seasonal Khao Chae royal iced rice, and joyful coastal Songkran water celebrations. Back at The Slate, celebrate April Thai New Year with morning courtyard merit-making before retreating into Coqoon's woven-rattan treetop treatment nest.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Water Blessings & Final Month Before Similan Closure",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Traditional scented water blessings and island Songkran parades—plus the final prime month to dive Similan and Surin before May 15 closure."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songkran Tin-Mine Heritage & Coqoon Spa Cooling Nest",
+          "scope": "on-property",
+          "detail": "Celebrate April Thai New Year with morning courtyard merit-making before retreating into Coqoon's woven-rattan treetop treatment nest."
+        },
+        {
+          "title": "Wat Mongkol Wararam (Wat Nai Yang) Songkran Morning",
+          "scope": "concierge-access",
+          "detail": "Join local northern-Phuket families at the historic temple minutes from The Slate for authentic, joyful April water blessings."
+        },
+        {
+          "title": "Songkran Water Blessings & Khao Chae Season (Apr 13–15, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Experience morning jasmine-water elder blessings, seasonal Khao Chae royal iced rice, and joyful coastal Songkran water celebrations."
+        }
+      ],
+      "insiderTip": "Because The Slate sits just 10 minutes from Phuket Airport, it is the smartest luxury landing or departure stop during busy April Songkran travel weeks."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Southwest monsoon arrives mid-month, bringing refreshing afternoon showers, west-coast surf swells, and May 15 outer marine park closures.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Observe candlelit temple walks on Visakha Bucha and sea-gypsy elders floating their ceremonial wooden vessel on the sixth full moon. Back at The Slate, when May showers turn the iron-and-jungle gardens iridescent, immerse in signature Bespoke Tin-Miner deep massages inside suspended canopy pods.",
+      "oneTimeEvents": [
+        {
+          "title": "Similan & Surin National Marine Parks Seasonal Closure Begins",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
+          "note": "Thailand's Department of National Parks closes Similan and Surin Islands annually for reef regeneration during southwest monsoon swells; sheltered Phang Nga Bay remains open."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Coqoon Spa Monsoon Herbal Rituals & Sound Bathing",
+          "scope": "on-property",
+          "detail": "When May showers turn the iron-and-jungle gardens iridescent, immerse in signature Bespoke Tin-Miner deep massages inside suspended canopy pods."
+        },
+        {
+          "title": "Sheltered Phang Nga Bay & Khao Phra Thaeo Rainforest",
+          "scope": "concierge-access",
+          "detail": "After mid-May marine closures, explore lush Bang Pae Waterfall and tranquil eastern bay islands without touching west-coast surf."
+        },
+        {
+          "title": "Visakha Bucha (May 20, 2027) & Chao Leh Sixth-Moon Loi Ruea",
+          "scope": "nearby-cultural",
+          "detail": "Observe candlelit temple walks on Visakha Bucha and sea-gypsy elders floating their ceremonial wooden vessel on the sixth full moon."
+        }
+      ],
+      "insiderTip": "Unlike exposed southern beaches, Nai Yang's outer coral reef breaks heavy May–October surf somewhat, though always heed beach flags before swimming."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Dynamic onshore swells turn west beaches lively for surfers while lush emerald hillsides shine between warm showers.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Marvel at ornate Straits-Chinese bridal processions winding through Old Phuket Town in embroidered kebaya and phoenix crowns. Back at The Slate, spend rainy June mornings grinding organic southern curry pastes and mastering authentic Peranakan-Phuket recipes inside Bensley's quirky kitchen studio.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Baba Wedding Festival & West-Coast Surf Swells",
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-20",
+          "note": "Heritage Peranakan bridal processions wind through Phuket Old Town while gentle southwest swells bring surf season to Kata and Kamala."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Moo's Kitchen Culinary Academy & Phuket Spice Craft",
+          "scope": "on-property",
+          "detail": "Spend rainy June mornings grinding organic southern curry pastes and mastering authentic Peranakan-Phuket recipes inside Bensley's quirky kitchen studio."
+        },
+        {
+          "title": "Nai Yang Kite-Surfing & Monsoon Wind-Sports",
+          "scope": "concierge-access",
+          "detail": "June's steady onshore monsoon breezes turn northern Nai Yang's reef-protected bay into Phuket's favorite kite-surfing playground."
+        },
+        {
+          "title": "Phuket Baba Peranakan Wedding Festival (June)",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at ornate Straits-Chinese bridal processions winding through Old Phuket Town in embroidered kebaya and phoenix crowns."
+        }
+      ],
+      "insiderTip": "Reserve Coqoon Spa's signature suspended Nest treatment suite in June—listening to tropical monsoon rain from inside a woven canopy pod is unforgettable."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Alternating sunny mornings and brisk monsoon bursts reward flexible travelers with lower rates, lush scenery, and fine dining.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Witness elaborately carved beeswax Khao Phansa candles presented to monks and savor UNESCO-recognized Southern Thai gastronomy. Back at The Slate, explore contemporary Thai visual art in The Slate's own gallery and craft stoneware keepsakes during creative July green-season stays.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha, Khao Phansa & Phuket Rainforest Waterfall Peak",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "Sacred Buddhist Lent candle processions at Wat Chalong paired with lush Khao Phra Thaeo rainforest trails and tranquil green-season wellness rates."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shades Gallery Art Exhibitions & Bespoke Ceramic Workshops",
+          "scope": "on-property",
+          "detail": "Explore contemporary Thai visual art in The Slate's own gallery and craft stoneware keepsakes during creative July green-season stays."
+        },
+        {
+          "title": "Blue Canyon Country Club Championship Golf",
+          "scope": "concierge-access",
+          "detail": "Located just 10 minutes from The Slate, challenge Phuket's iconic Tiger Woods-tested canyon fairways between July showers."
+        },
+        {
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) & Local Heritage Markets",
+          "scope": "nearby-cultural",
+          "detail": "Witness elaborately carved beeswax Khao Phansa candles presented to monks and savor UNESCO-recognized Southern Thai gastronomy."
+        }
+      ],
+      "insiderTip": "Join Moo's Kitchen Thai cooking class in July—it includes a lively morning market walk with the chef to explore southern spices and tropical fruits."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Active southwest winds keep open beaches red-flagged for swimming while waterfalls, spas, and Old Town festivals thrive.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Unique to Phuket & Phang Nga Hokkien culture: crimson Ang Ku turtle cakes pile high at historic Chinese shrines throughout August. Back at The Slate, unwind in Bensley's showstopping Pool Villas—complete with private outdoor stone baths, butler service, and sculptural metal artistry amid August rain.",
+      "oneTimeEvents": [
+        {
+          "title": "Por Tor (Phuket Hungry Ghost) Red-Turtle Cake Festival",
+          "startDate": "2027-08-16",
+          "endDate": "2027-09-02",
+          "note": "Uniquely Phuketian Hokkien heritage festival filling Old Town shrines and markets with crimson Ang Ku (red tortoise) longevity cakes."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Pool Villa Industrial-Luxury Sanctuary",
+          "scope": "on-property",
+          "detail": "Unwind in Bensley's showstopping Pool Villas—complete with private outdoor stone baths, butler service, and sculptural metal artistry amid August rain."
+        },
+        {
+          "title": "Por Tor Festival & Mai Khao Local Seafood Shacks",
+          "scope": "concierge-access",
+          "detail": "Pair August's crimson turtle-cake traditions with rustic beachfront seafood lunches along quiet Mai Khao and Sarasin Bridge."
+        },
+        {
+          "title": "Por Tor (Hungry Ghost) Red Turtle-Cake Festival & Mother's Day (Aug 12)",
+          "scope": "nearby-cultural",
+          "detail": "Unique to Phuket & Phang Nga Hokkien culture: crimson Ang Ku turtle cakes pile high at historic Chinese shrines throughout August."
+        }
+      ],
+      "insiderTip": "Families traveling in August love the Tin Box kids' club and separate family lagoon pool while couples enjoy total silence at the adults-only Pulley Pool."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Wettest month of the Phuket calendar—dramatic cloudscapes, heavy surf, and the year's quietest luxury sanctuary rates.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Sample traditional Sart Thai woven sweets in quiet local markets as Taoist shrines raise bamboo poles ahead of the Vegetarian Festival. Back at The Slate, september's hushed season invites unhurried multi-course Phuket culinary journeys at Black Ginger and intimate cellar tastings at Rebar.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Andaman Southwest Monsoon & Indoor Spa Gastronomy Season",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Wettest Andaman month with red-flag west-coast surf—ideal for private pool villas, Michelin dining, and sheltered Phang Nga Bay cruises."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Underground Wine Cellar & Slow Rain-Season Gastronomy",
+          "scope": "on-property",
+          "detail": "September's hushed season invites unhurried multi-course Phuket culinary journeys at Black Ginger and intimate cellar tastings at Rebar."
+        },
+        {
+          "title": "Private Artisanal Coffee, Batik & Contemporary Art Trail",
+          "scope": "concierge-access",
+          "detail": "Explore northern Phuket's flourishing creative scene in nearby Thalang and Cherng Talay on mellow September mornings."
+        },
+        {
+          "title": "Sart Thai Southern Ancestral Festival & Shrine Preparation",
+          "scope": "nearby-cultural",
+          "detail": "Sample traditional Sart Thai woven sweets in quiet local markets as Taoist shrines raise bamboo poles ahead of the Vegetarian Festival."
+        }
+      ],
+      "insiderTip": "September's overcast skies make The Slate's dark iron, emerald foliage, and glowing fire-torches look extraordinarily cinematic."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Monsoon squalls subside across October as outer national marine parks reopen October 15 and golden light returns.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Nine electrifying days of Nine Emperor Gods processions, firecrackers, and extraordinary vegan Hokkien street feasts before marine parks reopen Oct 15. Back at The Slate, with deep local Phuket family roots, The Slate honors the Vegetarian Festival (Sep 30–Oct 8) with deeply flavorful meat-free southern Thai specialties.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Vegetarian Festival (Nine Emperor Gods) & Similan Reopening",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-15",
+          "note": "Thailand's most dramatic Taoist shrine processions and firecracker parades (Sep 30–Oct 8), followed immediately by Similan & Surin Islands reopening on Oct 15."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nine Emperor Gods Authentic Phuket Vegan Feast at Black Ginger",
+          "scope": "on-property",
+          "detail": "With deep local Phuket family roots, The Slate honors the Vegetarian Festival (Sep 30–Oct 8) with deeply flavorful meat-free southern Thai specialties."
+        },
+        {
+          "title": "Phuket Vegetarian Festival Immersion (Sep 30–Oct 8)",
+          "scope": "concierge-access",
+          "detail": "Visit nearby Tha Rua and Kathu Shrines for exhilarating Nine Emperor Gods processions rooted in Phuket's tin-mining Chinese pioneers."
+        },
+        {
+          "title": "Phuket & Takua Pa Vegetarian Festival (Sep 30 – Oct 8, 2027) & Oct 15 Reopen",
+          "scope": "nearby-cultural",
+          "detail": "Nine electrifying days of Nine Emperor Gods processions, firecrackers, and extraordinary vegan Hokkien street feasts before marine parks reopen Oct 15."
+        }
+      ],
+      "insiderTip": "Ask the concierge about The Slate's founding Na-Ranong family history during Sep 30–Oct 8 Vegetarian Festival—Phuket's tin-mining heritage and festival grew hand-in-hand."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Northeast breezes return by mid-November, flattening surf into crystal turquoise water just in time for Loy Krathong.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Float banana-leaf krathongs across Nai Harn Lake, Khao Lak lagoons, and tranquil bays as dry-season winds flatten the Andaman. Back at The Slate, release handcrafted banana-leaf krathongs onto the glowing black lagoon where Bensley's floating pavilion shimmers beneath November's full moon.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Full Moon & Patong Carnival Opening Season",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-13",
+          "note": "Northeast trade winds flatten the Andaman Sea just in time for candlelit krathongs drifting from Phuket and Phang Nga beaches under the full moon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Loy Krathong Torchlit Lagoon Floating at Black Ginger (Nov 13)",
+          "scope": "on-property",
+          "detail": "Release handcrafted banana-leaf krathongs onto the glowing black lagoon where Bensley's floating pavilion shimmers beneath November's full moon."
+        },
+        {
+          "title": "Loy Krathong on Sirinat National Park Shoreline",
+          "scope": "concierge-access",
+          "detail": "Combine Black Ginger's theatrical lagoon floating with Nai Yang's warm neighborhood beachfront lantern celebration on Nov 13."
+        },
+        {
+          "title": "Loy Krathong Full-Moon Lanterns (Nov 13, 2027) & Coastal Revival",
+          "scope": "nearby-cultural",
+          "detail": "Float banana-leaf krathongs across Nai Harn Lake, Khao Lak lagoons, and tranquil bays as dry-season winds flatten the Andaman."
+        }
+      ],
+      "insiderTip": "On Nov 14 Loy Krathong, dine at Black Ginger so you can watch lantern reflections shimmer right across the black lagoon during dinner."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook high-season perfection—cool evening breezes, brisk sailing winds for regattas, and spotless Andaman horizons.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Watch Asia's premier international sailing fleet race past Phuket's southwestern capes under crisp blue December skies. Back at The Slate, ring in December's dry-season peak with vintage Champagne, theatrical fire performances, and bold culinary stations amid glowing lanterns.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket King's Cup Regatta & Peak Festive Beach Season",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-11",
+          "note": "Asia's premier yachting regatta fills Kata and Nai Harn horizons with racing sails, leading into textbook cool-dry Christmas and New Year beach galas."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Industrial-Glamour Gala & Nai Yang Starlight",
+          "scope": "on-property",
+          "detail": "Ring in December's dry-season peak with vintage Champagne, theatrical fire performances, and bold culinary stations amid glowing lanterns."
+        },
+        {
+          "title": "Peak-Season Similan Speedboat or Andaman Yacht Charter",
+          "scope": "concierge-access",
+          "detail": "Enjoy effortless 10-minute airport proximity and crisp December mornings cruising to crystal-clear northern Andaman reefs."
+        },
+        {
+          "title": "Phuket King's Cup Regatta (Early Dec) & National Day & Father's Day (Dec 5, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Watch Asia's premier international sailing fleet race past Phuket's southwestern capes under crisp blue December skies."
+        }
+      ],
+      "insiderTip": "Book December holiday villas early and reserve Rebar's craft cocktail lounge after dinner for inventive Phuket-spiced pours."
+    }
+  }
+}

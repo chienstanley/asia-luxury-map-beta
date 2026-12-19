@@ -1,0 +1,486 @@
+{
+  "hotelId": 87,
+  "hotelName": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
+  "city": "別府",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "雄踞蒸氣裊裊的明礬山坡並俯瞰壯麗別府灣，這座 89 室山頂度假酒店將經典無邊際泳池、明礬源泉露天風呂，與 Atelier 精緻大分美饌及僅設 8 席的「豐後前 無水（Bungomae Musui）」壽司吧檯完美融合。居高臨下的山海全景於春櫻、秋楓與清冽冬日晨曦時節最為耀眼，唯前往別府市區需仰賴酒店接駁車或計程車。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（2–10°C）帶來別府灣澄澈日出，以及「豐後前 無水」最肥美的冬季海味。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "明礬溫泉區的硫磺地熱白煙在清朗冬日藍天下戲劇性翻騰。「豐後前 無水」端出豐後水道極品冬河豚、關鯖魚與寒鰤；Elements 餐廳則持續供應冬季半自助饗宴至 2 月 28 日。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「豐後前 無水」8 席私密無菜單壽司",
+          "scope": "on-property",
+          "detail": "於俯瞰海灣的極致私密板前，品嚐當令豐後水道冬季頂級漁獲。"
+        },
+        {
+          "title": "明礬溫泉露天風呂日出暖浴",
+          "scope": "on-property",
+          "detail": "浸潤於熱氣氤氳的天然礦泉，靜賞金色冬日晨光緩緩灑滿別府灣。"
+        },
+        {
+          "title": "鐵輪溫泉「地獄蒸」地熱料理體驗",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車下山 10 分鐘，親手以天然火山地熱蒸氣烹調冬季鮮蔬與海味。"
+        }
+      ],
+      "insiderTip": "「豐後前 無水」僅設 8 席，與 Atelier 吧檯皆需提前數週預訂；山頂風勢較強，務必備妥保暖外套。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（3–11°C）結合別府全年最靜謐的月份，最適合從容體驗 HARNN 傳統水療並飽覽澄澈海景。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "靜謐的二月最適合在明礬天然礦泉、私人家族湯屋與 HARNN Heritage Spa 之間慢節奏交替。山下的明礬溫泉鄉內，傳統茅草「湯之花小屋」正靜靜結晶出天然溫泉礦物粉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "HARNN Heritage Spa 草本芳療儀式",
+          "scope": "on-property",
+          "detail": "於微寒冬日午後享受泰式靈感芳療與溫熱火山石身心療程。"
+        },
+        {
+          "title": "明礬「湯之花」茅草小屋聚落散策",
+          "scope": "nearby-cultural",
+          "detail": "上坡 5 分鐘探訪傳承百年的硫磺結晶採集小屋，並品嚐招牌地獄蒸溫泉布丁。"
+        },
+        {
+          "title": "Atelier 大分和牛精緻套餐",
+          "scope": "on-property",
+          "detail": "於開放式廚房吧檯旁細品頂級和牛，佐以珍稀九州葡萄酒。"
+        }
+      ],
+      "insiderTip": "二月山頂寒風下，戶外溫水無邊際泳池體感仍偏涼；若偏好無風遮蔽泡湯，建議預約館內私人湯屋。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 6–15°C 春日搭配適中降雨，為無邊際泳池畔帶來初春暖意與三月下旬櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬喚醒別府公園與通往鐵輪山坡的櫻花。Atelier 端出春季別府灣軟絲與大分春筍，Aqua 池畔露台亦重新迎接陽光午後微醺時光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Atelier 春季品嚐菜單",
+          "scope": "on-property",
+          "detail": "品嚐別府灣春軟絲、大分和牛澄清湯與季節炭烤佳餚。"
+        },
+        {
+          "title": "別府地獄溫泉巡禮（地獄めぐり）晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "下山 10 分鐘於清朗春氣中探訪鈷藍色的海地獄與蒸氣翻騰的鐵輪名泉。"
+        },
+        {
+          "title": "The Lounge 春季草莓下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰甦醒中的山坡綠意，細品大分當令草莓法式甜點。"
+        }
+      ],
+      "insiderTip": "善用酒店免費接駁巴士往返別府車站，輕鬆探訪市區名物「雞天婦羅（Toriten）」老店，省去山坡停車煩惱。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 10–19°C 氣候匯聚滿開櫻花、別府八湯溫泉祭與震撼人心的扇山火祭。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月上旬別府盛大慶祝「別府八湯溫泉祭」，並以壯觀的「扇山火祭」掀起最高潮——鄰近扇山整片草坡燃起壯闊山火，直接自度假酒店山坡露台即可一覽無遺。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "酒店露台直擊「扇山火祭」奇觀",
+          "scope": "on-property",
+          "detail": "四月上旬於酒店高地露台，親睹熊熊火焰橫掃扇山整片山坡的震撼畫面。"
+        },
+        {
+          "title": "別府八湯溫泉祭與百年竹瓦溫泉砂湯",
+          "scope": "nearby-cultural",
+          "detail": "於春季祭典期間探訪建於 1879 年的經典木造竹瓦溫泉，體驗傳統熱砂浴。"
+        },
+        {
+          "title": "The Bar 日落九州工藝琴酒",
+          "scope": "on-property",
+          "detail": "俯瞰別府灣暮色，細品九州草本琴酒與日本威士忌。"
+        }
+      ],
+      "insiderTip": "若想一次收穫滿開櫻花與扇山火祭，四月上旬海景客房請務必提前 4 至 6 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，15–23°C 的晴暖日子造就無邊際泳池最佳日光浴氣候與清朗鶴見岳纜車視野。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月帶來 22°C 理想池畔氣候，鶴見岳山頂亦盛放粉紅野生深山霧島杜鵑。Aqua 池畔酒廊最適合享受陽光灑落的午後餐前酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "無邊際泳池與 Aqua 露台日光浴",
+          "scope": "on-property",
+          "detail": "於 22°C 清朗陽光下在蒸氣明礬谷之上暢遊，坐擁無遮蔽海灣全景。"
+        },
+        {
+          "title": "別府空中纜車登鶴見岳賞杜鵑",
+          "scope": "nearby-cultural",
+          "detail": "五月下旬搭乘 10 分鐘纜車登上 1,375 公尺山頂，欣賞鋪滿火山頂的粉紅野生杜鵑。"
+        },
+        {
+          "title": "「豐後前 無水」初夏無菜單壽司",
+          "scope": "on-property",
+          "detail": "品嚐鮮甜的豐後水道名產關竹筴魚（Seki-aji）與季節貝類。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時地獄溫泉與無邊際泳池畔將湧入年度高峰家庭客。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 19–26°C 梅雨季豪雨常令別府灣籠罩濃霧，惟館內水療與多元美饌依然從容。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月梅雨雲霧直接飄過明礬山丘，將戶外露天風呂化作詩意迷霧秘境。館內坐擁五大餐飲空間與 HARNN Heritage Spa，即使雨天亦能享受極致舒適的度假體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "明礬溫泉與桑拿聽雨循環",
+          "scope": "on-property",
+          "detail": "浸潤於絲滑天然礦泉，靜聽梅雨輕敲雪松屋簷。"
+        },
+        {
+          "title": "HARNN Heritage Spa 半日芳療靜修",
+          "scope": "on-property",
+          "detail": "於驟雨午後享受深層芳香精油按摩與草本敷體療程。"
+        },
+        {
+          "title": "Elements 週五限定半自助午宴與溫泉",
+          "scope": "on-property",
+          "detail": "悠閒享用大分旬味午餐並搭配午後泡湯與草本桑格利亞酒。"
+        }
+      ],
+      "insiderTip": "六月提供全年最親民的房價，亦是最容易獲得洲際行政俱樂部（Club InterContinental）升等的月份。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 23–30°C 氣候伴隨月初梅雨令正午觀光略顯吃力，惟傍晚池畔微風與海灣煙火格外迷人。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月下旬迎來「別府夏之宵祭」與別府灣海上煙火大會，自度假酒店山頂陽台即可居高臨下欣賞。正午時段最適合於無邊際泳池與冷氣酒廊間交替消暑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暮色無邊際泳池與別府灣夜景",
+          "scope": "on-property",
+          "detail": "黃昏時分凌駕於悶熱市區之上，手執 Aqua 冰涼調酒消暑。"
+        },
+        {
+          "title": "別府夏季海上煙火高空觀禮",
+          "scope": "on-property",
+          "detail": "七月下旬直接於山頂海景陽台欣賞煙火在別府灣綻放，免去海濱人擠人。"
+        },
+        {
+          "title": "「豐後前 無水」沁涼夏季壽司",
+          "scope": "on-property",
+          "detail": "於涼爽板前品嚐鮮甜豐後水道夏魚與冰鎮大分清酒。"
+        }
+      ],
+      "insiderTip": "夏季建議預訂「洲際行政俱樂部海景客房」，無須下山即可於冷氣房內優雅享用下午茶與暮色調酒。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱的 24–32°C 白晝伴隨海風，使山頂無邊際泳池成為盛夏度假首選，惟仍需留意颱風風險。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "有別於內陸盆地城市，酒店居高臨下的海岸位置常有徐徐海風吹拂。白天沉醉於無邊際泳池，入夜則於 Atelier 享用精緻大分美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日無邊際泳池與池畔涼亭靜修",
+          "scope": "on-property",
+          "detail": "將山頂泳池作為盛夏主角，俯瞰波光粼粼的別府灣。"
+        },
+        {
+          "title": "The Bar 夏夜大分麥燒酎與琴酒品飲",
+          "scope": "on-property",
+          "detail": "日落後細品大分珍貴麥燒酎與清爽臭橙（Kabosu）柑橘調酒。"
+        },
+        {
+          "title": "別府市竹細工傳統產業會館賞藝",
+          "scope": "nearby-cultural",
+          "detail": "正午酷暑時段留守室內，鑑賞別府享譽國際的編織竹藝工藝。"
+        }
+      ],
+      "insiderTip": "八月請密切關注九州颱風預報，並為大分機場航班或音速號（Sonic）特快列車保留彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–27°C），月初雖有颱風風險，但九月下旬迎來清朗微風與清幽池畔時光。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著月底暑濕消散，大分新鮮青臭橙（Kabosu）收成季為 Atelier、Elements 與 The Bar 注入清新果香。較稀少的人潮讓無邊際泳池與明礬露天風呂格外從容。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Atelier 初秋臭橙與豐後海味晚宴",
+          "scope": "on-property",
+          "detail": "品嚐香氣馥郁的大分青臭橙搭配秋季豐後水道鮮魚與和牛。"
+        },
+        {
+          "title": "九月下旬泳池與溫泉冷熱交替體驗",
+          "scope": "on-property",
+          "detail": "於 24°C 舒爽午後交替享受戶外泳池與溫熱礦泉。"
+        },
+        {
+          "title": "鐵輪溫泉古街平季漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁觀光團稀少，悠閒穿梭蒸氣瀰漫的石板巷弄與歷史蒸浴屋。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、度假村清幽且房價相對親民。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，帶來跨越別府灣的銳利視野與豐盛秋季美饌。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "澄澈的十月晴空讓視野一路越過別府灣遠眺四國海平線。十月下旬鶴見岳高處楓葉率先轉紅，Atelier 亦端出大分秋茸與丹波栗佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鶴見岳空中纜車初紅秋葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "前往 15 分鐘車程外的纜車站，搶先於 1,375 公尺山頂欣賞初紅山楓。"
+        },
+        {
+          "title": "「豐後前 無水」秋季無菜單壽司",
+          "scope": "on-property",
+          "detail": "品嚐肥美豐後水道關鯖魚、秋鯛與秋季限定九州清酒。"
+        },
+        {
+          "title": "Aqua 露台黃金時刻微醺",
+          "scope": "on-property",
+          "detail": "靜賞清朗十月暮色緩緩覆蓋下方蒸氣山谷。"
+        }
+      ],
+      "insiderTip": "十月建議指定高樓層「海景大床房」或套房，獨享毫無遮蔽的海上日出全景。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的 9–17°C 日子將明礬山坡染上燦爛秋色，與熱氣騰騰的山頂礦泉相得益彰。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中旬將明礬山坡與通往由布院的山嶺染成緋紅與金黃，清冷秋氣中翻騰的白色地熱煙霧更顯壯觀。結束秋日兜風後回到山頂露天風呂泡湯，堪稱極致享受。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋夜繁星下的明礬露天風呂",
+          "scope": "on-property",
+          "detail": "浸潤於熱騰騰的天然礦泉，俯瞰別府璀璨燈火與海灣倒影。"
+        },
+        {
+          "title": "翻越山並公路紅葉大道前往由布院",
+          "scope": "nearby-cultural",
+          "detail": "往西駕車 30 分鐘穿越緋紅山嶺，直抵金鱗湖賞楓。"
+        },
+        {
+          "title": "Atelier 盛秋豐後和牛晚宴",
+          "scope": "on-property",
+          "detail": "以炭烤大分豐後牛與醇厚紅酒歡慶秋收。"
+        }
+      ],
+      "insiderTip": "十一月別府秋季溫泉旺季需求極高，週末住房請務必提前 4 至 6 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 4–12°C 氣候，結合別府灣著名的冬日聖誕煙火與 Elements 歲末節慶饗宴。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月下旬迎來「別府聖誕幻想曲（Beppu Christmas Fantasia）」，連兩晚於別府灣上空施放搭配樂曲的冬日煙火。館內 Elements 亦於 12 月 19 日至 1 月 3 日推出節慶半自助饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "別府聖誕幻想曲冬日煙火高空觀賞",
+          "scope": "on-property",
+          "detail": "十二月下旬直接自山頂海景陽台，欣賞璀璨冬夜煙火在別府灣綻放。"
+        },
+        {
+          "title": "Elements 歲末節慶晚宴",
+          "scope": "on-property",
+          "detail": "12 月 19 日至 1 月 3 日品嚐大分節慶限定佳餚與精選美酒。"
+        },
+        {
+          "title": "冬日明礬溫泉與 HARNN 水療",
+          "scope": "on-property",
+          "detail": "感受清冷十二月海風與熱騰騰明礬礦泉的極致療癒。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–18 日）尚未進入 12 月 19 日起的節慶加價期，是清幽超值的冬日泡湯空檔。"
+    }
+  }
+}

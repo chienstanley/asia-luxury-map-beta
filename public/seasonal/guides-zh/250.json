@@ -1,0 +1,417 @@
+{
+  "hotelId": 250,
+  "hotelName": "荒屋滔滔庵 (Araya Totoan)",
+  "city": "加賀",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "傳承 18 代、擁有 800 年歷史的山代溫泉名門旅館，荒屋滔滔庵坐擁全鎮名列前茅的豐沛湧泉量（每日 10 萬公升源泉掛流），將美食與藝術大師北大路魯山人的陶藝書畫珍藏、以九谷燒與山中漆器盛裝的私密包廂加賀懷石，以及「瑠璃光」、「源泉閣」、「鳥湯」三座輪替名湯與獨棟「有栖川山莊」完美融合。其文化節奏於春秋步入巔峰，隆冬則以北陸極品松葉蟹聞名。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽飄雪的北陸冬日（1至7°C，降雪豐沛）帶來魯山人風格器皿盛裝的冬季松葉蟹懷石與熱氣蒸騰的山代名湯。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "一月正值北陸松葉蟹（加能蟹）與冬季加賀蔬菜巔峰，於私人包廂以九谷燒、山中漆器與魯山人復刻陶皿精緻呈獻；賓客更可暢泡由每日 10 萬公升源泉注入的三座名湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬日松葉蟹加賀懷石饗宴",
+          "scope": "on-property",
+          "detail": "於精緻九谷燒與漆器間，細品以刺身、清蒸與鍋物多吃呈現的鮮甜冬蟹。"
+        },
+        {
+          "title": "三座源泉名湯巡禮（瑠璃光、源泉閣、鳥湯）",
+          "scope": "on-property",
+          "detail": "依序體驗 1950 年代檜木打造的瑠璃光、蒸氣繚繞的源泉閣與幽暗靜謐的鳥湯。"
+        },
+        {
+          "title": "北大路魯山人茶室藝廊鑑賞",
+          "scope": "on-property",
+          "detail": "近距離細賞曾旅居山代溫泉的藝術巨匠魯山人親手創作的書法、陶藝與篆刻真跡。"
+        }
+      ],
+      "insiderTip": "冬季建議搭乘北陸新幹線至加賀溫泉站，並提前至少 1 天預約旅館免費專車接駁，免去雪中自駕。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒峭多雪的加賀冬日（1至8°C，降雪豐沛）迎來松葉蟹季尾聲、靜謐魯山人藝術鑑賞與極致療癒的源泉泡湯。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "白雪覆蓋山代溫泉歷史湯屋街區，荒屋滔滔庵私人包廂則持續呈現晚冬松葉蟹、甜蝦與加賀根莖時蔬。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "獨棟「有栖川山莊」明治古邸下榻體驗",
+          "scope": "on-property",
+          "detail": "入住百年古木環抱、未用一根釘子移築的明治別莊，獨享專屬石造溫泉浴池。"
+        },
+        {
+          "title": "古總湯與山代溫泉老街雪中散步",
+          "scope": "nearby-cultural",
+          "detail": "步出大門於寂靜雪景中漫步歷史湯之曲輪廣場與在地九谷燒工藝小店。"
+        }
+      ],
+      "insiderTip": "晚間多道式懷石料理於舒適桌椅私密包廂內從容呈獻，建議預留 2 至 3 小時細細品味。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和早春氣溫（4至12°C，降雨適中）為加賀懷石帶來櫻鱒、春筍與山菜嫩芽，並迎接三月下旬初綻早櫻。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "櫻鱒、春櫻鯛、鮮筍與蕨菜等春季山海旬味在華麗九谷燒瓷盤上大放異彩，三月下旬加賀周邊亦迎來早櫻初綻。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季櫻鱒與山菜加賀懷石",
+          "scope": "on-property",
+          "detail": "於傳家名器與九谷燒瓷器間，細品加賀春季山海豐收。"
+        },
+        {
+          "title": "九谷燒窯元與美術館工藝巡禮",
+          "scope": "nearby-cultural",
+          "detail": "就近走訪山代溫泉著名的彩繪瓷器工坊與九谷燒美術館。"
+        }
+      ],
+      "insiderTip": "若對晚間送餐動線聲音較敏感，預訂時可請旅館安排遠離餐廳與廚房走廊的靜謐客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人春光（9至18°C，降雨適中）結合鶴仙溪與山代溫泉盛開的櫻花，以及繽紛細膩的加賀春季料理。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上中旬櫻花映襯加賀各條清流與古寺參道，與荒屋滔滔庵鮮嫩的春季海鮮及山菜相得益彰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鶴仙溪與那谷寺春日新綠巡禮",
+          "scope": "nearby-cultural",
+          "detail": "造訪奇岩溪谷與榮獲米其林綠色指南星級肯定的千年名剎那谷寺。"
+        },
+        {
+          "title": "庭園景觀私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於客房專屬露台溫泉俯瞰靜謐庭園，徹底沉澱身心。"
+        }
+      ],
+      "insiderTip": "四月住宿請提前 3 至 4 個月預訂，並記得至少提前 1 天預約加賀溫泉站免費接駁。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的春日（14至23°C，降雨適中）在黃金週過後，展現鶴仙溪與那谷寺滿山耀眼新綠。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "五月新綠環抱山代溫泉與加賀山谷，最適合溪畔漫步與清風相伴的露天泡湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鶴仙溪林蔭溪谷步道散步",
+          "scope": "nearby-cultural",
+          "detail": "於溫和五月陽光下沿清澈溪流漫步，感受滿谷翠綠新綠。"
+        },
+        {
+          "title": "館內九谷燒與山中漆器職人選物",
+          "scope": "on-property",
+          "detail": "於旅館精品選物店細賞精選在地加賀陶藝與山中漆器名作。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日旅館步調格外優雅從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與濕氣（18至26°C，降雨偏高）影響戶外散步，但每日 10 萬公升源泉名湯與魯山人藝術仍令假期靜謐充實。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "細雨更添「鳥湯」與「源泉閣」蒸氣繚繞的禪意氛圍，賓客可於私密包廂從容享受初夏美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日三湯巡禮與魯山人藝術沉浸",
+          "scope": "on-property",
+          "detail": "悠然輪流浸泡三座歷史名湯，並細賞館藏魯山人書畫陶藝真跡。"
+        },
+        {
+          "title": "私密包廂初夏加賀懷石",
+          "scope": "on-property",
+          "detail": "於絕對隱密的空間中品嚐清雅細緻的初夏旬味。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，讓附設私人露天風呂的客房擁有極佳訂房機會。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "炎熱潮濕的北陸盛夏（22至30°C，降雨偏高）使日間步行略顯悶熱，但日本海夏季海味與涼爽包廂仍能消暑解熱。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "夏季懷石主打日本海當令鮮魚、清流香魚與沁涼前菜，並盛裝於清涼雅致的瓷器之上。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間溪谷與古剎清涼散步",
+          "scope": "nearby-cultural",
+          "detail": "趁正午暑氣攀升前，於清晨走訪鄰近加賀名勝。"
+        },
+        {
+          "title": "夏夜溫泉與盛夏加賀懷石",
+          "scope": "on-property",
+          "detail": "日落後泡湯舒壓，再於涼爽私密包廂細品夏季海味。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請關閉房內窗戶，避免鄉間昆蟲飛入室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷暑高溫（23至31°C，降雨偏高）、盂蘭盆節人潮與颱風風險降低日間舒適度，但山代八月燈會與田樂舞洋溢傳統風情。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月山代溫泉舉行盂蘭盆節「山代萬燈會」與古裝田樂舞演出，為夏夜注入濃郁傳統文化韻味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山代夏夜萬燈會與傳統文化散步",
+          "scope": "nearby-cultural",
+          "detail": "待日落降溫後步出旅館，感受山代溫泉獨特的夏夜祭典氛圍。"
+        },
+        {
+          "title": "午間冷氣套房與溫泉靜養",
+          "scope": "on-property",
+          "detail": "於正午最酷熱時段留守涼爽客室休憩，靜待晚間懷石開席。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節請提早訂房，抵達時別忘了向館方確認當週祭典演出時間表。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑未消且適逢颱風降雨高峰（19至27°C，降雨偏高），氣候較不穩定，但初秋豐收風味已悄然登場。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "九月下旬夜晚轉涼，初秋野菇與栗子亦陸續為加賀懷石揭開秋日序幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋旬味加賀懷石",
+          "scope": "on-property",
+          "detail": "品嚐秋季野菇與日本海時令鮮魚交織的細膩轉換。"
+        },
+        {
+          "title": "清幽平日名湯與藝廊靜享",
+          "scope": "on-property",
+          "detail": "於寧靜的九月平日從容泡湯並細賞魯山人真跡。"
+        }
+      ],
+      "insiderTip": "九月颱風預報期間，請為北陸新幹線班次銜接預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗秋日（13至21°C，降雨適中）結合十月初山代湯之川浪漫祭、秋季頂級懷石與理想散步氣候。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月初溫泉街舉辦懷舊的「山代湯之川浪漫祭」，荒屋滔滔庵亦以深秋松茸、加賀蔬菜與日本海秋魚展現極致美味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山代湯之川浪漫祭懷舊散步",
+          "scope": "nearby-cultural",
+          "detail": "於十月初清朗秋風中，感受充滿復古情懷的溫泉小鎮慶典。"
+        },
+        {
+          "title": "深秋松茸與九谷燒加賀懷石",
+          "scope": "on-property",
+          "detail": "於華美九谷燒與山中漆器間，細品深秋頂級山海珍饈。"
+        }
+      ],
+      "insiderTip": "十月氣候宜人且溪谷清幽，住宿請務必提前 3 至 4 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋日（7至16°C，降雨偏低）將鶴仙溪、那谷寺與旅館庭園點燃成一片火紅楓海。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月是加賀賞楓視覺巔峰：火紅楓葉映照鶴仙溪與那谷寺山林，北陸冬季松葉蟹（加能蟹）亦於此時盛大解禁。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鶴仙溪與那谷寺秋日紅葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "漫步於加賀最負盛名的火紅楓葉溪谷與古剎林蔭之間。"
+        },
+        {
+          "title": "紅葉私人露天風呂與懷石晚宴",
+          "scope": "on-property",
+          "detail": "先於秋色環抱的源泉中泡湯，再享用豐盛的多道式加賀懷石。"
+        }
+      ],
+      "insiderTip": "賞楓季是荒屋滔滔庵全年最搶手的檔期之一，十一月住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "寒峭多雪的初冬（2至10°C，降雪豐沛）全面進入北陸松葉蟹巔峰季與溫潤源泉泡湯，跨年週前人潮亦較平緩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "十二月餐桌由鮮甜松葉蟹與加賀源助蘿蔔領銜，搭配冬至柚子暖意與每日 10 萬公升源泉注入的三座名湯格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬日松葉蟹與加賀蘿蔔懷石晚宴",
+          "scope": "on-property",
+          "detail": "於溫暖私密包廂內，細品當季鮮甜松葉蟹與加賀傳統冬蔬。"
+        },
+        {
+          "title": "雪綴庭園與三座名湯暖身巡禮",
+          "scope": "on-property",
+          "detail": "隨著冬雪輕灑庭園，依序於瑠璃光、源泉閣與鳥湯徹底暖身。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬正值松葉蟹美味巔峰且房價較平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+    }
+  }
+}

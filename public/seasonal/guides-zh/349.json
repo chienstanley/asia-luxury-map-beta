@@ -1,0 +1,479 @@
+{
+  "hotelId": 349,
+  "hotelName": "三二行館 (Villa 32)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "台灣唯一入選 Relais & Châteaux 羅萊夏朵聯盟的精品溫泉行館，隱身北投地熱谷旁翠綠山谷，全館僅 5 間極致私密客房（限定 16 歲以上貴賓入住）。擁有全球唯二（僅北投與日本秋田玉川）的珍稀酸性「青磺泉」與白磺泉，並以 The Restaurant 頂級義式料理與秋季義大利阿爾巴白松露季聞名全台。10 至 3 月最宜泡湯，串聯北投溫泉季、二月陽明山櫻花與三至四月竹子湖海芋花海。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "北台灣陰涼冬雨（13°C–18°C、中等降雨）正凸顯全球珍稀青磺溫泉的暖意與 The Restaurant 冬季黑松露義式饗宴。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "一月是最經典的北投詩意時刻：東北季風帶來細雨薄霧，鄰近地熱谷騰起如夢似幻的翡翠煙嵐。步入僅有五房的三二行館，浸泡於全球唯二的天然酸性青磺泉與乳白白磺泉之中，入夜於玻璃帷幕餐廳細品黑松露手工義大利麵與巴羅洛紅酒，宛若置身世外仙境。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全球珍稀青磺泉與白磺泉日式庭園露天湯池巡禮",
+          "scope": "on-property",
+          "detail": "在竹影石砌庭園中交替浸泡乳白滑潤的白磺泉與富含珍稀鐳元素的青磺原湯，感受冬雨微霧拂面的極致舒放。"
+        },
+        {
+          "title": "The Restaurant 冬令義式賞味套餐與酒窖老酒品飲",
+          "scope": "on-property",
+          "detail": "面對滿窗青翠岩壁品嚐手工細蛋麵、慢燉和牛頰與侍酒師精選皮埃蒙特佳釀。"
+        },
+        {
+          "title": "地熱谷翡翠煙霧與 1913 年北投溫泉博物館晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘探訪 90°C 湧泉仙境地熱谷，順遊紅磚都鐸式日治古蹟溫泉博物館與百年彩繪玻璃大浴池。"
+        }
+      ],
+      "insiderTip": "全館僅有「松、櫻」兩間日式榻榻米房與「碧、玉、晶」三間歐式套房，一月週末往往提前 2 至 3 個月客滿；若訂不到住宿，亦可改約獨立湯屋搭配義式午宴。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冷山氣（13°C–19°C、中等降雨）將北投泡湯與車程僅 15 分鐘上山的陽明山花季緋櫻完美串聯。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "二月讓三二行館化身為北台灣最奢華的賞櫻行宮：鄰近的陽明山花季、平菁街 42 巷寒櫻與北投復興三路「櫻花隧道」相繼綻放嫣紅花海；在微寒山風中賞櫻歸來，直奔私密石砌溫泉池褪去寒意，幸福感無與倫比。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節與陽明山櫻花花季",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "平菁街與陽明公園進入最盛櫻花期，週末仰德大道實施交通管制，建議平日清晨或搭計程車上山。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨 7:30 搶先賞櫻：北投吳氏宗祠與陽明公園櫻花林",
+          "scope": "concierge-access",
+          "detail": "趁旅遊團抵達前上山欣賞緋紅山櫻與八重櫻映襯台北盆地全景，感受清冽晨露花香。"
+        },
+        {
+          "title": "日式「櫻」套房私人石湯與檜木茶席",
+          "scope": "on-property",
+          "detail": "在洋溢榻榻米清香的專屬日式空間享受半露天原湯與季節和洋點心，獨享不受打擾的春節雅居。"
+        },
+        {
+          "title": "少帥禪園百年日式古宅茶室與關渡平原落日足湯",
+          "scope": "nearby-cultural",
+          "detail": "順遊距行館不遠、昔日張學良幽居的 1920 年代山坡老屋，在櫻花樹影下俯瞰觀音山夕照。"
+        }
+      ],
+      "insiderTip": "二月陽明山花季週末實施嚴格仰德大道小客車管制，建議選在平日清晨 7:30 出發或自新北投搭計程車走泉源路上山，徹底避開塞車。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春霧微涼（15°C–22°C、中等降雨），陽明山竹子湖純白海芋季盛大登場，鄰近淡水天元宮亦迎來粉白吉野櫻。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月迎來北台灣最純淨浪漫的火山花事：由北投驅車上山 25 分鐘即達竹子湖梯田，萬株雪白海芋在輕霧中搖曳生姿；西側淡水無極天元宮的吉野櫻同時盛放，三二行館成為串聯山花、古剎與名湯的絕美基地。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "陽明山竹子湖火山梯田採海芋與山產放山雞午宴",
+          "scope": "concierge-access",
+          "detail": "步入雲霧繚繞的雪白海芋花田親手採花，順道品嚐在地熱騰騰的白斬土雞與酥炸地瓜湯。"
+        },
+        {
+          "title": "淡水無極天元宮吉野櫻與紅毛城河岸夕照",
+          "scope": "concierge-access",
+          "detail": "三月中旬欣賞粉白吉野櫻簇擁五層圓形天壇的夢幻景致，傍晚轉往淡水老街欣賞河口餘暉。"
+        },
+        {
+          "title": "三二行館歐式芳療 SPA 與礦泉蒸氣深度舒壓",
+          "scope": "on-property",
+          "detail": "結合 90 分鐘義大利草本精油深層按摩與天然硫磺泉浸泡，聽著春雨輕落石庭徹底重啟身心。"
+        }
+      ],
+      "insiderTip": "提醒三二行館嚴格執行 16 歲以上貴賓專屬政策，無論大眾湯、石庭步道或餐廳皆維持宛如美術館般的絕對靜謐。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "春暖花開（18°C–25°C、中等降雨），竹子湖海芋持續綻放，The Restaurant 迎來歐洲白蘆筍與澎湖春季海味。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月山谷氣溫溫潤宜人，除了竹子湖海芋進入盛放尾聲、陽明山小油坑噴氣孔與擎天崗春草翠綠，The Restaurant 也同步換上春季歐洲白蘆筍、澎湖現流海鮮與北義清爽白酒，展現輕盈優雅的春日餐桌美學。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "小油坑火山硫磺噴氣孔與擎天崗水牛草原漫遊",
+          "scope": "concierge-access",
+          "detail": "沿著北投溫泉源頭上探壯麗的大屯火山地熱奇景，漫步開闊草原與放牧水牛不期而遇。"
+        },
+        {
+          "title": "The Restaurant 春季歐洲白蘆筍與澎湖鮮魚午宴",
+          "scope": "on-property",
+          "detail": "在陽光灑落翠谷的窗景旁細品季節限定白蘆筍、手工海鮮餃與清爽上阿迪傑白酒。"
+        },
+        {
+          "title": "普濟寺百年日式湯守觀音古剎與于右任梅庭散步",
+          "scope": "nearby-cultural",
+          "detail": "沿行館後方石階登上全台唯一保存完好的 1916 年日式真言宗木構佛寺，並參觀書法大家避暑行館梅庭。"
+        }
+      ],
+      "insiderTip": "強烈推薦清晨 8:00 自三二行館步行小徑直上普濟寺——這座百年檜木溫泉守護古剎幾乎毫無觀光客，伴著鳥鳴極為療癒。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨薄霧滋養出竹子湖滿山藍紫繡球花海（21°C–28°C、高降雨），避開旺季人潮獨享靜謐泡湯與老北投酒家菜。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月下旬起，陽明山酸性火山土壤在梅雨滋潤下催生出萬紫千紅的竹子湖繡球花梯田，藍紫與粉紅花牆美不勝收。山腳下的三二行館轉入清幽初夏淡季，極適合結合經典老北投「酒家菜」文化來場深度慢旅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "竹子湖高家、大梯田繡球花海晨霧秘境",
+          "scope": "concierge-access",
+          "detail": "趁早步入比人高的藍紫色繡球花階梯花牆，感受火山霧氣與濃郁花色交織的初夏浪漫。"
+        },
+        {
+          "title": "老北投傳奇「酒家菜」飲食文化探索：魷魚螺肉蒜與芋泥鴨",
+          "scope": "nearby-cultural",
+          "detail": "深入北投昔日繁華溫泉鄉的經典台菜宴席文化，體驗排骨酥、魷魚螺肉蒜等經典手路菜。"
+        },
+        {
+          "title": "聽雨冷熱交替礦泉水療儀式",
+          "scope": "on-property",
+          "detail": "趁五月陣雨為山谷降溫，於遮簷石湯池反覆交替熱硫磺泉與沁涼山泉池，促進循環並徹底放鬆。"
+        }
+      ],
+      "insiderTip": "入池前務必取下所有純銀飾品——三二行館引流的是未經稀釋的天然火山青、白磺原湯，硫磺氣息會讓銀飾瞬間氧化變黑。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "初夏濕熱（24°C–32°C、高降雨），但六月中旬前仍是繡球花最盛期，且最容易輕鬆預訂極搶手的五間傳奇客房。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "六月中旬前陽明山繡球花仍維持絕佳花況，綠意滿盈的北投山谷比市區多了幾分清蔭。隨著泡湯旺季暫歇，六月是全年最容易臨時訂到三二行館傳奇日式客房、悠閒品味冰涼香檳與義式生魚冷前菜的私房月份。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "六月中旬繡球花季壓軸與松林山徑散步",
+          "scope": "concierge-access",
+          "detail": "趕在盛夏烈日來臨前收錄最後一波飽滿繡球花海，返館後以冰涼柑橘毛巾消暑。"
+        },
+        {
+          "title": "義式生海鮮冷前菜、法蘭恰柯塔氣泡酒與暮色微溫湯",
+          "scope": "on-property",
+          "detail": "在清涼典雅的餐廳享用當令芒果冰沙與地中海開胃海鮮，入夜再享柔和舒眠湯浴。"
+        },
+        {
+          "title": "台北市立圖書館北投分館綠建築木構樹屋探訪",
+          "scope": "nearby-cultural",
+          "detail": "躲進座落北投公園荷花池畔的全球最美綠建築木造圖書館，享受書香與滿窗濃蔭。"
+        }
+      ],
+      "insiderTip": "六月一場午後雷陣雨過後山谷氣溫頓降，建議把露天泡湯留待晚間 20:30 後，在星光竹影微風中享受夏夜名湯。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "台北盛夏高溫濕熱（26°C–34°C、高降雨），但距故宮僅 20 分鐘且館內靜謐芳療與大稻埕夏日煙火構成高雅避暑方案。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月的三二行館宛如繁華台北近郊的翡翠避暑秘繭：白晝可搭車 20 分鐘直抵國立故宮博物院吹冷氣鑑賞宋瓷國寶，週三晚間南下大稻埕碼頭賞夏日煙火，夜裡回到無喧囂山谷泡場舒眠「夏湯」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國立故宮博物院國寶藝術避暑巡禮（車程 20 分鐘）",
+          "scope": "concierge-access",
+          "detail": "在 34°C 正午高溫中躲進恆溫國寶殿堂，細品宋代汝窯青瓷、唐代書法與翠玉白菜。"
+        },
+        {
+          "title": "大稻埕夏日節淡水河煙火晚間專車行",
+          "scope": "nearby-cultural",
+          "detail": "搭乘淡水信義線或專車 20 分鐘抵達百年河港大稻埕，感受週三夏夜河面璀璨煙火與市集活力。"
+        },
+        {
+          "title": "冰涼植萃護膚 SPA 與日式「夏湯」深層排汗舒眠",
+          "scope": "on-property",
+          "detail": "體驗日本傳統夏日泡湯養生法——短暫浸浴溫熱礦泉排汗後以冷泉收斂毛孔，換得一夜好眠。"
+        }
+      ],
+      "insiderTip": "善用七月相對寬裕的訂房檔期，無須苦等三個月即可輕鬆入手夢寐以求的「松」或「櫻」日式房型或奢華 SPA 午茶套組。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "盛夏酷熱與颱風觀察期（26°C–34°C、高降雨），適合午後聽雷雨品義大利白酒、傍晚騎行關渡夕陽濕地。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月午後大屯山頭常湧起壯觀夏雲與雷雨，把北投林木洗得翠亮如玉；傍晚暑氣消退時赴關渡自然公園吹河風賞觀音山落日，或探訪全台唯一擁有溫泉浴池的眷村「北投中心新村」，別具在地文青韻味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "傍晚關渡自然公園紅樹林濕地與淡水河夕陽單車",
+          "scope": "nearby-cultural",
+          "detail": "16:30 後沿清涼河風車道慢騎，飽覽觀音山金色夕照與候鳥棲息的翠綠水岸。"
+        },
+        {
+          "title": "The Restaurant 盛夏義式冷前菜與西西里火山白酒品飲",
+          "scope": "on-property",
+          "detail": "以礦物感鮮明的埃特納火山白酒與弗留利白酒佐搭生醃干貝與羅勒手工麻花麵。"
+        },
+        {
+          "title": "北投中心新村「全台唯一溫泉眷村」文史散步",
+          "scope": "nearby-cultural",
+          "detail": "走入修復細膩的歷史眷村聚落，一探日治療養院與戰後公共溫泉浴室交織的獨特庶民記憶。"
+        }
+      ],
+      "insiderTip": "淡水信義紅線捷運自台北 101 直達北投僅需約 30 分鐘，即使八月遇雨也能優雅銜接信義區購物與北投私密隱居。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初秋晚風漸涼（23°C–30°C、中等降雨），泡湯舒適度迅速回升，並搶先預告秋季野菇料理與北投早市庶民美味。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月悄悄為北投拉開溫泉季序幕：入夜氣溫回落至清爽的 23°C，竹林微風伴著青磺泉香愈發迷人；The Restaurant 開始以秋季牛肝菌與北義陳年紅酒為下月白松露盛季暖身。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋涼夜青磺泡湯與山谷中秋賞月",
+          "scope": "on-property",
+          "detail": "在漸涼的九月清朗月色下重拾久泡溫泉的舒暢，仰望翠竹剪影映照秋月。"
+        },
+        {
+          "title": "清晨 7:30 北投傳統市場老饕尋味：矮仔財滷肉飯與蔡元益古早紅茶",
+          "scope": "nearby-cultural",
+          "detail": "步行下山深入台北最具生命力的傳統早市，一次征服排隊傳奇滷肉飯與古早味決明子冰紅茶。"
+        },
+        {
+          "title": "新北投百年木造車站、凱達格蘭文化館與北投文物館建築巡禮",
+          "scope": "nearby-cultural",
+          "detail": "串聯 1916 年老車站與平埔族文史，完整閱讀北投百年溫泉鄉前世今生。"
+        }
+      ],
+      "insiderTip": "極力推薦排一個早晨下山 10 分鐘逛北投市場喝蔡元益紅茶配矮仔財滷肉飯，與三二行館的極致法義優雅形成迷人的台北雙面反差。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋涼正式降臨（20°C–26°C、中等降雨），台北溫泉季盛大開跑，The Restaurant 更迎來全台饕客朝聖的義大利阿爾巴白松露季。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月是三二行館的雙重高潮！新北投迎來熱鬧的「台北溫泉季」，日本松山市道後溫泉撞神轎隊伍與那卡西老歌點亮溫泉街；與此同時，空運直送的義大利皮埃蒙特阿爾巴白松露（Alba White Truffle）隆重進駐 The Restaurant，滿室奢華幽香令台北美食界趨之若鶩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Restaurant 年度盛事：義大利阿爾巴白松露限定饗宴",
+          "scope": "on-property",
+          "detail": "品嚐主廚於桌邊現刨珍稀阿爾巴白松露覆蓋手工蛋黃細麵、義式燉飯與嫩烤小牛肉的年度傳奇菜單。"
+        },
+        {
+          "title": "台北溫泉季盛會與日本松山道後神轎文化踩街",
+          "scope": "nearby-cultural",
+          "detail": "感受北投與日本名湯締盟的節慶熱力，欣賞浴衣遊行、撞神轎祭典與懷舊那卡西樂聲。"
+        },
+        {
+          "title": "陽明山七星山與冷水坑金銀芒草浪花秋行",
+          "scope": "concierge-access",
+          "detail": "登高欣賞十月秋風拂過火山草原捲起千層銀白芒花浪，傍晚下山直奔暖湯。"
+        }
+      ],
+      "insiderTip": "三二行館的阿爾巴白松露饗宴在台北美食圈極度搶手，確認十月訂房的當下務必同步預留 The Restaurant 晚宴席次。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽秋意達全年黃金甜區（17°C–23°C、中等降雨），白松露香氣達最巔峰，陽明山芒草與早楓金紅交織。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "十一月是三二行館無可爭議的全年巔峰：17°C 的微寒夜氣令青磺泉霧氣磅礡迷人，義大利阿爾巴白松露進入香氣最濃郁飽滿的成熟高峰，而上山 20 分鐘的擎天崗與冷水坑正鋪滿夕陽下如銅金閃耀的芒花海。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "白松露巔峰盛季與酒窖珍藏老年份巴羅洛私享晚宴",
+          "scope": "on-property",
+          "detail": "在僅 40 席的玻璃森林餐廳內，以侍酒師精選年份皮埃蒙特老酒對弈香氣爆發的十一月白松露。"
+        },
+        {
+          "title": "17°C 晨霧私湯與客房專人呈獻日式晨膳",
+          "scope": "on-property",
+          "detail": "於清晨薄霧中泡完第一輪暖湯，在房內優雅享用現烤旬魚、溫潤柴魚高湯與手作麵包。"
+        },
+        {
+          "title": "擎天崗與冷水坑夕陽金銅芒草草原漫遊",
+          "scope": "concierge-access",
+          "detail": "捕捉十一月低斜暖陽將大屯火山群芒草染成大片金銅色的壯麗瞬間，再回谷泡湯驅寒。"
+        }
+      ],
+      "insiderTip": "十一月微寒之際特別推薦歐式「玉」套房或日式「松」套房，其寬闊室內外石砌大湯池蓄溫極佳，夜裡久泡倍感舒暢。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "深冬冷氣團加持（14°C–20°C、中等降雨），北投地熱白煙瀰漫如京都冬夜，節慶燭光義宴與百年佳山旅館茶席韻味十足。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月賦予北投最濃郁的歲末冬湯氛圍：冷氣團讓石板巷弄蒸騰起溫熱硫磺白霧，陽明山平菁谷仍有最後一抹冬楓留駐；對渴望避開信義區跨年人海的旅人而言，三二行館的五房私密冬宴堪稱台北最優雅的歲末歸宿。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬至青磺名湯深度驅寒與暖薑草本茶儀式",
+          "scope": "on-property",
+          "detail": "在濕冷台北冬日沉浸於溫熱火山泉水中，出浴後於靜謐休憩區品味現熬高山老薑茶。"
+        },
+        {
+          "title": "耶誕與歲末限定義式燭光佳節套餐",
+          "scope": "on-property",
+          "detail": "以慢烤冬令野味、手工義大利麵與義大利頂級氣泡酒優雅犒賞一整年的辛勞。"
+        },
+        {
+          "title": "北投文物館（1921 年佳山旅館）百年檜木古建築抹茶午後",
+          "scope": "nearby-cultural",
+          "detail": "探訪行館上方保存最壯觀的日治時期高級溫泉料亭古蹟，在純粹檜木榻榻米大廣間細賞台灣原民工藝與京都風味茶點。"
+        }
+      ],
+      "insiderTip": "十二月週末與耶誕夜極早售罄，若安排週二至週四平日入住並加購午後 SPA 療程，最能獨享三二行館的極致從容與靜謐。"
+    }
+  }
+}

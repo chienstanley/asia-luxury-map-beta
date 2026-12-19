@@ -1,0 +1,486 @@
+{
+  "hotelId": 228,
+  "hotelName": "別府 神仙 (Beppu Shinsen)",
+  "city": "別府",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "由高千穗名宿「旅館 神仙」名門家族於 2026 年七月在靜謐南立石區揭幕，這座隸屬日本旅館協會（Ryokan Collection）、僅設四間套房的成人限定傑作，重新定義了別府的極致私密奢華。每間 122 至 183 平方公尺的宮殿級套房皆坐擁私人日本庭園、天然露天風呂、岩盤浴與書齋，並呈獻以宮崎夢幻「尾崎牛」與豐後水道海味為主角的京懷石。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（2–10°C）人潮稀少，凸顯套房內私人岩盤浴、露天風呂與極品冬日河豚懷石。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "全館僅設四間成人專屬套房（清涼殿、瑞光殿、紫宸殿、鳳凰殿），冬日靜謐感無可比擬。賓客可於私人露天風呂與溫熱岩盤浴間從容切換，再細品豐後水道河豚與宮崎尾崎牛京懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人露天風呂與岩盤浴（Ganbanyoku）循環",
+          "scope": "on-property",
+          "detail": "交替體驗深層溫熱的石板岩盤浴與面向私人庭園的天然溫泉，自體內徹底回暖。"
+        },
+        {
+          "title": "冬季京懷石與尾崎牛涮涮鍋",
+          "scope": "on-property",
+          "detail": "於完全私密的空間中，大啖傳奇宮崎尾崎牛與當令豐後水道冬季海味。"
+        },
+        {
+          "title": "別府公園與百年竹瓦溫泉晨間靜遊",
+          "scope": "nearby-cultural",
+          "detail": "下山 10 分鐘探訪蒼松掩映的公園與 1879 年歷史浴場，獨享淡季寧靜。"
+        }
+      ],
+      "insiderTip": "別府 神仙嚴格限定成人入住；若追求極致空間感，首選 183 平方公尺的「鳳凰殿」或 162 平方公尺的「清涼殿」。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（3–11°C）結合別府全年最靜謐的月份，最適合套房內慢活養生並輕鬆預訂四室之一。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "每間套房皆是一座自給自足的療癒聖地：私人書齋、頂級按摩椅、岩盤浴與日本庭園，在微寒二月裡讓足不出戶的慢活時光成為最高享受。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "套房私人書齋與枯山水庭園靜思",
+          "scope": "on-property",
+          "detail": "於靜謐冬日午後品飲職人茗茶、靜讀並凝望專屬青苔蒼松庭園。"
+        },
+        {
+          "title": "冬季豐後水道關鯖魚京懷石",
+          "scope": "on-property",
+          "detail": "細品油脂豐腴的冬季關鯖魚與京都風格高湯美饌。"
+        },
+        {
+          "title": "明礬湯之花聚落探訪",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車上山 15 分鐘，欣賞冬日白煙中傳統茅草小屋採集溫泉結晶。"
+        }
+      ],
+      "insiderTip": "二月最有機會精準訂到心儀的專屬房型——建議準時於下午 2:00 辦理入住，盡享完整 21 小時奢華靜修。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 6–15°C 春日搭配適中降雨，為私人日本庭園與鄰近別府公園帶來初綻春櫻。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬喚醒鄰近別府公園的櫻花，也為私人庭園露天風呂拂來柔和春風。廚房亦換上春筍、山野菜與豐後水道櫻鯛。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季京懷石晚宴",
+          "scope": "on-property",
+          "detail": "以博物館級古董器皿盛裝鮮嫩春筍、山野菜與宮崎尾崎牛。"
+        },
+        {
+          "title": "別府公園三月下旬賞櫻散策",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車下山 10 分鐘，漫步於盛開櫻樹與百年巨松之間。"
+        },
+        {
+          "title": "清朗春晨私人庭園露天風呂",
+          "scope": "on-property",
+          "detail": "伴隨清脆鳥鳴與初綻春綠，於專屬庭園湯池開啟一日。"
+        }
+      ],
+      "insiderTip": "全館僅四間套房，三月下旬至四月賞櫻季請務必提前 6 個月以上預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 10–19°C 氣候將滿開櫻花、扇山火祭與四室限定的極致靜謐完美結合。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月上旬別府迎來滿開櫻花與震撼的扇山火祭。遠離鐵輪區觀光巴士的南立石幽靜山坡，讓您的私人庭園始終保有絕對寧靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "別府八湯溫泉祭與扇山火祭",
+          "scope": "nearby-cultural",
+          "detail": "親睹四月上旬壯觀的山坡燒山盛事，隨後退回靜謐無聲的私人庭園。"
+        },
+        {
+          "title": "私人庭園茗茶與春季和菓子",
+          "scope": "on-property",
+          "detail": "俯瞰滿園春意，細品京都風格季節和菓子與大分煎茶。"
+        },
+        {
+          "title": "別府傳統竹藝工坊賞藝",
+          "scope": "nearby-cultural",
+          "detail": "前往 10 分鐘車程外的藝廊，鑑賞國寶級別府編織竹籃藝術。"
+        }
+      ],
+      "insiderTip": "若計畫造訪別府地獄溫泉，建議避開 4 月 29 日至 5 月 5 日的黃金週一日遊車潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，15–23°C 的晴暖日子將每間套房的私人日本庭園化作透亮翡翠。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月將私人庭園染成鮮嫩新綠青楓，鄰近鶴見岳亦盛開野生粉紅杜鵑。溫和的 20°C 夜晚最適合長時享受露天泡湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "新綠庭園露天風呂與岩盤浴療癒",
+          "scope": "on-property",
+          "detail": "於鮮活翡翠新綠環繞中，交替享受私人溫泉與溫熱岩盤浴。"
+        },
+        {
+          "title": "鶴見岳空中纜車賞杜鵑",
+          "scope": "nearby-cultural",
+          "detail": "五月下旬搭計程車 10 分鐘至纜車站，登高飽覽野生粉紅杜鵑花海。"
+        },
+        {
+          "title": "初夏關竹筴魚與尾崎牛京懷石",
+          "scope": "on-property",
+          "detail": "品嚐當令豐後水道關竹筴魚與柔嫩宮崎尾崎和牛。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有最理想的庭園氣候與從容的在地觀光節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 19–26°C 梅雨季豪雨限制戶外行程，惟私人青苔庭園與套房岩盤浴更顯療癒。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月豪雨將每間套房專屬的日本庭園洗滌得翠綠欲滴。由於露天風呂、岩盤浴與頂級按摩椅皆設於套房之內，雨季反而成為最深層的養生假期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "聽雨私人露天風呂與岩盤浴",
+          "scope": "on-property",
+          "detail": "無須踏出房門一步，於專屬聖地內靜聽梅雨敲打庭園綠葉。"
+        },
+        {
+          "title": "初夏鱧魚與大分旬味京懷石",
+          "scope": "on-property",
+          "detail": "細品刀工精細的京都風格夏季鱧魚與冰鎮高湯佳餚。"
+        },
+        {
+          "title": "鐵輪有頂蒸浴屋避雨體驗",
+          "scope": "nearby-cultural",
+          "detail": "遇陣雨時往北 10 分鐘探訪傳統屋頂遮蔽的地熱蒸氣浴。"
+        }
+      ],
+      "insiderTip": "若想專程安排純粹的套房養生宅度假，六月是較容易預訂這四間夢幻套房的靜謐空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 23–30°C 氣候伴隨月初梅雨令正午觀光吃力，惟 122–183 平方公尺冷氣套房依然無比涼爽。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "在 122 至 183 平方公尺的手工原木涼爽空間中徹底避開七月濕熱。夏季懷石主打冰鎮豐後水道刺身、香魚與清爽柑橘點綴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "沁涼夏季京懷石與九州清酒",
+          "scope": "on-property",
+          "detail": "於涼爽私密空間細品極致鮮甜的大分海味與冰鎮清酒搭餐。"
+        },
+        {
+          "title": "暮色海風私人庭園露天風呂",
+          "scope": "on-property",
+          "detail": "待日落海風吹散暑氣後，再悠然入池享受露天泡湯。"
+        },
+        {
+          "title": "別府夏季海濱煙火大會",
+          "scope": "nearby-cultural",
+          "detail": "七月下旬傍晚前往海濱欣賞絢麗夏夜煙火。"
+        }
+      ],
+      "insiderTip": "七、八月黃昏務必緊閉庭園拉門，以防夏季昆蟲飛入套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱的 24–32°C 氣候伴隨颱風風險需妥善規劃室內行程，惟超私密套房提供最優雅的避暑空間。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "宮殿級寬敞套房專為流連室內而生：上午 10:00 前輕鬆觀光、正午退回私人書齋與岩盤浴充電，入夜再於繁星下享受露天溫泉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "正午套房靜修與頂級按摩椅修復",
+          "scope": "on-property",
+          "detail": "於涼爽靜謐的私密空間中優雅度過 32°C 正午酷暑。"
+        },
+        {
+          "title": "宮崎尾崎牛與夏季旬蔬京懷石",
+          "scope": "on-property",
+          "detail": "大啖宮崎最珍稀的尾崎和牛搭配陽光熟成的九州夏蔬。"
+        },
+        {
+          "title": "由布院清涼高原一日遊",
+          "scope": "nearby-cultural",
+          "detail": "搭乘計程車翻越山嶺 30 分鐘，前往海拔 450 公尺較涼爽的由布院盆地。"
+        }
+      ],
+      "insiderTip": "八月請留意九州颱風預報，並與女將團隊事先確認機場或車站的私人專車接駁。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–27°C），月初雖有颱風風險，但九月下旬迎來清朗秋風與臭橙秋收菜單。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬大分清香的青臭橙與初秋蕈菇進入京懷石廚房。轉涼的秋夜重新喚醒長時浸泡於私人庭園溫泉的極致樂趣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋臭橙與海味京懷石",
+          "scope": "on-property",
+          "detail": "品嚐新鮮青臭橙提香高湯、豐後水道鮮魚與尾崎牛。"
+        },
+        {
+          "title": "秋夜私人露天風呂與岩盤浴",
+          "scope": "on-property",
+          "detail": "隨著九月下旬暑濕消退，於清朗秋夜徹底放鬆身心。"
+        },
+        {
+          "title": "別府竹藝與陶藝職人工作室探訪",
+          "scope": "nearby-cultural",
+          "detail": "趁平季人潮稀少，從容拜訪在地竹編與陶藝名家。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低且四間套房的預訂彈性大增。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，帶來最理想的庭園泡湯氣溫與極品秋季京懷石。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "乾爽晴朗的十月讓私人日本庭園與露天溫泉自清晨至午夜皆迷人無比。香氣馥郁的松茸、秋栗與醇美九州地酒成為晚宴主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季松茸與尾崎牛京懷石",
+          "scope": "on-property",
+          "detail": "品嚐香氣四溢的秋茸與傳奇宮崎尾崎牛涮涮鍋。"
+        },
+        {
+          "title": "鶴見岳空中纜車初紅秋楓",
+          "scope": "nearby-cultural",
+          "detail": "於 18°C 清朗秋陽下登頂火山，搶先欣賞高處初轉紅的楓林。"
+        },
+        {
+          "title": "暮色點燈私人庭園露天風呂",
+          "scope": "on-property",
+          "detail": "於微涼十月暮色中，凝望夜間點燈的專屬日本庭園。"
+        }
+      ],
+      "insiderTip": "全館僅設四間套房，十月週末極速客滿，務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的 9–17°C 日子將私人庭園染上璀璨秋色，與熱騰騰天然礦泉相得益彰。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中旬將別府周邊群山與每間套房的私人庭園點綴成緋紅與金黃。清冷空氣讓交替體驗溫熱石板岩盤浴與露天風呂格外療癒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人秋楓庭園露天風呂",
+          "scope": "on-property",
+          "detail": "於完全私密的空間裡，在璀璨紅葉下浸潤源泉掛流天然溫泉。"
+        },
+        {
+          "title": "盛秋京懷石晚宴",
+          "scope": "on-property",
+          "detail": "以巧奪天工的秋日擺盤珍饈與精選九州清酒歡慶紅葉季。"
+        },
+        {
+          "title": "由布院與金鱗湖紅葉兜風",
+          "scope": "nearby-cultural",
+          "detail": "清晨往西駕車 30 分鐘穿越緋紅山道賞楓。"
+        }
+      ],
+      "insiderTip": "十一月中旬請提前 6 至 9 個月預訂；這座四室秘境堪稱九州最尊榮稀有的賞楓名宿之一。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 4–12°C 氣候，結合冬季河豚與尾崎牛懷石、岩盤浴及熱騰騰露天風呂。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "清冷的十二月空氣放大了私人岩盤浴與庭園露天風呂的極致暖意，豐後水道冬河豚與暖心涮涮鍋則成就最奢華的歲末晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "住友典藏精選展",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬至柚子與岩盤浴暖身儀式",
+          "scope": "on-property",
+          "detail": "感受清冷十二月空氣與深層石板暖意、熱騰騰礦泉的極致療癒。"
+        },
+        {
+          "title": "歲末尾崎牛與冬河豚京懷石",
+          "scope": "on-property",
+          "detail": "於絕對私密的空間中盡享九州最頂級的冬季美饌。"
+        },
+        {
+          "title": "別府聖誕幻想曲冬日煙火",
+          "scope": "nearby-cultural",
+          "detail": "十二月下旬傍晚前往別府灣畔欣賞璀璨冬夜煙火。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且尚未進入跨年週加價期，是極致靜謐的奢華空檔。"
+    }
+  }
+}

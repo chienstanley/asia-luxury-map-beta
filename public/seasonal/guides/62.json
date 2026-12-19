@@ -1,0 +1,448 @@
+{
+  "hotelId": 62,
+  "hotelName": "Hoshino Resorts RISONARE Tomamu",
+  "city": "Shimukappu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    11
+  ],
+  "annualOverview": "Rising from a secluded coniferous hilltop in central Hokkaido, this all-suite resort equips every 100-square-meter-plus suite with a panoramic jet bath and private sauna, anchored by northern Italian fine dining at OTTO SETTE TOMAMU. Winter dazzles with ski-in powder, the Terrace of Frosted Trees, and the nocturnal Ice Village, while summer draws early risers to the iconic Unkai Sea of Clouds Terrace.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Bitterly cold, powdery days (-15 to -4C, high snowfall) unlock Tomamu's magical Ice Village, Ice Hotel, and peak inland Hokkaido powder.",
+      "weather": {
+        "tempMinC": -15,
+        "tempMaxC": -4,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Tomamu's winter peaks from January 20 onward when the Ice Hotel (Jan 20-Feb 20), Ice Chapel (Jan 20-Feb 14), and early 7:45 AM SHIBARE TIME frost-viewing gondola (Jan 20-Feb 10) all overlap alongside the nightly Ice Village and Frosted Tree Morning High Tea.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ice Village, Ice Bar & Ice Chapel Evening Visit",
+          "scope": "on-property",
+          "detail": "Wander through illuminated domes sculpted from solid ice (5-10 PM) for cocktails in ice glasses and a 15-minute evening concert at the Ice Chapel."
+        },
+        {
+          "title": "SHIBARE TIME Frosted Tree Gondola at First Light",
+          "scope": "on-property",
+          "detail": "Ride the 7:45 AM gondola (from Jan 20) to 1,088 meters to witness glittering rime-frosted trees and diamond dust over the Hidaka Mountains."
+        },
+        {
+          "title": "Winter Course Dinner at OTTO SETTE TOMAMU",
+          "scope": "on-property",
+          "detail": "Savor Chef Shohei Suzuki's northern Italian Hokkaido menu—featuring roasted Hanasaki crab linguine—on the 31st floor."
+        }
+      ],
+      "insiderTip": "Target January 20 to February 10 for the only window when the Ice Hotel, Ice Chapel, Ice Village, and 7:45 AM frost gondola all run simultaneously; book OTTO SETTE TOMAMU well in advance."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp sub-zero temperatures (-15 to -3C, high snowfall) deliver deep dry powder, full Ice Village access, and sparkling winter views.",
+      "weather": {
+        "tempMinC": -15,
+        "tempMaxC": -3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Ice Village, Ice Hotel (through Feb 20), and Ice Chapel (through Feb 14) remain in full swing while dry inland powder refreshes the 29 ski trails and CAT-ski backcountry tours on Mount Karifuri.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Karifuri CAT Ski Backcountry Tour",
+          "scope": "concierge-access",
+          "detail": "Board a heated snowcat for guided, untracked deep-powder descents and a gourmet yurt lunch in untouched Hokkaido wilderness."
+        },
+        {
+          "title": "Ice Afternoon Tea Inside the Ice Village",
+          "scope": "on-property",
+          "detail": "Reserve a 40-minute seating (through Feb 20) for warm artisanal teas and frozen desserts inside a sub-zero ice dome."
+        },
+        {
+          "title": "In-Suite Panoramic Jet Bath & Private Sauna",
+          "scope": "on-property",
+          "detail": "Thaw out after -15C evenings in your suite's private sauna and floor-to-ceiling forest-view whirlpool bath."
+        }
+      ],
+      "insiderTip": "Reserve the Resort Liner shuttle bus from New Chitose Airport at least 9 days ahead, as winter services with no advance bookings are canceled."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier ski days (-10 to 2C, moderate snowfall) offer uncrowded slopes, though the Ice Village closes March 10.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": 2,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "The Ice Village wraps up its final ten nights through March 10, while sunny spring skiing, the Terrace of Frosted Trees, and tropical swimming at Mina-Mina Beach continue through month's end.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Spring Skiing & Terrace of Frosted Trees",
+          "scope": "on-property",
+          "detail": "Carve wide groomed runs under bright March sunshine with sweeping visibility across the Hidaka range."
+        },
+        {
+          "title": "Mina-Mina Beach & Kirin-no-Yu Open-Air Bath",
+          "scope": "on-property",
+          "detail": "Swim in Japan's largest indoor 30C wave pool before stepping out into the snow-rimmed open-air bath."
+        },
+        {
+          "title": "Hokkaido Crab & Salmon Dinner at Buffet Dining hal",
+          "scope": "on-property",
+          "detail": "Enjoy freshly prepared Hokkaido seafood and artisanal dairy desserts in a relaxed resort dining hall."
+        }
+      ],
+      "insiderTip": "Visit before March 10 if the Ice Village is a must-see; late March is quieter and cheaper, with RISONARE Tomamu closing at noon on April 1 for spring maintenance."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "RISONARE Tomamu closes for spring maintenance from April 1 to April 22, reopening April 23 into muddy snowmelt before Unkai Terrace opens.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The property shuts down for annual winter-to-summer transition maintenance for most of April (reopening April 23, 2027), while the Unkai Gondola remains closed until mid-May.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-April In-Suite Sauna & Forest Retreat",
+          "scope": "on-property",
+          "detail": "For stays after April 23, enjoy near-empty resort grounds, Mina-Mina Beach, and private suite saunas."
+        },
+        {
+          "title": "Spring Season Opening at OTTO SETTE TOMAMU",
+          "scope": "on-property",
+          "detail": "Be among the first to taste Chef Suzuki's spring Hokkaido Italian menu when the restaurant reopens in late April."
+        }
+      ],
+      "insiderTip": "Avoid April entirely—RISONARE Tomamu is closed April 1-22, ski lifts are shut, and the signature Unkai Terrace does not open until May 13."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, fresh spring days (3 to 16C, moderate rain) bring the much-anticipated opening of Unkai Terrace on May 13 and lush farm pastures.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The iconic Unkai Terrace opens for the season on May 13, 2027 (5:00-7:00 AM gondola), while Farm Area cattle return to green meadows and fresh Tomamu milk gelato debuts.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Gondola to Unkai Terrace & Cloud Walk",
+          "scope": "on-property",
+          "detail": "Ascend at 5 AM (from May 13) to stand above swirling valleys of sea-of-clouds formations with hot coffee at Kumo Cafe."
+        },
+        {
+          "title": "Farm Area Pasture Stroll & Dairy Tasting",
+          "scope": "on-property",
+          "detail": "Lounge on giant hay beds amid grazing cows and sample fresh Tomamu milk, soft-serve, and artisanal cheeses."
+        },
+        {
+          "title": "Forest Restaurant Nininupuri Dinner",
+          "scope": "on-property",
+          "detail": "Dine amid floor-to-ceiling glass surrounded by newly greened Hokkaido birch and pine woods."
+        }
+      ],
+      "insiderTip": "Schedule your May stay after May 13 so you don't miss Unkai Terrace, and pack a warm down jacket—summit dawn temperatures hover near 3-5C."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry mountain days (9 to 20C, low rain) avoid mainland Japan's rainy season with prime morning Unkai cloud viewing and fresh asparagus.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Unkai Gondola shifts to early 4:30 AM summer hours alongside Unkai Yoga and the mid-June opening of Mount Tomamu's summit hiking trail, while Hokkaido escapes Honshu's monsoon.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Unkai Yoga Above the Sea of Clouds",
+          "scope": "on-property",
+          "detail": "Join guided dawn stretching sessions on the mountain deck as morning mist lifts off the Hidaka peaks."
+        },
+        {
+          "title": "Mount Tomamu Summit Morning Hike",
+          "scope": "on-property",
+          "detail": "Follow the 40-minute alpine ridge trail from the upper gondola station (opening mid-June) for 360-degree Hokkaido views."
+        },
+        {
+          "title": "Sorachi River Spring Rafting Excursion",
+          "scope": "concierge-access",
+          "detail": "Navigate crystal-clear mountain rapids 30 minutes away with resort-arranged guides."
+        }
+      ],
+      "insiderTip": "Stay at least two nights in June—Unkai sea-of-clouds occurrence averages around 40% per morning, so multiple dawns dramatically raise your odds."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) combine peak summer Unkai cloud seas with Furano lavender day trips and cool alpine nights.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak summer Unkai formations roll across the valley at dawn, Furano's famous purple lavender fields bloom 60 minutes north, and the resort's Farm Area hosts summer melon and champagne outdoor terraces.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Furano & Biei Lavender Fields Day Trip",
+          "scope": "concierge-access",
+          "detail": "Drive 60 minutes north to Farm Tomita and Biei's patchwork hills during peak mid-July lavender bloom."
+        },
+        {
+          "title": "Melon & Champagne Terrace in the Farm Area",
+          "scope": "on-property",
+          "detail": "Pair chilled vintage champagnes with sweet, peak-season Hokkaido red-fleshed melons outdoors at twilight."
+        },
+        {
+          "title": "Hot Air Balloon Tethered Flight at Dawn",
+          "scope": "on-property",
+          "detail": "Float gently above Tomamu's emerald forests and pastures in calm early-morning air."
+        }
+      ],
+      "insiderTip": "Book your Unkai Gondola time slot at 5 PM the previous evening via the resort's system, and check the live summit webcam at 4 AM before heading out."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant mountain warmth (15 to 25C, moderate rain) offers a refreshing escape from mainland heat with peak summer farming, rafting, and starry nights.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Unkai Terrace operates daily from 4:30 AM alongside summer family adventures, nocturnal wildlife safaris, sweet Hokkaido corn and melons, and evening fireworks over the resort meadows.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Tasting Dinner at OTTO SETTE TOMAMU",
+          "scope": "on-property",
+          "detail": "Taste peak summer Hokkaido sweet corn, sea urchin, and Tokachi beef paired with natural wines on the 31st floor."
+        },
+        {
+          "title": "Guided Nighttime Wildlife Safari",
+          "scope": "on-property",
+          "detail": "Ride a quiet resort cart through forested trails after dark to spot wild Ezo deer and red foxes."
+        },
+        {
+          "title": "Cloud Pool & Cloud Bed Morning Lounging",
+          "scope": "on-property",
+          "detail": "Relax in the giant suspended hammock net at 1,088 meters watching clouds drift below your feet."
+        }
+      ],
+      "insiderTip": "August—especially Obon week—is Tomamu's busiest summer month; book OTTO SETTE TOMAMU and its complimentary 30th-floor childcare service immediately upon reserving."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) bring high Unkai cloud-sea probability, autumn harvest menus, and thinning summer crowds.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Cooler September nights create strong temperature inversions ideal for morning sea-of-clouds formations, while the Farm Area celebrates Hokkaido's potato, pumpkin, and salmon harvest.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Unkai Terrace & Unkai Guide Walk",
+          "scope": "on-property",
+          "detail": "Ascend at 5 AM with live meteorological commentary as crisp autumn inversions generate dramatic cloud seas."
+        },
+        {
+          "title": "Autumn Hokkaido Italian Course at OTTO SETTE",
+          "scope": "on-property",
+          "detail": "Enjoy newly harvested Tokachi root vegetables, wild mushrooms, and autumn seafood high above the forest."
+        },
+        {
+          "title": "Hotalu Street Evening Dining & Wine Stroll",
+          "scope": "on-property",
+          "detail": "Walk the illuminated mid-mountain timber boardwalk for artisanal ramen, soup curry, and Hokkaido wines."
+        }
+      ],
+      "insiderTip": "September delivers some of the year's highest Unkai cloud odds with far shorter gondola lines than July or August."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, clear days (2 to 14C, moderate rain) bathe Tomamu's birch forests in gold and crimson through Unkai Terrace's final day on October 17.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak koyo foliage sweeps across the Hidaka Mountains and Tomamu's hillsides in early-to-mid October, with Unkai Terrace closing for the season after October 17, 2027.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Final-Weeks Foliage & Sea of Clouds Gondola",
+          "scope": "on-property",
+          "detail": "Catch the rare sight of autumn-red mountain ridges poking through swirling morning clouds before October 17."
+        },
+        {
+          "title": "Golden Birch Forest Walk & Farm Cafe",
+          "scope": "on-property",
+          "detail": "Stroll carpeted forest paths beneath glowing yellow birches before warming up with hot Tomamu milk cocoa."
+        },
+        {
+          "title": "Autumn Foliage View from Your Suite Jet Bath",
+          "scope": "on-property",
+          "detail": "Soak in hot water overlooking a sea of autumn treetops from your high-floor RISONARE suite."
+        }
+      ],
+      "insiderTip": "Visit before October 17 to ride the Unkai Gondola; the resort stays open through October 31 before closing for November maintenance."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "closed",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "RISONARE Tomamu and the entire Hoshino Resorts Tomamu complex close for annual pre-winter maintenance from November 2 through November 30.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "The resort, gondola, Mina-Mina Beach, and all restaurants undergo full seasonal maintenance closure from November 2 to November 30, 2027 to prepare for winter ski operations.",
+      "oneTimeEvents": [],
+      "topActivities": [],
+      "insiderTip": "Do not plan a November visit—the property is closed from November 2 to 30, reopening December 1 for ski season."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, sub-zero days (-12 to -2C, high snowfall) launch the ski season on December 1, with the Ice Village opening December 20.",
+      "weather": {
+        "tempMinC": -12,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Ski lifts and the Terrace of Frosted Trees (which boasts its highest 72% frost rate in December) open December 1, followed by the Ice Village on December 20 and Ice Sweets/Boutique on December 30.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Terrace of Frosted Trees Winter Opening",
+          "scope": "on-property",
+          "detail": "Ride the gondola to 1,088 meters during December's peak rime-frost month for pristine white alpine panoramas."
+        },
+        {
+          "title": "Early-Season Skiing & Hotalu Street Apres-Ski",
+          "scope": "on-property",
+          "detail": "Ski directly into the cozy wooden shops and cafes of Japan's first ski-in/ski-out village."
+        },
+        {
+          "title": "Ice Bar & Ice Restaurant Opening Nights",
+          "scope": "on-property",
+          "detail": "Visit after December 20 for steaming cheese ramen and chilled cocktails inside newly sculpted ice domes."
+        }
+      ],
+      "insiderTip": "Arrive on or after December 20 if you want to experience the Ice Village, and note that the Ice Chapel and Ice Hotel do not open until January 20."
+    }
+  }
+}

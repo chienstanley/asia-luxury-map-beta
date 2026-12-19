@@ -1,0 +1,443 @@
+{
+  "hotelId": 239,
+  "hotelName": "OSTERIA SINCERITA",
+  "city": "山形",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    7,
+    8
+  ],
+  "annualOverview": "作為赤湯溫泉名宿「山形座 瀧波」的極致隱密別館，OSTERIA SINCERITA 僅設三間 135 至 150 平方公尺的寬敞套房（Grano、Monte、Alba），將擁有 930 年歷史的源泉掛流天然溫泉，與以置賜盆地風土打造的義式饗宴完美融合。其豐饒盆地節奏於四月烏帽子山賞櫻、六月山形櫻桃採收與十月紅葉及葡萄釀造季步入巔峰，而大雪紛飛的隆冬則以米澤雪燈籠祭與蒸氣溫泉最為迷人。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "大雪紛飛的零下置賜冬日（-5至2°C，降雪豐沛）帶來夢幻的赤湯雪見溫泉、藏王樹冰一日遊與暖心冬日義式美饌。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "深厚冬雪覆蓋置賜盆地，向北 50 分鐘車程的藏王溫泉點亮著名的「藏王樹冰（Juhyo）」（2026年12月26日至2027年2月23日）；館內廚房則以米澤和牛、冬季根莖時蔬與山形在地葡萄酒譜寫暖胃義式套餐。",
+      "oneTimeEvents": [
+        {
+          "title": "藏王樹冰祭（Zao Juhyo Festival）",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "於向北 50 分鐘車程的藏王連峰夜間點亮壯觀的霧冰樹冰奇景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "置賜風土冬日義式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "細品以米澤牛、冬季鮮蔬與南陽在地佳釀演繹的季節義式套餐。"
+        },
+        {
+          "title": "套房專屬赤湯源泉雪見露天風呂",
+          "scope": "on-property",
+          "detail": "沉浸於純淨源泉掛流的赤湯天然溫泉，靜賞細雪飄落靜謐中庭。"
+        },
+        {
+          "title": "藏王纜車樹冰點燈專程之旅",
+          "scope": "nearby-cultural",
+          "detail": "搭乘藏王纜車登高，於暮色後親睹點燈照耀的巨型霧冰針葉林。"
+        }
+      ],
+      "insiderTip": "冬季建議自東京站搭乘山形新幹線直達赤湯站（約 2 小時 20 分鐘），免去雪中行駛東北山道的風險。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "深厚高山積雪（-5至3°C，降雪豐沛）適逢米澤浪漫的「上杉雪燈籠祭」（2027年2月13日至14日）與藏王樹冰最盛期。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "向南 25 分鐘車程的米澤市於 2027 年 2 月 13 至 14 日在上杉神社點亮 300 座高聳雪燈籠與 1,000 座雪洞燭火，藏王樹冰亦達全年最大規模。",
+      "oneTimeEvents": [
+        {
+          "title": "上杉雪燈籠祭（Uesugi Snow Lantern Festival）",
+          "startDate": "2027-02-13",
+          "endDate": "2027-02-14",
+          "note": "於車程 25 分鐘的米澤上杉神社點亮 300 座雪燈籠與 1,000 盞雪燭。"
+        },
+        {
+          "title": "藏王樹冰祭（Zao Juhyo Festival）",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "向北 50 分鐘車程的藏王連峰樹冰最盛期與夜間點燈。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "米澤上杉雪燈籠祭冬夜巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於 2 月 13 至 14 日漫步在上杉神社數百座手作雕鑿的搖曳雪燈籠之間。"
+        },
+        {
+          "title": "三間套房極致私密靜養假期",
+          "scope": "on-property",
+          "detail": "於 150 平方公尺寬敞的 Monte 或 Alba 套房中，享受從容早餐與天然礦物泡湯。"
+        }
+      ],
+      "insiderTip": "全館僅設三間套房（Grano、Monte、Alba），2027 年 2 月 13 至 14 日上杉雪燈籠祭週末極易售罄，請務必提早預訂。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與泥濘的換季步道（-2至8°C，降雨適中）使三月成為最靜謐的淡季，最適合純粹的美食與溫泉靜養。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "南陽葡萄園與稻田積雪漸融，初春野生蜂斗菜芽（蕗之薹）等山菜亦陸續點綴館內義式品鑑套餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "靜謐溫泉與置賜美酒佐餐假期",
+          "scope": "on-property",
+          "detail": "於山形最寧靜的月份，獨享三間套房的極致隱私與精品在地葡萄酒。"
+        },
+        {
+          "title": "赤湯百年酒莊品飲漫步",
+          "scope": "nearby-cultural",
+          "detail": "走訪距旅宿僅數分鐘路程的南陽歷史酒莊（包含著名的酒井酒莊）。"
+        }
+      ],
+      "insiderTip": "三月是全年最容易於臨近日期訂到這三間 135 至 150 平方公尺頂級套房的週末時段。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清朗晴朗的春日（4至16°C，降雨適中）點燃鄰近烏帽子山公園 1,000 株百年古櫻——日本賞櫻名所百選之一。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月中下旬，車程僅 5 分鐘的烏帽子山公園綻放 1,000 株江戶彼岸櫻、垂枝櫻與染井吉野櫻，館內亦推出春季野生山菜義式菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "烏帽子山公園千株古櫻賞花散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步於俯瞰整座置賜盆地的百年江戶彼岸櫻與垂枝櫻花海之下。"
+        },
+        {
+          "title": "春季野生山菜義式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "品嚐鮮採山形山菜，佐以清爽在地白酒感受東北春日甦醒。"
+        }
+      ],
+      "insiderTip": "山形櫻花花期比東京晚約兩週，提供絕佳的二度賞櫻機會，四月中下旬住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和陽光明媚的盆地氣候（10至22°C，降雨適中）在黃金週過後，展現水鏡稻田與滿山新綠。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "注滿春水的稻田在五月暖陽下如鏡面般倒映藏王與吾妻群峰，春季香草與清流溪魚亦成為晚宴餐桌主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "置賜葡萄園與田園鄉村兜風",
+          "scope": "nearby-cultural",
+          "detail": "於舒爽 20°C 空氣中，探索南陽陽光山坡葡萄園與歷史武家小鎮。"
+        },
+        {
+          "title": "露天風呂與美酒佐餐之夜",
+          "scope": "on-property",
+          "detail": "浸泡於礦物溫泉徹底舒展後，悠閒享用置賜風土義式晚宴。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日整座置賜盆地皆洋溢極致寧靜。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖濕且偶有梅雨陣雨（15至25°C，降雨偏高），卻因日本第一的山形「佐藤錦」櫻桃盛產季而格外迷人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月是宛如紅寶石般的山形「佐藤錦」櫻桃產季巔峰（佔全日本產量七成），不僅入菜季節甜點，亦可就近造訪果園現採品嚐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "佐藤錦櫻桃果園現採品鑑",
+          "scope": "nearby-cultural",
+          "detail": "六月中下旬造訪鄰近置賜果園，直接從枝頭摘下晶瑩鮮甜的紅寶石佐藤錦櫻桃。"
+        },
+        {
+          "title": "雨日私人溫泉與山形義式美饌",
+          "scope": "on-property",
+          "detail": "趁六月陣雨空檔，享受從容泡湯與山形在地季節料理。"
+        }
+      ],
+      "insiderTip": "鎖定 6 月 15 日至 28 日前往，正值佐藤錦櫻桃甜度最極致的黃金旬期。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "炎熱潮濕的內陸盆地午後（19至29°C，降雨偏高）使日間觀光略顯悶熱，但林蔭葡萄園與沁涼夏季義式料理仍具魅力。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月正值置賜夏季番茄、甜玉米與鮮蔬盛產，激發出明亮清爽的冷義大利麵與海鮮料理，佐以冰鎮白酒格外消暑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛夏置賜豐收義式晚宴",
+          "scope": "on-property",
+          "detail": "入夜後以鮮甜夏季傳統蔬菜與冰鎮山形葡萄酒消暑解熱。"
+        },
+        {
+          "title": "熊野大社晨間古杉參拜",
+          "scope": "nearby-cultural",
+          "detail": "趁正午盆地暑氣攀升前，走訪南陽擁有 1,200 年歷史的森林古社。"
+        }
+      ],
+      "insiderTip": "七月任何戶外行程皆請安排於上午 9:30 前，避開置賜盆地正午酷熱。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷暑盆地高溫（20至31°C，降雨偏高）與盂蘭盆節人潮降低日間舒適度，但八月初熱鬧的山形花笠祭為盛夏增添亮點。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "向北 45 分鐘車程的山形市於 8 月 5 至 7 日盛大舉辦東北四大夏祭之一「山形花笠祭」，萬名舞者揮舞紅花笠遊行，山形甜桃亦正值盛產。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山形花笠祭夏夜遊行之旅",
+          "scope": "nearby-cultural",
+          "detail": "於 8 月 5 至 7 日北上親身感受東北四大祭典之一的熱血鼓聲與舞陣。"
+        },
+        {
+          "title": "深夜套房赤湯溫泉靜泡",
+          "scope": "on-property",
+          "detail": "待入夜涼風降臨盆地後，於寬敞套房的私人湯池徹底放鬆。"
+        }
+      ],
+      "insiderTip": "8 月 5 至 7 日與盂蘭盆節檔期請提前數月預訂，並搭乘山形新幹線以避開夏季公路塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼舒適的氣溫（15至25°C，降雨適中）迎來南陽著名的葡萄採收季與山形芋煮鍋時節，惟偶有颱風風險。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "赤湯山坡葡萄園掛滿成熟的德拉瓦、麝香葡萄與釀酒葡萄，山形深受喜愛的秋季「芋煮（芋頭牛肉鍋）」季節亦同步展開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "赤湯葡萄採收與酒莊品飲巡禮",
+          "scope": "nearby-cultural",
+          "detail": "造訪數分鐘路程外的歷史家族酒莊，品嚐新鮮壓榨葡萄汁與精品年份佳釀。"
+        },
+        {
+          "title": "初秋義式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "品嚐山形野生菇蕈、無花果與醇厚紅酒交織的初秋轉換。"
+        }
+      ],
+      "insiderTip": "九月安排山形新幹線銜接時，請密切留意初秋颱風預報。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗秋日（9至19°C，降雨偏低）展現藏王與山寺的巔峰紅葉，並迎來新米「艷姬（Tsuyahime）」與野生菇蕈豐收。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "金黃稻田與藏王、懸崖古剎山寺的火紅楓葉交相輝映，OSTERIA SINCERITA 則以深秋野菇、米澤牛與新釀葡萄酒歡慶豐收。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深秋野菇與米澤牛義式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "細品展現置賜盆地全年最豐饒秋收的頂級義式料理。"
+        },
+        {
+          "title": "山寺懸崖古剎秋日登高賞楓",
+          "scope": "nearby-cultural",
+          "detail": "攀登千級石階，在紅金交織的楓海環抱下俯瞰壯闊山谷。"
+        }
+      ],
+      "insiderTip": "深秋是置賜盆地最迷人的美食與賞楓季節，十月住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽乾爽的晚秋（3至13°C，降雨偏低）於十一月初捕捉南陽與米澤的巔峰紅葉，搭配蒸氣露天風呂格外舒心。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上旬至中旬烏帽子山公園與米澤古寺染上火紅楓色，微寒清冽的空氣讓赤湯源泉泡湯倍感療癒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晚秋溫泉與山形新酒品飲之夜",
+          "scope": "on-property",
+          "detail": "先於私人湯池徹底暖身，再品嚐剛裝瓶上市的山形秋季新釀葡萄酒。"
+        },
+        {
+          "title": "南陽菊花祭百年人偶特展",
+          "scope": "nearby-cultural",
+          "detail": "十一月初造訪南陽市中心，欣賞全日本歷史最悠久的菊花人偶展。"
+        }
+      ],
+      "insiderTip": "十一月中旬住房清幽且山景澄澈，是大雪降臨前的靜謐黃金窗口。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "寒峭飄雪的初冬（-2至6°C，降雪豐沛）帶來溫馨節慶義式晚宴、蒸氣私人湯屋與十二月下旬開幕的藏王樹冰。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "初冬大雪將赤湯溫泉化為寂靜銀白世界，藏王連峰的樹冰祭亦於 2026 年 12 月 26 日盛大揭幕。",
+      "oneTimeEvents": [
+        {
+          "title": "藏王樹冰祭（Zao Juhyo Festival）",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "十二月下旬於向北 50 分鐘車程的藏王連峰展開夜間點燈霧冰奇景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "節慶冬日義式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於三間套房的極致隱私中，以米澤牛、冬季海鮮與年份佳釀歡度十二月。"
+        },
+        {
+          "title": "雪夜赤湯源泉私人風呂泡湯",
+          "scope": "on-property",
+          "detail": "在初冬細雪輕落中，沉浸於純淨礦物溫泉徹底放鬆。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開跨年週的搶房潮。"
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "hotelId": 3,
+  "hotelName": "東京柏悅酒店 (Park Hyatt Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "歷經指標性跨年翻修後於新宿公園塔 39 至 52 樓煥新重啟，東京柏悅酒店將丹下健三永恆的建築美學，與全面升級的 Club On The Park 雲端水療健身俱樂部，以及 Girandole by Alain Ducasse、「梢（Kozue）」與傳奇 52 樓 New York Grill & Bar 完美結合。高空視角於乾爽隆冬呈現銳利富士山全景，春秋兩季則盡覽新宿御苑與明治神宮的絕美花色與紅葉。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（2至10°C，降雨偏低）於 52 樓與 Club On The Park 呈現全年最清晰的白雪富士山全景。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾爽冬日空氣讓面西套房、「梢」與 47 樓玻璃穹頂泳池直接迎向雪冠富士山；車程 15 分鐘的明治神宮亦迎來數百萬新年初詣人潮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "52 樓 New York Grill 頂級牛排與現場爵士",
+          "scope": "on-property",
+          "detail": "伴隨現場爵士樂與澄澈 360 度冬日東京夜景，細品日本與美國頂級炭烤牛排。"
+        },
+        {
+          "title": "Club On The Park 47 樓高空泳池與桑拿",
+          "scope": "on-property",
+          "detail": "於挑高玻璃中庭下暢遊，並在翻新升級的水療桑拿與按摩池徹底放鬆。"
+        },
+        {
+          "title": "明治神宮冬日森林參拜漫步",
+          "scope": "nearby-cultural",
+          "detail": "新年假期過後，在清冽晨間空氣中漫步於新宿神聖的常綠古林之間。"
+        }
+      ],
+      "insiderTip": "冬季推薦指定面西的「公園景觀客房（Park View）」或豪華客房，從日出到日落皆能直望白雪富士山。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（3至11°C，降雨偏低）維持極佳富士山清晰度，並能從容造訪全新重啟的招牌餐廳與酒吧。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "「梢（Kozue）」在壯麗的富士山夕陽映襯下供應北海道鮮蟹與冬季刺身懷石，Girandole by Alain Ducasse 則帶來溫馨優雅的巴黎小酒館風味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「梢（Kozue）」冬日富士山景懷石",
+          "scope": "on-property",
+          "detail": "於職人陶器間品嚐冬季日式旬味，佐以清晰的富士山冬日剪影。"
+        },
+        {
+          "title": "The Peak Bar 暮色微醺調酒",
+          "scope": "on-property",
+          "detail": "於 41 樓竹林玻璃中庭，靜賞新宿霓虹天際線在夜幕中點亮。"
+        }
+      ],
+      "insiderTip": "二月是全年最容易於臨近日期訂到 New York Grill 靠窗景觀席，以及在 The Peak Lounge 享受清幽午後的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）為鄰近的新宿御苑與新宿中央公園帶來三月下旬櫻花盛放。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "向東步行 15 分鐘（或 5 分鐘計程車）的新宿御苑逾千株櫻花於三月中下旬陸續綻放，館內 Pastry Boutique 亦推出細緻春季櫻花甜點。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "英國 V&A 博物館聯手策劃的大型特展，於國立新美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新宿御苑清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "上午 9:00 開園即入場，從容漫步於數十個品種的盛開櫻花樹下。"
+        },
+        {
+          "title": "Girandole by Alain Ducasse 春季午宴",
+          "scope": "on-property",
+          "detail": "於 41 樓體驗全新打造的巴黎融合東京摩登法式小酒館。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月初的週末造訪新宿御苑，請務必提早於線上預約指定入場時段門票。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）適逢新宿御苑重瓣八重櫻滿開，以及迷人的高空午後時光。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "新宿御苑的晚開八重櫻將賞櫻季一路延續至四月中旬；41 樓陽光灑落的竹林玻璃中庭 The Peak Lounge 則推出春季下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館致敬傳奇舞台與銀幕天后。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Peak Lounge 41 樓春季下午茶",
+          "scope": "on-property",
+          "detail": "於挑高陽光中庭細品季節甜點、鹹點與無限續杯的日本茗茶。"
+        },
+        {
+          "title": "神田川與新宿中央公園花吹雪散步",
+          "scope": "nearby-cultural",
+          "detail": "步出大廈正下方即可欣賞紛飛櫻花瓣飄落於新宿中央公園。"
+        }
+      ],
+      "insiderTip": "翻新重啟後 New York Grill 需求極高，請務必於開放訂位當日（通常為 1 至 2 個月前）立即預約晚餐。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖宜人的天氣（16至24°C，降雨適中）在黃金週過後展現明治神宮與代代木公園的耀眼新綠。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月中旬新宿御苑法式整形式庭園迎來數百株芬芳春玫瑰盛開，溫和夜晚亦最適合漫步鄰近的思出橫丁與黃金街。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "森美術館 2027 年度重磅當代藝術特展，位於六本木。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新宿御苑春日玫瑰園散步",
+          "scope": "nearby-cultural",
+          "detail": "在舒爽 22°C 五月暖陽下細賞逾百個品種的盛開玫瑰。"
+        },
+        {
+          "title": "New York Bar 深夜現場爵士與威士忌",
+          "scope": "on-property",
+          "detail": "於新宿 52 樓高空伴隨國際級現場爵士演奏，品飲珍稀日本威士忌。"
+        }
+      ],
+      "insiderTip": "善用酒店往返新宿站西口的免費接駁專車，省去 12 分鐘步行路程。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季雲霧與高濕度（19至26°C，降雨偏高）常使 52 樓高空景致隱身薄霧，最適合館內水療與美饌逃逸。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "充滿戲劇張力的雨雲直接飄過 47 樓泳池窗外，將東京柏悅化為靜謐雲端秘境；新宿御苑繡球花與明治神宮御苑花菖蒲亦於此時盛開。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉辦的絕佳室內藝文亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Club On The Park 雨日水療與泳池靜養",
+          "scope": "on-property",
+          "detail": "於雨霧午後在天窗泳池暢遊，並於日式風格熱療浴池徹底放鬆。"
+        },
+        {
+          "title": "明治神宮御苑花菖蒲雨中漫步",
+          "scope": "nearby-cultural",
+          "detail": "六月中旬細賞 1,500 株紫白交織的日本花菖蒲在雨中盛放。"
+        }
+      ],
+      "insiderTip": "六月較低的住房率，大幅提升凱悅天地環球客升等套房的機會。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間探索新宿頗為吃力，最適合高空室內奢華體驗與夜間爵士。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "炎炎夏日讓社交重心移往 41 樓 Peak Bar 與 52 樓 New York Bar；「梢」亦推出以清流香魚與山蔬打造的沁涼夏季懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館享受冷氣開放的當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Bar「暮色時光（Twilight Time）」調酒",
+          "scope": "on-property",
+          "detail": "遠離街頭悶熱，俯瞰天際線享用晚間雞尾酒無限暢飲與精緻小點。"
+        },
+        {
+          "title": "東京歌劇城美術館室內藝文參訪",
+          "scope": "nearby-cultural",
+          "detail": "向西步行 5 分鐘，於沁涼空間欣賞策展當代藝術與音樂廳建築。"
+        }
+      ],
+      "insiderTip": "請留意 New York Grill 晚間 5:30 後嚴格執行服裝儀容規定——謝絕短褲、涼鞋與無袖上衣。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使正午步行吃力，煥新重啟的高空塔樓則是絕佳的沁涼避暑聖殿。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "夏季雷陣雨於 52 樓高空呈現震撼的關東平原閃電奇景，館內 Pastry Boutique 亦供應冰涼季節水果甜點。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館展出的年度大型當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "房內朝食與高空套房慢活清晨",
+          "scope": "on-property",
+          "detail": "趁正午酷暑前，於煥新套房俯瞰新宿天際線悠閒享用早餐。"
+        },
+        {
+          "title": "New York Bar 住客專屬爵士之夜",
+          "scope": "on-property",
+          "detail": "住客享有東京最具傳奇色彩高空酒吧的優先入場與免入場費禮遇。"
+        }
+      ],
+      "insiderTip": "八月建議直接自新宿公園塔車道搭乘計程車出入，避開悶熱的新宿街頭步行。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）使高空能見度較不穩定，但秋季美術館特展已陸續揭幕。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "颱風過境後的九月傍晚偶爾呈現令人屏息的西東京絢麗晚霞，「梢」與 Girandole by Alain Ducasse 亦開始過渡至初秋野菇與栗子風味。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Girandole by Alain Ducasse 初秋晚宴",
+          "scope": "on-property",
+          "detail": "品嚐以日本初秋物產昇華的經典巴黎小酒館料理。"
+        },
+        {
+          "title": "Club On The Park 45 樓芳療按摩",
+          "scope": "on-property",
+          "detail": "於九月陣雨午後，在私密高空芳療套房徹底釋放壓力。"
+        }
+      ],
+      "insiderTip": "若計畫自鄰近新宿站出發前往箱根或河口湖一日遊，九月請密切留意颱風預報。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）重現澄澈西方富士山視野，並最適合漫步新宿與明治神宮。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "清冽的十月清晨常可自 47 樓泳池看見富士山初雪覆冠，新宿御苑秋玫瑰亦在溫和秋陽下二度盛開。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "New York Grill 52 樓日落晚宴",
+          "scope": "on-property",
+          "detail": "預約傍晚 5:30 席次，靜賞秋日暮色緩緩籠罩關東平原與富士山。"
+        },
+        {
+          "title": "明治神宮與代代木公園秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "於舒爽 20°C 暖陽下向南漫步至東京最大的都會森林綠洲。"
+        }
+      ],
+      "insiderTip": "十月為東京商務與奢華旅遊雙重旺季，請務必提前 3 至 4 個月預訂客房。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯金黃銀杏大道、新宿御苑火紅楓葉與水晶般清晰的富士山景致。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "整個十一月新宿御苑日本庭園綻放火紅楓葉與金黃銀杏，鄰近明治神宮外苑著名的銀杏並木亦化作璀璨黃金隧道。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新宿御苑秋日紅葉漫步",
+          "scope": "nearby-cultural",
+          "detail": "距酒店 15 分鐘路程，漫步於火紅楓林與靜謐水鏡池畔之間。"
+        },
+        {
+          "title": "「梢（Kozue）」深秋松茸懷石",
+          "scope": "on-property",
+          "detail": "於新宿 40 樓高空細品松茸、肥美秋魚與熟成清酒。"
+        }
+      ],
+      "insiderTip": "十一月中下旬前往明治神宮外苑銀杏並木，建議於上午 8:30 前抵達以避開週末拍照人潮。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來銳利富士山視野與 New York Grill 節慶套餐，惟歲末人潮較多。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "New York Grill 推出極具人氣的聖誕晚宴（12月23日至25日）與伴隨現場爵士的跨年四道及五道式盛典晚宴，晴朗冬空亦幾乎每日展現白雪富士山。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "New York Grill 節慶聖誕與跨年晚宴",
+          "scope": "on-property",
+          "detail": "以節慶限定品鑑菜單與加州及法國年份佳釀歡慶十二月。"
+        },
+        {
+          "title": "47 樓高空泳池雪冠富士山晨泳",
+          "scope": "on-property",
+          "detail": "在萬里無雲的冬日晴空下，於 Club On The Park 泳池暢遊並遠眺富士山。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬擁有與跨年週同樣澄澈的富士山視野，房價卻明顯平緩許多。"
+    }
+  }
+}

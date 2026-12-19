@@ -1,0 +1,432 @@
+{
+  "hotelId": 261,
+  "hotelName": "富岳群青 (Fugaku Gunjo)",
+  "city": "伊豆",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "座落於西伊豆土肥溫泉靜謐海濱山坡，這座僅設八間套房的米其林一星鑰旅館，將隔著駿河灣眺望富士山的無遮蔽景致、每間套房的私人露天風呂與私密用餐空間的炭火懷石料理相結合；乾爽清冽的冬日最利於欣賞白雪覆頂的富士山與早開土肥櫻花，夏季高濕霧氣則較易遮蔽山峰。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "4～12°C清爽晴朗的海岸冬日，帶來全年數一數二清晰的駿河灣雪頂富士山景與早開土肥櫻花。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓富士山隔著湛藍駿河灣清晰現身，日本最早綻放的土肥櫻花亦於一月中旬起陸續開花，並搭配駿河灣高腳蟹與伊勢龍蝦冬旬美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "套房私人露天風呂日出賞富士山",
+          "scope": "on-property",
+          "detail": "於熱氣天然泉湯中，看著冬日第一道晨光將白雪富士山染成粉紅。"
+        },
+        {
+          "title": "土肥櫻花早春賞花散步",
+          "scope": "nearby-cultural",
+          "detail": "較東京提早約兩個月，於鄰近松原公園欣賞深粉紅土肥櫻花。"
+        },
+        {
+          "title": "私密用餐空間炭火冬季懷石料理",
+          "scope": "on-property",
+          "detail": "於完全私密的空間中，細品駿河灣高腳蟹、伊勢龍蝦與火山石燒烤伊豆旬味。"
+        }
+      ],
+      "insiderTip": "全館僅設八間各具設計的套房且未設大眾浴池（刺青亦可安心入住），一月建議提前4至6個月預訂以爭取清晰富士山景。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "4～13°C晴朗溫和的海岸冬日，結合土肥與河津櫻花盛景及耀眼的富士山夕照。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月初土肥櫻花迎來盛開，半島各地亦綻放知名的河津櫻，營火露台燃起冬夜火光，餐桌則以駿河灣冬鮮為亮點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "營火露台夕陽與星光小酌",
+          "scope": "on-property",
+          "detail": "在躍動火光旁搭配靜岡手工烈酒，欣賞夕陽沉入駿河灣。"
+        },
+        {
+          "title": "河津櫻與伊豆梅林景觀兜風",
+          "scope": "concierge-access",
+          "detail": "於溫和海岸陽光下，走訪粉紅早開櫻花大道與修善寺清香梅林。"
+        },
+        {
+          "title": "礦物芳療與艾灸水療儀式",
+          "scope": "on-property",
+          "detail": "於館內水療空間體驗客製化身體護理或日式針灸與艾灸調理。"
+        }
+      ],
+      "insiderTip": "可搭乘東海道新幹線至三島站後轉乘專車或沿西伊豆海岸自駕前往，辦理入住時段多為15:00至18:00。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "7～16°C溫和漸暖的春日適合海岸兜風，富士山山頂亦仍保有積雪。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "三月下旬駿河灣櫻花蝦與生吻仔魚漁季開跑，晴朗冬晨仍可見覆雪富士山輪廓。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "水庭露台晨間咖啡",
+          "scope": "on-property",
+          "detail": "於藍瓷水庭旁小憩，看著三月雲層變化間現身的隔灣富士山。"
+        },
+        {
+          "title": "釜炊傳統日式早餐",
+          "scope": "on-property",
+          "detail": "於私密用餐空間享用木火釜炊白飯、在地雞蛋與駿河灣烤魚。"
+        },
+        {
+          "title": "土肥金山與海岸斷崖散步",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約5分鐘，探索江戶金礦坑道與戀人岬景致。"
+        }
+      ],
+      "insiderTip": "若想體驗圓形檜木浴池可選「山之音（Yama no Ne）」，若偏好天然花崗岩則可考慮「沖之音（Oki no Ne）」，清晨多半較易見無雲富士山。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "12～20°C溫和春日帶來修善寺染井吉野櫻與鮮活春旬駿河灣海味。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月上旬往內陸車程約30分鐘外的修善寺溫泉迎來櫻花盛開，晚間懷石則以春旬櫻花蝦、真鯛與伊豆竹筍為主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "修善寺竹林與寺院一日遊",
+          "scope": "nearby-cultural",
+          "detail": "往內陸驅車約30分鐘，漫步於靜謐竹徑、朱紅橋樑與盛開寺院櫻花間。"
+        },
+        {
+          "title": "春季駿河灣懷石料理晚宴",
+          "scope": "on-property",
+          "detail": "品味剛上岸的櫻花蝦、伊豆山葵與鮮嫩春旬山菜。"
+        }
+      ],
+      "insiderTip": "四月中旬至下旬賞櫻高峰過後，套房訂房較為從容，約18°C晚風亦適合露天泡湯。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖清爽的海岸春日，展現翠綠山坡與靜岡首批新茶。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月靜岡首批新茶迎來香氣高峰，伊豆山丘染上翠綠，駿河灣夕照平穩且沿岸鮑魚亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天空護城河露台下午茶",
+          "scope": "on-property",
+          "detail": "於五月新綠環抱中，品嚐清香靜岡新茶。"
+        },
+        {
+          "title": "黃金崎與堂島海岸景觀兜風",
+          "scope": "concierge-access",
+          "detail": "沿著西伊豆火山海岸往南行駛，欣賞金色海崖與海蝕洞遊船。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週國道沿海車流，改選五月中旬至下旬以享清爽度假節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與低雲，常遮蔽富士山視野。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "西伊豆海岸道路旁繡球花綻放，海灣雲霧則讓富岳群青化為以水療與私人泡湯為主的靜休空間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日私人溫泉與水療沉浸",
+          "scope": "on-property",
+          "detail": "於寬敞約130平方公尺套房中，享受礦物芳療護理與有頂露台泡湯。"
+        },
+        {
+          "title": "初夏伊豆鮑魚與清酒晚宴",
+          "scope": "on-property",
+          "detail": "品味火山石炙燒沿岸鮑魚，並搭配冰涼靜岡純米酒。"
+        }
+      ],
+      "insiderTip": "若以清晰眺望富士山為主要目的，六月梅雨季能見度處於全年低點，建議另擇時段。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～30°C高溫潮濕的夏日霧氣常遮蔽富士山，但西伊豆海灣與夕陽具夏意。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "溫暖海況讓鄰近黃金崎與井田海灘適合戲水與浮潛，駿河灣夏夜夕陽亦常現濃烈色彩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "黃金崎晨間海泳",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約15分鐘，趁正午高溫前於清澈火山海灣暢遊。"
+        },
+        {
+          "title": "暮色海景泡湯與冰涼懷石",
+          "scope": "on-property",
+          "detail": "於露台浴池欣賞夏夜夕照後，享用冰涼駿河灣海鮮套餐。"
+        }
+      ],
+      "insiderTip": "七月夏日濕氣較重，富士山較少全貌現身，建議於清晨5:00前後留意晨光視野。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～31°C暑氣、霧氣與颱風風險影響富士山能見度，但土肥海濱夏季煙火增添節慶氣氛。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "八月中旬連續三晚舉行的土肥夏祭於土肥灣施放煙火，入夜後海風亦為山坡帶來涼意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "土肥夏祭海灣煙火",
+          "scope": "nearby-cultural",
+          "detail": "於土肥代表性八月中旬夏祭中，欣賞煙火照亮駿河灣。"
+        },
+        {
+          "title": "晚間營火露台與觀星",
+          "scope": "on-property",
+          "detail": "享用海鮮晚餐後，待海風吹涼山坡再於戶外放鬆。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節期間沿海車流較多，八月下旬亦請留意颱風動態並保留行程彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "21～28°C溫暖海日偶有颱風陣雨，隨晚間轉涼與伊勢龍蝦開季而漸趨舒適。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "西伊豆知名伊勢龍蝦漁季於九月中旬展開，香魚與暑後較清幽的海岸道路亦增添吸引力。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季伊勢龍蝦懷石料理",
+          "scope": "on-property",
+          "detail": "搶先品味新鮮上岸的西伊豆伊勢龍蝦生魚片與炭烤龍蝦尾。"
+        },
+        {
+          "title": "駿河灣渡輪橫越前往清水",
+          "scope": "concierge-access",
+          "detail": "自鄰近土肥港搭乘約70分鐘渡輪橫渡駿河灣，欣賞開闊海景。"
+        }
+      ],
+      "insiderTip": "建議鎖定九月最後一週，颱風頻率較低且早秋伊勢龍蝦菜單已全面展開。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～23°C清爽舒適的秋日讓富士山能見度回升，並迎來秋旬高腳蟹與伊勢龍蝦。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十月富士山常迎來初雪，駿河灣秋季櫻花蝦、伊勢龍蝦與戶田高腳蟹亦重回西伊豆餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季駿河灣海鮮與山葵懷石",
+          "scope": "on-property",
+          "detail": "以現磨天城山葵搭配秋旬龍蝦、菇蕈與炭烤沿岸魚鮮。"
+        },
+        {
+          "title": "天城山葵梯田與瀑布兜風",
+          "scope": "concierge-access",
+          "detail": "往內陸車程約40分鐘，走訪列入世界農業遺產的湧泉山葵田。"
+        }
+      ],
+      "insiderTip": "十月兼具約20°C舒適白天行車氣溫與逐步重現的雪頂富士山景致。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～18°C乾爽清爽的秋日帶來耀眼的雪頂富士山景，鄰近修善寺亦迎來紅葉盛期。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月晴空讓隔灣的雪頂富士山格外清晰，往內陸約30分鐘外的修善寺自然公園千株楓樹亦於十一月中旬至下旬染上火紅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "修善寺紅葉林與夜間點燈行程",
+          "scope": "concierge-access",
+          "detail": "往內陸驅車約30分鐘，於火紅楓葉相伴下欣賞古意寺院建築。"
+        },
+        {
+          "title": "駿河灣秋日夕陽泡湯",
+          "scope": "on-property",
+          "detail": "於套房私人露天風呂中，看著富士山剪影映襯十一月橘紅晚霞。"
+        },
+        {
+          "title": "營火露台晚間清酒與觀星",
+          "scope": "on-property",
+          "detail": "於私密懷石晚餐後，在清爽海岸空氣中於戶外火爐旁暖身。"
+        }
+      ],
+      "insiderTip": "十一月中旬至下旬建議提前4至5個月預訂，可同時兼顧修善寺紅葉與冬日等級的清晰富士山視野。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C晴朗乾燥的初冬擁有清晰富士山能見度、高腳蟹與伊勢龍蝦旬味，以及溫和海濱陽光。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月具備全年數一數二的晴空富士山能見度，並搭配駿河灣高腳蟹、伊勢龍蝦與歲末懷石料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬日晴空富士山與晨間泡湯",
+          "scope": "on-property",
+          "detail": "隔著湛藍駿河灣，欣賞毫無遮蔽的白雪覆頂富士山全景。"
+        },
+        {
+          "title": "歲末炭火懷石盛宴",
+          "scope": "on-property",
+          "detail": "於私密用餐空間，以當令冬鮮與靜岡清酒歡慶佳節。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期（尤其元旦初日出富士山景）建議提前6個月以上預訂。"
+    }
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "hotelId": 315,
+  "hotelName": "首爾帕納斯洲際大酒店 (Grand InterContinental Seoul Parnas)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "以全新全景落地玻璃帷幕重塑宏偉氣派，直接與Parnas Mall、現代百貨貿易中心店、COEX會展中心與星空圖書館室內無縫相連，首爾帕納斯洲際大酒店是江南規模最宏大、歷史最深厚的五星旗艦。酒店以34樓雲端Club InterContinental行政酒廊、挑高大廳酒廊風靡全城的草莓與蘋果芒果皇室午茶、34樓精緻粵京名店「Wei Lou」、正統日式懷石「Hakone」與Grand Kitchen百匯聞名，不僅是Kiaf首爾藝博會零淋雨頭號據點，更是步行探訪奉恩寺佛誕萬燈與COEX巨型聖誕樹的絕佳首選。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷一月（-6至2°C）：全程免穿大衣直通Parnas商場、現代百貨貿易中心店與COEX星空圖書館，大廳酒廊更推出爆紅論山草莓皇家午茶。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月徹底展現首爾帕納斯洲際作為冬日奢華城堡的強大機能：從宏偉大理石大廳直接步入Parnas Mall名品廊、現代百貨貿易中心店與COEX星空圖書館，零度以下寒風絲毫不侵。大廳酒廊同步揭幕人氣極高的「Strawberry Gourmet Boutique」冬季草莓下午茶，34樓Wei Lou更以果木片皮鴨溫暖冬夜。",
+      "oneTimeEvents": [
+        {
+          "title": "帕納斯冬季草莓精品午茶與COEX室內藝文季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "全室內連通道串聯現代百貨、Parnas Mall與COEX冬季特展，免受嚴寒輕鬆暢遊。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大廳酒廊皇家論山草莓精品下午茶",
+          "scope": "on-property",
+          "detail": "於挑高花藝與現場樂韻相伴下，細品層層堆疊的論山草莓法式甜點與氣泡茶飲。"
+        },
+        {
+          "title": "Metropolitan康體中心25米恆溫泳池與韓式三溫暖",
+          "scope": "on-property",
+          "detail": "在寬敞大氣的室內泳池、熱水按摩池與雪松桑拿房中徹底驅散一月寒氣。"
+        },
+        {
+          "title": "零大衣室內動線：Parnas Mall、現代百貨與星空圖書館",
+          "scope": "nearby-cultural",
+          "detail": "無須披上羽絨衣即可暢遊江南頂級百貨、韓國美食殿堂與13米高巨型星空書牆。"
+        }
+      ],
+      "insiderTip": "冬季強烈推薦入住洲際行政樓層，34樓Club InterContinental酒廊提供主廚現點早餐、英式午茶與豐盛晚間雞尾酒，高空晴朗視野極佳。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴冷晚冬（-3至5°C）：農曆新年（2月6至9日）在34樓Wei Lou大啖片皮鴨團圓宴、Hakone享冬日懷石，並漫步至奉恩寺祈福。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "2月6至9日韓國農曆新年連假讓三成洞格外清靜，首爾帕納斯洲際成為品味家庭團圓饗宴的殿堂——於34樓Wei Lou享用高空果木片皮鴨與港式點心、在Hakone品嚐精緻冬日懷石，並可步行至奉恩寺聆聽新春祈福鐘聲。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆新年（Seollal）與奉恩寺新春祈福",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "沿COEX步行8分鐘即達千年古剎奉恩寺參與新年祈福，晚間於34樓共享新春粵京名宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "34樓Wei Lou農曆新年高空片皮鴨鮑魚宴",
+          "scope": "on-property",
+          "detail": "高踞江南34樓全景窗前，由主廚桌邊現片金黃酥脆烤鴨，佐以老火燉湯與陳年花雕。"
+        },
+        {
+          "title": "Hakone正統日式冬日寒鰤松葉蟹懷石",
+          "scope": "on-property",
+          "detail": "在靜謐雅緻的日式包廂細品冬季肥美寒鰤、松葉蟹與溫潤昆布出汁料理。"
+        },
+        {
+          "title": "奉恩寺與宣靖陵農曆新年靜心散策",
+          "scope": "nearby-cultural",
+          "detail": "趁連假靜謐早晨步行探訪三成洞兩大歷史聖地，感受傳統歲時氛圍。"
+        }
+      ],
+      "insiderTip": "農曆新年週末韓國名流家庭常包下34樓Wei Lou景觀包廂慶團圓，建議至少提前兩週向禮賓預訂並預留果木烤鴨。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春輕旅（2至11°C）：三月中旬步行可達的奉恩寺百年紅梅盛放，COEX亦舉辦春季設計與咖啡大展，人潮輕盈舒適。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月為三成洞帶來清雅早春：酒店北側8分鐘步程的奉恩寺百年「紅梅」率先吐蕊，緊鄰的COEX展館則迎來韓國指標性的首爾生活設計展（Seoul Living Design Fair）。回到酒店Grand Kitchen自助百匯，春季鮮蟹與韓國山野菜鮮美登場。",
+      "oneTimeEvents": [
+        {
+          "title": "COEX首爾生活設計展與奉恩寺紅梅早春綻放",
+          "startDate": "2027-03-10",
+          "endDate": "2027-03-28",
+          "note": "韓國最具指標性的居家設計大展就在隔壁COEX登場，並與奉恩寺三月中旬古梅花期完美重疊。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "直連COEX參觀韓國指標性春季生活設計展",
+          "scope": "nearby-cultural",
+          "detail": "出大廳即達展場，一次發掘韓國最具創意的新銳陶藝家、家具設計師與居家選物品牌。"
+        },
+        {
+          "title": "奉恩寺百年紅梅晨間賞花散步",
+          "scope": "nearby-cultural",
+          "detail": "趕在四月賞櫻人潮前，搶先漫步於古樸佛殿與豔紅早梅之間。"
+        },
+        {
+          "title": "Grand Kitchen春季時令海鮮與韓牛百匯",
+          "scope": "on-property",
+          "detail": "品嚐首爾口碑極佳的奢華開放式自助百匯，盡享春鯛、蒸蟹與韓國春季山蔬。"
+        }
+      ],
+      "insiderTip": "別錯過與酒店直連的Parnas Mall美食街與選物廊，三月微涼早晨在此就能輕鬆品嚐首爾當紅烘焙坊與精品手沖，免吹春風。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "盛春賞櫻黃金月（8至18°C）：搭地鐵2號線兩站4分鐘即達石村湖千株櫻花環湖奇景，步行更可輕鬆串聯奉恩寺與炭川櫻道。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月讓首爾帕納斯洲際化身優雅零塞車的賞櫻旗艦：由酒店地下三成站搭2號線往東僅兩站4分鐘即直抵石村湖千株王櫻環湖大道，步行8分鐘亦可靜賞奉恩寺古剎山櫻；午後返抵大廳酒廊品味春日花漾甜點，或上34樓行政酒廊微醺看夕陽。",
+      "oneTimeEvents": [
+        {
+          "title": "石村湖櫻花節與奉恩寺古剎春櫻",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "由酒店地下三成站搭2號線4分鐘直達石村湖櫻花海，並串聯步行可達的奉恩寺靜謐櫻景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨6:30搭地鐵2號線4分鐘直衝石村湖賞櫻",
+          "scope": "concierge-access",
+          "detail": "免去路面交管塞車，4分鐘直達石村湖獨享無人粉白櫻花倒影。"
+        },
+        {
+          "title": "Hakone春季櫻鯛與嫩筍正統懷石晚宴",
+          "scope": "on-property",
+          "detail": "細品由日式料理長以春鯛、鮮筍與櫻葉入饌的雅緻四月懷石套餐。"
+        },
+        {
+          "title": "炭川在地櫻道與奉恩寺春花散策",
+          "scope": "nearby-cultural",
+          "detail": "自COEX往東散步至在地人私藏的炭川河畔櫻花林，清幽無觀光團打擾。"
+        }
+      ],
+      "insiderTip": "訂房時建議指定東北向高樓層全景房或尊爵套房，能同時收穫奉恩寺林木山坡、COEX與遠方樂天世界塔的開闊晨景。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "翠綠暖春（14至24°C）：步行8分鐘即達為5月13日佛誕日掛滿數萬盞彩燈的奉恩寺，COEX戶外廣場更迎來春末市集與微風派對。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月以宜人22°C春風擁抱三成洞，步行8分鐘即達的奉恩寺為5月13日釋迦誕辰日懸掛數萬盞絢麗蓮花祈福燈，壯觀非凡。酒店旁COEX戶外廣場同步舉辦春季文化慶典與精釀美食市集，入夜回歸34樓行政酒廊更是舒心。",
+      "oneTimeEvents": [
+        {
+          "title": "奉恩寺佛誕萬盞蓮花燈與首爾燃燈會",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "步行8分鐘即能置身奉恩寺萬盞彩燈下祈福，5月8日亦可赴鍾路觀賞聯合國無形文化遺產花燈遊行。"
+        },
+        {
+          "title": "COEX戶外廣場春季文化美食節",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-16",
+          "note": "鄰近COEX廣場舉辦露天演出、韓風文創市集與精釀餐車派對，洋溢五月活力。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺佛誕暮色萬燈祈福散步",
+          "scope": "nearby-cultural",
+          "detail": "黃昏沿COEX北行8分鐘步入彩燈漫天的千年古寺，感受江南古今交融的奇景。"
+        },
+        {
+          "title": "34樓Club InterContinental黃昏香檳時光",
+          "scope": "on-property",
+          "detail": "高空俯瞰五月翠綠江南暮色，細味主廚現做佐酒小點與冰鎮香檳。"
+        },
+        {
+          "title": "宣靖陵世遺松林與奧林匹克公園玫瑰園",
+          "scope": "concierge-access",
+          "detail": "上午走訪鄰近五百年王陵松林，午後往東10分鐘沉醉於奧林匹克公園萬朵盛開玫瑰。"
+        }
+      ],
+      "insiderTip": "5月11至13日建議先於34樓Wei Lou享用晚餐，再趁20°C舒適晚風步行8分鐘至奉恩寺賞夜燈，避開傍晚人潮高峰。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "明媚初夏（19至28°C）：六月底梅雨來臨前，大廳酒廊推出全城熱議的濟州蘋果芒果皇室雪花冰，搭配清涼室內奢華空間格外消暑。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月揭開首爾帕納斯洲際最具話題性的夏日盛宴——挑高大廳酒廊推出以飽滿濟州蘋果芒果切塊、百香果晶球與手工芒果冰淇淋堆砌而成的「皇室蘋果芒果雪花冰」。六月底梅雨報到前，白日可涼爽逛遍直連的現代百貨，傍晚赴漢江吹風。",
+      "oneTimeEvents": [
+        {
+          "title": "帕納斯濟州蘋果芒果皇室刨冰與初夏午茶季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "全首爾名媛打卡的頂級濟州蘋果芒果雪花冰於挑高大廳酒廊限量登場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大廳酒廊招牌濟州蘋果芒果皇室刨冰",
+          "scope": "on-property",
+          "detail": "在氣派明亮的大廳酒廊共享綿密牛奶雪花冰與香甜濟州蘋果芒果果肉及熱帶雪酪。"
+        },
+        {
+          "title": "Hakone夏日冰鎮稻庭烏龍麵與刺身午宴",
+          "scope": "on-property",
+          "detail": "於雅緻日式廳堂以滑順冰鎮稻庭烏龍與時令生魚片優雅消暑。"
+        },
+        {
+          "title": "蠶室與蠹島漢江公園初夏日落散策",
+          "scope": "nearby-cultural",
+          "detail": "10分鐘車程直抵漢江水岸，在柔和初夏晚霞中欣賞江面風帆點點。"
+        }
+      ],
+      "insiderTip": "帕納斯招牌濟州蘋果芒果冰份量十足（適合2至3人共享），建議平日下午2:30前往點用並配搭冰花果茶，免受週末排隊之苦。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，濕熱多雨）：帕納斯堪稱首爾防雨力最強的五星酒店，全程室內直連Parnas Mall、現代百貨、COEX與地鐵2號線。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "若行程落在七月梅雨季，首爾帕納斯洲際無疑是全城防雨實力最頂尖的五星據點：住客可在完全不撐傘的情況下，逛遍現代百貨奢華專櫃、COEX星空圖書館、水族館與精品影城，並直接搭地鐵2號線暢行首爾，濕熱豪雨絲毫無礙。",
+      "oneTimeEvents": [
+        {
+          "title": "零淋濕COEX超級複合城與三伏進補美饌",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "全室內連通四大商場文化地標，Wei Lou與Grand Kitchen同步推出三伏滋補燉湯。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全日零淋雨漫遊：現代百貨、Parnas Mall與COEX",
+          "scope": "nearby-cultural",
+          "detail": "一滴雨不沾即可享受首爾規模最龐大的地下精品購物、影廳、水族館與美食殿堂。"
+        },
+        {
+          "title": "34樓Wei Lou三伏滋補鮑魚人蔘老火燉湯",
+          "scope": "on-property",
+          "detail": "在雨霧飄渺的34樓高空細品功夫粵式滋補燉湯，掃去梅雨季濕重疲憊。"
+        },
+        {
+          "title": "Metropolitan室內恆溫泳池與三溫暖療癒午後",
+          "scope": "on-property",
+          "detail": "將豪雨午後轉化為從容暢泳與熱礦物湯池舒壓的靜謐時光。"
+        }
+      ],
+      "insiderTip": "七月雨夜強烈推薦由酒店地下通道直入現代百貨貿易中心店B1頂級美食街，網羅全首爾人氣職人甜點、佳釀與熟食，免出大門即享奢華宵夜。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱盛夏（23至31°C）：沁涼寬敞的奢華客房、34樓行政酒廊與直連COEX水族館商場，使帕納斯成為八月最受歡迎的避暑親子宅度假首選。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月正午熱浪更顯帕納斯寬敞大氣的都會度假優勢：全新翻新寬闊客房、地下直達COEX水族館與星空圖書館、大廳冰涼蘋果芒果冰，以及待傍晚轉涼後於34樓行政酒廊俯瞰江南夏夜的愜意。",
+      "oneTimeEvents": [
+        {
+          "title": "COEX盛夏室內主題展與光復節（8月15日）",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "冷氣十足的COEX夏季文創與美食展演，搭配傍晚漢江水岸夏季慶典與光復節演出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "地下清涼避暑：COEX水族館與星空圖書館",
+          "scope": "nearby-cultural",
+          "detail": "躲開31°C正午烈陽，全程室內暢遊首爾人氣海洋水族館與壯觀星空書牆。"
+        },
+        {
+          "title": "34樓行政酒廊盛夏晚霞微醺時光",
+          "scope": "on-property",
+          "detail": "於34樓高空細品冰鎮琴費茲與香檳，欣賞八月壯麗夕陽灑落三成洞。"
+        },
+        {
+          "title": "地鐵一站直擊蠶室棒球場KBO夏夜賽事",
+          "scope": "concierge-access",
+          "detail": "傍晚搭2號線一站即抵綜合運動場，在涼風與全場應援歌聲中體驗最道地的韓國夏夜。"
+        }
+      ],
+      "insiderTip": "八月親子或家庭出遊推薦選擇67平方米寬敞尊爵套房，大客廳空間充裕且地下直通COEX水族館與美食街，炎夏旅遊零負擔。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零距離直通Kiaf藝博會頭號旗艦（17至26°C）：室內直接連通COEX主展場（9月8至12日Kiaf），地鐵2號線直達DDP弗里茲藝博會，緊接著迎來中秋連假（9月14至16日）。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月徹底彰顯首爾帕納斯洲際無與倫比的旗艦地位：館內室內連通道直通COEX展廳，堪稱9月8至12日Kiaf首爾藝博會「零距離」首選總部；地下地鐵2號線更免轉乘直達2027年首度遷至DDP的Frieze首爾藝博會！緊接著9月14至16日中秋佳節，34樓Wei Lou與奉恩寺同沐皎潔秋月。",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf首爾藝博會（室內直連COEX）與2027弗里茲（DDP）",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "從酒店室內直接步入COEX參觀Kiaf，並由地下搭2號線直赴DDP參觀Frieze藝博會。"
+        },
+        {
+          "title": "韓國中秋節（Chuseok）滿月連假",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "9月15日中秋滿月高懸江南晴空，搭配手工松餅與靜謐奉恩寺秋夜散步。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "室內直達Kiaf藝博會＋2號線直奔DDP弗里茲",
+          "scope": "nearby-cultural",
+          "detail": "零通勤步入COEX參與Kiaf VIP預展，中場回房小憩再搭地下2號線暢通無阻前往DDP。"
+        },
+        {
+          "title": "34樓行政酒廊藏家交流與中秋賞月",
+          "scope": "on-property",
+          "detail": "在34樓高空佐美酒暢談藝博會亮點，並飽覽9月15日澄澈中秋圓月。"
+        },
+        {
+          "title": "清潭畫廊之夜專車巡禮",
+          "scope": "concierge-access",
+          "detail": "搭酒店專車5分鐘北上清潭洞，直擊松隱美術館與國際畫廊群藝博週開幕夜。"
+        }
+      ],
+      "insiderTip": "若以9月8至12日Kiaf首爾藝博會為重點，帕納斯室內直通COEX展廳的優勢舉國無雙——隨時回房置放畫冊或更衣赴晚宴無比從容。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "璀璨金秋（10至20°C，晴朗乾燥）：江南慶典就在門外COEX廣場熱鬧登場，鄰近奉恩寺與宣靖陵更迎來年度最美丹楓銀杏高峰。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月初「江南慶典」就在帕納斯門外的永東大路與COEX廣場熱力揭幕，時尚秀、美食攤位與K-pop舞台精彩紛呈；隨後十月中下旬，步行可達的奉恩寺與宣靖陵在湛藍秋空下化作火紅丹楓與金黃銀杏畫廊。館內Hakone與Wei Lou則端出秋季松茸與大閘蟹珍饈。",
+      "oneTimeEvents": [
+        {
+          "title": "江南慶典（COEX廣場與永東大路）",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-05",
+          "note": "門外廣場盛大舉辦K-pop露天演出、時尚走秀與國際馬拉松，熱力四射。"
+        },
+        {
+          "title": "奉恩寺與宣靖陵金秋賞楓巔峰",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-04",
+          "note": "步行圈內兩大歷史文化聖地同步迎來火紅楓葉與金黃銀杏最美時期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺與宣靖陵雙古蹟秋楓晨間串遊",
+          "scope": "nearby-cultural",
+          "detail": "於15°C舒爽晨間一次走訪兩座江南綠洲古蹟，飽覽紅楓古殿與金黃王陵松林。"
+        },
+        {
+          "title": "Hakone秋季野生松茸土瓶蒸懷石饗宴",
+          "scope": "on-property",
+          "detail": "細品香氣撲鼻的十月自然松茸土瓶蒸、秋刀魚鹽燒與精選清酒。"
+        },
+        {
+          "title": "搭地鐵2號線4分鐘直奔石村湖賞秋楓",
+          "scope": "concierge-access",
+          "detail": "免塞車兩站直達蠶室，漫步倒映著樂天世界塔的火紅環湖楓道。"
+        }
+      ],
+      "insiderTip": "十月週末推薦清晨先赴奉恩寺賞楓拍照，中午準時回到Grand Kitchen享用口碑極佳的秋日海鮮早午餐（務必提前10天訂位）。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗深秋（3至12°C）：十一月上旬門外銀杏落葉金黃璀璨，中下旬相鄰的COEX星空圖書館更率先點亮著名的巨型金色聖誕樹。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月帶來優雅從容的深秋轉場：月初三成洞與奉恩寺鋪滿金黃銀杏落葉；進入中下旬，帕納斯大廳隨即揭幕年度最具溫情的「希望之樹（Tree of Hope）」巨型慈善泰迪熊聖誕樹，相鄰的COEX星空圖書館巨型金色聖誕樹亦搶先亮燈。",
+      "oneTimeEvents": [
+        {
+          "title": "帕納斯「希望之樹」點燈與星空圖書館聖誕樹搶先登場",
+          "startDate": "2027-11-15",
+          "endDate": "2027-11-30",
+          "note": "滿載訂製慈善小熊的帕納斯經典聖誕樹，與相鄰COEX星空圖書館金色巨樹同於十一月中下旬璀璨登場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "室內直達搶先打卡COEX星空圖書館巨型聖誕樹",
+          "scope": "nearby-cultural",
+          "detail": "趁十一月平日早晨人潮稀少時從室內步入星空圖書館，從容拍下巨型金樹大片。"
+        },
+        {
+          "title": "34樓Wei Lou深秋大閘蟹膏黃盛宴",
+          "scope": "on-property",
+          "detail": "於高空細味十一月最肥美的清蒸大閘蟹、溫潤薑茶與脆皮燒腩。"
+        },
+        {
+          "title": "奉恩寺深秋銀杏地毯與熱療桑拿午後",
+          "scope": "nearby-cultural",
+          "detail": "在9°C晴朗空氣中漫步金黃寺廟落葉小徑，回館泡熱礦物湯池徹底暖身。"
+        }
+      ],
+      "insiderTip": "十一月下旬入住最具巧思：既能以平季房價享受五星禮遇，又能搶先打卡帕納斯招牌「希望之樹」與COEX星空圖書館巨型聖誕樹。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "歲末聖誕旗艦盛典（-4至4°C）：室內零寒風直通COEX星空圖書館巨型金色聖誕樹，大廳「希望之樹」與34樓跨年盛宴璀璨奪目。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月將首爾帕納斯洲際化作江南最具節慶規模的聖誕王國：挑高大理石大廳矗立璀璨「希望之樹」與節日蛋糕精品櫃；室內步行兩分鐘即置身COEX星空圖書館巨型金色聖誕樹與夜間光雕秀現場；12月31日門外永東大路巨型3D螢幕更上演震撼跨年倒數。",
+      "oneTimeEvents": [
+        {
+          "title": "COEX星空圖書館金色聖誕樹與首爾冬日慶典",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "由帕納斯室內直通免吹寒風，每晚欣賞13米書牆光雕秀與永東大路裸眼3D聖誕動畫。"
+        },
+        {
+          "title": "帕納斯「旋轉木馬」高訂聖誕蛋糕季",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-25",
+          "note": "Grand Deli每年限量推出的巧克力雕塑旋轉木馬聖誕蛋糕，是全韓最搶手的奢華節日逸品之一。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "室內免受凍觀賞星空圖書館夜間聖誕光雕秀",
+          "scope": "nearby-cultural",
+          "detail": "晚間7點或8點直接從大廳步入COEX，欣賞節慶光影在13米巨型書牆間翩然起舞。"
+        },
+        {
+          "title": "Grand Kitchen與34樓Wei Lou平安夜豪華盛宴",
+          "scope": "on-property",
+          "detail": "大啖火雞、龍蝦、韓牛肋排或34樓高空片皮鴨，在華麗燈海中共度聖誕夜。"
+        },
+        {
+          "title": "永東大路3D巨幕跨年與34樓香檳倒數",
+          "scope": "on-property",
+          "detail": "於門外感受COEX裸眼3D跨年倒數震撼，再登34樓行政酒廊舉杯陳年香檳迎新年。"
+        }
+      ],
+      "insiderTip": "Grand Deli每年十二月限量手工製作的「旋轉木馬」雕塑聖誕蛋糕往往提前數週售罄，若於聖誕期間入住建議提早請禮賓洽詢預訂。"
+    }
+  }
+}

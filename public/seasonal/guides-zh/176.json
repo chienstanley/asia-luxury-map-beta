@@ -1,0 +1,585 @@
+{
+  "hotelId": 176,
+  "hotelName": "台北W飯店 (W Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "台北W飯店矗立於捷運市政府站與統一時代百貨正上方，是信義區最具時尚脈動的潮流奢華地標。館內匯聚 10 樓全年恆溫的 WET 戶外碧波泳池、夜色 DJ 據點 WOOBAR、米其林星廚 Olivier Elzer 主理的現代法式小酒館 Seasons by Olivier E.，以及 31 樓直面台北 101 天際線的紫豔中餐廳（YEN）與紫豔酒吧。春秋兩季最適合串聯松菸設計展、象山夕陽步道與池畔微醺；十二月更化身為全台最搶手的台北 101 跨年煙火搖滾第一排。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬季氣溫清涼微雨（13°C–19°C），最適合在 10 樓恆溫 WET 泳池欣賞霧氣映照台北 101、品嚐紫豔冬季燉湯與信義區年節採買。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月的信義區披上冷冽冬意，W 飯店 10 樓恆溫戶外 WET 泳池在微涼空氣中泛起薄霧，與近在咫尺的台北 101 交織出迷人都會冬景。室內由 Seasons by Olivier E. 獻上松露與冬令法式料理，31 樓紫豔中餐廳則展開農曆年前暖胃煲湯與港點饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "31 樓紫豔中餐廳冬令粵菜與台北 101 高空窗景",
+          "scope": "on-property",
+          "detail": "預訂 31 樓靠窗席次，正對台北 101 塔身品嚐老火鮑魚燉湯、脆皮烤鴨與精緻現蒸港點。"
+        },
+        {
+          "title": "Seasons by Olivier E. 現代法式冬令小酒館饗宴",
+          "scope": "on-property",
+          "detail": "在名廚 Olivier Elzer 打造的 10 樓摩登空間中，品味融合台灣冬季柑橘、根莖蔬食與香檳搭餐的當代法菜。"
+        },
+        {
+          "title": "松山文創園區冬季設計展與誠品松菸 24 小時書屋",
+          "scope": "nearby-cultural",
+          "detail": "步行 6 分鐘走進 1937 年老菸廠紅磚古蹟，漫遊台灣設計館特展、職人市集與夜間書香空間。"
+        }
+      ],
+      "insiderTip": "飯店直通捷運板南線市政府站與信義空橋連通道網，一月遇上台北冬雨時搭電梯下樓即可全程不淋雨穿梭百貨與市區各處。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "冬末溫潤（14°C–20°C），農曆春節年味、近在咫尺的世貿台北國際書展與台北燈節讓信義區熱鬧非凡。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月的信義計畫區瀰漫春節喜慶氣氛，BELLAVITA 寶麗廣塲換上新春中庭造景，步行 10 分鐘即達的台北世貿一館更迎來台北國際書展（2027 年 2 月 16–21 日）。夜幕降臨後，31 樓紫豔酒吧以新春限定茶酒下午茶與高空微醺迎接燈節華燈。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "信義區新春聚餐與燈會人潮湧現，建議提早數月預訂 31 樓紫豔中餐廳團圓桌與 AWAY 紓壓艙療程。"
+        },
+        {
+          "title": "台北國際書展（TIBE）",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "亞洲重要出版與插畫盛會，沿松智路步行約 10 分鐘即可抵達世貿一館。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "31 樓紫豔酒吧新春高空下午茶與茶酒特調",
+          "scope": "on-property",
+          "detail": "倚靠 31 樓落地大窗遠眺台北 101 與陽明山稜線，細品台灣茶入酒的節慶特調與紅金造型點心。"
+        },
+        {
+          "title": "平溪天燈節專車私密夜遊",
+          "scope": "concierge-access",
+          "detail": "請 W Insider 安排來回專車前往十分或平溪參與 2 月 20、27 日天燈施放，避開散場擁擠鐵道車潮。"
+        },
+        {
+          "title": "台北國際書展與四四南村眷村散步",
+          "scope": "nearby-cultural",
+          "detail": "上午逛完世貿一館國際插畫主題館，順道跨過馬路走進 1948 年保留至今的四四南村品嚐好丘貝果與手作市集。"
+        }
+      ],
+      "insiderTip": "指定入住 20 樓以上面台北 101 的「絕佳客房」或「奇幻套房」，二月春節期間 101 塔身點燈祝福字樣就在床畔一覽無遺。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春意和煦（16°C–23°C），10 樓 WET 池畔日光浴回歸，最適合安排象山黃昏健行與陽明山海芋櫻花一日遊。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "三月和煦春陽灑落信義區高架步廊，W 飯店 10 樓 WET 戶外池畔再度成為午後日光與日落微醺的絕佳舞台。陽明山竹子湖潔白海芋與晚開吉野櫻接力綻放，而飯店旁的香堤大道廣場週末則洋溢街頭爵士與設計快閃活力。",
+      "oneTimeEvents": [
+        {
+          "title": "陽明山竹子湖海芋季開跑",
+          "startDate": "2027-03-14",
+          "endDate": "2027-03-31",
+          "note": "距信義區約 45 分鐘車程的火山梯田白海芋盛開，平日早晨上山最能避開午後山霧與車潮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "10 樓 WET 池畔日落日光浴與 WOOBAR 駐場 DJ 之夜",
+          "scope": "on-property",
+          "detail": "午後在恆溫泳池畔躺椅小憩看天色轉紫，入夜後移步 WOOBAR 隨駐場 DJ 的黑膠與浩室節拍微醺。"
+        },
+        {
+          "title": "象山六巨石黃昏天際線健行",
+          "scope": "nearby-cultural",
+          "detail": "搭車 5 分鐘至象山登山口，拾級 20 分鐘登頂六巨石觀景台，收藏夕陽餘暉映照台北 101 的經典畫面。"
+        },
+        {
+          "title": "陽明山海芋採摘與北投山林品茗專車行",
+          "scope": "concierge-access",
+          "detail": "透過 W Insider 預訂半日專車前往竹子湖採摘鮮花、品嚐山產野菜午餐，傍晚從容返館微醺。"
+        }
+      ],
+      "insiderTip": "三月早晨 07:30 至 09:30 是 10 樓 WET 泳池最清幽的時段，能在湛藍春空與台北 101 倒影中獨享晨泳。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖春明亮舒爽（19°C–26°C），迎來 WET 泳池最佳戲水體感、貓空春茶採收與信義後山虎山溪賞螢秘境。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月是台北最迷人的金春季節：25°C 左右的乾爽暖意讓 WET 戶外泳池自在暢遊又不致悶熱。鄰近的貓空茶山正值春分鐵觀音頭採焙茶季，入夜後更只需 10 分鐘車程就能在信義區後山虎山溪步道遇見點點漫舞的野生螢火蟲。",
+      "oneTimeEvents": [
+        {
+          "title": "台北都會賞螢季（虎山溪與大安森林公園）",
+          "startDate": "2027-04-10",
+          "endDate": "2027-04-30",
+          "note": "每日 18:45–20:15 為螢光高峰，信義區奉天宮與慈惠堂旁的虎山溪生態步道距飯店僅約 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "信義後山虎山溪暮色賞螢生態夜行",
+          "scope": "nearby-cultural",
+          "detail": "黃昏搭車 10 分鐘抵松山慈惠堂步道口，沿靜謐溪畔棧道欣賞上千隻黃緣螢在摩天金融區邊緣飛舞的奇景。"
+        },
+        {
+          "title": "Seasons by Olivier E. 台灣春筍與海味法式新菜單",
+          "scope": "on-property",
+          "detail": "品嚐主廚團隊將台灣當季綠竹筍、澎湖鮮魚融入經典法式醬汁的春季料理，佐搭羅亞爾河白酒。"
+        },
+        {
+          "title": "貓空水晶纜車與春採鐵觀音茶坊體驗",
+          "scope": "concierge-access",
+          "detail": "乘透明車廂凌空越過翠綠茶坡，於在地茶農老屋細品現焙四月春茶並遠眺大台北盆地夕照。"
+        }
+      ],
+      "insiderTip": "前往虎山溪賞螢請穿著深色長袖並關閉手機閃光，可向 W Insider 索取紅色玻璃紙包覆手電筒以守護螢火蟲棲地。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初夏溫熱伴隨梅雨陣雨（22°C–29°C），台北當代藝術博覽會匯聚亞洲藏家進駐信義區，點燃室內藝術與夜生活能量。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月由台北當代藝術博覽會（Taipei Dangdai）揭開亞洲藝術圈盛事，全球畫廊主、藏家與時尚圈人士匯聚信義區，使 WOOBAR 與 WET Deck 成為展後微醺熱點。午後短暫梅雨反而洗淨城市燥熱，非常適合在松菸文創與精品空間間從容穿梭。",
+      "oneTimeEvents": [
+        {
+          "title": "台北當代藝術博覽會（Taipei Dangdai）",
+          "startDate": "2027-05-07",
+          "endDate": "2027-05-09",
+          "note": "亞洲重量級當代藝博會於南港展覽館登場，從飯店地下室搭板南線捷運約 15 分鐘直達無需轉車。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "板南線直達台北當代藝博會與 WOOBAR 展後派對",
+          "scope": "on-property",
+          "detail": "白天從樓下市政府站一車直抵南港展覽館賞藝，入夜回到 WOOBAR 與各地策展人、藝術家舉杯交流。"
+        },
+        {
+          "title": "12 樓 AWAY 紓壓艙梅雨午後芳療重置",
+          "scope": "on-property",
+          "detail": "遇上五月午後雷陣雨時轉入 AWAY Spa 享受時差舒緩芳療按摩、溫熱水療池與桑拿蒸氣浴。"
+        },
+        {
+          "title": "陽明山竹子湖藍紫繡球花梯田初綻",
+          "scope": "nearby-cultural",
+          "detail": "清晨上山走入雲霧繚繞的竹子湖農園，搶先欣賞滿坡藍紫與粉紅繡球花牆盛放的初夏景致。"
+        }
+      ],
+      "insiderTip": "台北當代藝博會週末信義區房況與席位極為緊俏，建議提早三週透過 W Insider 預約貴賓預展並保留週五晚間池畔包廂。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷熱潮濕且午後雷雨頻繁（25°C–33°C），月初迎來台北國際電腦展科技人潮與大佳河濱端午龍舟賽。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月初台北國際電腦展（Computex）讓信義區酒吧擠滿全球科技領袖，緊接著端午節（2027 年 6 月 7–9 日）在基隆河大佳河濱擂響龍舟戰鼓。面對 33°C 亞熱帶暑氣，W 飯店的遮陽池畔涼亭與全冷氣信義連通空橋成為最聰明的都會避暑動線。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際電腦展（Computex Taipei）",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-04",
+          "note": "全球半導體與 AI 旗艦展會，信義區房價創年中高峰且 WOOBAR 幾乎夜夜舉辦產業派對。"
+        },
+        {
+          "title": "台北國際龍舟錦標賽",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "大佳河濱公園登場的熱血奪標賽事與端午民俗市集，距飯店約 15 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "WET 泳池仲夏派對與熱帶水果特調",
+          "scope": "on-property",
+          "detail": "在棕櫚樹與玻璃帷幕環繞的 10 樓泳池消暑戲水，伴隨週末客座 DJ 節拍暢飲愛文芒果與百香果氣泡調酒。"
+        },
+        {
+          "title": "31 樓紫豔中餐廳端午奢華鮑魚粽饗宴",
+          "scope": "on-property",
+          "detail": "細品紫豔主廚端午限定干貝鮑魚裹蒸粽與秘製滷肉粽，搭配台灣老烏龍茶解膩回甘。"
+        },
+        {
+          "title": "信義冷氣空橋漫遊與誠品松菸夜間黑膠時光",
+          "scope": "nearby-cultural",
+          "detail": "透過全程冷氣的空中連廊串聯寶麗廣塲、微風南山與台北 101，夜裡再到 24 小時誠品松菸翻找黑膠唱片。"
+        }
+      ],
+      "insiderTip": "若非參加 Computex 商展，將六月行程排在 6 月 5 日之後房價大幅回穩，WET 池畔涼亭也更容易輕鬆預訂。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷暑高溫（26°C–35°C）並進入颱風季，白天宜留駐室內避暑，夜晚屬於高空星光夜泳、大稻埕煙火與愛文芒果冰。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月展現台北最熾熱的熱帶夏夜節奏：烈日午後常以一場酣暢雷陣雨收尾，入夜後城市才真正甦醒。W 飯店以霓虹夜泳、冰鎮香檳海鮮與每週三登場的大稻埕夏日節河岸煙火，將暑氣化為迷人度假氣氛。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節週三煙火秀",
+          "startDate": "2027-07-07",
+          "endDate": "2027-07-28",
+          "note": "每週三晚間於大稻埕碼頭綻放主題河岸煙火，搭配貨櫃市集與精釀啤酒微風夜色。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "WET 泳池星空霓虹夜泳與台北 101 倒影",
+          "scope": "on-property",
+          "detail": "避開 35°C 正午烈日，日落後躍入燈光映照的 10 樓泳池，手握冰鎮粉紅酒仰望信義璀璨玻璃天際線。"
+        },
+        {
+          "title": "Seasons by Olivier E. 冰鎮夏令海鮮與香檳",
+          "scope": "on-property",
+          "detail": "在清涼優雅的法式餐廳內大啖冷浸龍蝦、柑橘醃漬青甘與清爽義大利氣泡酒消暑。"
+        },
+        {
+          "title": "臨江街（通化）夜市七月完熟愛文芒果冰夜訪",
+          "scope": "nearby-cultural",
+          "detail": "20:00 後搭車 7 分鐘深入在地人最愛的通化夜市，大口品嚐堆疊紅潤台南愛文芒果的雪花冰與必比登推介小點。"
+        }
+      ],
+      "insiderTip": "七月台北盆地午後 15:00–16:30 幾乎準時降下西北雨，建議把這段時間預留給 AWAY Spa 療程或紫豔悠閒港點午茶。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "全年最炎熱且颱風機率偏高（26°C–35°C），聚焦七夕情人節壓軸河岸煙火、31 樓高空調酒與國立故宮冷氣藝文之旅。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月將夏末高溫與浪漫民俗交織成獨特風景：七夕情人節迎來大稻埕壓軸大型音樂煙火，中元普渡則讓老城廟埕點滿燭香與豐盛供桌。飯店內 31 樓紫豔酒吧與 10 樓 WOOBAR 清涼迷離，越夜越具都會魅力。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節七夕壓軸煙火秀",
+          "startDate": "2027-08-08",
+          "endDate": "2027-08-14",
+          "note": "淡水河畔慶祝七夕的年度大型音樂煙火壓軸場，建議傍晚提早卡位碼頭或高樓景觀席。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "31 樓紫豔酒吧七夕高空微醺與天際線夜色",
+          "scope": "on-property",
+          "detail": "高居信義 31 樓舉杯品飲台灣草本琴酒特調，近距離凝望台北 101 點燈尖塔與夏夜流光。"
+        },
+        {
+          "title": "國立故宮博物院與北美館正午避暑專車行",
+          "scope": "concierge-access",
+          "detail": "趁中午高溫時由飯店安排專車造訪故宮細賞宋瓷與清宮珍寶，傍晚再返館投入清涼夜泳。"
+        },
+        {
+          "title": "信義至安和路亞洲最佳酒吧夏夜微醺巡禮",
+          "scope": "nearby-cultural",
+          "detail": "先在 WOOBAR 暖身，暑氣退散後搭車 8 分鐘轉戰安和路一帶名列亞洲 50 最佳的 Bar Mood 與 Indulge 餐酒館。"
+        }
+      ],
+      "insiderTip": "八月為台灣颱風最活躍月份，建議選擇可彈性更改的訂房方案，規劃東北角海岸一日遊前請 W Insider 即時追蹤氣象署動態。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "暑氣漸收（24°C–31°C），迎來中秋節 10 樓高空賞月、文旦柚香與大龍峒台北孔廟 9 月 28 日清晨釋奠大典。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月將台北烈陽柔化為清朗金秋微風，中秋節（2027 年 9 月 15 日）前後 W 飯店 10 樓 WET 露台洋溢賞月微醺與限定月餅禮盒茶香；月底更有 9 月 28 日清晨於大龍峒台北孔廟舉行的古禮釋奠大典，展現台北深厚的儒家文化底蘊。",
+      "oneTimeEvents": [
+        {
+          "title": "中秋賞月與 W 設計月餅季",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "W 飯店年度潮流設計月餅禮盒常於數週前完售，中秋夜 10 樓戶外露台月色極為迷人。"
+        },
+        {
+          "title": "台北孔廟教師節清晨釋奠大典",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "清晨 06:00 莊嚴登場的明制禮服八佾舞、編鐘古樂與祭孔古儀。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "WET 戶外露台中秋望月與紫豔月餅茶酒品賞",
+          "scope": "on-property",
+          "detail": "在 10 樓露天泳池畔凝望滿月升起於台北 101 旁，以紫豔奶皇月餅佐搭煙燻台灣烏龍茶調酒。"
+        },
+        {
+          "title": "台北孔廟 06:00 釋奠大典八佾舞觀禮",
+          "scope": "concierge-access",
+          "detail": "委請 W Insider 協助洽詢 9 月 28 日釋奠大典觀禮參訪證，近距離見證百年鐘磬樂舞古儀。"
+        },
+        {
+          "title": "饒河街夜市炭烤胡椒餅與基隆河彩虹橋夜風漫步",
+          "scope": "nearby-cultural",
+          "detail": "傍晚涼風起時搭車 7 分鐘至慈祐宮與饒河夜市品嚐剛出爐福州胡椒餅，再漫步彩虹橋水岸。"
+        }
+      ],
+      "insiderTip": "若想收藏 W 飯店每年極受歡迎的聯名設計月餅禮盒，訂房時就請禮賓部代為預留，往往 9 月初即已全數售罄。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C），信義區迎來全年文化爆發月：台北時裝週、Art Taipei 藝術博覽會與飯店樓下起跑的台灣同志大遊行。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月最能體現 W 飯店的時尚靈魂：步行 6 分鐘的松山文創園區上演台北時裝週大秀，世貿一館迎來亞洲藏家齊聚的 Art Taipei 台北國際藝術博覽會，而月底週六亞洲規模最大的台灣同志遊行更直接從飯店正下方的台北市政府廣場盛大啟程。",
+      "oneTimeEvents": [
+        {
+          "title": "台北時裝週春夏大秀（Taipei Fashion Week）",
+          "startDate": "2027-10-14",
+          "endDate": "2027-10-20",
+          "note": "台灣設計師伸展台與選物快閃集結松山文創園區，從 W 飯店步行僅 6 分鐘。"
+        },
+        {
+          "title": "Art Taipei 台北國際藝術博覽會與台灣同志遊行",
+          "startDate": "2027-10-22",
+          "endDate": "2027-10-30",
+          "note": "Art Taipei 於世貿一館舉行；台灣同志遊行將於 10 月 30 日於飯店樓下市政府廣場開走。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "零距離直擊台北時裝週與台灣同志遊行信義盛典",
+          "scope": "nearby-cultural",
+          "detail": "下樓即融入市政府廣場繽紛彩虹遊行與松菸設計師秀場，夜幕降臨後回到 WOOBAR 參與限定主題派對。"
+        },
+        {
+          "title": "31 樓紫豔中餐廳金秋肥蟹與陳年花雕饗宴",
+          "scope": "on-property",
+          "detail": "十月蟹膏正肥，於 31 樓俯瞰信義秋夜燈火，細品紫豔清蒸秋蟹與溫潤陳年紹興酒搭餐。"
+        },
+        {
+          "title": "Art Taipei 貴賓藝覽與台北私人畫廊探訪",
+          "scope": "concierge-access",
+          "detail": "步行 10 分鐘走進世貿一館欣賞亞洲當代名家作品，並由 W Insider 串聯信義與內湖指標畫廊預約參觀。"
+        }
+      ],
+      "insiderTip": "十月最後一個週末（同志遊行日）是 W 飯店僅次於跨年的熱門檔期，面 101 房型與 WOOBAR 座位請提早兩個月預訂，並留意下午市府周邊交管。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "深秋微涼清雅（18°C–24°C），金馬影展首映星光、台北白晝之夜通宵藝術與陽明山擎天崗銀白芒草季交織完美秋行。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月為信義區披上迷人微涼薄衫氣候與影展星光：台北金馬影展於鄰近信義威秀密集首映華語與國際佳片，白晝之夜點亮通宵街頭藝術；陽明山擎天崗翻湧漫山銀白芒浪，Seasons by Olivier E. 也迎來珍貴白松露賞味期。",
+      "oneTimeEvents": [
+        {
+          "title": "台北金馬影展暨頒獎典禮",
+          "startDate": "2027-11-04",
+          "endDate": "2027-11-21",
+          "note": "華語影壇最高殿堂，主放映戲院信義威秀距 W 飯店步行僅 7 分鐘。"
+        },
+        {
+          "title": "台北白晝之夜（Nuit Blanche Taipei）",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "入夜至黎明的跨夜裝置藝術、街頭表演與深夜展演狂歡。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seasons by Olivier E. 義大利白松露與深秋法式饗宴",
+          "scope": "on-property",
+          "detail": "品嚐桌邊現刨皮埃蒙特白松露、秋令烤禽料理與勃根地紅酒，感受信義微涼秋夜的法式優雅。"
+        },
+        {
+          "title": "金馬影展放映巡禮與香堤大道秋夜爵士漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行至信義威秀搶看全球影展入選新片，散場後沿點燈的香堤大道漫遊微風信義與設計選品店。"
+        },
+        {
+          "title": "陽明山擎天崗銀白芒花健行與北投暖湯之旅",
+          "scope": "concierge-access",
+          "detail": "上午乘專車登擎天崗漫步隨風翻湧的秋芒草原，午後順遊北投浸泡硫磺溫泉驅散山風涼意。"
+        }
+      ],
+      "insiderTip": "金馬影展場次多於十月中旬開賣，挑選平日早場信義威秀放映場次（步行 7 分鐘），最能輕鬆避開秒殺又享受影展氛圍。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "歲末清涼璀璨（15°C–21°C），信義耶誕燈海全開，W 飯店更化身為全台灣最震撼的台北 101 跨年煙火派對搖滾席。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月是信義計畫區最耀眼的華麗壓軸：新光三越與寶麗廣塲矗立起夢幻耶誕樹與雪景中庭，而 12 月 31 日跨年夜更將 W 飯店推上全台焦點——10 樓恆溫 WET 池畔露台與 31 樓紫豔酒吧坐擁零遮蔽正對台北 101 的震撼視角，在香檳與電音中迎接午夜煙火綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "台北馬拉松（市民廣場起跑）",
+          "startDate": "2027-12-19",
+          "endDate": "2027-12-19",
+          "note": "世界田總金標籤賽事就在飯店正門口的台北市政府市民廣場鳴槍開跑。"
+        },
+        {
+          "title": "台北 101 跨年煙火與 W 飯店高空倒數派對",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "全台年度壓軸盛典，WET 池畔派對、WOOBAR 與面 101 套房通常提早 4–6 個月即訂滿。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "WET 池畔露台與 31 樓紫豔酒吧台北 101 跨年煙火搖滾第一排",
+          "scope": "on-property",
+          "detail": "遠離樓下數十萬人潮推擠，在國際 DJ 節拍與大瓶裝香檳簇擁下，毫無遮蔽地直視台北 101 午夜煙火大秀。"
+        },
+        {
+          "title": "信義耶誕夢幻燈海與寶麗廣塲冬日童話中庭漫遊",
+          "scope": "nearby-cultural",
+          "detail": "走出飯店即串聯寶麗廣塲雪白冬村裝置、新光三越巨型耶誕樹與台北 101 浪漫星光廊道。"
+        },
+        {
+          "title": "歲末魚子醬香檳晚宴與 AWAY Spa 派對前煥膚",
+          "scope": "on-property",
+          "detail": "先於 AWAY 紓壓艙體驗亮采臉部療程，晚間再赴 Seasons by Olivier E. 細品歲末節慶魚子醬法式菜單。"
+        }
+      ],
+      "insiderTip": "12 月 31 日務必於 17:00 前返回信義區——市府晚會將分階段管制忠孝東路與市政府站出口，提早入館即可從容上樓迎跨年。"
+    }
+  }
+}

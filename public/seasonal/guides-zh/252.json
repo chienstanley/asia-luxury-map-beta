@@ -1,0 +1,452 @@
+{
+  "hotelId": 252,
+  "hotelName": "紅屋無何有 (Beniya Mukayu)",
+  "city": "加賀",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "創立於1928年並坐落於加賀山代溫泉林木山坡，由第三代中道家族經營的16間客房羅萊夏朵（Relais & Châteaux）旅館，每間套房皆配引流1,300年歷史鹼性泉水的私人露天風呂；館主主持的茶道、盛裝於九谷燒的加賀懷石料理「方林（Kaiseki Horin）」與圓庭水療藥草護理，在冬季加能蟹季、春日賞櫻與深秋紅葉時節最為動人。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "1～7°C覆雪清冽的冬日伴隨較高降雪與降水，讓林景私人露天風呂與加能蟹懷石料理相得益彰。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "白雪覆蓋每間私人浴池外的赤松林，「方林」則呈獻橋立港當令加能蟹、寒鰤與加賀蔬菜，並以手工九谷燒器皿盛裝。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「方林」加能蟹懷石料理",
+          "scope": "on-property",
+          "detail": "於九谷燒器皿中細品石川標籤松葉蟹的生食、炭烤與高湯鍋物等多種吃法。"
+        },
+        {
+          "title": "館主中道一成迎賓茶道",
+          "scope": "on-property",
+          "detail": "於俯瞰雪松的明亮圖書室中，體驗私人抹茶款待與四季美學分享。"
+        },
+        {
+          "title": "圓庭水療藥師山藥草球護理",
+          "scope": "on-property",
+          "detail": "以溫熱藥草球與山代泉水護理舒緩冬日寒意與關節僵硬。"
+        }
+      ],
+      "insiderTip": "本館主要接待7歲以上賓客；自加賀溫泉站提供的免費接駁車（約14:20～18:00）建議至少提前三天預約。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "1～8°C寒冷多雪的北陸冬日延續加能蟹盛宴與富有詩意的林間泡湯體驗。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "深冬積雪讓山代溫泉歷史古總湯與館內苔庭更顯靜謐，加能蟹與冬日甜蝦亦處於美味高峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "九谷燒與山中漆器私人工藝行程",
+          "scope": "concierge-access",
+          "detail": "連住兩晚以上且提前七天預約，即可安排與九谷彩繪大師或漆器職人交流的客製化行程。"
+        },
+        {
+          "title": "雪景私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於套房鈣鈉硫酸鹽泉湯池中，看著雪花飄落松林間。"
+        },
+        {
+          "title": "山代溫泉老街與古總湯散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約10分鐘欣賞古總湯明治彩繪玻璃與魯山人舊居「伊呂波草庵」。"
+        }
+      ],
+      "insiderTip": "若希望參加專為住客安排的九谷燒或山中塗職人工作室行程，建議至少連住兩晚。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～12°C涼爽漸暖的春日帶來三月二十日前的加能蟹季尾聲，林間氛圍較為清幽。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "加能蟹季於三月二十日結束，早春加賀竹筍、螢烏賊與含苞山茶花則預示北陸春意到來。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末加能蟹與早春懷石料理",
+          "scope": "on-property",
+          "detail": "把握冬蟹尾聲，同時品嚐細緻的早春加賀山菜。"
+        },
+        {
+          "title": "晨間瑜伽與森林冥想",
+          "scope": "on-property",
+          "detail": "於清爽三月晨間在俯瞰甦醒林木的圖書室進行伸展。"
+        },
+        {
+          "title": "須田菁華窯與九谷藝廊參訪",
+          "scope": "nearby-cultural",
+          "detail": "走訪山代溫泉知名瓷器工坊，欣賞手繪器皿。"
+        }
+      ],
+      "insiderTip": "三月中旬可兼顧加能蟹尾聲，並減少隆冬北陸新幹線降雪延誤的顧慮。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～18°C溫和宜人的春日讓加賀寺院、鶴仙溪與金澤兼六園染上櫻花。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月上旬至中旬，山代藥王院、大聖寺運河與搭乘北陸新幹線約20分鐘車程外的金澤皆見櫻花綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「方林」春季加賀懷石料理",
+          "scope": "on-property",
+          "detail": "以加賀春筍、真鯛與山野草呼應二十四節氣流轉。"
+        },
+        {
+          "title": "那谷寺苔庭與賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "驅車約15分鐘，走訪創建於717年的奇岩古剎與苔原櫻花。"
+        },
+        {
+          "title": "金澤兼六園賞櫻一日遊",
+          "scope": "concierge-access",
+          "detail": "自加賀溫泉站搭北陸新幹線約20分鐘，前往日本名園欣賞滿開櫻花。"
+        }
+      ],
+      "insiderTip": "建議挑選面向赤松林的和洋套房或特別套房，於私人浴池中享受春林與花景。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C溫暖清新的春日展現翠綠苔原與鶴仙溪川床茶席。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "車程約15分鐘外山中溫泉的鶴仙溪染上新綠，溪畔川床茶席於奔流溪水上供應加賀棒茶與和菓子。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鶴仙溪散步與川床茶席",
+          "scope": "nearby-cultural",
+          "detail": "走過造型優美的綾取橋，於溪畔朱紅川床品嚐加賀棒茶。"
+        },
+        {
+          "title": "圓庭水療季節藥草調理",
+          "scope": "on-property",
+          "detail": "結合溫熱泉水與東方養生理念進行身心平衡。"
+        },
+        {
+          "title": "私人花道與品茶午後",
+          "scope": "on-property",
+          "detail": "於建築圖書室體驗當令花藝與靜謐閱讀。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週假期高峰，改選五月中旬至下旬平日以享翠綠靜謐與較易預約的水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "18～26°C梅雨帶來陣雨與潮濕空氣，但雨中苔庭與室內療癒別具靜謐感。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月四日至五日山代舉行菖蒲湯祭，於溫泉中放入菖蒲葉祈求健康；雨勢亦讓館內苔庭綠意更顯深邃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山代菖蒲湯祭（六月四日至五日）",
+          "scope": "nearby-cultural",
+          "detail": "體驗傳統菖蒲葉入浴祈福習俗。"
+        },
+        {
+          "title": "雨日圓庭水療與圖書室靜休",
+          "scope": "on-property",
+          "detail": "在松針聽雨聲中安排藥草護理與私人泡湯。"
+        }
+      ],
+      "insiderTip": "六月適合以純粹水療與泡湯靜休為主，房價較為平穩，搭新幹線約20分鐘亦可前往金澤參與百萬石祭（六月初）。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～30°C高溫潮濕讓日間走動較悶熱，適合林蔭泡湯與清涼夏旬懷石。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "加賀太胡瓜、五郎島金時地瓜等加賀蔬菜，搭配香魚與冰涼鮑魚，成為「方林」夏季亮點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季加賀蔬菜與香魚懷石料理",
+          "scope": "on-property",
+          "detail": "品味爽脆加賀傳統蔬菜、烤香魚與冰涼石川清酒。"
+        },
+        {
+          "title": "林蔭露天風呂晨浴",
+          "scope": "on-property",
+          "detail": "於上午6:30趁濕氣升起前享受樹蔭包圍的泡湯時光。"
+        }
+      ],
+      "insiderTip": "七月夜晚請隨手關緊紗門，避免山林昆蟲飛入燈光亮起的套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～32°C暑氣讓泡湯略顯溫暖，但晚間浴衣散步與清涼護理具夏夜風情。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "古總湯周邊有懷舊夏夜納涼活動，「方林」亦以玻璃與九谷器皿呈獻清涼夏日菜色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "圓庭水療清涼草本護理",
+          "scope": "on-property",
+          "detail": "於午後高溫時段安排植物臉部護理與足部舒緩。"
+        },
+        {
+          "title": "晚間浴衣散步前往古總湯",
+          "scope": "nearby-cultural",
+          "detail": "日落後步行至燈火點綴的山代廣場，品嚐冰涼飲品或霜淇淋。"
+        }
+      ],
+      "insiderTip": "若希望用餐與新幹線較為從容，建議避開八月中旬盂蘭盆節高峰，戶外行程則可安排上午9:00前。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～27°C溫暖天候偶有颱風陣雨，隨晚間轉涼與加賀秋收登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "加賀紅梨、栗子、石川新米與初秋菇蕈陸續登上「方林」菜單，暑後泡湯亦更為宜人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「方林」初秋收穫懷石料理",
+          "scope": "on-property",
+          "detail": "品嚐石川新米、秋栗與日本海喉黑魚。"
+        },
+        {
+          "title": "山中漆器職人工作室參訪",
+          "scope": "concierge-access",
+          "detail": "前往鄰近山中溫泉，觀賞木地師打造薄胎漆碗的精湛工藝。"
+        }
+      ],
+      "insiderTip": "九月下旬兼具溫和泡湯水溫與秋旬美饌，且較賞楓高峰從容。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～21°C清爽舒適的秋日適合加賀工藝工作室、那谷寺散步與松茸懷石。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "香氣松茸、石川甜蝦與秋旬野味點亮「方林」，那谷寺周邊山坡亦開始染上初秋紅意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季松茸與喉黑魚懷石料理",
+          "scope": "on-property",
+          "detail": "細品土瓶蒸松茸高湯與炭烤喉黑魚。"
+        },
+        {
+          "title": "加賀酒藏與九谷窯場私人導覽",
+          "scope": "concierge-access",
+          "detail": "於18°C清爽秋陽下走訪歷史酒窖與瓷器藝廊。"
+        },
+        {
+          "title": "黃昏私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "當十月暮色降臨松林，浸泡於溫潤山代泉水中。"
+        }
+      ],
+      "insiderTip": "十月適合結合紅屋無何有與金澤美術館行程，圓庭水療建議至少提前兩週預約。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "8～16°C涼爽清爽的秋日結合那谷寺火紅楓葉，以及十一月六日加能蟹開季。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "石川加能蟹與短暫產季的香箱蟹於十一月六日開季，恰逢那谷寺與鶴仙溪紅葉盛期，構成加賀最受矚目的季節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季加能蟹與香箱蟹懷石饗宴",
+          "scope": "on-property",
+          "detail": "以多道式晚餐迎接橋立港新鮮雪蟹登場。"
+        },
+        {
+          "title": "那谷寺與鶴仙溪極致紅葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "十一月中旬欣賞火紅楓葉映襯奇岩古剎與溪谷橋樑。"
+        },
+        {
+          "title": "館主圖書室秋季茶道",
+          "scope": "on-property",
+          "detail": "俯瞰染上秋色的庭園，享用溫熱抹茶與當令和菓子。"
+        }
+      ],
+      "insiderTip": "十一月七日以後的住宿建議提前4至6個月預約，紅葉與冬蟹雙重亮點使此時訂房相當熱門。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "3～10°C微寒具冬意的初冬帶來林間熱湯、加能蟹盛宴與香箱蟹尾聲旬味。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "初雪輕覆赤松林，十二月同時迎來珍稀香箱蟹最後幾週旬味、寒鰤與歲末養生調理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬季加能蟹與香箱蟹盛宴",
+          "scope": "on-property",
+          "detail": "於雌蟹產季年末結束前，品味石川冬蟹美味。"
+        },
+        {
+          "title": "暖心藥師山藥草水療儀式",
+          "scope": "on-property",
+          "detail": "以溫熱藥草球與溫泉水療迎接新歲。"
+        },
+        {
+          "title": "雪景私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於十二月清冽夜空下，浸入1,300年歷史鹼性名湯。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期建議提前半年以上預訂，並及早確認前往加賀溫泉站的北陸新幹線車票。"
+    }
+  }
+}

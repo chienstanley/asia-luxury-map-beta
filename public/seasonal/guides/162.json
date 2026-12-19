@@ -1,0 +1,556 @@
+{
+  "hotelId": 162,
+  "hotelName": "Four Seasons Resort The Nam Hai, Hoi An",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    1,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    10,
+    11
+  ],
+  "annualOverview": "A serene architectural icon designed by Reda Amalou and Jaya Ibrahim along pristine Ha My Beach, Two-MICHELIN-Key Four Seasons Resort The Nam Hai, Hoi An pairs 100 minimalist Vietnamese timber villas with three breathtaking infinity pools cascading to the sea. Signature experiences include The Heart of the Earth Spa's lotus-lagoon pavilions inspired by Zen Master Thich Nhat Hanh, the dedicated Nam Hai Cooking Academy, complimentary Hoi An Ancient Town shuttles, and curated private journeys to My Son Sanctuary and Imperial Hue.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool 19–24°C sea breezes and waning winter showers create atmospheric, misty morning visits to UNESCO Hoi An Ancient Town and Hue's Imperial Citadel.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January gently winds down Central Vietnam's winter rains into cool, jacket-worthy coastal days. While surf along Ha My and Non Nuoc beaches can still be lively, crisp temperatures make full-day cultural excursions to Hoi An's mustard-yellow shophouses, My Son Cham ruins, and Hue's royal tombs delightful. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Pre-Tet Chrysanthemum & Yellow Apricot (Hoa Mai) Markets",
+          "startDate": "2027-01-22",
+          "endDate": "2027-01-31",
+          "note": "Riverfront Thu Bon lanes brim with giant golden chrysanthemums and yellow Hoa Mai blossoms preparing for Tet."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry sunshine returns (20–26°C) alongside Hoi An's unforgettable Tet silk-lantern nights, dragon-boat races, and cool hiking up the Marble Mountains.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 26,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February launches Central Vietnam's glorious 7-month dry season. Crisp 26°C sunshine clears the South China Sea, Hoi An Ancient Town sparkles with thousands of silk lanterns during Tet Nguyen Dan and the First Full Moon Festival (Tet Nguyen Tieu), and Tra Que organic herb village thrives. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Tet Lantern Festival & First Full Moon (Tet Nguyen Tieu)",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "UNESCO Ancient Town glows with artisanal silk lanterns, traditional Bai Choi folk singing, and candlelit Thu Bon River boats."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Near-zero rainfall, silky warm beaches (22–28°C), and calm emerald seas make March Central Vietnam's undisputed climate perfection.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 28,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March is Central Vietnam at its absolute finest: dry golden sunshine, gentle turquoise waves on Ha My and Non Nuoc sands, and comfortable 28°C warmth for cycling Tra Que herb farms, crossing Hai Van Pass to Hue, or admiring Hoi An's monthly Full Moon Lantern night. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Monthly Full Moon Lantern Festival (14th Lunar Day)",
+          "startDate": "2027-03-21",
+          "endDate": "2027-03-21",
+          "note": "Motorbikes and electric lights switch off across Hoi An Ancient Town as silk lanterns and floating river candles take over."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Glass-calm turquoise seas (24–31°C) open Cham Islands coral snorkeling alongside brilliant sunny skies and Da Nang's coastal opening festivities.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "April turns the East Sea crystal-clear and flat, launching speedboat excursions to the UNESCO Cham Islands Biosphere Reserve just offshore. Warm 31°C sunshine makes early-morning beach swims and twilight Hoi An tailoring & gastronomy walks sheer bliss. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Cham Islands Marine Reserve Opening & Reunification Day Beach Celebrations",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-30",
+          "note": "Clear 15m+ visibility opens coral reefs off Cu Lao Cham alongside vibrant coastal festivities on April 30."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunny dry beach perfection (25–33°C) kicks off the dazzling Da Nang International Fireworks Festival (DIFF) and crystal Cham Islands diving.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "While northern and southern Vietnam begin getting monsoon rains, Central Vietnam stays sparkling dry and sunlit in May! Evenings light up the Han River as world-champion pyrotechnic teams compete in the Da Nang International Fireworks Festival (DIFF), paired with glass-calm morning ocean swims. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Da Nang International Fireworks Festival (DIFF) Opening Nights",
+          "startDate": "2027-05-29",
+          "endDate": "2027-07-10",
+          "note": "World-class international pyrotechnic teams illuminate the Han River bridges on weekend nights from late May through early July."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Central Vietnam's dry summer sweet spot shines brightly while Thailand's Andaman & Western Philippines battle monsoon—ideal for beaches, DIFF fireworks, and Hue Festival.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "June is Central Vietnam's secret weapon for summer travelers: flat azure seas, cloudless mornings, and radiant beach days at the exact time much of Asia is rain-soaked. Pair weekend Da Nang International Fireworks spectacles with calm morning Cham Islands snorkeling and Hoi An's lantern-lit alleys. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Da Nang International Fireworks Festival (DIFF) & Hue Arts Showcase",
+          "startDate": "2027-06-05",
+          "endDate": "2027-06-28",
+          "note": "Spectacular international fireworks over the Han River alongside royal imperial music recitals across the Hai Van Pass in Hue."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Bright, sunny dry-season finale (26–34°C) features the DIFF Grand Fireworks Finale, calm warm waters, and rare Red-Shanked Douc Langur spotting on Son Tra Peninsula.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "July stays reliably sunny and calm along Central Vietnam's coast—making it one of Asia's best July beach escapes. Catch the thrilling Da Nang International Fireworks Grand Finale in early July, snorkel coral gardens around Son Tra Peninsula, and spot endangered 'Queen of Primates' Red-Shanked Douc Langurs in fruiting hillside canopies. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Da Nang International Fireworks Festival (DIFF) Grand Finale",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-10",
+          "note": "Championship finale of Southeast Asia's grandest fireworks competition lighting up Da Nang's iconic Dragon Bridge skyline."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Final golden month of Central Vietnam's dry season (25–34°C), pairing calm warm ocean swims with Hoi An's ethereal Vu Lan floating-lantern nights.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "August rewards travelers with another month of golden sunshine and bath-warm seas before autumn rains arrive in late September. On Vu Lan full moon, Hoi An's Thu Bon River overflows with thousands of lotus candles honoring mothers and ancestors—a deeply moving evening just minutes from the coast. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Vu Lan Ancestral Floating-Lantern Night",
+          "startDate": "2027-08-16",
+          "endDate": "2027-08-16",
+          "note": "Hundreds of wooden sampans carry glowing paper lotuses along the Thu Bon River during Vietnam's Festival of Filial Piety."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early September retains warm beach mornings and vibrant Hoi An Mid-Autumn dragon dances before late-month showers signal Central Vietnam's autumn rain shift.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early-to-mid September offers wonderful calm beaches and softer shoulder rates, peaking around Mid-Autumn Festival (Tet Trung Thu) when acrobatic Hoi An lion-dance troupes drum through lantern-lit alleys. Later in September, tropical rain bands begin arriving off the East Sea. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Mid-Autumn Festival (Tet Trung Thu) Lion Dances & Lanterns",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Fiery drumming, celestial unicorn-lion dances, and artisanal star lanterns illuminate UNESCO Hoi An Ancient Town."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak Central Vietnam monsoon & typhoon season brings heavy rains and rough surf—making resort spas, cooking academies, and cozy Hoi An cafes the true stars.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is Central Vietnam's wettest storm-prone month (the exact reverse of Bali or Thailand's Andaman coast). Rough surf curtails swimming and Cham Islands boats, yet misty rain lends Hoi An's moss-covered tile roofs a hauntingly poetic mood—and resort cooking schools and sound-healing spas become blissful cocoons. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Central Vietnam Culinary & Lantern-Crafting Indoor Immersion",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-31",
+          "note": "Rainy days open intimate artisan sessions: silk-lantern framing in Hoi An, Cao Lau noodle making, and Vietnamese coffee roasting."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy autumn rains and occasional Thu Bon River high water continue in November, rewarding unhurried travelers with peaceful spas and generous off-peak value.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "November remains Central Vietnam's quiet rain season as cool northern air collides with warm sea currents. Between rain bands, mist drifts dramatically across Marble Mountains and Hai Van Pass—making heated spa rituals, lotus-lagoon sound baths, and steaming bowls of spicy Bun Bo Hue deeply comforting. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An Cultural Heritage Day (UNESCO Anniversary)",
+          "startDate": "2027-11-23",
+          "endDate": "2027-11-23",
+          "note": "Traditional folk music, calligraphy, and heritage craft demonstrations celebrate Vietnam's Cultural Heritage Day in Ancient Town."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Rains taper significantly through December into crisp 20–24°C festive weather—too cool for long swims for some, yet lovely for Hoi An lanterns, My Son, and cozy holiday galas.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December brings a welcome easing of autumn rains and brisk, invigorating 20–24°C coastal air. While ocean surf still keeps Cham Islands closed, dry spells grow longer every week—perfect for touring UNESCO My Son Sanctuary in cool comfort before festive Christmas dinners and Hoi An's shimmering New Year's Eve lantern countdown. At The Nam Hai, nightly Thap Nen Goodnight Kiss to the Earth candle rituals on the lotus lagoon and private chef-led Nam Hai Cooking Academy classes elevate both sunlit beach months (Feb–Aug) and misty monsoon retreats.",
+      "oneTimeEvents": [
+        {
+          "title": "Hoi An UNESCO Heritage Anniversary (Dec 4) & New Year Lantern Countdown",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-31",
+          "note": "Anniversary of Hoi An's 1999 UNESCO inscription kicks off a festive December culminating in riverside lantern concerts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heart of the Earth Spa Crystal Singing-Bowl & Lotus-Lagoon Ritual",
+          "scope": "on-property",
+          "detail": "Experience floating meditation tuned to 432 Hz earth harmonics inside overwater pavilions inspired by Vietnamese Zen Master Thich Nhat Hanh."
+        },
+        {
+          "title": "The Nam Hai Cooking Academy & Tra Que Organic Herb Cycling",
+          "scope": "on-property",
+          "detail": "Pedal to Tra Que farm to harvest fragrant perilla and sawtooth coriander before mastering Cao Lau noodles and crispy Banh Xeo with resort chefs."
+        },
+        {
+          "title": "Private Sunrise Journey to UNESCO My Son Sanctuary & Hoi An Tailors",
+          "scope": "concierge-access",
+          "detail": "Arrive at the 4th-century Cham brick Hindu ruins at dawn mist before afternoon silk-lantern walks and bespoke tailoring in Hoi An Ancient Town."
+        }
+      ],
+      "insiderTip": "Remember Central Vietnam's inverted calendar: February through August are the prime dry beach months here! Book a Pool Villa (with heated private plunge pool) if visiting in cooler December–January."
+    }
+  }
+}

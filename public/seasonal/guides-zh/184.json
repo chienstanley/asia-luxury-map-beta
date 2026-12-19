@@ -1,0 +1,556 @@
+{
+  "hotelId": 184,
+  "hotelName": "El Nido Resorts Lagen Island",
+  "city": "El Nido",
+  "country": "Philippines",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    6,
+    10
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "隱身於垂直喀斯特石灰岩絕壁與四公頃原始熱帶雨林環抱的靜謐海灣，榮獲米其林二星鑰的愛妮島拉根島度假村（Lagen Island）是巴拉望生態奢華的最高標竿。50間水上高腳屋、雨林客房與沙灘小屋與原始生態共生，推開陽台即可見巴拉望特有種犀鳥與白腹海鵰飛掠，直接由水上屋下海划行於如鏡海灣，並隨駐島海洋生物學家探訪大教堂海蝕洞與古洞秘境。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "乾爽東北信風（24至30°C）令巴奎特灣（Bacuit Bay）喀斯特石灰岩潟湖風平浪靜、清澈見底，最適合獨木舟與珊瑚礁潛水。",
+      "seasonalHighlights": "一月為巴奎特灣45座侏羅紀石灰岩島嶼帶來明信片般的晴朗乾季。低濕度讓懸崖森林步道輕鬆寫意，平靜碧海最適合清晨搭快艇搶先駛入大潟湖（Big Lagoon）與清水島。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "愛妮島東北季風清澈潟湖與綠蠵龜浮潛季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "巴奎特灣水下能見度達15至20米，珊瑚礁與綠蠵龜、玳瑁清晰可見。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "幾乎零降雨（24至31°C）與如鏡平靜潟湖，是跳島、蛇島沙洲私人野餐與觀察巴拉望犀鳥的絕佳月份。",
+      "seasonalHighlights": "二月呈現愛妮島最極致的海洋美學：午後潟湖化作透明翡翠玻璃，極適合划獨木舟探訪秘密潟湖，並於退潮露出的純白沙洲享受赤腳星夜野餐。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "蛇島（Snake Island）S形退潮純白沙洲漫步與星空沙灘晚宴季",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "乾季平靜潮汐露出標誌性S形潔白沙洲，漫步於透明碧藍淺海之間如入仙境。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "愛妮島全年最乾燥且海況最平穩的巔峰月（25至32°C），外海卡德勞與馬丁洛克礁牆水下能見度高達25米。",
+      "seasonalHighlights": "三月（含 2027 年 3 月 21–28 日聖週連假）擁有巴奎特灣全年最如鏡的海況，私船可平穩直達外海的馬丁洛克秘境海灘、隱藏海灘與外礁潛點，盡覽成群傑克魚、海龜與繽紛軟珊瑚。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "巴奎特灣外礁極致能見度與隱藏海灘平浪窗",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "全年風浪最小，可輕鬆游泳穿越岩縫直入外海秘境海灘與秘密沙灘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "炙熱燦爛陽光與29°C溫暖翡翠潟湖，搭配菲律賓盛夏乾季海島活力，水色豔麗度全年第一。",
+      "seasonalHighlights": "四月高角度豔陽將愛妮島黑色大理石絕壁下的潟湖照耀成螢光松石藍。適逢菲律賓盛夏旅遊旺季，下榻私島度假村更能完美隔絕愛妮島本島鎮上的喧囂人潮。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "愛妮島螢光松石藍潟湖巔峰光影季",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-30",
+          "note": "正午直射陽光令大小潟湖呈現最耀眼的漸層果凍海色澤，私島住客獨享靜謐。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "ratingReason": "早中旬依舊海平天朗且旺季人潮退去，是西南季風來臨前老饕私藏的愛妮島黃金壓軸。",
+      "seasonalHighlights": "五月多數日子仍保有乾季澄澈海色，四月連假過後遊人銳減，清晨划獨木舟幾乎能包場整座大潟湖，傍晚遠海積雲更點燃瑰麗玫瑰金夕照。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "五月初平靜海況與愛妮島保育沙灘海龜產卵季",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-25",
+          "note": "愛妮島海洋保護區多處純淨海灣迎來海龜上岸產卵，由駐島生態員悉心守護。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "ratingReason": "西南季風初雨令石灰岩峭壁披上翡翠濃綠，遊客稀少，背風東側海灣依然平靜適合獨木舟與賞鳥。",
+      "seasonalHighlights": "六月陣雨將愛妮島億年喀斯特峭壁染成濃翠叢林。雖然外海西側偶見湧浪，但群島天然屏障讓內灣潟湖依然平穩，私島住客得以獨享空無一人的秘境海灣。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "巴拉望綠季雨林果熟與特有種犀鳥活躍期",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "雨林無花果樹結實纍纍，吸引巴拉望特有種犀鳥與八哥現身度假村樹冠。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "西南季風豪雨與外海浪況較頻繁，外島跳島偶須調整航線，改以背風靜灣划船與雨林水療靜養為主。",
+      "seasonalHighlights": "七月季風雲霧繚繞垂直石灰岩峰，宛如熱帶版仙境水墨畫。專業船長將靈活調整至背風內灣與私島珊瑚礁浮潛，午後豪雨則留給傳統菲律賓Hilot溫熱香蕉葉按摩。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "背風內灣生態獨木舟與駐島海洋生物學家講座",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "淡季享駐島海洋專家一對一導覽珊瑚復育苗圃與巴拉望生態保育故事。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "西南季風降雨高峰造就全年最靜謐的愛妮島，適合鍾愛煙雨喀斯特秘境、慢奢華與高 CP 值的旅人。",
+      "seasonalHighlights": "八月為巴奎特灣全年最濕潤月份，雲霧輕鎖黑色石灰岩尖峰如夢似幻。馬尼拉直飛愛妮島航班每日運行（建議預留天候緩衝），為不趕行程的旅人帶來幾近包場的世界級奇景。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "私島雨季傳統Hilot療癒與包場靜謐月",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "全年住房率最悠閒，盡享私島主廚客製餐桌與陣雨空檔的靜謐海灣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "西南季風尾聲陣雨猶存，山海一片翠綠且黃昏雲霞氣勢磅礴，靜待十月轉乾。",
+      "seasonalHighlights": "九月延續雨季濃翠神秘氛圍，下旬起風勢逐漸緩和。背風內灣上午適合安心浮潛與立槳，生態嚮導亦常在果實累累的林間帶您發現巴拉望特有種孔雀雉與長尾獼猴。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "巴拉望原始島嶼雨林賞鳥與珊瑚休養生息季",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "島嶼原始林果實豐美，吸引眾多巴拉望特有鳥類與野生動物現蹤。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "ratingReason": "十月西南風顯著減弱，雨後翠綠峭壁映襯重回平靜的碧藍潟湖，是十一月旺季前的高 CP 值平季黑馬。",
+      "seasonalHighlights": "十月是愛妮島極具驚喜的過渡秘季：午後陣雨迅速縮短，中旬後外島跳島航線穩定重啟，喀斯特群島更保留了三月乾季看不到的鮮嫩翡翠山色。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "季風尾聲外海潟湖與潛水礁牆全面重啟",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-31",
+          "note": "海面轉平全面開放馬丁洛克與卡德勞經典跳島航線，且遊人依然稀疏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "乾爽東北季風進駐（25至31°C），坐擁平靜果凍海、雨後濃綠絕壁與全天候暢行無阻的跳島饗宴。",
+      "seasonalHighlights": "十一月以最極致的色彩對比拉開愛妮島乾季大幕：湛藍果凍海映照仍帶雨後濃綠的石灰岩峭壁，幾乎夜夜上演火燒雲日落，暢遊大潟湖與大教堂海蝕洞毫無十二月擁擠感。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "愛妮島東北信風乾季揭幕與無雲星夜季",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "乾爽信風帶來澄澈藍天、如鏡潟湖與滿天星河沙灘夜晚。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "ratingReason": "最涼爽乾爽海島氣候（24至30°C）、透徹珊瑚礁與赤腳沙灘聖誕星燈報佳音，成就終極熱帶歲末夢境。",
+      "seasonalHighlights": "十二月展現菲律賓海島獨有的溫馨魔力：原木海濱點起手工貝殼星形燈籠，度假村員工於清朗星空下獻唱動人聖誕報佳音，30°C乾爽白晝更讓浮潛與無人沙灘晚宴無懈可擊。拉根島深邃且受絕壁屏障的海灣比外海更加平靜無浪，清晨於水上高腳屋下划立槳如滑行鏡面，身後四公頃原始林更隨時可近距離觀察特有種鳥類。",
+      "oneTimeEvents": [
+        {
+          "title": "巴奎特灣赤腳星燈聖誕夜與跨年海濱盛宴",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "貝殼星形花燈、菲律賓傳統平安夜海濱大餐（Noche Buena）、島嶼報佳音與海灣煙火跨年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "拉根靜灣透明獨木舟與大教堂海蝕洞奇觀探索",
+          "scope": "concierge-access",
+          "detail": "自平靜無浪的拉根海灣划出，探訪陽光如聖光般穿透高聳石灰岩穹頂的大教堂海蝕洞。"
+        },
+        {
+          "title": "四公頃原始雨林生態導覽：尋訪巴拉望犀鳥與白腹海鵰",
+          "scope": "on-property",
+          "detail": "隨駐島生態員漫步百年原始雨林步道，近距離觀察巴拉望特有種犀鳥與巨蜥。"
+        },
+        {
+          "title": "古杜農海蝕古洞（Cudugnon Cave）文化探秘與日落巡航",
+          "scope": "concierge-access",
+          "detail": "鑽入曾出土宋代陶器的古老洞穴遺址，返航時於巴奎特灣欣賞金色喀斯特剪影夕陽。"
+        }
+      ],
+      "insiderTip": "水上高腳屋推門即擁翡翠海灣與絕壁日出，雨林套房則常有犀鳥停駐窗外樹梢；拉根島天然避風地形亦使其在六月與十月平季海況表現尤為出色。"
+    }
+  }
+}

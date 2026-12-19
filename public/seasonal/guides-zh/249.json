@@ -1,0 +1,416 @@
+{
+  "hotelId": 249,
+  "hotelName": "里山十帖 (Satoyama Jujo)",
+  "city": "南魚沼",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隱身於新潟豪雪地帶、正面迎向卷機山（Mount Makihata）的 13 間客房設計與美食聖殿，里山十帖由 150 年歷史古民家修復新生，將漢斯・韋格納（Hans J. Wegner）等北歐設計名作家具、滑順如絲的天然溫泉與發酵系「里山料理」完美融合。其山岳節奏於深厚雪國隆冬及十至十一月新米收成與紅葉季步入巔峰（請留意僅接待 12 歲以上貴賓）。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "深厚雪國隆冬（-5至2°C，降雪豐沛）呈現正對卷機山的壯觀雪牆露天風呂、鄰近頂級粉雪滑雪與發酵系冬日美饌。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "南魚沼著名的豪雪將梯田園區化為寂靜銀白聖殿，高聳雪牆就矗立在面卷機山的露天風呂旁；餐桌則以冬季保存發酵里山食材與頂級魚沼越光米驚豔味蕾。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "卷機山全景雪牆露天風呂",
+          "scope": "on-property",
+          "detail": "浸泡於滑順如絲的天然溫泉，被高聳雪牆與清冽雪山絕景環抱。"
+        },
+        {
+          "title": "冬日發酵與里山風土晚宴",
+          "scope": "on-property",
+          "detail": "細品以極簡創意演繹的雪國冬季保存食材、山林野味與晶瑩魚沼越光米。"
+        },
+        {
+          "title": "南魚沼與越後湯澤粉雪滑雪之旅",
+          "scope": "nearby-cultural",
+          "detail": "暢滑鄰近新潟深厚粉雪雪場，歸來後立刻回到北歐名椅與溫泉的懷抱。"
+        }
+      ],
+      "insiderTip": "冬季建議搭乘上越新幹線至越後湯澤站或浦佐站再轉乘館方接駁車；請留意本館僅接待 12 歲以上貴賓。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "深厚隆冬積雪（-5至3°C，降雪豐沛）維持純粹的雪國氛圍、溫馨經典設計酒廊與極致療癒的雪見露天溫泉。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月是南魚沼雪國風情最極致的月份，厚實雪堆映襯 150 年古民家大樑與北歐日本混搭室內空間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "經典設計名椅與圖書酒廊靜養",
+          "scope": "on-property",
+          "detail": "雪地散步歸來後，落座世紀中葉經典名椅與溫潤古木空間悠閒閱讀。"
+        },
+        {
+          "title": "雪國雪鞋健行或新潟清酒藏參訪",
+          "scope": "concierge-access",
+          "detail": "由在地嚮導引領，深入探索新潟白雪覆蓋的稻米與清酒之鄉。"
+        }
+      ],
+      "insiderTip": "推薦指定面向卷機山的客房，於房內與浴池皆能獨享壯麗雪峰全景。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "大量融雪與泥濘（-2至8°C，降雨偏高）構成南魚沼春季新綠前的過渡期，惟溫泉泡湯依然溫潤療癒。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "融雪令里山溪流豐沛奔騰，廚房亦開始將早春山菜嫩芽與冬季保存食材巧妙結合。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "滑順美肌溫泉與慢活閱讀假期",
+          "scope": "on-property",
+          "detail": "在這座僅 13 間客房的避世旅宿，專注於泡湯、靜思與徹底休息。"
+        },
+        {
+          "title": "早春里山創意品鑑晚宴",
+          "scope": "on-property",
+          "detail": "品嚐展現新潟早春季節更迭的細膩料理。"
+        }
+      ],
+      "insiderTip": "三月融雪期間，出發前請先向館方確認接駁車班次與周邊道路狀況。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽早春日子（4至15°C，降雨適中）隨山谷積雪消退迎來雪國晚櫻綻放與清新山氣。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月中下旬南魚沼迎來比東京晚開的雪國櫻花，與卷機山頭猶存的白雪構成迷人對比。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晚春櫻花與雪冠卷機山鑑賞",
+          "scope": "on-property",
+          "detail": "欣賞山谷綻放的粉嫩櫻花映襯遠方殘雪覆頂的壯麗群峰。"
+        },
+        {
+          "title": "戶外露台與露天溫泉循環",
+          "scope": "on-property",
+          "detail": "於清朗春風中浸泡露天溫泉，隨後享用從容的季節晚宴。"
+        }
+      ],
+      "insiderTip": "四月雖午後暖陽宜人，但山區清晨依然寒涼，請備妥層次穿搭。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和陽光明媚的日子（10至22°C，降雨適中）在黃金週過後，讓注滿春水的稻田如鏡面般倒映卷機山。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月里山梯田注滿春水，清晰倒映卷機山與周遭翠綠群山，正式揭開新一季魚沼越光米的生長週期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "里山水鏡稻田與山林散步",
+          "scope": "on-property",
+          "detail": "漫步莊園田園小徑，呼吸清新山氣並感受春日新綠。"
+        },
+        {
+          "title": "春季新潟里山晚宴與清酒佐餐",
+          "scope": "on-property",
+          "detail": "細品春季野生山菜與新潟名酒的清爽協奏。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日鄉間氛圍極為寧靜療癒。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與攀升濕度（15至25°C，降雨偏高）影響戶外散步，但翠綠稻田與館內經典設計空間依然靜謐宜人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨水滋潤茁壯的稻田與里山森林，賓客可於館內從容享用美食與天然溫泉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日露天風呂與設計名椅酒廊",
+          "scope": "on-property",
+          "detail": "靜聽梅雨灑落稻田的韻律，隨後於藝術與設計家具酒廊徹底放鬆。"
+        },
+        {
+          "title": "發酵工藝與在地農產晚宴",
+          "scope": "on-property",
+          "detail": "於清幽的六月平日，細細品味南魚沼獨特的飲食文化。"
+        }
+      ],
+      "insiderTip": "六月低住房率讓預訂本館客房或獨棟「The House Collection」比秋冬旺季容易許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖濕的內陸山谷午後與夏季陣雨（19至29°C，降雨偏高）使日間戶外活動略顯悶熱，但傍晚山風仍帶來涼意。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "七月翠綠稻海一路延伸至卷機山腳，夏季鮮蔬與冰鎮新潟清酒則為夏夜餐桌帶來沁涼。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨曦里山莊園靜謐散步",
+          "scope": "on-property",
+          "detail": "趁正午暑氣攀升前，於清晨漫步靜謐的田園小徑。"
+        },
+        {
+          "title": "暮色溫泉與新潟冰鎮地酒",
+          "scope": "on-property",
+          "detail": "待日落山谷氣溫降涼後，享受泡湯與沁涼地酒。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請關閉窗戶與紗門，避免鄉間昆蟲飛入室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱潮濕的山谷午後（20至31°C，降雨偏高）與盂蘭盆節車潮降低日間舒適度，惟翠綠田園與璀璨星空仍具魅力。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏濃綠覆蓋南魚沼，賓客可於冷氣空間欣賞設計美學，待入夜後再於星空下泡湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星光下的夏夜露天風呂",
+          "scope": "on-property",
+          "detail": "日落後沉浸於滑順溫泉，仰望零光害的鄉間夏夜繁星。"
+        },
+        {
+          "title": "盛夏里山風土晚宴",
+          "scope": "on-property",
+          "detail": "細品新潟夏季農產與冰鎮餐酒搭配。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節建議搭乘上越新幹線，完美避開關越自動車道的嚴重塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼舒適的氣溫（15至25°C，降雨適中）將南魚沼稻田染成一片金黃稻浪，惟偶有初秋陣雨。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "九月飽滿的稻穗將整片南魚沼化作金黃海洋，預告頂級新米魚沼越光米與秋收季節即將登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金黃稻浪與卷機山秋日散步",
+          "scope": "on-property",
+          "detail": "隨著九月空氣轉涼，欣賞金黃稻海與遼闊山景的動人畫面。"
+        },
+        {
+          "title": "初秋發酵與野菇晚宴",
+          "scope": "on-property",
+          "detail": "品嚐季節菇蕈與熟成發酵交織的里山秋味。"
+        }
+      ],
+      "insiderTip": "九月偶有夏末鋒面雨帶通過，出發前請留意天氣預報。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗秋日（9至19°C，降雨偏低）歡慶頂級「魚沼越光新米」收成，同時卷機山染上火紅與金黃紅葉。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月是里山十帖最具代表性的美食與視覺巔峰：甘甜晶瑩的新收魚沼越光米（新米）正式上桌，卷機山亦被火紅金黃秋葉全面點燃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "魚沼越光「新米」頂級品鑑饗宴",
+          "scope": "on-property",
+          "detail": "細品剛收成炊煮、香氣四溢且粒粒晶瑩的南魚沼頂級新米。"
+        },
+        {
+          "title": "卷機山紅葉景觀露天風呂",
+          "scope": "on-property",
+          "detail": "浸泡於滑順天然溫泉中，飽覽十月如畫的群山秋色。"
+        }
+      ],
+      "insiderTip": "新米收成與賞楓重疊的十月是夢幻檔期，請務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽乾爽的晚秋（3至13°C，降雨偏低）將山谷壓軸紅葉與初雪山頭完美結合，搭配濃郁里山晚宴格外迷人。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月初山谷仍留有濃郁秋色而卷機山頂常迎來初雪覆冠，下旬則步入極致靜謐的入冬氛圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋冬交會溫泉與古木酒廊之夜",
+          "scope": "on-property",
+          "detail": "先於露天溫泉徹底暖身，再於古樑酒廊細品新潟在地清酒。"
+        },
+        {
+          "title": "里山豐收秋冬轉換晚宴",
+          "scope": "on-property",
+          "detail": "品嚐匯聚南魚沼農園與山林精華的季節美饌。"
+        }
+      ],
+      "insiderTip": "十一月中旬空氣清冽、住房從容，是大雪降臨前品嚐暖心料理的絕佳時節。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "寒峭多雪的初冬（-2至6°C，降雪豐沛）帶來濃郁雪國風情、蒸氣露天溫泉與冬日里山美饌，跨年週前亦較清幽。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月大雪覆蓋里山梯田與百年古民家，為冬日雪見泡湯與魚沼越光米饗宴鋪陳出寂靜純白舞台。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪國初冬露天風呂靜泡",
+          "scope": "on-property",
+          "detail": "隨著白雪層層堆積於湯池四周，親身體驗道地的雪國泡湯美學。"
+        },
+        {
+          "title": "歲末里山料理與新潟地酒晚宴",
+          "scope": "on-property",
+          "detail": "以雪國保存發酵佳餚與新潟清酒溫暖歡慶歲末。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+    }
+  }
+}

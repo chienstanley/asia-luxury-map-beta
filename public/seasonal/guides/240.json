@@ -1,0 +1,443 @@
+{
+  "hotelId": 240,
+  "hotelName": "Yamagata-za Takinami",
+  "city": "Yamagata",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    7,
+    8
+  ],
+  "annualOverview": "A celebrated 19-room heritage ryokan in 930-year-old Akayu Onsen housed in a 350-year-old relocated wooden estate, Yamagata-za Takinami pairs continuously flowing private open-air hot spring baths in every KURA, SAKURA, and YAMAGATA room with organic Okitama-terroir cuisine at ukitomam and a Scandinavian-Japanese lounge. Its seasonal rhythm peaks in April sakura, June Sato Nishiki cherries, and October foliage, while snowy winters elevate its steaming yunohana-rich baths.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Snowy, sub-zero winter days (-5 to 2°C, high snow) deliver extraordinary snow-viewing soaks in pure yunohana-rich Akayu Onsen and cozy evenings in the timber lounge.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Pure, undiluted Akayu hot spring water—rich with floating sulfur yunohana minerals—flows 24 hours a day into all 19 private open-air baths and the public bath. At ukitomam, winter kaiseki highlights organic Okitama root vegetables, Yonezawa beef, and rare Yamagata sakes.",
+      "oneTimeEvents": [
+        {
+          "title": "Zao Juhyo (Snow Monster) Festival",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "Illuminated rime-ice snow monsters on Mount Zao, 50 minutes north."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Organic Okitama Kaiseki at ukitomam",
+          "scope": "on-property",
+          "detail": "Savor pesticide-free traditional Yamagata vegetables, lustrous local rice, and curated regional sake."
+        },
+        {
+          "title": "Self-Service Evening Bar in the Timber Lounge",
+          "scope": "on-property",
+          "detail": "Unwind among Scandinavian furniture and 350-year-old beams with Yamagata sake and wines."
+        },
+        {
+          "title": "Zao Snow Monsters Winter Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head 50 minutes north to ride the Zao Ropeway above illuminated rime-ice trees."
+        }
+      ],
+      "insiderTip": "Take the Yamagata Shinkansen from Tokyo to Akayu Station (2 hours 20 minutes) and use Takinami's twice-daily shuttle or a 5-minute taxi."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Deep alpine snow (-5 to 3°C, high snow) pairs Yonezawa's glowing Uesugi Snow Lantern Festival (Feb 13–14, 2027) with steaming private open-air baths.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Neighboring Yonezawa illuminates 300 towering snow lanterns at Uesugi Shrine on February 13–14, 2027, while Takinami's restored KURA storehouse suites offer warm, timeless winter refuge.",
+      "oneTimeEvents": [
+        {
+          "title": "Uesugi Snow Lantern Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-02-14",
+          "note": "300 snow lanterns and 1,000 snow candles at Yonezawa's Uesugi Shrine, 25 minutes south."
+        },
+        {
+          "title": "Zao Juhyo (Snow Monster) Festival",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "Peak snow monster formations on Mount Zao, 50 minutes north."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Uesugi Snow Lantern Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Walk among hundreds of glowing hand-carved snow lanterns in Yonezawa on February 13–14."
+        },
+        {
+          "title": "KURA Storehouse Private Onsen Soak",
+          "scope": "on-property",
+          "detail": "Relax beneath dramatic hatchet-hewn historic beams and soak in free-flowing sulfur water."
+        }
+      ],
+      "insiderTip": "Book KURA01 or KURA02 for expansive, relocated historic storehouse architecture with maximum winter privacy."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Freeze-thaw snowmelt (-2 to 8°C, moderate rain) leaves the surrounding rice fields bare before spring arrives, making March best for quiet indoor onsen and sake immersion.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early wild mountain sprouts begin appearing at ukitomam as winter snow retreats from Akayu's hillside vineyards.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Unhurried 19-Room Onsen & Sake Retreat",
+          "scope": "on-property",
+          "detail": "Enjoy the spacious public bath (open 3:00 PM–10:00 AM) and Tendo-crafted lounge in peaceful solitude."
+        },
+        {
+          "title": "Local Akayu Winery Tour",
+          "scope": "nearby-cultural",
+          "detail": "Sample boutique Nanyo wines at historic nearby cellars."
+        }
+      ],
+      "insiderTip": "March is the easiest month to secure sought-after YAMAGATA rooms furnished with iconic Tendo Mokko pieces."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny spring days (4 to 16°C, moderate rain) ignite the ryokan's own garden cherry trees right outside the six SAKURA rooms alongside Eboshiyama Park's 1,000 sakura.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-to-late April is Yamagata-za Takinami's signature visual moment: all six SAKURA rooms—crafted from a former wooden elementary school—look directly onto blooming garden cherry trees, minutes from Eboshiyama Park's 1,000 sakura.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SAKURA Room Cherry-Blossom Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in your private open-air bath gazing directly into a pink canopy of garden cherry blossoms."
+        },
+        {
+          "title": "Eboshiyama Park 1,000 Cherry Trees Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to one of Japan's Top 100 Sakura Spots overlooking the Okitama Basin."
+        }
+      ],
+      "insiderTip": "Book a SAKURA room 6 months in advance for mid-to-late April to experience blossom-viewing directly from your private bath."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sunlit basin weather (10 to 22°C, moderate rain) showcases emerald rice paddies, fresh mountain vegetables at ukitomam, and tranquil open-air soaking once Golden Week clears.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Fresh May greenery surrounds the historic wooden eaves while ukitomam celebrates peak spring sansai (wild mountain vegetables) and freshly harvested Okitama herbs.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Sansai & Yamagata Sake Dinner",
+          "scope": "on-property",
+          "detail": "Pair tender wild mountain vegetables with rare small-batch Yamagata sakes at ukitomam."
+        },
+        {
+          "title": "Okitama Countryside & Shrine Cycling",
+          "scope": "nearby-cultural",
+          "detail": "Pedal past mirror-like flooded rice paddies and historic Kumano Taisha Shrine in crisp 20°C sun."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer serene ryokan pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid days with passing tsuyu showers (15 to 25°C, high rain) are brightened by Yamagata's prized Sato Nishiki cherry harvest.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Ruby-red Sato Nishiki cherries peak across neighboring orchards in mid-to-late June, while rain-slicked garden foliage enhances quiet soaking in the private open-air baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sato Nishiki Cherry Picking Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Sample Japan's finest sweet cherries straight from Okitama orchards minutes away."
+        },
+        {
+          "title": "Rainy-Day Lounge & Public Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Listen to steady rain from the warm wooden lounge with complimentary afternoon refreshments."
+        }
+      ],
+      "insiderTip": "Note that Takinami primarily welcomes guests aged 10 and older—contact the ryokan directly if traveling with younger children."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid inland basin afternoons (19 to 29°C, high rain) make midday exploring muggy, favoring shaded indoor timber lounges and summer organic vegetable cuisine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Organic summer heirloom vegetables from Okitama farms peak at ukitomam, paired with chilled Yamagata summer sakes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chilled Summer Sake & Okitama Dinner",
+          "scope": "on-property",
+          "detail": "Cool down in the evening with vibrant summer vegetables, river fish, and crisp chilled sake."
+        },
+        {
+          "title": "Dawn Akayu Onsen Bath",
+          "scope": "on-property",
+          "detail": "Soak in your private open-air bath early in the morning before midday basin heat builds."
+        }
+      ],
+      "insiderTip": "Keep shoji screens closed after dusk in summer to prevent rural insects from entering."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering basin temperatures (20 to 31°C, high rain) and Obon holiday crowds limit daytime comfort, though Yamagata's Hanagasa Festival energizes early August.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Yamagata City hosts the vibrant Hanagasa Festival on August 5–7, while sweet local peaches and watermelon highlight ukitomam's summer desserts.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamagata Hanagasa Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head 45 minutes north on August 5–7 to watch 10,000 dancers parade with safflower hats."
+        },
+        {
+          "title": "Midnight Starry-Sky Private Bath",
+          "scope": "on-property",
+          "detail": "Soak after dark when basin temperatures ease."
+        }
+      ],
+      "insiderTip": "Book August 5–7 and Obon dates months ahead, and take the Yamagata Shinkansen to avoid highway traffic."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cooling temperatures (15 to 25°C, moderate rain) bring Akayu's grape harvest and Yamagata's beloved Imoni taro-pot season, with occasional typhoon risk.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Hillside vineyards around Akayu burst with ripe grapes, while ukitomam introduces early-autumn mushrooms and traditional Yamagata Imoni (taro and beef soup).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Akayu Grape & Wine Harvest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll neighboring vineyards and historic wineries during peak September harvest."
+        },
+        {
+          "title": "Early-Autumn Kaiseki at ukitomam",
+          "scope": "on-property",
+          "detail": "Savor freshly harvested Okitama vegetables and rich autumn broths."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts before traveling, as Shinkansen schedules can adjust during severe storms."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (9 to 19°C, low rain) deliver peak foliage on Mount Zao and Yamadera alongside newly harvested Tsuyahime rice and wild mushrooms at ukitomam.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "New-crop Yamagata Tsuyahime rice—steamed to glistening perfection—anchors ukitomam's autumn menu alongside wild mushrooms and Yonezawa beef, framed by blazing mountain foliage.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "New-Crop Tsuyahime Rice & Autumn Feast",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Yamagata rice, wild mushrooms, and aged regional sake at ukitomam."
+        },
+        {
+          "title": "Yamadera Cliffside Temple Autumn Climb",
+          "scope": "nearby-cultural",
+          "detail": "Ascend 1,000 stone steps framed by fiery red and gold maples overlooking the valley."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead—autumn is Yamagata's premier culinary and foliage season."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry late-autumn days (3 to 13°C, low rain) catch peak crimson maples around Akayu and Yonezawa in early November alongside steaming private open-air baths.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November ignites Eboshiyama Park and Nanyo's gardens in crimson maples, while crisp evenings make steaming sulfur-mineral baths deeply restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Crisp Autumn Open-Air Onsen Circuit",
+          "scope": "on-property",
+          "detail": "Alternate between your private terrace bath and the spacious public bath under clear November skies."
+        },
+        {
+          "title": "Nanyo Chrysanthemum Festival Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore Japan's oldest chrysanthemum doll exhibition in central Nanyo in early November."
+        }
+      ],
+      "insiderTip": "Mid-November offers peaceful occupancy and crisp mountain clarity before winter snow arrives."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, snowy early-winter days (-2 to 6°C, high snow) bring steaming snow-viewing baths, winter solstice yuzu traditions, and the late-December opening of Zao Snow Monsters.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh December snow drapes the 350-year-old wooden roofline, while ukitomam shifts to warming winter kaiseki and Mount Zao's Juhyo Festival opens December 26, 2026.",
+      "oneTimeEvents": [
+        {
+          "title": "Zao Juhyo (Snow Monster) Festival",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-23",
+          "note": "Illuminated rime-ice snow monsters opening late December on Mount Zao."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Snowy Open-Air Akayu Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in pure, yunohana-rich thermal water while early winter snow falls silently."
+        },
+        {
+          "title": "Year-End Sake & Kaiseki at ukitomam",
+          "scope": "on-property",
+          "detail": "Celebrate winter with organic Okitama dishes and rare Yamagata sakes."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers serene snowy ambiance and calmer rates before New Year's week sells out."
+    }
+  }
+}

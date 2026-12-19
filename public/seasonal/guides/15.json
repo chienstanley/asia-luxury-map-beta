@@ -1,0 +1,493 @@
+{
+  "hotelId": 15,
+  "hotelName": "Shangri-La Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Crowning the top 11 floors of Marunouchi Trust Tower Main directly adjacent to Tokyo Station—complete with a complimentary Shinkansen platform Meet & Greet service—Shangri-La Tokyo pairs chandelier-lit glamour with Italian dining at Piacere, Japanese kaiseki at Nadaman, CHI, The Spa, and the 37th-floor Horizon Club. Its central perch peaks in cherry-blossom spring and golden autumn, while dry winter skies deliver crisp Mt. Fuji views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views of snow-capped Mt. Fuji from west-facing rooms and the 28th-floor Lobby Lounge with calm post-holiday occupancy.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames Mt. Fuji directly over Tokyo Station and the Imperial Palace. Nadaman serves celebratory winter kaiseki and sushi, while Marunouchi Naka-dori glows with champagne-gold winter lights.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Kaiseki & Teppanyaki at Nadaman",
+          "scope": "on-property",
+          "detail": "Experience nearly two centuries of Japanese culinary heritage 29 floors above Marunouchi."
+        },
+        {
+          "title": "CHI, The Spa & 20m Heated Indoor Pool",
+          "scope": "on-property",
+          "detail": "Warm up with Asian-inspired holistic therapies and skyline-view pool laps on the 29th floor."
+        },
+        {
+          "title": "Complimentary Shinkansen Meet & Greet",
+          "scope": "concierge-access",
+          "detail": "Let uniformed staff escort you directly from your bullet train car door to the 28th-floor lobby."
+        }
+      ],
+      "insiderTip": "Book a Horizon Club Room on the 36th–37th floor for panoramic Tokyo Bay and Imperial Palace views, afternoon tea, and evening Champagne."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) maintain peak Mt. Fuji clarity, seasonal strawberry afternoon tea beneath ginkgo-inspired chandeliers, and uncrowded luxury.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Lobby Lounge serves its popular winter Japanese strawberry afternoon tea alongside Shangri-La's signature Himalayan tea blends, while The Boutique showcases artisanal Valentine's chocolates.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Strawberry Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Relax beneath dramatic crystal ginkgo chandeliers with seasonal pastries and 20+ organic teas."
+        },
+        {
+          "title": "Northern Italian Lunch at Piacere",
+          "scope": "on-property",
+          "detail": "Savor handmade pastas and fine Italian vintages overlooking the sunlit Marunouchi skyline."
+        }
+      ],
+      "insiderTip": "Request an Imperial Palace View room in winter for direct sightlines over Tokyo Station toward Mt. Fuji."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to Yaesu Sakura-dori and Nihonbashi right outside the tower.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Yaesu Sakura-dori (2 minutes south) and Nihonbashi's Sakura Festival (5 minutes north) burst into illuminated pink cherry blossoms in late March, right outside the hotel's doors.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yaesu & Nihonbashi Sakura-dori Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step outside to stroll beneath blooming cherry tunnels and pink-lit historic Nihonbashi streets."
+        },
+        {
+          "title": "Spring Italian Tasting at Piacere",
+          "scope": "on-property",
+          "detail": "Pair vibrant spring Japanese produce with contemporary Italian cuisine on the 28th floor."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, especially if using Tokyo Station as your Shinkansen hub for Kyoto."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around the Imperial Palace East Gardens and effortless walking access to Ginza and Nihonbashi.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across the Imperial Palace East Gardens (10 minutes west) and Tokyo Station's red-brick Marunouchi plaza.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Imperial Palace East Gardens Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west across Tokyo Station to stroll beneath blooming cherry groves and historic stone walls."
+        },
+        {
+          "title": "Horizon Club Sunset Champagne",
+          "scope": "on-property",
+          "detail": "Toast spring dusk from the 37th floor overlooking Tokyo Skytree and the Imperial Palace."
+        }
+      ],
+      "insiderTip": "Always pre-book the complimentary Tokyo Station Meet & Greet with your train car and seat number at least 48 hours before arrival."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery across Marunouchi and easy walking to Ginza and Nihonbashi once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh May greenery lines Marunouchi Naka-dori's café-lined pedestrian avenue, while Piacere serves sunlit weekend Italian brunches overlooking central Tokyo.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Marunouchi & Mitsubishi Ichigokan Museum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes through leafy brick courtyards and luxury boutiques in mild May sun."
+        },
+        {
+          "title": "Sushi Counter Omakase at Nadaman",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal spring Edomae sushi crafted live on the 29th floor."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Tokyo Station is at peak congestion; mid-to-late May weekdays are smooth and calm."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor strolling, though direct covered access to Tokyo Station keeps commuting completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Being steps from Tokyo Station's vast underground shopping and transit network makes Shangri-La Tokyo one of the easiest luxury bases during rainy June.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "CHI, The Spa Kisetsu Seasonal Ritual",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June storms for restorative treatments rooted in Asian healing traditions."
+        },
+        {
+          "title": "Rainy-Day Tokyo Station Gallery Visit",
+          "scope": "nearby-cultural",
+          "detail": "Duck into the historic red-brick station's art gallery just 3 minutes away without an umbrella."
+        }
+      ],
+      "insiderTip": "June's lower occupancy offers strong value on Horizon Club rooms and spacious Premier Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned sky lounges, spa afternoons, and evening cocktails.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Lobby Lounge serves chilled summer fruit afternoon teas and melon-infused desserts, while Nadaman introduces refreshing summer kaiseki.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chilled Summer Afternoon Tea at Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Cool down 28 floors up with seasonal Japanese melon and peach pastries."
+        },
+        {
+          "title": "Indoor Daimaru & Yaesu Underground Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore Tokyo's premier depachika food halls directly next door in air-conditioned comfort."
+        }
+      ],
+      "insiderTip": "Try the hotel's signature chilled fresh melon juice at breakfast—a beloved Shangri-La Tokyo specialty."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 29th-floor pool and Horizon Club into a cool indoor oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Mid-August Obon calms Marunouchi's corporate bustle, leaving the 20-meter indoor pool and 37th-floor Horizon Club tranquil and unhurried.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37th-Floor Horizon Club All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying afternoon tea, chilled Champagne, and sweeping bay views."
+        },
+        {
+          "title": "29th-Floor Heated Pool & Jacuzzi",
+          "scope": "on-property",
+          "detail": "Swim in cool indoor comfort overlooking the sunlit Tokyo skyline."
+        }
+      ],
+      "insiderTip": "Monitor Shinkansen weather advisories 48 hours ahead in August if departing from Tokyo Station during typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though The Boutique's Autumn Sweets Collection launches mid-month.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-September launches The Boutique by Shangri-La's Autumn Sweets Collection alongside Mid-Autumn mooncakes and early-autumn mushrooms at Piacere and Nadaman.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Sweets Collection at The Boutique",
+          "scope": "on-property",
+          "detail": "Sample seasonal chestnut, fig, and pear pastries crafted by the hotel's pastry team."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Shinkansen departure times flexible in September in case passing typhoons temporarily slow Tokaido lines."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) pairs chestnut-and-pear Autumn Cocktails in The Lobby Lounge with effortless walking to Ginza and Nihonbashi.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Lobby Lounge serves its signature Autumn Cocktails (chestnut-enriched Amber Notes espresso martini and pear-infused Syuso martini) beneath ginkgo-inspired chandeliers, while Piacere highlights autumn white truffles.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Martinis Beneath Ginkgo Chandeliers",
+          "scope": "on-property",
+          "detail": "Sip seasonal chestnut and Japanese pear martinis as dusk falls over Marunouchi."
+        },
+        {
+          "title": "White Truffle & Piedmont Wine Dinner at Piacere",
+          "scope": "on-property",
+          "detail": "Indulge in handmade tajarin pasta with fresh autumn truffles on the 28th floor."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travel centered on Tokyo Station."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues in Marunouchi, crisp Mt. Fuji views, and early champagne-gold holiday lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Golden ginkgo trees line Gyoko-dori just 5 minutes west, Marunouchi switches on its winter illuminations mid-month, and dry skies reveal snow-dusted Mt. Fuji from the 28th–37th floors.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Marunouchi Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk across Tokyo Station to see golden autumn foliage glowing beneath winter lights."
+        },
+        {
+          "title": "Autumn Kaiseki at Nadaman",
+          "scope": "on-property",
+          "detail": "Savor peak autumn seafood and mushrooms paired with aged sake 29 floors up."
+        }
+      ],
+      "insiderTip": "Request a high-floor west-facing room in November for golden sunsets over Tokyo Station and Mt. Fuji."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver dazzling holiday decor, Piedmont-inspired Christmas dinners at Piacere (Dec 23–26), and Beef Wellington at The Lobby Lounge.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Shangri-La Tokyo celebrates the holidays with Piacere's Piedmont-inspired Christmas Dinner (Dec 23–26, with optional white truffle tajarin) and The Lobby Lounge's classic Beef Wellington and Crêpes Suzette Christmas Dinner (Dec 24–26).",
+      "oneTimeEvents": [
+        {
+          "title": "Piacere Christmas Dinner",
+          "startDate": "2027-12-23",
+          "endDate": "2027-12-26",
+          "note": "On-property Piedmont-inspired Italian Christmas tasting dinner with optional white truffle."
+        },
+        {
+          "title": "The Lobby Lounge Christmas Dinner",
+          "startDate": "2027-12-24",
+          "endDate": "2027-12-26",
+          "note": "On-property classic holiday dinner featuring Beef Wellington and Crêpes Suzette."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Christmas Dinner at Piacere",
+          "scope": "on-property",
+          "detail": "Celebrate December with Northern Italian holiday courses and Barolo overlooking glittering Tokyo."
+        },
+        {
+          "title": "Clear-Sky Winter Breakfast at Horizon Club",
+          "scope": "on-property",
+          "detail": "Start cloudless December mornings 37 floors up with views of snow-capped Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Marunouchi illuminations and crisp Mt. Fuji views before December 23–31 peak holiday rates."
+    }
+  }
+}

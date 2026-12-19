@@ -1,0 +1,455 @@
+{
+  "hotelId": 63,
+  "hotelName": "Zaborin",
+  "city": "Niseko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "Hidden in a silent silver-birch forest in Hanazono, Niseko (Kutchan, Hokkaido), Zaborin is an intimate 15-villa modern ryokan where every freestanding sanctuary pairs heated stone floors with private indoor and open-air volcanic onsen baths. Chef Yoshihiro Seno's seed-to-plate kita-kaiseki anchors its calendar across deep winter snows, cool summer harvests, and golden October foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero snowy days (-10 to -2C, high snowfall) deliver waist-deep Niseko powder and ethereal steaming private rotenburo baths amid towering snowbanks.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Relentless Siberian powder blankets the birch woods in two meters of pristine snow while Chef Yoshihiro Seno crafts winter kita-kaiseki starring Hokkaido hairy crab, sea urchin, and Shiraoi wagyu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Walled Private Volcanic Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Slip into your villa's free-flowing geothermal outdoor bath as silent January powder falls through illuminated birch branches."
+        },
+        {
+          "title": "Winter Kita-Kaiseki by Chef Yoshihiro Seno",
+          "scope": "on-property",
+          "detail": "Savor an unhurried multi-course northern kaiseki dinner paired with rare Hokkaido sakes in a secluded private dining room."
+        },
+        {
+          "title": "Private Shuttle Skiing at Niseko Hanazono",
+          "scope": "concierge-access",
+          "detail": "Take Zaborin's chauffeured winter shuttle 10 minutes to Hanazono's slopes for untracked tree-run powder."
+        }
+      ],
+      "insiderTip": "Book January villas 9-12 months ahead; submit Zaborin's dietary form at least 3 days before arrival and allow extra airport transfer time in winter snowstorms."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, deep-winter weather (-10 to -1C, high snowfall) pairs peak Japow conditions with tranquil, snow-cocooned ryokan seclusion.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Deep winter snowdrifts frame the minimalist architecture while winter shellfish, cod milt (shirako), and seasonal Hokkaido sake pairings peak in the private dining rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Backcountry Powder & Snowshoe Excursion",
+          "scope": "concierge-access",
+          "detail": "Venture into Niseko's silent backcountry glades with a concierge-booked private guide before returning to your steaming bath."
+        },
+        {
+          "title": "Fireside Japanese Whisky & Sake Tasting",
+          "scope": "on-property",
+          "detail": "Unwind in Zaborin's tranquil cedar-and-concrete lounge with rare Hokkaido whiskies and curated local vintages."
+        },
+        {
+          "title": "In-Villa Shiatsu & Aromatherapy Massage",
+          "scope": "on-property",
+          "detail": "Restore ski-weary muscles in complete privacy after soaking in both your indoor and outdoor volcanic baths."
+        }
+      ],
+      "insiderTip": "Specify explicitly when booking whether you prefer a Yoshitsu villa (raised Western beds) or Washitsu villa (traditional futons on tatami)."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier winter days (-6 to 3C, moderate snowfall) offer clear Mount Yotei vistas, spring skiing, and calmer villa availability.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Longer, bluebird March days reveal unobstructed views of snowcapped Mount Yotei across the snowy meadow, while winter kita-kaiseki transitions gently toward early spring seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Morning Skiing at Hanazono",
+          "scope": "concierge-access",
+          "detail": "Enjoy sunny spring groomers and shorter lift lines before retreating to Zaborin's quiet forest sanctuary."
+        },
+        {
+          "title": "Niseko Distillery & Sake Brewery Private Visit",
+          "scope": "concierge-access",
+          "detail": "Arrange a short afternoon drive to sample small-batch Hokkaido craft gin, whisky, and spring-pressed sake."
+        },
+        {
+          "title": "Traditional Japanese or Western Breakfast",
+          "scope": "on-property",
+          "detail": "Start sunlit snowy mornings with freshly steamed Hokkaido rice, grilled fish, and farm-fresh dairy overlooking the birch woods."
+        }
+      ],
+      "insiderTip": "March offers a dramatic value drop compared to January-February peak ski rates while keeping deep snowbanks around your outdoor onsen."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow and muddy forest trails (-1 to 9C, moderate rain) coincide with Hanazono ski lift closures in early April, leaving the area very quiet.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "As winter lifts close in early April, Zaborin becomes an ultra-serene cocoon for pure onsen immersion, reading in the cedar library, and savoring early-spring Hokkaido shellfish.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "All-Day Private Indoor & Outdoor Onsen Immersion",
+          "scope": "on-property",
+          "detail": "Alternate between your villa's two mineral-rich baths at dawn and dusk in utter off-season stillness."
+        },
+        {
+          "title": "Spring-Transition Kita-Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste the first wild spring sprouts (sansai) and cold-water Hokkaido seafood of the year."
+        }
+      ],
+      "insiderTip": "Expect most Niseko ski lifts and seasonal Hirafu restaurants to be closed; treat April as a self-contained onsen and gastronomy hideaway."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings late valley cherry blossoms, though alpine hiking trails stay snow-covered.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Late Hokkaido sakura bloom in early-to-mid May around Kutchan and Makkari against a snowcapped Mount Yotei, while fresh green asparagus debuts on Zaborin's spring menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Yotei Sakura & Scenic Foothills Drive",
+          "scope": "concierge-access",
+          "detail": "Tour blooming cherry groves in Kutchan and Makkari framed by lingering mountain snow."
+        },
+        {
+          "title": "Spring Asparagus & Mountain Vegetable Kita-Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate Hokkaido's awakening earth with sweet local asparagus and delicate spring broths."
+        }
+      ],
+      "insiderTip": "Rent a car in May if you wish to explore coastal Otaru or Lake Toya, as resort shuttles operate on lighter off-season schedules."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry forest days (9 to 20C, low rain) avoid mainland Japan's monsoon with lush green birches, cool onsen air, and rafting.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Hokkaido's dry June turns Zaborin's birch grove emerald green, pairing crisp 10C mornings for outdoor soaking with snowmelt rafting and peak green-season asparagus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiribetsu River Spring Rafting",
+          "scope": "concierge-access",
+          "detail": "Navigate clear, snowmelt-fed rapids through silent birch valleys with a private guide."
+        },
+        {
+          "title": "Morning Forest Birdsong & Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in crisp June morning air surrounded by blooming forest undergrowth and mountain birdsong."
+        },
+        {
+          "title": "Early-Summer Kita-Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor freshly harvested Niseko vegetables, Hokkaido scallops, and local artisanal dairy."
+        }
+      ],
+      "insiderTip": "June is a hidden gem for escaping Tokyo's rainy season at far lower nightly rates than winter while enjoying cool soaking temperatures."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) offer a tranquil alpine sanctuary with peak Shakotan sea urchin and cool nights.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July unlocks Shakotan Peninsula's legendary summer sea urchin (uni) harvest, blooming wildflower meadows, and Bruce Munro's Mountain Lights illumination minutes away at Hanazono.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Sea Urchin Kita-Kaiseki",
+          "scope": "on-property",
+          "detail": "Indulge in sweet, creamy Hokkaido summer uni and peak farm-grown produce crafted by Chef Seno."
+        },
+        {
+          "title": "Shakotan Peninsula Coastal & Uni Day Trip",
+          "scope": "concierge-access",
+          "detail": "Drive 70 minutes northwest for cobalt-blue sea cliffs and coastal fishing-village lunches."
+        },
+        {
+          "title": "Evening Gondola Over Hanazono Mountain Lights",
+          "scope": "nearby-cultural",
+          "detail": "Ride 10 minutes to Hanazono after dusk to glide above 180,000 illuminated fiber-optic stems."
+        }
+      ],
+      "insiderTip": "Keep sliding screen doors closed at dusk in summer to prevent forest moths and insects from being drawn to your illuminated villa."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Refreshing mountain warmth (15 to 25C, moderate rain) makes Zaborin an ideal summer sanctuary for golf, hiking, and peak Hokkaido melons.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak summer sweet corn, Yubari melons, and Niseko tomatoes star in Chef Seno's kitchen, while crisp 16C evenings keep private outdoor volcanic baths inviting even in mid-August.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Hike to Shinsen-numa Subalpine Marsh",
+          "scope": "concierge-access",
+          "detail": "Walk wooden boardwalks through misty alpine wetlands surrounded by Niseko's volcanic peaks."
+        },
+        {
+          "title": "Morning Round at Hanazono Golf",
+          "scope": "nearby-cultural",
+          "detail": "Tee off on lush birch-lined fairways 10 minutes away in cool, dry Hokkaido mountain air."
+        },
+        {
+          "title": "Twilight Rotenburo Soak Beneath Starry Skies",
+          "scope": "on-property",
+          "detail": "Unwind in mineral-rich volcanic water as evening temperatures drop to a refreshing 16C."
+        }
+      ],
+      "insiderTip": "Plan check-in between 2 PM and 5 PM so you have unhurried time for a pre-dinner forest soak before your evening kita-kaiseki sitting."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) deliver Hokkaido's bountiful autumn harvest, Yoichi winery tours, and serene villa privacy.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Hokkaido's autumn harvest arrives with fresh salmon roe (ikura), pumpkins, wild mushrooms, and Yoichi grape harvests just as crisp soaking temperatures return.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yoichi Wine Country & Nikka Whisky Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private driver 60 minutes north to visit boutique Pinot Noir wineries and Nikka's historic distillery."
+        },
+        {
+          "title": "Autumn Harvest Kita-Kaiseki & Wine Pairing",
+          "scope": "on-property",
+          "detail": "Pair Chef Seno's early-autumn Hokkaido dishes with rare local Yoichi wines from Zaborin's cellar."
+        },
+        {
+          "title": "Quiet Morning Tea & Library Reflection",
+          "scope": "on-property",
+          "detail": "Enjoy the ryokan's Zen principle of 'zabo' (sitting and forgetting) amid peaceful September woods."
+        }
+      ],
+      "insiderTip": "September is a standout month for wine lovers—ask Zaborin's sommelier to pour hard-to-find Yoichi natural wines alongside your kaiseki."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, invigorating days (3 to 14C, moderate rain) bathe Zaborin's surrounding silver-birch forest in brilliant gold and crimson foliage.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak koyo autumn foliage turns Zaborin's private birch grove luminous gold in mid-October, paired with crisp 5C evenings for steaming rotenburo baths and peak autumn mushroom and seafood menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Golden Birch Foliage Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in steaming volcanic spring water while bright yellow birch leaves drift down around your private stone bath."
+        },
+        {
+          "title": "Niseko Panorama Line Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Wind over the mountain pass past glowing red rowan trees, golden birches, and steaming volcanic vents."
+        },
+        {
+          "title": "Autumn Mushroom & Ikura Kita-Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate peak autumn with fragrant Hokkaido mushrooms, fresh salmon roe, and warm junmai sake."
+        }
+      ],
+      "insiderTip": "Book October 5-20 well in advance for peak birch foliage; note that the Niseko Panorama Line closes for winter in late October."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn foliage gone and ski lifts not yet open, favoring purely indoor stays.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Bare birch trunks and early snow flurries create a stark, poetic zen backdrop as the ryokan prepares for winter ski season and early winter seafood arrives.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restorative Two-Bath Onsen Immersion",
+          "scope": "on-property",
+          "detail": "Retreat from sleety November weather into heated stone floors and steaming indoor-outdoor volcanic baths."
+        },
+        {
+          "title": "Early-Winter Kita-Kaiseki Tasting",
+          "scope": "on-property",
+          "detail": "Enjoy warming dashi broths, root vegetables, and cold-water Hokkaido fish in serene privacy."
+        }
+      ],
+      "insiderTip": "Skip November if you want skiing or foliage; winter snow tires are mandatory on all Hokkaido rental cars by early November."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) blanket the birch forest in fresh powder and open Hanazono's ski slopes.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh December snow transforms the 15 villas into a monochrome winter painting as Hanazono ski lifts open in early December and winter crab and Hokkaido wagyu anchor festive menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Powder Skiing via Zaborin Shuttle",
+          "scope": "concierge-access",
+          "detail": "Take the 10-minute resort shuttle to Hanazono's newly opened slopes for early-season powder turns."
+        },
+        {
+          "title": "Festive Winter Kita-Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Hokkaido crab, wagyu, and celebratory sake pairings."
+        },
+        {
+          "title": "Snowy Nighttime Soak in Your Private Onsen",
+          "scope": "on-property",
+          "detail": "Watch silent December snow accumulate on dark volcanic rocks from the warmth of your open-air bath."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-15) offers calmer availability and lower rates before Christmas-to-New-Year's peak pricing and minimum-stay rules kick in."
+    }
+  }
+}

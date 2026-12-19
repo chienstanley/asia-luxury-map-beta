@@ -1,0 +1,574 @@
+{
+  "hotelId": 120,
+  "hotelName": "Park Hyatt Seoul",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Crafted by legendary Japanese interior studio Super Potato in raw Korean oak, granite, and towering floor-to-ceiling glass directly across from COEX and Samseong Station, Park Hyatt Seoul is Gangnam's definitive quiet-luxury architectural jewel. Guests check in on the dramatic 24th-floor sky lobby beside a glass-walled infinity pool and panoramic granite sauna, savor wood-fired Italian at Cornerstone, sip artisanal Korean teas and viral seasonal bingsu at The Lounge (24F), and descend into The Timber House—Seoul's most atmospheric subterranean vinyl bar serving izakaya, sake, and rare Japanese whiskies—just 3 minutes from Kiaf COEX and historic Bongeunsa Temple.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp sub-zero winter (-6 to 2°C): soaking in Park Hyatt's iconic granite-slab bathroom tubs and steaming 24F sky-view sauna turns freezing January nights into tactile Japanese-Korean zen.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "January highlights the tactile warmth of Super Potato's natural oak and heated granite design: every guestroom features a dramatic deep stone soaking tub beside floor-to-ceiling skyline windows, while the 24th-floor Park Club glass-walled infinity pool and steaming sauna hover above crisp winter Teheran-ro. Downstairs, The Timber House spins warm analog vinyl over charcoal yakitori and rare Japanese single malts.",
+      "oneTimeEvents": [
+        {
+          "title": "The Lounge Winter Korean Tea & Strawberry Ritual (24F)",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "24F sky lobby pairs rare Hadong wild green teas and traditional Korean hangwa with peak winter Nonsan strawberries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24F Glass-Walled Infinity Pool & Panoramic Granite Sauna",
+          "scope": "on-property",
+          "detail": "Float literally flush against floor-to-ceiling winter glass 24 stories up before unwinding in the hot mineral whirlpool and cedar steam room."
+        },
+        {
+          "title": "The Timber House Vinyl Listening & Sake/Whisky Night",
+          "scope": "on-property",
+          "detail": "Descend into Super Potato's intimate wood-and-stone basement sanctuary where resident DJs spin vintage jazz LPs alongside artisanal sushi and aged sake."
+        },
+        {
+          "title": "Zero-Chill Walk Across to COEX Starfield Library & Aquarium",
+          "scope": "nearby-cultural",
+          "detail": "Step straight via Samseong Station's underground passage into COEX's soaring 13-meter library and luxury indoor shopping without facing -6°C wind."
+        }
+      ],
+      "insiderTip": "Request a 'Park Deluxe' corner room—its iconic wraparound floor-to-ceiling bathroom puts a giant square granite soaking tub directly against two walls of Gangnam night skyline."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) brings calm, meditative mornings at Bongeunsa Temple and cozy wood-fired Italian feasts at Cornerstone.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February slows Samseong-dong's bustling intersection during Seollal Lunar New Year (Feb 6–9), inviting peaceful winter morning walks to neighboring Bongeunsa Temple where incense curls through crisp air. Back inside Park Hyatt, Cornerstone's warm oak dining room roasts seasonal Korean Hanwoo and Mediterranean seafood over glowing hardwood embers, while The Lounge serves auspicious Korean rice-cake and strawberry tea sets.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year Prayers at Bongeunsa Temple",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Just 7 minutes on foot from Park Hyatt, Bongeunsa Temple welcomes the Lunar New Year with serene dawn chanting and traditional ancestral offerings."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cornerstone Wood-Fired Italian & Hanwoo Feast",
+          "scope": "on-property",
+          "detail": "Gather around the dramatic open oak grill on 2F for handmade truffle pasta, char-grilled prime Hanwoo, and artisanal Italian wines."
+        },
+        {
+          "title": "Bongeunsa Temple Crisp Seollal Dawn Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk north past COEX to explore ancient wooden shrine halls and towering granite Buddha statues framed against winter blue sky."
+        },
+        {
+          "title": "In-Room Aesop Ritual & Skyline Granite Tub Soak",
+          "scope": "on-property",
+          "detail": "Draw a steaming deep-stone bath scented with Park Hyatt's signature Le Labo amenities overlooking peaceful holiday Gangnam."
+        }
+      ],
+      "insiderTip": "Cornerstone's weekend breakfast/brunch is legendary among Seoul insiders—skip rushing out on Seollal mornings and linger over freshly shucked seafood, Korean abalone porridge, and made-to-order wood-fired dishes."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp early spring (2–11°C): bright spring sun floods Park Hyatt's floor-to-ceiling oak interiors while Bongeunsa Temple's famous red plum blossoms (Hongmae) open mid-March.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March delivers one of Gangnam's loveliest secret blooms: ancient crimson plum blossom trees (Hongmae) burst open beside the weathered wooden pavilions of Bongeunsa Temple just seven minutes on foot from Park Hyatt Seoul—weeks before cherry blossoms arrive. Pair dawn flower photography with serene Korean tea tastings at 24F The Lounge.",
+      "oneTimeEvents": [
+        {
+          "title": "Bongeunsa Temple Crimson Plum Blossom (Hongmae) Bloom",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-28",
+          "note": "Gangnam's most photographed early-spring bloom frames Bongeunsa's traditional wooden eaves right across COEX from Park Hyatt."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Early-Morning Hongmae (Red Plum) Walk",
+          "scope": "nearby-cultural",
+          "detail": "Catch fragrant crimson plum blossoms and yellow sansuyu flowers blooming beside ancient temple halls before the city wakes."
+        },
+        {
+          "title": "24F The Lounge Rare Korean Single-Origin Tea Tasting",
+          "scope": "on-property",
+          "detail": "Explore artisan Jeju green teas, fermented Hwangcha, and traditional Korean sweets high above Samseong-dong."
+        },
+        {
+          "title": "Park Club Holistic Aromatherapy Massage (23F)",
+          "scope": "on-property",
+          "detail": "Refresh after winter travel inside serene oak-and-stone treatment suites overlooking sunny Gangnam."
+        }
+      ],
+      "insiderTip": "Walk to Bongeunsa's Yeonggak Pavilion around 8:00 AM during the third week of March—the single ancient red plum tree framed against tilted tiled eaves is one of Seoul's hidden photographic gems."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak spring elegance (8–18°C): 8 minutes from Seokchon Lake's 1,000 cherry blossoms and steps from Tancheon Stream & Bongeunsa blooms, paired with 24F spring tea service.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April positions Park Hyatt Seoul effortlessly between Seoul's grandest and quietest cherry blossom haunts: hop 8 minutes east to Seokchon Lake's 1,000-tree blossom halo, stroll neighboring Bongeunsa Temple's hillside cherries and magnolias, or walk five minutes to Tancheon Stream's peaceful local blossom trail—returning each evening to hushed Super Potato calm far above the crowds.",
+      "oneTimeEvents": [
+        {
+          "title": "Seokchon Lake & Bongeunsa Spring Cherry Blossom Peak",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "Pair Jamsil's world-famous lakeside cherry tunnel (8 min east via Line 2 or car) with tranquil temple blossoms right across COEX."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Excursion to Seokchon Lake & Tancheon Blossom Path",
+          "scope": "concierge-access",
+          "detail": "Zip two stops on Line 2 (or concierge car) at sunrise to stroll Seokchon's empty cherry arches before returning to Park Hyatt's serene 24F sky lobby."
+        },
+        {
+          "title": "The Timber House Spring Saké & Kaiseki Bites",
+          "scope": "on-property",
+          "detail": "Celebrate April with chilled spring nama-zake, crisp bamboo-shoot tempura, and live jazz vinyl spinning downstairs."
+        },
+        {
+          "title": "Bongeunsa Temple Magnolia & Cherry Hillside Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Wander quiet wooded shrine paths draped in white magnolia and pink petals minutes from Samseong Station."
+        }
+      ],
+      "insiderTip": "Skip taxi traffic during Seokchon Lake Cherry Blossom Festival—Samseong Station Line 2 right outside Park Hyatt's door zips you straight to Jamsil Station in 4 minutes flat."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Magical lantern spring (14–24°C): Bongeunsa Temple right across COEX glows with tens of thousands of Buddha's Birthday lotus lanterns (May 8–13) under balmy 22°C skies.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "May brings one of Gangnam's most unforgettable cultural spectacles right to Park Hyatt Seoul's doorstep: historic Bongeunsa Temple—a 7-minute walk away—canopies its entire hillside sanctuary in tens of thousands of glowing lotus lanterns leading up to Buddha's Birthday (May 13), while COEX's outdoor plaza hosts spring design and gourmet markets under crisp 22°C skies.",
+      "oneTimeEvents": [
+        {
+          "title": "Bongeunsa Temple Lotus Lantern Festival & Buddha's Birthday",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Walkable from Park Hyatt; tens of thousands of lanterns illuminate Bongeunsa's courtyards while Jongno stages the UNESCO parade on May 8."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Twilight Lotus Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 7 minutes north at dusk to stand beneath glowing rainbow lantern canopies and serene evening Buddhist chanting."
+        },
+        {
+          "title": "Cornerstone Spring Seafood & Outdoor-Vibe Wine Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy wood-roasted spring lobster, burrata, and crisp Italian whites in Park Hyatt's sunlit oak dining hall."
+        },
+        {
+          "title": "Seonjeongneung Royal Forest & COEX Spring Design Market",
+          "scope": "nearby-cultural",
+          "detail": "Pair lush green royal tomb walking trails with artisan craft stalls across Yeongdong-daero."
+        }
+      ],
+      "insiderTip": "Walk to Bongeunsa Temple right after sunset (7:30 PM) on May 12 or 13, then return to The Timber House for late-night charcoal skewers and chilled gin-tonics while vinyl jazz plays."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunlit early summer (19–28°C): 24F The Lounge unveils its iconic honeycomb & Jeju apple-mango bingsu alongside breezy 24F infinity pool views before late-June rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June launches Park Hyatt Seoul's cult-favorite summer tradition at 24F The Lounge—its iconic organic honeycomb bingsu and luscious Jeju apple-mango bingsu served in handcrafted Korean ceramics 24 stories above Gangnam. Before late-June monsoon rains build, clear warm evenings invite twilight walks along nearby Han River parks and cool jazz sessions at The Timber House.",
+      "oneTimeEvents": [
+        {
+          "title": "24F The Lounge Honeycomb & Apple-Mango Bingsu Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Park Hyatt Seoul's signature organic Korean honeycomb and Jeju apple-mango bingsu launch at the 24th-floor sky lounge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24F The Lounge Signature Honeycomb & Apple-Mango Bingsu",
+          "scope": "on-property",
+          "detail": "Order the duo platter combining Park Hyatt's legendary organic Wolak-mountain honeycomb ice with fresh Jeju apple-mango."
+        },
+        {
+          "title": "Golden-Hour Swim in the 24F Glass-Wall Infinity Pool",
+          "scope": "on-property",
+          "detail": "Watch June's long sunset paint Samseong-dong's towers gold while floating beside seamless floor-to-ceiling glass."
+        },
+        {
+          "title": "COEX & Cheongdam Summer Gallery Hop",
+          "scope": "nearby-cultural",
+          "detail": "Explore cool air-conditioned art foundations and designer boutiques across Samseong-dong and neighboring Cheongdam."
+        }
+      ],
+      "insiderTip": "Park Hyatt's signature Honeycomb Bingsu (topped with a whole golden slab of Korean mountain honeycomb and toasted pecans) is unique in Seoul—order the Combo Bingsu so you taste both Honeycomb and Apple-Mango together."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain): rainy days elevate Park Hyatt's granite soaking tubs, 24F mist-veiled pool, subterranean vinyl bar, and direct subway access to COEX Mall.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July's monsoon turns Park Hyatt Seoul into a deeply poetic rainy-day sanctuary: listen to rain streak down towering floor-to-ceiling panes while soaking in your deep granite tub, step via Samseong Station directly underground into sprawling COEX Mall and Starfield Library completely dry, and spend humid evenings tucked inside The Timber House's glowing vinyl sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "COEX Rain-Proof Culture & Sambok Culinary Tradition",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "Zero-rain underground entry to COEX Mall, Starfield Library, and Aquarium pairs with restorative summer dining."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Evening Vinyl & Aged Whisky at The Timber House",
+          "scope": "on-property",
+          "detail": "Hide from monsoon thunderstorms in Seoul's sexiest subterranean wooden bar over sashimi, charcoal skewers, and analog LP warmth."
+        },
+        {
+          "title": "Park Club 23F Deep-Tissue Massage & 24F Thermal Circuit",
+          "scope": "on-property",
+          "detail": "Rebalance humid-weather fatigue with aromatic botanical massage, cedar sauna, and misty sky-pool laps."
+        },
+        {
+          "title": "All-Indoor COEX Mall, Starfield Library & Megabox Cinema",
+          "scope": "nearby-cultural",
+          "detail": "Cross underground via Samseong Station for hours of dry shopping, books, and gourmet Korean food halls."
+        }
+      ],
+      "insiderTip": "Use Samseong Station Exit 1 right beside Park Hyatt's porte-cochère to duck straight underground into COEX Mall whenever July rain pours—you barely walk ten paces outdoors."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot high summer (23–31°C): cool stone-and-oak minimalist luxury, 24F sky pool, and chilled bingsu beat daytime heat before late-night Gangnam & Han River breezes.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "August's fierce urban heat elevates Park Hyatt Seoul's cool minimalist aesthetic—spend peak midday hours swimming against the 24F glass wall, savoring honeycomb bingsu at The Lounge, or browsing frosty COEX Mall across the street. After sunset, venture ten minutes north to Ttukseom Hangang Park for cool river breezes or sink into The Timber House's subterranean jazz atmosphere.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Summer Staycation & Hangang Summer Festival",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Cool high-design urban staycations pair with evening river festivals along nearby Jamsil and Ttukseom Hangang parks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "24F Infinity Pool & Cold-Towel Summer Retreat",
+          "scope": "on-property",
+          "detail": "Cool down in sleek high-altitude serenity while Seoul bakes below, followed by chilled sparkling omija tea at The Lounge."
+        },
+        {
+          "title": "The Timber House Summer Chilled Sake & Izakaya Flight",
+          "scope": "on-property",
+          "detail": "Taste crisp Junmai Daiginjo poured over artisanal ice alongside seasonal sashimi and grilled eel."
+        },
+        {
+          "title": "Ttukseom Hangang Park & Seongsu-dong Evening Cool-Down",
+          "scope": "nearby-cultural",
+          "detail": "Hop 10 minutes across Yeongdong Bridge at dusk for riverside breezes and Seongsu's hip evening cafes and craft breweries."
+        }
+      ],
+      "insiderTip": "In August, reserve The Timber House's counter seats right in front of the DJ console for Friday/Saturday nights—its crisp subterranean chill and analog acoustic warmth are an unbeatable escape from humid nights."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Unbeatable Kiaf Seoul HQ (17–26°C): directly across the street from COEX (Kiaf Seoul, Sep 8–12) and direct Line 2 to Frieze Seoul 2027 (DDP), followed by Chuseok full moon (Sep 15).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September is Park Hyatt Seoul's absolute superpower month: sitting literally across the crosswalk from COEX makes it the undisputed VIP headquarters for Kiaf Seoul (Sep 8–12), while Samseong Station Line 2 right outside the door shoots collectors straight to Frieze Seoul 2027's debut at Dongdaemun Design Plaza—and The Timber House becomes the art world's most sought-after late-night vinyl rendezvous. Immediately afterward, Chuseok (Sep 14–16) brings serene full-moon temple evenings at Bongeunsa.",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf Seoul (Directly Across at COEX) & Frieze Seoul 2027 (DDP)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Walk 2 minutes across the street to Kiaf at COEX and ride direct Line 2 straight to Frieze Seoul 2027 at DDP."
+        },
+        {
+          "title": "Chuseok Harvest Moon Festival",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Clear autumn evenings frame the September 15 full moon from 24F The Lounge and tranquil Bongeunsa Temple."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "2-Minute Walk to Kiaf Seoul & Direct Line 2 to Frieze DDP",
+          "scope": "nearby-cultural",
+          "detail": "Drop art catalogs back in your suite between fair viewings, then zip straight up Line 2 to Zaha Hadid's DDP without fighting art-week traffic."
+        },
+        {
+          "title": "The Timber House Art-Week Midnight Vinyl Rendezvous",
+          "scope": "on-property",
+          "detail": "Rub shoulders with international museum directors and collectors over rare Japanese whisky and crisp jazz LPs."
+        },
+        {
+          "title": "Cheongdam Gallery Night & Bongeunsa Moonrise",
+          "scope": "concierge-access",
+          "detail": "Take a 5-minute ride to SongEun, Perrotin, and Gladstone galleries before strolling under September's crisp harvest moon."
+        }
+      ],
+      "insiderTip": "Park Hyatt Seoul sells out faster than almost any Gangnam hotel for Kiaf/Frieze week (Sep 8–12)—book at least 4–5 months early to secure direct crosswalk access to COEX."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp golden autumn (10–20°C, low rain): Bongeunsa Temple's crimson maples and Seonjeongneung's royal forest blaze minutes away alongside Gangnam Festival and Cornerstone's truffle season.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October wraps Samseong-dong's sacred green pockets in fiery autumn splendor: walk seven minutes to Bongeunsa Temple to see crimson maples cascading over curved Joseon roof tiles, or head west to Seonjeongneung's golden royal tomb forest. Early October's Gangnam Festival brings open-air fashion and music directly outside along Yeongdong-daero while Cornerstone unveils aromatic autumn truffle and Hanwoo menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Festival (COEX & Yeongdong-daero Right Outside)",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-05",
+          "note": "K-pop outdoor stage, fashion runway, and gourmet pop-ups unfold directly across from Park Hyatt."
+        },
+        {
+          "title": "Bongeunsa Temple & Seonjeongneung Peak Autumn Foliage",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-04",
+          "note": "Blazing scarlet maples and towering golden ginkgos peak across both walkable historic sanctuaries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Dawn Crimson Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Photograph luminous red maples and towering yellow ginkgos framing 1,200-year-old temple gates before morning commuters arrive."
+        },
+        {
+          "title": "Cornerstone Autumn Truffle & Wood-Fired Hanwoo",
+          "scope": "on-property",
+          "detail": "Dine on handmade tajarin crowned with shaved autumn truffles and charcoal-grilled Korean beef paired with Barolo."
+        },
+        {
+          "title": "24F The Lounge Korean Persimmon & Chestnut Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Savor seasonal Korean autumn delicacies—sweet dan-gam persimmons, roasted chestnuts, and roasted barley teas—high above golden Gangnam."
+        }
+      ],
+      "insiderTip": "Walk through Bongeunsa Temple right at 7:30 AM in late October when golden morning sunlight backlights the fiery maple trees flanking the meditation hall—then return for Cornerstone's warm breakfast."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): golden ginkgo carpets linger through early November while granite tub soaks, 24F sauna sessions, and warm vinyl evenings shine.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "November bathes Samseong-dong in crisp, quiet clarity—golden ginkgo leaves carpet Bongeunsa Temple's stone courtyards through the first ten days before cool 8°C evenings draw guests indoors to Park Hyatt's signature tactile comforts: steaming granite soaking tubs, 24F sauna rituals, and vinyl-scored late nights at The Timber House.",
+      "oneTimeEvents": [
+        {
+          "title": "Bongeunsa Late Ginkgo Carpets & Early Starfield Holiday Tree",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Golden ginkgo leaves peak early November before COEX Starfield Library unveils its giant holiday tree in mid-to-late November."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Courtyard Ginkgo Carpet Morning",
+          "scope": "nearby-cultural",
+          "detail": "Capture peaceful carpets of bright yellow leaves scattered across dark temple paving stones in crisp morning light."
+        },
+        {
+          "title": "The Timber House Warm Sake & Seasonal Oden Evening",
+          "scope": "on-property",
+          "detail": "Settle into raw cedar counters as cool November air invites gently warmed artisanal sake and charcoal yakitori."
+        },
+        {
+          "title": "Early Peek at COEX Starfield Library's Giant Holiday Tree",
+          "scope": "nearby-cultural",
+          "detail": "Cross the street mid-to-late November to admire Seoul's famous indoor book-wall Christmas display before December crowds peak."
+        }
+      ],
+      "insiderTip": "November is Park Hyatt Seoul's insider sweet spot for upgrades and calm 24F pool sessions—combine crisp early-November temple ginkgos with warm granite tub soaks after dark."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Refined minimalist holiday luxury (-4 to 4°C): directly across from COEX Starfield Library's iconic giant golden Christmas tree and Seoul Winter Festa illuminations.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December pairs Park Hyatt Seoul's understated architectural elegance with one of Seoul's grandest holiday spectacles right across the street: COEX Starfield Library's towering golden Christmas tree and evening projection light shows, plus the outdoor K-Pop Square 3D festive media wave. Back inside, Cornerstone stages wood-fired festive Italian feasts while The Timber House rings in New Year's Eve with vintage jazz vinyl and prestige Champagne.",
+      "oneTimeEvents": [
+        {
+          "title": "COEX Starfield Library Golden Christmas Tree & Light Show",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Directly across the crosswalk from Park Hyatt; nightly light projections illuminate the 13-meter book wall and towering golden fir."
+        },
+        {
+          "title": "Yeongdong-daero New Year's Eve Countdown & Media Facade",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "Massive 3D LED displays across COEX Artium and Samseong-dong ring in midnight right outside the hotel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Starfield Library Golden Tree & 3D K-Pop Square Festive Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step across the street after dusk to watch Starfield's golden book-wall projection show and COEX's giant wraparound 3D holiday animations."
+        },
+        {
+          "title": "Cornerstone Festive Wood-Fired Gala & Barolo Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas Eve over white-truffle risotto, wood-roasted prime rib, and artisanal panettone in glowing oak warmth."
+        },
+        {
+          "title": "The Timber House Vinyl & Champagne New Year's Eve",
+          "scope": "on-property",
+          "detail": "Skip crowded clubs for an ultra-chic analog-jazz midnight toast with rare single malts and prestige Champagne downstairs."
+        }
+      ],
+      "insiderTip": "Visit COEX Starfield Library's golden Christmas tree either at 10:30 AM (calm photos) or at 8:00 PM for the illuminated projection light show—staying directly across the street at Park Hyatt makes both effortless."
+    }
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "hotelId": 202,
+  "hotelName": "Hoshinoya Okinawa",
+  "city": "Onna",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Stretching along 1 kilometer of natural coastline in Yomitan just south of Onna, Hoshinoya Okinawa pairs 100 oceanfront pavilions behind gusuku-inspired stone walls with a year-round heated infinity pool, Ryukyu Gastronomia — Bellezza dining, and adjacent BANTA CAFE. Its coastal rhythm peaks in warm, breezy spring and autumn, while mild winters shine for rum-scented afternoon teas and awamori immersion and summer carries typhoon risk.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild subtropical winter days (14 to 19°C, moderate rain) pair the heated infinity pool with exclusive rum afternoon tea and awamori stays, though ocean swimming is chilly.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "The resort's dramatic infinity pool stays heated year-round, hosting the winter-only Amber-Scented Afternoon Tea made with Okinawan rum alongside the Ryukyu Fermentation Stay and Awamori Discovery program. Nearby Murasaki Mura glows with 3,000 lanterns.",
+      "oneTimeEvents": [
+        {
+          "title": "Amber-Scented Afternoon Tea",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "On-property winter poolside afternoon tea featuring Okinawan sugarcane rum and spiced teas."
+        },
+        {
+          "title": "Awamori Discovery Stay",
+          "startDate": "2026-12-11",
+          "endDate": "2027-02-28",
+          "note": "On-property 2-night program with aged awamori tastings, cave visit, and 6-pairing dinner."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heated Infinity Pool & Rum Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Sip Okinawan rum-infused teas and champagne beside the heated oceanfront infinity pool."
+        },
+        {
+          "title": "Ryukyu Gastronomia — Bellezza Dinner",
+          "scope": "on-property",
+          "detail": "Experience Sicilian-inspired tasting courses crafted with winter Okinawan seafood and longevity herbs."
+        },
+        {
+          "title": "Ryukyu Lantern Festival at Murasaki Mura",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes to stroll beneath 3,000 handcrafted lanterns in a traditional Ryukyuan village."
+        }
+      ],
+      "insiderTip": "Book the Amber-Scented Afternoon Tea at least 14 days ahead on the official website, as capacity is capped at just 8 guests per day."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, breezy days (14 to 20°C, moderate rain) offer tranquil heated-pool soaking, peak humpback whale watching, and final winter cultural stays.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Final month for the resort's winter Special Fish Breakfast delivered to your oceanfront room, Amber-Scented Afternoon Tea, and Ryukyu Fermentation Stay. Humpback whales migrate past Yomitan's western coast.",
+      "oneTimeEvents": [
+        {
+          "title": "Amber-Scented Afternoon Tea",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "Final weeks of the on-property Okinawan rum poolside afternoon tea."
+        },
+        {
+          "title": "Ryukyu Fermentation Stay",
+          "startDate": "2026-09-01",
+          "endDate": "2027-02-28",
+          "note": "On-property 2-night wellness reset utilizing traditional Okinawan fermented ingredients."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Special Fish Breakfast in Your Pavilion",
+          "scope": "on-property",
+          "detail": "Wake to freshly caught winter Okinawan fish delivered straight to your oceanfront doma dining room."
+        },
+        {
+          "title": "Morning Beachfront Horseback Ride",
+          "scope": "on-property",
+          "detail": "Ride along the quiet coral shoreline in crisp morning air before breakfast."
+        }
+      ],
+      "insiderTip": "Request a Haru or Tin pavilion for expansive oceanfront terraces and spacious doma dining tables ideal for In-Room Gathering Service."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warming spring sunshine (16 to 21°C, moderate rain) launches the Bougainvillea Ocean Breeze Afternoon Tea and vibrant coastal walks ahead of peak beach season.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "On March 1, the poolside lounge debuts Ocean Breeze Afternoon Tea ~Bougainvillea~, reimagining traditional Ryukyu Mori-gashi sweets alongside vivid blooming bougainvillea across the estate.",
+      "oneTimeEvents": [
+        {
+          "title": "Ocean Breeze Afternoon Tea ~Bougainvillea~",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "On-property poolside afternoon tea showcasing Ryukyu Mori-gashi sweets and bougainvillea."
+        },
+        {
+          "title": "Ryukyu Lantern Festival",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "Final month of Yomitan's evening 3,000-lantern festival, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bougainvillea Ocean Breeze Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Savor contemporary Ryukyu sweets by the infinity pool overlooking the warming East China Sea."
+        },
+        {
+          "title": "Yomitan Pottery Village (Yachimun no Sato)",
+          "scope": "nearby-cultural",
+          "detail": "Explore historic climbing kilns and artisan ceramics workshops 15 minutes inland."
+        }
+      ],
+      "insiderTip": "Reserve Ocean Breeze Afternoon Tea at least 7 days prior via the Hoshinoya website."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (19 to 24°C, moderate rain) deliver ideal oceanfront pool lounging, reef snorkeling, and sunset drinks at BANTA CAFE before May's rainy season.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Calm spring tides reveal vibrant coral tide pools directly below the resort's walking path. Mild evenings invite open-air karate practice at the Dojo and sunset drinks overlooking the reef.",
+      "oneTimeEvents": [
+        {
+          "title": "Ocean Breeze Afternoon Tea ~Bougainvillea~",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "On-property spring poolside afternoon tea featuring Ryukyu sweets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Ryukyu Karate at the Dojo",
+          "scope": "on-property",
+          "detail": "Practice traditional breathing and kata movements in the breezy open-air Dojo."
+        },
+        {
+          "title": "BANTA CAFE Cliffside Sunset",
+          "scope": "on-property",
+          "detail": "Walk next door to Hoshino's dramatic seaside cafe for sunset views over the coral lagoon."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary electric carts to glide effortlessly along the 1-kilometer coastal grounds."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm tropical weather (22 to 27°C, high rain) shines in early May before Okinawa's tsuyu rainy season brings passing showers from mid-month.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Brief tropical showers nourish the resort's coastal citrus and hibiscus gardens while warm seas remain inviting between rain clouds. Final month for the Bougainvillea Afternoon Tea.",
+      "oneTimeEvents": [
+        {
+          "title": "Ocean Breeze Afternoon Tea ~Bougainvillea~",
+          "startDate": "2027-03-01",
+          "endDate": "2027-05-31",
+          "note": "Final month of the spring poolside Ryukyu sweets afternoon tea."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Room Gathering Service Dinner",
+          "scope": "on-property",
+          "detail": "Finish chef-prepped Okinawan dishes at your pavilion's doma table during cozy rainy evenings."
+        },
+        {
+          "title": "Hoshinoya Okinawa Spa Botanical Ritual",
+          "scope": "on-property",
+          "detail": "Wait out passing May showers with treatments using shell ginger and sea minerals."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5) when occupancy peaks; mid-May weekdays offer serene poolside lounging."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, bright days (25 to 30°C, high rain) see tsuyu clear by late June, revealing dazzling cobalt seas and sweet Okinawan mangoes before July's peak rush.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Once rainy season clears around June 20, vivid summer sun illuminates the natural coral coast and local mangoes and pineapples enter peak season across Bellezza's menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Post-Tsuyu Infinity Pool & Reef Walk",
+          "scope": "on-property",
+          "detail": "Swim in the seamless oceanfront pool and explore low-tide coral pools under bright late-June skies."
+        },
+        {
+          "title": "Cape Zanpa Lighthouse Sunset",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes north to watch the sun set beside Okinawa's tallest white coastal lighthouse."
+        }
+      ],
+      "insiderTip": "Late June delivers peak summer ocean colors and calmer infinity-pool decks before July school holidays."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Intense tropical heat (27 to 32°C, high rain), peak summer crowds, and early typhoon risk make midday coastal walks taxing, though evening poolside programs shine.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Blazing summer sun turns the shallow reef electric turquoise, while evening poolside music, chilled tropical drinks, and starlit swims offer relief from midday UV.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Coastal Stroll & Pool Swim",
+          "scope": "on-property",
+          "detail": "Enjoy the infinity pool right after sunrise before intense midday heat builds."
+        },
+        {
+          "title": "Olu Grill Oceanfront Dinner",
+          "scope": "on-property",
+          "detail": "Dine at the adjacent BANTA CAFE's sister grill on wood-fired steaks overlooking the sunset sea."
+        }
+      ],
+      "insiderTip": "Book Bellezza dinner reservations as soon as you confirm your stay, as peak July seating fills weeks ahead."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak typhoon season, sweltering humidity (27 to 32°C, high rain), and Obon crowds bring the highest risk of Naha Airport delays and outdoor activity cancellations.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Okinawa's vibrant Eisa taiko-drumming season culminates in late August, filling island evenings with rhythmic energy despite peak heat and typhoon watches.",
+      "oneTimeEvents": [
+        {
+          "title": "All-Okinawa Eisa Festival",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "Okinawa's premier taiko drum and dance festival in Okinawa City, 25 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "All-Okinawa Eisa Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Witness thunderous island taiko drumming and traditional dance on August 27–29."
+        },
+        {
+          "title": "Nighttime Infinity Pool Float",
+          "scope": "on-property",
+          "detail": "Cool down under the stars in the illuminated oceanfront pool after sunset."
+        }
+      ],
+      "insiderTip": "Carry travel insurance in August, as typhoons frequently pause flights into Naha Airport for 24–48 hours."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm seas and calmer crowds (26 to 31°C, high rain) are offset by peak typhoon frequency, though autumn's Evening of Ryukyu Performing Arts begins late in the month.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hoshinoya Okinawa's autumn cultural season typically opens in late September with nightly poolside Ryukyu classical dance, chrysanthemum sake (chikuzaki), and aromatic sachet crafting.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Poolside Evening of Ryukyu Performing Arts",
+          "scope": "on-property",
+          "detail": "Enjoy front-row seats for classical Ryukyu royal dance and live sanshin music at sunset."
+        },
+        {
+          "title": "Chrysanthemum Scented Sachet Crafting",
+          "scope": "on-property",
+          "detail": "Blend local dried chrysanthemum, shell ginger, and shikuwasa citrus for restful sleep."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts 5 days ahead and keep Naha Airport transfers flexible."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balmy, sunny days (23 to 28°C, moderate rain), fading typhoon risk, and rich autumn Ryukyuan cultural programming make October the resort's signature month.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nightly poolside Ryukyu performing arts continue alongside Yomitan's autumn harvest of prized Beni-imo (purple sweet potato), celebrated in the resort's multi-course autumn dessert experience.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Beni-imo Dessert Course",
+          "scope": "on-property",
+          "detail": "Indulge in a curated multi-course pastry tasting highlighting Yomitan's famed purple sweet potatoes."
+        },
+        {
+          "title": "Sunset Infinity Pool & Ryukyu Dance",
+          "scope": "on-property",
+          "detail": "Swim in balmy autumn air before gathering poolside for classical music and chrysanthemum sake."
+        }
+      ],
+      "insiderTip": "October is the sweet spot for combining warm ocean breezes, full cultural programming, and calm occupancy."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, dry autumn days (20 to 25°C, low rain) deliver crisp coastal sunsets, Seaside Yachimun pottery markets, and tranquil poolside luxury.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Adjacent BANTA CAFE hosts its annual Seaside Yachimun Market celebrating Yomitan's master potters, paired with reserved seaside terrace afternoon tea served on hand-fired local ceramics.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Seaside Yachimun Pottery Market & Tea",
+          "scope": "on-property",
+          "detail": "Browse local ceramics and enjoy afternoon tea served on artisan Yachimun ware overlooking the sea."
+        },
+        {
+          "title": "Zakimi Castle Ruins Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes inland to explore UNESCO-listed curved stone castle walls under dry November skies."
+        }
+      ],
+      "insiderTip": "Mid-November offers dry skies, warm midday sun, and some of the year's calmest pavilion rates."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, crisp winter days (16 to 21°C, low rain) launch the heated-pool Rum Afternoon Tea and Awamori Discovery stays with festive coastal calm.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Hoshinoya Okinawa kicks off its winter season on December 11–12 with the Awamori Discovery stay, Amber-Scented Rum Afternoon Tea by the heated infinity pool, and Special Fish Breakfasts.",
+      "oneTimeEvents": [
+        {
+          "title": "Amber-Scented Afternoon Tea",
+          "startDate": "2026-12-12",
+          "endDate": "2027-02-28",
+          "note": "On-property winter poolside afternoon tea featuring Okinawan rum and spiced teas."
+        },
+        {
+          "title": "Awamori Discovery Stay",
+          "startDate": "2026-12-11",
+          "endDate": "2027-02-28",
+          "note": "On-property 2-night aged awamori tasting, distillery visit, and pairing dinner."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Heated Infinity Pool Winter Sunset",
+          "scope": "on-property",
+          "detail": "Float in warm water as crisp December skies glow over the East China Sea."
+        },
+        {
+          "title": "Awamori Discovery Tasting & Dinner",
+          "scope": "on-property",
+          "detail": "Deep-dive into Okinawa's historic spirit with aged kusu tastings and a six-pairing dinner."
+        }
+      ],
+      "insiderTip": "Target December 12–22 to enjoy all newly launched winter culinary programs before New Year's holiday rates surge."
+    }
+  }
+}

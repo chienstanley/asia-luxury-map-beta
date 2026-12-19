@@ -1,0 +1,417 @@
+{
+  "hotelId": 250,
+  "hotelName": "Araya Totoan",
+  "city": "Kaga",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "An 18-generation, 800-year-old heritage ryokan in Yamashiro Onsen with one of the town's highest direct spring flows (100,000 liters/day), Araya Totoan pairs Rosanjin ceramics and calligraphy, private-room Kaga kaiseki on Kutani-ware and Yamanaka lacquerware, and three rotating baths (Rurikou, Gensenkaku, and Toritoyu) plus detached Arisugawa Sanso. Its cultural rhythm peaks in spring and autumn, while winter shines for Hokuriku snow crab.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, snowy Hokuriku winter days (1 to 7°C, high snow) deliver peak winter snow crab (kani) kaiseki on Rosanjin-inspired tableware and steaming Yamashiro Onsen baths.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "January is prime season for Hokuriku snow crab and winter Kaga vegetables, served in private dining rooms on Kutani-ware, Yamanaka lacquerware, and Rosanjin-replica ceramics. Guests rotate across Rurikou, Gensenkaku, and Toritoyu baths fed by 100,000 liters/day of spring water.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Snow Crab Kaga Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor fresh winter snow crab prepared raw, steamed, and in hot pot on exquisite Kutani and lacquerware."
+        },
+        {
+          "title": "Three-Bath Rotation (Rurikou, Gensenkaku, Toritoyu)",
+          "scope": "on-property",
+          "detail": "Experience the 1950s cypress Rurikou bath, mist-filled Gensenkaku, and dimly lit Toritoyu."
+        },
+        {
+          "title": "Rosanjin Tea House Gallery Viewing",
+          "scope": "on-property",
+          "detail": "Admire calligraphy, ceramics, and seal carvings by Kitaoji Rosanjin, who stayed in Yamashiro Onsen."
+        }
+      ],
+      "insiderTip": "Take the Hokuriku Shinkansen to Kagaonsen Station and request the ryokan's station pick-up (reserve at least 1 day ahead) rather than driving in winter snow."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, wintry Kaga days (1 to 8°C, high snow) offer final weeks of winter snow crab, tranquil Rosanjin art viewing, and restorative hot spring soaking.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Snow blankets Yamashiro Onsen's historic bathhouse district while Araya Totoan's private dining rooms showcase late-winter crab, sweet shrimp, and Kaga root vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Detached 'Arisugawa Sanso' Suite Stay",
+          "scope": "on-property",
+          "detail": "Stay in the nail-free Meiji-era relocated villa set among centenarian trees with its own stone bath."
+        },
+        {
+          "title": "Kosoyu Public Bath & Yamashiro Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Step out to explore Yamashiro's historic bathhouse square and local craft shops in snowy calm."
+        }
+      ],
+      "insiderTip": "Allow 2 to 3 hours for the multi-course evening kaiseki meal, which is served in a private room with table-and-chair seating."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild early-spring temperatures (4 to 12°C, moderate rain) bring cherry salmon, bamboo shoots, and spring mountain greens to Kaga kaiseki ahead of late-March sakura.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Spring ingredients—cherry salmon (sakuramasu), sea bream, bamboo shoots, and warabi bracken—shine on Kutani porcelain, while late March brings early blossoms around Kaga.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Cherry Salmon & Sansai Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor Kaga's spring sea and mountain harvest served on heirloom and Kutani tableware."
+        },
+        {
+          "title": "Kutaniyaki Kiln & Art Museum Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore Kaga's famed painted porcelain heritage in nearby Yamashiro."
+        }
+      ],
+      "insiderTip": "Request a room away from the dining/kitchen corridor if you are sensitive to evening service movement."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring days (9 to 18°C, moderate rain) pair blooming cherry trees along Kakusenkei Gorge and Yamashiro with vibrant Kaga spring cuisine.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry blossoms frame rivers and temple approaches across Kaga in early-to-mid April, complementing fresh spring seafood and mountain vegetables at Araya Totoan.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kakusenkei Gorge & Natadera Temple Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Visit the scenic gorge and Michelin Green Star Natadera Temple surrounded by fresh spring greenery."
+        },
+        {
+          "title": "Private Open-Air Garden Bath Soak",
+          "scope": "on-property",
+          "detail": "Unwind in your private terrace hot spring bath overlooking the tranquil garden."
+        }
+      ],
+      "insiderTip": "Book April stays 3 to 4 months ahead, and reserve Kagaonsen Station pick-up at least 1 day prior."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny spring days (14 to 23°C, moderate rain) showcase lush greenery across Kakusenkei Gorge and Natadera Temple once Golden Week clears.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Vibrant May greenery surrounds Yamashiro Onsen and Kaga's mountain valleys, making riverside walks and open-air soaking effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kakusenkei Gorge Walking Trail",
+          "scope": "nearby-cultural",
+          "detail": "Stroll along the wooded canyon path beside clear river rapids in mild May sunshine."
+        },
+        {
+          "title": "Kutani-Ware & Lacquerware Craft Shopping",
+          "scope": "on-property",
+          "detail": "Browse curated local Kaga ceramics and Yamanaka lacquer pieces at the ryokan's shop."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer peaceful ryokan pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (18 to 26°C, high rain) dampen outdoor walks, though 100,000 liters/day of hot spring water and Rosanjin art keep stays serene.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rain enhances the misty, contemplative mood of Toritoyu and Gensenkaku baths while guests enjoy unhurried private-room dining.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Onsen & Rosanjin Art Immersion",
+          "scope": "on-property",
+          "detail": "Alternate between the three spring baths and Rosanjin's calligraphy and ceramic works."
+        },
+        {
+          "title": "Private-Room Kaga Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal early-summer dishes in complete privacy."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers good availability for rooms with private open-air baths."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid Hokuriku summer days (22 to 30°C, high rain) make midday walking muggy, though summer seafood and cool private dining rooms offer relief.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer kaiseki features fresh Sea of Japan catch, river sweetfish, and chilled seasonal courses served on cool ceramics.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Gorge or Temple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit nearby Kaga sights early before midday summer heat builds."
+        },
+        {
+          "title": "Evening Onsen & Summer Kaiseki",
+          "scope": "on-property",
+          "detail": "Soak after dusk and savor seasonal summer seafood in your private dining room."
+        }
+      ],
+      "insiderTip": "Keep room windows closed at dusk in summer to prevent insects from entering."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer days (23 to 31°C, high rain), Obon crowds, and typhoon risk limit daytime comfort, though Yamashiro's August lantern and dengaku traditions add culture.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Yamashiro Onsen hosts summer cultural traditions including the Obon lantern ceremony (Yamashiro Manto-e) and costumed dengaku performances in August.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamashiro Evening Lantern & Cultural Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Experience Yamashiro Onsen's traditional summer evening atmosphere after sunset cools the town."
+        },
+        {
+          "title": "Air-Conditioned Suite & Bath Retreat",
+          "scope": "on-property",
+          "detail": "Stay cool indoors during peak afternoon heat before dinner."
+        }
+      ],
+      "insiderTip": "Book August Obon dates ahead and check festival schedules upon arrival."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (19 to 27°C, high rain) create unpredictable weather, though early autumn harvest flavors begin arriving.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Late September brings cooler evenings and the first autumn mushrooms and chestnuts onto Kaga's seasonal menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaga Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor the seasonal shift toward autumn mushrooms and local seafood."
+        },
+        {
+          "title": "Quiet Weekday Onsen & Gallery Stay",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded bathing and Rosanjin artworks during calm September weekdays."
+        }
+      ],
+      "insiderTip": "Keep Hokuriku Shinkansen connections flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (13 to 21°C, moderate rain) pair Yamashiro's early-October festival with peak autumn gastronomy and ideal strolling weather.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early October brings the Yamashiro Yunogawa Roman Old-Fashioned Festival to the hot spring town, while Araya Totoan celebrates peak autumn mushrooms, Kaga vegetables, and Sea of Japan catch.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamashiro Yunogawa Roman Festival Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Experience retro-nostalgic town festivities in crisp early-October air."
+        },
+        {
+          "title": "Peak Autumn Kaga Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal autumn delicacies served on Kutani porcelain and lacquerware."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead for prime autumn weather and uncrowded gorge walks."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, crisp autumn days (7 to 16°C, low rain) frame Kakusenkei Gorge, Natadera Temple, and the ryokan's garden in blazing crimson maples.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November is Kaga's prime foliage climax: fiery red maples line Kakusenkei Gorge and Natadera Temple while winter crab season begins opening in the Hokuriku region.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kakusenkei Gorge & Natadera Autumn Foliage",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath blazing crimson maples in Kaga's celebrated canyon and temple woods."
+        },
+        {
+          "title": "Autumn Foliage Private Bath & Kaiseki",
+          "scope": "on-property",
+          "detail": "Soak in hot spring water surrounded by autumn color before a multi-course dinner."
+        }
+      ],
+      "insiderTip": "Book November stays 4 to 6 months ahead—autumn foliage is one of Araya Totoan's most popular seasons."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, wintry early-winter days (2 to 10°C, high snow) launch peak winter snow crab season and cozy hot spring soaking before New Year's week.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Winter snow crab and daikon shine on December menus alongside yuzu-scented winter warmth and steaming baths fed by 100,000 liters/day of spring water.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Snow Crab Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor fresh winter snow crab and Kaga daikon in a warm private dining room."
+        },
+        {
+          "title": "Snowy Garden & Three-Bath Circuit",
+          "scope": "on-property",
+          "detail": "Warm up across Rurikou, Gensenkaku, and Toritoyu as winter snow dusts the grounds."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers peak winter crab dining at calmer rates before December 28–January 3 holiday pricing."
+    }
+  }
+}

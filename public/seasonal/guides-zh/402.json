@@ -1,0 +1,554 @@
+{
+  "hotelId": 402,
+  "hotelName": "蘇美島麗思卡爾頓酒店 (The Ritz-Carlton, Koh Samui)",
+  "city": "蘇美島",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    1,
+    5,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    11
+  ],
+  "annualOverview": "座落於蘇美島北端柏萊拉姆五十八英畝百年椰子莊園遺址、獨擁兩座私密沙灘的蘇美島麗思卡爾頓酒店，以全東南亞獨一無二的「天然海水珊瑚礁浮潛池」（Swim Reef，棲息逾五十種泰國灣原生魚群）聞名，並結合泰南涼亭餐廳 Pak Tai、專業泰拳擂台與 Spa Village 水療村。二至四月與六至八月為晴朗海泳與家族假期巔峰；十一月雨季亦坐擁龐大莊園設施與水療樂趣。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "東北季風在一月迅速轉弱，翠綠山巒與涼爽海風相伴，中旬起海面重回平靜清澈。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "趁一月涼爽清晨造訪蘇美島北端十二米金色坐佛與湖中十八臂觀音聖殿，靜賞海灣晨光。 回到蘇美島麗思卡爾頓酒店，一月放晴晨間躍入棲息超過五十種泰國灣原生魚群的超大海水珊瑚池，與鸚哥魚和燕魚安心共游。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國灣雨季退場轉晴與安通國家海洋公園重啟首月",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "十二月尾聲東北季風雨勢迅速消退，島上瀑布水量充沛，剛於 12/16 重啟的安通群島展露最純淨碧海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "東南亞唯一 Swim Reef 天然海水魚群浮潛秘境",
+          "scope": "on-property",
+          "detail": "一月放晴晨間躍入棲息超過五十種泰國灣原生魚群的超大海水珊瑚池，與鸚哥魚和燕魚安心共游。"
+        },
+        {
+          "title": "五分鐘直達千手觀音廟與大佛寺日出朝聖",
+          "scope": "concierge-access",
+          "detail": "一月清晨搶先造訪緊鄰莊園的北端兩大聖殿，避開人潮獨賞湖面金色倒影。"
+        },
+        {
+          "title": "大佛寺（Wat Phra Yai）與千手觀音廟晨間朝聖",
+          "scope": "nearby-cultural",
+          "detail": "趁一月涼爽清晨造訪蘇美島北端十二米金色坐佛與湖中十八臂觀音聖殿，靜賞海灣晨光。"
+        }
+      ],
+      "insiderTip": "一月想飽覽遼闊海峽全景建議直選山坡高處的海景或旗艦泳池別墅；露台套房位置相對較低。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "泰國灣全年最乾爽晴朗的黃金期——平靜玻璃海、清透空氣與頂級能見度最適合直航安通海洋公園。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "於華他農青銅關公聖殿觀賞海南華裔舞獅賀歲，2 月 21 日參與島上古寺萬佛節燭光祈福。 回到蘇美島麗思卡爾頓酒店，置身懸於夜光珊瑚池上方的獨立泰式涼亭，細品香辣泰南藍蟹咖哩與酥脆海鱸名菜。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇美島乾季黃金藍天、湄南海南華人春節與萬佛節（2/21）",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "蘇美與帕岸步入全年最晴朗無雨巔峰！感受湄南老街海南廟宇春節熱鬧與 2/21 千手觀音廟萬佛節燭火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Pak Tai 泰南水上涼亭餐廳與礁池夜色",
+          "scope": "on-property",
+          "detail": "置身懸於夜光珊瑚池上方的獨立泰式涼亭，細品香辣泰南藍蟹咖哩與酥脆海鱸名菜。"
+        },
+        {
+          "title": "二月平靜海況北岸私艇暢遊帕岸島秘境海灣",
+          "scope": "concierge-access",
+          "detail": "自鄰近北岸碼頭輕鬆出航，探訪帕岸島無人白沙灣與森林瀑布。"
+        },
+        {
+          "title": "關聖帝君巨像春節慶典（2/6）與萬佛節繞寺（2027/2/21）",
+          "scope": "nearby-cultural",
+          "detail": "於華他農青銅關公聖殿觀賞海南華裔舞獅賀歲，2 月 21 日參與島上古寺萬佛節燭光祈福。"
+        }
+      ],
+      "insiderTip": "二月務必參加早上 10:00 的 Swim Reef 餵魚浮潛，毫無海流風險即可與逾五十種魚群近距離共游。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "晴空萬里與透明海灣交織，締造全年最佳浮潛、深潛與跳島航行條件。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "漫步十九世紀海南商民留下的臨海柚木街區，品嚐泰南炭烤海鮮與沙灘火舞演出。 回到蘇美島麗思卡爾頓酒店，三月悠遊園區雙私密白沙灘，晚間交替享受沙灘炭烤海鮮與歐亞融合互動餐飲劇場。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國灣全年最平靜碧海：安通群島獨木舟與帆船岩鯨鯊潛季",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "公認蘇美與帕岸海面最平如鏡的絕佳月份，適合出海跳島安通群島，並迎來帆船岩邂逅鯨鯊的高機率期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sea Salt 海濱炭烤與 Shook! 互動開放廚房",
+          "scope": "on-property",
+          "detail": "三月悠遊園區雙私密白沙灘，晚間交替享受沙灘炭烤海鮮與歐亞融合互動餐飲劇場。"
+        },
+        {
+          "title": "三月快艇全天深入安通國家海洋公園四十二島",
+          "scope": "concierge-access",
+          "detail": "趁全年最佳海況划獨木舟穿洞、登高俯瞰翡翠內湖，盡覽壯麗海上石林。"
+        },
+        {
+          "title": "波普漁人村百年海南木造老街與週五夜市",
+          "scope": "nearby-cultural",
+          "detail": "漫步十九世紀海南商民留下的臨海柚木街區，品嚐泰南炭烤海鮮與沙灘火舞演出。"
+        }
+      ],
+      "insiderTip": "三月務必提前預約 18:00 的 Pak Tai 獨立水上涼亭，用餐同時直視腳下柔和點亮的珊瑚魚池。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "泰國灣海島最炎熱月份，平靜清澈見底的海面與炙熱陽光完美呼應宋干節盛大潑水祈福。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "參與查汶與波普歡騰潑水節，並走訪島上歷史古寺感受濃厚泰南佛教文化。 回到蘇美島麗思卡爾頓酒店，四月新年清晨參與高僧祈福，並體驗水療村獨創以茉莉花水致敬宋干傳統的迎賓淨身儀式。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇美與帕岸熱情宋干潑水節與極致能見度珊瑚礁海況",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "在漁夫村與查汶感受洋溢海島熱情的宋干潑水狂歡，同時享有外海珊瑚礁絕佳水下能見度。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宋干節莊園祈福與 Spa Village 招牌「宋干花水浴」",
+          "scope": "on-property",
+          "detail": "四月新年清晨參與高僧祈福，並體驗水療村獨創以茉莉花水致敬宋干傳統的迎賓淨身儀式。"
+        },
+        {
+          "title": "十分鐘直抵波普漁人村體驗百年木屋宋干慶典",
+          "scope": "concierge-access",
+          "detail": "四月西行十分鐘感受海南老街宋干歡騰氛圍，餐後速返五十八英畝寧靜莊園。"
+        },
+        {
+          "title": "蘇美島全島宋干節慶典（2027/4/13–15）與古寺祈福",
+          "scope": "nearby-cultural",
+          "detail": "參與查汶與波普歡騰潑水節，並走訪島上歷史古寺感受濃厚泰南佛教文化。"
+        }
+      ],
+      "insiderTip": "四月強烈建議於 Spa Village 體驗招牌「宋干花水淋浴」前導儀式，完美呼應泰式新年傳統。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "充沛日照與短暫熱帶陣雨交替降溫，穩健海風迎來五月底蘇美國際帆船賽盛事。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "仰望各國龍骨帆船於東岸外海乘風破浪，同時感受衛塞節溫馨燭火繞佛儀軌。 回到蘇美島麗思卡爾頓酒店，五月涼爽晨間跟隨認證泰拳師父在專業擂台揮汗鍛鍊，隨即躍入臨海無邊際大泳池降溫。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇美國際帆船賽（Samui Regatta）與衛塞節——反季避雨海島王牌",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-29",
+          "note": "當普吉與安達曼進入雨季封島，蘇美島卻陽光燦爛迎來年度帆船盛事，是泰國夏季唯一晴朗海島首選！"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "莊園露天泰拳擂台私教與五月微風泳池",
+          "scope": "on-property",
+          "detail": "五月涼爽晨間跟隨認證泰拳師父在專業擂台揮汗鍛鍊，隨即躍入臨海無邊際大泳池降溫。"
+        },
+        {
+          "title": "五月底海上觀戰蘇美帆船賽與鄰近曾蒙白沙灣",
+          "scope": "concierge-access",
+          "detail": "近距離見證各國競賽帆船破浪英姿，順遊五分鐘外的曾蒙月牙沙灘。"
+        },
+        {
+          "title": "蘇美國際帆船賽（五月底／六月初）與衛塞節（5/20）",
+          "scope": "nearby-cultural",
+          "detail": "仰望各國龍骨帆船於東岸外海乘風破浪，同時感受衛塞節溫馨燭火繞佛儀軌。"
+        }
+      ],
+      "insiderTip": "五、六月行程盡量涵蓋週六晚間，才能親身參與莊園內熱鬧非凡的 Baan Talat 懷舊泰南夜市。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "與西南雨季籠罩的普吉、喀比完全相反，泰國灣六月迎來備受推崇的「夏季乾季」，晴朗平靜無大浪。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "深入蘇美清涼中央山谷探訪奇幻苔蘚佛像秘境，品嚐產地直送的盛夏山林鮮果。 回到蘇美島麗思卡爾頓酒店，當普吉籠罩西南雨季，於晴朗週六夜漫步莊園內重現的懷舊市集，大啖道地泰南小吃賞民俗舞。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國夏季反季晴朗海島首選與波普漁夫村週五夜市",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "受馬來半島山脈天然屏障阻擋西南季風，六月蘇美海平如鏡、晚風乾爽，最適合漫步漁夫村沙灘夜市。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六月泰國灣晴季限定：週六 Baan Talat 莊園泰南夜市",
+          "scope": "on-property",
+          "detail": "當普吉籠罩西南雨季，於晴朗週六夜漫步莊園內重現的懷舊市集，大啖道地泰南小吃賞民俗舞。"
+        },
+        {
+          "title": "六月泰國灣晴季限定：直航龜島與南園島海龜礁",
+          "scope": "concierge-access",
+          "detail": "趁普吉西南雨季暢遊全泰六月水下能見度最高的珊瑚牆與人字沙洲。"
+        },
+        {
+          "title": "秘密佛陀花園與六月山林榴槤紅毛丹盛產季",
+          "scope": "nearby-cultural",
+          "detail": "深入蘇美清涼中央山谷探訪奇幻苔蘚佛像秘境，品嚐產地直送的盛夏山林鮮果。"
+        }
+      ],
+      "insiderTip": "六至八月正值蘇美島夏季乾季，麗思卡爾頓堪稱全島親子家庭首選，暑假檔期務必提早鎖定。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "泰國灣夏季乾季巔峰——陽光燦爛、海水湛藍無浪，七月堪稱全泰氣候最完美的頂級海島。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "在全年最晴朗盛夏觀禮守夏節供燭，並趁平靜海況暢遊安通國家海洋公園四十二座翠島。 回到蘇美島麗思卡爾頓酒店，整月晴空萬里暢玩迷你高爾夫、網球場與兒童生態探索，是歐亞暑假家族出遊的夢想基地。",
+      "oneTimeEvents": [
+        {
+          "title": "暑假海島黃金晴天：安通群島與龜島包船跳島及守夏節（7/18）",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "蘇美與帕岸正值全年第二個大晴季，暑假親子與奢旅完全免受雨季干擾，暢遊安通與龜島珊瑚海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "七月盛夏乾季：五十八英畝椰林莊園與 Ritz Kids 探險",
+          "scope": "on-property",
+          "detail": "整月晴空萬里暢玩迷你高爾夫、網球場與兒童生態探索，是歐亞暑假家族出遊的夢想基地。"
+        },
+        {
+          "title": "七月盛夏傳統柚木帆船北岸群島夕陽野餐",
+          "scope": "concierge-access",
+          "detail": "攜帶麗思卡爾頓特製野餐盒登復古木帆船，在無雲七月黃昏迎風賞日落。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）與守夏節（2027/7/18–20）及安通四十二島巔峰",
+          "scope": "nearby-cultural",
+          "detail": "在全年最晴朗盛夏觀禮守夏節供燭，並趁平靜海況暢遊安通國家海洋公園四十二座翠島。"
+        }
+      ],
+      "insiderTip": "園區廣達五十八英畝且依山而建，七月旺季外出用餐建議提前五至七分鐘呼叫電動接駁車。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴朗盛夏貫穿整個八月，水下能見度極佳、星夜涼爽宜人，海濱餐飲活力滿載。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "以茉莉花環慶祝母親節，傍晚走逛蘇美最古老商港納通碼頭老街與在地小吃。 回到蘇美島麗思卡爾頓酒店，沉浸於源自蘇美「椰子之島」傳統的多小時草本療程，在蓮花池畔徹底洗去旅途疲憊。",
+      "oneTimeEvents": [
+        {
+          "title": "八月全泰唯一晴朗奢華海島王牌與泰國母親節海濱饗宴",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "全泰國八月天氣最穩定的海島秘境！晴空碧海與溫馨母親節沙灘晚宴完美避開安達曼雨季。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spa Village 水療村椰林古法療癒與溫熱活力池",
+          "scope": "on-property",
+          "detail": "沉浸於源自蘇美「椰子之島」傳統的多小時草本療程，在蓮花池畔徹底洗去旅途疲憊。"
+        },
+        {
+          "title": "八月蘇美倫理大象庇護所與山谷椰海風光",
+          "scope": "concierge-access",
+          "detail": "乾季上午前往零騎乘大象保育園區靜觀象群漫步，飽覽蘇美島翠綠椰林山脈。"
+        },
+        {
+          "title": "泰國母親節（2027/8/12）與納通百年海南老港夕陽",
+          "scope": "nearby-cultural",
+          "detail": "以茉莉花環慶祝母親節，傍晚走逛蘇美最古老商港納通碼頭老街與在地小吃。"
+        }
+      ],
+      "insiderTip": "八月極力推薦預約露天專業擂台的泰拳私教課，不論成人或青少年都能收穫滿滿成就感。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫柔肩季降臨——上午多半放晴、午後偶見短暫陣雨消暑，海灘靜謐、房價更添魅力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "在九月寧靜村落認識泰南十月祭祖文化，品嚐泰南椰香拉絲甜餅（Khanom La） Khanom La。 回到蘇美島麗思卡爾頓酒店，趁九月房價親和入住視野絕佳的 Ultimate Pool Villa，獨享無人的晨間 Swim Reef 浮潛。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇美島年度文化嘉年華（Samui Festival）與秋雨前平季秘境",
+          "startDate": "2027-09-10",
+          "endDate": "2027-09-16",
+          "note": "在十月下旬東北雨季來臨前的靜謐平季，深入納通老城感受椰林文化遊行、泰南海鮮與超值奢華房價。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月肩季高地旗艦泳池別墅與清幽清晨魚池",
+          "scope": "on-property",
+          "detail": "趁九月房價親和入住視野絕佳的 Ultimate Pool Villa，獨享無人的晨間 Swim Reef 浮潛。"
+        },
+        {
+          "title": "九月秘密佛陀花園與南岸法式手工蘭姆酒莊",
+          "scope": "concierge-access",
+          "detail": "肩季漫遊中央山林奇幻苔蘚佛像秘境，並品鑑在地甘蔗蒸餾的精品手工蘭姆酒。"
+        },
+        {
+          "title": "泰南十月祭祖節（Sart Thai）與肩季慢遊",
+          "scope": "nearby-cultural",
+          "detail": "在九月寧靜村落認識泰南十月祭祖文化，品嚐泰南椰香拉絲甜餅（Khanom La） Khanom La。"
+        }
+      ],
+      "insiderTip": "九月房價親和，是入手海景泳池別墅與獨享無人 Swim Reef 晨泳的絕佳秘密時段。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "邁向東北季風的轉折期，午後陣雨增多、山林一片濃翠，最適合民俗慶典與深度水療。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "解夏節（10/16）後登場的泰國灣最具代表性盛典：金龍佛舟與花車在鼓聲中巡遊納通。 回到蘇美島麗思卡爾頓酒店，十月陣雨夜在燈影溫暖的 One Rai 品嚐濃郁香料咖哩與融合南薑香茅的創意特調。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇美九皇齋節（9/30–10/8）與安通群島 11/1 封島前最後巡航",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "湄南與納通百年海南宮廟熱鬧舉辦九皇齋節；建議把握十月上旬雨勢未大與 11/1 安通群島休島前出海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "One Rai 印泰香料晚宴與十月雨夜植物調酒",
+          "scope": "on-property",
+          "detail": "十月陣雨夜在燈影溫暖的 One Rai 品嚐濃郁香料咖哩與融合南薑香茅的創意特調。"
+        },
+        {
+          "title": "十月中旬觀禮納通「拉佛節」（Chak Phra）盛大慶典",
+          "scope": "concierge-access",
+          "detail": "專車跨島親身參與解夏節後最熱烈繽紛的金龍佛舟巡遊與泰南傳統鼓樂。"
+        },
+        {
+          "title": "蘇美與素叻他尼「拉佛節」（Chak Phra，十月中旬）",
+          "scope": "nearby-cultural",
+          "detail": "解夏節（10/16）後登場的泰國灣最具代表性盛典：金龍佛舟與花車在鼓聲中巡遊納通。"
+        }
+      ],
+      "insiderTip": "十月中旬安排專車前往納通欣賞「拉佛節」佛舟巡遊，為悠閒莊園假期增添濃厚文化亮點。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "泰國灣全年雨勢最集中的東北季風高峰，風浪較大，且安通海洋公園於 11/1 至 12/15 例行封園。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "festivals"
+      ],
+      "seasonalHighlights": "在無風查汶湖畔施放天然香蕉葉水燈祈福；安通國家海洋公園自 11/1 至 12/15 例行封園。 回到蘇美島麗思卡爾頓酒店，安通封園與降雨高峰期間，憑藉龐大莊園設施、六間餐廳與頂尖水療村讓雨季依然充實愜意。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國灣東北雨季高峰與安通海洋公園年度休島（11/1–12/15）",
+          "startDate": "2027-11-01",
+          "endDate": "2027-12-15",
+          "note": "與乾爽普吉相反，十一月是蘇美全年降雨最高峰且安通群島依法休島；11/13 水燈節仍具溫馨在地氛圍。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十一月雨季全能莊園：水療村、遮雨拳館與六大餐廳",
+          "scope": "on-property",
+          "detail": "安通封園與降雨高峰期間，憑藉龐大莊園設施、六間餐廳與頂尖水療村讓雨季依然充實愜意。"
+        },
+        {
+          "title": "11/13 莊園沙灘與查汶湖雙重滿月水燈施放",
+          "scope": "concierge-access",
+          "detail": "安通封園期（11/1–12/15）就在莊園海濱與無風查汶湖點亮手工天然水燈祈福。"
+        },
+        {
+          "title": "查汶湖與波普滿月水燈節（2027/11/13）及安通封園期",
+          "scope": "nearby-cultural",
+          "detail": "在無風查汶湖畔施放天然香蕉葉水燈祈福；安通國家海洋公園自 11/1 至 12/15 例行封園。"
+        }
+      ],
+      "insiderTip": "11/1–12/15 安通封園且十一月多雨，但獨有的受保護魚池與水療村讓雨季體驗依舊遠勝他處。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "十二月上旬偶有陣雨，中旬起迅速放晴回暖，12 月 16 日安通公園重開迎接燦爛聖誕新年。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "seasonal-closure",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "歡慶 12/5 國慶暨父親節與十二月中旬安通解封，迎接晴朗回暖的蘇美聖誕跨年旺季。 回到蘇美島麗思卡爾頓酒店，隨中旬天氣放晴、安通重開，於海岸舉杯香檳聆聽現場爵士樂迎接北岸盛大跨年煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "安通國家海洋公園 12/16 重新開島與聖誕跨年轉晴盛典",
+          "startDate": "2027-12-16",
+          "endDate": "2027-12-31",
+          "note": "十二月上旬偶有泰國灣季風陣雨，中旬後迅速放晴並迎來 12/16 安通群島重啟，完美銜接璀璨聖誕跨年假期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月百年椰園跨年盛宴與北海峽璀璨煙火",
+          "scope": "on-property",
+          "detail": "隨中旬天氣放晴、安通重開，於海岸舉杯香檳聆聽現場爵士樂迎接北岸盛大跨年煙火。"
+        },
+        {
+          "title": "12/16 安通公園解封首航與乾季重啟跳島",
+          "scope": "concierge-access",
+          "detail": "迎接十二月中旬開園與清涼乾風回歸，搶先探訪休養生息後的清澈四十二島。"
+        },
+        {
+          "title": "12/16 安通公園重開與漁人村歲末星光慶典",
+          "scope": "nearby-cultural",
+          "detail": "歡慶 12/5 國慶暨父親節與十二月中旬安通解封，迎接晴朗回暖的蘇美聖誕跨年旺季。"
+        }
+      ],
+      "insiderTip": "十二月假期請提前半年預訂，十五日後天候迅速轉晴且安通重開，迎接完美跨年旅程。"
+    }
+  }
+}

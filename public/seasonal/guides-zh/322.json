@@ -1,0 +1,562 @@
+{
+  "hotelId": 322,
+  "hotelName": "曼谷都喜天麗酒店 (Dusit Thani Bangkok)",
+  "city": "曼谷",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "在是隆路與拉瑪四路黃金角地華麗重生、完整保留 1970 年傳奇金色尖頂並由亞洲設計大師 André Fu 操刀室內的全新曼谷都喜天麗酒店，全館 257 間客房皆無死角直面倫披尼公園萬頃綠海，更匯聚米其林三星名廚主理的義式餐廳 Cannubi by Umberto Bombana、Tropic City 操刀的高空酒吧 Spire 與復古 1970 Bar。十一至二月高空露台絕美；三至十月則以星級餐飲與雙軌捷運優勢冠絕全城。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "曼谷全年最涼爽乾爽的黃金月份——清晨倫披尼與奈樂公園綠意沁涼，夜晚最宜高空露台小酌。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "在涼爽一月清晨於倫披尼湖畔賞太極與巨蜥生態，午後搭空鐵暢遊石龍軍路設計週展區。 回到曼谷都喜天麗酒店，在一月舒爽夜色中立於 39M 樓層露台啜飲亞洲最佳酒吧團隊打造的熱帶調酒，腳下即倫披尼公園全景。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 曼谷設計週（Bangkok Design Week）",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-07",
+          "note": "橫跨石龍軍路、嵩越路與老城歷史街屋的全城最大設計盛事，匯聚前衛建築裝置與夜間光影展演。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spire 高空酒吧：致敬 1970 年金色尖頂與 Tropic City 特調",
+          "scope": "on-property",
+          "detail": "在一月舒爽夜色中立於 39M 樓層露台啜飲亞洲最佳酒吧團隊打造的熱帶調酒，腳下即倫披尼公園全景。"
+        },
+        {
+          "title": "過街即入 142 英畝倫披尼公園清晨慢跑與太極生態",
+          "scope": "concierge-access",
+          "detail": "一月涼爽清晨六點半跨步進入曼谷中央綠肺，欣賞市民太極與悠遊湖畔的巨蜥生態。"
+        },
+        {
+          "title": "曼谷設計週（一月底至二月初）與倫披尼公園清晨太極",
+          "scope": "nearby-cultural",
+          "detail": "在涼爽一月清晨於倫披尼湖畔賞太極與巨蜥生態，午後搭空鐵暢遊石龍軍路設計週展區。"
+        }
+      ],
+      "insiderTip": "全新重生的曼谷都喜天麗全館皆面倫披尼公園並標配無框飄窗臥榻，一月建議鎖定 25 樓以上飽覽萬頃綠海。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴朗無雨、傍晚微風舒爽，最適合露天花園餐桌、空鐵藝文漫遊與耀華力春節慶典。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "深入火紅燈籠點亮的唐人街感受春節盛會，2 月 21 日隨信眾手持蓮花燭火盤旋旋登上金山寺。 回到曼谷都喜天麗酒店，於 André Fu 打造的優雅空間細品手工義大利麵、皮埃蒙特經典料理與傳奇巴羅洛酒窖佳釀。",
+      "oneTimeEvents": [
+        {
+          "title": "耀華力唐人街農曆春節盛典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-07",
+          "note": "火紅燈海高掛耀華力路，王室成員親臨開幕並有震撼舞龍舞獅與百年老街年節美食。"
+        },
+        {
+          "title": "萬佛節金山寺與皇家古剎繞佛燭光",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "傍晚信眾手持蓮花燭火與香枝盤旋登上金山寺及大皇宮周邊名寺，莊嚴浪漫。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "米其林三星名廚殿堂 Cannubi by Umberto Bombana 義式晚宴",
+          "scope": "on-property",
+          "detail": "於 André Fu 打造的優雅空間細品手工義大利麵、皮埃蒙特經典料理與傳奇巴羅洛酒窖佳釀。"
+        },
+        {
+          "title": "樓下 MRT 藍線直達龍蓮寺站：十分鐘直擊耀華力春節",
+          "scope": "concierge-access",
+          "detail": "完全免塞車，從飯店地鐵直搭三站即抵二月火紅燈海的唐人街舞龍盛會。"
+        },
+        {
+          "title": "耀華力春節舞龍（2/6）與金山寺萬佛節燭火（2027/2/21）",
+          "scope": "nearby-cultural",
+          "detail": "深入火紅燈籠點亮的唐人街感受春節盛會，2 月 21 日隨信眾手持蓮花燭火盤旋旋登上金山寺。"
+        }
+      ],
+      "insiderTip": "一至二月務必提前兩週預約 Cannubi by Umberto Bombana，並於 17:30 前卡位 Spire 高空酒吧露台夕陽席。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "三月正午酷熱突破 35°C，建議晨跑公園、午間品嚐皇家冰香泡飯，傍晚再享高空泳池微風。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "extreme-heat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "把握全年僅六週的泰式宮廷消暑御膳季，細品茉莉花冰水泡飯與酸甜多汁瑪永吉鮮果。 回到曼谷都喜天麗酒店，在每房標配的超大無框公園景觀窗榻賞盡綠海，入夜步入華麗復古酒廊品飲經典馬丁尼。",
+      "oneTimeEvents": [
+        {
+          "title": "年度限定宮廷「冰香泡飯（Khao Chae）」與瑪永吉果季",
+          "startDate": "2027-03-15",
+          "endDate": "2027-04-30",
+          "note": "曼谷一年僅約六週的熱季御膳傳統，頂級泰菜名店同步獻上茉莉冰水泡飯與當令酸甜瑪永吉。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "1970 Bar 黃金年代復古雞尾酒與全館標誌性「臨窗飄窗臥榻」",
+          "scope": "on-property",
+          "detail": "在每房標配的超大無框公園景觀窗榻賞盡綠海，入夜步入華麗復古酒廊品飲經典馬丁尼。"
+        },
+        {
+          "title": "坐擁曼谷最密集米其林星級美食走廊：是隆與沙吞名店",
+          "scope": "concierge-access",
+          "detail": "Sühring、Le Du 等亞洲五十最佳名廚餐廳環繞周邊，三月輕鬆展開星級美食朝聖。"
+        },
+        {
+          "title": "三至四月限定皇家「冰香泡飯（Khao Chae）」與瑪永吉季",
+          "scope": "nearby-cultural",
+          "detail": "把握全年僅六週的泰式宮廷消暑御膳季，細品茉莉花冰水泡飯與酸甜多汁瑪永吉鮮果。"
+        }
+      ],
+      "insiderTip": "擁有全曼谷數一數二的雙軌交通霸主地位（BTS Sala Daeng 與 MRT Silom 就在門前），全年徹底免疫塞車。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "曼谷全年最炎熱月份（可達 37°C），盛大是隆宋干水戰與頂級室內養生聖殿相得益彰。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 37,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "上午赴古城參與莊嚴國寶浴佛，午後步入緊鄰倫披尼的是隆路體驗全曼谷最嗨無車潑水節。 回到曼谷都喜天麗酒店，四月宋干節下樓三分鐘即投入全城最熱鬧無車潑水派對，玩累即刻回館享受草本冰鎮療癒。",
+      "oneTimeEvents": [
+        {
+          "title": "宋干節泰國新年與皇家田國寶浴佛盛典",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "上午於皇家田參與莊嚴國寶佛像灑水浴佛，午後是隆路、暹羅廣場與中央世界化作全城潑水狂歡主場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行三分鐘直擊是隆路宋干水戰主場與 Devarana 水療降溫",
+          "scope": "on-property",
+          "detail": "四月宋干節下樓三分鐘即投入全城最熱鬧無車潑水派對，玩累即刻回館享受草本冰鎮療癒。"
+        },
+        {
+          "title": "下樓即達全曼谷最嗨是隆路無車宋干水戰起點（4/13–15）",
+          "scope": "concierge-access",
+          "detail": "都喜天麗正好扼守是隆潑水節入口，想玩水下樓三分鐘即入戰場、想休息立刻上樓換裝。"
+        },
+        {
+          "title": "是隆路宋干狂歡與皇家田國寶浴佛（2027/4/13–15）",
+          "scope": "nearby-cultural",
+          "detail": "上午赴古城參與莊嚴國寶浴佛，午後步入緊鄰倫披尼的是隆路體驗全曼谷最嗨無車潑水節。"
+        }
+      ],
+      "insiderTip": "四月宋干節（4/13–15）正午起是隆路全面封街潑水，強烈建議改走地下 MRT Silom 站進出機場或市區最從容。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "西南季風攜午後陣雨降溫，洗淨無線電路百年大樹並讓倫披尼公園湖泊展現最濃翠綠意。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "親睹皇家田千年婆羅門稻作占卜盛禮，5 月 20 日晚間走訪名寺參與衛塞節繞佛祈福。 回到曼谷都喜天麗酒店，五月陣雨間細品延續 1970 年代皇室底蘊的經典泰式佳餚，並於大廳甜點坊品嚐現烤可頌。",
+      "oneTimeEvents": [
+        {
+          "title": "皇家春耕大典與衛塞節古寺燭光（5/20）",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-20",
+          "note": "五月上旬皇家田舉行千年婆羅門稻作占卜盛禮，5 月 20 日晚間各大名寺點亮衛塞節繞佛燭火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Pavilion 傳承五十年都喜泰菜風華與手作法式烘焙",
+          "scope": "on-property",
+          "detail": "五月陣雨間細品延續 1970 年代皇室底蘊的經典泰式佳餚，並於大廳甜點坊品嚐現烤可頌。"
+        },
+        {
+          "title": "五月探訪是隆百年印度興都廟（Wat Khaek）與老街風華",
+          "scope": "concierge-access",
+          "detail": "走訪香火鼎盛的十九世紀泰米爾神廟欣賞鮮花供奉儀式，感受多元融合的老是隆文化。"
+        },
+        {
+          "title": "皇家春耕大典（五月上旬）與衛塞節古寺燭光（2027/5/20）",
+          "scope": "nearby-cultural",
+          "detail": "親睹皇家田千年婆羅門稻作占卜盛禮，5 月 20 日晚間走訪名寺參與衛塞節繞佛祈福。"
+        }
+      ],
+      "insiderTip": "入住時別錯過欣賞巧妙融入新大樓的 1970 年原版金色尖頂與歷經搶救重現的百年手繪班加隆古柱。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "上午放晴與午後短雨交替，是高 CP 值體驗曼谷米其林美食、驕傲月遊行與溫泉水療的好時機。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "沿拉瑪一路感受繽紛多元遊行熱力，並乘空鐵無縫串聯曼谷藝術文化中心夏季新展。 回到曼谷都喜天麗酒店，駐足凝視從原歷史建築悉心搶救保存下來的班加隆手繪巨柱與壯麗水幕，致敬曼谷設計史。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷驕傲月慶典與拉瑪一路彩虹大遊行",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "東南亞最盛大的多元平權大遊行穿越暹羅百麗宮與拉差帕頌，串聯 BACC 藝術中心夏季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宏偉大廳多層瀑布庭園與典藏 1970 年手工彩繪古柱",
+          "scope": "on-property",
+          "detail": "駐足凝視從原歷史建築悉心搶救保存下來的班加隆手繪巨柱與壯麗水幕，致敬曼谷設計史。"
+        },
+        {
+          "title": "六月曼谷驕傲月慶典與緊鄰全新 Dusit Central Park 空中花園",
+          "scope": "concierge-access",
+          "detail": "輕鬆串聯拉瑪一路驕傲月活動與緊連飯店的頂級屋頂公園生活商場。"
+        },
+        {
+          "title": "六月曼谷驕傲月大遊行與 BACC 當代藝術中心特展",
+          "scope": "nearby-cultural",
+          "detail": "沿拉瑪一路感受繽紛多元遊行熱力，並乘空鐵無縫串聯曼谷藝術文化中心夏季新展。"
+        }
+      ],
+      "insiderTip": "六月綠季強烈推薦加選 39 樓行政俱樂部房型，坐擁超高空倫披尼湖景與全日輕食香檳禮遇。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "規律午後陣雨過後常現震撼紫紅晚霞，俯瞰城市中央公園天際線格外迷人。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "見證寺廟守夏供燭古禮，七月下旬欣賞無線電路與拉差丹農大道金碧輝煌的皇家燈海。 回到曼谷都喜天麗酒店，於 André Fu 設計的溫潤水療空間深度放鬆，在雨季午後徹底洗淨旅途疲勞。",
+      "oneTimeEvents": [
+        {
+          "title": "阿薩哈布差節（三寶節）、守夏節（7/18–20）與泰皇華誕全城燈海（7/28）",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-28",
+          "note": "見證傳統佛教守夏供燭古禮，七月下旬拉差丹農與無線電路點亮璀璨皇家金輝燈飾。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "七月 Devarana Wellness 都會頌缽音療與香茅草本蒸氣",
+          "scope": "on-property",
+          "detail": "於 André Fu 設計的溫潤水療空間深度放鬆，在雨季午後徹底洗淨旅途疲勞。"
+        },
+        {
+          "title": "七月高架「綠橋」漫步串聯倫披尼與班嘉琦緹濕地森林公園",
+          "scope": "concierge-access",
+          "detail": "沿著林蔭空中步道一次走遍曼谷兩大中央公園，傍晚欣賞七月慶典點亮的璀璨街燈。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）守夏節（7/18–20）與泰皇華誕全城金輝燈海（7/28）",
+          "scope": "nearby-cultural",
+          "detail": "見證寺廟守夏供燭古禮，七月下旬欣賞無線電路與拉差丹農大道金碧輝煌的皇家燈海。"
+        }
+      ],
+      "insiderTip": "七月午後遇雨最推薦預約 Devarana Wellness 頌缽音療與草藥球按摩，洗去都市奔波疲憊。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕潤綠季偶有急驟熱帶雷雨，重心轉往市區美術館、星級餐桌與室內都會養生最從容。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "全城飄散致敬母愛的茉莉清香，雨季午後最適合慢逛湯姆生柚木故居與當代藝術館。 回到曼谷都喜天麗酒店，八月升級行政禮遇，高空俯瞰雨霧繚繞的中央公園湖色並享精緻午茶與傍晚暢飲。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國詩麗吉王太后誕辰暨母親節慶典",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "全城飄散致敬母愛的潔白茉莉花香，各大頂級飯店同步推出茉莉花午茶與泰絲文化展覽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "39 樓行政俱樂部酒廊：全天候雲霧倫披尼全景與香檳",
+          "scope": "on-property",
+          "detail": "八月升級行政禮遇，高空俯瞰雨霧繚繞的中央公園湖色並享精緻午茶與傍晚暢飲。"
+        },
+        {
+          "title": "八月全程地鐵不淋雨：直達暹羅博物館與老城藝文圈",
+          "scope": "concierge-access",
+          "detail": "善用樓下 MRT 藍線零淋雨暢遊暹羅博物館、大皇宮與三養文青書屋咖啡館。"
+        },
+        {
+          "title": "泰國母親節（2027/8/12）與湯姆生泰絲博物館深遊",
+          "scope": "nearby-cultural",
+          "detail": "全城飄散致敬母愛的茉莉清香，雨季午後最適合慢逛湯姆生柚木故居與當代藝術館。"
+        }
+      ],
+      "insiderTip": "八月清晨推薦從倫披尼東北角走上高架「綠橋步道」，一路漫步至壯觀的班嘉琦緹濕地森林公園。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "曼谷全年降雨高峰期、傍晚道路易塞，善用空鐵地鐵與館內星級餐飲即可優雅避雨。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "世界級芭蕾與交響樂團輪番登台，全城頂級飯店同步推出搶破頭的中秋手工月餅。 回到曼谷都喜天麗酒店，曼谷最多雨的九月坐享樓下直通空鐵地鐵站優勢，館內更有 Cannubi 等多間星級餐廳輪番款待。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷國際舞蹈音樂節與頂級手工月餅季",
+          "startDate": "2027-09-05",
+          "endDate": "2027-10-15",
+          "note": "世界級芭蕾舞團、歌劇院與交響樂團輪番登台泰國文化中心，同期全城五星飯店限量月餅開賣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月限定都喜手工月餅與全室內空鐵地鐵零淋雨動線",
+          "scope": "on-property",
+          "detail": "曼谷最多雨的九月坐享樓下直通空鐵地鐵站優勢，館內更有 Cannubi 等多間星級餐廳輪番款待。"
+        },
+        {
+          "title": "九月地鐵藍線直通泰國文化中心國際舞蹈音樂節",
+          "scope": "concierge-access",
+          "detail": "徹底無視九月豪雨尖峰塞車，搭藍線數站直達曼谷年度國際芭蕾與交響樂盛演。"
+        },
+        {
+          "title": "曼谷國際舞蹈音樂節與傳奇飯店限量手工月餅季",
+          "scope": "nearby-cultural",
+          "detail": "世界級芭蕾與交響樂團輪番登台，全城頂級飯店同步推出搶破頭的中秋手工月餅。"
+        }
+      ],
+      "insiderTip": "九月初務必提前向 Dusit Gourmet 預購招牌手工月餅，每年皆是曼谷在地人搶購名品。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "十月中旬過後雨勢明顯轉緩，清爽北風初臨，正式點燃曼谷當代藝術與節慶旺季。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "唐人街九日黃旗素食盛會與十月揭幕的曼谷藝術雙年展同步登場，文化張力滿分。 回到曼谷都喜天麗酒店，融合義式頂級時蔬工藝與道地泰式古法，為九皇齋節呈現雅緻多層次的無肉饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷九皇齋節（耀華力路素食盛典）與秋季藝廊展季",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "耀華力路唐人街高掛黃旗展開為期九天的九皇齋節（2027/9/30–10/8）創意蔬食饗宴與宮廟儀式，同時全城當代藝廊亦迎來秋季新展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九皇齋節 Cannubi 季節蔬食燉飯與 Pavilion 純素泰菜（9/30–10/8）",
+          "scope": "on-property",
+          "detail": "融合義式頂級時蔬工藝與道地泰式古法，為九皇齋節呈現雅緻多層次的無肉饗宴。"
+        },
+        {
+          "title": "MRT 三站直達耀華力九皇齋節素齋街頭（9/30–10/8）",
+          "scope": "concierge-access",
+          "detail": "十分鐘地下鐵直抵龍蓮寺站，輕鬆吃遍百年唐人街黃旗素食攤與老字號中式甜湯。"
+        },
+        {
+          "title": "耀華力九皇齋節（2027/9/30–10/8）與秋季當代藝廊展季季",
+          "scope": "nearby-cultural",
+          "detail": "唐人街九日黃旗素食盛會與十月揭幕的曼谷秋季當代藝術展同步登場，文化張力滿分。"
+        }
+      ],
+      "insiderTip": "9/30–10/8 九皇齋節從樓下搭 MRT 藍線僅三站即達龍蓮寺站，零塞車爽吃耀華力百年素齋。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽東北風徹底翻轉體感——清澈藍天與涼爽夜風完美迎接倫披尼公園滿月水燈節。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "與曼谷市民在倫披尼湖畔共放天然香蕉葉水燈，夜晚更可延伸欣賞昭披耶河 Vijit 光雕秀。 回到曼谷都喜天麗酒店，零距離參與曼谷市民最愛的倫披尼湖水燈盛會，隨後直上高空露台舉杯俯瞰全城燈海。",
+      "oneTimeEvents": [
+        {
+          "title": "滿月水燈節（11/13）與 Vijit 昭披耶河夜間光雕秀",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "11 月 13 日滿月夜於倫披尼湖與昭披耶河畔共放蓮花水燈，整個十一月夜晚鄭王廟與河岸更有盛大無人機光雕。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "11/13 過馬路即達倫披尼湖水燈節，再登 Spire 俯瞰滿月",
+          "scope": "on-property",
+          "detail": "零距離參與曼谷市民最愛的倫披尼湖水燈盛會，隨後直上高空露台舉杯俯瞰全城燈海。"
+        },
+        {
+          "title": "11/13 過馬路參與倫披尼水燈節，再搭四站空鐵直奔河岸光雕秀",
+          "scope": "concierge-access",
+          "detail": "一次收錄全曼谷最經典的湖畔放水燈與昭披耶河 Vijit 無人機光影大秀。"
+        },
+        {
+          "title": "11/13 倫披尼公園與班嘉琦緹森林公園滿月水燈節",
+          "scope": "nearby-cultural",
+          "detail": "與曼谷市民在倫披尼湖畔共放天然香蕉葉水燈，夜晚更可延伸欣賞昭披耶河 Vijit 光雕秀。"
+        }
+      ],
+      "insiderTip": "11 月 13 日水燈節 19:00 過街於倫披尼湖放燈後，直接登頂 Spire 高空酒吧俯瞰滿湖燭光。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "全年最完美的涼季巔峰——22°C 宜人晨氣、璀璨夕照與閃耀全城的歲末節慶燈海。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "在涼爽十二月週日黃昏免費聆聽曼谷皇家交響樂團露天演出，沉浸全城璀璨聖誕跨年燈飾。 回到曼谷都喜天麗酒店，迎著乾季涼爽夜風於高空露台舉杯香檳，零死角飽覽曼谷市中心璀璨聖誕燈飾與跨年煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "倫披尼公園週日皇家交響樂與曼谷跨年煙火大秀",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "十二月每週日傍晚倫披尼公園免費演奏皇家交響樂，月底壓軸迎來 ICONSIAM 與中央世界廣場震撼跨年煙火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月金色尖頂歲末星光派對與是隆天際線跨年煙火",
+          "scope": "on-property",
+          "detail": "迎著乾季涼爽夜風於高空露台舉杯香檳，零死角飽覽曼谷市中心璀璨聖誕燈飾與跨年煙火。"
+        },
+        {
+          "title": "十二月週日黃昏免費聆聽倫披尼公園皇家交響樂團演出",
+          "scope": "concierge-access",
+          "detail": "過馬路步入草地，迎著全年最涼爽的十二月夕陽微風享受高水準免費露天交響音樂會。"
+        },
+        {
+          "title": "十二月倫披尼公園皇家交響樂野餐音樂會與拉差帕頌燈海",
+          "scope": "nearby-cultural",
+          "detail": "在涼爽十二月週日黃昏免費聆聽曼谷皇家交響樂團露天演出，沉浸全城璀璨聖誕跨年燈飾。"
+        }
+      ],
+      "insiderTip": "十二月行程務必涵蓋週日傍晚，17:30 過馬路即可在涼風草地上免費聆聽曼谷皇家交響樂團演出。"
+    }
+  }
+}

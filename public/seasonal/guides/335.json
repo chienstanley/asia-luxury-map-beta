@@ -1,0 +1,421 @@
+{
+  "hotelId": 335,
+  "hotelName": "AZUMA FARM Koiwai",
+  "city": "Shizukuishi",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    11
+  ],
+  "annualOverview": "Opened in April 2026 across 20 acres of century-old Koiwai Farm woodlands beneath Mount Iwate, this Adrian Zecha-associated, all-inclusive retreat pairs 24 timber villas by Shiro Miura with Chef Yoshitaka Oyama's Sanriku-and-dairy farm-to-table dining, open-fire robata at Okibi, and Forest Springs SPA with private wood-fired saunas and natural hot springs. Snowy winter wellness, May's iconic lone cherry tree, August's Morioka Sansa Odori, and blazing October foliage define its finest seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, snow-blanketed Tohoku winter days (-7 to 1C, high snowfall) showcase Azuma Farm's private wood-fired forest saunas, snowshoeing, and Appi Kogen powder.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Deep winter snow silences the red-pine forest beneath Mount Iwate while guests enjoy private natural hot springs, wood-fired forest saunas, guided snowshoeing, and winter Sanriku coast seafood paired with Koiwai dairy.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Wood-Fired Forest Sauna & Natural Onsen Ritual",
+          "scope": "on-property",
+          "detail": "Alternate between crackling wood-fired sauna pavilions, crisp snow air, and steaming natural mineral baths beneath Mount Iwate."
+        },
+        {
+          "title": "Guided Snowshoeing & Appi Kogen Powder Skiing",
+          "scope": "concierge-access",
+          "detail": "Trek silent winter trails right from your villa or take a private transfer to Appi Kogen's dry Tohoku powder."
+        },
+        {
+          "title": "Iwate Terroir Dinner & Tankaku Wagyu by Chef Yoshitaka Oyama",
+          "scope": "on-property",
+          "detail": "Savor Sanriku kichiji fish, Tankaku wagyu, and tableside Koiwai artisanal cheeses with omakase sake pairings."
+        }
+      ],
+      "insiderTip": "Request Forest Villas 12 or 13 for the clearest unobstructed views of snowcapped Mount Iwate, and use the hotel's complimentary 30-minute shuttle from Morioka Station."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sub-zero powdery winter weather (-7 to 2C, high snowfall) sustains deep snowshoeing trails, Five-Elements spa rituals, and crisp starry skies.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Deep Tohoku snowpack frames Koiwai's century-old barns while the Forest Springs SPA offers 90- and 120-minute horsehair-brushing and warm-stone massages right inside your villa or sauna pavilion.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "In-Villa Five-Elements Signature Massage at Forest Springs SPA",
+          "scope": "on-property",
+          "detail": "Unwind without stepping into the cold with gentle horsehair brushing, warm stones, and tailored bodywork."
+        },
+        {
+          "title": "Open-Fire Robata Dinner at Okibi",
+          "scope": "on-property",
+          "detail": "Gather around live flames for charcoal-seared Iwate meats, winter root vegetables, and aged local sakes."
+        }
+      ],
+      "insiderTip": "Horseback riding is closed during winter months (operating April-June and October-early November); embrace snowshoeing, skiing, and wood-fired saunas instead."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, brightening late-winter days (-3 to 7C, moderate snow/rain) offer quiet off-season serenity and sunny spring skiing at Appi Kogen.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Longer daylight hours illuminate snowcapped Mount Iwate while Morioka's historic kissaten coffeehouses and Nanbu ironware workshops remain peacefully uncrowded.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morioka Kissaten Coffee & Nanbu Tekki Craft Excursion",
+          "scope": "concierge-access",
+          "detail": "Spend an afternoon in Morioka exploring century-old cast-iron foundries and retro jazz coffeehouses."
+        },
+        {
+          "title": "Grilled Koiwai Caciocavallo European Breakfast",
+          "scope": "on-property",
+          "detail": "Start bright snowy mornings with sizzling farm-fresh caciocavallo cheese and local roaster pour-over coffee."
+        }
+      ],
+      "insiderTip": "March delivers tranquil availability and softer shoulder demand while still holding snow on Mount Iwate."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, awakening spring days (2 to 14C, moderate rain) reopen horseback riding and build toward Koiwai's legendary lone cherry tree bloom in late April.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Horseback riding resumes in April as valley snow recedes, culminating in late April when Morioka's Rock-Splitting Cherry Tree and Koiwai Farm's iconic Ipponzakura (lone cherry tree) begin to bloom.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Koiwai Farm Ipponzakura Lone Cherry Tree Sunrise Walk",
+          "scope": "nearby-cultural",
+          "detail": "Photograph the century-old solitary Edohigan cherry tree blooming in emerald pasture framed by snowcapped Mount Iwate."
+        },
+        {
+          "title": "Spring Horseback Riding Across Koiwai Pastures",
+          "scope": "on-property",
+          "detail": "Ride across awakening century-old farmlands during the April-June equestrian window."
+        }
+      ],
+      "insiderTip": "Time an April visit for the final week (April 25-30) to catch the start of Koiwai's famous lone cherry tree bloom."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny highland days (8 to 20C, low rain) showcase peak Ipponzakura cherry blossoms in early May, emerald meadows, and horseback riding.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early May brings peak bloom at Koiwai Farm's Ipponzakura lone cherry tree, followed by radiant emerald shinryoku pastures, fresh Iwate mountain vegetables, and prime horseback riding.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Tendai-ji Temple & Craft Immersion Excursion",
+          "scope": "concierge-access",
+          "detail": "Join Azuma Farm's signature guided cultural excursion into Iwate's ancient lacquerware and temple heritage."
+        },
+        {
+          "title": "Spring Sanriku Seafood & Mountain Vegetable Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged Tohoku sansai, Sanriku scallops, and Koiwai dairy with sommelier-curated sake pairings."
+        }
+      ],
+      "insiderTip": "Book early May (Golden Week / peak sakura) months ahead; mid-to-late May offers equally stunning emerald meadows with far fewer visitors."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly pleasant days (13 to 24C, moderate rain) see lighter rains than southern Japan, with lush green pastures and final spring horseback riding.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Northern Tohoku's milder June brings blooming pasture wildflowers, the historic Chagu Chagu Umakko horse parade in neighboring Takizawa (second Saturday of June), and crisp evening wood-fired saunas.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chagu Chagu Umakko Traditional Horse Parade",
+          "scope": "nearby-cultural",
+          "detail": "Witness 100 brightly adorned farm horses marching with jingling bells from Takizawa to Morioka."
+        },
+        {
+          "title": "Final Spring-Window Horseback Ride & Sauna",
+          "scope": "on-property",
+          "detail": "Enjoy June's final weeks of equestrian riding before the summer pause, followed by a private forest sauna."
+        }
+      ],
+      "insiderTip": "June is a serene value window for escaping Tokyo's heavy monsoon humidity in cool Iwate woodlands."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy highland days (18 to 27C, high rain) stay refreshingly cooler than Tokyo, with peak summer Sanriku sea urchin and dark starry skies.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Sanriku Coast summer sea urchin (uni) and Koiwai Farm's sweet summer berries peak at dinner while remote Shizukuishi skies glow with the Milky Way on clear nights.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Sanriku Uni & Berry Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in sweet coastal sea urchin, grilled Tankaku wagyu, and tableside summer berry tarts."
+        },
+        {
+          "title": "Inky-Sky Stargazing From Your Forest Villa",
+          "scope": "on-property",
+          "detail": "Step outside after dinner to admire brilliant constellations far from city light pollution."
+        }
+      ],
+      "insiderTip": "Note that horseback riding pauses July through September due to summer warmth; focus on Mount Iwate hiking, lake kayaking, and culinary excursions."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant, breezy summer days (19 to 28C, moderate rain) host Morioka's exuberant Sansa Odori taiko festival alongside cool woodland nights.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Morioka Sansa Odori (August 1-4)—the world's largest taiko drum parade with over 10,000 drummers and dancers—energizes nearby Morioka, followed by breezy highland evenings at Koiwai.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morioka Sansa Odori Taiko Festival Excursion (Aug 1-4)",
+          "scope": "concierge-access",
+          "detail": "Take a 30-minute transfer into Morioka for thunderous evening taiko parades before returning to forest silence."
+        },
+        {
+          "title": "Cool-Air Hike on Hachimantai & Mount Iwate Foothills",
+          "scope": "concierge-access",
+          "detail": "Explore alpine wetlands and volcanic vistas in refreshing northern Tohoku air."
+        }
+      ],
+      "insiderTip": "Book August 1-4 stays well in advance for Sansa Odori, and enjoy the all-inclusive wine and sake pairings after festival evenings."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (14 to 23C, moderate rain) usher in Iwate's famous autumn apple, grape, and wild mushroom harvests.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Handwoven grapevine baskets in each villa brim with newly harvested Iwate apples while autumn salmon, wild mushrooms, and early foliage touch Mount Iwate's upper slopes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Iwate Harvest Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Tohoku mushrooms, autumn coastal fish, and aged Masuizumi sake with local cheeses."
+        },
+        {
+          "title": "Hachimantai Aspite Line Early-Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Drive high into the volcanic plateau in late September to catch Japan's earliest autumn color."
+        }
+      ],
+      "insiderTip": "Late September offers tranquil villa availability and crisp 14C nights ideal for wood-fired forest saunas."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Brisk, sunny autumn days (7 to 17C, low rain) ignite Mount Iwate and Koiwai's red-pine woods in blazing crimson and gold while horseback riding resumes.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak koyo foliage sweeps across Mount Iwate, Hachimantai, and Koiwai Farm's century-old woodlands throughout October, coinciding with the return of autumn horseback riding and matsutake mushrooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn-Foliage Horseback Ride Across Koiwai Farm",
+          "scope": "on-property",
+          "detail": "Ride through golden meadows and crimson forest edges beneath snow-dusted Mount Iwate."
+        },
+        {
+          "title": "Autumn Matsutake & Tankaku Wagyu Feast",
+          "scope": "on-property",
+          "detail": "Celebrate Iwate's peak gastronomic month with fragrant wild mushrooms and live-fire robata at Okibi."
+        },
+        {
+          "title": "Crisp Foliage Soak in Your Private Forest Onsen",
+          "scope": "on-property",
+          "detail": "Sink into steaming mineral water framed by falling autumn leaves."
+        }
+      ],
+      "insiderTip": "Book October stays 4-6 months ahead—the overlap of peak Tohoku foliage and autumn horseback riding is Azuma Farm's signature season."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (1 to 10C, moderate rain/snow) sees autumn leaves gone and horseback riding close in early November before deep snow arrives.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early November catches final lingering pasture color before bare pines and early snow flurries shift the estate into pure winter wellness mode.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Pre-Winter Forest Springs SPA & Wood-Fired Sauna",
+          "scope": "on-property",
+          "detail": "Retreat from brisk November chill into warm cedar interiors, steaming baths, and bespoke Five-Elements massages."
+        },
+        {
+          "title": "Early-Winter Robata & Sake Tasting at Okibi",
+          "scope": "on-property",
+          "detail": "Enjoy warming hearthside Iwate cuisine in hushed off-season privacy."
+        }
+      ],
+      "insiderTip": "Skip mid-to-late November if you want foliage or deep snow sports; winter tires become essential on Iwate roads this month."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Snowy, festive early-winter days (-4 to 4C, high snowfall) blanket the 20-acre farm in fresh white and launch Appi Kogen's ski season.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Fresh December snow transforms Koiwai's red-pine forest into a tranquil winter sanctuary as Appi Kogen opens its slopes and festive farm-to-table dinners warm the central lodge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Snow Forest Sauna & Natural Onsen Immersion",
+          "scope": "on-property",
+          "detail": "Watch silent December snow fall around your private wood-fired sauna pavilion."
+        },
+        {
+          "title": "Festive Iwate Winter Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve with Sanriku winter seafood, Tankaku wagyu, and celebratory sakes."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays early, and use the complimentary Morioka Station shuttle to avoid snowy rural driving."
+    }
+  }
+}

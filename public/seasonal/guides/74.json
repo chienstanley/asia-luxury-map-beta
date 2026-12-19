@@ -1,0 +1,417 @@
+{
+  "hotelId": 74,
+  "hotelName": "Arcana Izu",
+  "city": "Izu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A Michelin-Key, 16-suite luxury auberge nestled along the rushing Kano River in Yugashima, Arcana Izu pairs open-air private onsen baths in every suite with theatrical 'Emotional French' cuisine crafted from Izu's forests and bays. Its lush valley setting peaks during spring blossoms and fiery autumn foliage, while humid summer rains create a secluded, misty sanctuary.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny valley air (0 to 9°C, low rain) is ideal for riverside open-air onsen soaking and rich winter French gastronomy with very low crowds.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Arcana's open-kitchen counter restaurant showcases winter Suruga Bay seafood, Izu citrus, and Amagi game meats (gibier) paired with cellar-aged French wines. The Kano River flows briskly beneath steaming private cypress baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Open-Kitchen Emotional French Dinner",
+          "scope": "on-property",
+          "detail": "Watch chefs plate intricate winter Izu-French courses live at the sleek riverside counter."
+        },
+        {
+          "title": "Riverside Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in natural Yugashima hot spring water while listening to the Kano River rush past."
+        },
+        {
+          "title": "Joren Falls Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit the dramatic 25-meter basalt waterfall and nearby spring-fed wasabi terraces 10 minutes away."
+        }
+      ],
+      "insiderTip": "Note that Arcana Izu is adults-oriented and intentionally omits TVs and clocks; bring a good book for slow winter afternoons."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, dry days (1 to 10°C, low rain) combine serene riverside bathing with easy access to the Izu Peninsula's early Kawazu cherry blossoms.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Just 35 minutes south, Kawazu's 8,000 early-blooming sakura burst into deep pink from mid-February. Back at Arcana, winter truffles, sweet root vegetables, and local venison anchor the French tasting menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kawazu Cherry Blossom Day Trip",
+          "scope": "nearby-cultural",
+          "detail": "Drive south over Amagi Pass to see Japan's earliest major cherry blossom festival."
+        },
+        {
+          "title": "Private Suite Spa & Onsen Afternoon",
+          "scope": "on-property",
+          "detail": "Pair a soothing in-suite aromatherapy massage with a long soak overlooking the quiet forest."
+        }
+      ],
+      "insiderTip": "Online reservations open 3 months in advance, while phone/email bookings open 6 months ahead—email early for February Kawazu-sakura weekends."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild temperatures (4 to 14°C, moderate rain) and emerging spring forest greens make March a tranquil, gastronomy-focused sweet spot before April peak.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Spring bamboo shoots, wild herbs, and Suruga Bay sakura shrimp inspire vibrant new French tasting courses. Mild mornings invite unhurried riverfront breakfasts featuring freshly baked pastries and local produce.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Izu-French Tasting & Wine Pairing",
+          "scope": "on-property",
+          "detail": "Experience delicate spring herbs, fresh wasabi, and Suruga Bay seafood prepared with French technique."
+        },
+        {
+          "title": "Amagi Old Tunnel & Forest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk the historic stone tunnel and mossy cedar trails made famous by Yasunari Kawabata's 'The Izu Dancer'."
+        }
+      ],
+      "insiderTip": "Request a River View Suite for the most immersive sightlines and soothing sound of the Kano River from your open-air bath."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Comfortable spring weather (8 to 18°C, moderate rain) brings blooming mountain cherry trees along the Kano River and vibrant seasonal French cuisine.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Wild mountain cherry blossoms dot the Yugashima valley and nearby Shuzenji in early-to-mid April. Arcana's riverside dining room opens wide to the fresh spring breeze.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Riverside Breakfast Picnic & Pastries",
+          "scope": "on-property",
+          "detail": "Start the morning with Arcana's signature multi-course French breakfast overlooking blooming forest slopes."
+        },
+        {
+          "title": "Shuzenji Sakura & Bamboo Path Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 20-minute drive north to stroll Shuzenji's cherry-lined Katsura River."
+        }
+      ],
+      "insiderTip": "Take the Shinkansen to Mishima, transfer to the Izu-Hakone Railway to Shuzenji, and take a 20-minute taxi to Arcana."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brilliant emerald greenery and mild temperatures (13 to 22°C, moderate rain) create a lush forest sanctuary once Golden Week traffic clears.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Amagi mountains glow with fresh May greenery (shinryoku), and the Kano River runs crystal-clear for early sweetfish season. Outdoor deck lounging and open-air bathing feel effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Verdant Forest Deck Bathing",
+          "scope": "on-property",
+          "detail": "Soak surrounded by a wall of vibrant May greenery and birdsong along the river."
+        },
+        {
+          "title": "Izu Wasabi Terrace Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore Yugashima's spring-fed stone wasabi terraces at the peak of spring foliage."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5); mid-May weekdays offer maximum privacy and easy dining reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy rainy-season downpours (16 to 24°C, high rain) dampen outdoor excursions, though Yugashima's famous Genji firefly festival illuminates June nights.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "Yugashima's Deai-bashi bridge—minutes from Arcana—hosts the Amagi Firefly Festival in early-to-mid June, when thousands of Genji fireflies dance over the Kano River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Amagi Firefly Viewing at Deai-bashi",
+          "scope": "nearby-cultural",
+          "detail": "Walk to the nearby river confluence after dinner to witness glowing June fireflies."
+        },
+        {
+          "title": "Misty Rain-Forest Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Relax under the covered bath deck watching rain-drenched foliage and rising river mist."
+        }
+      ],
+      "insiderTip": "Bring waterproof shoes if planning to walk to the firefly viewing areas along the damp riverside trails."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "High humidity and lingering summer rains (20 to 28°C, high rain) make midday exploring muggy, though the shaded river valley stays noticeably cooler than Tokyo.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer French menus highlight sweet Kano River ayu (sweetfish), chilled local vegetable consommés, and bright Izu seafood paired with crisp white wines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Ayu & Suruga Bay French Dinner",
+          "scope": "on-property",
+          "detail": "Savor refreshing summer French courses crafted from river sweetfish and local produce."
+        },
+        {
+          "title": "Shaded Waterfall Cooling Walk",
+          "scope": "nearby-cultural",
+          "detail": "Feel the cool mist of Joren Falls on a warm July morning."
+        }
+      ],
+      "insiderTip": "Keep terrace screens closed at dusk to prevent summer river insects from gathering near suite lights."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Peak summer heat (21 to 29°C, high rain), Obon holiday traffic, and typhoon risk limit daytime comfort, making this strictly an indoor-outdoor forest hideaway.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Lush forest canopy and rushing river waters provide natural cooling in Yugashima. Evenings bring starry skies and leisurely multi-course French dinners.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Starlit Riverside Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind in your private bath after sunset as cool mountain air descends the valley."
+        },
+        {
+          "title": "Sommelier Champagne & Summer Tasting",
+          "scope": "on-property",
+          "detail": "Pair vibrant summer Izu ingredients with chilled Champagne at the open kitchen counter."
+        }
+      ],
+      "insiderTip": "Because Arcana Izu has only 16 suites, book August Obon dates 6 months ahead via email."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak typhoon season brings heavy rain risk (18 to 25°C, high rain), though quieter occupancy and early autumn mushrooms reward flexible gastronomy travelers.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "As temperatures cool in late September, Arcana's kitchen transitions to early autumn mushrooms, figs, and richer sauces alongside Izu's reopening spiny lobster season.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn French Degustation",
+          "scope": "on-property",
+          "detail": "Enjoy the shift to autumn forest mushrooms and freshly caught Izu spiny lobster."
+        },
+        {
+          "title": "Slow-Paced Spa & Reading Stay",
+          "scope": "on-property",
+          "detail": "Disconnect completely in your TV-free riverside suite during quiet September weekdays."
+        }
+      ],
+      "insiderTip": "Check Izu weather advisories 3 days ahead, as heavy typhoon rains can temporarily swell the Kano River."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable autumn air (12 to 20°C, moderate rain) delivers peak autumn gastronomy and ideal open-air bathing before November's foliage rush.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "October brings peak autumn ingredients—Izu spiny lobster, wild mushrooms, chestnuts, and Amagi game—into Arcana's open kitchen. Cool evenings make steaming riverside baths irresistible.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Harvest Counter Dinner",
+          "scope": "on-property",
+          "detail": "Watch chefs prepare peak-season Izu spiny lobster and autumn mushrooms with Burgundy pairings."
+        },
+        {
+          "title": "Amagi Forest Hiking",
+          "scope": "nearby-cultural",
+          "detail": "Explore crisp cedar trails around the historic Amagi Pass in mild autumn weather."
+        }
+      ],
+      "insiderTip": "October offers the best balance of prime autumn cuisine, crisp onsen weather, and uncrowded Izu roads."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Fiery red and gold maples and dry, cool days (7 to 16°C, low rain) transform the Kano River valley into a breathtaking autumn canvas.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crimson maples blaze along the Kano River and at nearby Shuzenji Nature Park (mid-November to early December). Arcana's glass-walled dining room and open-air baths frame vivid autumn colors.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Riverside Soak",
+          "scope": "on-property",
+          "detail": "Soak in hot spring water while red and gold maple leaves drift down the Kano River."
+        },
+        {
+          "title": "Shuzenji Momiji Forest Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes north to walk among 1,000 blazing crimson maples."
+        }
+      ],
+      "insiderTip": "Book 6 months ahead by email for mid-to-late November, and stay midweek to avoid weekend traffic on Route 414."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny early-winter days (2 to 11°C, low rain) catch late-lingering maples in the first week and offer festive French dining in a hushed forest setting.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "Early December retains late autumn foliage along the sheltered riverbanks before settling into crisp winter stillness. Festive December menus spotlight winter seafood, truffles, and celebratory wines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Winter French Degustation",
+          "scope": "on-property",
+          "detail": "Celebrate the season with winter Suruga Bay seafood, truffles, and curated French vintages."
+        },
+        {
+          "title": "Crisp Morning Onsen & Breakfast",
+          "scope": "on-property",
+          "detail": "Warm up in your steaming open-air bath before a leisurely riverside French breakfast."
+        }
+      ],
+      "insiderTip": "Early-to-mid December is a serene, high-value window before holiday rates surge in the final week of the year."
+    }
+  }
+}

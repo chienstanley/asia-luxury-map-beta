@@ -1,0 +1,486 @@
+{
+  "hotelId": 226,
+  "hotelName": "Sanso Murata",
+  "city": "Yufuin",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "One of Yufuin's legendary 'Big Three' ryokans, Sanso Murata occupies a tranquil forested hillside in the Torigoe district with 12 standalone villas crafted from relocated historic farmhouses, each featuring its own private natural hot spring. Anchored by the iconic Tan's Bar, Artegio art-and-music museum, théomurata chocolatier, and Fushoan soba, it shines during autumn foliage, winter onsen season, and spring blossoms.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-2–7°C) with occasional snow dustings create an atmospheric setting for private villa onsen and fireside vinyl at Tan's Bar.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Snow occasionally dusts the thatched-and-tiled roofs of Sanso Murata's relocated kominka villas. Winter Oita kaiseki highlights Bungo beef, winter root vegetables, and hotpots, while evenings revolve around vintage 1930s Western Electric speakers inside Tan's Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "Selected Works of Sumitomo Collection",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 50 minutes east."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Whisky & Vintage Audio at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Warm up beside the hearth listening to classical and jazz records on museum-grade 1930s Western Electric speakers."
+        },
+        {
+          "title": "Private Villa Natural Hot-Spring Soak",
+          "scope": "on-property",
+          "detail": "Enjoy 24-hour free-flowing Yufuin mineral water in complete privacy—especially atmospheric when snow drifts past the cedar eaves."
+        },
+        {
+          "title": "Handmade Soba Lunch at Fushoan",
+          "scope": "on-property",
+          "detail": "Savor freshly milled buckwheat soba and duck broth inside the ryokan's acclaimed on-site soba house."
+        }
+      ],
+      "insiderTip": "Note that Sanso Murata has no communal public bath—every villa has its own private onsen—and winter tires are required if driving up the Torigoe hillside in January."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (-1–9°C) pairs Yufuin's quietest month with unhurried art browsing at Artegio and chocolate tastings at théomurata.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Quiet February afternoons highlight Sanso Murata's cultural enclave: browse music-inspired contemporary art at neighboring Artegio Museum, sample artisanal Japanese-ingredient chocolates at théomurata, and savor B-speak's famous P-roll cake at Tan's Bar.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Artisanal Chocolate Tasting at théomurata",
+          "scope": "on-property",
+          "detail": "Celebrate Valentine's season with hand-crafted tea-leaf and yuzu chocolates made right on the estate."
+        },
+        {
+          "title": "Afternoon at Artegio Art & Music Museum",
+          "scope": "on-property",
+          "detail": "Stay indoors on brisk winter afternoons exploring works by John Cage and contemporary Japanese artists."
+        },
+        {
+          "title": "B-speak P-Roll & Coffee at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Skip the downtown bakery queues by enjoying the famed sponge roll inside Tan's Bar's antique-wood salon."
+        }
+      ],
+      "insiderTip": "February is the easiest month to book specific historic villas like 'Kyo' or 'So' without booking half a year ahead."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 2–14°C days with moderate rain bring early spring mountain vegetables to the kaiseki table and late-March cherry blossoms in the valley.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March awakens pink cherry blossoms and bright yellow rapeseed along the Oita River ten minutes downhill. In the kitchen, tender bamboo shoots, wild mountain herbs (sansai), and spring Bungo Channel sea bream debut.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Oita Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged spring mountain vegetables and charcoal-grilled Bungo beef in private dining elegance."
+        },
+        {
+          "title": "Late-March Sakura Walk Along the Oita River",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi downhill to stroll beneath cherry trees and yellow rapeseed framing Mt. Yufu."
+        },
+        {
+          "title": "Open-Air Villa Bathing in Crisp Spring Air",
+          "scope": "on-property",
+          "detail": "Soak beneath waking forest buds as birdsong returns to the Torigoe hillside."
+        }
+      ],
+      "insiderTip": "Request a villa with a spacious open-air rotenburo (such as 'Raku' or 'Ki') to enjoy lengthening spring twilight."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–19°C weather delivers peak early-April cherry blossoms in Yufuin while the secluded Torigoe hillside stays whisper-quiet.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings full-bloom cherry blossoms to Lake Kinrin and Yufuin's valley. While Yunotsubo Street fills with day-trippers, Sanso Murata's wooded hillside remains a hushed sanctuary of antique architecture and fine music.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Take an early taxi at 7:00 AM to see blossoms mirrored in calm lakeside waters before tour buses arrive."
+        },
+        {
+          "title": "Cold Soba & Tempura Lunch at Fushoan",
+          "scope": "on-property",
+          "detail": "Enjoy crisp spring-vegetable tempura and handmade buckwheat noodles overlooking the wooded garden."
+        },
+        {
+          "title": "Afternoon Vinyl & Tea at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Retreat uphill during midday town congestion for quiet coffee and P-roll cake."
+        }
+      ],
+      "insiderTip": "Book April stays 5 to 6 months ahead and avoid April 29–May 5 (Golden Week), when Yufuin's narrow roads back up."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–23°C days after Golden Week (May 5) turn the wooded Torigoe estate luminous emerald green.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After Golden Week clears on May 6, fresh-green maples (shinryoku) canopy the ryokan's stone pathways and dark-timber kominka villas. Mild 20°C days invite scenic drives across the nearby Yamanami Highway.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shinryoku Forest Walk Across the Murata Estate",
+          "scope": "on-property",
+          "detail": "Stroll between Artegio, théomurata, and Fushoan beneath luminous fresh-green maple leaves."
+        },
+        {
+          "title": "Scenic Drive Across the Yamanami Highway",
+          "scope": "nearby-cultural",
+          "detail": "Explore the emerald Kuju Highlands 30 minutes south in crisp May sunshine."
+        },
+        {
+          "title": "Evening Cocktails at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Unwind with Japanese whisky and seasonal fruit cocktails after dinner."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for serene hillside occupancy and ideal walking weather."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (16–25°C) with heavy Kyushu tsuyu rain limits mountain views, though misty moss and Tan's Bar acoustics shine.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Heavy June rain turns the dark-timber kominka villas and mossy garden paths deeply atmospheric. Listening to classical records at Tan's Bar and soaking in sheltered private onsen turn monsoon afternoons into a meditative retreat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Private Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Listen to steady rain on cedar eaves while soaking in steaming natural mineral water."
+        },
+        {
+          "title": "Rainy-Day Art & Music Immersion at Artegio",
+          "scope": "on-property",
+          "detail": "Spend wet afternoons indoors exploring contemporary art and curated listening rooms."
+        },
+        {
+          "title": "Dusk Firefly Spotting in Yufuin",
+          "scope": "nearby-cultural",
+          "detail": "Ask staff for nearby rural stream spots where fireflies glow after warm June showers."
+        }
+      ],
+      "insiderTip": "June is a quiet value window if you want an indoor-focused art, music, and onsen staycation."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (20–29°C) with early-month rain and forest insects can limit outdoor lounging, though shaded villas stay cooler than Fukuoka.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Dense hillside forest shades Sanso Murata's dark-wood villas during humid July afternoons. Summer kaiseki highlights Bungo Channel sweetfish (ayu), chilled Oita vegetables, and refreshing citrus accents.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chilled Zaru Soba at Fushoan",
+          "scope": "on-property",
+          "detail": "Cool down at midday with freshly milled cold buckwheat noodles and crisp summer tempura."
+        },
+        {
+          "title": "Summer Oita Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor seasonal river fish and chilled dashi courses in cool, timber-lined privacy."
+        },
+        {
+          "title": "Twilight Private Onsen in Highland Breezes",
+          "scope": "on-property",
+          "detail": "Wait until sunset to soak outdoors as Yufuin's mountain air cools."
+        }
+      ],
+      "insiderTip": "Keep villa screen doors closed at dusk in July and August to keep forest beetles and mosquitoes outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 21–30°C highland days feel noticeably fresher than lowland Kyushu, paired with late August's Yufuin Film Festival.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Elevated above the lowland heat, Sanso Murata's shaded hillside offers a refined August escape. Late August brings the independent Yufuin Film Festival to town, pairing well with evenings at Artegio and Tan's Bar.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yufuin Film Festival Screenings",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi into town in late August for independent Japanese cinema."
+        },
+        {
+          "title": "Iced Coffee & Chocolates at Tan's Bar & théomurata",
+          "scope": "on-property",
+          "detail": "Wait out midday sun indoors amid museum-grade antiques and vintage acoustics."
+        },
+        {
+          "title": "Starlit Private Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy refreshing 21°C highland nights from your villa's secluded bath."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts in August and keep train or rental-car schedules flexible."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 16–26°C days carry early-month typhoon risk, but late September brings crisp air and early autumn menus.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer humidity breaks in late September, Oita's aromatic green kabosu citrus, figs, and early autumn mushrooms arrive on the kaiseki menu. Thinner crowds make exploring Artegio and downtown galleries effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Oita Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste kabosu-scented broths, autumn mushrooms, and Bungo beef in serene privacy."
+        },
+        {
+          "title": "Late-Afternoon Music Session at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Unwind during passing September showers with hand-dripped coffee and classical records."
+        },
+        {
+          "title": "Quiet Morning at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Take a short taxi down to the lake as the first autumn morning mist returns."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier villa choice, and calmer town streets."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 10–20°C weather with low rainfall delivers prime morning mist, golden highlands, and autumn Oita gastronomy.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October mornings blanket the Yufuin basin below in glowing asagiri mist while golden pampas grass shimmers on Mt. Yufu. New-harvest buckwheat (shin-soba) arrives at Fushoan alongside rich autumn kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "New-Harvest Shin-Soba Lunch at Fushoan",
+          "scope": "on-property",
+          "detail": "Taste fragrant freshly harvested autumn buckwheat noodles milled on-site."
+        },
+        {
+          "title": "Autumn Kaiseki & Kyushu Wine Pairing",
+          "scope": "on-property",
+          "detail": "Savor matsutake mushrooms, chestnuts, and Oita Bungo beef in your historic villa."
+        },
+        {
+          "title": "Sagiridai Observatory & Dawn Mist Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes up to Sagiridai for panoramic views of Mt. Yufu and mist-filled valleys."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead, and note that Artegio Museum's cafe typically closes on Wednesdays and Thursdays."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 4–15°C days ignite Sanso Murata's wooded hillside and Lake Kinrin in peak crimson foliage.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November is Sanso Murata's visual peak: blazing scarlet maples contrast dramatically against the dark-timber kominka villas and mossy stone paths. Crisp air elevates evening whisky at Tan's Bar and steaming private onsen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Onsen Under Crimson Maples",
+          "scope": "on-property",
+          "detail": "Soak in free-flowing hot-spring water while scarlet leaves drift across your secluded villa garden."
+        },
+        {
+          "title": "Dawn Foliage & Mist Excursion to Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Head downhill at 6:30 AM to see crimson maples mirrored through rising lake steam before crowds arrive."
+        },
+        {
+          "title": "Fireside Evening at Tan's Bar",
+          "scope": "on-property",
+          "detail": "Sip aged Japanese single malt to warm analog sound after crisp twilight walks."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November villas 6 to 9 months ahead—with only 12 rooms, Sanso Murata sells out rapidly for autumn foliage."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 0–9°C weather pairs snow-dusted cedar hills with cozy hearthside dining and serene pre-New Year onsen.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Frosty December mornings bring thick mist to the valley below and occasional early snow to the Torigoe hills. Festive winter chocolates at théomurata, warm soba at Fushoan, and traditional toshikoshi soba on December 31 round out the year.",
+      "oneTimeEvents": [
+        {
+          "title": "Selected Works of Sumitomo Collection",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 50 minutes east."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Holiday Chocolate & Gift Shopping at théomurata",
+          "scope": "on-property",
+          "detail": "Pick up limited-edition winter bonbons and tea-leaf chocolates right on the estate."
+        },
+        {
+          "title": "Steaming Private Onsen & Winter Kaiseki",
+          "scope": "on-property",
+          "detail": "Contrast freezing mountain air with piping-hot natural mineral water and hearty Oita winter fare."
+        },
+        {
+          "title": "Year-End Toshikoshi Soba at Fushoan",
+          "scope": "on-property",
+          "detail": "Celebrate December with handmade buckwheat noodles in warm dashi broth."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) is a quiet luxury sweet spot before New Year's week surcharges; confirm winter-tire needs if self-driving."
+    }
+  }
+}

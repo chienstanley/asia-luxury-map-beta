@@ -1,0 +1,480 @@
+{
+  "hotelId": 16,
+  "hotelName": "Fairmont Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Occupying floors 35–43 of BLUE FRONT SHIBAURA TOWER S on Tokyo's waterfront, Fairmont's Japan debut pairs panoramic Tokyo Bay and Tokyo Tower views with an indoor-outdoor infinity pool, Fairmont Gold Lounge, and seven culinary venues led by 43rd-floor DRIFTWOOD BAR & GRILL, hidden vinyl bar OFF RECORD, and Vue Mer. Its sky-high terraces peak in crisp spring and autumn, while dry winter skies deliver razor-sharp bay and Mt. Fuji clarity.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver sparkling Tokyo Bay and Tokyo Tower views, peaceful waterfront walks to Hamarikyu Gardens, and calm winter rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames crystal-clear views of Rainbow Bridge, Tokyo Bay, and Tokyo Tower from the 35th-floor Vue Mer lounge and 43rd-floor DRIFTWOOD BAR & GRILL. Hamarikyu Gardens (10 minutes north) welcomes New Year visitors with traditional falconry demonstrations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "43rd-Floor Dinner & Vinyl Lounge at DRIFTWOOD & OFF RECORD",
+          "scope": "on-property",
+          "detail": "Pair wood-fired Wagyu at DRIFTWOOD BAR & GRILL with late-night vinyl and cocktails inside hidden OFF RECORD."
+        },
+        {
+          "title": "Skyline Infinity Pool & Sauna Circuit",
+          "scope": "on-property",
+          "detail": "Swim in the sleek indoor infinity pool and warm up in the thermal sauna overlooking Tokyo Bay."
+        },
+        {
+          "title": "Hamarikyu Gardens Winter Stroll & Tea House",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north to sip matcha on a tidal pond island surrounded by Edo-period pines."
+        }
+      ],
+      "insiderTip": "Book a Fairmont Gold Room for dedicated lounge check-in, breakfast, afternoon tea, and evening cocktails overlooking the bay."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer crisp bay visibility, early rapeseed and plum blossoms at Hamarikyu Gardens, and uncrowded Sunday Brunch with the DIY Gin Lab.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hamarikyu Gardens' vast field of bright yellow nanohana (rapeseed) blossoms begins blooming in late February, while DRIFTWOOD BAR & GRILL hosts its lively Sunday Brunch with a DIY Gin Lab.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Fairmont Sunday Brunch & DIY Gin Lab",
+          "scope": "on-property",
+          "detail": "Spend a leisurely Sunday 43 floors up customizing botanical gins alongside sweeping Tokyo Tower views."
+        },
+        {
+          "title": "Sushi at Migiwa or Teppanyaki at Totsuji",
+          "scope": "on-property",
+          "detail": "Experience intimate winter Japanese dining on the 35th–36th floors."
+        }
+      ],
+      "insiderTip": "Take advantage of the winter 'Stay Longer, Enjoy More' promotion (through March 31, 2027) for USD 50 nightly hotel credit."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) reopen comfortable outdoor terrace cocktails on the 43rd floor alongside blooming cherry trees at Shiba Park and Hamarikyu Gardens.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings blooming sakura to nearby Zojoji Temple, Shiba Park, and Hamarikyu Gardens (all within 10–15 minutes), while the 43rd-floor DRIFTWOOD terrace welcomes golden-hour aperitifs.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zojoji Temple & Shiba Park Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 15 minutes northwest to photograph cherry blossoms framing historic temple roofs and Tokyo Tower."
+        },
+        {
+          "title": "French & Japanese Afternoon Tea at Vue Mer",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal spring pastries 35 floors above Tokyo Bay in the sunlit lobby lounge."
+        }
+      ],
+      "insiderTip": "Request a Tokyo Tower View room on the upper floors to watch spring dusk illuminate the red-and-white tower."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura along Tokyo's waterfront canals and breezy outdoor relaxation on the 43rd-floor terrace and outdoor pool deck.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mild April breezes make the outdoor relaxation pool, 43rd-floor DRIFTWOOD terrace, and water-bus cruises from nearby Hinode Pier (5 minutes away) to Asakusa's cherry-lined Sumida River effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sumida River Sakura Water-Bus from Hinode Pier",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to Hinode Pier to cruise up the Sumida River beneath blooming sakura embankments."
+        },
+        {
+          "title": "43rd-Floor Terrace Cocktails & Bartenders' Lab",
+          "scope": "on-property",
+          "detail": "Drift from the open-air terrace into LAB for experimental seasonal cocktails overlooking Tokyo Bay."
+        }
+      ],
+      "insiderTip": "Book April stays 3 to 4 months ahead; Fairmont Tokyo's proximity to Haneda Airport (15 minutes via Tokyo Monorail from nearby Hamamatsucho) makes arrival seamless."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy waterfront weather (16 to 24°C, moderate rain) makes wood-fired dining at Kiln & Tonic and outdoor pool lounging effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh May greenery blankets Shibaura's waterfront promenades and Hamarikyu Gardens, while mild bay breezes keep the 43rd-floor terrace comfortable all evening.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Wood-Fired Brasserie Dinner at Kiln & Tonic",
+          "scope": "on-property",
+          "detail": "Enjoy artisanal wood-fired pizzas and coastal brasserie plates on the 35th floor."
+        },
+        {
+          "title": "Outdoor Relaxation Pool & Jacuzzi Afternoon",
+          "scope": "on-property",
+          "detail": "Soak in the breezy outdoor jacuzzi overlooking Shibaura's canals and Tokyo Bay."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm infinity-pool hours and easy dining reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) limit outdoor terrace and pool use, favoring the indoor infinity pool, spa, and vinyl bar OFF RECORD.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rain clouds drift dramatically across Tokyo Bay past the 35th–43rd floor windows, turning OFF RECORD's analog sound sanctuary and the Fairmont Spa into an atmospheric rainy-day retreat.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Fairmont Spa & Infinity Pool",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon swimming indoors above Tokyo Bay before a bespoke spa treatment."
+        },
+        {
+          "title": "Analog Vinyl Sanctuary at OFF RECORD",
+          "scope": "on-property",
+          "detail": "Tuck into the hidden 43rd-floor record bar for curated vinyl and rare spirits."
+        }
+      ],
+      "insiderTip": "Use the Stay 3 Pay 2 or Fourth Night Free promotions during quiet June weekdays for exceptional five-star value."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though Vue Mer's signature summer Peach Afternoon Teas and evening bay breezes shine.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Vue Mer celebrates peak Japanese summer fruit with dual French- and Japanese-style Peach Afternoon Teas and Peach Parfaits from July through mid-September.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Peach Afternoon Tea at Vue Mer",
+          "scope": "on-property",
+          "detail": "Cool down 35 floors up with seasonal Japanese peach pastries and panoramic bay views."
+        },
+        {
+          "title": "Evening Bay-Breeze Drinks at DRIFTWOOD",
+          "scope": "on-property",
+          "detail": "Catch cool waterfront breezes on the 43rd-floor terrace after sunset."
+        }
+      ],
+      "insiderTip": "Use taxis from BLUE FRONT SHIBAURA during midday July heat rather than walking to Hamamatsucho Station."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 35th–43rd floors into a cool waterfront sanctuary.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer thunderstorms and fireworks over Tokyo Bay create dramatic sky-high views from bay-facing rooms, while Fairmont Gold Lounge offers all-day air-conditioned comfort.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Fairmont Gold Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled drinks, light bites, and sweeping bay panoramas."
+        },
+        {
+          "title": "Tokyo Bay Dinner Cruise from Takeshiba",
+          "scope": "nearby-cultural",
+          "detail": "Board an evening yakatabune or luxury cruiser 5 minutes away to catch cool bay breezes."
+        }
+      ],
+      "insiderTip": "Book a Bay View room in August for sparkling waterfront panoramas and dramatic summer sunset clouds."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit 43rd-floor terrace reliability, though autumn dining menus and museum shows begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, Vue Mer transitions to autumn harvest afternoon teas while DRIFTWOOD and Migiwa introduce early-autumn Japanese seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Omakase at Migiwa",
+          "scope": "on-property",
+          "detail": "Savor seasonal Edomae sushi in an intimate, rain-sheltered 35th-floor setting."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on wet September afternoons."
+        }
+      ],
+      "insiderTip": "Keep outdoor 43rd-floor terrace plans flexible in September; indoor DRIFTWOOD and OFF RECORD offer seamless backup."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 43rd-floor terrace evenings, Hamarikyu Gardens walks, and Tokyo Bay cruises effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Shibaura's waterfront and Hamarikyu Gardens' blooming autumn cosmos fields, while Tokyo Tower switches back to warm orange lighting directly ahead.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "43rd-Floor Terrace Sunset & Wagyu Grill",
+          "scope": "on-property",
+          "detail": "Watch autumn twilight turn Tokyo Tower warm orange from DRIFTWOOD BAR & GRILL."
+        },
+        {
+          "title": "Hamarikyu Gardens Autumn Cosmos Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes north to see pink and white cosmos flowers framed by skyscrapers."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for both leisure and MICE travel in Minato-ku."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples at Shiba Park and Hamarikyu Gardens with crisp bay clarity and early holiday ambiance.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crimson maples and golden ginkgos frame Zojoji Temple and Hamarikyu Gardens, while dry skies deliver razor-sharp views across Rainbow Bridge and Odaiba from the 35th–43rd floors.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shiba Park & Hamarikyu Foliage Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Explore two of Tokyo's finest autumn gardens within a 15-minute walk of Shibaura."
+        },
+        {
+          "title": "Teppanyaki Dinner at Totsuji",
+          "scope": "on-property",
+          "detail": "Indulge in peak autumn Japanese beef and seafood overlooking the crisp evening bay."
+        }
+      ],
+      "insiderTip": "Request a high-floor Tokyo Tower View suite in November for glowing autumn sunsets and sparkling waterfront lights."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring Fairmont Tokyo's 'Timeless Celebration' holiday afternoon teas, Festive Brunch at DRIFTWOOD, and crisp bay views.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Vue Mer hosts its 'Timeless Celebration' holiday lineup featuring two Christmas-inspired afternoon teas and artisanal holiday cakes, while DRIFTWOOD serves Festive Brunch overlooking sparkling Tokyo Tower.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Timeless Celebration Afternoon Tea at Vue Mer",
+          "scope": "on-property",
+          "detail": "Celebrate December 35 floors up with festive French and Japanese holiday sweets."
+        },
+        {
+          "title": "Festive Brunch & Cocktails at DRIFTWOOD",
+          "scope": "on-property",
+          "detail": "Toast the holiday season with panoramic winter views of Tokyo Tower and Rainbow Bridge."
+        }
+      ],
+      "insiderTip": "Book before December 22, 2026 to take advantage of the 'A Touch of Christmas' offer with JPY 10,000–50,000 in hotel credit."
+    }
+  }
+}

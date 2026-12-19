@@ -1,0 +1,472 @@
+{
+  "hotelId": 90,
+  "hotelName": "ENOWA Yufu",
+  "city": "Yufuin",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "A two-Michelin-Key botanical retreat tucked into a forested hillside above Yufuin, ENOWA Yufu pairs 19 minimalist villas and rooms—each with its own natural hot-spring bath—with JIMGU, one of Kyushu's most celebrated farm-to-table restaurants. Its secluded mountain setting shines during autumn mist, winter root-vegetable season, and spring blossoms, while summer offers a cooler upland escape from lowland Kyushu heat.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-2–7°C) with occasional snow create peak winter-vegetable gastronomy at JIMGU and atmospheric steaming private onsen.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Snow frequently dusts the surrounding cedar hills and Mt. Yufu, while Yufuin's iconic winter morning mist (asagiri) rises off Lake Kinrin. Winter is JIMGU's proudest culinary season, showcasing frost-sweetened root vegetables harvested from the resort's own organic farm alongside Oita Bungo beef and game.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Botanical Tasting Dinner at JIMGU",
+          "scope": "on-property",
+          "detail": "Savor the kitchen's peak season featuring frost-sweetened farm vegetables, the signature floral bouquet course, and Oita meats."
+        },
+        {
+          "title": "Private Open-Air Onsen in Snow-Dusted Air",
+          "scope": "on-property",
+          "detail": "Soak in free-flowing natural hot-spring water on your villa terrace while steam curls into freezing mountain air."
+        },
+        {
+          "title": "Dawn Mist Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute morning transfer to watch warm spring water meet sub-zero air in thick golden mist."
+        }
+      ],
+      "insiderTip": "If driving into Yufuin in January or February, winter tires or chains are essential for icy mountain passes—otherwise use the resort's complimentary shuttle from Yufuin Station."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (-1–9°C) pairs Yufuin's quietest month with unhurried private onsen soaking and winter harvest menus.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Yufuin settles into its hushed off-season rhythm, with crisp sunny mornings revealing snow-streaked Mt. Yufu. Inside ENOWA, fireside check-ins at The Library, complimentary minibar aperitifs, and warm botanical courses anchor slow, restorative days.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided ENOWA Organic Farm Tour",
+          "scope": "on-property",
+          "detail": "Walk the soil-regenerative hillside farm with staff to see winter brassicas and herbs before tasting them at dinner."
+        },
+        {
+          "title": "Afternoon Reading & Tea at The Library",
+          "scope": "on-property",
+          "detail": "Unwind on brisk winter afternoons with curated design books, Kyushu teas, and valley views."
+        },
+        {
+          "title": "Quiet Art Walk at COMICO ART MUSEUM YUFUIN",
+          "scope": "nearby-cultural",
+          "detail": "Visit Kengo Kuma's charred-cedar museum in town without peak-season crowds."
+        }
+      ],
+      "insiderTip": "Because there are no walkable restaurants around ENOWA's secluded hillside, book both dinner and breakfast on-property for every night of your stay."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, warming days (2–14°C) with moderate rain bring early spring sprouts to the organic farm and late-March cherry blossoms along the Oita River.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Late March awakens pink cherry blossoms and bright yellow rapeseed (nanohana) along the Oita River against Mt. Yufu's twin peaks. At JIMGU, tender spring bamboo shoots, wild herbs, and edible flowers transform the farm-to-table tasting menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Harvest Dinner at JIMGU",
+          "scope": "on-property",
+          "detail": "Taste Yufuin's first wild mountain herbs, asparagus, and spring botanicals harvested hours earlier."
+        },
+        {
+          "title": "Oita River Sakura & Nanohana Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk the flat riverbank path in late March to photograph pink blossoms, yellow rapeseed, and Mt. Yufu."
+        },
+        {
+          "title": "Yufuin no Mori Scenic Train Arrival",
+          "scope": "nearby-cultural",
+          "detail": "Arrive from Hakata aboard Kyushu's iconic emerald-green resort train as mountain valleys turn spring green."
+        }
+      ],
+      "insiderTip": "Request a Hilltop Sky Pavilion or Villa with an outdoor rotenburo for unobstructed views across the waking spring valley."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–19°C weather delivers peak early-April cherry blossoms in Yufuin while ENOWA's hillside stays blissfully serene.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Yufuin's higher elevation delays peak sakura into the first half of April, creating a second-chance blossom window after Fukuoka. Warm days invite open-air villa soaking and vibrant spring botanicals at JIMGU.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Botanical Farm & Foraging Walk",
+          "scope": "on-property",
+          "detail": "Stroll the blooming hillside beds in crisp 16°C sunshine as spring greens reach peak vitality."
+        },
+        {
+          "title": "Dawn Sakura & Mist Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Arrive before 8:00 AM to see cherry trees mirrored in calm lakeside waters before day-trippers pack Yunotsubo Street."
+        },
+        {
+          "title": "Terrace Breakfast & Private Onsen",
+          "scope": "on-property",
+          "detail": "Enjoy freshly baked breads and farm-egg dishes after a morning soak in crisp spring air."
+        }
+      ],
+      "insiderTip": "Book April stays 4 to 6 months ahead and avoid April 29–May 5 (Golden Week), when Yufuin's narrow town roads jam."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–23°C days shine after Golden Week (May 5) with lush green mountains and ideal Mt. Yufu hiking.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Following Golden Week crowds, Yufuin's basin turns luminous emerald green (shinryoku) and Mt. Yufu's climbing season opens in earnest. Early summer berries, young greens, and Oita seafood brighten JIMGU's tasting menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mt. Yufu Morning Ridge Hike",
+          "scope": "nearby-cultural",
+          "detail": "Climb the 'Bungo Fuji' trailhead 15 minutes away in clear May weather for sweeping views over Beppu Bay and the Kuju range."
+        },
+        {
+          "title": "Post-Hike Private Onsen & Botanical Sauna",
+          "scope": "on-property",
+          "detail": "Soothe tired muscles in your villa's mineral-rich hot spring surrounded by fresh green foliage."
+        },
+        {
+          "title": "Early-Summer Farm-to-Table Dinner at JIMGU",
+          "scope": "on-property",
+          "detail": "Celebrate May's abundance of tender farm produce and Bungo Channel seafood."
+        }
+      ],
+      "insiderTip": "As temperatures warm in May, keep villa terrace doors closed at dusk to prevent mountain insects from entering."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 16–25°C weather with heavy Kyushu tsuyu monsoon downpours limits mountain views, though lush mist and fireflies reward indoor stays.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Heavy June rain saturates Yufuin's cedar forests and swells mountain streams where wild fireflies (hotaru) glow on humid evenings. Inside ENOWA, mist drifting past floor-to-ceiling windows turns private onsen soaking into a meditative ritual.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Private Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain on cedar leaves while soaking in sheltered mineral-rich hot-spring water."
+        },
+        {
+          "title": "Evening Firefly Spotting Along Yufuin Streams",
+          "scope": "nearby-cultural",
+          "detail": "Ask staff for nearby creek spots where fireflies flicker after warm June showers."
+        },
+        {
+          "title": "Slow-Paced Culinary Retreat at JIMGU",
+          "scope": "on-property",
+          "detail": "Lean into a rain-sheltered gastronomic stay featuring summer herbs and Oita fish."
+        }
+      ],
+      "insiderTip": "Pack slip-on waterproof shoes for walking between villas and the dining pavilion during heavy June showers."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (20–29°C) with heavy early-month rain and mountain insects can disrupt outdoor lounging, though nights stay cooler than Fukuoka.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "While early July carries tail-end tsuyu rain, Yufuin's 450-meter elevation keeps evenings noticeably fresher than lowland Kyushu cities. JIMGU's summer menu bursts with sun-ripened heirloom tomatoes, corn, and chilled botanical broths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "High-Summer Harvest Dinner at JIMGU",
+          "scope": "on-property",
+          "detail": "Savor vibrant summer nightshades, herbs, and chilled courses harvested straight from the resort's hillside."
+        },
+        {
+          "title": "Twilight Onsen Soak in Cool Mountain Air",
+          "scope": "on-property",
+          "detail": "Enjoy Yufuin's refreshing post-sunset breezes from your private open-air bath."
+        },
+        {
+          "title": "Day Drive Across the Yamanami Highway",
+          "scope": "nearby-cultural",
+          "detail": "Drive 30 minutes south into the cool Kuju Highlands for sweeping volcanic grasslands."
+        }
+      ],
+      "insiderTip": "Use the provided insect repellent and keep screen doors shut at night—forested mountain villas attract beetles and moths in midsummer."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 21–30°C days with cooler highland breezes make Yufuin a refreshing escape from 35°C lowland Kyushu, though typhoon risk persists.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Unlike sweltering lowland cities, Yufuin's highland air feels genuinely restorative in August. Late August brings the beloved Yufuin Film Festival—Japan's oldest independent film festival—infusing the quiet spa town with cinema culture.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yufuin Film Festival Screenings",
+          "scope": "nearby-cultural",
+          "detail": "In late August, attend independent Japanese film screenings and director talks in town."
+        },
+        {
+          "title": "Breezy Highland Onsen & Complimentary Bar",
+          "scope": "on-property",
+          "detail": "Unwind on your shaded villa deck with chilled Oita kabosu citrus drinks and cool mountain air."
+        },
+        {
+          "title": "Summer Botanical Tasting at JIMGU",
+          "scope": "on-property",
+          "detail": "Experience peak summer farm produce transformed into light, artistic plates."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts in August—JR Yufuin no Mori trains can pause during heavy storms, so keep highway-bus or private-car backups in mind."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 16–26°C days carry early-month typhoon risk, but late September brings crisp air and early autumn mist.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer humidity breaks in mid-to-late September, early morning mist (asagiri) begins returning to the Yufuin basin. Oita's prized green kabosu citrus, figs, and early autumn mushrooms debut at JIMGU.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kabosu & Harvest Menu at JIMGU",
+          "scope": "on-property",
+          "detail": "Taste Oita's iconic aromatic green kabosu citrus paired with early autumn farm produce."
+        },
+        {
+          "title": "Quiet Afternoon at Yufuin Stained Glass & Craft Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Browse Yufuin's independent ceramics and woodworking studios without autumn-peak crowds."
+        },
+        {
+          "title": "Evening Private Onsen Under Clearing Autumn Skies",
+          "scope": "on-property",
+          "detail": "Soak beneath crisp late-September stars as cooler nights return to the hills."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier villa availability, and softer rates before foliage season."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 10–20°C days with low rain bring dramatic dawn basin mist, golden pampas grass, and prime farm-to-table dining.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "October is prime morning-mist (asagiri) season: cool nights and warm days blanket the Yufuin valley in glowing fog at sunrise, visible from ENOWA's hillside. Silver susuki pampas grass shimmers along the slopes of Mt. Yufu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Mist Viewing from Your Villa Terrace",
+          "scope": "on-property",
+          "detail": "Watch golden morning mist engulf the Yufuin basin below while soaking in your private hot spring."
+        },
+        {
+          "title": "Autumn Harvest Tasting at JIMGU",
+          "scope": "on-property",
+          "detail": "Savor roasted chestnuts, autumn roots, and Kyushu game paired with Japanese wines."
+        },
+        {
+          "title": "Scenic Drive Through Sagiridai & Kuju Highlands",
+          "scope": "nearby-cultural",
+          "detail": "Stop at Sagiridai Observatory 10 minutes away for panoramic views of Mt. Yufu and golden autumn grasslands."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead, and pack a warm layer for 10°C sunrise walks."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 4–15°C days ignite Mt. Yufu's flanks and Lake Kinrin in peak crimson foliage alongside dreamy dawn mist.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November is Yufuin's visual pinnacle: scarlet maples frame Lake Kinrin's steaming dawn mist and line the forested lanes leading up to ENOWA. Crisp air makes alternating between private onsen soaking and JIMGU's hearth-warmed dining unforgettable.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Mist & Crimson Foliage at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at 6:30 AM to see scarlet maples reflected through rising steam on the lake before tour buses arrive."
+        },
+        {
+          "title": "Peak-Autumn Botanical Dinner at JIMGU",
+          "scope": "on-property",
+          "detail": "Indulge in late-autumn root vegetables, wild mushrooms, and Oita Bungo beef."
+        },
+        {
+          "title": "Twilight Private Onsen Amid Turning Foliage",
+          "scope": "on-property",
+          "detail": "Soak in steaming mineral water as crisp November chill settles over the hills."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November villas 6 to 9 months ahead, as Yufuin's foliage peaks slightly earlier than Kyoto."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 0–9°C weather pairs snow-dusted Mt. Yufu views with JIMGU's celebrated winter-vegetable cuisine and quiet onsen.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early winter frost sweetens ENOWA's farm vegetables to peak flavor, while snow occasionally dusts Mt. Yufu's twin summits. Quiet pre-New Year weeks offer serene onsen soaking before festive year-end gatherings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter-Vegetable Tasting Menu at JIMGU",
+          "scope": "on-property",
+          "detail": "Experience the chef's favorite culinary season with frost-sweetened roots, truffles, and Oita beef."
+        },
+        {
+          "title": "Steaming Private Onsen & Fireplace Lounge",
+          "scope": "on-property",
+          "detail": "Contrast freezing December mountain air with steaming natural hot-spring baths."
+        },
+        {
+          "title": "Winter Dawn Mist at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Step out early on clear frosty mornings for the thickest mist of the year."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) is a quiet luxury sweet spot with low crowds and winter-peak cuisine; check road conditions for early snow."
+    }
+  }
+}

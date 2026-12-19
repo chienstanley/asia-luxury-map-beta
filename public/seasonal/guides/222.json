@@ -1,0 +1,472 @@
+{
+  "hotelId": 222,
+  "hotelName": "Ryokan Shinsen",
+  "city": "Takachiho",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "Takachiho's premier luxury ryokan—situated minutes from Takachiho Shrine and Takachiho Gorge—pairs eight Main Building suites and five standalone Kamuroki no Shou villas (with private gardens and cypress rotenburo) with Kyoto-style kaiseki featuring award-winning Takachiho beef. Its sommelier-okami's Champagne and wine pairings shine year-round, especially during November foliage and winter Yokagura season.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-1–9°C) with low rain pair sacred winter Yokagura dances with sommelier-curated Kyoto kaiseki and steaming cypress baths.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After Hatsumode visits to neighboring Takachiho Shrine (3 minutes away), winter brings Takachiho's sacred all-night Yokagura village dances. Back at Ryokan Shinsen, the sommelier-landlady pairs vintage Champagne and fine wines with winter Kyoto-style kaiseki and tender Takachiho wagyu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kyoto-Style Kaiseki & Sommelier-Okami Wine Pairing",
+          "scope": "on-property",
+          "detail": "Dine in a private storehouse-inspired room on award-winning Takachiho beef paired personally by the sommelier landlady."
+        },
+        {
+          "title": "Private Cypress Rotenburo in Kamuroki no Shou",
+          "scope": "on-property",
+          "detail": "Soak in your detached annex villa's fragrant hinoki open-air bath overlooking a tranquil winter garden."
+        },
+        {
+          "title": "Takachiho Shrine Nightly Kagura Performance",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes at 8:00 PM to witness sacred masked dances recounting Japan's creation myths."
+        }
+      ],
+      "insiderTip": "Book one of the five detached Kamuroki no Shou annex villas ('Tsukuyomi', 'Manyo', or 'Waraku') for private gardens, floor heating, and cypress rotenburo."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (0–11°C) pairs Takachiho's quietest month with unhurried shrine visits and effortless annex villa bookings.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early February concludes the winter Yokagura season, leaving Takachiho's ancient cedar shrines and basalt gorge remarkably hushed. Ryokan Shinsen's heated floors, fragrant cypress baths, and refined Kyoto-style winter courses create an intimate sanctuary.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Quiet Morning at Amanoiwato Shrine & Cave",
+          "scope": "nearby-cultural",
+          "detail": "Drive 15 minutes east to explore the mystical riverside cavern in near-total winter solitude."
+        },
+        {
+          "title": "Afternoon Tea & Yukata Relaxation",
+          "scope": "on-property",
+          "detail": "Unwind in your spacious 80–100 sqm annex villa with welcome sweets and quiet garden views."
+        },
+        {
+          "title": "Takachiho Beef & Winter Root Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor seasonal Miyazaki winter delicacies paired with Burgundy or Champagne."
+        }
+      ],
+      "insiderTip": "If arriving by express bus from Kumamoto or Fukuoka, arrange Ryokan Shinsen's complimentary pickup from Takachiho Bus Center."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 4–15°C days with moderate rain bring early cherry blossoms to Takachiho Gorge and crisp mornings for open-air cypress soaking.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Late March awakens pink cherry blossoms along Takachiho Gorge's basalt cliffs and the open-top Amaterasu Super Cart bridge. In Shinsen's kitchen, spring mountain vegetables and tender bamboo shoots elevate the Kyoto-style kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rowboat Excursion Beneath Manai Falls",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute drive to row beneath the 17-meter waterfall as early spring blossoms open."
+        },
+        {
+          "title": "Spring Kyoto-Style Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste Miyazaki spring herbs, bamboo shoots, and Takachiho wagyu paired with crisp Champagne."
+        },
+        {
+          "title": "Amaterasu Open-Air Super Cart Ride",
+          "scope": "nearby-cultural",
+          "detail": "Cross Japan's highest railway bridge 105 meters above the waking spring valley."
+        }
+      ],
+      "insiderTip": "Book Takachiho Gorge rowboats online exactly two weeks ahead at 9:00 AM JST, and check in right at 2:00 PM to maximize your annex villa."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 8–20°C weather delivers peak cherry blossoms around Takachiho Shrine and reliable emerald-water gorge rowing.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Early April drapes neighboring Takachiho Shrine and the volcanic cliffs of Takachiho Gorge in blooming sakura. Returning from daytime blossom sightseeing to Kamuroki no Shou's private cypress rotenburo feels deeply restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Walk Along Takachiho Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Arrive 5 minutes away at 7:00 AM to enjoy cherry blossoms and emerald waters before tour groups arrive."
+        },
+        {
+          "title": "Evening Kagura & Post-Show Champagne",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to Takachiho Shrine's 8:00 PM masked dance before returning to your private garden."
+        },
+        {
+          "title": "Private Cypress Rotenburo Under Spring Skies",
+          "scope": "on-property",
+          "detail": "Soak in fragrant hinoki wood surrounded by waking spring garden foliage."
+        }
+      ],
+      "insiderTip": "Book April annex villas 5 to 6 months ahead and avoid April 29–May 5 (Golden Week) congestion."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny 13–24°C days after Golden Week (May 5) showcase luminous emerald gorge foliage and ideal outdoor touring.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May turns Takachiho Gorge's steep walls luminous fresh green (shinryoku), contrasting vividly with Manai Falls. Warm 22°C days invite leisurely shrine walks and chilled white-wine pairings at dinner.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shinryoku Rowboat Ride in Takachiho Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Paddle beneath glowing fresh-green maples and volcanic columns in crisp May sunshine."
+        },
+        {
+          "title": "Early-Summer Kaiseki & Chilled Wine Pairing",
+          "scope": "on-property",
+          "detail": "Savor tender Takachiho beef and seasonal mountain produce curated by the sommelier-okami."
+        },
+        {
+          "title": "Morning Walk Beneath Takachiho Shrine's Ancient Cedars",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to stand beneath 800-year-old Chichibu cedars glowing in spring light."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for emerald gorge water, reliable boat access, and calm village streets."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 17–25°C weather with heavy Kyushu tsuyu downpours frequently pauses Takachiho Gorge rowboats due to high river levels.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Heavy June rain swells the Gokase River—often halting gorge rowboats for safety—while turning Manai Falls thunderous and saturating Kamuroki no Shou's private moss gardens in rich green.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rain-Watched Private Cypress Rotenburo",
+          "scope": "on-property",
+          "detail": "Listen to steady monsoon rain on garden foliage from your sheltered annex bath."
+        },
+        {
+          "title": "Gastronomic Kaiseki & Champagne Retreat",
+          "scope": "on-property",
+          "detail": "Make Ryokan Shinsen's celebrated kitchen and cellar the centerpiece of a slow rainy stay."
+        },
+        {
+          "title": "Misty Morning at Amanoiwato Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Visit the mythical riverside cave wrapped in dramatic monsoon mist with almost no crowds."
+        }
+      ],
+      "insiderTip": "Confirm Takachiho Gorge boat status each morning during June's rainy season, and lean into Ryokan Shinsen's dining and private gardens."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (21–29°C) with early-month rain and potential boat pauses makes daytime touring unpredictable, though night illuminations begin.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late July launches Takachiho Gorge's summer evening illuminations around Manai Falls. Indoors, Shinsen's air-conditioned dining rooms serve chilled Kyoto-style summer courses and crisp Champagne.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Takachiho Gorge Summer Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the gorge promenade after dinner in late July to see Manai Falls dramatically lit."
+        },
+        {
+          "title": "Chilled Summer Kaiseki & Champagne",
+          "scope": "on-property",
+          "detail": "Cool down in private dining elegance with summer Miyazaki produce and chilled bubbly."
+        },
+        {
+          "title": "Nagashi Somen Cold Noodles by the Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Try Takachiho's famous bamboo-flume flowing noodles at midday."
+        }
+      ],
+      "insiderTip": "Keep garden doors closed at dusk in July and August to keep summer forest insects outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 22–30°C days with shaded canyon walks and nightly waterfall illuminations shine, though typhoon risk persists.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Takachiho Gorge's shaded volcanic canyon and nightly Manai Falls illuminations create a refreshing summer evening rhythm, paired with Takachiho Shrine's 8:00 PM Kagura three minutes from the ryokan.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Illuminated Manai Falls Evening Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore the cool canyon walkway after sunset beneath spotlighted waterfalls."
+        },
+        {
+          "title": "Takachiho Shrine Nightly Kagura",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes at 8:00 PM for sacred masked dances in cooler evening air."
+        },
+        {
+          "title": "Takachiho Beef & Summer Harvest Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy Miyazaki's prized wagyu paired with chilled white wines."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon alerts in August, as heavy storms can temporarily suspend gorge rowboats and mountain buses."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 17–26°C days carry early-month typhoon risk, but late September launches Kunimigaoka's famous Sea of Clouds season.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Late September opens Kunimigaoka Lookout's Sea of Clouds (Unkai) season—echoing the spiritual sea-of-clouds concept of Shinsen's 'Kumano' and 'Hourai' annex villas. Early autumn mushrooms debut in the kitchen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Sea of Clouds at Kunimigaoka Lookout",
+          "scope": "nearby-cultural",
+          "detail": "Drive 15 minutes before dawn on clear late-September mornings to see Takachiho floating above white clouds."
+        },
+        {
+          "title": "Early-Autumn Kyoto-Style Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste early autumn mushrooms, Takachiho beef, and sommelier-paired wines."
+        },
+        {
+          "title": "Quiet Rowboat Ride in Takachiho Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy thinner shoulder-season crowds beneath Manai Falls."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier annex-villa availability, and early Sea of Clouds dawns."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny 12–21°C weather with low rainfall delivers peak Kunimigaoka Sea of Clouds odds and ideal gorge rowing.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "October delivers the highest odds of witnessing Kunimigaoka's golden Sea of Clouds at sunrise, followed by crystal-clear emerald rowing in Takachiho Gorge and peak autumn matsutake-and-wagyu kaiseki back at Shinsen.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak-Season Sea of Clouds at Kunimigaoka",
+          "scope": "nearby-cultural",
+          "detail": "Arrive 30 minutes before sunrise to watch billowing white clouds blanket the mythical valley."
+        },
+        {
+          "title": "Autumn Matsutake & Takachiho Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Pair fragrant autumn mushrooms and Miyazaki wagyu with fine Burgundy or Champagne."
+        },
+        {
+          "title": "Takachiho Gorge Rowboat Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Row beneath Manai Falls in crisp 18°C sunshine."
+        }
+      ],
+      "insiderTip": "Book Kamuroki no Shou annex villas 4 to 6 months ahead for October weekends."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 6–16°C days unite peak crimson foliage in Takachiho Gorge, Sea of Clouds sunrises, and the start of village Yokagura.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late November is Takachiho's crowning season: scarlet maples frame Manai Falls in Takachiho Gorge, Kunimigaoka delivers peak Sea of Clouds dawns, and Takachiho's sacred all-night village Yokagura season opens.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Crimson-Foliage Rowboat Ride in Takachiho Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Paddle through blazing scarlet and gold maples overhanging the volcanic canyon walls."
+        },
+        {
+          "title": "Opening Nights of Village Takachiho Yokagura",
+          "scope": "nearby-cultural",
+          "detail": "In late November, witness authentic all-night Shinto masked dances hosted by local mountain hamlets."
+        },
+        {
+          "title": "Autumn-Garden Cypress Rotenburo & Champagne",
+          "scope": "on-property",
+          "detail": "Soak in your private hinoki bath surrounded by turning foliage before a celebratory kaiseki dinner."
+        }
+      ],
+      "insiderTip": "Reserve mid-November annex villas 6 to 9 months ahead and book your Takachiho Gorge rowboat slot exactly 14 days prior."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 1–11°C weather pairs active winter Yokagura dances with festive Champagne-paired kaiseki and warm cypress baths.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December is peak season for Takachiho's sacred all-night village Yokagura dances held every weekend. Crisp winter air elevates Ryokan Shinsen's heated floors, steaming cypress rotenburo, and celebratory year-end Kyoto-style kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Authentic Village Takachiho Yokagura Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Bundle up on winter weekends to experience centuries-old masked Shinto dances in rural community halls."
+        },
+        {
+          "title": "Year-End Champagne & Takachiho Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate December with sommelier-paired vintage Champagne and Miyazaki's finest wagyu."
+        },
+        {
+          "title": "Steaming Cypress Rotenburo in Frosty Air",
+          "scope": "on-property",
+          "detail": "Contrast crisp December chill with fragrant hinoki soaking in your private annex garden."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) offers quiet luxury and full Yokagura access before New Year's week surcharges (Dec 31–Jan 3)."
+    }
+  }
+}

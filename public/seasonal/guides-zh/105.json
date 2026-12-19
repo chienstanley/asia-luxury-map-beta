@@ -1,0 +1,410 @@
+{
+  "hotelId": 105,
+  "hotelName": "倍樂生之家 (Benesse House)",
+  "city": "直島",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "annualOverview": "由建築大師安藤忠雄於直島打造的傳奇藝術飯店建築群——橫跨美術館（Museum）、橢圓形場（Oval）、公園（Park）與海灘（Beach）四棟住宿空間——賦予住客深夜獨享倍樂生之家美術館的專屬特權，並緊鄰地中美術館與直島新美術館。其晴朗的瀨戶內海節奏於溫和春秋步入巔峰，而 2027 年冬季大規模例行維修休館將大幅限制一、二月與三月初的參觀體驗。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "微寒海島季風（2至9°C，降雨偏低）適逢 2027 年冬季大規模例行休館：全館於 1 月 12 至 18 日休館，海灘翼與露台餐廳自 1 月 4 日休至 3 月 4 日，地中美術館亦自 1 月 12 日休館至 3 月 19 日。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "seasonal-closure",
+        "art-design"
+      ],
+      "seasonalHighlights": "倍樂生藝術場直島進行年度大規模冬季檢修：倍樂生之家飯店與美術館於 2027 年 1 月 12 至 18 日全面休館；海灘翼與露台餐廳於 1 月 4 日至 3 月 4 日休館；地中美術館則於 2027 年 1 月 12 日至 3 月 19 日休館。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "住客專屬深夜倍樂生之家美術館巡禮",
+          "scope": "on-property",
+          "detail": "於 1 月 12 至 18 日休館期外，在閉館後私密探索安藤忠雄打造的美術館展廳。"
+        },
+        {
+          "title": "美術館餐廳日本料理「一扇（Issen）」",
+          "scope": "on-property",
+          "detail": "露台餐廳冬季維修期間，於美術館翼細品瀨戶內季節會席料理。"
+        }
+      ],
+      "insiderTip": "若地中美術館、海灘翼或草間彌生戶外黃南瓜（1月12日至18日亦暫停開放）是您的必訪清單，請避開 2027 年一月。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷多風的海島冬季（2至10°C，降雨偏低）期間，地中美術館（休至3月19日）、海灘翼、露台餐廳與犬島均持續進行冬季維修休館。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "seasonal-closure",
+        "art-design"
+      ],
+      "seasonalHighlights": "雖然美術館、橢圓形場與公園翼正常營運，但多數旗艦亮點——包含地中美術館（休至3月19日）、家計畫「齒科醫生（Haisha）」（休至2月22日）、露台餐廳與犬島——皆處於休館狀態。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "直島新美術館冬日清幽參訪",
+          "scope": "nearby-cultural",
+          "detail": "免於人潮擁擠，從容探索安藤忠雄於直島最新落成、聚焦亞洲當代藝術的美術館。"
+        },
+        {
+          "title": "李禹煥美術館與山谷畫廊（Valley Gallery）散步",
+          "scope": "nearby-cultural",
+          "detail": "在寂靜冬日中感受清水模建築與戶外裝置藝術的純粹對話。"
+        }
+      ],
+      "insiderTip": "僅建議專程為極致清幽的美術館／橢圓形場住宿體驗而來、且不介意錯過地中美術館與露台餐廳的旅人於二月入住。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和早春日子（5至14°C，降雨適中）迎來 3 月 5 日露台餐廳與海灘翼重啟，以及 3 月 20 日地中美術館重新開館，月底全面恢復完整島嶼體驗。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "2027 年 3 月 5 日海灘翼與露台餐廳恢復營運，3 月 20 日地中美術館重新開館——使三月最後十天成為煥然一新的藝術朝聖黃金窗口。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地中美術館重啟後搶先參訪（3月20日後）",
+          "scope": "nearby-cultural",
+          "detail": "於冬季檢修完成後，重新體驗莫內《睡蓮》與詹姆斯・特瑞爾（James Turrell）光影空間。"
+        },
+        {
+          "title": "露台餐廳（Terrace Restaurant）法式瀨戶內美饌",
+          "scope": "on-property",
+          "detail": "3 月 5 日重新開張後，俯瞰蔚藍瀨戶內海享用精緻法式午餐。"
+        }
+      ],
+      "insiderTip": "建議將 2027 年三月行程安排在 3 月 20 日之後，確保直島所有美術館、餐廳與住宿翼皆全面開放。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "晴朗溫和的瀨戶內春日（10至19°C，降雨適中）全面開放所有美術館，並伴隨島上盛開櫻花與愜意的本村至宮浦單車騎行。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "cherry-blossom",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "直島、豐島與犬島的所有倍樂生藝術場美術館皆在柔和春光下全面開放，盛開櫻花點綴本村「家計畫」古巷與海岸單車道。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "橢圓形場（Oval）專屬單軌列車與頂樓水池日落",
+          "scope": "on-property",
+          "detail": "搭乘私人單軌列車登上安藤忠雄打造的六間客房山頂建築，靜賞瀨戶內海日落倒影。"
+        },
+        {
+          "title": "豐島美術館高速船一日跳島",
+          "scope": "nearby-cultural",
+          "detail": "清晨自宮浦港搭乘高速船前往豐島，體驗西澤立衛令人屏息的水滴混凝土空間。"
+        }
+      ],
+      "insiderTip": "倍樂生之家客房（尤其是橢圓形場與海灘翼）請務必提前 6 個月預訂，並提早線上預約地中美術館與直島新美術館的指定時段門票。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的海島氣候（15至24°C，降雨適中）在黃金週過後，最適合騎乘電動單車暢遊直島並跳島豐島與犬島。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月初黃金週延長開館過後，五月中旬平日迎來極致靜謐的陽光海岸、平穩的瀨戶內海渡輪航程與蔥鬱海濱綠意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "草間彌生黃南瓜晨曦獨享散步",
+          "scope": "on-property",
+          "detail": "清晨七點直接自海灘翼或公園翼步行出發，在毫無遊客干擾下拍攝經典海岸黃南瓜。"
+        },
+        {
+          "title": "本村「家計畫」與安藤博物館（ANDO MUSEUM）",
+          "scope": "nearby-cultural",
+          "detail": "在宜人 22°C 暖陽下騎車前往本村聚落，深入探索護王神社、南寺與角屋。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週渡輪與地中美術館搶票潮；五月中下旬平日堪稱直島最完美的時節。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "暖濕且偶有梅雨陣雨（19至26°C，降雨偏高）略微影響海岸騎車，但瀨戶內海降雨量少於本州，且美術館人潮格外清幽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨水讓安藤忠雄的清水模牆面與豐島美術館露天圓孔化為充滿生命力的感官雕塑，且遊客遠比春秋旺季稀少。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "住客專屬接駁車雨日美術館巡禮",
+          "scope": "on-property",
+          "detail": "善用倍樂生之家免費住客專車，乾爽穿梭於地中美術館、李禹煥美術館與美術館翼之間。"
+        },
+        {
+          "title": "杉本博司藝廊「時間的迴廊」品茗",
+          "scope": "on-property",
+          "detail": "於公園翼靜謐的玻璃茶室啜飲抹茶，看雨滴在瀨戶內海面漾起漣漪。"
+        }
+      ],
+      "insiderTip": "六月低住房率讓僅有 6 間客房、極為搶手的「橢圓形場（Oval）」翼容易訂到許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕的海岸氣候（23至31°C，降雨偏高）使騎車翻越直島山坡頗為吃力，但臨海客房與冷氣美術館仍能提供清涼庇護。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "悠長明亮的夏日天光照亮地中美術館詹姆斯・特瑞爾的《Open Sky》，住客亦可退守緊鄰沙灘的海灘翼消暑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地中美術館與直島新美術館沁涼藝文路線",
+          "scope": "nearby-cultural",
+          "detail": "於正午最酷熱時段沉浸在安藤忠雄打造的地下美術館，感受大地與海風的自然涼意。"
+        },
+        {
+          "title": "露台餐廳（Terrace Restaurant）日落海鮮晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰夏日海面夕陽，以冰鎮白酒佐配法式瀨戶內季節套餐。"
+        }
+      ],
+      "insiderTip": "七月正午高溫時段請多加利用倍樂生之家免費冷氣接駁巴士，避免頂著烈日騎車爬坡。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）、暑期高峰人潮與颱風風險可能影響往返宇野港與高松港的瀨戶內海渡輪。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "溫暖夏夜帶來壯麗的瀨戶內海夕陽，待一日遊旅客搭乘末班船離去後，更可深夜獨享冷氣開放的倍樂生之家美術館。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深夜倍樂生之家美術館獨享漫步",
+          "scope": "on-property",
+          "detail": "於午夜沁涼靜謐的展廳中，細賞布魯斯・瑙曼（Bruce Nauman）、理查・朗與大衛・霍克尼鉅作。"
+        },
+        {
+          "title": "直島錢湯「I♥湯」夏夜藝術泡湯",
+          "scope": "nearby-cultural",
+          "detail": "日落後前往宮浦，體驗藝術家大竹伸朗打造的奇幻藝術公共澡堂。"
+        }
+      ],
+      "insiderTip": "八月颱風預報期間，請於出發前 48 小時密切留意宇野港與高松港的渡輪停航公告。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖熱漸轉清涼的日子（21至28°C，降雨偏高）暑期人潮散去，惟颱風季偶爾短暫影響瀨戶內海高速船航行。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "雨過天青的九月天光在地中美術館莫內自然光展室中呈現澄澈秋韻，海島渡輪亦更為平靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地中美術館日落光影特別場（Open Sky）",
+          "scope": "nearby-cultural",
+          "detail": "隨著初秋暮色降臨，體驗詹姆斯・特瑞爾結合天色變幻的限定夜間光影節目。"
+        },
+        {
+          "title": "海灘翼私人陽台夕陽微醺",
+          "scope": "on-property",
+          "detail": "手執冰鎮在地葡萄酒，聆聽咫尺之外瀨戶內海的溫柔浪聲。"
+        }
+      ],
+      "insiderTip": "預訂前務必查閱倍樂生藝術場每月開館行事曆——直島多數美術館週一休館（豐島則為週二休館）。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗秋日（15至23°C，降雨適中）帶來直島全年最適合電動單車、戶外雕塑散步與豐島跳島的完美氣候。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "乾爽低濕的秋陽將瀨戶內海染成閃耀鈷藍，從草間彌生黃南瓜到山谷畫廊的所有戶外作品皆能輕鬆徒步鑑賞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "直島全日電動單車藝術巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於舒爽 21°C 暖陽下騎行串聯倍樂生之家、本村「家計畫」與直島新美術館。"
+        },
+        {
+          "title": "「一扇（Issen）」秋季瀨戶內會席",
+          "scope": "on-property",
+          "detail": "於美術館翼細品秋季瀨戶內鮮魚與香川頂級橄欖牛。"
+        }
+      ],
+      "insiderTip": "深秋是國際藝術旅人最鍾愛的季節，十月客房請務必提前 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋空（10至18°C，降雨偏低）將金色斜陽灑落安藤忠雄清水模牆面，並迎來豐島橫尾館週末限定夜間導覽。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "澄澈的十一月晴空為倍樂生之家海岸雕塑鍍上金黃光影，鄰近豐島亦於週末推出豐島橫尾館特別夜間導覽與針工場（Needle Factory）暮色體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "豐島橫尾館週末限定夜間導覽",
+          "scope": "nearby-cultural",
+          "detail": "於十一月週末入夜後，感受藝術家橫尾忠則紅玻璃展館的奇幻光影魅力。"
+        },
+        {
+          "title": "公園翼雕塑草坪晨曦散步",
+          "scope": "on-property",
+          "detail": "在萬里無雲的清冽晨光下，漫步妮基・桑法勒與華特・德・瑪利亞的戶外作品間。"
+        }
+      ],
+      "insiderTip": "推薦安排兩晚倍樂生之家連住（一晚美術館或橢圓形場翼、一晚海灘翼），一次收藏建築震撼與海濱靜謐。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的初冬（5至13°C，降雨偏低）是一月大規模休館前享受清幽直島美術館的最後良機，惟犬島 12 至 2 月休館、李禹煥美術館 2026 年 12 月 19 日休館。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "十二月是趕在一月長期維修前，一次走訪地中美術館與倍樂生之家全四翼的最後清幽窗口（請留意犬島 12 至 2 月休館，李禹煥美術館於 2026 年 12 月 19 日休館）。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地中美術館與直島新美術館冬日清幽巡禮",
+          "scope": "nearby-cultural",
+          "detail": "趁一月例行休館前，於寧靜的十二月從容細賞世界級當代藝術。"
+        },
+        {
+          "title": "露台餐廳冬夜海景法式晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰清澈星光下的瀨戶內海，細品冬日法式瀨戶內佳餚。"
+        }
+      ],
+      "insiderTip": "鎖定十二月上旬至中旬造訪，既可避開年末假期人潮，又能趕在一月跨月休館前完整參觀。"
+    }
+  }
+}

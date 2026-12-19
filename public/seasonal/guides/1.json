@@ -1,0 +1,584 @@
+{
+  "hotelId": 1,
+  "hotelName": "Aman Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Perched atop Otemachi Tower above the Imperial Palace Gardens, Aman Tokyo shifts gracefully with Japan's micro-seasons through soaring lobby ikebana, Kampo spa journeys, and harvest-driven menus at Arva and Musashi by Aman. Crisp spring cherry blossoms and autumn foliage deliver peak cultural harmony, while dry winter mornings reward guests with crystalline Mount Fuji silhouettes across the skyline.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry, and sunny weather (2°C–10°C, low rain) brings Tokyo's clearest Mount Fuji views and post-New Year calm alongside winter sumo.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "New Year opens with hatsumode shrine visits at Meiji Jingu and Kanda Myojin, followed by winter strawberries and rich cold-water Edomae seafood at Musashi by Aman. The hotel's 33rd-floor lobby reflects crisp winter light across its black basalt pool, while Aman Spa's warming Kampo treatments and deep furo soaking tubs counter the dry chill.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Sumo Tournament (Hatsu Basho)",
+          "startDate": "2027-01-10",
+          "endDate": "2027-01-24",
+          "note": "Fifteen-day New Year sumo championship at Ryogoku Kokugikan; advance tickets sell out rapidly."
+        },
+        {
+          "title": "The Tale of Genji: The Radiance of the Court",
+          "startDate": "2027-01-19",
+          "endDate": "2027-03-14",
+          "note": "Special Tokyo National Museum exhibition displaying National Treasure Tale of Genji scrolls."
+        },
+        {
+          "title": "Treasures of the Imperial Household",
+          "startDate": "2026-11-03",
+          "endDate": "2027-01-24",
+          "note": "Grand opening showcase at Sannomaru Shozokan inside the adjacent Imperial Palace East Gardens."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Omakase at Musashi by Aman",
+          "scope": "on-property",
+          "detail": "Savor peak-season winter tuna, crab, and Chef Hiroyuki Musashi's house-farmed rice along the eight-seat hinoki cypress counter."
+        },
+        {
+          "title": "Sumo Behind-the-Scenes Morning Access",
+          "scope": "concierge-access",
+          "detail": "Arrange a private visit to a Ryogoku sumo-beya training stable and the Sumo Museum through the hotel concierge."
+        },
+        {
+          "title": "Hatsumode Walk to Kanda Myojin",
+          "scope": "nearby-cultural",
+          "detail": "Join Tokyo's traditional first shrine visit of the year at nearby Kanda Myojin for good fortune and winter amazake."
+        }
+      ],
+      "insiderTip": "Book a west-facing Garden View Suite on the 38th floor for unobstructed crisp winter morning and sunset views of Mount Fuji, and note La Pâtisserie by Aman Tokyo closes January 1–3."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (3°C–11°C, low rain) offer uncrowded museum access, plum blossom groves, and serene spa retreats.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early-blooming ume (plum blossoms) scent the Imperial Palace East Gardens and Yushima Tenjin Shrine, signaling spring's approach. Setsubun bean-throwing rituals animate Senso-ji in early February, while The Lounge by Aman highlights peak Japanese strawberries in its winter afternoon tea beneath towering washi screens.",
+      "oneTimeEvents": [
+        {
+          "title": "Marunouchi Illumination 2026–2027",
+          "startDate": "2026-11-12",
+          "endDate": "2027-02-14",
+          "note": "Champagne-gold winter lights lining Marunouchi Naka-dori steps from Otemachi Tower."
+        },
+        {
+          "title": "The Tale of Genji: The Radiance of the Court",
+          "startDate": "2027-01-19",
+          "endDate": "2027-03-14",
+          "note": "Heian court manuscripts, screens, and National Treasure scrolls at Tokyo National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Seasonal Journey at Aman Spa",
+          "scope": "on-property",
+          "detail": "Unwind with a 120-minute Kampo herbal scrub, warm bath soak, and restorative massage followed by laps in the 30-meter sky pool."
+        },
+        {
+          "title": "Private In-Suite Japanese Tea Ceremony",
+          "scope": "concierge-access",
+          "detail": "Experience an intimate chado ritual hosted inside your minimalist suite with seasonal wagashi and whisked matcha."
+        },
+        {
+          "title": "Ume Viewing in Imperial Palace East Gardens",
+          "scope": "nearby-cultural",
+          "detail": "Stroll five minutes from Otemachi Tower to see over fifty varieties of fragrant plum trees blooming along historic castle walls."
+        }
+      ],
+      "insiderTip": "Because concierge response times can be slow during peak booking windows, email dining requests for Musashi by Aman and top Ginza counters at least two months before arrival."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild temperatures (6°C–14°C, moderate rain) pair early cherry blossoms with major art fairs and energetic spring programming.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ushers in sakura season along Chidorigafuchi moat and the Imperial Palace grounds, mirrored inside Aman Tokyo by dramatic cherry-branch lobby ikebana. Spring menus at Arva showcase Venetian-inspired dishes with tender bamboo shoots and wild mountain vegetables, while The Lounge introduces hanami-themed afternoon tea.",
+      "oneTimeEvents": [
+        {
+          "title": "Tokyo Marathon 2027 (20th Edition)",
+          "startDate": "2027-03-07",
+          "endDate": "2027-03-07",
+          "note": "Milestone marathon finishing near Tokyo Station with extensive Otemachi and Marunouchi road closures."
+        },
+        {
+          "title": "Art Fair Tokyo 2027",
+          "startDate": "2027-03-12",
+          "endDate": "2027-03-14",
+          "note": "Japan's premier antique-to-contemporary art fair at Tokyo International Forum; VIP preview March 11."
+        },
+        {
+          "title": "Matisse: The Poetry of Black and White",
+          "startDate": "2027-03-20",
+          "endDate": "2027-07-19",
+          "note": "Prints from the Pierre and Tana Matisse Foundation at National Museum of Western Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hanami Afternoon Tea at The Lounge by Aman",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal cherry-blossom sweets and savory bites beside floor-to-ceiling skyline windows overlooking the palace treetops."
+        },
+        {
+          "title": "Curated Art Fair Tokyo & Marunouchi Gallery Walk",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange preview access to Art Fair Tokyo and private appointments at Nihonbashi craft galleries."
+        },
+        {
+          "title": "Early-Morning Sakura Walk at Chidorigafuchi",
+          "scope": "nearby-cultural",
+          "detail": "Beat the daytime crowds with a dawn walk along the blossom-draped Imperial Palace western moat."
+        }
+      ],
+      "insiderTip": "Reserve the 11:00 AM first seating at The Lounge by Aman for the quietest afternoon tea atmosphere, and avoid car transfers around Otemachi on March 7 due to Tokyo Marathon closures."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring warmth (11°C–19°C, moderate rain) coincides with full sakura bloom, petal drifts, and peak garden beauty.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April delivers peak cherry blossom viewing and hanafubuki (blossom snowstorms) across the Imperial Palace Gardens and Ueno Park, transitioning into vibrant azaleas at Nezu Shrine by late month. On property, The Café by Aman in Otemachi Forest frames fresh spring foliage while Arva celebrates seasonal clams, white asparagus, and spring snapper.",
+      "oneTimeEvents": [
+        {
+          "title": "Matisse: The Poetry of Black and White",
+          "startDate": "2027-03-20",
+          "endDate": "2027-07-19",
+          "note": "Major print exhibition at Le Corbusier's National Museum of Western Art in Ueno."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Forest-Side Lunch at The Café by Aman",
+          "scope": "on-property",
+          "detail": "Dine on casual French-inspired seasonal courses and pastries surrounded by the verdant 3,600-square-meter Otemachi Forest at street level."
+        },
+        {
+          "title": "Private Artisan & Kimono Atelier Visit",
+          "scope": "concierge-access",
+          "detail": "Explore historic Nihonbashi textile and craft studios via bespoke introductions arranged through Aman Tokyo."
+        },
+        {
+          "title": "Bunkyo Azalea Festival at Nezu Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Wander through 3,000 blooming azalea bushes and vermilion torii gates at one of Tokyo's oldest shrines."
+        }
+      ],
+      "insiderTip": "April rates and occupancy hit annual highs; lock in Garden View Suites six to nine months ahead and request Virtuoso or preferred-partner booking benefits for daily breakfast and spa credits."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy days (15°C–23°C, moderate rain) after Golden Week bring lush greenery, grand Edo festivals, and May sumo.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "Once Golden Week concludes in early May, Tokyo enters a radiant stretch of shinryoku (fresh green leaves). Mid-May brings electric mikoshi parades during Asakusa's Sanja Matsuri and biennial Kanda Matsuri right near Otemachi, while Nezu Museum's garden bursts with irises alongside its annual display of Ogata Korin's National Treasure Irises screens.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Sumo Tournament (Natsu Basho)",
+          "startDate": "2027-05-09",
+          "endDate": "2027-05-23",
+          "note": "Summer sumo championship at Ryogoku Kokugikan; general ticket sales open April 10, 2027."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunset Cocktails with Live Koto or Shamisen",
+          "scope": "on-property",
+          "detail": "Sip Japanese craft botanical cocktails at The Lounge by Aman as traditional string music echoes beneath the 30-meter washi lantern atrium."
+        },
+        {
+          "title": "Box-Seat Sumo Excursion to Ryogoku",
+          "scope": "concierge-access",
+          "detail": "Attend the afternoon top-division bouts at Ryogoku Kokugikan with concierge-arranged seating and chankonabe dining."
+        },
+        {
+          "title": "Kanda Matsuri Procession & Nezu Museum Irises",
+          "scope": "nearby-cultural",
+          "detail": "Witness the grand Edo-period portable shrine parade passing through Otemachi and view blooming irises in Aoyama's tranquil museum garden."
+        }
+      ],
+      "insiderTip": "Avoid the first week of May (Golden Week) when domestic travel surges; mid-to-late May offers far calmer streets, lower suite rates, and ideal walking weather."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild temperatures (19°C–26°C) meet tsuyu rainy-season showers (high rain), making Aman's sky-high spa and indoor sanctuary shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June's tsuyu rains turn Tokyo's gardens into glistening showcases of blue and violet hydrangeas at Hakusan Shrine and the Imperial Palace East Gardens' iris grove. Sanno Matsuri brings courtly parades to central Tokyo in mid-June, while Aman Tokyo's misty, cloud-level views and restorative Kampo spa rituals turn rainy afternoons into serene luxury.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "30-Meter Basalt Sky Pool & Onsen Baths",
+          "scope": "on-property",
+          "detail": "Swim above rain-washed skyscrapers in the black-granite indoor pool before soaking in Aman Spa's traditional stone hot baths and steam rooms."
+        },
+        {
+          "title": "Private Rainy-Day Museum & Craft Itinerary",
+          "scope": "concierge-access",
+          "detail": "Move effortlessly by chauffeured car between private Ginza art galleries and the Mitsubishi Ichigokan Museum."
+        },
+        {
+          "title": "Hanashobu Iris Garden at Imperial Palace",
+          "scope": "nearby-cultural",
+          "detail": "Admire 84 varieties of Japanese irises blooming in the misty Ninomaru Garden just minutes from the hotel."
+        }
+      ],
+      "insiderTip": "Use Otemachi Tower's direct underground connection to five subway lines and Tokyo Station to explore Ginza and Marunouchi completely dry during heavy tsuyu downpours."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Steamy summer heat (23°C–30°C, moderate rain) tests daytime endurance, though festive fireworks and cooling spa rituals reward evening explorers.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Once rainy season lifts in mid-July, intense humidity arrives alongside Tokyo's vibrant summer traditions: Mitama Matsuri's 30,000 glowing lanterns at Yasukuni Shrine and the iconic Sumida River Fireworks in late July. Aman Spa shifts to its cooling Summer Journey with Japanese mint, hinoki, and dokudami kampo tea to soothe heat fatigue.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Cooling Summer Journey at Aman Spa",
+          "scope": "on-property",
+          "detail": "Reset with a misogi water purification, kuromoji oil inhalation, fresh hakka mint foot bath, and revitalizing bodywork."
+        },
+        {
+          "title": "Private Yakatabune River Cruise for Fireworks",
+          "scope": "concierge-access",
+          "detail": "Commission a traditional lantern-lit dinner boat along Tokyo Bay or the Sumida River to watch summer fireworks above the crowds."
+        },
+        {
+          "title": "Evening Lantern Walk at Mitama Matsuri",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath towering walls of illuminated paper lanterns at nearby Yasukuni Shrine after sunset cools the air."
+        }
+      ],
+      "insiderTip": "Schedule outdoor sightseeing before 9:30 AM or after 6:00 PM, and request an east-facing Tokyo Suite if you want panoramic views toward Tokyo Skytree and summer fireworks."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Oppressive heat and humidity (24°C–32°C, moderate rain) plus typhoon risk make August best suited for indoor luxury and culinary retreats.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "August is Tokyo's sultriest month, punctuated by Obon ancestral holidays, lively bon-odori dances, and the thunderous water-splashing Fukagawa Hachiman Festival in mid-August. High above the sweltering streets, Aman Tokyo serves chilled seasonal peaches and summer parfaits at The Lounge alongside crisp white wines and coastal Italian plates at Arva.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Harvest Dinner at Arva",
+          "scope": "on-property",
+          "detail": "Enjoy Chef Masakazu Hiraki's light Venetian-Japanese tasting menu featuring peak summer produce and chilled Franciacorta overlooking the glowing skyline."
+        },
+        {
+          "title": "Private Evening Ginza & Nihonbashi Craft Cocktails",
+          "scope": "concierge-access",
+          "detail": "Escape the humid nights with concierge-secured seats at Tokyo's most discreet six-seat Ginza cocktail bars."
+        },
+        {
+          "title": "Fukagawa Hachiman Matsuri & Kiyosumi Garden",
+          "scope": "nearby-cultural",
+          "detail": "Experience Edo's exuberant water-dousing festival in Monzen-Nakacho, then seek shade in nearby Kiyosumi's historic stone-and-pond garden."
+        }
+      ],
+      "insiderTip": "Expect afternoon thunderstorms and occasional typhoon rail disruptions; build flexible indoor days around Aman Spa and protect at least half a day to enjoy your suite's furo tub."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon-season rain (21°C–27°C, high rain) gradually yield to autumn sumo and harvest grapes.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Mid-September heralds autumn's culinary arrival as Aman Tokyo launches its celebrated Shine Muscat Afternoon Tea and parfaits using grapes harvested from its contracted farm in Hokuto, Yamanashi. Ryogoku hosts the September Grand Sumo Tournament, while traditional moon-viewing (tsukimi) gatherings illuminate historic gardens like Mukojima-Hyakkaen.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Sumo Tournament (Aki Basho)",
+          "startDate": "2027-09-12",
+          "endDate": "2027-09-26",
+          "note": "Autumn sumo tournament at Ryogoku Kokugikan; general ticket sales begin August 7, 2027."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yamanashi Shine Muscat Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Shine Muscat tarts, parfaits, and Japanese chestnut Mont Blanc at The Lounge and The Café by Aman."
+        },
+        {
+          "title": "Aki Basho Sumo & Ryogoku Heritage Tour",
+          "scope": "concierge-access",
+          "detail": "Pair afternoon sumo tournament seats with a guided neighborhood walk exploring sumo stables and Edo woodblock history."
+        },
+        {
+          "title": "Moon-Viewing Evening at Hama-rikyu Gardens",
+          "scope": "nearby-cultural",
+          "detail": "Sip matcha at the tidal teahouse overlooking Tokyo Bay as autumn breezes cool the historic shogunate garden."
+        }
+      ],
+      "insiderTip": "Typhoons peak in September, so monitor Shinkansen and flight schedules closely and choose a Panorama Suite if you want dual-aspect storm-watching views high above Tokyo."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Comfortable, sunny days (15°C–22°C, moderate rain) ignite Tokyo's autumn art and design season alongside peak harvest dining.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "October is Tokyo's premier design and gastronomy month, bringing crisp skies, matsutake mushrooms, pacific saury, and autumn truffles to Arva and Musashi by Aman. Citywide creative energy peaks with Designart Tokyo and the Tokyo International Film Festival in nearby Hibiya, while the hotel's lobby showcases sculptural autumn branch ikebana.",
+      "oneTimeEvents": [
+        {
+          "title": "Milton Avery Exhibition at MOMAT",
+          "startDate": "2027-10-09",
+          "endDate": "2028-01-30",
+          "note": "Japan's first major Milton Avery retrospective at nearby National Museum of Modern Art."
+        },
+        {
+          "title": "New Objectivity: Art Scene of 1960–1970",
+          "startDate": "2027-10-16",
+          "endDate": "2028-01-30",
+          "note": "Postwar art and installation exhibition at Artizon Museum in neighboring Kyobashi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Harvest Tasting at Arva",
+          "scope": "on-property",
+          "detail": "Indulge in earthy Italian-Japanese autumn courses highlighting seasonal mushrooms, chestnuts, and Venetian-trained technique."
+        },
+        {
+          "title": "Private Curatorial Walk Through Marunouchi & Kyobashi",
+          "scope": "concierge-access",
+          "detail": "Explore MOMAT, Artizon Museum, and antique dealers along Kyobashi's historic art street with a specialist art historian."
+        },
+        {
+          "title": "Kanda Used Book Festival",
+          "scope": "nearby-cultural",
+          "detail": "Browse rare ukiyo-e prints and vintage Japanese art books along Jimbocho's storied bookshop quarter, fifteen minutes on foot."
+        }
+      ],
+      "insiderTip": "October is ideal for walking between Otemachi, Ginza, and Hibiya; request an early breakfast at Arva or in-suite Japanese set to reach major museum openings right at 10:00 AM."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, bright weather (10°C–17°C, low rain) delivers peak autumn foliage, golden ginkgo avenues, and dazzling winter illuminations.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "November crowns Tokyo's calendar as crimson maples and golden ginkgo trees ignite Meiji Jingu Gaien, Rikugien, and the Imperial Palace grounds directly beneath Aman Tokyo. Mid-November transitions into the festive season with Marunouchi's champagne-gold street illuminations and Aman Tokyo's stollen, winter cocktails, and early holiday menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Milton Avery Exhibition at MOMAT",
+          "startDate": "2027-10-09",
+          "endDate": "2028-01-30",
+          "note": "First Japanese retrospective of American colorist Milton Avery near the Imperial Palace."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn-to-Festive Parfait & Tea at The Lounge",
+          "scope": "on-property",
+          "detail": "Watch golden sunset light sweep over the turning Imperial Palace canopy while savoring seasonal parfaits and single-estate Japanese teas."
+        },
+        {
+          "title": "After-Hours Foliage & Garden Immersion",
+          "scope": "concierge-access",
+          "detail": "Arrange chauffeured evening access to Rikugien's illuminated maple groves paired with a private kaiseki dinner."
+        },
+        {
+          "title": "Tori-no-Ichi Rake Fair & Meiji Jingu Gaien Ginkgos",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath golden ginkgo arches by day and visit Asakusa's lively Tori-no-Ichi shrine markets for auspicious bamboo rakes at dusk."
+        }
+      ],
+      "insiderTip": "Book west-facing Garden View or Deluxe Suites months ahead for peak foliage views over the Imperial Palace, and pre-order La Pâtisserie by Aman's limited Christmas cakes when reservations open in early November."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Cold, clear skies (5°C–12°C, low rain) bring sparkling Marunouchi illuminations, festive gastronomy, and crisp Mount Fuji vistas.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December glows with Marunouchi's champagne-gold avenue lights, Gyoko-dori's holiday market, and Aman Tokyo's celebratory menus: Arva's Natale courses, Musashi by Aman's limited-edition handcrafted Osechi box for New Year's Eve, and snowy Otemachi Forest cakes at La Pâtisserie. On winter solstice (Toji), aromatic yuzu baths bring deep Japanese warmth.",
+      "oneTimeEvents": [
+        {
+          "title": "Aman Tokyo 2026 Festive Season Menus",
+          "startDate": "2026-11-16",
+          "endDate": "2027-01-10",
+          "note": "Arva Natale lunch and dinner, Musashi pairings, and Christmas afternoon tea at The Lounge."
+        },
+        {
+          "title": "Marunouchi Illumination & Bright Holiday 2026",
+          "startDate": "2026-11-12",
+          "endDate": "2027-02-14",
+          "note": "Champagne-gold Naka-dori street lights until midnight plus Gyoko-dori Christmas market through December 25."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "La Tavola della Luce Natale Dinner at Arva",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas week with a seven-course Italian-Japanese holiday tasting menu and Aman Champagne beside panoramic night views."
+        },
+        {
+          "title": "Musashi by Aman Festive Omakase & Sake Pairing",
+          "scope": "on-property",
+          "detail": "Reserve the intimate eight-seat counter for winter Edomae delicacies paired with rare sake and Aman's original sparkling wine."
+        },
+        {
+          "title": "Evening Stroll Along Marunouchi Naka-dori",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out of Otemachi Tower into 1.2 kilometers of champagne-gold illuminated trees and festive holiday huts."
+        }
+      ],
+      "insiderTip": "Many independent Tokyo restaurants and museums close December 29 through January 3, and La Pâtisserie by Aman closes December 31; secure all New Year's dining on-property well in advance."
+    }
+  }
+}

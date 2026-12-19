@@ -1,0 +1,446 @@
+{
+  "hotelId": 81,
+  "hotelName": "沖繩四季酒店 (Four Seasons Resort Okinawa)",
+  "city": "恩納",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9,
+    12
+  ],
+  "annualOverview": "規劃於恩納村佔地約40公頃海岸園區開幕，沖繩四季酒店（Four Seasons Resort Okinawa）將設有海濱客房、私人別墅與俯瞰東海的海灘俱樂部；截至2026年12月尚未正式開幕，未來營運後恩納海岸氣候以溫暖清爽的春秋兩季最為宜人，夏季則需留意颱風風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～19°C溫和亞熱帶冬日提供沖繩北部早開櫻花與賞鯨行程，但海溫偏涼且2027年確切開幕日仍待公布。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "沖繩北部八重岳綻放深粉紅寒緋櫻，近海亦有座頭鯨洄游；恩納海岸冬風較適合水療與文化行程而非下海游泳。",
+      "oneTimeEvents": [
+        {
+          "title": "本部八重岳櫻花祭 (Motobu Yaedake Cherry Blossom Festival)",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "距恩納車程約45分鐘北上的八重岳有7,000株早開深粉紅櫻花。"
+        },
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "鄰近讀谷體驗王國村3,000盞燈籠展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "沖繩北部賞鯨包船行程",
+          "scope": "concierge-access",
+          "detail": "自鄰近北谷或本部出海，尋找洄游的座頭鯨。"
+        },
+        {
+          "title": "讀谷燒窯場村落 (Yachimun no Sato)",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約25分鐘，走訪傳統沖繩登窯與陶藝工坊。"
+        }
+      ],
+      "insiderTip": "預訂2027年行程前，請先向四季酒店確認最新開幕與試營運時程。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～20°C涼爽微風恰逢賞鯨旺季與今歸仁城櫻花，但海灘游泳仍偏涼。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "今歸仁城跡有夜間點燈冬櫻，沖繩西海岸近海座頭鯨目擊率亦處於高峰。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "距恩納車程約50分鐘北上的歷史城跡冬櫻。"
+        },
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "於讀谷傳統琉球村落建築間進行晚間燈籠散步。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "今歸仁城賞櫻行程",
+          "scope": "nearby-cultural",
+          "detail": "在深粉紅冬櫻映襯下漫步世界遺產石垣城跡。"
+        },
+        {
+          "title": "海岸養生與水療靜休",
+          "scope": "on-property",
+          "detail": "開幕後於微風吹拂的冬日體驗室內水療與沖繩草本護理。"
+        }
+      ],
+      "insiderTip": "安排冬日旅遊前請先確認2027年開幕狀態，若已營運可優先挑選較避風的海岸別墅。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C漸暖春陽適合海岸散步與季末賞鯨，並迎來沖繩四月海灘季前奏。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "恩納村由溫和冬日轉向早春海灘季，春潮清澈時可見東海沿岸珊瑚礁景致。",
+      "oneTimeEvents": [
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "鄰近讀谷3,000盞燈籠祭典最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "萬座毛海岬散步",
+          "scope": "nearby-cultural",
+          "detail": "沿著恩納具代表性的珊瑚石灰岩海岬俯瞰碧藍春海。"
+        },
+        {
+          "title": "慶良間群島一日包船",
+          "scope": "concierge-access",
+          "detail": "搭船前往清澈的慶良間群島進行浮潛與季末賞鯨。"
+        }
+      ],
+      "insiderTip": "出發前請查閱四季酒店2027年最新開幕公告，新開幕初期常搭配專屬禮遇方案。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日迎來沖繩官方海灘開放季，五月梅雨前海況清澈適合浮潛。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "恩納村海灘於四月正式開放下水，水質清澈平穩，適合前往真榮田岬青之洞窟浮潛或於海濱俱樂部放鬆。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海灘俱樂部與東海休憩",
+          "scope": "on-property",
+          "detail": "於約40公頃海岸園區中享受溫暖春陽與海風。"
+        },
+        {
+          "title": "真榮田岬青之洞窟浮潛",
+          "scope": "nearby-cultural",
+          "detail": "於平穩清澈的四月海水中探訪恩納著名的湛藍海蝕洞。"
+        }
+      ],
+      "insiderTip": "預訂不可退改機票前請先確認2027年確切開幕日；四月是恩納極佳的春季海灘時段。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖海灘天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "沖繩梅雨通常於五月中旬展開，陣雨與晴空交錯讓海岸山坡保持青翠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "恩納海岸晨間划獨木舟",
+          "scope": "concierge-access",
+          "detail": "趁午後陣雨前，於約25°C溫暖珊瑚淺灘划行。"
+        },
+        {
+          "title": "沖繩海岸美饌體驗",
+          "scope": "on-property",
+          "detail": "品味阿古豬（Agu 豬）、在地時蔬與新鮮礁魚等海島料理。"
+        }
+      ],
+      "insiderTip": "若追求較乾燥的春季海灘天氣，建議鎖定五月初（避開五月一日至五日黃金週）。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫晴朗天候在六月下旬梅雨結束後迎來湛藍海水與芒果季，且人潮較七月平穩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散後，海天轉為蔚藍，沖繩夏芒果與鳳梨亦進入甜度高峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "梅雨後海灘與泳池時光",
+          "scope": "on-property",
+          "detail": "把握六月下旬明亮陽光與約27°C海溫下水暢遊。"
+        },
+        {
+          "title": "Bios 之丘（Bios on the Hill）亞熱帶庭園",
+          "scope": "nearby-cultural",
+          "detail": "距恩納車程約15分鐘，乘船遊覽林蔭湖泊與蘭花園。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具夏季海水清澈度與較七、八月平穩的住房率。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假家庭人潮與初期颱風風險，使正午戶外走動較為吃力。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光讓恩納珊瑚礁呈現地中海般的綠松石色，但紫外線強烈且偶有颱風警戒，建議安排晨間水上活動。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "黎明立式划槳與浮潛",
+          "scope": "on-property",
+          "detail": "建議上午8:30前下水，避開正午強烈日照與高溫。"
+        },
+        {
+          "title": "夕陽海灘俱樂部小酌",
+          "scope": "on-property",
+          "detail": "於傍晚海風中欣賞東海落日餘暉。"
+        }
+      ],
+      "insiderTip": "盛夏高溫期間，附設遮蔭戶外空間與私人戲水池的別墅會更為舒適。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季、悶熱濕度（27～32°C、高降雨）與盂蘭盆節人潮，帶來較高的航班延誤與海灘暫停開放風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "沖繩太鼓祭典季於八月下旬迎來高潮，雖伴隨夏日暑氣與颱風動態，島嶼夜晚仍充滿節慶活力。",
+      "oneTimeEvents": [
+        {
+          "title": "全島太鼓祭 (All-Okinawa Eisa Festival)",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "距恩納車程約35分鐘南下的沖繩市舉行，是沖繩代表性太鼓與舞蹈祭典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全島太鼓祭行程",
+          "scope": "nearby-cultural",
+          "detail": "八月二十七日至二十九日感受島嶼太鼓與傳統舞蹈魅力。"
+        },
+        {
+          "title": "室內水療與餐飲避暑",
+          "scope": "on-property",
+          "detail": "於正午高溫或熱帶陣雨時改至室內享受水療與美饌。"
+        }
+      ],
+      "insiderTip": "八月建議購買可彈性調整的機票與旅遊不便險，颱風有時會使那霸機場航班暫停24至48小時。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖泳水與較少人潮，惟沖繩西海岸九月仍處颱風高發期。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢間歇時可見絢麗晚霞與約28°C溫暖海水，整體人潮亦較八月緩和。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨後夕陽海灘散步",
+          "scope": "on-property",
+          "detail": "於風暴過後漸漸轉晴的海岸邊欣賞落日色彩。"
+        },
+        {
+          "title": "沖繩工藝與酒廠探訪",
+          "scope": "concierge-access",
+          "detail": "於微風吹拂的日子走訪在地泡盛酒廠與琉球玻璃工坊。"
+        }
+      ],
+      "insiderTip": "九月建議依據出發前五天的颱風預報保有行程調整彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、約26°C海溫與漸減的颱風風險，讓十月成為恩納海岸度假的理想月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "柔和秋陽、平穩海況與較少人潮，讓海灘俱樂部時光格外自在，那霸市中心十月中旬亦舉行傳統大拔河祭典。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日海灘俱樂部與珊瑚礁浮潛",
+          "scope": "on-property",
+          "detail": "於約26°C溫暖秋海中游泳，少了盛夏酷熱。"
+        },
+        {
+          "title": "夕陽海岸餐飲",
+          "scope": "on-property",
+          "detail": "於溫和十月海風中俯瞰東海享用戶外晚餐。"
+        }
+      ],
+      "insiderTip": "度假村於2027年開幕後，十月是結合溫暖下海與舒適海濱度假的亮眼月份。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的秋日帶來清澈海景、靜謐海濱休憩與從容的島嶼節奏。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "清朗低濕度天色每晚框出金黃夕照，溫和氣溫亦適合海岸散步、高爾夫與首里城復興祭行程。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清幽秋季海濱放鬆",
+          "scope": "on-property",
+          "detail": "於較低住房率中享受柔和正午日照與海岸散步。"
+        },
+        {
+          "title": "首里城復興祭行程",
+          "scope": "nearby-cultural",
+          "detail": "十一月初前往那霸見證傳統琉球王室儀仗巡遊。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽氣候、平穩海況與寧靜度假氛圍。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "closed",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "截至2026年12月尚未開幕（預計於2027年開幕）；恩納十二月氣候則為16～21°C溫和乾燥。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "沖繩四季酒店截至2026年12月仍處籌備階段，預計於2027年開幕；鄰近恩納村十二月氣候溫和乾燥，讀谷亦設有琉球燈籠祭。",
+      "oneTimeEvents": [
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "鄰近讀谷體驗王國村3,000盞燈籠展。"
+        }
+      ],
+      "topActivities": [],
+      "insiderTip": "由於2026年12月尚未開幕，若近期前往恩納可考慮沖繩海麗客蘭尼度假村或虹夕諾雅沖繩，並待2027年開幕日確認後再預約四季酒店。"
+    }
+  }
+}

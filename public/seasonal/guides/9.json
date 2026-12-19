@@ -1,0 +1,487 @@
+{
+  "hotelId": 9,
+  "hotelName": "Andaz Tokyo Toranomon Hills",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Crowning floors 47–52 of Toranomon Hills Mori Tower with warm Japanese-modern interiors by Tony Chi and Shinichiro Ogata, MICHELIN-Key Andaz Tokyo pairs a 52nd-floor semi-open-air Rooftop Bar, 8-seat the SUSHI, and The Tavern – Grill & Lounge with complimentary all-day Andaz Lounge wine and snacks. Its sky-high terrace peaks in crisp spring and autumn, while dry winter skies deliver dramatic Tokyo Tower and bay clarity.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver dazzling Tokyo Tower and Rainbow Bridge views, peaceful Atago Shrine Hatsumode walks, and uncrowded AO Spa mornings.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames crisp panoramas of Tokyo Bay, Tokyo Tower, and Mt. Fuji from the 51st-floor Tavern and 37th-floor AO Spa pool. Historic Atago Shrine—just 5 minutes away—welcomes New Year visitors climbing its steep 'Stairs of Success'.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Atago Shrine Winter Hatsumode Climb",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to ascend the 86 stone 'Stairs of Success' to Tokyo's highest natural hilltop shrine."
+        },
+        {
+          "title": "AO Spa & Club 37F Pool & Blend Bar",
+          "scope": "on-property",
+          "detail": "Swim overlooking the Imperial Palace and customize a winter botanical treatment at the Blend Bar."
+        },
+        {
+          "title": "8-Seat Winter Omakase at the SUSHI",
+          "scope": "on-property",
+          "detail": "Savor the 'Tora no Tsuki' seasonal sushi course 52 floors up with the hotel's exclusive '52' sake."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary Andaz Lounge on the 51st floor—free wine and canapés are served nightly from 5:00 PM to 7:00 PM."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer crisp skyline clarity, cozy tea-room-inspired Rooftop Bar evenings, and easy access to Shiba Park's early plum blossoms.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Shiba Park's plum grove blooms beneath Tokyo Tower 12 minutes south, while Pastry Shop downstairs serves seasonal winter Tropézienne brioche pastries and The Tavern hosts its popular T-Bone Tuesday.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "High Up Happy Hour at The Tavern Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy artisanal highballs and skyline dusk views daily from 5:00 PM to 8:00 PM."
+        },
+        {
+          "title": "Shiba Park & Zojoji Temple Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll south toward Tokyo Tower to see early plum blossoms against historic temple gates."
+        }
+      ],
+      "insiderTip": "Request a Tower View King room for an iconic, unobstructed frame of illuminated Tokyo Tower right from your deep soaking tub."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) reopen comfortable open-air evenings on the 52nd-floor Rooftop Bar terrace alongside late-March cherry blossoms at Shiba Park.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Starting in March, the semi-open-air Rooftop Bar terrace becomes lively at dusk (complimentary seating charge for registered hotel guests), while cherry trees bloom around Atago Shrine and Zojoji Temple.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tokyo Twilight Moment at Rooftop Bar",
+          "scope": "on-property",
+          "detail": "Reserve one of four daily sunset slots (5:00–7:00 PM) for tea-infused cocktails 52 floors above Tokyo Bay."
+        },
+        {
+          "title": "Zojoji Temple & Tokyo Tower Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Photograph weeping cherry blossoms framing historic wooden temple roofs and Tokyo Tower."
+        }
+      ],
+      "insiderTip": "Registered hotel guests enjoy waived JPY 2,200 terrace seating charges at the Rooftop Bar after 8:00 PM (March–December)."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Toranomon and Azabudai Hills alongside breezy 52nd-floor Rooftop Bar nights.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mild April evenings make the Forbes Star-awarded Rooftop Bar Tokyo's premier open-air sky lounge, while neighboring Azabudai Hills (8 minutes on foot) showcases spring gardens and teamLab Borderless.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "52nd-Floor Rooftop Bar Mixology Evening",
+          "scope": "on-property",
+          "detail": "Sip smoked Gin Rose Hip Cosmos or Kyohime Amazake cocktails on the semi-open-air terrace."
+        },
+        {
+          "title": "Azabudai Hills & teamLab Borderless Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south to explore Tokyo's newest garden-city complex and digital art museum."
+        }
+      ],
+      "insiderTip": "Book April Tower View rooms 4 to 6 months ahead, as sakura season and Azabudai Hills proximity drive peak demand."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes outdoor terrace dining at BeBu and twilight drinks at the Rooftop Bar effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Lush green hills surround Atago Shrine and Hibiya Park, while Toranomon Yokocho food hall downstairs buzzes with Tokyo's top izakayas and craft gin bars.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Weekend Brunch at The Tavern – Grill & Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy sunlit 51st-floor skyline views with seasonal European-Japanese grill dishes."
+        },
+        {
+          "title": "Toranomon Yokocho Culinary Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Step next door to sample 26 celebrated Tokyo eateries, from yakitori to craft sake bars."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Rooftop Bar seating and easy AO Spa appointments."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) limit open-air terrace use, though direct underground links to Toranomon Hills Station keep transit dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct underground tunnels link Mori Tower to both Toranomon Hills Station (Hibiya Line) and Toranomon Station (Ginza Line), letting you explore Ginza and Roppongi completely umbrella-free.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "AO Spa Carbonated Bath & Pool Afternoon",
+          "scope": "on-property",
+          "detail": "Wait out June rainstorms in the 37th-floor carbonated soaking tub, sauna, and 20-meter pool."
+        },
+        {
+          "title": "Indoor Afternoon Tea at The Tavern",
+          "scope": "on-property",
+          "detail": "Watch misty rain clouds drift past Tokyo Tower over seasonal pastries and specialty teas."
+        }
+      ],
+      "insiderTip": "June's lower occupancy offers strong World of Hyatt Globalist upgrade odds to Bay View or Tower View rooms."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned sky lounges and breezy late-night Rooftop Bar sessions.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "After sunset, the 52nd-floor Rooftop Bar catches welcome Tokyo Bay breezes, while BeBu downstairs serves chilled craft beers and American comfort food.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Late-Night Bay-Breeze Cocktails at Rooftop Bar",
+          "scope": "on-property",
+          "detail": "Cool down 52 floors above the city with seasonal fruit and tea-infused mixology (ages 20+)."
+        },
+        {
+          "title": "teamLab Borderless Air-Conditioned Escape",
+          "scope": "nearby-cultural",
+          "detail": "Spend peak midday heat immersed in digital art at neighboring Azabudai Hills."
+        }
+      ],
+      "insiderTip": "Note that the Rooftop Bar is strictly ages 20+ and permits smoking on the outdoor terrace (indoor bar and counter are non-smoking)."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Toranomon's business district turns blissfully quiet during Obon.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Toranomon's office towers quiet during mid-August Obon, the 37th-floor pool and complimentary Andaz Lounge feel like a serene private club.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Andaz Lounge Evening Wine & Canapés",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary 5:00–7:00 PM drinks and snacks in the cool, timber-accented 51st-floor living room."
+        },
+        {
+          "title": "Summer Omakase at the SUSHI",
+          "scope": "on-property",
+          "detail": "Cool down at the intimate 8-seat counter with summer Edomae seafood and chilled '52' sake."
+        }
+      ],
+      "insiderTip": "Use the direct underground Toranomon Hills Station access to move around Tokyo in air-conditioned comfort."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit outdoor Rooftop Bar reliability, though autumn museum exhibitions open nearby.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early autumn flavors arrive at The Tavern – Grill & Lounge, while Tokyo's autumn museum calendar opens across nearby Roppongi and Toranomon.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Aperitif at The Tavern Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy six chef-selected canapés and free-flowing highballs indoors during rainy September evenings."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 10 minutes away on wet afternoons."
+        }
+      ],
+      "insiderTip": "Keep Rooftop Bar terrace plans flexible in September; the indoor tea-room-inspired bar counter offers equally dramatic views."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 52nd-floor Rooftop Bar evenings and walking to Azabudai Hills and Ginza effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October twilight brings razor-sharp views of Tokyo Tower and Tokyo Bay from the semi-open-air Rooftop Bar, paired with peak autumn Japanese produce at The Tavern.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Open-Air Rooftop Bar Sunset Session",
+          "scope": "on-property",
+          "detail": "Watch autumn dusk settle over Rainbow Bridge and Tokyo Bay in crisp 18°C air."
+        },
+        {
+          "title": "Signature Autumn Dinner at The Tavern",
+          "scope": "on-property",
+          "detail": "Savor seasonal Japanese-European grill courses overlooking the glowing Minato-ku skyline."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as Andaz Tokyo's 164 rooms sell out quickly during peak autumn travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples at Atago Shrine and Shiba Park with Festive Tea Cocktails at the Rooftop Bar.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Rooftop Bar debuts its limited-time Festive Tea Cocktails (November–December), while Atago Shrine's hillside maples and Hibiya Park's golden ginkgos blaze just minutes on foot.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Tea Cocktails at Rooftop Bar",
+          "scope": "on-property",
+          "detail": "Sample limited-edition November–December tea mixology overlooking the crisp autumn skyline."
+        },
+        {
+          "title": "Atago Shrine & Hibiya Park Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath crimson maples and golden ginkgo trees within 10 minutes of the tower."
+        }
+      ],
+      "insiderTip": "Request a Bay View or Tower View room on floors 49–50 for dramatic autumn sunset panoramas."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver sparkling Tokyo Tower views and coveted Festive Dinner and the SUSHI Christmas Gala menus, with peak year-end crowds.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Andaz Tokyo hosts its 2026 Festive Promotion featuring the SUSHI Christmas Gala Dinner, Festive Aperitif & Steak Sharing Set (Dec 19–31), and Festive Tea Cocktails at the Rooftop Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "Festive Aperitif & Steak Sharing Set",
+          "startDate": "2027-12-19",
+          "endDate": "2027-12-31",
+          "note": "On-property holiday dining exclusive at The Tavern – Grill & Lounge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at The Tavern or the SUSHI",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve 51–52 floors above Tokyo's glittering winter lights."
+        },
+        {
+          "title": "Toranomon & Azabudai Hills Christmas Markets",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south to browse European-style holiday stalls and glowing winter illuminations."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive cocktails and crisp skyline views before December 19–31 holiday pricing."
+    }
+  }
+}

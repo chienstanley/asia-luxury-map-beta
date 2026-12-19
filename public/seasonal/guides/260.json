@@ -1,0 +1,424 @@
+{
+  "hotelId": 260,
+  "hotelName": "Numazu Club",
+  "city": "Numazu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Set behind the historic Senbon Matsubara pine grove two minutes from Suruga Bay, Numazu Club pairs a 1913 Taisho-era tea house serving refined seasonal Chinese cuisine with an intimate 8-room villa by architect Akira Watanabe. Its coastal microclimate offers mild, crystal-clear winters for Mt. Fuji views across the bay and vibrant spring-autumn gastronomy, while humid summer rains bring quieter, spa-focused stays.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild coastal winter days (2 to 11°C, low rain) deliver razor-sharp Mt. Fuji views across Suruga Bay from Senbonhama Beach alongside uncrowded spa and dining.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-capped Mt. Fuji directly above the Senbon Matsubara pines. The historic 1913 tea house serves warming winter Chinese tasting courses featuring deep-sea Suruga Bay fish, Izu spiny lobster, and winter root vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Senbonhama Dawn Mt. Fuji Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk two minutes through the coastal pine grove at sunrise for unobstructed winter views of Mt. Fuji over Suruga Bay."
+        },
+        {
+          "title": "uka-Supervised Spa & Bad Gastein Stone Sauna",
+          "scope": "on-property",
+          "detail": "Warm up in the far-infrared stone sauna, Koumeiseki mineral bath, and organic uka body treatment."
+        },
+        {
+          "title": "Historic Tea House Winter Chinese Dinner",
+          "scope": "on-property",
+          "detail": "Dine in the registered Taisho-era villa on delicate, multi-course Chinese cuisine built around winter Suruga Bay seafood."
+        }
+      ],
+      "insiderTip": "Check in before 6:00 PM if your plan includes dinner, as the kitchen enforces strict evening service cutoffs."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny coastal weather (3 to 12°C, low rain) maintains peak Mt. Fuji clarity and easy access to Izu's early plum and Kawazu cherry blossoms.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Numazu Imperial Villa Memorial Park blooms with fragrant plum trees just 10 minutes south, while Numazu Port's winter catch—including deep-sea red seabream and sweet shrimp—peaks at the hotel's Chinese table.",
+      "oneTimeEvents": [
+        {
+          "title": "Asian Lunar New Year Festival in NUMAZU Nakamise Shopping Street",
+          "startDate": "2027-02-07",
+          "endDate": "2027-02-07",
+          "note": "Lion dances and Sichuan face-changing acrobatics in central Numazu, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Numazu Imperial Villa Plum Blossom Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Explore the former seaside imperial residence as early plum blossoms bloom beside coastal pines."
+        },
+        {
+          "title": "Cypress Bath & Mt. Fuji Spring Basin View",
+          "scope": "on-property",
+          "detail": "Soak in your suite's fragrant cypress tub overlooking the reflecting basin fed by Mt. Fuji spring water."
+        }
+      ],
+      "insiderTip": "Book the Numazu Suite or Superior Balcony Room if you want a private open-air balcony bath facing the pine grove."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild temperatures (6 to 15°C, moderate rain) and the opening of Suruga Bay's spring sakura shrimp season make March a premier culinary and architectural escape.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Spring fishing opens in Suruga Bay, bringing translucent sakura shrimp and fresh whitebait (shirasu) to Numazu Port and the hotel's seasonal Chinese menu. Clear mornings still reveal snow-crowned Mt. Fuji.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Suruga Bay Chinese Degustation",
+          "scope": "on-property",
+          "detail": "Taste spring bamboo shoots and freshly landed Suruga Bay seafood in the 1913 tea house."
+        },
+        {
+          "title": "Numazu Port Morning Market & Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll to the nearby harbor for artisan dried fish, local bakeries, and deep-sea aquarium exhibits."
+        }
+      ],
+      "insiderTip": "Reserve a private dining room in the historic tea house when booking if celebrating a milestone occasion."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant spring days (10 to 19°C, moderate rain) pair blooming cherry trees along the Kano River with peak spring seafood and tranquil coastal pines.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Cherry blossoms frame the Kano River embankment and Numazu Imperial Villa grounds in early April. Mild evenings make strolling between the modern villa and the lantern-lit Taisho tea house effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kano River & Imperial Villa Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy uncrowded coastal cherry blossoms framed by Suruga Bay breezes."
+        },
+        {
+          "title": "Evening Seaside Sunset Stroll",
+          "scope": "on-property",
+          "detail": "Walk to Senbonhama Beach at dusk to watch golden light and 'Angel's Ladder' rays over the bay."
+        }
+      ],
+      "insiderTip": "With only 8 guest rooms, book April weekends at least 3 months in advance."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy coastal weather (15 to 23°C, moderate rain) shines after Golden Week, with Mt. Fuji spring water naturally cooling the architectural water basin.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Fresh coastal greenery surrounds the villa, and Shizuoka's prized shincha (first-harvest green tea) arrives across local shops and pairings. Calm sea breezes make balcony lounging ideal.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shincha Tea & Coastal Pine Relaxation",
+          "scope": "on-property",
+          "detail": "Unwind on your balcony listening to Suruga Bay waves with Shizuoka's freshest spring green tea."
+        },
+        {
+          "title": "uka Dry Head Spa & Body Treatment",
+          "scope": "on-property",
+          "detail": "Book a 60-minute personalized organic oil massage and kenzan scalp treatment."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer effortless tranquility."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (18 to 25°C, high rain) obscure Mt. Fuji across the bay, making this best for quiet indoor spa and culinary retreats.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Raindrops ripple across the Mt. Fuji spring-water basin, highlighting Akira Watanabe's serene timber-and-glass architecture. Quiet occupancy makes the spa and saunas feel virtually private.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Sauna & Mineral Bath Circuit",
+          "scope": "on-property",
+          "detail": "Alternate between the Bad Gastein stone sauna, self-steaming sauna, and Koumeiseki mineral bath."
+        },
+        {
+          "title": "Unhurried In-Room Asian Breakfast",
+          "scope": "on-property",
+          "detail": "Enjoy a leisurely morning meal overlooking the rain-slicked pine grove."
+        }
+      ],
+      "insiderTip": "Note that the hotel's baths use Koumeiseki mineral water rather than natural volcanic onsen; lean into the uka spa treatments on rainy days."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "High heat and humidity (22 to 29°C, high rain) cloud Mt. Fuji views, though the new summer Chinese menu and late-July Kano River fireworks add local flair.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "The restaurant unveils its refreshed summer Chinese menu in July, featuring chilled appetizers and seasonal Suruga Bay catch. Late July brings the lively Numazu Summer Festival and Kano River Fireworks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Seasonal Chinese Menu",
+          "scope": "on-property",
+          "detail": "Sample the newly launched July tasting course in the air-conditioned 1913 tea house."
+        },
+        {
+          "title": "Numazu Summer Festival & Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch 10,000 fireworks illuminate the Kano River during Numazu's flagship late-July festival."
+        }
+      ],
+      "insiderTip": "Use the cool morning hours before 9:00 AM for walks along Senbonhama Beach and Numazu Port."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Peak coastal heat (23 to 31°C, high rain), Obon holiday crowds, and typhoon risk limit daytime outdoor comfort.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Mt. Fuji spring-water basin naturally cools the air around the guest suites. Evenings bring sea breezes through the pine grove and chilled Shaoxing wine or champagne pairings at dinner.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Pine Grove & Beach Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll to Senbonhama Beach after sunset when coastal breezes cool the shoreline."
+        },
+        {
+          "title": "Private Villa Lounge & Spa Escape",
+          "scope": "on-property",
+          "detail": "Stay cool indoors enjoying stocked minibar refreshments and afternoon spa treatments."
+        }
+      ],
+      "insiderTip": "Book a Deluxe Tatami Room or Maisonette Suite if traveling with children under 12, as these are the designated family-friendly layouts."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak typhoon season brings heavy rain risk and lingering coastal warmth (20 to 27°C, high rain), though late September offers quieter shoulder value.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "As summer fades in late September, early autumn seafood and Izu spiny lobster begin returning to Suruga Bay menus, and sunset skies over the bay grow dramatic after passing storms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Chinese Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy richer autumn flavors and freshly landed Suruga Bay seafood in the historic tea house."
+        },
+        {
+          "title": "Quiet Weekday Architectural Retreat",
+          "scope": "on-property",
+          "detail": "Appreciate Akira Watanabe's minimalist timber spaces with minimal fellow guests."
+        }
+      ],
+      "insiderTip": "Keep an eye on typhoon forecasts, as Tokaido Shinkansen services to nearby Mishima Station can pause during severe storms."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable coastal weather (14 to 22°C, moderate rain) restores clear Mt. Fuji visibility and ushers in peak autumn seafood.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Autumn sakura shrimp fishing resumes in Suruga Bay, while crisp October mornings reveal Mt. Fuji's first snow dusting above the Senbon Matsubara pines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Suruga Bay Gastronomy",
+          "scope": "on-property",
+          "detail": "Indulge in autumn sakura shrimp, spiny lobster, and seasonal mushrooms prepared in refined Chinese style."
+        },
+        {
+          "title": "Senbon Matsubara Sunset Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk the pine-shaded coastal path as autumn light turns Suruga Bay gold."
+        }
+      ],
+      "insiderTip": "Combine a 2-night stay at Numazu Club with a short 30-minute drive into the Izu Peninsula for autumn foliage."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny days (9 to 18°C, low rain) deliver crisp Mt. Fuji views, peak autumn dining, and far calmer crowds than inland Hakone or Kyoto.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Clear November skies frame snow-capped Mt. Fuji across the bay, while Numazu Imperial Villa's gardens display subtle coastal autumn color. The spa's stone sauna and mineral baths shine in the cool sea air.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Clear-Sky Coastal Bike or Foot Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Follow the Senbonhama shoreline to Numazu Port with crisp Mt. Fuji views overhead."
+        },
+        {
+          "title": "Private Cypress Bath & Autumn Tea House Dinner",
+          "scope": "on-property",
+          "detail": "Soak in warm cedar-scented water before an intimate autumn Chinese tasting menu."
+        }
+      ],
+      "insiderTip": "Take the Shinkansen to Mishima Station and a 20-minute taxi to the hotel to bypass November weekend highway congestion."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunny, dry winter days (4 to 13°C, low rain) offer crystal-clear Mt. Fuji views and tranquil year-end luxury before the final holiday week.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Warm winter sunlight reflects off the Mt. Fuji spring-water basin while the surrounding pines stay evergreen. Festive December menus spotlight winter Suruga Bay delicacies and celebratory wines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Solstice Spa & Sauna Ritual",
+          "scope": "on-property",
+          "detail": "Recharge with an uka full-body treatment and Bad Gastein stone sauna session."
+        },
+        {
+          "title": "Festive Taisho Tea House Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate winter in the glowing 1913 tea house with seasonal Chinese haute cuisine."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers peak winter Mt. Fuji visibility at calmer rates before New Year's week."
+    }
+  }
+}

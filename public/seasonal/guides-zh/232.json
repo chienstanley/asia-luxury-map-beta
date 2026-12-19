@@ -1,0 +1,417 @@
+{
+  "hotelId": 232,
+  "hotelName": "強羅花壇 富士 (Gora Kadan Fuji)",
+  "city": "小山",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於靜岡縣小山町須走、正面向西仰望富士山巔峰，強羅花壇 富士承襲皇室御用旅館血脈，全館皆為配備專屬浴池的套房，並於單一樓層匯聚「懷石 花壇」、割烹、「壽司 富士匠（Fuji Takumi）」與「富士 神田（Fuji Kanda）」四大日式美饌，更擁有富士山天然溫泉、湧泉室內外泳池、花壇水療中心與緊鄰的 36 洞高爾夫球場。乾爽隆冬與深秋帶來最銳利的富士山清晰度與冬季松葉蟹懷石。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（-3至7°C，降雨偏低）於每間套房與餐廳呈現全年最高的白雪富士山能見度，並推出冬季限定松葉蟹懷石。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "乾爽冬空在旅館正西方展現毫無遮蔽的銀白富士山。餐飲樓層主打冬季限定「松葉蟹（雄性日本海雪蟹）懷石方案」，並可於「壽司 富士匠」享受私密板前之夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「懷石 花壇」冬日松葉蟹懷石饗宴",
+          "scope": "on-property",
+          "detail": "佐著壯闊富士山景致，細品珍稀雄性松葉蟹與冬季極致日式旬味。"
+        },
+        {
+          "title": "富士山天然溫泉、高原桑拿與湧泉泳池",
+          "scope": "on-property",
+          "detail": "悠然交替體驗熱氣天然溫泉、溫和高原桑拿與引入富士山湧泉的室內泳池。"
+        },
+        {
+          "title": "「壽司 富士匠（Fuji Takumi）」私密板前無菜單",
+          "scope": "on-property",
+          "detail": "於精選營業日落座專屬壽司板前，品嚐駿河灣與豐洲直送的頂級冬季海味。"
+        }
+      ],
+      "insiderTip": "預訂時請先確認「壽司 富士匠」的當月營業日；一月造訪須走建議配備雪胎或預約往返御殿場站／三島站的私人接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（-2至8°C，降雨偏低）維持巔峰富士山清晰度、清幽私人浴池泡湯，以及散發富士橘香的花壇水療儀式。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "澄澈的二月清晨展現積雪最豐厚的富士山，花壇水療中心則以孕育自富士山麓的珍稀「橘（Tachibana）」柑橘精油療程驅散冬寒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花壇水療中心「橘香」富士山麓芳療",
+          "scope": "on-property",
+          "detail": "於四間靜謐水療套房之一預約客製按摩或臉部護理，隨後浸入礦物溫泉。"
+        },
+        {
+          "title": "套房專屬無邊際石造或岩石露天風呂",
+          "scope": "on-property",
+          "detail": "於每間套房獨一無二的露天石浴池中，靜賞冬日天光掠過富士山麓。"
+        }
+      ],
+      "insiderTip": "推薦預訂「頂樓屋頂套房（風、花、景、雲）」，享有居高臨下、正對富士山峰頂的無遮蔽全景。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽清晨與溫和午後（1至12°C，降雨適中）維持極佳富士山能見度，並迎來緊鄰「強羅花壇富士高爾夫」的早春開球季。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "春日暖陽溫暖步行僅 7 分鐘的 36 洞強羅花壇富士高爾夫球場，四大餐廳亦同步換上春季山菜與駿河灣櫻鯛。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "強羅花壇富士高爾夫球場春季揮桿",
+          "scope": "nearby-cultural",
+          "detail": "於白雪富士山的莊嚴凝視下，在專業桿弟陪伴下優雅開球。"
+        },
+        {
+          "title": "割烹與鐵板燒板前春季晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰山麓暮色，近距離欣賞主廚演繹春季日式料理工藝。"
+        }
+      ],
+      "insiderTip": "建議於下午 3:00 至 5:00 間辦理入住，趁富士山仍被夕陽照耀時享用迎賓茶點並泡場餐前溫泉。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春日（6至17°C，降雨適中）為須走與御殿場帶來櫻花盛開，亦是春季高爾夫與泡湯的理想季節。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月中旬富士山麓與鄰近山中湖迎來櫻花綻放，宜人氣溫最適合於套房私人木露台俯瞰水鏡倒影。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "須走富士淺間神社古杉賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪歷史悠久的東口本宮富士淺間神社，欣賞參天古杉與粉櫻交織。"
+        },
+        {
+          "title": "「懷石 花壇」春季竹筍與靜岡地酒",
+          "scope": "on-property",
+          "detail": "於極致優雅的旅館氛圍中，細品春筍、山野香草與靜岡名酒。"
+        }
+      ],
+      "insiderTip": "四月住宿請提前 3 至 4 個月預訂，並留意強羅花壇 富士為成人導向旅宿（最低入住年齡限制為 18 歲）。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "宜人高原氣溫（11至21°C，降雨適中）在黃金週過後，為高爾夫球場與富士山麓披上耀眼新綠。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "蔥鬱翠綠環抱旅館木造露台與戶外富士山湧泉泳池，讓晨間高爾夫與午後水療成為極致享受。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "戶外富士山湧泉泳池與庭園露台",
+          "scope": "on-property",
+          "detail": "於五月新綠環抱下，漂浮在引自富士山地底的清冽湧泉泳池中。"
+        },
+        {
+          "title": "36 洞錦標賽級高爾夫與溫泉雙重饗宴",
+          "scope": "nearby-cultural",
+          "detail": "清晨於蔥鬱果嶺暢打，午後回到館內天然溫泉徹底舒緩身心。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日球道清幽，餐飲體驗格外從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季厚重雲層與高濕度（15至23°C，降雨偏高）經常完全遮蔽富士山，最適合館內溫泉、桑拿與美食假期。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月山嵐細雨飄過須走森林，將館內室內泳池、桑拿與四大精緻日本料理餐廳化為極致靜謐的雨日避世聖殿。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日室內湧泉泳池、桑拿與溫泉循環",
+          "scope": "on-property",
+          "detail": "從容穿梭於富士山湧泉室內泳池、溫和高原桑拿與天然礦物溫泉之間。"
+        },
+        {
+          "title": "「富士 神田（FUJI KANDA）」精緻日本料理",
+          "scope": "on-property",
+          "detail": "俯瞰雨潤庭園，細品一絲不苟的當季頂級日式料理。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，是預訂搶手「頂樓屋頂套房」與「壽司 富士匠」板前席位的絕佳時機。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "夏季濕氣與雲層（19至27°C，降雨偏高）使富士山能見度偏低，但須走海拔氣溫明顯比東京涼爽許多。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月初富士山須走登山道開山，館內林蔭泳池與沁涼夏季懷石則提供清涼的高原奢華避暑體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雲層聚集前的陽台晨曦守候",
+          "scope": "on-property",
+          "detail": "清晨 5:30 早起，把握盛夏最有機會一睹清晰富士山頂的短暫時刻。"
+        },
+        {
+          "title": "盛夏沁涼懷石與靜岡冰鎮地酒",
+          "scope": "on-property",
+          "detail": "品嚐清爽的駿河灣夏季海味，佐以冰鎮靜岡吟釀清酒。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請關閉露台紗門，避免山麓林間昆蟲飛入套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "暖濕午後（20至28°C，降雨偏高）、富士周邊暑期車潮與厚重雲層使富士山多數日子隱身雲端。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "涼爽的高原夏夜讓戶外泳池休憩與深夜岩石露天風呂在悶熱午後過後格外舒爽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間清涼高爾夫與戶外湧泉泳池",
+          "scope": "on-property",
+          "detail": "清晨於清涼山風中揮桿，午間回到館內投入清冽湧泉泳池消暑。"
+        },
+        {
+          "title": "「壽司 富士匠」夏夜板前無菜單",
+          "scope": "on-property",
+          "detail": "以精準細膩的夏季握壽司與冰鎮清酒徹底消暑。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節請提前數月預訂，並建議搭火車至御殿場站或三島站以避開假期高速公路塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "颱風旺季帶來豐沛降雨風險與雲霧（16至24°C，降雨偏高），惟九月下旬起秋季野菇陸續登場。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬夏意漸褪，四大日式餐廳陸續換上初秋野菇、栗子與濃郁高湯料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋旬味懷石晚宴",
+          "scope": "on-property",
+          "detail": "搶先品味野生菇蕈與駿河灣初秋鮮魚交織的季節轉換。"
+        },
+        {
+          "title": "清幽平日水療與溫泉靜養",
+          "scope": "on-property",
+          "detail": "利用寧靜的九月平日，獨享暑期過後的極致清幽。"
+        }
+      ],
+      "insiderTip": "出發前 48 小時請密切留意颱風預報，並為高爾夫開球時間預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "清朗秋氣（10至19°C，降雨適中）大幅提升富士山能見度，並迎來秋季高爾夫黃金季與巔峰松茸懷石。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月富士山通常迎來初雪覆冠，映襯緊鄰的翠綠球道與「花壇」香氣四溢的秋季松茸菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋日高爾夫與蒸氣溫泉雙重饗宴",
+          "scope": "on-property",
+          "detail": "於 17°C 清朗秋陽下暢打 18 洞，隨後以天然礦物溫泉徹底舒緩。"
+        },
+        {
+          "title": "「懷石 花壇」深秋松茸懷石",
+          "scope": "on-property",
+          "detail": "俯瞰山麓秋色，細品香氣馥郁的松茸土瓶蒸與季節珍饈。"
+        }
+      ],
+      "insiderTip": "十月是結合舒適戶外高爾夫與重現清晰的富士山視野的理想過渡月份。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋日（4至14°C，降雨偏低）完美結合火紅山麓楓葉、銳利清晰的雪冠富士山，以及冬季松葉蟹懷石開季。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中旬正式推出炙手可熱的「冬季限定松葉蟹方案」，乾爽無雲的晴空更於火紅楓葉之上呈現令人屏息的雪冠富士山。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季首波松葉蟹懷石饗宴",
+          "scope": "on-property",
+          "detail": "正對富士山搶先品嚐當季首波鮮甜肥美的雄性松葉蟹。"
+        },
+        {
+          "title": "紅葉景觀套房私人露天風呂",
+          "scope": "on-property",
+          "detail": "在清冽秋風與火紅山麓樹影環抱下，沉浸於溫熱礦物溫泉。"
+        }
+      ],
+      "insiderTip": "十一月住宿請提前 4 至 6 個月預訂，並請先至官網確認十一月中旬是否有短暫例行檢修日。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清澈的冬空（-1至9°C，降雨偏低）帶來極致富士山清晰度、冬季松葉蟹懷石與蒸氣私人浴池奢華體驗。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "十二月上旬至中旬保證極高冬日富士山清晰度且免去新年車潮，搭配松葉蟹懷石與「壽司 富士匠」節慶板前之夜格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晴空日出套房石浴池晨間泡湯",
+          "scope": "on-property",
+          "detail": "於私人石造浴池靜賞晨曦粉光（赤富士）點亮白雪覆頂的富士山。"
+        },
+        {
+          "title": "「懷石 花壇」歲末松葉蟹與靜岡地酒佐餐",
+          "scope": "on-property",
+          "detail": "以巔峰松葉蟹與珍稀靜岡清酒歡慶歲末冬日。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬是內行旅人公認的黃金窗口——既享水晶般澄澈的富士山視野，房價亦較跨年週平緩。"
+    }
+  }
+}

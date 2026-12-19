@@ -1,0 +1,556 @@
+{
+  "hotelId": 65,
+  "hotelName": "Gora Kadan",
+  "city": "Hakone",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Set on the former summer estate of the Imperial Kan'in-no-miya family in Gora, this Relais & Châteaux icon pairs Yoshio Taniguchi's serene colonnade architecture with three free-flowing natural hot-spring sources and authentic monthly kaiseki. Its wooded hillside shines during spring cherry blossoms, November maple foliage, and crisp winter snow-viewing onsen season.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-1–7°C) with occasional snow bring clear Mt. Fuji vistas, peak winter Matsuba crab kaiseki, and serene onsen soaking after January 3.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "On January 2–3, the famous Hakone Ekiden university relay race electrifies Hakone's mountain roads before the town settles into hushed winter stillness. Gora Kadan celebrates winter with its limited Matsuba crab (male snow crab) kaiseki plan and steaming mineral baths beneath snow-dusted cedars.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "25th-anniversary Monet and contemporary art exhibition at Pola Museum of Art, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Matsuba Crab Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor peak-season male snow crab and seasonal Sagami Bay delicacies served course-by-course in your tatami suite."
+        },
+        {
+          "title": "Private Family Open-Air Onsen & Stone Sauna (Ganbanyoku)",
+          "scope": "on-property",
+          "detail": "Warm deeply from the core by alternating between heated natural stone bedrock therapy and steaming Gora spring water."
+        },
+        {
+          "title": "Clear-Morning Mt. Fuji Viewing from Lake Ashi",
+          "scope": "nearby-cultural",
+          "detail": "Take advantage of dry winter air for the year's highest odds of seeing snow-capped Mt. Fuji reflected in Lake Ashi."
+        }
+      ],
+      "insiderTip": "Winter tires are mandatory for driving into Gora in January–February; alternatively, take the Romancecar to Hakone-Yumoto and the Hakone Tozan Railway, where Gora Kadan's private car meets you at Gora Station."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (-1–8°C) pairs Hakone's quietest month with unhurried Kadan Spa rituals and snow-viewing onsen.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Following Setsubun bean-throwing rituals at Hakone Shrine on February 3, Gora settles into its quietest winter rhythm. Brisk mountain afternoons invite indoor laps in the sunlit indoor pool, Kadan Spa bodywork, and browsing the nearby Pola Museum of Art without queues.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Major Monet centenary exhibition at Pola Museum of Art, 10 minutes by car."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kadan Spa Japanese Botanical Bodywork & Indoor Pool",
+          "scope": "on-property",
+          "detail": "Pair a heated indoor swim with bespoke aromatherapy treatments overlooking the quiet winter valley."
+        },
+        {
+          "title": "Monet Centenary Exhibition at Pola Museum of Art",
+          "scope": "nearby-cultural",
+          "detail": "Explore Asia's largest Monet collection alongside contemporary artists in tranquil off-season galleries."
+        },
+        {
+          "title": "In-Suite Open-Air Hinoki Bathing in Bettei Suite Shinonome",
+          "scope": "on-property",
+          "detail": "Enjoy Gora Kadan's newly debuted Bettei Suite with private free-flowing spring water and serene woodland views."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure Gora Kadan's most coveted suites—such as the flagship Kadan Suite or the new Bettei Suite Shinonome—on shorter notice."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, warming days (2–12°C) with moderate rain transition into early spring mountain-vegetable kaiseki and lengthening twilight soaks.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "As winter frost retreats from Gora's 550-meter elevation, tender spring bamboo shoots, wild mountain herbs (sansai), and Sagami Bay sea bream debut across Gora Kadan's kaiseki courses. Nearby Hakone Open-Air Museum and Gora Park awaken with early spring blossoms.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Final weeks of the Monet centenary exhibition at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spring Kaiseki Dinner in Your Tatami Suite",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged spring mountain vegetables and Sagami Bay seafood plated on heirloom ceramics."
+        },
+        {
+          "title": "Morning Walk Through Hakone Open-Air Museum",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes to explore Picasso's pavilion and monumental outdoor sculptures in crisp spring air."
+        },
+        {
+          "title": "Evening Aperitif Along the Iconic Glass Colonnade",
+          "scope": "on-property",
+          "detail": "Watch twilight shift across Yoshio Taniguchi's famed timber-and-glass corridor before dinner."
+        }
+      ],
+      "insiderTip": "Book late-March and April suites 4 to 6 months ahead, and request a suite with a private outdoor rotenburo facing the wooded gorge."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 7–17°C mountain weather delivers peak cherry blossoms along Miyagino's Hayakawa River and Gora Park.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Because of Hakone's elevation, cherry blossoms peak later than Tokyo—erupting in early-to-mid April along the 600-meter Miyagino Hayakawa River embankment (5 minutes downhill) with evening sakura illuminations, and inside neighboring Gora Park.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "Closing week of the Monet exhibition at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Miyagino Hayakawa River Sakura & Night Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Head 5 minutes downhill in early-to-mid April to walk beneath 120 illuminated cherry trees overhanging the river."
+        },
+        {
+          "title": "Lunch at Kaiseki Restaurant Hakone (Former Imperial Villa)",
+          "scope": "on-property",
+          "detail": "Dine inside the preserved 1930s Kan'in-no-miya summer villa surrounded by blooming spring gardens."
+        },
+        {
+          "title": "Dawn Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Greet birdsong and crisp 10°C spring mornings in Gora Kadan's free-flowing mineral baths."
+        }
+      ],
+      "insiderTip": "Avoid April 29–May 5 (Golden Week), when Hakone's single-lane mountain roads and the Tozan Railway experience severe holiday congestion."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 12–21°C days after Golden Week (May 5) showcase luminous fresh-green maples and blooming Hakone azaleas.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Following Golden Week crowds, Gora's wooded hillsides turn luminous emerald green (shinryoku), while vibrant azaleas bloom across neighboring Gora Park and the historic Odakyu Hotel de Yama lakeside gardens.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "New special exhibition at Pola Museum of Art, 10 minutes by car."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinryoku Forest Bathing & Private Rotenburo",
+          "scope": "on-property",
+          "detail": "Soak beneath fresh emerald maple canopies in crisp 20°C mountain sunshine."
+        },
+        {
+          "title": "Pola Museum of Art New Exhibition & Forest Trail",
+          "scope": "nearby-cultural",
+          "detail": "Combine the newly opened Impressionism exhibition with a walk along the museum's beech-forest promenade."
+        },
+        {
+          "title": "Early-Summer Kaiseki Featuring Sagami Bay Seafood",
+          "scope": "on-property",
+          "detail": "Savor tender May mountain greens and freshly landed coastal fish in your suite."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for serene occupancy, clear Owakudani ropeway rides, and peak fresh-green foliage."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, humid 16–23°C weather with heavy tsuyu rain and dense mountain fog obscures Mt. Fuji, though the famous Hydrangea Train blooms right outside.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "From mid-June through July, 10,000 blue and purple hydrangeas brush directly against the windows of the Hakone Tozan Railway ('Hydrangea Train') climbing into Gora—complete with evening illuminations. Inside Gora Kadan, misty moss gardens and Kadan Spa shine.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Indoor art sanctuary at Pola Museum of Art, ideal for rainy afternoons."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hakone Tozan Hydrangea Train (Ajisai Densha) Ride",
+          "scope": "nearby-cultural",
+          "detail": "Board the historic switchback train at nearby Gora Station to glide past thousands of rain-drenched hydrangeas."
+        },
+        {
+          "title": "Rain-Watched Open-Air Onsen & Ganbanyoku",
+          "scope": "on-property",
+          "detail": "Listen to steady monsoon rain on maple leaves from Gora Kadan's sheltered mineral baths."
+        },
+        {
+          "title": "Rainy-Day Kadan Spa & Indoor Pool Retreat",
+          "scope": "on-property",
+          "detail": "Spend stormy afternoons enjoying holistic bodywork without leaving the estate."
+        }
+      ],
+      "insiderTip": "Reserve seats on the evening illuminated 'Yoru no Ajisai-go' Hydrangea Train well in advance, and pack slip-on waterproof shoes."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, humid weather (20–27°C) with early-month monsoon rain makes midday touring muggy, though Gora stays 5°C cooler than Tokyo.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Higher-elevation hydrangeas around Gora peak in early July, while July 31 kicks off Lake Ashi's Summer Festival Week with the Kosui Matsuri waterfront fireworks and floating lanterns.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Air-conditioned art retreat at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Ayu & Sagami Bay Kaiseki",
+          "scope": "on-property",
+          "detail": "Cool down in your tatami suite with seasonal river sweetfish, chilled dashi, and crisp Kanagawa sake."
+        },
+        {
+          "title": "Twilight Rotenburo in Cool Highland Air",
+          "scope": "on-property",
+          "detail": "Enjoy Gora's refreshing post-sunset mountain breezes from your private open-air bath."
+        },
+        {
+          "title": "Lake Ashi Kosui Matsuri Fireworks (July 31)",
+          "scope": "nearby-cultural",
+          "detail": "Witness fireworks and floating lanterns illuminate Hakone Shrine's lakeside vermilion torii gate."
+        }
+      ],
+      "insiderTip": "Keep suite terrace doors closed at dusk in July and August to keep forested mountain insects outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 21–28°C highland days offer a classic cool-air escape from 35°C Tokyo, highlighted by the August 16 Hakone Daimonji Yaki bonfire, though typhoon risk persists.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "On August 16, the dramatic Hakone Gora Summer Festival ignites a colossal 108-meter flaming 'Dai' kanji character on the face of Mt. Myojogatake directly visible from Gora, accompanied by fireworks.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Cool museum refuge at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hakone Gora Daimonji Yaki Bonfire & Fireworks (Aug 16)",
+          "scope": "nearby-cultural",
+          "detail": "Watch the giant flaming mountain kanji and summer fireworks light up the night sky above Gora."
+        },
+        {
+          "title": "Cool Highland Retreat at the Indoor Pool & Spa",
+          "scope": "on-property",
+          "detail": "Wait out midday sun indoors before stepping out into refreshing 21°C mountain evenings."
+        },
+        {
+          "title": "Evening Stargazing from Your Private Rotenburo",
+          "scope": "on-property",
+          "detail": "Soak beneath clear highland skies away from Tokyo's summer heat."
+        }
+      ],
+      "insiderTip": "Book August 16 stays 6+ months ahead for Daimonji Yaki, and monitor typhoon forecasts as heavy storms can halt the Hakone Ropeway."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 17–24°C highland days carry early-month typhoon risk, but late September brings silver pampas grass and calm lanes.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "In late September, Sengokuhara's famous susuki (pampas grass) fields (15 minutes away) begin turning shimmering silver-gold, while early autumn mushrooms and chestnuts debut on Gora Kadan's kaiseki menu.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Special exhibition at Pola Museum of Art, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sengokuhara Susuki Pampas Grass Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the sweeping hillside trail 15 minutes west as plumes of pampas grass turn silver-gold."
+        },
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste the season's first matsutake mushrooms, chestnuts, and Sagami Bay autumn fish."
+        },
+        {
+          "title": "Unhurried Afternoon Across Gora Kadan's Baths",
+          "scope": "on-property",
+          "detail": "Enjoy low shoulder-season occupancy in the communal garden baths and stone sauna."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, thinner crowds, and easier suite availability."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 11–19°C highland weather with low rainfall delivers golden Sengokuhara pampas grass, peak matsutake kaiseki, and clear Mt. Fuji views.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "October is peak golden-grass season in Sengokuhara, with crisp clear skies bringing back sharp Mt. Fuji views from Owakudani and Lake Ashi. Matsutake mushrooms and autumn gourds headline Gora Kadan's revered kaiseki.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Special exhibition at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak-Season Matsutake Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in fragrant matsutake broth and seasonal autumn delicacies served in-room."
+        },
+        {
+          "title": "Golden Sengokuhara Pampas Grass & Owakudani Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Hakone Ropeway in crisp 16°C sunshine over steaming volcanic vents toward Mt. Fuji."
+        },
+        {
+          "title": "Twilight Open-Air Onsen in Crisp Autumn Air",
+          "scope": "on-property",
+          "detail": "Soak in free-flowing mineral water as cool October twilight settles over Gora."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead, and pack a warm jacket for 11°C evening walks."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 5–14°C days ignite Gora's wooded hillsides and neighboring Hakone Museum of Art in peak crimson maple foliage.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-November is Gora's visual pinnacle: 200+ blazing scarlet maples canopy the moss garden of neighboring Hakone Museum of Art (5 minutes away) and frame Gora Kadan's outdoor baths. On November 3, Hakone-Yumoto hosts the colorful Daimyo Gyoretsu feudal lord parade.",
+      "oneTimeEvents": [
+        {
+          "title": "Reflections: Views of the World from Impressionism to Contemporary Art",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "Final weeks of the special exhibition at Pola Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Walk to Hakone Museum of Art Moss & Maple Garden",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at opening time 5 minutes away to see 200 scarlet maples glowing above emerald moss."
+        },
+        {
+          "title": "Crimson-Canopy Private Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in steaming mineral water surrounded by peak mid-November foliage in total seclusion."
+        },
+        {
+          "title": "Peak-Autumn Kaiseki & Japanese Sake Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate koyo season with artistically plated maple-leaf motifs and fine regional sakes."
+        }
+      ],
+      "insiderTip": "Reserve mid-November 6 to 9 months in advance—Gora Kadan is one of Japan's most coveted autumn foliage ryokans."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 1–9°C weather pairs crystal-clear Mt. Fuji views with winter Matsuba crab kaiseki and steaming outdoor onsen.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dry December air brings razor-sharp views of snow-capped Mt. Fuji across Hakone. Gora Kadan serves its celebrated winter Matsuba crab kaiseki plan, culminating in traditional toshikoshi soba on December 31.",
+      "oneTimeEvents": [
+        {
+          "title": "The New Vision: Monet and the Contemporary Gaze",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "25th-anniversary Monet exhibition at Pola Museum of Art, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Matsuba Crab Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in sweet male snow crab and warming winter dashi in your private tatami suite."
+        },
+        {
+          "title": "Frosty-Air Open-Air Onsen & Ganbanyoku",
+          "scope": "on-property",
+          "detail": "Contrast freezing December mountain air with steaming natural mineral water and heated stone therapy."
+        },
+        {
+          "title": "Winter Mt. Fuji Sightseeing at Lake Ashi",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy the year's clearest mountain visibility without peak-season crowds."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) is a serene luxury sweet spot with low crowds before New Year's week surcharges."
+    }
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "hotelId": 378,
+  "hotelName": "MASON Pattaya",
+  "city": "Pattaya",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "avoidMonths": [
+    9,
+    10
+  ],
+  "annualOverview": "Sculpted directly into a steep 15-meter granite hillside dropping to Na Jomtien's private shoreline, Vaslab Architecture's 35-villa MASON Pattaya is Thailand's boldest brutalist coastal monument—honoring the ancestral granite stonemasons of nearby Ang Sila through monolithic raw-concrete C-shaped pool villas. Guests lounge beside the cantilevered Sky Pool above the sea, sip architectural pours at Krok-A-Café Espresso Bar, dine at Zila Street Bistro & Bar and the cavernous beachfront Beachside Bar, and experience hot Ang Sila granite stone massage at MASON Spa.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, breezy perfection (22°C–31°C, clear Gulf waters) unlocks private Koh Phai yacht days, quiet Na Jomtien sunsets, and cool coastal dinners.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry, breezy perfection (22°C–31°C, clear Gulf waters) unlocks private Koh Phai yacht days, quiet Na Jomtien sunsets, and cool coastal dinners. At MASON Pattaya, float in the cantilevered brutalist Sky Pool gazing over glass-calm January seas before MASON Spa's signature heated Ang Sila granite stone massage.",
+      "oneTimeEvents": [
+        {
+          "title": "Na Jomtien & Koh Phai Calm-Sea Sailing Peak",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Glassy eastern Gulf waters allow private yacht charters out to uninhabited naval-protected Koh Phai and Koh Rin reefs."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sky Pool Cliffside Sunset & Ang Sila Granite Hot-Stone Ritual at MASON Spa",
+          "scope": "on-property",
+          "detail": "Float in the cantilevered brutalist Sky Pool gazing over glass-calm January seas before MASON Spa's signature heated Ang Sila granite stone massage."
+        },
+        {
+          "title": "Ocean Marina Yacht Club (5 Min) Koh Phai Sailing Charter",
+          "scope": "concierge-access",
+          "detail": "Step aboard a private catamaran minutes away for crystalline winter snorkeling off naval-protected Koh Phai."
+        },
+        {
+          "title": "Uninhabited Koh Phai Private Catamaran & Sanctuary of Truth Teak Carvings",
+          "scope": "nearby-cultural",
+          "detail": "Charter a catamaran from Ocean Marina Yacht Club (5 minutes from Na Jomtien) to coral-ringed Koh Phai, or marvel at master artisans hand-carving the towering all-teak Sanctuary of Truth without a single metal nail."
+        }
+      ],
+      "insiderTip": "Book a Beachfront Grand Pool Villa (the only category sitting directly on the sand) or a Double Grand Pool Villa high on the granite ridge for sweeping elevated sea views."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Warm, rain-free sunshine (23°C–32°C) brings calm sea swimming, Naklua's Lunar New Year heritage, and glowing golden Gulf sunsets.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Warm, rain-free sunshine (23°C–32°C) brings calm sea swimming, Naklua's Lunar New Year heritage, and glowing golden Gulf sunsets. At MASON Pattaya, sip bold espresso framed by razor-sharp concrete ocean portals at Krok-A-Café, transitioning to Italian street bites and cocktails inside the cave-like Beachside Bar at dusk.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year at Naklua Chinese Shrines & Makha Bucha",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Historic Teochew fishing quarter Naklua glows with red lanterns and lion dances, followed by Feb 21 Makha Bucha vigils at Khao Chi Chan Buddha Mountain."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cavernous Beachside Bar Sunset Cocktails & Architectural Espresso at Krok-A-Café",
+          "scope": "on-property",
+          "detail": "Sip bold espresso framed by razor-sharp concrete ocean portals at Krok-A-Café, transitioning to Italian street bites and cocktails inside the cave-like Beachside Bar at dusk."
+        },
+        {
+          "title": "Ang Sila Century-Old Stonemasonry Village & Naklua Lanterns",
+          "scope": "concierge-access",
+          "detail": "Drive north to visit the real Ang Sila stone-carving families whose granite craft inspired MASON's entire architectural identity."
+        },
+        {
+          "title": "Naklua Historic Fishing Pier, Lan Pho Seafood Market & Silverlake Vineyards",
+          "scope": "nearby-cultural",
+          "detail": "Wander historic Naklua's old wooden piers and Lan Pho morning fish market where locals grill mantis shrimp and horseshoe crab, then drive 15 minutes inland to Silverlake's Tuscan-style vineyard at sunset."
+        }
+      ],
+      "insiderTip": "Krok-A-Café Espresso Bar beside the Sky Pool is an architectural icon—arrive right at 08:30 when crisp morning light cuts diagonally through the concrete portals."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunny, dry warmth (25°C–33°C) delivers glassy mornings for kayaking and paddleboarding alongside lively coastal music weekends and breezy evenings.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Sunny, dry warmth (25°C–33°C) delivers glassy mornings for kayaking and paddleboarding alongside lively coastal music weekends and breezy evenings. At MASON Pattaya, step straight from a monolithic stone beachfront villa onto warm March sands for sunrise paddling before relaxing inside your saltwater private pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Pattaya Music Festival Coastal Weekends",
+          "startDate": "2027-03-05",
+          "endDate": "2027-03-27",
+          "note": "Weekend beachfront concert stages along Pattaya and Jomtien celebrate contemporary Thai indie, pop, and rock."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Beachfront Grand Pool Villa Sunrise & Private Kayaking Over Clear Shallows",
+          "scope": "on-property",
+          "detail": "Step straight from a monolithic stone beachfront villa onto warm March sands for sunrise paddling before relaxing inside your saltwater private pool."
+        },
+        {
+          "title": "Nong Nooch Botanical Gardens & Silverlake Sunset Hills",
+          "scope": "concierge-access",
+          "detail": "Explore extraordinary tropical cycad landscapes and Tuscan-style vineyard ridges just 15 minutes inland."
+        },
+        {
+          "title": "Nong Nooch Tropical Botanical Garden & Ang Sila Ancient Stone-Carving Village",
+          "scope": "nearby-cultural",
+          "detail": "Tour Nong Nooch's world-famous cycad and palm collections just 15 minutes from Na Jomtien, or drive north to historic Ang Sila where families still hand-chisel volcanic granite mortars—the very craft honored in MASON's architecture."
+        }
+      ],
+      "insiderTip": "Because MASON is carved into a steep 15-meter granite hillside, use the prompt 24-hour electric buggy service between upper Duplex villas and the beach level."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak hot season (26°C–34°C) brings Chonburi's unique extended Wan Lai Songkran and sand-pagoda artistry, best enjoyed from serene Na Jomtien's southern sanctuaries.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Peak hot season (26°C–34°C) brings Chonburi's unique extended Wan Lai Songkran and sand-pagoda artistry, best enjoyed from serene Na Jomtien's southern sanctuaries. At MASON Pattaya, escape April's frantic Pattaya street water battles behind MASON's dramatic granite walls, enjoying chilled prosecco and Zila Street Bistro's modern Thai-fusion plates.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran & Wan Lai Pattaya / Bang Saen Giant Sand Pagoda Festival",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-19",
+          "note": "Chonburi celebrates extended Songkran through Wan Lai (Apr 18–19), paired with astonishing towering sand pagodas along Bang Saen and Naklua beaches."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Adult-Oriented Brutalist Sanctuary Away From Wan Lai Crowds",
+          "scope": "on-property",
+          "detail": "Escape April's frantic Pattaya street water battles behind MASON's dramatic granite walls, enjoying chilled prosecco and Zila Street Bistro's modern Thai-fusion plates."
+        },
+        {
+          "title": "Bang Saray Stilt-Pier Seafood & Chonburi Sand Pagodas",
+          "scope": "concierge-access",
+          "detail": "Skip Pattaya's Songkran traffic by slipping 10 minutes south to peaceful Bang Saray's wooden seafood piers."
+        },
+        {
+          "title": "Wan Lai Giant Sand Pagodas & Na Jomtien Secluded Cove Refuge",
+          "scope": "nearby-cultural",
+          "detail": "Admire Chonburi's intricate multi-story sand pagodas on April 16–18 before retreating back to Na Jomtien's tranquil southern shoreline far from central Pattaya's traffic gridlock."
+        }
+      ],
+      "insiderTip": "MASON's calm, sculptural atmosphere appeals predominantly to couples and design enthusiasts—making it an extraordinarily serene oasis during lively April weekends."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm early-rain season (26°C–33°C) brings brief afternoon showers, serene low-season beaches, and peak Eastern Thailand tropical-fruit orchard harvests.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Warm early-rain season (26°C–33°C) brings brief afternoon showers, serene low-season beaches, and peak Eastern Thailand tropical-fruit orchard harvests. At MASON Pattaya, watch May clouds cast dramatic sculptural shadows across raw concrete and granite walls while enjoying a floating breakfast delivered to your hillside pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Rayong & Chonburi Eastern Fruit Harvest (Monthong Durian & Mangosteen)",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "Neighboring Rayong and Chanthaburi orchards overflow with Thailand's finest May Monthong durian, mangosteen, and rambutan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "First-Rain Architectural Shadow Play & In-Villa Floating Breakfast",
+          "scope": "on-property",
+          "detail": "Watch May clouds cast dramatic sculptural shadows across raw concrete and granite walls while enjoying a floating breakfast delivered to your hillside pool."
+        },
+        {
+          "title": "Rayong Tropical Fruit Orchards & Khao Chi Chan Dawn",
+          "scope": "concierge-access",
+          "detail": "Feast on tree-ripened May mangosteens and Monthong durian in neighboring Rayong after sunrise at Khao Chi Chan."
+        },
+        {
+          "title": "Eastern Thailand Orchard Durian & Mangosteen Tasting & Khao Chi Chan Dawn",
+          "scope": "nearby-cultural",
+          "detail": "Take a 45-minute drive east into Suphattra Land or boutique Rayong orchards for tree-ripened May mangosteens and Monthong durian, stopping by Khao Chi Chan's gold-inlaid cliff Buddha in crisp morning light."
+        }
+      ],
+      "insiderTip": "Don't skip MASON Spa's signature 'MASON Zila Massage' using warm, hand-polished Ang Sila granite stones—it's uniquely rooted in the local stonemasonry heritage."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant mid-year Gulf breaks (26°C–33°C) keep mornings bright for Sattahip reef snorkeling and uncrowded beachfront lounging just two hours from Bangkok.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Pleasant mid-year Gulf breaks (26°C–33°C) keep mornings bright for Sattahip reef snorkeling and uncrowded beachfront lounging just two hours from Bangkok. At MASON Pattaya, pair clear June mornings on Na Jomtien's private beach with evening charcoal-seared Gulf seafood and craft cocktails overlooking the horizon.",
+      "oneTimeEvents": [
+        {
+          "title": "Sattahip Naval-Protected Coral Coves Calm Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Just 20 minutes south of Na Jomtien, pristine Thai Navy-managed beaches like Nang Ram and Samae San Island offer clear turquoise snorkeling."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mid-Year Design Retreat & Sunset Grill at Zila Street Bistro & Bar",
+          "scope": "on-property",
+          "detail": "Pair clear June mornings on Na Jomtien's private beach with evening charcoal-seared Gulf seafood and craft cocktails overlooking the horizon."
+        },
+        {
+          "title": "Sattahip Navy-Protected Samae San Island Coral Reefs",
+          "scope": "concierge-access",
+          "detail": "Discover translucent turquoise reefs 25 minutes south along Thailand's pristine Royal Navy coastline."
+        },
+        {
+          "title": "Sattahip Navy-Protected Samae San Island Snorkeling & Sea Turtle Conservation Center",
+          "scope": "nearby-cultural",
+          "detail": "Venture 25 minutes south to Thailand's Royal Navy Sea Turtle Conservation Center and crystal-clear Samae San reefs—a pristine world completely different from central Pattaya."
+        }
+      ],
+      "insiderTip": "Reserve Beachside Bar's sunken cave booths before 17:15 in June—it's tiny, dramatically lit, and boasts Na Jomtien's finest sunset framing."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm breezes and passing tropical showers (26°C–32°C) reward slow luxury weekends, lakeside temple visits, and dramatic twilight skies over the Gulf.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Warm breezes and passing tropical showers (26°C–32°C) reward slow luxury weekends, lakeside temple visits, and dramatic twilight skies over the Gulf. At MASON Pattaya, retreat into stone-walled spa suites for aromatic oil and warm-stone release while July breezes sweep across the cantilevered cliffside deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha & Khao Phansa Temple Vigils at Wat Yansangwararam",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "Serene royal-patronage monastery complex 15 minutes from Na Jomtien featuring lakeside pagodas and Buddhist relic shrines."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MASON Spa Couples' Cavern Suite & Rain-Cooled Infinity Plunges",
+          "scope": "on-property",
+          "detail": "Retreat into stone-walled spa suites for aromatic oil and warm-stone release while July breezes sweep across the cantilevered cliffside deck."
+        },
+        {
+          "title": "Wat Yansangwararam Lakeside Sanctuary & Viharn Sien Museum",
+          "scope": "concierge-access",
+          "detail": "Enjoy serene morning cultural wandering amid royal temple pavilions and Chinese imperial artworks 15 minutes away."
+        },
+        {
+          "title": "Wat Yansangwararam Royal Temple Complex & Viharn Sien Imperial Museum",
+          "scope": "nearby-cultural",
+          "detail": "Explore the expansive lakeside pavilions of Wat Yan and neighboring Viharn Sien's remarkable collection of Terracotta Warriors and Qing bronze art during warm July mornings."
+        }
+      ],
+      "insiderTip": "Every villa features a private saltwater pool and oversized circular sunken bathtub—request complimentary bath-bomb and aromatic salt setups at turndown."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balanced late-summer rhythm (26°C–32°C) combines sunny mornings with cooling late showers, lush tropical estates, and unhurried Bang Saray seafood feasts.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Balanced late-summer rhythm (26°C–32°C) combines sunny mornings with cooling late showers, lush tropical estates, and unhurried Bang Saray seafood feasts. At MASON Pattaya, capture dramatic August monsoon-sky contrast against MASON's raw concrete arches before unwinding inside the moody sea-level bar cavern.",
+      "oneTimeEvents": [
+        {
+          "title": "Thai Mother's Day & Coastal Sunset Wellness Escapes",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Long-weekend Bangkok getaway; Na Jomtien's design sanctuaries offer lush rain-washed greenery and glowing evening horizons."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Brutalist Design Photography Hour & Beachside Bar Craft Spritzes",
+          "scope": "on-property",
+          "detail": "Capture dramatic August monsoon-sky contrast against MASON's raw concrete arches before unwinding inside the moody sea-level bar cavern."
+        },
+        {
+          "title": "Chee Chan Golf Resort & Coastal Cafe Hopping in Na Jomtien",
+          "scope": "concierge-access",
+          "detail": "Mix championship golf views with Na Jomtien's stylish independent beach coffee houses."
+        },
+        {
+          "title": "Bang Saray Quiet Fishing Village Piers & Fresh Steamed Blue Crab",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes south to unspoiled Bang Saray village—lined with stilt wooden seafood restaurants jutting over calm bay waters—for midday steamed blue crab and chili-lime sea bass."
+        }
+      ],
+      "insiderTip": "Walk 5 minutes along the quiet shoreline at low tide in August to discover local beachfront seafood grills right beside neighboring Na Jomtien coves."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak eastern Gulf rainfall (25°C–32°C) brings heavy afternoon squalls and choppy seas, turning private pool-villa sanctuaries into tranquil low-season retreats.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Peak eastern Gulf rainfall (25°C–32°C) brings heavy afternoon squalls and choppy seas, turning private pool-villa sanctuaries into tranquil low-season retreats. At MASON Pattaya, watch silver rain curtains sweep across the Gulf from inside your deeply recessed, sheltered C-shaped concrete terrace—pure architectural drama.",
+      "oneTimeEvents": [
+        {
+          "title": "Chonburi Wettest Monsoon Peak & Pre-Vegetarian Shrine Preparations",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Heaviest eastern Gulf downpours occur in September and early October; ideal for private pool-villa cocooning and spa days."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Monsoon Storm-Watching From Your C-Shaped Granite Pool Villa",
+          "scope": "on-property",
+          "detail": "Watch silver rain curtains sweep across the Gulf from inside your deeply recessed, sheltered C-shaped concrete terrace—pure architectural drama."
+        },
+        {
+          "title": "Sanctuary of Truth Hand-Carved Teak Monument",
+          "scope": "concierge-access",
+          "detail": "Contrast MASON's avant-garde concrete minimalism with Pattaya's intricate hand-chiseled all-wood architectural marvel."
+        },
+        {
+          "title": "Rain-Proof Indoor Craft: Sanctuary of Truth & Ang Sila Oyster Farms",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at intricate mythological woodcarvings under the Sanctuary of Truth's soaring timber roof during September squalls, and sample plump Ang Sila bay oysters."
+        }
+      ],
+      "insiderTip": "September weekdays bring MASON's sharpest luxury discounts—its deeply recessed concrete overhangs let you swim in your private pool even during light tropical rain."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Wet early October (25°C–31°C) softens rapidly after mid-month, offering Naklua's vivid Nine Emperor Gods Vegetarian Festival and rising sea clarity by Halloween.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Wet early October (25°C–31°C) softens rapidly after mid-month, offering Naklua's vivid Nine Emperor Gods Vegetarian Festival and rising sea clarity by Halloween. At MASON Pattaya, savor bold Chonburi flavors and uncrowded Sky Pool sunsets as late-October breezes begin clearing the horizon.",
+      "oneTimeEvents": [
+        {
+          "title": "Naklua Sawang Boriboon Vegetarian Festival (Nine Emperor Gods)",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Chonburi's largest Taoist Vegetarian Festival transforms Naklua's Sawang Boriboon shrine into a vibrant white-clad procession and 200-stall plant-based street feast."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Quiet Shoulder Escape & Zila Spicy Eastern-Gulf Seafood Tasting",
+          "scope": "on-property",
+          "detail": "Savor bold Chonburi flavors and uncrowded Sky Pool sunsets as late-October breezes begin clearing the horizon."
+        },
+        {
+          "title": "Naklua Nine Emperor Gods Vegetarian Street Feast (Oct 1–8)",
+          "scope": "concierge-access",
+          "detail": "Sample over 200 authentic Teochew plant-based stalls during Chonburi's grandest Taoist autumn festival."
+        },
+        {
+          "title": "Sawang Boriboon Nine Emperor Gods Feast & Clearing Late-October Breezes",
+          "scope": "nearby-cultural",
+          "detail": "Sample smoky wok-fried radish cake, braised tofu, and Teochew plant-based delicacies across Naklua's yellow-flagged Vegetarian Festival before late-October skies clear toward dry season."
+        }
+      ],
+      "insiderTip": "October 20–31 captures clearing golden sunsets over the Gulf before peak winter weekend rates surge in November."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry northeast winds return in force (24°C–31°C, calm turquoise sea), framing Loy Krathong full-moon dinners and late-November's International Fireworks Festival.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Dry northeast winds return in force (24°C–31°C, calm turquoise sea), framing Loy Krathong full-moon dinners and late-November's International Fireworks Festival. At MASON Pattaya, release organic banana-leaf krathongs from MASON's quiet cove on November 13 before clear dry-season nightcaps at Beachside Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Coastal Lanterns (Nov 13) & Pattaya International Fireworks Festival",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-27",
+          "note": "Full-moon krathongs on Nov 13 are followed by late November's dazzling two-night Pattaya International Fireworks Festival competing over the bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Intimate Cliffside Loy Krathong & Clearing Starlight Over Na Jomtien",
+          "scope": "on-property",
+          "detail": "Release organic banana-leaf krathongs from MASON's quiet cove on November 13 before clear dry-season nightcaps at Beachside Bar."
+        },
+        {
+          "title": "Pattaya International Fireworks Bay Yacht Experience",
+          "scope": "concierge-access",
+          "detail": "Charter an evening vessel late November to view competing international fireworks from calm Gulf waters."
+        },
+        {
+          "title": "Pattaya International Fireworks Bay Cruise & Calm Na Jomtien Loy Krathong",
+          "scope": "nearby-cultural",
+          "detail": "Float handcrafted krathongs along peaceful Na Jomtien sands on November 13, and charter a sunset yacht north into Pattaya Bay late month to watch international fireworks from the open sea."
+        }
+      ],
+      "insiderTip": "Pack minimalist monochrome outfits (black, white, sand, olive)—they pop dramatically against Vaslab's raw concrete and turquoise Sky Pool in clear November light."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak dry coastal glamour (22°C–30°C, cool breezy nights) crowns the year with Wonderfruit Festival minutes away, glass-calm Koh Phai sailing, and beachfront New Year galas.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Peak dry coastal glamour (22°C–30°C, cool breezy nights) crowns the year with Wonderfruit Festival minutes away, glass-calm Koh Phai sailing, and beachfront New Year galas. At MASON Pattaya, mASON is the cult favorite of architects, DJs, and designers attending December's Wonderfruit—recovering by the Sky Pool before twilight feasts.",
+      "oneTimeEvents": [
+        {
+          "title": "Wonderfruit Festival at The Fields (Siam Country Club)",
+          "startDate": "2027-12-09",
+          "endDate": "2027-12-13",
+          "note": "Asia's premier sustainable arts, eco-architecture, music, and farm-to-feast cultural gathering unfolds just 20–25 minutes inland from Na Jomtien."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Wonderfruit Design-Crowd Sanctuary & Cool 22°C Festive Poolside Galas",
+          "scope": "on-property",
+          "detail": "MASON is the cult favorite of architects, DJs, and designers attending December's Wonderfruit—recovering by the Sky Pool before twilight feasts."
+        },
+        {
+          "title": "Wonderfruit Festival at The Fields (20 Minutes Inland)",
+          "scope": "concierge-access",
+          "detail": "Glide smoothly between MASON's serene granite villas and Wonderfruit's bamboo stages, art pavilions, and dawn DJ rituals."
+        },
+        {
+          "title": "Wonderfruit Eco-Architecture & Farm-to-Feast Fields + Cool Coastal Gala",
+          "scope": "nearby-cultural",
+          "detail": "Pair daytime barefoot beach lounging in 29°C sunshine with evening Wonderfruit bamboo-pavilion concerts, Michelin guest-chef farm tables, and dawn sunrise DJ sets just 20 minutes away."
+        }
+      ],
+      "insiderTip": "With only 35 villas and huge popularity among the Wonderfruit Festival crowd, reserve December 9–13 stays at least 5 months ahead."
+    }
+  }
+}

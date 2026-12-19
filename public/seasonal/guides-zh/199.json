@@ -1,0 +1,437 @@
+{
+  "hotelId": 199,
+  "hotelName": "虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)",
+  "city": "輕井澤",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    4,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6
+  ],
+  "annualOverview": "作為虹夕諾雅品牌的旗艦發源地，虹夕諾雅 輕井澤是一座隱身於森林溪谷中、擁有 77 間獨立水畔客房的靜謐聚落，坐擁住客專屬「冥想溫泉（Meditation Bath）」與「星野溫泉 蜻蜓之湯」兩座源泉掛流天然溫泉，並搭配日本料理「嘉助（Kasuke）」與鄰近的榆樹街小鎮。海拔 950 公尺的清涼氣候於五月新綠、七至八月微風避暑季與十月火紅紅葉步入巔峰，隆冬則以「輕井澤暖身獨旅」療癒身心。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "嚴寒多雪的溪谷冬日（-8至2°C，降雨偏低）將冥想溫泉、雪見蜻蜓之湯露天風呂與限定「輕井澤暖身獨旅」昇華至極致。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "白雪覆蓋梯田溪谷與熱氣裊裊的水畔小屋。至 2027 年 2 月 22 日止，館方推出「輕井澤暖身獨旅（Karuizawa Warming Solo Retreat）」，包含包場冥想溫泉、針灸與精油芳療、「嘉助」山岳懷石及房內生薑甘酒暖身吧。",
+      "oneTimeEvents": [
+        {
+          "title": "輕井澤暖身獨旅（Karuizawa Warming Solo Retreat）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-22",
+          "note": "館內三天兩夜冬日養生專案，包含私人冥想溫泉、水療與「嘉助」山岳懷石。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冥想溫泉與蜻蜓之湯雙重源泉巡禮",
+          "scope": "on-property",
+          "detail": "在明暗交替的感官「冥想溫泉」與白雪環繞的「星野溫泉 蜻蜓之湯」間悠然切換。"
+        },
+        {
+          "title": "日本料理「嘉助（Kasuke）」冬日山岳懷石",
+          "scope": "on-property",
+          "detail": "俯瞰梯田溪流，細品信州冬季野味、發酵珍饈與暖心高湯料理。"
+        },
+        {
+          "title": "Kera-Ike 森林天然冰場滑冰",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘至野鳥之森旁的結冰森林池塘，體驗浪漫天然滑冰。"
+        }
+      ],
+      "insiderTip": "建議自東京搭乘北陸新幹線至輕井澤站（約 70 分鐘）並轉乘免費酒店接駁車，切勿在未配備雪胎的情況下於一月自駕。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清冽的高山氣候（-8至3°C，降雨偏低）帶來寂靜雪景、「輕井澤暖身獨旅」最終數週與清朗森林滑冰午後。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "「輕井澤暖身獨旅」持續至 2027 年 2 月 22 日；賓客可於 24 小時開放的圖書休息室品飲焙茶與冬季茶點，再回到客房檜木浴池享受暖湯。",
+      "oneTimeEvents": [
+        {
+          "title": "輕井澤暖身獨旅（Karuizawa Warming Solo Retreat）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-22",
+          "note": "三天兩夜冬日養生、包場冥想溫泉與山岳懷石專案之最終數週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Picchio 冬日野生動物與鼯鼠足跡導覽",
+          "scope": "concierge-access",
+          "detail": "跟隨鄰近星野自然生態研究團隊，在新雪中追蹤野生動物足跡。"
+        },
+        {
+          "title": "Bleston Court Yukawatan 法式森林晚宴",
+          "scope": "nearby-cultural",
+          "detail": "搭乘園區接駁車 3 分鐘上坡，於林間聖殿品嚐享譽盛名的「日本新法式料理」。"
+        }
+      ],
+      "insiderTip": "推薦預訂「水波房（Mizunami）」客室，於私人露台靜聽地熱溫潤的溪水在腳下潺潺流淌。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "寒峭的融雪換季期（-4至8°C，降雨適中）使溪谷略顯蕭瑟潮濕，最適合作為靜謐的館內溫泉與水療身心重啟之旅。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "融雪令貫穿聚落的湯川溪水豐沛奔流，「嘉助」亦開始將初春信州野生山菜端上餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深呼吸泡湯與森林水療精油護理",
+          "scope": "on-property",
+          "detail": "專注於從容的室內養生、針灸療程與圖書休息室的靜謐閱讀時光。"
+        },
+        {
+          "title": "榆樹街小鎮咖啡與烘焙坊漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿木棧道步行 5 分鐘，造訪澤村烘焙坊與丸山咖啡。"
+        }
+      ],
+      "insiderTip": "訂房確認後請立即透過虹夕諾雅官方系統預約「嘉助」或「Bleston Court Yukawatan」的晚餐席次。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽漸暖的春日（1至14°C，降雨適中）於四月下旬迎來高原晚櫻綻放，以及溪谷清新的晨間伸展時光。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月下旬野生山櫻在輕井澤與鄰近小諸城址綻放，「嘉助」則以鮮採信州野生山菜為春季餐桌主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「嘉助」春季山菜懷石晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰梯田溪流，細品鮮嫩野生山菜與在地清流溪魚。"
+        },
+        {
+          "title": "輕井澤野鳥之森晨間觀鳥漫步",
+          "scope": "nearby-cultural",
+          "detail": "與鄰近 Picchio 生態嚮導同行，尋覓春季歸來的林間候鳥。"
+        }
+      ],
+      "insiderTip": "四月日落後溪谷氣溫仍會驟降至逼近冰點，請務必備妥保暖洋蔥式穿搭。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗陽光明媚的高原天氣（7至20°C，降雨適中）在黃金週過後，為梯田溪谷披上耀眼新綠。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "璀璨五月新綠環抱水畔小屋與榆樹街小鎮的春榆樹，最適合露台早餐與黃昏鼯鼠滑翔觀賞行程。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Picchio 野生大鼯鼠滑翔觀賞之旅",
+          "scope": "concierge-access",
+          "detail": "於暮色降臨時在度假村旁的森林中，親睹野生日本大鼯鼠優雅滑翔於樹梢間。"
+        },
+        {
+          "title": "溪谷晨間伸展與露台信州朝食",
+          "scope": "on-property",
+          "detail": "在清新五月空氣中參與溪谷伸展，歸來於房內露台享用豐盛信州早餐。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週輕井澤與榆樹街小鎮塞車人潮；五月中下旬平日堪稱極致完美。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季薄霧與清涼陣雨（12至22°C，降雨偏高）影響森林步道，但鄰近榆樹街小鎮繽紛的「雨傘天空」點亮雨日心情。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "毗鄰的榆樹街小鎮於六月至七月初高掛逾百把彩色雨傘打造年度「輕井澤雨傘天空（Umbrella Sky）」，將梅雨散步化為繽紛奇景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "榆樹街小鎮「輕井澤雨傘天空」漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿著雨潤的湯川木棧道，漫步於逾百把懸空彩色雨傘交織的夢幻長廊。"
+        },
+        {
+          "title": "雨日冥想溫泉與圖書休息室午茶",
+          "scope": "on-property",
+          "detail": "於幽暗靜謐的冥想溫泉靜聽山雨淅瀝，隨後享用下午茶點。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，讓極為搶手的「水波房（Mizunami）」容易預訂許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "沁涼舒爽的高原空氣（16至26°C，降雨適中）使虹夕諾雅 輕井澤成為東京最經典的避暑聖殿，兼具清流樹蔭與長野盛夏物產。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "當東京酷熱難耐，清涼山溪為水畔小屋帶來天然冷氣；入夜後點點漂浮水燈沿著棚田酒廊外的梯田溪流緩緩流淌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "棚田酒廊（Tanada Lounge）漂浮水燈之夜",
+          "scope": "on-property",
+          "detail": "啜飲冰鎮長野工藝飲品，靜看柔和燈火隨梯田溪水緩緩漂流。"
+        },
+        {
+          "title": "輕井澤石之教堂與高原教會漫步",
+          "scope": "nearby-cultural",
+          "detail": "向上步行 8 分鐘，朝聖建築師 Kendrick Kellogg 的有機石材玻璃教堂傑作。"
+        }
+      ],
+      "insiderTip": "輕井澤是東京最炙手可熱的夏季避暑勝地，七月住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "微風習習的舒適高山夏日（17至27°C，降雨適中）呈現最迷人的避暑度假氛圍，並以輕井澤高原教會夢幻夏日燭光夜為最大亮點。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "整個八月，鄰近的輕井澤高原教會以兩千盞搖曳燈籠點亮周遭森林舉辦「夏日燭光夜」，「嘉助」亦供應沁涼夏季山岳料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "輕井澤高原教會夏日燭光夜",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後向上步行 8 分鐘，漫步於兩千盞溫暖燈籠點亮的奇幻森林之中。"
+        },
+        {
+          "title": "住客專屬清晨蜻蜓之湯露天風呂",
+          "scope": "on-property",
+          "detail": "趁日歸泡湯客抵達前，獨享清晨最清幽開闊的森林溫泉。"
+        }
+      ],
+      "insiderTip": "八月住宿請提前 6 個月預訂，並強烈建議搭乘北陸新幹線以避開夏季高速公路嚴重塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼清朗的氣溫（13至22°C，降雨偏高）揭開虹夕諾雅 輕井澤備受推崇的五大秋季體驗，惟颱風外圍環流偶爾帶來豐沛雨勢。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月啟動年度秋季限定體驗——包含棚田酒廊的「信州發酵蒸籠珍饈（松茸、鹿肉、栗子）」、秋日紅葉寫生，以及夜間點燃柴火暖爐的「森邊咖啡酒吧」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "棚田酒廊「信州發酵蒸籠珍饈」午宴",
+          "scope": "on-property",
+          "detail": "須提前 5 天預約，品嚐展現信州發酵智慧與野生菇蕈的秋季限定午餐。"
+        },
+        {
+          "title": "森邊咖啡酒吧星空柴火睡前酒",
+          "scope": "on-property",
+          "detail": "晚間 8:00 至 11:00 依偎在靜謐池畔的柴火暖爐旁，品飲星空靈感特調。"
+        }
+      ],
+      "insiderTip": "出發前 3 天請留意颱風預報，大雨期間棚田酒廊與森邊咖啡酒吧的戶外活動將彈性調整。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽晴朗的秋日（7至16°C，降雨適中）將整座溪谷點燃成火紅楓葉與金黃落葉松，並伴隨人氣極高的輕井澤菇蕈養生之旅。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月中下旬為虹夕諾雅 輕井澤的視覺巔峰：火紅楓樹與金黃落葉松倒映於梯田溪流，搭配 Picchio 森林菇蕈生態導覽與金紅秋景房內露台早餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山路地（Yamaroji）金紅秋色露台早餐",
+          "scope": "on-property",
+          "detail": "於房內露台獨佔最盛秋景，在閃耀金黃落葉松環繞下享用信州朝食。"
+        },
+        {
+          "title": "Picchio 森林野生菇蕈生態導覽",
+          "scope": "concierge-access",
+          "detail": "跟隨自然嚮導深入色彩斑斕的野鳥之森，探索信州豐富的野生菌菇生態。"
+        }
+      ],
+      "insiderTip": "十月住宿請務必提前 6 個月預訂，並選擇平日入住以避開輕井澤週末賞楓塞車潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "微寒乾爽的日子（1至11°C，降雨偏低）於十一月初捕捉壓軸金黃落葉松，隨後步入靜謐初冬溫泉與柴火暖爐之夜。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月初仍留有金黃落葉松與秋季露台早餐（至 11 月 10 日），下旬則迎來清冽星空與森邊咖啡酒吧溫馨的柴火暖爐夜色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晚秋溪谷寫生與靜謐散步",
+          "scope": "on-property",
+          "detail": "免費借用畫冊與日本傳統色鉛筆，親手描繪沉靜優美的晚秋溪谷。"
+        },
+        {
+          "title": "清冽秋夜蜻蜓之湯露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在逼近冰點的高原夜空下，沉浸於熱氣騰騰的露天溫泉仰望璀璨繁星。"
+        }
+      ],
+      "insiderTip": "十一月中下旬正值賞楓季與滑雪季之間的寧靜空窗，住房從容且房價較為平緩。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清冽的初冬（-5至5°C，降雨偏低）啟動「輕井澤暖身獨旅」、Kera-Ike 森林滑冰與輕井澤高原教會聖誕燭光夜。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "12 月 1 日正式推出「輕井澤暖身獨旅」（至 2027 年 2 月 22 日），鄰近輕井澤高原教會亦點亮白雪森林舉辦浪漫聖誕燭光夜。",
+      "oneTimeEvents": [
+        {
+          "title": "輕井澤暖身獨旅（Karuizawa Warming Solo Retreat）",
+          "startDate": "2026-12-01",
+          "endDate": "2027-02-22",
+          "note": "館內三天兩夜冬日養生專案，包含私人冥想溫泉、水療與「嘉助」山岳懷石。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "輕井澤高原教會聖誕燭光夜",
+          "scope": "nearby-cultural",
+          "detail": "向上步行 8 分鐘，沉浸於數千盞燈籠點亮冬日森林的夢幻聖誕氛圍。"
+        },
+        {
+          "title": "冬至柚子溫泉與「嘉助」山岳懷石",
+          "scope": "on-property",
+          "detail": "先於蒸氣天然溫泉徹底暖身，再享用「嘉助」濃郁的信州冬日料理。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬即可完整體驗聖誕燭光夜魅力且房價平緩，能避開 12 月 28 日至 1 月 3 日的年末高峰價位。"
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "hotelId": 219,
+  "hotelName": "Four Seasons Hotel Tokyo at Marunouchi",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "An ultra-intimate 57-room boutique sanctuary inside Pacific Century Place steps from Tokyo Station's Yaesu South Exit (with complimentary Shinkansen platform Meet & Greet), Four Seasons Hotel Tokyo at Marunouchi is a global gastronomic destination housing three-Michelin-starred SÉZANNE and train-watching French bistro MAISON MARUNOUCHI alongside an onsen-style mineral bath spa. Its rhythm peaks in spring and autumn, while SÉZANNE's annual maintenance closure defines January and early February.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) offer tranquil boutique service and onsen-style spa soaking, though three-Michelin-starred SÉZANNE is closed January 1–February 9, 2027 for maintenance.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Three-Michelin-starred SÉZANNE is closed for annual maintenance from January 1 through February 9, 2027. Chef Daniel Calvert's lively 7th-floor bistro MAISON MARUNOUCHI remains open daily for classic French comfort dishes and seasonal afternoon tea overlooking Tokyo Station's bullet trains.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Onsen-Style Mineral Bath & Dry Sauna",
+          "scope": "on-property",
+          "detail": "Warm up in the intimate 6th-floor spa's hot mineral jet bath and sauna after crisp winter walks."
+        },
+        {
+          "title": "Shinkansen-View Lunch at MAISON MARUNOUCHI",
+          "scope": "on-property",
+          "detail": "Watch bullet trains glide past floor-to-ceiling windows over Chef Calvert's celebrated fried chicken and bistro classics."
+        },
+        {
+          "title": "Complimentary Shinkansen Platform Meet & Greet",
+          "scope": "concierge-access",
+          "detail": "Let hotel staff meet you directly at your bullet train car door and escort you 4 minutes to the lobby."
+        }
+      ],
+      "insiderTip": "If dining at SÉZANNE is your primary reason for staying, avoid January 1–February 9, 2027 when the restaurant is closed for maintenance."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) see SÉZANNE reopen on February 10, 2027 after winter maintenance, offering rare late-winter availability and calm boutique luxury.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Following its maintenance closure through February 9, SÉZANNE reopens February 10, 2027 with peak winter Japanese seafood and French haute cuisine, while early plum blossoms bloom in the nearby Imperial Palace East Gardens.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Reopening Winter Tasting at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Experience Chef Daniel Calvert's three-Michelin-starred French-Japanese mastery once it reopens February 10 (Wed–Sun)."
+        },
+        {
+          "title": "Cha-Kabuki Blind Tea Tasting Experience",
+          "scope": "concierge-access",
+          "detail": "Arrange an authentic private Japanese tea-tasting cultural session through the hotel's boutique concierge."
+        }
+      ],
+      "insiderTip": "Staying guests receive priority assistance for SÉZANNE reservations—email the concierge immediately upon booking for post-February 10 dates."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring MAISON MARUNOUCHI's beloved Sakura Afternoon Tea alongside late-March cherry blossoms along Yaesu Sakura-dori and the Imperial Palace moat.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "MAISON MARUNOUCHI launches its annual Sakura Afternoon Tea in March overlooking Tokyo Station, while Yaesu Sakura-dori (2 minutes north) and Marunouchi burst into blooming cherry trees.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sakura Afternoon Tea at MAISON MARUNOUCHI",
+          "scope": "on-property",
+          "detail": "Savor delicate cherry-blossom French pastries and savory bites overlooking the bustling Shinkansen tracks."
+        },
+        {
+          "title": "Yaesu & Nihonbashi Sakura-dori Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 5 minutes north beneath glowing cherry tunnels and historic Nihonbashi stone facades."
+        }
+      ],
+      "insiderTip": "With only 57 rooms, book late-March and early-April stays 6 months ahead, especially if combining Tokyo with Kyoto via Tokyo Station."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Marunouchi and Ginza alongside three-Michelin-starred spring tasting menus at SÉZANNE.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms across the Imperial Palace East Gardens and Ginza (8 minutes south), while SÉZANNE celebrates spring bamboo shoots, white asparagus, and seasonal Japanese seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chef's Table Private Dining at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Book the intimate glass-enclosed Chef's Table for an orchestra-like view of Daniel Calvert's kitchen."
+        },
+        {
+          "title": "Private Tsukiji Outer Market Tour",
+          "scope": "concierge-access",
+          "detail": "Explore Tokyo's culinary heart with a hotel specialist to taste seasonal spring seafood."
+        }
+      ],
+      "insiderTip": "Request a One-Bedroom Suite facing Tokyo Station for dramatic floor-to-ceiling views of arriving and departing Shinkansen."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes strolling Marunouchi Naka-dori's leafy cafés and Ginza's boutiques effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fresh emerald foliage lines Marunouchi Naka-dori just 3 minutes west, while the hotel's intimate 57-room scale keeps service deeply personalized and serene.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Marunouchi Naka-dori & Mitsubishi Ichigokan Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west to stroll leafy brick courtyards and quiet art galleries in mild May sun."
+        },
+        {
+          "title": "Champagne Aperitif at The Bar & Champagne Lounge",
+          "scope": "on-property",
+          "detail": "Sample rare grower Champagnes before dinner at SÉZANNE or MAISON MARUNOUCHI."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Tokyo Station is at peak congestion; mid-to-late May weekdays are smooth and tranquil."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor walks, though direct underground access to Tokyo Station keeps commuting completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Direct underground passageways link Pacific Century Place to Tokyo Station, Marunouchi, and Ginza without needing an umbrella, while the 6th-floor onsen-style mineral bath offers cozy rainy-day warmth.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Onsen Bath & Bespoke Spa Ritual",
+          "scope": "on-property",
+          "detail": "Retreat to the intimate 6th-floor spa for mineral soaking and restorative body treatments."
+        },
+        {
+          "title": "Tokyo Station Gallery & KITTE Indoor Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore historic red-brick architecture and Japanese craft boutiques 3 minutes away without an umbrella."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing coveted SÉZANNE dinner tables noticeably easier than peak spring or autumn."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned Michelin dining and direct underground transit.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "SÉZANNE showcases bright summer Japanese fruits, chilled seafood, and corn-and-truffle creations, while MAISON MARUNOUCHI serves chilled summer fruit afternoon teas.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Tasting Lunch at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Spend peak midday heat experiencing one of Asia's finest restaurants in serene 7th-floor comfort."
+        },
+        {
+          "title": "Underground Yaesu & Ginza Shopping Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore air-conditioned luxury food halls and boutiques directly accessible from the basement."
+        }
+      ],
+      "insiderTip": "Note that SÉZANNE welcomes children over age 13 and cannot accommodate dietary restrictions—plan MAISON MARUNOUCHI for flexible family dining."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning this 57-room boutique haven into a quiet, cool retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Marunouchi's corporate towers hushed during mid-August Obon, the hotel's intimate spa and MAISON MARUNOUCHI feel remarkably tranquil.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Room Breakfast & Slow Boutique Morning",
+          "scope": "on-property",
+          "detail": "Wake to freshly baked pastries and Japanese breakfast overlooking Tokyo Station's morning rush."
+        },
+        {
+          "title": "Chilled Champagne & Bistro Dinner at MAISON MARUNOUCHI",
+          "scope": "on-property",
+          "detail": "Unwind in cool 7th-floor comfort with classic French bistro fare and fine wines."
+        }
+      ],
+      "insiderTip": "Monitor Shinkansen advisories 48 hours ahead in August if departing from Tokyo Station during typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum exhibitions and harvest menus open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "As summer heat eases in late September, SÉZANNE transitions to early-autumn Japanese mushrooms, figs, and richer sauces.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Savor the seasonal shift toward autumn Japanese harvest ingredients and rare French vintages."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 15 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Shinkansen departure times flexible in September in case passing typhoons temporarily slow Tokaido lines."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Marunouchi, Ginza, and the Imperial Palace effortless alongside peak autumn gastronomy at SÉZANNE.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Marunouchi and Ginza, while SÉZANNE celebrates peak autumn matsutake, white truffles, and seasonal Japanese seafood.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Tasting at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Indulge in three-Michelin-starred autumn French-Japanese cuisine paired with rare Burgundy."
+        },
+        {
+          "title": "Marunouchi to Ginza Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk directly from the hotel through historic brick courtyards and sleek Ginza flagships."
+        }
+      ],
+      "insiderTip": "Book October stays 4 months ahead—with just 57 rooms, autumn availability disappears quickly."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues in Marunouchi right outside the hotel alongside early champagne-gold holiday lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Golden ginkgo trees line Gyoko-dori and Marunouchi Naka-dori switches on its champagne-gold winter lights in mid-November just 3 minutes west of the hotel.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Marunouchi Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 3 minutes west to see golden ginkgo foliage glowing beneath champagne-gold holiday lights."
+        },
+        {
+          "title": "Autumn Afternoon Tea at MAISON MARUNOUCHI",
+          "scope": "on-property",
+          "detail": "Warm up with seasonal chestnut and autumn-fruit pastries overlooking Tokyo Station."
+        }
+      ],
+      "insiderTip": "Request a corner Premier Room in November to enjoy crisp autumn light and sweeping views of Tokyo Station's illuminated tracks."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring MAISON MARUNOUCHI's Festive Afternoon Tea with a Japanese twist (Dec 1–30), SÉZANNE holiday dinners, and Marunouchi lights.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "MAISON MARUNOUCHI hosts its acclaimed Festive Afternoon Tea (Dec 1–30, 2026) pairing French ornament-shaped cakes with Japanese Christmas-style fried chicken and hairy-crab bisque, before SÉZANNE closes for maintenance on January 1.",
+      "oneTimeEvents": [
+        {
+          "title": "Festive Afternoon Tea at MAISON MARUNOUCHI",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-30",
+          "note": "On-property 7F holiday afternoon tea pairing French bauble cakes with Christmas fried chicken and crab bisque."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Afternoon Tea at MAISON MARUNOUCHI",
+          "scope": "on-property",
+          "detail": "Experience Tokyo's playful French-Japanese holiday tea overlooking Tokyo Station's winter bustle."
+        },
+        {
+          "title": "Year-End Tasting at SÉZANNE",
+          "scope": "on-property",
+          "detail": "Celebrate December with three-Michelin-starred winter gastronomy before its January maintenance break."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Marunouchi illuminations and SÉZANNE access before December 23–31 peak holiday rates."
+    }
+  }
+}

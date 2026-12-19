@@ -1,0 +1,483 @@
+{
+  "hotelId": 83,
+  "hotelName": "虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)",
+  "city": "竹富",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "宛如竹富島第四座傳統聚落般建造，虹夕諾雅 竹富島（Hoshino Resorts Hoshinoya Taketomi Island）設有48棟紅瓦琉球建築獨棟客房、珊瑚石牆與24小時開放的46公尺溫水橢圓形泳池，帶領旅人沉浸於八重山文化；海島節奏在乾爽晴朗的春秋兩季最為迷人，並迎來擁有600年歷史的種子取祭（Tanadui），夏季則需留意颱風與渡輪停航風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "16～21°C溫和亞熱帶冬日提供寧靜村落散步、24小時溫水泳池與命草養生體驗，但海風讓海灘略顯清涼。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "竹富島冬日較日本本州溫和，46公尺溫水中心泳池與島草「命草（Nuchigusa）」養生體驗格外宜人；餐飲則獻上「島嶼風土（Island Terroir）」法式琉球套餐與香草島鍋。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "結合沖繩長壽傳統的在地島草養生住宿體驗。"
+        },
+        {
+          "title": "滯留安眠體驗 (A good night's sleep during your stay)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-05-31",
+          "note": "搭配西川家居服與靜心島嶼導覽的助眠住宿方案。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "晨間水牛車遊覽",
+          "scope": "concierge-access",
+          "detail": "趁自石垣島前來的一日遊人潮抵達前，乘水牛車緩行於白砂聚落小徑（週日、週二、週五）。"
+        },
+        {
+          "title": "島嶼風土晚宴與香草島鍋",
+          "scope": "on-property",
+          "detail": "品味融入館內庭園栽種命草香草的琉球法式美饌。"
+        },
+        {
+          "title": "星空導覽與24小時溫水泳池",
+          "scope": "on-property",
+          "detail": "在溫熱的46公尺中心泳池中浮游，仰望竹富島少光害的冬夜星空。"
+        }
+      ],
+      "insiderTip": "自石垣港搭乘高速船約10分鐘即可抵達，並可利用飯店接駁；冬季晚間海風微涼，建議備妥輕薄防風外套。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "17～22°C宜人清幽的天候帶來安靜單車騎行與三線琴夜話，但下海游泳穿著防寒衣會更舒適。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "珊瑚石牆旁仍見扶桑花與九重葛綻放，甘蔗採收季為海風添香；週二晚間於歷史喜寶院可參與島歌歌手文化交流。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "運用竹富島植物的草本養生體驗。"
+        },
+        {
+          "title": "滯留安眠體驗 (A good night's sleep during your stay)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-05-31",
+          "note": "結合引導式島嶼放鬆的舒眠住宿方案。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "喜寶院島歌歌手之夜",
+          "scope": "concierge-access",
+          "detail": "每週二晚間伴隨現場三線琴與泡盛，暢聊島嶼故事。"
+        },
+        {
+          "title": "竹富聚落花生豆腐手作",
+          "scope": "concierge-access",
+          "detail": "於島上民宅品茶並學習製作傳統花生豆腐（Jimami Tofu）。"
+        }
+      ],
+      "insiderTip": "確認客房後請盡快透過線上系統預約餐飲與活動，餐廳預約通常於前日下午5:00截止。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～24°C漸暖春陽迎來近代沙海灘早開海灘季與清澈沙巴尼（Sabani）帆船體驗。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "八重山群島於三月中旬迎來日本最早官方海灘開放，近代沙海灘淺灘化作陽光灑落的碧藍潟湖。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "持續至春季的島草養生住宿方案。"
+        },
+        {
+          "title": "滯留安眠體驗 (A good night's sleep during your stay)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-05-31",
+          "note": "持續至五月的靜心舒眠住宿方案。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "傳統沙巴尼木造帆船體驗",
+          "scope": "concierge-access",
+          "detail": "於清澈春旬珊瑚礁海域划行與揚帆體驗琉球傳統木船。"
+        },
+        {
+          "title": "近代沙海灘初春海泳",
+          "scope": "nearby-cultural",
+          "detail": "騎行約10分鐘前往粉白沙灘潟湖，享受日本最早的海水浴。"
+        }
+      ],
+      "insiderTip": "若希望擁有較寬敞的私人庭院與朝南微風躺椅，可考慮「Gajoni」或「Zuki」等獨棟房型。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～26°C溫暖晴日展現極致珊瑚礁清澈度、傍晚聚落騎行與溫和海風，且避開五月梅雨。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "約24°C海溫、盛開九重葛與柔和貿易風，讓四月非常適合騎行前往皆治濱、近代沙海灘與西棧橋賞夕陽。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "運用在地島嶼香草的養生住宿體驗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "傍晚水牛車遊覽",
+          "scope": "concierge-access",
+          "detail": "週一晚間於石垣島末班渡輪離開後，在靜謐聚落中乘車漫遊。"
+        },
+        {
+          "title": "西棧橋黃昏騎行",
+          "scope": "nearby-cultural",
+          "detail": "騎乘館內單車前往歷史石造棧橋，欣賞金黃夕陽映照珊瑚礁。"
+        }
+      ],
+      "insiderTip": "建議安排連住兩晚以上，才能真正體會一日遊人潮散去後竹富島清晨與夜晚的寧靜。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "24～28°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "短暫熱帶陣雨滋養島上植物，雨勢間歇時約26°C海溫仍適合下水；五月亦為命草養生住宿方案最後一個月。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "命草草本養生住宿方案最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yuntaku 酒廊下午茶與三線琴",
+          "scope": "on-property",
+          "detail": "遇五月陣雨時，於酒廊享用免費草本茶、點心與現場三線琴樂。"
+        },
+        {
+          "title": "西表島世界自然遺產行程",
+          "scope": "concierge-access",
+          "detail": "參加導覽一日遊，探訪鄰近西表島紅樹林河道與瀑布。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週船班與航班高峰，改選五月中旬平日。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～30°C高溫晴朗天候在六月中旬梅雨結束後迎來璀璨海色與八重山鳳梨季。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月中旬梅雨退散後，明亮夏陽照耀近代沙海灘與愛之濱，八重山芒果與鳳梨亦進入甜度高峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "愛之濱黎明散步",
+          "scope": "on-property",
+          "detail": "走過度假村私密林徑，於東側珊瑚海岸欣賞日出。"
+        },
+        {
+          "title": "八重山珊瑚礁浮潛",
+          "scope": "concierge-access",
+          "detail": "於梅雨後清澈海域中探索熱帶魚群環繞的珊瑚礁。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具夏季海水清澈度與明亮銀河夜空，且人潮較七、八月從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，可能影響石垣—竹富渡輪與正午騎行。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光讓近代沙海灘淺礁呈現亮眼綠松石色，晴朗夏夜則可在中心泳池畔仰望銀河。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日出泳池暢遊與琉球早餐",
+          "scope": "on-property",
+          "detail": "晨泳後可自九道沖繩小碟或馬賽魚湯等早餐選項中從容享用。"
+        },
+        {
+          "title": "夜間星空導覽",
+          "scope": "on-property",
+          "detail": "避開日間高溫，於竹富島暗空環境中欣賞夏季銀河。"
+        }
+      ],
+      "insiderTip": "七月建議上午9:30前騎行前往海灘，正午紫外線最強時回到遮蔭紅瓦獨棟客房休息。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季與悶熱氣候（27～32°C、高降雨）帶來較高的石垣—竹富渡輪停航與航班延誤風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "約29°C溫暖海溫與遮蔭簷廊具夏島風情，但強勁太平洋颱風可能使渡輪停航，短暫影響島際往返。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "傳統島嶼工藝體驗",
+          "scope": "on-property",
+          "detail": "於室內向在地職人學習傳統竹富編織或手作工藝。"
+        },
+        {
+          "title": "星光中心泳池漂浮",
+          "scope": "on-property",
+          "detail": "入夜後於點燈的24小時橢圓形泳池中消暑放鬆。"
+        }
+      ],
+      "insiderTip": "八月回程航班建議先於石垣島預留一天緩衝，以防颱風造成竹富渡輪暫停行駛。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖泳水與較少人潮，惟颱風頻率高，且秋季文化活動多於下旬展開。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "秋季文化企劃通常於九月下旬揭幕，包含 Yuntaku 酒廊晚間三線琴演出（「夕凪」旋律）、秋收早餐與傳統穀物編織體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yuntaku 酒廊晚間三線琴演奏",
+          "scope": "on-property",
+          "detail": "聆聽在地樂手於黃昏時分彈奏神聖秋日三線琴曲調。"
+        },
+        {
+          "title": "一小時島嶼植物按摩",
+          "scope": "on-property",
+          "detail": "於微風陣雨的日子於室內運用在地島草進行放鬆護理。"
+        }
+      ],
+      "insiderTip": "出發前五天請留意日本氣象廳颱風預報，渡輪可能因海況臨時調整。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "24～28°C溫和晴日、約27°C海溫與漸減的颱風風險，讓十月成為文化與海灘兼具的亮眼月份。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "竹富島擁有600年歷史、列入國家重要無形民俗文化財的「種子取祭（Tanadui）」於晚秋（依農曆多在十月或十一月）舉行，連續兩日呈現神聖舞蹈與狂言。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋日田園手作與穀物收穫",
+          "scope": "on-property",
+          "detail": "隨農業專家於園區田地收穫並精製傳統島嶼穀物。"
+        },
+        {
+          "title": "近代沙海灘暖海游泳",
+          "scope": "nearby-cultural",
+          "detail": "於柔和秋陽下在平穩約27°C碧藍海水中暢遊。"
+        }
+      ],
+      "insiderTip": "十月兼具溫暖下海游泳與豐富的竹富島秋季文化體驗。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "21～26°C溫暖乾爽的秋日帶來清晰島景、靜謐單車小徑與深度文化沉浸。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 26,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "清爽低濕度微風吹拂開放式琉球建築，植物染線織布等秋季文化工坊亦持續至十一月三十日。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "傳統織機織布體驗",
+          "scope": "on-property",
+          "detail": "於歷史竹富織機上以植物染線編織島嶼護身符。"
+        },
+        {
+          "title": "全島單車探索",
+          "scope": "nearby-cultural",
+          "detail": "於乾爽24°C陽光下輕鬆環騎約9公里島嶼海岸與聚落。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽氣候、較低人潮與舒適的正午下水溫度。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～23°C溫和冬日提供逃離本州寒意的暖意與新啟動的養生方案，但下海游泳略感清涼。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十二月一日推出冬日「命草」草本養生住宿方案，搭配暖胃香草島鍋晚餐與清幽聚落晨間時光。",
+      "oneTimeEvents": [
+        {
+          "title": "島草「命草」養生住宿方案 (Island herbs \"Nuchigusa\" Wellness Stay)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-05-31",
+          "note": "以沖繩長壽草本為核心的冬春養生住宿方案。"
+        },
+        {
+          "title": "滯留安眠體驗 (A good night's sleep during your stay)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-05-31",
+          "note": "結合西川家居服與島嶼放鬆行程的舒眠體驗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「命草」草本養生沉浸體驗",
+          "scope": "on-property",
+          "detail": "體驗島草茶飲、水療護理與滋養季節料理。"
+        },
+        {
+          "title": "溫水泳池與十二月星空夜",
+          "scope": "on-property",
+          "detail": "於清冽晴朗的冬夜星空下，在溫熱46公尺中心泳池暢遊。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月上旬至中旬，可享較平穩的假期前房價與清幽氛圍。"
+    }
+  }
+}

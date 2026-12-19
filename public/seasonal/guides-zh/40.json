@@ -1,0 +1,554 @@
+{
+  "hotelId": 40,
+  "hotelName": "京都二條城悅柳酒店 (Garrya Nijo Castle Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "正對世界遺產二條城南側護城河，這座隸屬悅榕集團、僅設 25 間客房的私密靜修聖地，將極簡日式養生哲學與 Singular 餐廳的創新法式料理完美融合。靜謐的竹林水池中庭於春櫻秋楓時節最為動人，而其清幽的市中心位置亦是冬日從容探訪古剎的理想據點。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的冬日（1–9°C）在 1 月 3 日後人潮稀少，凸顯酒店靜謐的養生客房與清幽的二條城清晨。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "新年初詣過後，街對面林木蓊鬱的二條城護城河重歸冬日寧靜。Singular 餐廳的冬季品嚐菜單以京都聖護院蕪菁、松葉蟹與溫潤法式醬汁挑動味蕾，佐以靜謐的中央竹林庭園景致。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，搭計程車約 15 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "客房正念冥想與養生伸展",
+          "scope": "on-property",
+          "detail": "於配備專屬瑜珈空間、冥想聲景與深邃浴缸的「養生客房（Wellbeing Room）」開啟清冽冬晨。"
+        },
+        {
+          "title": "Singular 創新法式冬日饗宴",
+          "scope": "on-property",
+          "detail": "於夜間點燈的竹林水池畔，品嚐以經典法式技法昇華的京都冬季旬味。"
+        },
+        {
+          "title": "二條城開館首波參訪",
+          "scope": "nearby-cultural",
+          "detail": "上午 8:45 跨街步行兩分鐘入場，於淡季難得的靜謐中細聽二之丸御殿的鶯聲地板。"
+        }
+      ],
+      "insiderTip": "若對車流聲較敏感，建議預訂面向靜謐竹林中庭的「庭園景觀房」或「養生客房」，避開堀川通側。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（1–10°C）結合京都全年最靜謐的月份，以及街對面二條城梅林初綻的暗香。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日節分儀式揭開迎春序幕，隨後街對面二條城百株梅林綻放粉白花海。微寒午後最適合於大廳酒廊品飲溫潤草本茶，或悠閒走訪京都美術館。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，車程約 15 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "二條城梅林晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "二月下旬跨街漫步，在無春季人潮干擾下細賞二條城盛開的暗香梅林。"
+        },
+        {
+          "title": "引導式呼吸與靜心冥想課程",
+          "scope": "on-property",
+          "detail": "於極簡靜謐的空間中透過酒店招牌養生課程，徹底消除冬季旅途疲憊。"
+        },
+        {
+          "title": "北野天滿宮梅花祭",
+          "scope": "nearby-cultural",
+          "detail": "2 月 25 日前往西北方 15 分鐘車程處，參加由藝伎與舞伎主持的露天茶席。"
+        }
+      ],
+      "insiderTip": "京都二條城悅柳酒店不設公共溫泉或泳池，建議善用客房深邃浴缸搭配酒店草本浴鹽享受私密暖浴。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 4–14°C 春日搭配適中降雨，街對面二條城迎來早櫻初綻與夜間「櫻花之夜」光雕點燈。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月中下旬，距離大廳僅數步之遙的二條城啟動著名的「櫻花之夜」光雕與夜櫻點燈。Singular 春季菜單亦端出京都初採竹筍、螢烏賊與鮮嫩春草。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "二條城櫻花之夜光雕點燈",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後跨街步行，欣賞點燈夜櫻與古城牆數位光雕藝術。"
+        },
+        {
+          "title": "Singular 春季品嚐菜單",
+          "scope": "on-property",
+          "detail": "於靜謐水池旁品嚐京都首採竹筍與春季鮮味。"
+        },
+        {
+          "title": "堀川水岸晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "沿清幽的林蔭水岸向北漫步至晴明神社，迎接早櫻初綻。"
+        }
+      ],
+      "insiderTip": "全館僅 25 間客房，三月下旬至四月上旬賞櫻季務必提前 5 至 6 個月鎖定。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候讓毗鄰二條城的 300 株櫻花輪番盛放，而精品酒店內依然保有極致靜謐。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二條城內 50 個品種的櫻花在整個四月接力綻放，讓酒店門外坐擁超長賞櫻花期。自喧囂的市區賞櫻熱點歸來，25 間客房的極簡靜修空間能瞬間撫平浮躁。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展，展出室町至桃山時代鉅作。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "二條城清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "開門時分率先入場避開旺季排隊，從容細賞枝垂櫻與晚開八重櫻。"
+        },
+        {
+          "title": "Singular 庭園景觀養生朝食",
+          "scope": "on-property",
+          "detail": "俯瞰初綻新綠的春日竹林，享用滋養身心的日式或西式早餐。"
+        },
+        {
+          "title": "神泉苑皇室古園黃昏漫步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行 3 分鐘，欣賞盛開櫻花倒映於平安時代古池的典雅景致。"
+        }
+      ],
+      "insiderTip": "善用步行僅 2 分鐘的二條城前地鐵站，前往東山或京都車站時可輕鬆避開四月塞車人潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週人潮散去後，14–24°C 的晴暖日子搭配翠綠竹林展現舒心氣息。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月，二條城清流園與酒店的竹林中庭一片蒼翠欲滴。5 月 15 日「葵祭」平安朝廷儀仗即自東北方 15 分鐘處的京都御所出發。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "葵祭平安朝廷儀仗觀禮",
+          "scope": "nearby-cultural",
+          "detail": "5 月 15 日前往京都御所周邊，觀賞身著華服的平安時代隊伍壯闊出發。"
+        },
+        {
+          "title": "靜心茗茶與和菓子午後",
+          "scope": "on-property",
+          "detail": "於靜謐大廳酒廊欣賞陽光灑落翡翠竹林，細品京都茗茶。"
+        },
+        {
+          "title": "鴨川河畔單車漫遊",
+          "scope": "concierge-access",
+          "detail": "在 22°C 和煦晴日向東騎行，探索鴨川河岸與下鴨神社。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後），享有清幽的精品住房氛圍與最舒適的漫步氣候。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）大幅減少人潮，並讓竹林水池中庭在雨中綻放飽和綠意。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "梅雨季將酒店的竹林與石景水池洗滌得翠綠深邃。Singular 推出京都夏季鱧魚與清爽香草料理，鄰近地鐵站亦讓雨日逛展輕鬆無憂。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨中午後草本泡澡與客房靜修",
+          "scope": "on-property",
+          "detail": "聆聽細雨輕敲翠竹，於深邃的極簡浴缸中徹底放鬆。"
+        },
+        {
+          "title": "Singular 夏季品嚐晚宴",
+          "scope": "on-property",
+          "detail": "無須冒雨外出，於館內細品精緻法日融合夏季佳餚。"
+        },
+        {
+          "title": "地鐵直達岡崎公園美術館群",
+          "scope": "nearby-cultural",
+          "detail": "自二條城前站搭乘東西線直達京都頂尖美術館，優雅避雨。"
+        }
+      ],
+      "insiderTip": "六月是靜謐的高 CP 值空檔，房價較親民且 Singular 餐廳極易訂席。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱難耐（24–31°C）、高濕度與市中心祇園祭龐大人潮，讓白天觀光相當耗神。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "7 月 17 日與 24 日，祇園祭山鉾巡行花車就在酒店東側 10 分鐘步程的御池通轉彎行進。返回悅柳清涼無聲的極簡空間，瞬間遠離祭典喧囂與暑氣。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園祭山鉾巡行觀禮",
+          "scope": "nearby-cultural",
+          "detail": "7 月 17 日或 24 日沿御池通往東步行 10 分鐘，觀賞百年花車巡行。"
+        },
+        {
+          "title": "Singular 沁涼夏季養生午宴",
+          "scope": "on-property",
+          "detail": "以清爽京都時蔬與冰鎮澄清湯避開正午 31°C 酷暑。"
+        },
+        {
+          "title": "神泉苑黃昏納涼漫步",
+          "scope": "nearby-cultural",
+          "detail": "入夜後往南步行 3 分鐘，於古池畔感受微涼晚風。"
+        }
+      ],
+      "insiderTip": "建議於上午 8:45 開門時段參訪二條城與古寺，正午高溫時段則留守室內休憩。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最酷熱的月份（25–33°C），悶熱濕氣與偶發颱風陣雨令正午觀光格外吃力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「五山送火」照亮京都群山夜空。冰涼夏夜飲品與 Singular 的冷氣精緻晚宴，為盛夏行程定調從容節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "貴船溪谷川床料理",
+          "scope": "concierge-access",
+          "detail": "委託禮賓部安排私人專車北上，於冰涼山溪上方消暑用餐。"
+        },
+        {
+          "title": "正午正念靜心與音療避暑",
+          "scope": "on-property",
+          "detail": "於 33°C 酷暑午後留在恆溫靜謐的養生空間沉澱身心。"
+        },
+        {
+          "title": "鴨川觀賞五山送火",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日傍晚前往鴨川河畔，靜賞大文字篝火點亮夜空。"
+        }
+      ],
+      "insiderTip": "善用步行兩分鐘的二條城前地鐵站搭乘冷氣地鐵移動，避免於八月烈日下長途步行。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–28°C），月初雖有颱風降雨風險，但九月下旬帶來清幽的平季高價值。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕漸退，Singular 換上初秋菜單，呈現無花果、丹波栗與京都松茸。較稀少的人潮讓探訪二條城與京都市中心無比愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Singular 初秋品嚐菜單",
+          "scope": "on-property",
+          "detail": "搶先品嚐京都初秋蕈菇與時令食材，搭配精選法國佳釀。"
+        },
+        {
+          "title": "二條城平季靜遊",
+          "scope": "nearby-cultural",
+          "detail": "跨街從容細覽二之丸御殿與庭園，免受旺季人潮干擾。"
+        },
+        {
+          "title": "季末鴨川納涼床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "往東搭乘 10 分鐘計程車，趕在 9 月 30 日閉幕前體驗微涼河畔川床。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險大減、養生客房較易預訂且房價相對親民。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 氣候搭配適中降雨，造就理想漫步條件並可輕鬆步行觀賞時代祭。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "10 月 22 日「時代祭」歷史服飾大遊行沿著酒店數分鐘外的御池通壯闊行進。和煦秋陽讓二條城庭園漫步與 Singular 的極品松茸晚宴相得益彰。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "時代祭歷史大遊行",
+          "scope": "nearby-cultural",
+          "detail": "10 月 22 日往東步行 8 分鐘，觀賞 2,000 名歷代盛裝隊伍穿行御池通。"
+        },
+        {
+          "title": "Singular 秋季松茸晚宴",
+          "scope": "on-property",
+          "detail": "於靜謐水池畔細品香氣馥郁的秋茸與京都野味佳餚。"
+        },
+        {
+          "title": "京都御苑晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "於 18°C 和煦秋陽下往東北漫步 15 分鐘，徜徉廣闊皇室林苑。"
+        }
+      ],
+      "insiderTip": "Singular 餐廳席次精巧，十月週末極快客滿，務必在訂房同時鎖定晚餐座位。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 8–17°C 日子將街對面二條城染成緋紅與金黃，令十一月令人難忘。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十一月中下旬，街對面二條城的清流園與銀杏大道化作緋紅金黃交織的畫卷，夜間更舉辦迷人的秋季點燈。結束熱鬧的古寺賞楓後，退回 25 間客房的靜謐聖地倍感療癒。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "二條城秋季夜間點燈與楓葉散策",
+          "scope": "nearby-cultural",
+          "detail": "在微涼十一月暮色中跨街欣賞點燈紅楓與宏偉城門。"
+        },
+        {
+          "title": "清晨地鐵直奔南禪寺與永觀堂",
+          "scope": "nearby-cultural",
+          "detail": "自二條城前站搭乘東西線直達，搶在旺季塞車前獨享楓海。"
+        },
+        {
+          "title": "夜楓歸來後的深邃泡澡與草本茶",
+          "scope": "on-property",
+          "detail": "結束微寒夜楓巡禮後，於極簡套房內泡去一身寒意。"
+        }
+      ],
+      "insiderTip": "全館僅 25 間客房，十一月中旬務必提前 6 個月以上預訂，面向二條城的套房最先售罄。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合十二月初殘楓、節慶法日美饌與歲末前靜謐氣息。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "十二月初二條城內仍留有晚楓，隨後冬霜降臨。Singular 端出歲末節慶品嚐菜單，12 月 31 日夜裡京都市中心亦迴盪著莊嚴的除夜之鐘。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Singular 歲末節慶品嚐晚宴",
+          "scope": "on-property",
+          "detail": "於竹林水池畔以黑松露、冬季海鮮與佳釀歡慶佳節。"
+        },
+        {
+          "title": "冬至柚子泡澡與靜心養生儀式",
+          "scope": "on-property",
+          "detail": "結束微寒的十二月古寺散策後，以芳香柚子湯與呼吸練習暖身。"
+        },
+        {
+          "title": "京都古剎除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日穿暖出門，在 108 聲悠遠鐘響中迎接新年。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 8–22 日）人潮稀少且房價較十一月親民，是極具品味的隱藏版靜修期。"
+    }
+  }
+}

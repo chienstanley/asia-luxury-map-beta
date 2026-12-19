@@ -1,0 +1,417 @@
+{
+  "hotelId": 104,
+  "hotelName": "Sekitei",
+  "city": "Hatsukaichi",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A two-MICHELIN-Key 12-room garden ryokan perched in Miyahama Onsen directly overlooking sacred Miyajima Island and the Seto Inland Sea, Sekitei pairs simple radon hot springs and hideaway architectural salons (Supabunko, Sosotei, and the Underground Library Terrace) with in-room Setouchi kaiseki. Its coastal garden rhythm peaks in spring cherry blossoms and crimson autumn foliage, while winter shines for plump Hiroshima oysters and crisp sea views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny Seto Inland Sea winter days (1 to 10°C, low rain) deliver peak Hiroshima oyster season, serene Hatsumode ferry rides to Itsukushima Shrine, and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Winter is peak season for plump, creamy Miyajima oysters, featured alongside Setouchi stonefish and sea eel (anago) in Sekitei's in-room kaiseki (Hana, Kaze, and Tsuki courses). Clear skies frame Miyajima's Mount Misen across the water.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "In-Room Winter Oyster & Setouchi Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor peak-season Hiroshima oysters, local stonefish, and Hiroshima sake served privately in your tatami suite."
+        },
+        {
+          "title": "Radon Onsen & Underground Library Terrace",
+          "scope": "on-property",
+          "detail": "Soak in the open-air radon hot spring before retreating to the hidden bar-library overlooking the garden."
+        },
+        {
+          "title": "Itsukushima Shrine Winter Hatsumode",
+          "scope": "nearby-cultural",
+          "detail": "Take the 10-minute ferry from Miyajimaguchi to visit Miyajima's floating vermilion torii in crisp morning air."
+        }
+      ],
+      "insiderTip": "Call ahead for Sekitei's complimentary limousine bus pick-up from Miyajimaguchi or Onoura Station, and book Main Building rooms (Tsuremai, Basho, or Yunagi) for panoramic Miyajima views."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, dry coastal weather (2 to 11°C, low rain) coincides with the lively Miyajima Oyster Festival, uncrowded ryokan salons, and peak winter Setouchi seafood.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "The annual Miyajima Oyster Festival takes place in mid-February across the strait, celebrating Hiroshima's prized winter harvest. Back at Sekitei, heated tatami floors and steaming radon baths keep winter evenings deeply cozy.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Miyajima Oyster Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Cross to Miyajima in mid-February to sample freshly grilled oysters and local festival delicacies."
+        },
+        {
+          "title": "Salon Hopping at Sosotei & Bombondo",
+          "scope": "on-property",
+          "detail": "Spend a quiet winter afternoon moving between Sekitei's private tea salon, art spaces, and garden pavilions."
+        }
+      ],
+      "insiderTip": "Upgrade to the Kaze or Tsuki dinner course when booking to highlight Sekitei's signature Seto Inland Sea stonefish and sea eel."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild spring temperatures (5 to 15°C, moderate rain) bring emerging garden blossoms, calm Seto Inland Sea vistas, and late-March cherry blossoms on Miyajima.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Late March brings the first pink sakura blooms around Miyajima's Five-Story Pagoda and Sekitei's own landscaped hillside garden, paired with spring sea bream (tai) and bamboo shoots.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Miyajima Sakura & High-Tide Torii Walk",
+          "scope": "nearby-cultural",
+          "detail": "Catch an early ferry to photograph blooming cherry trees framing Itsukushima Shrine before day-trippers arrive."
+        },
+        {
+          "title": "Garden-Facing Private Bath & Tea Ritual",
+          "scope": "on-property",
+          "detail": "Unwind in a Separate Building suite (such as Yusen or Taikan) overlooking emerging spring foliage."
+        }
+      ],
+      "insiderTip": "Check daily Miyajima tide tables with the concierge so you can time your visit for both high-tide 'floating' views and low-tide walks out to the torii gate."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring days (10 to 20°C, moderate rain) deliver peak sakura across Miyajima's 1,900 cherry trees and serene garden-terrace afternoons at Sekitei.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April blankets Miyajima's hillside temples and Hiroshima Peace Memorial Park's riverbanks in peak cherry blossoms, while Sekitei's 12 rooms remain a hushed, crowd-free sanctuary.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Misen Ropeway & Spring Panorama",
+          "scope": "nearby-cultural",
+          "detail": "Ascend Miyajima's sacred peak in clear spring air for sweeping views over Seto Inland Sea islets."
+        },
+        {
+          "title": "Spring Kaiseki & Hiroshima Sake Pairing",
+          "scope": "on-property",
+          "detail": "Pair delicate spring Setouchi seafood with boutique Saijo-region sakes curated by the ryokan."
+        }
+      ],
+      "insiderTip": "Book April stays 6 to 12 months in advance (direct email/phone opens up to a year ahead) to secure one of the three sea-view Main Building rooms."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy coastal weather (15 to 24°C, moderate rain) highlights lush emerald greenery across Sekitei's tiered garden once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Fresh May greenery (shinryoku) envelops the outdoor radon bath and Azumaya gazebo, making slow afternoons reading in Supabunko library effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Azumaya Garden Pavilion Afternoon",
+          "scope": "on-property",
+          "detail": "Lounge in the open-air garden pavilion listening to birdsong and rustling May maples."
+        },
+        {
+          "title": "Iwakuni Kintaikyo Bridge Day Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 25 minutes west to stroll Japan's iconic five-arched wooden bridge in mild sunshine."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Miyajima ferries face long queues; mid-to-late May weekdays are tranquil."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and high humidity (19 to 26°C, high rain) veil Miyajima in mist, favoring indoor salon lounging and private onsen soaking.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Raindrops glisten across Sekitei's mossy stepping stones and koi pond, creating a deeply poetic backdrop for unhurried radon soaking and literary afternoons.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Radon Onsen & Spa Treatment",
+          "scope": "on-property",
+          "detail": "Reserve an in-house spa treatment followed by quiet soaking beneath the sheltered outdoor bath eaves."
+        },
+        {
+          "title": "Early Check-In & Extended Salon Stay",
+          "scope": "on-property",
+          "detail": "Request 1:00 PM early check-in to maximize tranquil rainy-day reading in Supabunko and Sosotei."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing unique Summer House rooms (Anan or Kochuan) much easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense coastal heat and humidity (23 to 31°C, high rain) make midday Miyajima exploring muggy, though Kangen-sai's sacred illuminated boat festival adds rare summer magic.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Itsukushima Shrine holds its ancient Kangen-sai musical boat festival (by lunar calendar, typically July or August), while Sekitei serves chilled summer Setouchi anago and seasonal dashi.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chilled Summer Anago & Setouchi Kaiseki",
+          "scope": "on-property",
+          "detail": "Cool down in your air-conditioned suite with delicate summer sea eel and chilled Hiroshima sake."
+        },
+        {
+          "title": "Evening Garden Breeze & Nightcap",
+          "scope": "on-property",
+          "detail": "Enjoy chilled drinks at the Underground Library Terrace after sunset cools the hillside."
+        }
+      ],
+      "insiderTip": "Visit Miyajima right at 7:30 AM in July to beat both intense midday heat and tour-bus crowds."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering temperatures (25 to 32°C, high rain), Obon holiday crowds, and typhoon risk reduce daytime comfort, favoring quiet indoor-outdoor ryokan relaxation.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Hiroshima's August 6 Peace Memorial Ceremony and evening floating lanterns (Toro Nagashi) draw solemn reflection 40 minutes east, while Sekitei's wooded hillside stays hushed.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Night Open-Air Radon Bath",
+          "scope": "on-property",
+          "detail": "Soak under starry Setouchi skies once evening sea breezes cool the garden."
+        },
+        {
+          "title": "Hiroshima Peace Memorial Museum Visit",
+          "scope": "nearby-cultural",
+          "detail": "Spend peak midday heat inside the air-conditioned museum 40 minutes east by JR train."
+        }
+      ],
+      "insiderTip": "Monitor typhoon advisories 48 hours ahead in August, as Seto Inland Sea ferries can pause during severe storms."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (20 to 28°C, high rain) create unpredictable weather, though harvest-moon views over Miyajima reward flexible travelers.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Between passing storms, September brings glowing harvest-moon reflections over the Seto Inland Sea and the culinary shift toward early-autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor the first autumn mushrooms and seasonal Seto Inland Sea fish in quiet September solitude."
+        },
+        {
+          "title": "Moonlit Salon & Sake Tasting",
+          "scope": "on-property",
+          "detail": "Admire the autumn moon from Sekitei's garden-facing lounges with aged local sake."
+        }
+      ],
+      "insiderTip": "Keep ferry and Sanyo Shinkansen plans flexible during September typhoon watches."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny Setouchi autumn days (14 to 23°C, moderate rain) deliver ideal weather for Miyajima hikes, steaming onsen soaking, and peak autumn gastronomy.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Comfortable 21°C sunshine illuminates Miyajima's coastline, while Sekitei's kitchen celebrates autumn matsutake mushrooms, fatty Setouchi fish, and early-season oysters.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake & Setouchi Kaiseki",
+          "scope": "on-property",
+          "detail": "Indulge in aromatic matsutake broths and freshly landed local seafood in your private suite."
+        },
+        {
+          "title": "Miyajima Daisho-in Temple & Forest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Miyajima's atmospheric hillside temple complex in crisp, clear October sun."
+        }
+      ],
+      "insiderTip": "October is the insider sweet spot for enjoying Sekitei's garden and Miyajima without November's peak foliage crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp autumn days (8 to 17°C, low rain) ignite Miyajima's famous Momijidani Park and Sekitei's own Japanese garden in blazing crimson maples.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late November is Miyajima's visual climax: over 700 crimson Japanese maples blaze across Momijidani (Maple Valley) Park, mirrored by Sekitei's own glowing autumn garden.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Miyajima Momijidani Park Dawn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take the earliest ferry to stroll beneath 700 fiery red maples before midday crowds arrive."
+        },
+        {
+          "title": "Autumn Foliage Radon Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in hot mineral water surrounded by glowing crimson and gold garden maples."
+        }
+      ],
+      "insiderTip": "Book November stays 6 to 12 months ahead via direct email/phone, as Sekitei's 12 rooms sell out fastest during maple season."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny early-winter days (3 to 12°C, low rain) offer crisp Seto Inland Sea views, plump early-winter oysters, and steaming radon onsen luxury before year-end crowds.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early December retains late autumn foliage in sheltered garden corners before settling into tranquil winter stillness with peak Hiroshima oysters and yuzu-scented solstice warmth.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Solstice Onsen & Oyster Kaiseki",
+          "scope": "on-property",
+          "detail": "Warm up in the steaming outdoor radon bath before an intimate winter Setouchi dinner."
+        },
+        {
+          "title": "Quiet Pre-Holiday Miyajima Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Admire Itsukushima Shrine and quiet island lanes in crisp, uncrowded December sunshine."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers peak winter oyster dining and serene occupancy before New Year's week rates surge."
+    }
+  }
+}

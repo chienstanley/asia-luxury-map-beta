@@ -1,0 +1,472 @@
+{
+  "hotelId": 90,
+  "hotelName": "由布院 ENOWA (ENOWA Yufu)",
+  "city": "由布院",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "榮獲米其林二星鑰、隱身於由布院上方蒼翠山坡的植物美學秘境，由布院 ENOWA 將 19 間各附天然溫泉浴池的極簡別墅與客房，與九州最負盛名的產地直送餐廳 JIMGU 完美結合。清幽山居於秋霧、冬日根莖旬味季與春櫻時節最為動人，盛夏則是遠離九州平地酷暑的清涼高原避暑勝地。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷乾爽的山間冬日（-2–7°C）偶有瑞雪輕覆，成就 JIMGU 最自豪的冬蔬美饌季與熱氣氤氳的私人溫泉。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "白雪經常輕灑於周邊杉林山丘與由布岳，金鱗湖畔亦升起由布院最具代表性的冬日「朝霧」。冬季是 JIMGU 餐廳最引以為傲的料理季節，端出採自自有有機農場、經冬霜淬鍊而格外清甜的根莖時蔬，佐以大分豐後牛與山野珍味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIMGU 冬季植物美學品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品嚐主廚最得意的季節饗宴，盡享經冬霜增甜的農場時蔬、招牌花束料理與大分頂級肉品。"
+        },
+        {
+          "title": "雪氣中的私人露天溫泉",
+          "scope": "on-property",
+          "detail": "於別墅露台浸潤源泉掛流的天然溫泉，靜看白煙裊裊融進冰冷山氣。"
+        },
+        {
+          "title": "金鱗湖清晨朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨搭車 10 分鐘下山，親睹溫熱湖泉與零下冷空氣交會而成的金色晨霧。"
+        }
+      ],
+      "insiderTip": "一、二月自駕前往由布院務必配備雪胎或雪鍊以應對結冰山道，否則建議直接預約酒店由布院站出發的免費接駁專車。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清幽的氣候（-1–9°C）結合由布院全年最靜謐的月份，最適合從容獨享私人溫泉與冬收菜單。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "由布院步入幽靜的淡季節奏，晴朗冬晨可清晰望見殘雪點綴的由布岳。館內於 The Library 壁爐旁辦理入住、享用免費迷你吧開胃酒與溫潤植物料理，構築最慢活的療癒假期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "ENOWA 自有有機農場導覽",
+          "scope": "on-property",
+          "detail": "隨館內人員漫步實踐土壤再生的山坡農場，在晚宴前親見冬季十字花科時蔬與香草。"
+        },
+        {
+          "title": "The Library 午後靜讀與品茗",
+          "scope": "on-property",
+          "detail": "於微寒冬日午後翻閱精選設計畫冊、品飲九州茗茶並俯瞰山谷景致。"
+        },
+        {
+          "title": "COMICO ART MUSEUM YUFUIN 清幽賞藝",
+          "scope": "nearby-cultural",
+          "detail": "趁淡季無擁擠人潮，細賞隈研吾於鎮上打造的燒杉木當代美術館。"
+        }
+      ],
+      "insiderTip": "ENOWA 座落於清幽山坡、周邊無步行可達的餐廳，建議入住期間每晚皆於館內預訂一泊二食。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和漸暖的春日（2–14°C）伴隨適中降雨，為有機農場帶來初春嫩芽與三月下旬大分川畔的櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "三月下旬，粉嫩櫻花與金黃油菜花沿著大分川畔盛放，與遠方由布岳雙峰相映成趣。JIMGU 亦以鮮嫩春筍、野生山草與食用花朵，將產地直送品嚐菜單換上春日新貌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIMGU 春收植物品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品嚐數小時前剛採摘的由布院初春山菜、蘆筍與春日香草。"
+        },
+        {
+          "title": "大分川櫻花與油菜花散策",
+          "scope": "nearby-cultural",
+          "detail": "三月下旬漫步平坦河岸步道，一次定格粉櫻、金黃花海與由布岳絕景。"
+        },
+        {
+          "title": "搭乘「由布院之森」景觀列車抵達",
+          "scope": "nearby-cultural",
+          "detail": "自博多搭乘九州最具代表性的翡翠綠觀光列車，沿途飽覽轉綠山谷。"
+        }
+      ],
+      "insiderTip": "建議預訂「山頂天空亭閣（Hilltop Sky Pavilion）」或附設露天風呂的獨棟別墅，無遮蔽俯瞰甦醒中的春季山谷。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–19°C 氣候迎來由布院四月初滿開櫻花，而 ENOWA 的山坡秘境依然保有極致靜謐。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "受惠於較高海拔，由布院櫻花較福岡晚開至四月上中旬，為旅人提供絕佳的第二波賞櫻窗口。晴暖白晝最適合於別墅露天泡湯，並於 JIMGU 品嚐生機勃勃的春季植物料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人植物農場與春日採集漫步",
+          "scope": "on-property",
+          "detail": "在 16°C 清朗春陽下漫步花開滿園的山坡菜圃，感受春蔬最旺盛的生命力。"
+        },
+        {
+          "title": "金鱗湖清晨賞櫻與朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "上午 8:00 前抵達，趕在一日遊客湧滿湯之坪街道前獨賞櫻影倒映湖面。"
+        },
+        {
+          "title": "露台朝食與清晨私人溫泉",
+          "scope": "on-property",
+          "detail": "於清朗春氣中泡完晨湯，再享用現烤麵包與農場鮮蛋料理。"
+        }
+      ],
+      "insiderTip": "四月賞櫻季請提前 4 至 6 個月訂房，並避開 4 月 29 日至 5 月 5 日的日本黃金週，屆時由布院鎮內窄路極易塞車。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後迎來 11–23°C 晴暖天氣，翠綠群山與由布岳登山季展現迷人活力。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週人潮散去後，由布院盆地化作一片透亮新綠，由布岳登山季亦正式展開。初夏莓果、鮮嫩綠葉與大分海味點亮 JIMGU 的季節菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布岳清晨稜線健行",
+          "scope": "nearby-cultural",
+          "detail": "於晴朗五月天前往 15 分鐘車程外的「豐後富士」登山口，登高飽覽別府灣與九重連山。"
+        },
+        {
+          "title": "登山後的私人溫泉與草本桑拿",
+          "scope": "on-property",
+          "detail": "於新綠環繞的別墅礦泉中徹底舒緩雙腿疲勞。"
+        },
+        {
+          "title": "JIMGU 初夏產地直送晚宴",
+          "scope": "on-property",
+          "detail": "以豐盛的五月農場嫩蔬與豐後水道鮮魚歡慶初夏。"
+        }
+      ],
+      "insiderTip": "五月氣溫回暖後，黃昏時分務必隨手關妥別墅露台拉門，以防山間昆蟲飛入。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 16–25°C 梅雨季豪雨常遮蔽山景，惟山嵐霧氣與溪畔螢火蟲為室內靜修添上詩意。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月豪雨浸潤由布院的杉木林並令山澗豐沛，潮濕夏夜裡溪畔偶見野生螢火蟲飛舞。館內落地窗外飄過的流動山嵐，讓私人泡湯化作一場深層冥想儀式。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "聽雨私人溫泉靜修",
+          "scope": "on-property",
+          "detail": "於設有遮蔽的天然礦泉中，靜聽梅雨敲打杉葉的療癒天籟。"
+        },
+        {
+          "title": "由布院溪畔夏夜尋螢",
+          "scope": "nearby-cultural",
+          "detail": "向館方詢問周邊秘境溪流，於溫熱陣雨過後尋覓閃爍螢光。"
+        },
+        {
+          "title": "JIMGU 慢節奏美食靜修",
+          "scope": "on-property",
+          "detail": "沉浸於不受雨勢干擾的美食假期，細品夏季香草與大分漁獲。"
+        }
+      ],
+      "insiderTip": "六月陣雨頻繁，建議攜帶好穿脫的防水鞋以利往返獨棟別墅與餐廳主館。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 20–29°C 氣候伴隨月初梅雨與山林蚊蟲，略影響戶外休憩，惟入夜較福岡涼爽許多。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "儘管七月初仍有梅雨尾聲，由布院 450 公尺的海拔讓夜晚明顯比九州平地城市清爽。JIMGU 夏季菜單洋溢陽光熟成的傳家番茄、甜玉米與冰鎮草本清湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIMGU 盛夏豐收晚宴",
+          "scope": "on-property",
+          "detail": "品嚐直接採自山坡農場的盛夏茄果、香草與沁涼前菜。"
+        },
+        {
+          "title": "清涼山氣中的暮色露天泡湯",
+          "scope": "on-property",
+          "detail": "日落後於私人露天風呂感受由布院特有的舒爽晚風。"
+        },
+        {
+          "title": "山並公路（Yamanami Highway）高原兜風",
+          "scope": "nearby-cultural",
+          "detail": "往南駕車 30 分鐘深入涼爽的九重高原，飽覽壯闊火山草原。"
+        }
+      ],
+      "insiderTip": "盛夏林間別墅夜間易吸引甲蟲與飛蛾，務必善用房內防蚊備品並緊閉紗門。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖的 21–30°C 高原氣候與山風成為遠離 35°C 平地酷暑的避暑首選，惟仍需留意颱風動態。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "有別於酷熱難耐的平地城市，由布院八月的高原空氣格外宜人。八月下旬更迎來日本歷史最悠久的獨立影展「由布院電影節」，為靜謐溫泉鄉注入濃厚藝文氣息。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布院電影節放映與座談",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬進鎮參與日本獨立電影放映與導演映後對談。"
+        },
+        {
+          "title": "高原微風泡湯與免費酒吧小酌",
+          "scope": "on-property",
+          "detail": "於綠蔭遮蔽的別墅露台品飲冰涼大分臭橙（Kabosu）特調。"
+        },
+        {
+          "title": "JIMGU 夏季植物美學饗宴",
+          "scope": "on-property",
+          "detail": "細賞盛夏農場豐收食材化作輕盈如藝術品的精緻佳餚。"
+        }
+      ],
+      "insiderTip": "八月請密切關注九州颱風預報——JR 由布院之森遇強颱可能停駛，建議預留高速巴士或私人包車備案。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（16–26°C），月初雖有颱風風險，但九月下旬迎來清朗秋氣與初現的盆地朝霧。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月中下旬暑濕消散，經典的清晨「朝霧」開始重返由布院盆地。大分珍貴的新鮮青臭橙（Kabosu）、無花果與初秋蕈菇亦相繼登上 JIMGU 餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIMGU 初秋臭橙與秋收菜單",
+          "scope": "on-property",
+          "detail": "品嚐大分最具代表性的清香青臭橙搭配初秋農場旬味。"
+        },
+        {
+          "title": "由布院彩繪玻璃與職人藝廊散策",
+          "scope": "nearby-cultural",
+          "detail": "趁賞楓人潮尚未湧現，從容逛遍鎮上獨立陶藝與木工坊。"
+        },
+        {
+          "title": "秋夜晴空下的私人溫泉",
+          "scope": "on-property",
+          "detail": "伴隨微涼九月下旬夜色，於滿天星斗下享受靜謐暖湯。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風機率大減、別墅選擇充裕且房價低於賞楓旺季。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 10–20°C 晴日降雨稀少，帶來壯麗的盆地朝霧、銀白芒草原與極致產地直送美饌。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月是觀賞「朝霧」的黃金季節：日夜溫差讓日出時的由布院盆地籠罩於發光白霧之中，自 ENOWA 山坡即可居高臨下俯瞰。由布岳山坡亦隨風搖曳著銀白芒草。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "別墅露台日出雲海朝霧鑑賞",
+          "scope": "on-property",
+          "detail": "一邊浸潤私人溫泉，一邊俯瞰金色晨霧吞沒腳下的由布院盆地。"
+        },
+        {
+          "title": "JIMGU 秋收品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品嚐炭烤栗子、秋根時蔬與九州野味，佐以精選日本葡萄酒。"
+        },
+        {
+          "title": "狹霧台展望台與九重高原兜風",
+          "scope": "nearby-cultural",
+          "detail": "駕車 10 分鐘停靠狹霧台，飽覽由布岳與金黃秋日草原全景。"
+        }
+      ],
+      "insiderTip": "十月週末請提前 4 至 6 個月訂房，並備妥保暖外套以應對 10°C 的日出低溫。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 4–15°C 日子將由布岳山麓與金鱗湖點燃成極盛緋紅，並伴隨夢幻清晨朝霧。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是由布院的視覺巔峰：緋紅楓葉映襯著金鱗湖蒸氣裊裊的朝霧，並夾道環抱通往 ENOWA 的林間山徑。清冷空氣讓私人泡湯與 JIMGU 暖心饗宴的交替體驗令人難忘。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨朝霧與緋紅楓影",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 搶在觀光巴士抵達前，欣賞紅楓倒映於湖面晨霧的絕景。"
+        },
+        {
+          "title": "JIMGU 盛秋植物美學晚宴",
+          "scope": "on-property",
+          "detail": "盡享晚秋根莖時蔬、野生蕈菇與頂級大分豐後牛。"
+        },
+        {
+          "title": "秋楓暮色中的私人溫泉",
+          "scope": "on-property",
+          "detail": "在微寒十一月暮色降臨山丘之際，浸潤於熱氣騰騰的天然礦泉。"
+        }
+      ],
+      "insiderTip": "由布院楓紅較京都略早見頃，十一月上中旬別墅務必提前 6 至 9 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 0–9°C 氣候，結合白雪點綴的由布岳、JIMGU 招牌冬蔬美饌與靜謐溫泉時光。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "初冬寒霜將 ENOWA 農場的蔬菜淬鍊至甜度巔峰，白雪亦偶爾輕覆由布岳雙峰。歲末跨年前的清靜數週，最能享受從容的溫泉與美饌假期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "JIMGU 冬季蔬菜品嚐菜單",
+          "scope": "on-property",
+          "detail": "品嚐主廚最鍾愛的冬日料理季，匯集霜甜根莖、松露與大分和牛。"
+        },
+        {
+          "title": "熱騰騰私人溫泉與壁爐酒廊",
+          "scope": "on-property",
+          "detail": "感受冰冷十二月山氣與溫熱天然溫泉的極致反差。"
+        },
+        {
+          "title": "金鱗湖冬日極厚朝霧晨賞",
+          "scope": "nearby-cultural",
+          "detail": "於晴朗霜晨早起出發，見證全年最濃郁壯觀的湖面朝霧。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且正值冬蔬料理巔峰，自駕前請先確認山區初雪路況。"
+    }
+  }
+}

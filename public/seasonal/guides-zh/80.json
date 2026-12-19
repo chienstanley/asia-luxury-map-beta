@@ -1,0 +1,471 @@
+{
+  "hotelId": 80,
+  "hotelName": "沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)",
+  "city": "沖繩",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於俯瞰金秀喜瀨鄉村俱樂部與名護灣的清爽山坡上，沖繩麗思卡爾頓酒店（The Ritz-Carlton Okinawa）將琉球建築意象與高爾夫球場、以 ESPA 理念打造的森林水療中心及四間餐飲空間相融，包含 Riva Ristorante 與喜瀨鐵板燒。戶外泳池於四月至十月開放，使春季與十月成為暢享全套度假設施的理想時段，冬季則以日本最早櫻花與賞鯨體驗為亮點。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～19°C溫和亞熱帶冬日帶來名護著名的早開櫻花與宜人高爾夫氣候，但戶外泳池暫停開放。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "戶外泳池於三月三十一日前維持關閉，改由溫熱室內泳池與水療熱浴體驗取代；一月下旬名護城公園與八重岳迎來日本最早盛開的深粉紅寒緋櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "名護櫻花祭 (Nago Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-01-31",
+          "note": "距飯店車程約15分鐘北上的名護城公園有20,000株寒緋櫻與遊行活動。"
+        },
+        {
+          "title": "本部八重岳櫻花祭 (Motobu Yaedake Cherry Blossom Festival)",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "距飯店約35分鐘車程的八重岳山坡有7,000株早開櫻花盛放。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "金秀喜瀨鄉村俱樂部冬日高爾夫",
+          "scope": "nearby-cultural",
+          "detail": "於清爽舒適的18°C亞熱帶空氣中，在相鄰的18洞錦標賽球場揮桿。"
+        },
+        {
+          "title": "室內泳池與水療熱浴體驗",
+          "scope": "on-property",
+          "detail": "於溫熱室內泳池、石造桑拿與俯瞰森林的水療池中暖身舒緩。"
+        },
+        {
+          "title": "喜瀨鐵板燒冬日和牛晚宴",
+          "scope": "on-property",
+          "detail": "以琉球手工器皿盛裝現煎沖繩黑毛和牛與冬季海味。"
+        }
+      ],
+      "insiderTip": "由於冬季戶外泳池關閉，建議挑選池畔小屋客房（Cabana）或高樓層海灣景客房，並將重點放在高爾夫、水療與北部賞櫻。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～20°C涼爽宜人的天候帶來座頭鯨賞鯨旺季與今歸仁城櫻花，但戶外泳池仍未開放。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "座頭鯨洄游至鄰近本部海域，世界遺產今歸仁城跡二月初亦有夜間點燈冬櫻；戶外泳池則於三月仍維持關閉。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "距飯店車程約40分鐘北上的歷史城跡石垣旁有夜間點燈冬櫻。"
+        },
+        {
+          "title": "喜璃癒志夢幻燈飾 (Kariyushi Dream Fantasy)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-02-28",
+          "note": "鄰近喜璃癒志海岸線的冬季燈飾景致。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Riva Ristorante 沖繩南義式晚宴",
+          "scope": "on-property",
+          "detail": "結合陽光南義式料理手法與冬季沖繩海產及香草。"
+        },
+        {
+          "title": "本部賞鯨行程",
+          "scope": "concierge-access",
+          "detail": "自本部港搭乘冬季賞鯨船出海，近距離尋找座頭鯨身影。"
+        }
+      ],
+      "insiderTip": "二月適逢日本職棒於沖繩北部春訓，若計畫自駕環島請提前預約名護一帶租車。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C漸暖春氣適合高爾夫與麗思野餐籃（Ritz-Nic），但戶外泳池至四月一日才重新開放。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "春陽溫暖山坡球場與海灣視野，住客可預訂特色麗思野餐籃前往戶外賞景，靜待四月一日戶外泳池重啟。",
+      "oneTimeEvents": [
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "距飯店車程約40分鐘南下的讀谷體驗王國村3,000盞燈籠展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "麗思野餐籃 (Ritz-Nic Gourmet Picnic)",
+          "scope": "on-property",
+          "detail": "於大廳酒廊預約匯集12種以上沖繩風味點心的野餐籃，於自然中悠閒享用。"
+        },
+        {
+          "title": "Gusuku 涮涮鍋與現場三線演奏",
+          "scope": "on-property",
+          "detail": "於露台享用特選山豬或和牛涮涮鍋，伴隨傳統沖繩三線琴音。"
+        }
+      ],
+      "insiderTip": "麗思野餐籃需於前晚9:00前預約，另請留意戶外泳池於四月一日才正式開放。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日迎來四月一日戶外泳池與鄰近喜瀨海灘開放，是五月梅雨前的理想時節。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "戶外泳池於四月一日重新開放（8:00～18:00），並提供前往喜瀨海灘的接駁服務；溫和海風讓大廳酒廊與酒吧的黃昏時光格外愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "戶外泳池與池畔小屋重啟時光",
+          "scope": "on-property",
+          "detail": "在俯瞰翠綠高爾夫球場與海灣的無邊際泳池畔享受春陽。"
+        },
+        {
+          "title": "黃昏下午茶與調酒",
+          "scope": "on-property",
+          "detail": "於大廳酒廊與酒吧迎著黃金時段眺望名護灣。"
+        }
+      ],
+      "insiderTip": "四月起若希望自私人露台直通泳池層，可考慮預訂池畔小屋客房。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖泳池與海灘天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "山原（Yanbaru）森林綠意環繞山坡水療中心，沖繩梅雨通常於五月中旬展開，晴雨交錯間海灣仍見明亮陽光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "沖繩麗思卡爾頓水療中心森林療程",
+          "scope": "on-property",
+          "detail": "於獨立森林水療空間中，伴隨綠意進行身心舒緩護理。"
+        },
+        {
+          "title": "山原國立公園生態導覽",
+          "scope": "concierge-access",
+          "detail": "探索沖繩北部亞熱帶雨林與瀑布自然景觀。"
+        }
+      ],
+      "insiderTip": "若想在五月中旬梅雨陣雨前擁有較乾燥的泳池與海灘天氣，建議選擇五月初（避開五月一日至五日黃金週）。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫晴朗天候在六月中旬至下旬梅雨結束後迎來明亮夏陽，且人潮較七月高峰平穩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散，名護灣重現湛藍夏空，Gusuku 早餐亦融入香甜在地芒果與鳳梨。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "喜瀨海灘接駁與水上活動",
+          "scope": "on-property",
+          "detail": "搭乘接駁車前往喜瀨海灘，於六月下旬清澈海水中游泳或浮潛。"
+        },
+        {
+          "title": "Riva Ristorante 夏季海鮮晚宴",
+          "scope": "on-property",
+          "detail": "以新鮮沖繩夏鮮搭配冰涼南義式白酒。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具明亮夏陽與戶外泳池開放，房價亦較七、八月更具彈性。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午高爾夫與戶外走動較吃力，但夜間泳池時段別具魅力。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "七月至九月戶外泳池延長開放至晚間10:00，讓旅人可在日落山風中享受星光夜泳，避開正午強烈紫外線。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星光夜泳",
+          "scope": "on-property",
+          "detail": "利用延長至晚間10:00的戶外泳池時段，於入夜涼意中暢遊。"
+        },
+        {
+          "title": "清晨高爾夫開球",
+          "scope": "nearby-cultural",
+          "detail": "建議預約上午7:00左右開球，避開正午熱帶高溫。"
+        }
+      ],
+      "insiderTip": "七月暑假期間餐廳座位熱門，喜瀨鐵板燒與 Riva Ristorante 建議提前數週預約。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季、悶熱濕度（27～32°C、高降雨）與盂蘭盆節人潮，帶來戶外泳池暫停與航班延誤風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "晴朗夏夜仍可享受延長至晚間10:00的戶外泳池，沖繩太鼓祭典季亦於八月下旬迎來高潮。",
+      "oneTimeEvents": [
+        {
+          "title": "全島太鼓祭 (All-Okinawa Eisa Festival)",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "距飯店車程約45分鐘南下的沖繩市舉行，是沖繩代表性太鼓與舞蹈祭典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全島太鼓祭行程",
+          "scope": "nearby-cultural",
+          "detail": "八月二十七日至二十九日感受震撼的島嶼太鼓鼓聲與傳統舞蹈。"
+        },
+        {
+          "title": "沖繩美麗海水族館正午避暑",
+          "scope": "nearby-cultural",
+          "detail": "驅車約35分鐘北上，於室內黑潮之海大水槽前躲避正午暑氣。"
+        }
+      ],
+      "insiderTip": "八月建議備妥旅遊不便險，颱風有時會使那霸機場航班暫停並影響戶外泳池運作。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖海溫與較少人潮，惟颱風頻率高，且九月三十日為晚間10:00夜泳時段最後一月。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "九月是晚間10:00戶外夜泳的最後一個月；風暴過後名護灣常現絢麗晚霞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末夜泳體驗",
+          "scope": "on-property",
+          "detail": "九月三十日夏季延長時段結束前，享受清幽晚間池畔時光。"
+        },
+        {
+          "title": "室內水療與石造桑拿療癒",
+          "scope": "on-property",
+          "detail": "熱帶陣雨時於森林水療中心室內泳池與熱浴設施放鬆。"
+        }
+      ],
+      "insiderTip": "建議挑選較高樓層海灣景豪華客房，即使在微風吹拂的九月傍晚也能欣賞開闊夕照。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、漸減的颱風風險與戶外泳池開放最後一月，讓十月成為全方位體驗的亮眼時段。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是十一月一日冬季關閉前最後一個可暢享戶外泳池的月份，柔和秋陽同時適合揮桿與海濱散步。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "高爾夫與戶外泳池雙重享受",
+          "scope": "on-property",
+          "detail": "上午於相鄰球場揮桿，午後於戶外泳池畔俯瞰翠綠球場與海灣。"
+        },
+        {
+          "title": "喜瀨鐵板燒秋季懷石與和牛",
+          "scope": "on-property",
+          "detail": "將沖繩牛肉與秋季日式旬味及精選酒款相搭。"
+        }
+      ],
+      "insiderTip": "若希望使用戶外泳池，請於十月三十一日前造訪，泳池將於十一月一日進入冬季關閉。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的秋日適合高爾夫、健行與露台用餐，但戶外泳池已關閉。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "戶外泳池於十一月一日關閉，但約23°C乾爽氣候讓高爾夫、山原林徑與 Gusuku 戶外露台用餐格外舒適。",
+      "oneTimeEvents": [
+        {
+          "title": "喜璃癒志夢幻燈飾 (Kariyushi Dream Fantasy)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-02-28",
+          "note": "鄰近喜璃癒志度假海岸線的冬季燈飾景致。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "乾爽秋日錦標賽高爾夫",
+          "scope": "nearby-cultural",
+          "detail": "於清爽微風與良好球道條件下暢打18洞。"
+        },
+        {
+          "title": "古宇利島海岸兜風",
+          "scope": "nearby-cultural",
+          "detail": "於低濕度十一月晴空下，駕車約30分鐘北上跨越古宇利大橋。"
+        }
+      ],
+      "insiderTip": "若不以戶外泳池為必要條件，十一月具備較平穩住房率，適合高爾夫與水療旅人。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C溫和清冽的冬日提供節慶餐飲與室內水療放鬆，但戶外泳池維持關閉。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "戶外泳池維持關閉，琉球風格大廳點綴節慶佈置，Riva Ristorante 與喜瀨鐵板燒亦推出十二月節慶菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "喜璃癒志夢幻燈飾 (Kariyushi Dream Fantasy)",
+          "startDate": "2026-11-01",
+          "endDate": "2027-02-28",
+          "note": "鄰近喜璃癒志海岸線的晚間冬日燈飾。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Riva Ristorante 節慶晚宴",
+          "scope": "on-property",
+          "detail": "搭配精選酒款享用義式與沖繩風味節慶品嚐套餐。"
+        },
+        {
+          "title": "溫熱室內泳池與森林水療",
+          "scope": "on-property",
+          "detail": "於清幽十二月上旬夜晚在溫熱室內泳池與石造桑拿放鬆。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月上旬至中旬，可享清幽的假期前氛圍與較平穩房價。"
+    }
+  }
+}

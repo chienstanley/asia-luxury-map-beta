@@ -1,0 +1,417 @@
+{
+  "hotelId": 106,
+  "hotelName": "Azumi Setoda",
+  "city": "瀨戶田",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "由安縵創辦人領軍打造、修復自島波海道生口島 1876 年堀內家百年古民家商邸，這座榮獲米其林星鑰肯定的 22 間客房當代日式旅館，將雪松圍籬環繞的檜木浴池套房、對街的社區錢湯「yubune」與極致在地化的瀨戶內料理完美融合。其陽光柑橘小島節奏於春秋島波海道單車季步入巔峰，冬日則歡慶全日本首屈一指的瀨戶田檸檬採收季。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的瀨戶內海冬日（2至10°C，降雨偏低）正值瀨戶田黃檸檬採收巔峰，搭配檸檬清香的 yubune 錢湯與靜謐小島步調。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "生口島坐擁全日本逾半數國產檸檬產量，一月正是黃檸檬成熟巔峰。賓客身著浴衣步過寧靜老街至對街 yubune 浸泡檸檬香湯，再回到 1876 年古邸餐廳享用廣島牡蠣與柑橘入菜的暖心晚宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "yubune 檸檬清香錢湯與桑拿",
+          "scope": "on-property",
+          "detail": "身著浴衣步過寧靜的汐待商店街，浸泡於旅館專屬的摩登社區錢湯與桑拿。"
+        },
+        {
+          "title": "冬季瀨戶內豐收晚宴",
+          "scope": "on-property",
+          "detail": "於修復重生的 1876 年商邸餐廳，細品瀨戶內海鮮、肥美牡蠣與清香瀨戶田柑橘。"
+        },
+        {
+          "title": "耕三寺與未來心之丘冬日漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘，於湛藍清朗的冬空下探索純白義大利大理石雕塑庭園。"
+        }
+      ],
+      "insiderTip": "自 JR 三原新幹線站鄰近的三原港搭乘 30 分鐘高速船直抵瀨戶田港，下船步行僅 1 分鐘即達 Azumi Setoda。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的海岸氣候（3至11°C，降雨偏低）迎來瀨戶田柑橘（凸頂柑與檸檬）巔峰產季、清幽的島波海道跨海大橋與靜謐檜木浴晨光。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "香甜的冬季瀨戶田柑橘——包含凸頂柑（Dekopon）、八朔橘與清香黃檸檬——鋪滿旅館雪松大門外的汐待商店街。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "汐待商店街柑橘與工藝漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大門即可品嚐現榨柑橘汁、手作檸檬蛋糕與職人自家烘焙咖啡。"
+        },
+        {
+          "title": "平山郁夫美術館文化巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行 8 分鐘，細賞誕生於瀨戶田的日本畫巨匠平山郁夫絲綢之路畫作。"
+        }
+      ],
+      "insiderTip": "推薦預訂 70 平方公尺兩層樓格局的「Suzumi」或「Niwa」房型，享有極致隱私、溫暖地暖與散發清香的深檜木浴缸。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和晴朗的春氣（6至15°C，降雨適中）揭開島波海道黃金單車季序幕，耕三寺亦迎來海岸櫻花初綻。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月下旬耕三寺華麗殿宇間櫻花綻放，溫柔春日海風更最適合騎乘單車跨越壯闊的多多羅大橋。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "島波海道春季電動單車跨海騎行",
+          "scope": "concierge-access",
+          "detail": "於清朗 15°C 暖陽下騎行跨越高聳的多多羅斜張橋，前往鄰近的大三島。"
+        },
+        {
+          "title": "耕三寺春日賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘，欣賞粉嫩春櫻映襯華麗寺門與純白大理石雕塑。"
+        }
+      ],
+      "insiderTip": "瀨戶田村內餐廳多半極早打烊，訂房時務必一併預訂一泊二食晚餐並於晚間 7:30 前辦理入住。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "陽光普照的宜人春光（11至20°C，降雨適中）帶來瀨戶田與尾道千光寺公園的滿開櫻花，以及最理想的島嶼單車氣候。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初生口島海岸與對岸尾道山坡的千光寺公園（自瀨戶田港搭渡輪 40 分鐘即達）同步步入櫻花滿開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "瀨戶內海私人包船巡航",
+          "scope": "concierge-access",
+          "detail": "自瀨戶田港登船，乘私人遊艇穿梭柑橘梯田島嶼與隱密海灣之間。"
+        },
+        {
+          "title": "中庭晨光瀨戶內和風朝食",
+          "scope": "on-property",
+          "detail": "於明媚四月清晨，品嚐現烤在地鮮魚、島嶼米飯與清香柑橘開啟一天。"
+        }
+      ],
+      "insiderTip": "島波海道春季單車季極受歡迎，Azumi Setoda 僅設 22 間客室，四月住宿請務必提前 4 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的海島氣候（16至24°C，降雨適中）在黃金週過後，讓整座生口島瀰漫著盛開白色檸檬花的迷人清香。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月生口島山坡柑橘園綻放滿山純白檸檬花，淡雅清香隨海風飄散於環島海岸單車道之間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "檸檬花香環島海岸單車騎行",
+          "scope": "concierge-access",
+          "detail": "沿著日落海灘海岸線騎行，沉醉於白色柑橘花與海風交織的芬芳。"
+        },
+        {
+          "title": "騎行後暮色微醺與 yubune 桑拿",
+          "scope": "on-property",
+          "detail": "結束充實騎行後，享用免費迷你吧飲品並至 yubune 錢湯徹底舒緩雙腿。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週島波海道單車潮；五月中下旬平日宛如世外桃源。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨陣雨與攀升濕度（19至26°C，降雨偏高）略微影響單車騎行，但瀨戶內海相對乾爽的微氣候與靜謐 yubune 依然療癒。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨滴輕落於建築師三浦史朗修復的雪松屋簷與靜謐中庭，使六月極適合慢讀、檜木泡澡與室內美術館巡禮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日房內芳療與檜木浴池儀式",
+          "scope": "on-property",
+          "detail": "預約房內身體護理後，於散發木香的私人檜木浴缸中徹底放鬆。"
+        },
+        {
+          "title": "SOIL Setoda 水岸精品咖啡與選物",
+          "scope": "nearby-cultural",
+          "detail": "步行 1 分鐘至水岸姊妹空間，品飲手沖咖啡並選購瀨戶內工藝選品。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，為家庭或團體預訂兩層樓寬敞套房提供全年最充裕的選擇。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的海岸氣候（23至31°C，降雨偏高）使正午騎車吃力，最適合清晨騎行、陰涼中庭休憩與瀨戶田日落海灘。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "向西 10 分鐘的瀨戶田日落海灘開放平靜的瀨戶內海戲水與賞夕陽，旅館廚房亦主打冰鎮夏季章魚與清爽柑橘特調。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "避開正午烈日的晨曦海岸單車",
+          "scope": "concierge-access",
+          "detail": "清晨七點趁強烈紫外線來臨前，悠閒騎行於寂靜海岸公路。"
+        },
+        {
+          "title": "瀨戶田日落海灘傍晚戲水",
+          "scope": "nearby-cultural",
+          "detail": "在夕陽緩緩沉入鄰近島嶼之際，投入溫柔平靜的瀨戶內海消暑。"
+        }
+      ],
+      "insiderTip": "外遊歸來別忘了盡情享用房內免費補滿的迷你吧——內含冰涼的瀨戶田檸檬蘇打與在地精釀啤酒。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷暑高溫（25至32°C，降雨偏高）、盂蘭盆節人潮與颱風風險限制日間騎行，但微風水岸夜步與夏夜煙火仍充滿小島風情。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "溫暖夏夜帶來在地小島祭典與瀨戶田港上空的璀璨星空，而 Azumi 陰涼的木造緣廊始終保持寧靜舒適。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏夜瀨戶內海鮮與柑橘晚宴",
+          "scope": "on-property",
+          "detail": "細品冰鎮夏季刺身、瀨戶田章魚與清爽廣島白酒。"
+        },
+        {
+          "title": "暮色海上獨木舟或日落海灘散步",
+          "scope": "nearby-cultural",
+          "detail": "黃昏海風為小島降溫後，前往西岸欣賞絢麗晚霞。"
+        }
+      ],
+      "insiderTip": "八月颱風預報期間，請於出發前 48 小時密切留意往返三原港與尾道港的渡輪動態。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑未消且適逢颱風降雨高峰（20至28°C，降雨偏高），騎車天氣較不穩定，但九月下旬起青檸檬開始採收。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月下旬迎來香氣撲鼻的早季「瀨戶田青檸檬」採收，為 Azumi Setoda 的調酒、晚宴與 yubune 錢湯注入清新芬芳。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋青檸檬豐收晚宴",
+          "scope": "on-property",
+          "detail": "品嚐鮮採青檸檬提味的秋季瀨戶內海鮮料理。"
+        },
+        {
+          "title": "清幽平日 yubune 錢湯與閱讀假期",
+          "scope": "on-property",
+          "detail": "於暑期過後的極致寧靜中，在 1876 年商邸徹底放空。"
+        }
+      ],
+      "insiderTip": "九月颱風預報期間，請為渡輪與島波海道騎行計畫預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的晴朗瀨戶內秋日（14至23°C，降雨適中）是全日本最適合騎行島波海道與探索瀨戶田柑橘園的單一最佳月份。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "低濕澄澈的 21°C 暖陽將瀨戶內海照耀得湛藍發亮，騎行跨越跨海大橋並大啖初秋海味與清香青檸檬令人終生難忘。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "島波海道全日跨海大橋單車騎行",
+          "scope": "concierge-access",
+          "detail": "於萬里無雲的十月秋陽下，暢快騎行串聯生口島、大三島與伯方島。"
+        },
+        {
+          "title": "騎行後 yubune 錢湯與秋收饗宴",
+          "scope": "on-property",
+          "detail": "於社區錢湯徹底舒緩雙腿，再享用豐盛的瀨戶內秋收晚宴。"
+        }
+      ],
+      "insiderTip": "深秋為島波海道單車與瀨戶內奢華旅遊最旺季，十月住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（9至18°C，降雨偏低）完美結合耕三寺火紅楓葉、清朗騎車氣候與滿山轉黃的柑橘果園。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "步行僅 5 分鐘的耕三寺山坡殿宇於十一月中下旬染上火紅楓色，山坡果園亦掛滿成熟的澄黃蜜柑與檸檬。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "耕三寺秋日紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步火紅楓葉之下，欣賞華麗佛塔與純白大理石雕塑交織的絕美秋景。"
+        },
+        {
+          "title": "尾道古寺坡道渡輪一日遊",
+          "scope": "nearby-cultural",
+          "detail": "自瀨戶田港搭乘 40 分鐘渡輪，探索尾道山坡古剎與貓咪出沒的復古小巷。"
+        }
+      ],
+      "insiderTip": "十一月極推薦將兩晚 Azumi Setoda 與從鄰近尾道啟航的瀨戶內海奢華漂浮旅館「guntû」兩晚航程串聯。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽晴朗的初冬（4至13°C，降雨偏低）迎來冬季柑橘與牡蠣盛產、蒸氣 yubune 錢湯與歲末假期前的靜謐小島魅力。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "冬至時節對街 yubune 推出柚子與瀨戶田檸檬香湯傳統，餐廳則以冬季肥美廣島牡蠣與瀨戶內鮮魚歡慶歲末。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "yubune 冬至柑橘香湯體驗",
+          "scope": "on-property",
+          "detail": "於清冽的十二月夜空下，沉浸於散發濃郁柑橘清香的溫熱錢湯中。"
+        },
+        {
+          "title": "1876 年古邸歲末瀨戶內晚宴",
+          "scope": "on-property",
+          "detail": "於溫暖燈火映照的百年餐廳，以廣島牡蠣、柑橘與地酒歡慶冬日。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬小島氛圍寧靜且房價平緩，能避開跨年週的搶房潮。"
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "hotelId": 9,
+  "hotelName": "東京虎之門之丘安達仕酒店 (Andaz Tokyo Toranomon Hills)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐擁虎之門之丘森大樓（Toranomon Hills Mori Tower）47至52樓、由季裕棠（Tony Chi）與緒方慎一郎操刀呈現日式摩登美學，獲米其林一星鑰肯定的東京虎之門之丘安達仕酒店（Andaz Tokyo Toranomon Hills），將52樓半露天頂樓酒吧（Rooftop Bar）、8席「the SUSHI」與 The Tavern – Grill & Lounge，與安達仕酒廊（Andaz Lounge）免費飲品小食相融合；高空露台在春秋兩季最盛，乾燥冬日則可眺望東京鐵塔與海灣。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來東京鐵塔與彩虹大橋清晰視野、愛宕神社初詣散步與從容的 AO 水療晨間時光。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓51樓 The Tavern 與37樓 AO 水療泳池可清晰眺望東京灣、東京鐵塔與富士山；步行約5分鐘外的歷史愛宕神社亦迎來登「出世之石段」參拜人潮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "愛宕神社冬日參拜登階",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘，走過86階石階前往東京天然地勢較高的神社。"
+        },
+        {
+          "title": "AO 水療與俱樂部 37 樓泳池及調香吧",
+          "scope": "on-property",
+          "detail": "俯瞰皇居暢遊，並於調香吧（Blend Bar）訂製冬日植物護理。"
+        },
+        {
+          "title": "8 席「the SUSHI」冬季割烹",
+          "scope": "on-property",
+          "detail": "於52樓品味「虎之月（Tora no Tsuki）」季節壽司套餐，搭配酒店專屬「52」清酒。"
+        }
+      ],
+      "insiderTip": "可多加利用51樓免費的安達仕酒廊，每日17:00至19:00供應免費葡萄酒與小食。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供清晰天際線、茶室意象頂樓酒吧夜色與芝公園早梅散步。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "往南步行約12分鐘外的芝公園於東京鐵塔下方綻放早梅，一樓糕點店亦推出冬日布里歐派（Tropézienne）甜點，The Tavern 則有週二丁骨牛排企劃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Tavern 酒廊高空歡樂時光",
+          "scope": "on-property",
+          "detail": "每日17:00至20:00於天際線暮色中享用手工高球。"
+        },
+        {
+          "title": "芝公園與增上寺冬日散步",
+          "scope": "nearby-cultural",
+          "detail": "往東京鐵塔方向散步，欣賞早梅與歷史山門。"
+        }
+      ],
+      "insiderTip": "若想自深浸式浴缸正面欣賞點燈的東京鐵塔，可留意鐵塔景觀特大床房（Tower View King）。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓52樓半露天頂樓酒吧於黃昏恢復舒適氛圍，鄰近芝公園亦於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月起半露天頂樓酒吧於黃昏時分更顯熱鬧（住客享座位費減免），愛宕神社與增上寺周邊櫻花亦於三月下旬陸續綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "頂樓酒吧東京暮色時光",
+          "scope": "on-property",
+          "detail": "17:00至19:00時段於高出東京灣52層樓處，品嚐茶香調酒。"
+        },
+        {
+          "title": "增上寺與東京鐵塔賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "欣賞垂枝櫻映襯木造古寺與東京鐵塔。"
+        }
+      ],
+      "insiderTip": "三月至十二月期間，住客於頂樓酒吧20:00後享座位費減免禮遇。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來港區與麻布台之丘櫻花盛景，52樓頂樓酒吧晚風亦清爽。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫和四月晚間讓52樓頂樓酒吧成為高空小酌熱門去處，步行約8分鐘外的麻布台之丘亦展現春日庭園與數位藝術魅力。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "52 樓頂樓酒吧調酒之夜",
+          "scope": "on-property",
+          "detail": "於半露天露台品嚐玫瑰果琴酒特調或京都姬甘酒特調。"
+        },
+        {
+          "title": "麻布台之丘與數位藝術散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約8分鐘，走訪綠意園區與數位藝術展館。"
+        }
+      ],
+      "insiderTip": "四月鐵塔景觀客房需求熱絡，建議提前4至6個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後適合 BeBu 戶外露台用餐與頂樓酒吧暮色小酌。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "愛宕神社與日比谷公園山丘綠意盎然，樓下虎之門橫丁亦匯聚多家東京居酒屋與精釀琴酒酒吧。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約10分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Tavern – Grill & Lounge 週末早午餐",
+          "scope": "on-property",
+          "detail": "於51樓明亮景觀中，享用歐日融合燒烤菜色。"
+        },
+        {
+          "title": "虎之門橫丁美食巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於相鄰美食空間中，品味串燒與手工清酒。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的頂樓酒吧與 AO 水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響戶外露台，但地下通道直通虎之門 Hills 站與虎之門站讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下通道連接森大樓與虎之門 Hills 站（日比谷線）及虎之門站（銀座線），六月下雨前往銀座與六本木可免撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "AO 水療碳酸浴與泳池午後",
+          "scope": "on-property",
+          "detail": "六月陣雨時於37樓碳酸浴池、桑拿與20公尺泳池中放鬆。"
+        },
+        {
+          "title": "The Tavern 室內下午茶",
+          "scope": "on-property",
+          "detail": "看著雨雲掠過東京鐵塔，享用季節糕點與茶飲。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，凱悅天地高階會員升等海灣景或鐵塔景客房的機會相對較佳。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但日落後52樓頂樓酒吧可迎來海風。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日落後52樓頂樓酒吧吹拂東京灣晚風，一樓 BeBu 亦供應冰涼精釀啤酒與美式料理。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "頂樓酒吧深夜海風調酒",
+          "scope": "on-property",
+          "detail": "於52樓高空，搭配季節果物與茶香特調消暑（限20歲以上）。"
+        },
+        {
+          "title": "麻布台之丘數位藝術正午避暑",
+          "scope": "nearby-cultural",
+          "detail": "於午後高溫時段在冷氣數位藝術展館放鬆。"
+        }
+      ],
+      "insiderTip": "頂樓酒吧限20歲以上賓客，戶外露台與室內吧台區域規定亦各有不同，建議留意現場引導。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，但八月中旬盂蘭盆節期間虎之門商辦區較為安靜。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊辦公大樓人潮較少，37樓泳池與免費安達仕酒廊氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "安達仕酒廊晚間葡萄酒與小食",
+          "scope": "on-property",
+          "detail": "17:00至19:00於51樓木質空間享用免費飲品與小食。"
+        },
+        {
+          "title": "「the SUSHI」夏季割烹",
+          "scope": "on-property",
+          "detail": "於8席板前搭配冰涼「52」清酒，品味夏旬江戶前海鮮。"
+        }
+      ],
+      "insiderTip": "八月正午可利用地下通道直通虎之門 Hills 站往返市區。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，頂樓露台天候較多變，但鄰近美術館秋季特展陸續揭幕。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Tavern 逐步加入初秋菜色，距此約10分鐘車程外的國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Tavern 酒廊晚間餐前小酌",
+          "scope": "on-property",
+          "detail": "九月雨夜於室內享用六款主廚小食與高球暢飲。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約10分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月頂樓露台視天候而定，茶室意象室內吧台亦具高空景致。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓52樓頂樓酒吧夜色、麻布台之丘散步與 The Tavern 秋旬料理皆十分迷人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月秋暮讓東京鐵塔與東京灣視野清晰，半露天頂樓酒吧迎來約18°C清爽夜風，The Tavern 亦呈獻當令秋旬菜色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "半露天頂樓酒吧夕陽時光",
+          "scope": "on-property",
+          "detail": "於約18°C秋氣中，俯瞰彩虹大橋與東京灣暮色。"
+        },
+        {
+          "title": "The Tavern 秋季招牌晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰港區夜景，品味歐日融合秋旬燒烤套餐。"
+        }
+      ],
+      "insiderTip": "全館共164間客房，十月住宿建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合愛宕神社與芝公園紅楓，以及頂樓酒吧節慶茶酒特調。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月至十二月頂樓酒吧推出期間限定的節慶茶酒特調（Festive Tea Cocktails），愛宕神社山坡與日比谷公園銀杏亦染上秋色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "頂樓酒吧節慶茶酒特調",
+          "scope": "on-property",
+          "detail": "俯瞰清爽秋日天際線，品嚐十一月至十二月限定茶酒特調。"
+        },
+        {
+          "title": "愛宕神社與日比谷公園紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約10分鐘內即可欣賞紅楓與金黃銀杏。"
+        }
+      ],
+      "insiderTip": "十一月可留意49至50樓海灣景或鐵塔景客房，欣賞秋日夕照。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來清晰東京鐵塔視野、節慶晚宴、the SUSHI 聖誕晚宴與麻布台聖誕市集。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "2026年節慶企劃包含 the SUSHI 聖誕晚宴、12月19日至31日 The Tavern 節慶餐前酒與牛排分享套餐，以及頂樓酒吧節慶茶酒特調。",
+      "oneTimeEvents": [
+        {
+          "title": "節慶餐前酒與牛排分享套餐 (Festive Aperitif & Steak Sharing Set)",
+          "startDate": "2027-12-19",
+          "endDate": "2027-12-31",
+          "note": "於 The Tavern – Grill & Lounge 推出的假期限定餐飲企劃。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Tavern 或 the SUSHI 節慶晚宴",
+          "scope": "on-property",
+          "detail": "於51至52樓俯瞰東京燈火，歡慶聖誕與跨年夜。"
+        },
+        {
+          "title": "虎之門與麻布台之丘聖誕市集",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約8分鐘，逛逛歐風節慶攤位與冬日燈飾。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶調酒與清晰天際線，房價亦較十二月十九日至三十一日高峰平穩。"
+    }
+  }
+}

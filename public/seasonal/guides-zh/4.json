@@ -1,0 +1,480 @@
+{
+  "hotelId": 4,
+  "hotelName": "東京寶格麗酒店 (Bvlgari Hotel Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "雄踞於東京中城八重洲 40 至 45 樓、緊鄰東京站與銀座，東京寶格麗酒店將羅馬頂級珠寶的華麗氣韻與日本極致工藝融為一體，擁有 98 間典雅客房、25 公尺祖母綠馬賽克寶格麗水療泳池、米其林星級 Il Ristorante - Niko Romito 與僅設 8 席的「鮨 寶石（Sushi Hōseki）」。高空露台於清朗春秋步入巔峰，乾爽冬空則呈現清晰無比的富士山遠景。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（2至10°C，降雨偏低）於 45 樓呈現澄澈富士山景致，惟「鮨 寶石」於 2027 年 1 月 4 至 15 日冬季休假。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾爽冬日空氣於 40 樓寶格麗水療泳池與面西套房直接展現白雪富士山。請留意 8 席「鮨 寶石」於 2027 年 1 月 4 至 15 日休館（1月16日晚餐重啟），而米其林星級 Il Ristorante - Niko Romito 則每日正常營業。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Il Ristorante - Niko Romito 冬日星級品鑑",
+          "scope": "on-property",
+          "detail": "於 40 樓細品駐店主廚 Mauro Aloisio 操刀的米其林星級當代義大利料理。"
+        },
+        {
+          "title": "寶格麗水療 25 公尺祖母綠馬賽克泳池",
+          "scope": "on-property",
+          "detail": "於璀璨祖母綠馬賽克室內泳池暢遊，俯瞰澄澈冬日東京摩天樓群。"
+        },
+        {
+          "title": "銀座旗艦精品與藝廊漫步",
+          "scope": "nearby-cultural",
+          "detail": "向南步行 10 分鐘，悠閒逛遍銀座頂級精品旗艦店與冬季藝術特展。"
+        }
+      ],
+      "insiderTip": "若「鮨 寶石」是此行重點，請安排於 2027 年 1 月 16 日之後入住，並留意其每週二、三公休。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（3至11°C，降雨偏低）維持巔峰富士山清晰度、清幽水療晨間時光，以及直通東京站新幹線的絕佳便利性。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "「鮨 寶石」主廚清水拓郎於靜謐枯山水庭園前呈獻冬季江戶前無菜單壽司，館內 Bvlgari Dolci 亦推出宛如珠寶般精緻的情人節手工巧克力。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「鮨 寶石（Sushi Hōseki）」八席冬日無菜單",
+          "scope": "on-property",
+          "detail": "品嚐北海道與豐洲冬季頂級海味，佐以 20 款精選清酒（接待 12 歲以上貴賓）。"
+        },
+        {
+          "title": "The Bvlgari Bar 45 樓羅馬風情餐前酒",
+          "scope": "on-property",
+          "detail": "於手工馬賽克拱門下啜飲羅馬靈感經典調酒，俯瞰東京萬家燈火。"
+        }
+      ],
+      "insiderTip": "冬季推薦指定面西的「皇居景觀客房（Imperial Palace View）」，視線直越東京站遠眺白雪富士山。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來 45 樓 The Bvlgari Bar 戶外露台調酒重啟，以及八重洲櫻花通三月下旬盛放。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "東京中城八重洲正門外的八重洲櫻花通於三月下旬化作粉色櫻花隧道，向北步行 5 分鐘的日本橋亦盛大點亮年度櫻花祭彩燈。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "英國 V&A 博物館聯手策劃的大型特展，於車程 15 分鐘的國立新美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋與八重洲櫻花通夜櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "步出大廈即可漫步於點燈櫻花與歷史悠久的日本橋百貨老舖之間。"
+        },
+        {
+          "title": "The Bvlgari Lounge 40 樓義式下午茶",
+          "scope": "on-property",
+          "detail": "於陽光灑落的 40 樓酒廊，細品 Niko Romito 監製的義式甜點與茗茶。"
+        }
+      ],
+      "insiderTip": "三月住宿確認後，請立即透過 TableCheck 預訂 Il Ristorante - Niko Romito 與「鮨 寶石」。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）讓 45 樓露天寶格麗酒吧露台與鄰近皇居櫻花成為無可取代的春日焦點。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫和四月暮色最適合於 Il Ristorante 的 34 席戶外露台用餐，並於 The Bvlgari Bar 雙露天露台俯瞰皇居享受日落開胃酒。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館致敬傳奇舞台與銀幕天后。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "45 樓空中露台羅馬日落開胃酒",
+          "scope": "on-property",
+          "detail": "於東京市中心 45 樓高空的柑橘樹與松林環繞下，露天舉杯敬迷人春夕。"
+        },
+        {
+          "title": "Artizon 美術館春日藝術特展",
+          "scope": "nearby-cultural",
+          "detail": "向南步行 4 分鐘造訪京橋備受推崇的現代美術館，細賞印象派與日本名作。"
+        }
+      ],
+      "insiderTip": "請留意 Il Ristorante - Niko Romito 歡迎各年齡層住客用餐，惟非住客與「鮨 寶石」賓客皆須年滿 12 歲。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週過後，最適合 40 樓露天義式午宴與 45 樓日落調酒。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "明媚的五月午後是 Il Ristorante - Niko Romito 戶外露台午宴的黃金時段，細品純粹風味的番茄義大利麵與春季時蔬。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "森美術館 2027 年度重磅當代藝術特展，位於六本木。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Il Ristorante - Niko Romito 40 樓露天午宴",
+          "scope": "on-property",
+          "detail": "於五月暖陽下俯瞰東京市中心，從容享用米其林星級義式料理。"
+        },
+        {
+          "title": "GINZA SIX 與歌舞伎座文化午後",
+          "scope": "nearby-cultural",
+          "detail": "向南步行 15 分鐘欣賞傳統歌舞伎單幕劇，並逛遍銀座旗艦藝廊。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日露天席位極易預約且水療空間清幽。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）限制戶外露台使用，但地下直通東京站讓跨城移動全程乾爽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "東京中城八重洲地下連通道無縫銜接東京站新幹線月台與八重洲地下商場，全程免淋雨即可輕鬆暢遊。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉辦的絕佳雨日藝文亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "寶格麗水療 Augustinus Bader 頂級臉部護理",
+          "scope": "on-property",
+          "detail": "於六月雨勢中退守館內，享受德國頂級抗老護理與祖母綠活力水療池。"
+        },
+        {
+          "title": "Artizon 美術館雨日室內巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行一個街區即可步入京橋極具設計感的現代美術館避雨。"
+        }
+      ],
+      "insiderTip": "六月較低的住房率，是入住「寶格麗套房」或轉角套房欣賞雲霧天際線的理想時機。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間步行吃力，最適合高空冷氣美饌、水療與深夜酒吧。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "冰鎮法蘭查柯塔氣泡酒（Franciacorta）、夏季義式生海鮮與 45 樓 The Bvlgari Bar 深夜微風，為東京七月酷暑帶來華麗消暑體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館享受冷氣開放的當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Bvlgari Bar 45 樓夏夜微風調酒",
+          "scope": "on-property",
+          "detail": "日落後於 45 樓高空感受清涼微風，品嚐義式餐前小點與特調。"
+        },
+        {
+          "title": "「鮨 寶石」盛夏八席無菜單壽司",
+          "scope": "on-property",
+          "detail": "於靜謐檜木板前以清爽夏季江戶前握壽司徹底消暑。"
+        }
+      ],
+      "insiderTip": "善用直通大廈的八重洲地下街冷氣連通道，前往日本橋與東京站全程沁涼舒適。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，40 樓水療與星級餐飲成為最完美的室內避暑聖殿。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節商務人潮散去，25 公尺祖母綠泳池與寶格麗酒廊更顯寧靜從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館展出的年度大型當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "寶格麗水療泳池與熱療套房避暑",
+          "scope": "on-property",
+          "detail": "於午後最酷熱時段，悠然交替體驗祖母綠馬賽克泳池、桑拿與池畔躺椅。"
+        },
+        {
+          "title": "房內義式朝食與慢活清晨",
+          "scope": "on-property",
+          "detail": "俯瞰東京天際線，享用現烤義式牛角麵包與香濃濃縮咖啡。"
+        }
+      ],
+      "insiderTip": "若計畫自 2 分鐘步程外的東京站搭乘新幹線，八月出行前 48 小時請密切留意颱風動態。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）影響露台穩定度，但鄰近地區的東京秋季藝術季已盛大展開。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑氣漸褪，Il Ristorante - Niko Romito 開始過渡至濃郁秋季義式料理，白松露佳餚亦陸續現身。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Il Ristorante - Niko Romito 初秋晚宴",
+          "scope": "on-property",
+          "detail": "以珍稀巴羅洛與布魯內洛紅酒佐配米其林星級初秋義式料理。"
+        },
+        {
+          "title": "日本橋百年工藝與藝廊漫步",
+          "scope": "nearby-cultural",
+          "detail": "向北步行 5 分鐘，探訪傳承數百年的日本廚刀、和紙與金箔老舖。"
+        }
+      ],
+      "insiderTip": "九月戶外露台用餐請保持彈性，40 樓室內餐廳同樣坐擁震撼高空夜景。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）讓 45 樓露台開胃酒、銀座漫步與白松露晚宴成為極致享受。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "清涼十月秋夜讓 The Bvlgari Bar 露天露台大放異彩，皮埃蒙特白松露亦將 Il Ristorante - Niko Romito 的品鑑菜單推向高峰。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "45 樓空中露台黃金時刻開胃酒",
+          "scope": "on-property",
+          "detail": "佐以經典義式調酒，欣賞秋日暮色點亮東京站與皇居。"
+        },
+        {
+          "title": "秋季白松露與義式名酒餐酒搭配",
+          "scope": "on-property",
+          "detail": "於米其林星級 Il Ristorante - Niko Romito 盡享當季頂級白松露饗宴。"
+        }
+      ],
+      "insiderTip": "十月正值東京秋季旅遊最高峰，東京中城八重洲黃金地段務必提前 3 至 4 個月訂房。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）完美結合丸之內金黃銀杏、澄澈富士山遠景與銀座及丸之內初冬彩燈。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "低濕澄澈的晴空於 40 與 45 樓展現雪冠富士山，跨過東京站的丸之內香檳金彩燈與金黃銀杏亦同步閃耀。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「鮨 寶石（Sushi Hōseki）」深秋無菜單壽司",
+          "scope": "on-property",
+          "detail": "於僅設 8 席的靜謐聖殿，細品秋季最肥美的江戶前握壽司。"
+        },
+        {
+          "title": "丸之內與銀座秋日銀杏彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行跨過東京站，欣賞金黃銀杏大道與初冬璀璨燈海。"
+        }
+      ],
+      "insiderTip": "推薦指定高樓層面西客房，於十一月欣賞夕陽餘暉勾勒出皇居上空的白雪富士山剪影。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來銳利富士山視野、璀璨羅馬風格節慶佈置與 Niko Romito 聖誕套餐，惟年末人潮較多。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Bvlgari Dolci 推出職人手作義式潘妮朵妮（Panettone）與節慶珠寶巧克力，Il Ristorante - Niko Romito 與「鮨 寶石」亦於 12 月 23 至 31 日推出特別節慶菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Il Ristorante - Niko Romito 節慶義式晚宴",
+          "scope": "on-property",
+          "detail": "以米其林星級義大利節慶套餐與法蘭查柯塔氣泡酒歡慶聖誕與跨年。"
+        },
+        {
+          "title": "Bvlgari Dolci 義式潘妮朵妮下午茶",
+          "scope": "on-property",
+          "detail": "於璀璨的 40 樓酒廊，細品 Niko Romito 招牌義式節慶麵包與茗茶。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬即可享有完整節慶華麗氛圍與清晰富士山景，且能避開 12 月 23 日至 31 日的年末高價。"
+    }
+  }
+}

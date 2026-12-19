@@ -1,0 +1,472 @@
+{
+  "hotelId": 225,
+  "hotelName": "Angel Gran Villa Yufuin",
+  "city": "Yufuin",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "Opened in April 2026 on a tranquil elevated hillside overlooking Mt. Yufu and the Yufuin basin, Angel Gran Villa Yufuin features spacious 90+ sqm standalone private villas, each equipped with two 100% free-flowing natural hot-spring baths—a fragrant hinoki indoor bath and a Shigaraki-ware open-air rotenburo. Its panoramic hilltop perch shines during autumn mist, winter snowscapes, and starry summer nights, though its secluded location near Michi-no-Eki Yufuin is best navigated by car or taxi.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold mountain days (-2–7°C) with snow-dusted Mt. Yufu vistas make alternating between your villa's hinoki and open-air Shigaraki baths magical.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "From the elevated hilltop, guests wake to thick white mist blanketing the Yufuin basin below and snow-dusted Mt. Yufu rising straight ahead. Every villa's dual free-flowing natural hot-spring baths allow 24-hour winter soaking in total privacy.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dual Private Onsen Circuit (Hinoki & Shigaraki Rotenburo)",
+          "scope": "on-property",
+          "detail": "Alternate between your villa's fragrant cypress indoor bath and open-air ceramic tub facing snow-dusted Mt. Yufu."
+        },
+        {
+          "title": "Winter Oita Kaiseki & Bungo Beef Dinner",
+          "scope": "on-property",
+          "detail": "Warm up with seasonal Oita mountain vegetables, winter seafood, and marbled Bungo beef."
+        },
+        {
+          "title": "Sunrise Mist Viewing Over the Yufuin Basin",
+          "scope": "on-property",
+          "detail": "Watch morning fog roll across the valley directly from your 90+ sqm villa's panoramic living room windows."
+        }
+      ],
+      "insiderTip": "Because the villa sits up a hillside road near Michi-no-Eki Yufuin, winter tires or chains are mandatory if self-driving in January–February."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (-1–9°C) pairs Yufuin's quietest month with crystal-clear stargazing from your private open-air bath.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Crisp, cloudless February nights turn the hillside into a private observatory for stargazing from your Shigaraki-ware rotenburo. Nearby Michi-no-Eki Yufuin (a 5-minute walk downhill) offers fresh Oita winter citrus and local produce.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Stargazing Soak in Your Shigaraki-Ware Rotenburo",
+          "scope": "on-property",
+          "detail": "Look straight up at crisp winter constellations while soaking in silky 100% free-flowing hot-spring water."
+        },
+        {
+          "title": "Slow-Living Villa Retreat",
+          "scope": "on-property",
+          "detail": "Enjoy high ceilings, natural wood furnishings, and total silence away from Yufuin's town center."
+        },
+        {
+          "title": "Beppu Hells & Geothermal Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a scenic 30-minute drive over the mountain pass to explore Beppu's steaming cobalt-blue hot springs."
+        }
+      ],
+      "insiderTip": "February offers the calmest availability and sharpest winter views of Mt. Yufu—ask staff to arrange taxis into town whenever you want to explore Yunotsubo Street."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 2–14°C days with moderate rain bring clear spring skies over Mt. Yufu and late-March cherry blossoms in the valley below.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As winter frost recedes, late March paints the Oita Riverbanks below in pink sakura and bright yellow rapeseed. Crisp spring mornings are ideal for soaking outdoors while watching sunlight climb Mt. Yufu's twin peaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Open-Air Soak Facing Mt. Yufu",
+          "scope": "on-property",
+          "detail": "Greet crisp spring mornings in your Shigaraki-ware bath with unobstructed ridgeline views."
+        },
+        {
+          "title": "Oita River Sakura & Nanohana Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi down into the basin in late March to stroll beneath blooming cherry trees."
+        },
+        {
+          "title": "Spring Oita Seasonal Dinner",
+          "scope": "on-property",
+          "detail": "Savor tender spring bamboo shoots, wild herbs, and Bungo Channel seafood."
+        }
+      ],
+      "insiderTip": "Book late-March and April villas 4+ months ahead, as the limited-villa inventory fills quickly during spring blossom season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant 6–19°C weather delivers peak early-April cherry blossoms in the basin while your hilltop villa remains completely private.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms to Yufuin's valley and Lake Kinrin. Returning from bustling downtown blossom spots to your silent, 90+ sqm standalone villa feels like entering a private mountain sanctuary.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Blossom Walk at Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Head into town early to enjoy lakeside sakura before midday crowds arrive, then retreat uphill."
+        },
+        {
+          "title": "24-Hour Private Onsen Immersion",
+          "scope": "on-property",
+          "detail": "Soak at your own pace in both your indoor hinoki bath and open-air Shigaraki tub."
+        },
+        {
+          "title": "Local Produce Browsing at Michi-no-Eki Yufuin",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes downhill to pick up fresh Oita strawberries, snacks, and local crafts."
+        }
+      ],
+      "insiderTip": "Avoid April 29–May 5 (Golden Week) if you plan to drive into central Yufuin, as town-center parking fills before 10:00 AM."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, sunny 11–23°C days after Golden Week (May 5) showcase vivid green slopes on Mt. Yufu and ideal outdoor soaking.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May turns Mt. Yufu's flanks luminous emerald green beneath crisp blue skies. Warm 20°C days make scenic drives along the Yamanami Highway and open-air evening soaking effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamanami Highway & Kuju Highlands Drive",
+          "scope": "nearby-cultural",
+          "detail": "Take advantage of the villa's easy highway access to drive south through lush volcanic grasslands."
+        },
+        {
+          "title": "Golden-Hour Open-Air Onsen",
+          "scope": "on-property",
+          "detail": "Watch Mt. Yufu glow gold at dusk from your private Shigaraki-ware bath."
+        },
+        {
+          "title": "Early-Summer Oita Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy fresh local vegetables and Bungo beef in serene villa comfort."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for clear mountain views and smooth driving around Yufuin."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 16–25°C weather with heavy Kyushu tsuyu rain often obscures Mt. Yufu in clouds, though indoor hinoki soaking shines.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "June monsoon clouds frequently wrap Mt. Yufu in dramatic mist, turning your spacious 90+ sqm villa into a cozy rain-day cocoon. With an indoor hinoki cypress bath right inside, heavy downpours never interrupt your onsen rhythm.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Indoor Hinoki Cypress Soak",
+          "scope": "on-property",
+          "detail": "Enjoy fragrant cedar-scented natural hot-spring water indoors while rain sweeps across the valley."
+        },
+        {
+          "title": "Slow-Living Villa Afternoon",
+          "scope": "on-property",
+          "detail": "Unwind in your expansive living room watching mist drift through the surrounding greenery."
+        },
+        {
+          "title": "Evening Firefly Spotting in the Valley",
+          "scope": "nearby-cultural",
+          "detail": "Venture downhill after warm June showers to spot fireflies along Yufuin's rural streams."
+        }
+      ],
+      "insiderTip": "June is a quiet value window if you want a pure indoor-outdoor onsen staycation without worrying about clear mountain photography."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid weather (20–29°C) with early-month rain and summer hillside insects can limit outdoor lounging, though nights stay breezy.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Elevated above the town, the hillside catches refreshing evening breezes once daytime humidity fades. Summer Oita produce—sweet corn, heirloom tomatoes, and Bungo Channel fish—anchors seasonal dining.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Breezy Twilight Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Wait until dusk to soak outdoors under clearing summer skies in cooler highland air."
+        },
+        {
+          "title": "Day Trip to Cool Kuju Flower Park & Highlands",
+          "scope": "nearby-cultural",
+          "detail": "Drive 35 minutes south into higher-elevation plateaus for blooming summer fields."
+        },
+        {
+          "title": "Chilled Oita Kabosu Aperitifs in Your Villa",
+          "scope": "on-property",
+          "detail": "Relax in air-conditioned natural-wood comfort during peak midday sun."
+        }
+      ],
+      "insiderTip": "Keep terrace doors closed after sunset in July and August to keep hillside insects out of your villa."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm 21–30°C highland days feel far fresher than 35°C lowland Kyushu, with starry nights and the late-August Yufuin Film Festival.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Angel Gran Villa Yufuin's elevated hillside makes an ideal August escape from lowland heat, rewarding guests with clear summer stargazing from their private baths and easy access to late August's Yufuin Film Festival.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Stargazing from Your Open-Air Bath",
+          "scope": "on-property",
+          "detail": "Soak in 21°C night air away from town light pollution to watch summer stars above Mt. Yufu."
+        },
+        {
+          "title": "Yufuin Film Festival Screenings",
+          "scope": "nearby-cultural",
+          "detail": "Take a short taxi into town in late August for Japan's oldest independent film festival."
+        },
+        {
+          "title": "Morning Walk to Michi-no-Eki Yufuin",
+          "scope": "nearby-cultural",
+          "detail": "Browse fresh Oita summer fruits and local ice cream before midday heat builds."
+        }
+      ],
+      "insiderTip": "Watch Kyushu typhoon forecasts in August and confirm any highway-bus or train adjustments with the front desk."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant, cooling 16–26°C days carry early-month typhoon risk, but late September brings crisp air and returning basin mist.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Late September brings the first dramatic autumn morning mist rolling across the Yufuin basin directly below the villa. Fresh Oita green kabosu citrus and early autumn mushrooms arrive on the dining table.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dawn Mist Viewing",
+          "scope": "on-property",
+          "detail": "Watch the Yufuin basin fill with white morning fog from your private hilltop terrace."
+        },
+        {
+          "title": "Dual Onsen Evening Ritual",
+          "scope": "on-property",
+          "detail": "Enjoy cooler late-September nights alternating between your indoor cypress and open-air ceramic tubs."
+        },
+        {
+          "title": "Quiet Town Stroll Along Yunotsubo & Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Explore Yufuin's cafes and galleries in thinner shoulder-season crowds."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, peaceful occupancy, and crisp mountain sunsets."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny 10–20°C days with low rainfall deliver peak morning mist, golden sunsets on Mt. Yufu, and crisp stargazing.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is peak visual drama from Angel Gran Villa's hilltop: thick dawn mist blankets the town below, clear blue skies frame Mt. Yufu by day, and golden dusk light washes over the twin peaks before starry nights arrive.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Sea-of-Mist Viewing & Morning Soak",
+          "scope": "on-property",
+          "detail": "Experience Yufuin's famed asagiri mist from above while soaking in your private Shigaraki rotenburo."
+        },
+        {
+          "title": "Scenic Drive to Sagiridai & Kuju Autumn Grasslands",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 to 30 minutes to see golden pampas grass and early mountain foliage."
+        },
+        {
+          "title": "Autumn Oita Harvest Dinner",
+          "scope": "on-property",
+          "detail": "Savor Oita chestnuts, autumn mushrooms, and Bungo beef in serene privacy."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead, and pack a warm jacket for 10°C dawn viewing."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp 4–15°C days paint Mt. Yufu's flanks and Lake Kinrin in peak crimson foliage alongside dreamy dawn mist.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid November turns the valley below and Mt. Yufu's slopes into a tapestry of scarlet and gold. Staying on the elevated hillside lets you admire the autumn panorama while avoiding Yufuin's peak-season street congestion.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Foliage & Mist Excursion to Lake Kinrin",
+          "scope": "nearby-cultural",
+          "detail": "Take an early taxi down to the lake at 6:30 AM before day-tripper buses arrive."
+        },
+        {
+          "title": "Twilight Rotenburo Facing Crimson Mt. Yufu",
+          "scope": "on-property",
+          "detail": "Soak in steaming mineral water as crisp November twilight settles over the autumn hills."
+        },
+        {
+          "title": "Peak-Autumn Oita Kaiseki & Bungo Beef",
+          "scope": "on-property",
+          "detail": "Celebrate foliage season with rich Oita autumn delicacies."
+        }
+      ],
+      "insiderTip": "Reserve early-to-mid November 6+ months ahead, and take advantage of the villa's free parking if arriving by rental car."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 0–9°C weather pairs snow-dusted Mt. Yufu peaks with steaming 24-hour private baths and peaceful pre-New Year quiet.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Frosty December mornings blanket the Yufuin basin in thick mist beneath snow-dusted Mt. Yufu. With two free-flowing natural hot-spring baths inside every standalone villa, cold winter days feel effortlessly luxurious.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Dual-Bath Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Contrast freezing December mountain air with steaming indoor cypress and outdoor ceramic baths."
+        },
+        {
+          "title": "Winter Stargazing Over the Silent Valley",
+          "scope": "on-property",
+          "detail": "Enjoy crystal-clear winter night skies directly from your private villa terrace."
+        },
+        {
+          "title": "Year-End Oita Winter Dinner",
+          "scope": "on-property",
+          "detail": "Warm up with seasonal Oita seafood, root vegetables, and Bungo beef."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) is a serene luxury sweet spot with low crowds; verify winter-tire needs if driving into Yufuin."
+    }
+  }
+}

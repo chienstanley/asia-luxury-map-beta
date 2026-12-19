@@ -1,0 +1,459 @@
+{
+  "hotelId": 109,
+  "hotelName": "富士賽道酒店 (Fuji Speedway Hotel)",
+  "city": "富士",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隸屬凱悅臻選（The Unbound Collection by Hyatt）、緊鄰靜岡小山町富士賽車場最後一個彎道，這座將賽車魂與極致奢華融合的聖殿擁有 120 間面賽道或面富士山客房及私人車庫別墅，並集結館內富士汽車運動博物館、Omika 養生水療中心天然溫泉、TROFEO 義式餐廳、爐端燒 OYAMA 與 BAR 4563。乾爽隆冬與深秋呈現銳利澄澈的富士山景致，而 2027 年各大國際賽事則於春秋週末點燃全場熱血。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（-3至7°C，降雨偏低）於天然溫泉與陽台呈現全年最清晰的白雪富士山景致，並迎來「富士 F1 50 週年特展」最終展期。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "館內富士汽車運動博物館的「富士 F1 50 週年特展」展出至 2027 年 1 月 31 日。乾爽冬空讓富士山景陽台與 Omika 養生水療中心露天風呂正面迎向毫無遮蔽的銀白富士山。",
+      "oneTimeEvents": [
+        {
+          "title": "富士 F1 50 週年特展",
+          "startDate": "2026-10-01",
+          "endDate": "2027-01-31",
+          "note": "於館內富士汽車運動博物館盛大展出，歡慶一級方程式賽車登陸富士賽道 50 週年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "富士汽車運動博物館與 F1 50 週年特展",
+          "scope": "on-property",
+          "detail": "憑住客免費入場禮遇，於一、二樓近距離鑑賞逾 40 輛傳奇歷史賽車。"
+        },
+        {
+          "title": "Omika 養生水療中心富士山景天然溫泉",
+          "scope": "on-property",
+          "detail": "浸泡於富士小山天然溫泉中，正面凝望澄澈無雲的白雪富士山。"
+        },
+        {
+          "title": "BAR 4563 深夜賽車主題職人調酒",
+          "scope": "on-property",
+          "detail": "在古董車模型與賽道紀念珍藏環繞下，細品賽車靈感創意雞尾酒。"
+        }
+      ],
+      "insiderTip": "冬季推薦選擇「富士山景客房」鎖定經典雪山絕景，若熱愛引擎聲浪則可選擇「賽道景觀客房」直擊冬季賽道日跑車奔馳。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（-2至8°C，降雨偏低）維持巔峰富士山清晰度、清幽溫泉泡湯，以及免於賽事人潮的館內專業賽車模擬器體驗。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "澄澈的二月清晨展現積雪最豐厚的富士山，館內爐端燒 OYAMA 則以備長炭炙烤靜岡冬季海鮮與富士山麓和牛暖胃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全動態專業賽車模擬器體驗",
+          "scope": "on-property",
+          "detail": "於 Omika 養生水療中心內的專業模擬器上，挑戰虛擬富士賽道單圈極限。"
+        },
+        {
+          "title": "爐端燒 OYAMA 備長炭炭火晚宴",
+          "scope": "on-property",
+          "detail": "欣賞主廚於熾熱備長炭上直烤冬季駿河灣鮮魚與在地時蔬。"
+        }
+      ],
+      "insiderTip": "若駕駛愛車前來，強烈推薦預訂附設「私人展示車庫」的獨棟別墅，讓愛車透過落地玻璃直接停駐於起居室旁。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽清晨與溫和午後（1至12°C，降雨適中）維持極佳富士山能見度，並揭開春季賽道日與每月 Cars & Coffee 聚會序幕。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "春日暖陽喚醒賽道週末練習與 Cars & Coffee Fuji 車聚，TROFEO Lounge 亦推出俯瞰山麓的春季限定下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "TROFEO 義式春季午餐與餐酒",
+          "scope": "on-property",
+          "detail": "於陽光灑落的三樓餐廳，細品嚴選靜岡食材打造的義式料理。"
+        },
+        {
+          "title": "御殿場 Premium Outlets 富士山景購物",
+          "scope": "nearby-cultural",
+          "detail": "向南驅車 15 分鐘，於白雪富士山映襯下暢逛全日本最大奢華暢貨中心。"
+        }
+      ],
+      "insiderTip": "不妨透過禮賓部預約 Toyota GR 性能車試駕體驗，駕馭熱血跑車奔馳於富士山麓山道。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春日（6至17°C，降雨適中）於 2027 年 4 月 3 日迎來震撼的「Mt Fuji Fireworks vs Speedway」甩尾與煙火盛典，並伴隨山麓櫻花盛開。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "2027 年 4 月 3 日（週六）富士賽車場就在酒店門外舉辦「Mt Fuji Fireworks vs Speedway」，結合日本 Formula Drift 甩尾大賽與日本四大煙火名匠同台競技。",
+      "oneTimeEvents": [
+        {
+          "title": "Mt Fuji Fireworks vs Speedway 2027",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-03",
+          "note": "於緊鄰酒店的富士賽車場主直線賽道盛大舉行日本甩尾大賽與巨型煙火秀。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mt Fuji Fireworks vs Speedway 甩尾煙火夜",
+          "scope": "nearby-cultural",
+          "detail": "於 2027 年 4 月 3 日直擊職業甩尾與 60 公分巨型高空煙火點亮賽道夜空。"
+        },
+        {
+          "title": "小山町與御殿場山麓賞櫻兜風",
+          "scope": "nearby-cultural",
+          "detail": "馳騁於櫻花夾道的富士山麓公路，捕捉粉櫻與富士山同框美景。"
+        }
+      ],
+      "insiderTip": "若欲參與 2027 年 4 月 3 日煙火甩尾盛典請立即訂房，賽道景觀陽台房型將於數月前售罄。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "溫暖宜人的春日（11至21°C，降雨適中）於 2027 年 5 月 3 至 4 日迎來熱血沸騰的 SUPER GT 黃金週特別賽，隨後回歸靜謐綠季平日。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2027 年 5 月 3 至 4 日富士賽車場為 SUPER GT 第二站（富士 GT 3 小時黃金週特別賽）全面沸騰，五月中下旬則重歸寧靜翠綠的山麓度假節奏。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 SUPER GT 第二站：富士 GT 3 小時耐久賽",
+          "startDate": "2027-05-03",
+          "endDate": "2027-05-04",
+          "note": "黃金週期間就在酒店門外熱血開跑的日本頂級房車錦標賽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SUPER GT 陽台與看台尊榮觀賽",
+          "scope": "on-property",
+          "detail": "於 2027 年 5 月 3 至 4 日直擊 GT500 與 GT300 賽車在最後彎道激烈肉搏。"
+        },
+        {
+          "title": "Omika 養生水療室內泳池與天然溫泉",
+          "scope": "on-property",
+          "detail": "於 20 公尺室內泳池暢遊，並在五月新綠環繞的天然溫泉中徹底放鬆。"
+        }
+      ],
+      "insiderTip": "除非專程觀看 SUPER GT（請預期賽車引擎聲浪與高峰房價），否則建議避開 5 月 3 至 4 日，鎖定五月中旬享受靜謐奢華。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季厚重雲層與高濕度（15至23°C，降雨偏高）經常完全遮蔽富士山，但六月初年度富士 24 小時耐久賽仍點燃賽道熱情。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月初超級耐久賽「富士 24 小時耐久賽」帶來日夜不歇的引擎聲浪與露營區煙火，TROFEO Lounge 亦於中旬推出人氣夏季水蜜桃下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "TROFEO Lounge 盛夏水蜜桃下午茶",
+          "scope": "on-property",
+          "detail": "於六月雨勢中悠閒品嚐季節水蜜桃甜點與精選茗茶。"
+        },
+        {
+          "title": "雨日汽車運動博物館與水療靜養",
+          "scope": "on-property",
+          "detail": "於薄霧午後留守館內細賞經典賽車，隨後享受一場悠長的天然溫泉泡湯。"
+        }
+      ],
+      "insiderTip": "六月非賽事平日住房平緩，凱悅天地環球客升等至寬敞賽道或富士山景套房的機率極高。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "夏季濕氣與雲層（19至27°C，降雨偏高）使富士山能見度偏低，但日本超級方程式賽事與清涼山麓夜晚仍具小眾魅力。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "七月中旬超級方程式（Super Formula）方程式賽車造訪富士賽車場，BAR 4563 亦推出清爽夏季香草調酒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "BAR 4563 夏季香草特調雞尾酒",
+          "scope": "on-property",
+          "detail": "入夜後以 4,563 公尺賽道為靈感的清爽植物系調酒消暑解熱。"
+        },
+        {
+          "title": "雲層聚集前的陽台晨曦守候",
+          "scope": "on-property",
+          "detail": "清晨 5:30 早起，把握盛夏午後起霧前最有機會一睹清晰富士山頂的時刻。"
+        }
+      ],
+      "insiderTip": "可善用往返御殿場站的免費接駁車，或租車自駕順遊鄰近箱根與山中湖。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "暖濕午後（20至28°C，降雨偏高）、暑期家庭人潮與厚重雲層使富士山多數日子隱身雲端。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "家庭旅客可在比東京略為涼爽的環境下，輕鬆結合富士汽車運動博物館、賽車模擬器、室內泳池與晚間爐端燒 OYAMA。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "親子賽車模擬器與博物館室內巡禮",
+          "scope": "on-property",
+          "detail": "於正午八月酷暑時段，在涼爽館內盡情沉浸於賽車運動文化。"
+        },
+        {
+          "title": "夏夜溫泉與冰鎮靜岡清酒",
+          "scope": "on-property",
+          "detail": "待入夜山麓微風為露天浴池帶來涼意後徹底放鬆。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請隨手關閉陽台落地拉門，避免山麓昆蟲飛入客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "颱風降雨風險（16至24°C，降雨偏高）對賽車迷而言完全瑕不掩瑜——世界頂級的 FIA WEC 富士 6 小時耐久賽於 2027 年 9 月 20 至 26 日盛大登場。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "2027 年 9 月 20 至 26 日 FIA 世界耐力錦標賽（WEC）富士 6 小時耐久賽匯聚法拉利、保時捷、豐田等利曼頂級超跑於門外競速，館內 TROFEO 亦同步推出秋季下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 FIA WEC 富士 6 小時耐久賽",
+          "startDate": "2027-09-20",
+          "endDate": "2027-09-26",
+          "note": "於酒店緊鄰賽道盛大舉行的世界耐力錦標賽頂級超跑大賽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "FIA WEC 富士 6 小時耐久賽週末觀賽",
+          "scope": "on-property",
+          "detail": "於 9 月 20 至 26 日從賽道景觀陽台或維修區通行證近距離感受世界級耐久賽事。"
+        },
+        {
+          "title": "秋季下午茶與富士大西洋鮭魚晚宴",
+          "scope": "on-property",
+          "detail": "品嚐 TROFEO 義式餐廳與爐端燒 OYAMA 推出的秋季新菜單。"
+        }
+      ],
+      "insiderTip": "2027 年 9 月 20 至 26 日 WEC 賽事期間，車隊與貴賓將訂滿整間酒店，請務必於開賣第一時間搶訂。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗秋氣（10至19°C，降雨適中）大幅提升富士山能見度，並迎來車迷最愛的超級方程式與 GT-R R's Meeting 車聚盛典。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月富士山迎來初雪覆冠，富士賽車場則舉辦超級方程式秋季賽與經典日系性能車聚 R's Meeting。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋日富士山麓景觀自駕兜風",
+          "scope": "nearby-cultural",
+          "detail": "於清朗秋陽下驅車 20 分鐘前往山中湖或箱根仙石原金黃芒草原。"
+        },
+        {
+          "title": "爐端燒 OYAMA 富士湧泉鮭與秋蕈晚宴",
+          "scope": "on-property",
+          "detail": "品嚐富士山湧泉養殖的在地鮭魚與香氣四溢的秋季野菇炭火料理。"
+        }
+      ],
+      "insiderTip": "十月是結合澄澈溫泉山景與熱血週末車聚文化的理想過渡月份。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽清冽的秋日（4至14°C，降雨偏低）完美結合清晰銳利的白雪富士山景致，以及 2027 年 11 月 6 至 7 日登場的 SUPER GT 第七站秋季賽。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "2027 年 SUPER GT 第二場富士賽事移師清朗深秋（11月6日至7日），將震撼的 GT500 賽事與火紅山麓楓葉及雪冠富士山融為一體。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 SUPER GT 第七站：富士 GT 300 公里賽事",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "於富士賽道酒店緊鄰賽道盛大舉行的秋季 SUPER GT 錦標賽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SUPER GT 第七站秋季賽事週末",
+          "scope": "on-property",
+          "detail": "於 2027 年 11 月 6 至 7 日欣賞 GT500 賽車在白雪富士山背景前極速奔馳。"
+        },
+        {
+          "title": "雪冠富士山晨曦天然溫泉泡湯",
+          "scope": "on-property",
+          "detail": "於萬里無雲的十一月日出時分，浸泡在天然溫泉中凝望清晰富士山。"
+        }
+      ],
+      "insiderTip": "欲觀賞 2027 年 11 月 6 至 7 日 SUPER GT 請提早訂房，或鎖定十一月中下旬平日獨享靜謐紅葉與富士山全景。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清澈的冬空（-1至9°C，降雨偏低）帶來極致富士山清晰度、富士 F1 50 週年特展與 TROFEO 節慶義式晚宴。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "「富士 F1 50 週年特展」全月於館內博物館展出，乾爽冬空則幾乎每日呈現毫無遮蔽的白雪富士山。",
+      "oneTimeEvents": [
+        {
+          "title": "富士 F1 50 週年特展",
+          "startDate": "2026-10-01",
+          "endDate": "2027-01-31",
+          "note": "於館內富士汽車運動博物館展出的 F1 登陸富士賽道 50 週年特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "晴空日出陽台咖啡與晨間溫泉",
+          "scope": "on-property",
+          "detail": "於私人露台靜賞粉紅晨光（赤富士）點亮白雪覆頂的富士山。"
+        },
+        {
+          "title": "TROFEO 義式節慶冬日晚宴",
+          "scope": "on-property",
+          "detail": "以靜岡冬季海鮮、手工義大利麵與醇厚義大利紅酒歡度十二月。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬既保證極高冬日富士山清晰度，房價亦較跨年週親民許多。"
+    }
+  }
+}

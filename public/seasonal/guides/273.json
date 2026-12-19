@@ -1,0 +1,422 @@
+{
+  "hotelId": 273,
+  "hotelName": "Fufu Nara",
+  "city": "Nara",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Designed by Kengo Kuma amid a private bamboo grove on the quiet southern edge of Nara Park, Fufu Nara pairs 30 Yoshino-cedar suites—each with a private open-air natural hot-spring bath scented with medicinal Japanese herbs—with Tekisui's Nara kaiseki and teppanyaki and Spa by Sisley. Spring cherry blossoms, March's Omizutori fire rituals, and autumn foliage around Todai-ji and Kasuga Taisha define its finest seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny winter days (0 to 9C, low rain) bring tranquil temple walks, steaming medicinal herb baths, and the dramatic Wakakusa Yamayaki mountain burning.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The spectacular Wakakusa Yamayaki (fourth Saturday of January) sets the grassy slopes of Mount Wakakusa ablaze amid winter fireworks, while Fufu Nara's herbal onsen baths and Tekisui's warming Nara spices soothe winter chill.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Wakakusa Yamayaki Mountain Burning & Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Walk into Nara Park on the fourth Saturday of January to watch ancient ceremonial flames sweep up Mount Wakakusa."
+        },
+        {
+          "title": "Private Medicinal Herb Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Sink into your suite's Yoshino-cedar-framed hot spring infused with Nara's traditional eastern medicinal herbs."
+        },
+        {
+          "title": "Winter Nara Kaiseki or Teppanyaki at Tekisui",
+          "scope": "on-property",
+          "detail": "Savor Yamato beef, heirloom Nara vegetables, and warming medicinal spices in a serene garden pavilion."
+        }
+      ],
+      "insiderTip": "Book a two-night stay so you can experience both Tekisui's Nara Kaiseki on night one and its intimate counter Teppanyaki on night two."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry winter weather (0 to 10C, low rain) keeps Nara Park peaceful while Setsubun lantern nights and early plum blossoms appear.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Kasuga Taisha lights all 3,000 stone and bronze lanterns for Setsubun Mantoro (February 3), followed by the luminous Rurie winter illumination connecting Todai-ji, Kofuku-ji, and Kasuga Taisha in mid-February.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kasuga Taisha Setsubun Mantoro Lantern Night (Feb 3)",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes into the sacred primeval forest as 3,000 ancient lanterns glow in winter dusk."
+        },
+        {
+          "title": "Botanical Facial & Body Ritual at Spa by Sisley",
+          "scope": "on-property",
+          "detail": "Counteract dry winter air with Parisian phyto-aromatic treatments inside Kengo Kuma's tranquil timber sanctuary."
+        }
+      ],
+      "insiderTip": "Take advantage of Fufu Nara's private rickshaw tour booked through the concierge to glide effortlessly through chilly Naramachi alleys."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, brightening spring days (3 to 14C, moderate rain) host Todai-ji's mesmerizing 1,270-year-old Omizutori fire ritual and early sakura.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Todai-ji's Nigatsu-do Hall hosts Omizutori / Otaimatsu (March 1-14), where monks swing blazing pine torches over the wooden balcony each evening, followed by early cherry blossoms in late March.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Todai-ji Omizutori Fire Torch Ritual (March 1-14)",
+          "scope": "nearby-cultural",
+          "detail": "Witness glowing sparks cascade down from Nigatsu-do Hall's balcony during Japan's oldest unbroken Buddhist ceremony."
+        },
+        {
+          "title": "Private Herbal Medicinal Bath Session",
+          "scope": "on-property",
+          "detail": "Warm up after crisp evening temple rituals in the resort's dedicated private medicinal herb bath."
+        }
+      ],
+      "insiderTip": "March 12 features the largest torches of Omizutori; arrive at Nigatsu-do by 6:00 PM or visit March 1-11 for a far calmer viewing experience."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring temperatures (9 to 20C, moderate rain) blanket Nara Park's 1,700 cherry trees and nearby Mount Yoshino in iconic pink.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nara Park's deer graze beneath 1,700 blooming cherry trees in early April while Mount Yoshino's 30,000 mountain sakura bloom sequentially through mid-April an hour south.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Hanami Walk Through Nara Park & Todai-ji",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out of Fufu Nara's bamboo grove at 6:30 AM to photograph deer amid falling sakura petals before day-trippers arrive."
+        },
+        {
+          "title": "Private Mount Yoshino Sakura Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a chauffeured morning trip south to witness Japan's most legendary mountainside of 30,000 cherry trees."
+        },
+        {
+          "title": "Spring Afternoon Tea & Japanese Herbs at Tekisui",
+          "scope": "on-property",
+          "detail": "Pause amid sakura touring for seasonal Nara sweets and fragrant herbal infusions overlooking the garden."
+        }
+      ],
+      "insiderTip": "Book April stays 5-6 months ahead; staying inside Nara Park lets you enjoy Todai-ji and Kasuga Taisha in magical dawn silence."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (14 to 24C, moderate rain) showcase Kasuga Taisha's cascading wisteria trellises and glowing emerald bamboo.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kasuga Taisha's Manyo Botanical Garden blooms with 20 varieties of hanging wisteria in early May, while newborn baby deer appear across Nara Park late in the month.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kasuga Taisha Wisteria & Primeval Forest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes into the UNESCO-protected sacred woods to see fragrant purple wisteria cascades."
+        },
+        {
+          "title": "Spring Yamato Beef Teppanyaki at Tekisui",
+          "scope": "on-property",
+          "detail": "Watch master chefs sear tender Yamato beef and early-summer heirloom vegetables at the intimate counter."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (early May) for peak domestic crowds; mid-to-late May offers lush greenery and effortless suite availability."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (19 to 27C, high rain), though rain-slicked bamboo and temple hydrangeas look poetic.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Yatadera Temple ('Hydrangea Temple') bursts with 10,000 rain-kissed hydrangeas while Fufu Nara's private bamboo forest deepens in emerald stillness.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Bamboo-View Onsen & Spa by Sisley",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain on bamboo leaves from your covered open-air herbal bath between spa treatments."
+        },
+        {
+          "title": "Nara National Museum Buddhist Sculpture Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to admire Japan's finest collection of ancient Buddhist statues completely indoors."
+        }
+      ],
+      "insiderTip": "June delivers Nara's quietest temples and softest luxury rates—ideal for museum lovers and spa-focused stays."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense heat and humidity (23 to 31C, high rain) make midday temple walking tough, favoring dawn strolls and shaded bamboo-grove retreats.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer lotus blossoms open at Toshodai-ji and Yakushi-ji temples at dawn, while chilled Nara somen noodles and heirloom summer vegetables refresh diners at Tekisui.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Lotus Viewing at Toshodai-ji Temple",
+          "scope": "concierge-access",
+          "detail": "Visit the serene 8th-century temple right at opening to see pink lotus blossoms before midday heat rises."
+        },
+        {
+          "title": "Chilled Summer Kaiseki & Sake at Tekisui",
+          "scope": "on-property",
+          "detail": "Cool down in Kengo Kuma's airy dining pavilion with Nara's finest chilled junmai sakes and summer produce."
+        }
+      ],
+      "insiderTip": "Explore Nara's temples strictly before 10 AM in July, retreating to your air-conditioned suite and Sisley spa during 1-4 PM heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (24 to 33C, moderate rain) challenges daytime sightseeing, but the magical Nara Tokae candle festival transforms August nights.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nara Tokae (August 5-14) illuminates Nara Park right outside Fufu Nara with 20,000 flickering hand-lit candles every evening, followed by Kasuga Taisha's Chugen Mantoro (Aug 14-15) and Daimonji fire (Aug 15).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nara Tokae 20,000-Candle Night Stroll (Aug 5-14)",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out of Fufu Nara after dusk into a sea of glowing paper-cup lanterns across Ukimi-do Pavilion and Nara Park."
+        },
+        {
+          "title": "Evening Craft Cocktails at Fufu Nara Bar",
+          "scope": "on-property",
+          "detail": "Cool down after candlelit walks with Japanese botanical spirits and chilled Yamato tea infusions."
+        }
+      ],
+      "insiderTip": "If visiting in August, time your stay for August 5-15 to experience Nara Tokae and Kasuga Taisha's summer lantern nights right outside your door."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm days with occasional typhoon showers (20 to 28C, high rain) ease into pleasant evenings and Uneme Matsuri harvest-moon rituals.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "The Uneme Matsuri celebrates the mid-autumn harvest moon with illuminated dragon-head boats gliding across nearby Sarusawa Pond, while early autumn mushrooms and persimmons debut.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sarusawa Pond Harvest-Moon Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west to watch the autumn moon reflect beside Kofuku-ji's five-story pagoda."
+        },
+        {
+          "title": "Early-Autumn Nara Harvest Dinner at Tekisui",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Nara persimmons, chestnuts, and aromatic autumn herbs."
+        }
+      ],
+      "insiderTip": "Late September after Silver Week offers calmer rates and comfortable evening soaking temperatures before October's cultural rush."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable days (13 to 22C, moderate rain) bring Nara's prestigious annual Shosoin Imperial Treasures Exhibition and deer-antler cutting.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "The coveted annual Shosoin Exhibition opens at nearby Nara National Museum in late October, displaying priceless 8th-century Silk Road imperial treasures for just over two weeks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Annual Shosoin Imperial Treasures Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to Nara National Museum to view rare 8th-century Silk Road artifacts unveiled only once a year."
+        },
+        {
+          "title": "Autumn Matsutake & Yamato Beef Kaiseki at Tekisui",
+          "scope": "on-property",
+          "detail": "Celebrate peak autumn with fragrant local mushrooms, heirloom vegetables, and rare Nara sakes."
+        }
+      ],
+      "insiderTip": "Book timed-entry tickets for the Shosoin Exhibition through the concierge as soon as they release—they sell out quickly."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, sunny weather (7 to 17C, low rain) delivers peak crimson maples and golden ginkgos across Nara Park and Fufu Nara's garden.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fiery red maples and towering golden ginkgos blanket Todai-ji, Kasuga Taisha, and Isuien Garden throughout November, overlapping with the final weeks of the Shosoin Exhibition.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Autumn Foliage Walk in Nara Park & Isuien Garden",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at sunrise to see deer standing amid carpets of fallen golden ginkgo leaves and scarlet maples."
+        },
+        {
+          "title": "Post-Walk Herbal Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Warm up in steaming medicinal-herb spring water overlooking glowing autumn foliage in your private garden."
+        }
+      ],
+      "insiderTip": "Reserve November stays 5-6 months ahead—Nara offers Kyoto-caliber autumn foliage at a noticeably calmer, more spacious pace."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Chilly, dry days (2 to 11C, low rain) showcase late maples in early December and the 880-year-old Kasuga Wakamiya On-Matsuri festival.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kasuga Wakamiya On-Matsuri (December 15-18) features an unbroken 880-year-old midnight torchlit procession and ancient gagaku court music dances at Kasuga Taisha right beside the hotel.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kasuga Wakamiya On-Matsuri Ancient Procession (Dec 15-18)",
+          "scope": "nearby-cultural",
+          "detail": "Witness Heian-era costumed processions and sacred nocturnal shrine dances steps from Fufu Nara."
+        },
+        {
+          "title": "Year-End Kaiseki & Warm Herbal Bath",
+          "scope": "on-property",
+          "detail": "Celebrate winter solstice and the holidays with warming Nara spices, Yamato beef, and steaming herbal soaks."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-7) often catches lingering scarlet maples in Nara Park with far smaller crowds than November."
+    }
+  }
+}

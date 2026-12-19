@@ -1,0 +1,467 @@
+{
+  "hotelId": 339,
+  "hotelName": "函館白林酒店 (Hotel Biaclyn Hakodate)",
+  "city": "函館",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    4,
+    6,
+    9
+  ],
+  "avoidMonths": [
+    3,
+    11
+  ],
+  "annualOverview": "坐落於函館歷史悠久的元町地區、由 1908 年舊俄羅斯帝國領事館匠心修復而成的函館白林酒店，將充滿歷史底蘊的領事館翼套房及榮獲「SAUNACHELIN 2026」肯定的養生翼，與 Main Dining BIACYA 法式美饌及「鮨處 船見（Sushi Dokoro FUNAMI）」蝦夷前壽司完美結合。晚春賞櫻、涼爽祭典盛夏、金紅秋葉與十二月聖誕夢幻港灣燈火為其最耀眼的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽飄雪的港都冬日（-5至1°C，降雪適中）帶來最澄澈的函館山夜景、冬日點燈與暖心桑拿體驗。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 1,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "函館冬日燈節點亮酒店門外元町的歷史坡道，「五稜星之夢」照亮五稜郭星形護城河，湯之川熱帶植物園亦可見日本獼猴於溫泉中泡湯取暖。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SAUNACHELIN 2026 獲獎聖殿桑拿水療循環",
+          "scope": "on-property",
+          "detail": "於榮獲全日本頂尖桑拿殊榮的養生翼空間中徹底驅散港都寒風。"
+        },
+        {
+          "title": "鮨處 船見冬日蝦夷前無菜單壽司",
+          "scope": "on-property",
+          "detail": "細品主廚川邊純平（Junpei Kawabe）嚴選的津輕海峽冬季黑鮪魚、海螺與鮮甜北海道干貝。"
+        },
+        {
+          "title": "函館山纜車澄澈冬夜百萬夜景",
+          "scope": "nearby-cultural",
+          "detail": "步行 10 分鐘搭乘纜車登頂，飽覽全年最無霧霾、璀璨銳利的函館沙漏港灣夜景。"
+        }
+      ],
+      "insiderTip": "規劃行程請留意餐廳每週公休日：Main Dining BIACYA 每週二公休，鮨處 船見每週一公休。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒峭多雪的冬日氣候（-5至2°C，降雪適中）遊客稀少，大沼冰雪節與溫馨爐邊調酒格外迷人。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "向北 40 分鐘車程的大沼函館冰雪節於二月初熱鬧登場，函館冬日燈節與五稜郭「五稜星之夢」點燈亦持續閃耀至二月下旬。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Main Dining BIACYA 道南法式冬季品鑑",
+          "scope": "on-property",
+          "detail": "體驗曾受法式名門 Loiseau 歷練的主廚印東典文（Norifumi Indo）以道南在地職人食材打造的濃郁冬季法菜。"
+        },
+        {
+          "title": "湯之川泡湯猴與溫泉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "向東搭車 20 分鐘前往熱帶植物園，欣賞日本獼猴愜意浸泡於熱氣蒸騰溫泉池的可愛模樣。"
+        },
+        {
+          "title": "Bar Hakodadi 深夜職人調酒",
+          "scope": "on-property",
+          "detail": "落座僅有八席的私密吧台，在靜謐冬夜細品客製化烈酒與調酒。"
+        }
+      ],
+      "insiderTip": "二月元町著名的石板坡道（八幡坂、基坂）極易結冰濕滑，請務必穿著防滑雪靴。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪泥濘與微寒港風（-2至6°C，雨雪適中）正值冬日點燈與春季花季之間的寧靜空窗期。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "隨著冬季燈節落幕、1908 年領事館庭園積雪消退，函館朝市與各大歷史館舍迎來極為清幽的參觀品質。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「THE HAKODATE」晨間巡禮與豐盛早午餐",
+          "scope": "on-property",
+          "detail": "參與酒店策劃的晨間導覽，歸來後於 BIACYA 享用小西鮮魚店直送蝦夷鮑魚與海膽的奢華早餐。"
+        },
+        {
+          "title": "舊俄羅斯領事館建築與元町洋館漫步",
+          "scope": "on-property",
+          "detail": "細賞修復重生的 1908 年明治領事館建築，並走訪鄰近元町教堂群與歷史洋館。"
+        },
+        {
+          "title": "私人桑拿與養生翼深度沉浸",
+          "scope": "on-property",
+          "detail": "將微寒多風的三月午後轉化為徹底放鬆身心的熱療假期。"
+        }
+      ],
+      "insiderTip": "三月為函館精品旅宿最從容的訂房期——不妨以淡季房價入住極具歷史建築魅力的領事館翼套房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗漸暖的春日（3至12°C，降雨適中）於四月最後一週迎來函館眾所矚目的櫻花盛開。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月下旬五稜郭公園 1,600 株櫻花與函館公園陸續綻放，春季「函館西部地區酒吧街（BAR-GAI）」微醺小點巡禮亦於元町熱鬧登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "四月下旬五稜郭塔與星形護城河賞櫻",
+          "scope": "nearby-cultural",
+          "detail": "登上五稜郭塔俯瞰全日本最具代表性的粉紅櫻花星形要塞護城河。"
+        },
+        {
+          "title": "函館西部地區 BAR-GAI 微醺巡禮",
+          "scope": "nearby-cultural",
+          "detail": "漫步元町歷史西洋街區，逐一探訪在地酒吧品嚐下酒小點與佳釀。"
+        },
+        {
+          "title": "鮨處 船見春季蝦夷前握壽司",
+          "scope": "on-property",
+          "detail": "於川邊主廚的私密板前，細品春鯡魚、肥美干貝與沿岸鮮甜貝類。"
+        }
+      ],
+      "insiderTip": "四月造訪建議鎖定最後一週（4月24日至30日），搶先欣賞五稜郭盛開櫻花並避開黃金週人潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和晴朗的春日（8至17°C，降雨偏低）展現五月初滿開櫻花、五稜郭祭與惠山火紅杜鵑花海。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月初五稜郭星形護城河飄起浪漫花吹雪，緊接著五月中旬函館五稜郭祭重現明治戊辰戰爭歷史，惠山火山山坡則染上 60 萬株火紅野生杜鵑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "五稜郭公園賞櫻與戊辰戰爭歷史遊行",
+          "scope": "nearby-cultural",
+          "detail": "漫步晚櫻花海，或於五月中旬觀賞身著古裝的武士歷史大遊行。"
+        },
+        {
+          "title": "惠山杜鵑花海與火山海岸專車之旅",
+          "scope": "concierge-access",
+          "detail": "向東沿絕美海岸線兜風，親睹 60 萬株赤紅杜鵑鋪滿火山山坡的震撼景觀。"
+        },
+        {
+          "title": "Main Dining BIACYA 春季道南法式饗宴",
+          "scope": "on-property",
+          "detail": "在陽光灑落的餐廳內，品嚐鮮嫩春蘆筍、沿岸貝類與精選餐酒。"
+        }
+      ],
+      "insiderTip": "五月初（黃金週／櫻花滿開期）務必提前 4 至 6 個月訂房；五月中下旬氣候同樣宜人，街道卻清幽許多。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽乾爽的港都日子（13至20°C，降雨偏低）避開本州梅雨季，迎來函館著名的活花枝（烏賊）解禁季。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "函館招牌的夏季活真烏賊（真花枝）於六月一日正式解禁，入夜海面上點點漁火（漁火）閃耀迷人，六月下旬函館馬拉松亦為城市注入活力。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鮨處 船見開季活花枝無菜單壽司",
+          "scope": "on-property",
+          "detail": "品嚐晶瑩剔透、脆甜鮮美的函館現流活花枝與初夏頂級貝類。"
+        },
+        {
+          "title": "大沼國定公園單車與湖畔午餐之旅",
+          "scope": "concierge-access",
+          "detail": "向北驅車 40 分鐘，在 19°C 清朗空氣中騎行穿梭火山小島與駒岳山景之間。"
+        },
+        {
+          "title": "金森紅磚倉庫暮色港灣散步",
+          "scope": "nearby-cultural",
+          "detail": "自船見町漫步下坡至港邊，欣賞紅磚倒影與海平線上的點點捕花枝漁火。"
+        }
+      ],
+      "insiderTip": "六月是避開東京梅雨季的私房時節；傍晚港灣偶有海霧籠罩函館山，搭乘纜車前請先查看山頂即時影像。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的海岸氣候（17至24°C，降雨適中）提供涼爽避暑體驗，集結港灣煙火、戶外戲劇與夏季海膽巔峰。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "七月中旬函館港煙火大會點亮夜空，五稜郭週末上演大型戶外歷史劇，北海道盛夏海膽與活花枝亦正值美味高峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「THE HAKODATE」晨間魚市與海膽奢華早餐",
+          "scope": "on-property",
+          "detail": "結合清晨港灣巡禮，歸來於 BIACYA 品嚐七月當令蝦夷鮑魚與海膽的豐盛早餐。"
+        },
+        {
+          "title": "函館港煙火大會夜色鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "於元町高地坡道或港灣水岸，仰望絢爛夏夜煙火在函館灣上空綻放。"
+        },
+        {
+          "title": "Bar Hakodadi 夏夜微醺調酒",
+          "scope": "on-property",
+          "detail": "結束溫暖夏夜散步後，在 1908 年歷史酒吧內啜飲沁涼的北海道植物調酒。"
+        }
+      ],
+      "insiderTip": "若希望在清晨朝市與晚間港灣祭典間擁有靜謐的午間休憩空間，推薦預訂附設私人熱療設施的養生翼套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的夏日暖意（19至26°C，降雨適中）遠離本州熱浪，並迎來熱血沸騰的函館港祭與盛大煙火。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "函館年度最盛大的夏季慶典——函館港祭（8月1日至5日）——以壯觀開幕煙火與歡樂的「花枝舞（Ika Odori）」大遊行揭開序幕，隨後世界音樂舞蹈節與湯之川煙火接力登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "函館港祭煙火與花枝舞大遊行",
+          "scope": "nearby-cultural",
+          "detail": "與數萬人一同歡慶函館海洋文化，感受開幕夜盛大煙火與熱力街頭舞陣。"
+        },
+        {
+          "title": "Main Dining BIACYA 盛夏道南法式晚宴",
+          "scope": "on-property",
+          "detail": "品嚐印東主廚以北海道甜玉米、在地哈密瓜與津輕海峽鮮魚打造的夏日佳餚。"
+        },
+        {
+          "title": "元町世界音樂與舞蹈節",
+          "scope": "nearby-cultural",
+          "detail": "自酒店步行數分鐘即達元町公園，在港灣微風中聆賞各國戶外民謠音樂。"
+        }
+      ],
+      "insiderTip": "函館港祭（8月1日至5日）為全年最繁忙的一週，務必提前 4 至 6 個月完成訂房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的海岸天氣（14至22°C，降雨適中）以函館美食博覽會與秋季酒吧街巡禮歡慶道南豐收。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "函館美食博覽會（Gourmet Wonder Park）與秋季元町 BAR-GAI 巡禮為九月注入美味活力，秋鮭、鮭魚卵與花魚（𩸽魚）亦正值肥美。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季函館西部地區 BAR-GAI 美食巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店即可徒步探索元町歷史小酒館、清酒吧與特色咖啡館。"
+        },
+        {
+          "title": "鮨處 船見初秋蝦夷前壽司",
+          "scope": "on-property",
+          "detail": "細品油脂豐腴的秋季花魚、新鮮鮭魚卵與沿岸鮮甜花枝。"
+        },
+        {
+          "title": "聖殿養生桑拿與冷水池放鬆",
+          "scope": "on-property",
+          "detail": "隨著初秋涼風拂過海灣，在獲獎熱療桑拿空間中徹底舒壓。"
+        }
+      ],
+      "insiderTip": "九月擁有最舒適的 20°C 徒步氣溫，漫步元町陡峭歷史坡道格外愜意，且觀光團人潮明顯少於八月。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清冽晴朗的秋日（8至16°C，降雨適中）將香雪園與大沼公園染成火紅與金黃交織的紅葉絕景。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "「函館 MOMI-G 紅葉祭」自十月中旬至十一月初夜間點亮歷史名園香雪園的火紅楓樹，大沼公園湖畔紅葉亦同步邁入巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "香雪園夜間紅葉點燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "於函館 MOMI-G 紅葉祭期間，漫步發光的火紅楓葉隧道與傳統茶室書院之間。"
+        },
+        {
+          "title": "大沼公園秋日紅葉私人專車之旅",
+          "scope": "concierge-access",
+          "detail": "向北驅車 40 分鐘，拍攝駒岳山影映襯下的火紅湖畔楓景。"
+        },
+        {
+          "title": "Main Dining BIACYA 秋收法式晚宴",
+          "scope": "on-property",
+          "detail": "以醇厚法國年份佳釀佐配北海道野生菇蕈、秋季野味與沿岸鮮魚。"
+        }
+      ],
+      "insiderTip": "鎖定十月下半月造訪，既可欣賞香雪園最盛的夜間點燈紅葉，也能捕捉清朗無霧的函館山日落。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "微寒多風的入冬前氣候（2至9°C，雨雪適中），紅葉於十一月初落幕，而聖誕點燈尚未正式登場。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "香雪園紅葉祭於十一月初結束，隨後迎來靜謐的初冬數週，極適合沉浸於館內桑拿、美酒晚宴與初冬海味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SAUNACHELIN 2026 聖殿桑拿養生假期",
+          "scope": "on-property",
+          "detail": "避開十一月凜冽港風，從容享受多輪桑拿與靜謐休憩時光。"
+        },
+        {
+          "title": "鮨處 船見初冬無菜單壽司",
+          "scope": "on-property",
+          "detail": "無須承受旺季訂位壓力，悠閒品嚐津輕海峽冷水鮮魚與溫熱清酒。"
+        }
+      ],
+      "insiderTip": "請留意函館山纜車常於十一月上旬至中旬安排短暫年度檢修停駛；出發前請確認日期，或視山路開放狀況改搭計程車登頂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清冽飄雪的冬日（-2至4°C，降雪適中）閃耀著函館聖誕夢幻節的海上巨型聖誕樹與每晚煙火。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 4,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "函館聖誕夢幻節（12月1日至25日）於紅磚倉庫前海面矗立鑲嵌 15 萬顆燈泡的巨型漂浮聖誕樹，每晚六點施放煙火，並與函館冬日燈節及五稜郭「五稜星之夢」相互輝映。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "函館聖誕夢幻節海上聖誕樹與晚間六點煙火",
+          "scope": "nearby-cultural",
+          "detail": "傍晚六點漫步下坡至紅磚倉庫，在港灣煙火襯托下見證海上聖誕樹璀璨點燈。"
+        },
+        {
+          "title": "Main Dining BIACYA 節慶法式晚宴",
+          "scope": "on-property",
+          "detail": "以印東主廚打造的精緻聖誕套餐與年份香檳歡度十二月冬夜。"
+        },
+        {
+          "title": "雪夜元町燈節漫步與 Bar Hakodadi 睡前微醺",
+          "scope": "on-property",
+          "detail": "沿著燈火閃耀的八幡坂漫步回館，於 Bar Hakodadi 以單一麥芽威士忌暖心收尾。"
+        }
+      ],
+      "insiderTip": "預訂十二月下旬前請先向酒店確認跨年假期餐廳營業日，聖誕週套房則建議提前 3 至 4 個月預訂。"
+    }
+  }
+}

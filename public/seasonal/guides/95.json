@@ -1,0 +1,416 @@
+{
+  "hotelId": 95,
+  "hotelName": "The Ritz-Carlton Nikko",
+  "city": "Nikko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    4,
+    7,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    6
+  ],
+  "annualOverview": "Set at 1,269 meters along the tranquil shores of Lake Chuzenji facing sacred Mount Nantai, The Ritz-Carlton Nikko is the brand's first property with a natural sulfur onsen sourced from Nikko Yumoto. Its high-altitude mountain climate peaks during May's fresh greenery, August's cool highland escape from Tokyo's heat, and October's legendary autumn foliage, while winter brings snowy silence and icy mountain roads.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Freezing, snowy mountain days (-8 to 0°C, moderate rain) deliver magical snow-viewing sulfur onsen soaks and frozen waterfall treks, though winter tires are mandatory on Irohazaka.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Snow blankets Lake Chuzenji's shoreline and the open-air stone sulfur onsen, while nearby Kegon Falls partially freezes into dramatic ice curtains. The Japanese Restaurant serves warming winter Tochigi kaiseki and teppanyaki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Viewing Sulfur Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in milky-white, mineral-rich Nikko Yumoto spring water while snow drifts onto the open-air stone bath."
+        },
+        {
+          "title": "Guided Snowshoe Trek to Frozen Kegon Falls",
+          "scope": "concierge-access",
+          "detail": "Strap on snowshoes with a resort naturalist to explore hushed winter forests around Lake Chuzenji."
+        },
+        {
+          "title": "Fireside Whisky at The Bar",
+          "scope": "on-property",
+          "detail": "Warm up with rare Japanese whiskies and Tochigi-botanical cocktails in a timber-lined lounge."
+        }
+      ],
+      "insiderTip": "Never drive up the steep 48-hairpin Irohazaka Winding Road in winter without snow tires; take the Tobu Spacia X train to Nikko and arrange a private hotel transfer."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Deep winter snow (-8 to 1°C, moderate rain) offers hushed alpine luxury, snow-hut festivals in nearby Yunishigawa, and uncrowded sulfur onsen soaking.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 1,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Lake Chuzenji sits wrapped in quiet winter snow, ideal for pairing morning temple meditation at nearby Chuzenji Temple with Tochigi strawberry afternoon tea in The Lobby Lounge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tochigi Strawberry Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Savor Japan's premier winter strawberries from Tochigi Prefecture paired with artisanal Japanese teas."
+        },
+        {
+          "title": "Private Lakehouse Winter Dinner",
+          "scope": "on-property",
+          "detail": "Dine in the cozy boathouse-style Western restaurant on local Tochigi Wagyu and root vegetables."
+        }
+      ],
+      "insiderTip": "Book a Lake Chuzenji View room on the upper floors to watch winter light shift across the snow-rimmed caldera lake."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Lingering freeze-thaw slush and bare winter trees (-5 to 5°C, moderate rain) create Nikko's quietest mud-season transition, though onsen soaking remains soothing.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Snow begins melting along the lakeside trails while Mount Nantai remains snow-capped. Quiet occupancy makes March ideal for pure indoor spa and onsen rest.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Ritz-Carlton Spa Botanical Ritual",
+          "scope": "on-property",
+          "detail": "Unwind with treatments using local Tochigi cypress and mineral-rich spring extracts."
+        },
+        {
+          "title": "Nikko Toshogu Shrine Uncrowded Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Descend 30 minutes to the UNESCO World Heritage shrine complex in rare low-season calm."
+        }
+      ],
+      "insiderTip": "March still brings overnight black ice on Irohazaka Road; rely on hotel transfers or winter-equipped vehicles."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp early-spring days (0 to 11°C, moderate rain) bring cherry blossoms to lower Nikko town while Lake Chuzenji awakens with late mountain blooms and clear skies.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom in lower Nikko around mid-April and reach Lake Chuzenji's shoreline in late April to early May. Mount Nantai's hiking season officially opens in late April.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Chuzenji Temple Morning Prayer & Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes along the quiet lakeshore to visit the historic wooden temple housing the thousand-armed Kannon."
+        },
+        {
+          "title": "Spring Kaiseki at The Japanese Restaurant",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged mountain vegetables (sansai) and Tochigi river fish."
+        }
+      ],
+      "insiderTip": "Pack a warm coat even in April—Lake Chuzenji is typically 8 to 10°C cooler than Tokyo."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny highland weather (5 to 16°C, moderate rain) bursts with late lakeside cherry blossoms, blooming purple azaleas, and brilliant fresh greenery once Golden Week clears.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "festivals"
+      ],
+      "seasonalHighlights": "Late sakura and vibrant mountain azaleas bloom around Lake Chuzenji in early-to-mid May, while Nikko Toshogu Shrine hosts its grand Spring Grand Festival (Thousand-Warrior Procession) on May 17–18.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Cycling Around Senjogahara Marshland",
+          "scope": "concierge-access",
+          "detail": "Ride through blooming highland marsh trails framed by snow-streaked peaks in fresh May air."
+        },
+        {
+          "title": "Nikko Toshogu Spring Grand Festival",
+          "scope": "nearby-cultural",
+          "detail": "Witness 1,000 samurai-armored participants and horseback archery (yabusame) on May 17–18."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Irohazaka Road backs up; mid-to-late May weekdays are sublime."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy rainy-season downpours and dense mountain fog (10 to 19°C, high rain) frequently obscure Mount Nantai and Lake Chuzenji, favoring indoor onsen and spa stays.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Thick highland mist wraps Lake Chuzenji in ethereal stillness, while blooming cotton grass brightens nearby Senjogahara Marshland between June showers.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Misty Open-Air Sulfur Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Listen to steady mountain rain from the sheltered stone onsen before a quiet afternoon in the library."
+        },
+        {
+          "title": "British & Italian Embassy Villa Memorial Parks",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 15 minutes along the misty lakeshore to sip tea inside historic 19th-century diplomatic summer villas."
+        }
+      ],
+      "insiderTip": "June's low occupancy offers strong Marriott Bonvoy upgrade odds to Mount Nantai or Lake Chuzenji View Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Refreshingly cool highland temperatures (15 to 23°C, high rain) make Lake Chuzenji a breezy summer refuge from Tokyo's heat, despite afternoon mountain showers.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "While Tokyo swelters above 32°C, Lake Chuzenji stays a crisp 22°C—just as it did when foreign diplomats summered here a century ago. Lake kayaking and early-morning hikes thrive.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Stand-Up Paddleboarding on Lake Chuzenji",
+          "scope": "concierge-access",
+          "detail": "Glide across cool, clear alpine waters beneath towering Mount Nantai before afternoon clouds form."
+        },
+        {
+          "title": "Teppanyaki Dinner at The Japanese Restaurant",
+          "scope": "on-property",
+          "detail": "Enjoy summer Tochigi vegetables and prime Wagyu grilled live."
+        }
+      ],
+      "insiderTip": "Book a Lake Chuzenji View room to enjoy cool mountain breezes from your private engawa balcony."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, breezy alpine air (16 to 24°C, moderate rain) makes Lake Chuzenji one of Japan's finest summer escapes from lowland heat, paired with lakeside fireworks and clear starry nights.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Lake Chuzenji's historic summer-resort pedigree shines in August with crisp 23°C afternoons, starry mountain skies, and cool evening sulfur onsen soaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Stargazing & Night Forest Walk",
+          "scope": "on-property",
+          "detail": "Join a resort naturalist to spot summer constellations above the unpolluted highland caldera."
+        },
+        {
+          "title": "Ryuzu Waterfall & Senjogahara Morning Hike",
+          "scope": "nearby-cultural",
+          "detail": "Walk shaded boardwalks beside cascading mountain streams in refreshing 22°C air."
+        }
+      ],
+      "insiderTip": "Book August stays 3 to 4 months ahead, as Tokyoites flock to Lake Chuzenji to escape the city's heatwave."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, cooling temperatures (12 to 20°C, high rain) herald the first hints of autumn color at higher elevations, though typhoon bands can bring heavy mountain rain.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "By late September, golden grasses ripple across Senjogahara Marshland and the highest slopes of Mount Nantai begin turning crimson—weeks ahead of Tokyo.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Senjogahara Boardwalk Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through golden marsh grass as early autumn colors descend from the mountain peaks."
+        },
+        {
+          "title": "Evening Onsen & Whisky Tasting",
+          "scope": "on-property",
+          "detail": "Warm up in the sulfur hot spring before sampling rare Japanese whiskies at The Bar."
+        }
+      ],
+      "insiderTip": "Target late September to catch the first blush of autumn foliage at Ryuzu Falls before October's peak traffic."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, clear autumn days (6 to 14°C, moderate rain) ignite Lake Chuzenji and Mount Nantai in one of Japan's most breathtaking crimson-and-gold foliage displays.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late October is Lake Chuzenji's undisputed visual climax: fiery red maples and golden larches reflect across the entire lake right outside the hotel, while Nikko Toshogu holds its Autumn Grand Festival on October 16–17.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Lake Chuzenji Foliage Walk",
+          "scope": "on-property",
+          "detail": "Step outside at 6:30 AM to photograph blazing autumn mountains reflected in mirror-still water before tour buses arrive."
+        },
+        {
+          "title": "Autumn Kaiseki & Tochigi Sake Pairing",
+          "scope": "on-property",
+          "detail": "Savor matsutake mushrooms, local game, and seasonal fish overlooking the glowing lake."
+        }
+      ],
+      "insiderTip": "Book October stays 6 months ahead and stay midweek—weekend autumn traffic on Irohazaka Winding Road can cause 3-hour delays."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Chilly, dry days (0 to 9°C, low rain) catch late-lingering autumn color along Irohazaka and lower Nikko Toshogu Shrine in early November before tranquil early-winter calm.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "While Lake Chuzenji sheds its leaves by early November, lower Nikko Toshogu Shrine and Shinkyo Bridge blaze with peak crimson maples through mid-November.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Lower Nikko Toshogu Autumn Foliage Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Descend 30 minutes to see golden shrines framed by peak crimson maples in crisp November sun."
+        },
+        {
+          "title": "Steaming Sulfur Onsen Under Crisp Stars",
+          "scope": "on-property",
+          "detail": "Soak in hot mineral water as near-freezing mountain air sharpens the night sky."
+        }
+      ],
+      "insiderTip": "Mid-to-late November offers peaceful rates and crisp visibility before heavy winter snow arrives."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, snowy early-winter days (-5 to 3°C, low rain) deliver festive fireside dining at Lakehouse and magical snowy onsen soaking, though winter tires are essential.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh December snow dusts Mount Nantai and the hotel's cedar courtyard, while Lakehouse and The Japanese Restaurant host festive holiday menus and yuzu-scented winter solstice baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at Lakehouse",
+          "scope": "on-property",
+          "detail": "Celebrate winter holidays beside the fire with Tochigi Wagyu and vintage wines."
+        },
+        {
+          "title": "Snowy Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind in steaming milky-white sulfur water surrounded by hushed winter pines."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers serene snow-dusted luxury at calmer rates before December 28–January 3 holiday pricing."
+    }
+  }
+}

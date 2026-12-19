@@ -1,0 +1,417 @@
+{
+  "hotelId": 96,
+  "hotelName": "馥府 日光 (Fufu Nikko)",
+  "city": "日光",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "隱身於山下日光田母澤御用邸旁的靜謐杉林之中，馥府 日光擁有 24 間風格各異的華麗套房——每間皆附設私人天然溫泉浴池——並搭配日本料理「節中（Setsugetsuka）」的精緻懷石與鐵板燒，以及馥府酒廊的免費下午茶。低海拔林間聖殿於四月櫻花與十一月紅葉步入巔峰，且冬季無須攀登結冰山道即可輕鬆抵達。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽寒冷的冬日（-4至5°C，降雨偏低）帶來雪綴杉林的私人溫泉泡湯與鄰近東照宮清幽初詣，且無須行駛結冰的伊呂波山道。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "車程僅 5 分鐘的世界遺產日光東照宮在白雪參天古杉下迎接新年初詣參拜者；回到館內，「節中」以栃木和牛、日光湯波（豆皮）與在地清酒譜寫暖心冬日懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "套房專屬杉林景觀私人溫泉",
+          "scope": "on-property",
+          "detail": "於套房內浸泡滑順鹼性天然溫泉，靜賞窗外寂靜冬日杉林。"
+        },
+        {
+          "title": "「節中」鐵板燒與懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密包廂或板前品嚐冬季日式旬味與頂級栃木和牛。"
+        },
+        {
+          "title": "日光東照宮晨間清幽初詣",
+          "scope": "nearby-cultural",
+          "detail": "上午 9:00 開門即入園，於清冽無人打擾的冬日空氣中細賞金箔雕刻。"
+        }
+      ],
+      "insiderTip": "自東京淺草搭乘東武特急 Spacia X 至東武日光站，轉乘 10 分鐘計程車即達，完全無須面對冬季山道駕駛。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的日子（-3至6°C，降雨偏低）展現 24 間套房的極致私密、馥府酒廊栃木草莓下午茶與溫潤冬日泡湯。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "馥府酒廊俯瞰靜謐杉林庭園，免費供應下午茶與香檳，栃木縣著名的冬季草莓更成為季節甜點主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "馥府酒廊免費下午茶與香檳時光",
+          "scope": "on-property",
+          "detail": "依偎於溫暖壁爐旁，細品栃木草莓甜點與精選茗茶。"
+        },
+        {
+          "title": "日光田母澤御用邸冬日靜謐巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行 3 分鐘至緊鄰的明治天皇行宮，在寂靜中探索 106 間木造殿宇。"
+        }
+      ],
+      "insiderTip": "推薦預訂「馥府奢華套房（Fufu Luxury Suite）」或轉角套房，享有結合榻榻米與絲絨的寬敞起居空間及面林深湯池。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽早春日子（0至10°C，降雨適中）能在四月賞櫻人潮前，從容參訪日光世界遺產社寺並享受靜謐私人溫泉。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "田母澤青苔庭園積雪漸融，「節中」亦開始端出初春野生山菜與在地清流溪魚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "憾滿之淵與並列地藏漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 10 分鐘造訪青苔覆蓋的溪谷步道，欣賞 70 尊戴著紅帽的石雕地藏。"
+        },
+        {
+          "title": "晨間私人溫泉與和風朝食",
+          "scope": "on-property",
+          "detail": "醒來先於套房熱湯舒展身心，再享用現烤鮮魚與日光名產湯波早餐。"
+        }
+      ],
+      "insiderTip": "三月為平靜的淡旺季之交，最容易預約到「節中」炙手可熱的鐵板燒板前席位。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人春光（5至15°C，降雨適中）迎來毗鄰田母澤御用邸 400 年垂枝櫻與神橋畔的滿開盛景。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月中旬點燃隔壁田母澤御用邸 400 年歷史垂枝櫻與朱紅神橋畔的粉櫻花海——花期晚於東京，為旅人提供絕佳的二度賞櫻機會。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "田母澤御用邸 400 年垂枝櫻鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "步行 3 分鐘即達隔壁皇家庭園，近距離仰望滿開的百年垂櫻巨樹。"
+        },
+        {
+          "title": "「節中」春季山菜與湯波懷石",
+          "scope": "on-property",
+          "detail": "細品鮮嫩春季山菜、竹筍與職人手作日光豆皮料理。"
+        }
+      ],
+      "insiderTip": "日光晚櫻深受東京資深旅人青睞，四月中旬住宿請務必提前 4 至 6 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和晴朗的日子（10至20°C，降雨適中）在黃金週過後展現日光東照宮璀璨新綠與 5 月 17 至 18 日春季大祭。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "日光東照宮於 5 月 17 至 18 日舉行歷史悠久的春季例大祭（千人武者行列與流鏑馬騎射），每間套房窗外亦被耀眼翠綠楓葉包圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日光東照宮春季例大祭",
+          "scope": "nearby-cultural",
+          "detail": "步行或搭車 5 分鐘，於 5 月 17 至 18 日見證千名古裝武士穿行參天古杉。"
+        },
+        {
+          "title": "新綠森林浴泡湯與酒廊微醺",
+          "scope": "on-property",
+          "detail": "於滿眼五月新綠中泡湯後，在馥府酒廊享受傍晚免費調酒。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日社寺清幽，旅館步調格外從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨（14至23°C，降雨偏高）影響戶外社寺步行，但雨潤杉林與半露天私人溫泉營造出迷人靜謐感。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨水讓馥府 日光與輪王寺周圍的青苔與參天杉木更顯深邃翠綠，成為極具詩意的不受打擾泡湯秘境。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日私人溫泉與房內水療靜養",
+          "scope": "on-property",
+          "detail": "於套房溫泉靜聽雨滴敲打杉木樹冠，隨後享受房內專屬按摩。"
+        },
+        {
+          "title": "輪王寺與逍遙園雨中庭園散步",
+          "scope": "nearby-cultural",
+          "detail": "撐傘漫步 5 分鐘外的江戶寺院名園，感受雨霧洗禮後的禪意。"
+        }
+      ],
+      "insiderTip": "六月住房較為平緩，比春秋旺季更容易在臨近日期訂到週末套房。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "悶熱午後與山區雷陣雨（18至27°C，降雨偏高）使日間步行略顯濕熱，但杉林樹蔭仍比東京市區涼爽。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "「節中」推出以栃木香魚與夏蔬為主的沁涼夏季懷石，向上驅車 30 分鐘亦可直達微風習習的中禪寺湖避暑。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「節中」盛夏香魚與湯波懷石",
+          "scope": "on-property",
+          "detail": "以冰鎮季節高湯、炭烤溪流香魚與清爽栃木清酒消暑解熱。"
+        },
+        {
+          "title": "清晨世界遺產杉並木漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁午間濕氣攀升前，漫步於陰涼的日光古杉林蔭參道。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請關閉陽台紗門，避免林間昆蟲進入套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "暖濕天氣（19至28°C，降雨偏高）、盂蘭盆節人潮與颱風風險降低日間舒適度，但田母澤林間夜晚依然涼爽宜人。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日光歷史悠久的「天然冰」刨冰名店於八月進入人氣巔峰，距旅館僅數分鐘路程即可品嚐這道深受喜愛的在地夏味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日光天然冰刨冰（Kakigori）品嚐",
+          "scope": "nearby-cultural",
+          "detail": "於市區老舖品嚐冬季天然結冰刨製、淋上栃木草莓醬的綿密冰品。"
+        },
+        {
+          "title": "馥府酒廊夏夜溫泉與冰鎮清酒",
+          "scope": "on-property",
+          "detail": "入夜山風為田母澤森林帶來涼意後，悠然泡湯並小酌清酒。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節請提前數月預訂，並搭乘東武特急 Spacia X 避開假期高速公路塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "颱風旺季帶來較高降雨風險（15至24°C，降雨偏高），惟下旬夜晚轉涼且初秋豐收菜單陸續登場。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬夏意漸褪，「節中」餐桌開始換上初秋野菇、栗子與濃郁高湯料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「節中」初秋旬味懷石",
+          "scope": "on-property",
+          "detail": "搶先品味野生菇蕈與栃木初秋農產交織的季節轉換。"
+        },
+        {
+          "title": "清幽平日溫泉與閱讀假期",
+          "scope": "on-property",
+          "detail": "於寧靜的九月平日獨享 24 間套房的靜謐氛圍。"
+        }
+      ],
+      "insiderTip": "出發前請留意颱風預報，強風豪雨期間東武鐵道特急班次可能彈性調整。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清朗舒適的秋氣（9至18°C，降雨適中）結合 10 月 16 至 17 日日光東照宮秋季大祭與山上中禪寺湖的巔峰紅葉。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日光東照宮於 10 月 16 至 17 日舉行傳統秋季大祭，館內「節中」則以當令松茸與栃木和牛展現深秋味蕾巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "日光東照宮秋季大祭",
+          "scope": "nearby-cultural",
+          "detail": "10 月 16 至 17 日就近體驗武士古裝遊行與震撼流鏑馬騎射。"
+        },
+        {
+          "title": "「節中」秋季松茸與和牛鐵板燒",
+          "scope": "on-property",
+          "detail": "於私密板前細品秋季頂級松茸與栃木和牛。"
+        }
+      ],
+      "insiderTip": "若計畫於十月上山前往中禪寺湖賞楓，請務必於清晨 6:30 前出發以避開著名的伊呂波山道塞車。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的秋日（3至13°C，降雨偏低）將門外的田母澤御用邸、神橋與輪王寺逍遙園點燃成一片火紅楓海。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上旬至中旬是山下日光的視覺巔峰：神橋、田母澤御用邸與輪王寺逍遙園的夜間點燈池畔皆被火紅楓葉全面包圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "輪王寺逍遙園夜間點燈紅葉漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘即可欣賞火紅楓葉倒映於燈火池面的如畫夜色。"
+        },
+        {
+          "title": "紅葉景觀套房私人溫泉泡湯",
+          "scope": "on-property",
+          "detail": "浸泡於溫熱鹼性溫泉中，飽覽窗外田母澤金紅交織的林木。"
+        }
+      ],
+      "insiderTip": "十一月中旬住宿請務必提前 6 個月預訂，並建議選擇平日造訪以避開週末賞楓人潮。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清朗的初冬（-2至7°C，降雨偏低）提供清幽的世界遺產社寺參訪，以及跨年週前靜謐的私人溫泉奢華體驗。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "田母澤步入寧靜冬日，清冽清晨搭配冬至柚子湯傳統與「節中」濃郁暖心的冬季懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬至溫泉與酒廊壁爐微醺",
+          "scope": "on-property",
+          "detail": "先於套房私人溫泉徹底暖身，再到馥府酒廊享用免費晚間飲品。"
+        },
+        {
+          "title": "日光東照宮冬日清幽散步",
+          "scope": "nearby-cultural",
+          "detail": "於年末假期前難得的靜謐中細賞華麗社殿群。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬冬韻靜謐且房價較平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季加價。"
+    }
+  }
+}

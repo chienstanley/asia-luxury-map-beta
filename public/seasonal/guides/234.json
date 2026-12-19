@@ -1,0 +1,554 @@
+{
+  "hotelId": 234,
+  "hotelName": "Kanamean Nishitomiya",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "A two-Michelin-Key Relais & Châteaux ryokan run by the fifth-generation Nishida family in central Kyoto's historic fan-making district, Kanamean Nishitomiya wraps eight exquisite Sukiya-style suites around a sculpted inner garden. Celebrated for its deeply personal omotenashi, fragrant hinoki baths, and creative kaiseki and teppanyaki dining, it shines year-round as an intimate urban sanctuary steps from Nishiki Market.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mostly dry winter days (1–9°C) with low crowds after January 3 highlight warming winter kaiseki and steaming hinoki cypress baths.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After New Year's shrine visits, the Nishida family welcomes guests into hushed tatami rooms overlooking a tranquil winter garden. Dinner showcases peak winter Kyoto kaiseki—snow crab, Shogoin turnips, and steaming dashi—served on museum-worthy antique tableware.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 12 minutes by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Kaiseki Tasting Course Dinner",
+          "scope": "on-property",
+          "detail": "Savor traditional-meets-modern Kyoto winter cuisine in the serene privacy of the ryokan."
+        },
+        {
+          "title": "Fragrant Hinoki Cypress Bath Soak",
+          "scope": "on-property",
+          "detail": "Warm up after crisp winter temple walks in your suite's deep handcrafted cypress tub."
+        },
+        {
+          "title": "Morning Stroll to Nishiki Market",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes south to browse Kyoto's historic food market for winter pickles and roasted chestnuts."
+        }
+      ],
+      "insiderTip": "Request the ground-floor Wakana Executive Suite or Aoi Suite for expansive doma lounge spaces opening directly onto the central Japanese garden."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (1–10°C) pairs Kyoto's quietest month with blooming plum trees right outside the Umegae suite.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "In late February, the ryokan's own garden plum tree blooms right outside the second-floor Umegae Deluxe Room. Brisk winter evenings center around the intimate Kaname teppanyaki counter and personalized hospitality from the Nishida family.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Contemporary Fusion Teppanyaki at Kaname",
+          "scope": "on-property",
+          "detail": "Enjoy counter-side Kyoto beef and seasonal winter seafood prepared with refined French-Japanese flair."
+        },
+        {
+          "title": "Private Doma Lounge Music & Reading Afternoon",
+          "scope": "on-property",
+          "detail": "Unwind on chilly afternoons with jazz records and green tea overlooking the blooming plum tree."
+        },
+        {
+          "title": "Plum Blossom Walk at Kyoto Imperial Palace Park",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes north in late February to enjoy fragrant pink and white plum groves."
+        }
+      ],
+      "insiderTip": "February is the ideal month to book the Umegae Deluxe Room specifically to view the garden's plum tree in bloom from your tatami window."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain bring early cherry blossoms along nearby Kiyamachi Canal and vibrant spring kaiseki.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Spring bamboo shoots (takenoko), firefly squid, and mountain herbs debut across Kanamean Nishitomiya's kaiseki courses. Late March brings illuminated cherry blossoms to nearby Kiyamachi Canal (8 minutes east) and Nijo Castle (15 minutes northwest).",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Spring Kaiseki Tasting Course",
+          "scope": "on-property",
+          "detail": "Taste Kyoto's first-harvest takenoko bamboo shoots and sea bream plated on antique seasonal ceramics."
+        },
+        {
+          "title": "Evening Sakura Walk Along Kiyamachi Canal",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes east in late March to see illuminated cherry trees overhanging the historic waterway."
+        },
+        {
+          "title": "Private Maiko & Geiko Cultural Evening",
+          "scope": "concierge-access",
+          "detail": "Have the Nishida family arrange an intimate traditional performance inside the ryokan's teahouse banquet room."
+        }
+      ],
+      "insiderTip": "With only eight rooms, book late-March and early-April stays 6 to 9 months ahead."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather delivers peak cherry blossoms across central Kyoto while the walled 8-room ryokan remains whisper-quiet.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Early April drapes the Kamogawa Riverbanks and Shirakawa Canal (10 minutes east) in full-bloom sakura. Returning from bustling downtown blossom spots to Kanamean Nishitomiya's hushed wooden corridors and personal family hospitality feels deeply grounding.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Walk Along the Kamogawa River",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 10 minutes east at 6:30 AM to enjoy full-bloom riverside blossoms before crowds arrive."
+        },
+        {
+          "title": "Traditional Japanese Breakfast Overlooking the Garden",
+          "scope": "on-property",
+          "detail": "Start spring mornings with handcrafted Kyoto tofu, grilled fish, and seasonal pickled vegetables."
+        },
+        {
+          "title": "Miyako Odori Geiko Dance Performance",
+          "scope": "concierge-access",
+          "detail": "Walk 15 minutes east to Gion for Kyoto's signature April spring dance theater."
+        }
+      ],
+      "insiderTip": "Include both the Kaiseki dinner on night one and the Kaname Teppanyaki counter on night two to experience both sides of the ryokan's acclaimed kitchen."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days after Golden Week (May 5) turn the inner Sukiya garden emerald green and launch riverside dining.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh-green maples (shinryoku) shade the ryokan's central garden, visible from every suite's shoji windows. Kamogawa River's noryo-yuka riverside dining decks open 10 minutes east, and the Aoi Matsuri procession marches north on May 15.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kamogawa Noryo-Yuka Riverside Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east to Pontocho for open-air kaiseki suspended above the river."
+        },
+        {
+          "title": "Crafted Fan & Artisan Walk in Honeyanocho",
+          "scope": "nearby-cultural",
+          "detail": "Explore the historic neighborhood's centuries-old folding-fan makers and craft shops."
+        },
+        {
+          "title": "Evening Hinoki Bath & Garden Listening",
+          "scope": "on-property",
+          "detail": "Unwind in fragrant cypress water with windows cracked open to mild May breezes."
+        }
+      ],
+      "insiderTip": "Skip Golden Week (April 29–May 5); mid-to-late May offers serene 8-room occupancy and ideal walking temperatures."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain makes the inner Japanese garden glow and brings summer hamo kaiseki.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rainy season saturates the ryokan's mossy inner garden in rich green, best admired from a ground-floor doma lounge with a bowl of matcha. Summer pike conger (hamo) and sweetfish (ayu) debut in the kitchen.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Hamo Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor delicate bone-scored pike conger and chilled Kyoto summer vegetables without stepping into the rain."
+        },
+        {
+          "title": "Rain-Watched Relaxation in Your Doma Lounge",
+          "scope": "on-property",
+          "detail": "Listen to rain tapping on garden leaves while enjoying in-room massage or curated music."
+        },
+        {
+          "title": "Covered Arcade Stroll Through Teramachi & Nishiki",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to Kyoto's covered shopping arcades to browse antiques and teas completely dry."
+        }
+      ],
+      "insiderTip": "June is a poetic, lower-crowd window to secure the coveted Wakana or Aoi suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Sweltering heat (24–31°C) and heavy humidity are intense, though the ryokan sits right inside the Gion Matsuri float district.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Kanamean Nishitomiya sits steps from the heart of Gion Matsuri: towering Yamaboko floats are built on neighboring streets (July 10–16) and pass minutes away during the July 17 and 24 parades. Chilled summer kaiseki and cool tatami rooms offer instant relief.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gion Matsuri Yoiyama & Yamaboko Float Parade",
+          "scope": "nearby-cultural",
+          "detail": "Step outside on July 14–17 to experience festival lanterns, hayashi music, and towering floats blocks away."
+        },
+        {
+          "title": "Chilled Summer Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Cool down indoors with Kyoto's quintessential summer hamo and sweetfish courses."
+        },
+        {
+          "title": "Evening Stroll Along Pontocho",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east after dusk to catch river breezes along the Kamogawa."
+        }
+      ],
+      "insiderTip": "If visiting for Gion Matsuri (July 14–17), book 6+ months ahead—central ryokans near Shijo-Karasuma sell out early."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25–33°C), thick humidity, and occasional typhoon squalls make midday sightseeing exhausting.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Gozan Okuribi mountain bonfires light up the night sky, easily viewed from the Kamogawa River 10 minutes east. Air-conditioned covered arcades at Teramachi and Shinkyogoku sit minutes away for midday strolling.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Gozan Okuribi Viewing Along the Kamogawa",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east on August 16 to watch the Daimonji bonfire glow across the hills."
+        },
+        {
+          "title": "Kibune Kawadoko Mountain Stream Dining",
+          "scope": "concierge-access",
+          "detail": "Have the ryokan arrange a private car north to dine over cool mountain rapids."
+        },
+        {
+          "title": "Midday Tatami Retreat & Chilled Uji Matcha",
+          "scope": "on-property",
+          "detail": "Wait out 33°C afternoons indoors in cool Sukiya-style serenity."
+        }
+      ],
+      "insiderTip": "Schedule temple visits for 7:00 AM and return to the cool ryokan by noon."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 20–28°C days carry early-month typhoon rain risk, but late September brings calm streets and early autumn kaiseki.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early autumn matsutake mushrooms, figs, and chestnuts begin appearing in the ryokan's kaiseki courses, while nearby Pontocho hosts the final weeks of Kamogawa riverside dining through September 30.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Sample Kyoto's first matsutake mushrooms and autumn sake pairings in tranquil privacy."
+        },
+        {
+          "title": "Closing-Season Kamogawa Yuka Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east in late September for breezy open-air riverside dining."
+        },
+        {
+          "title": "Private Kyoto Sake Brewery Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a private car south to Fushimi's historic breweries during a rainy afternoon."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier suite availability, and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal walking conditions, peak matsutake kaiseki, and Jidai Matsuri.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "On October 22, the Jidai Matsuri historical costume procession marches along Oike-dori just 8 minutes north of the ryokan. Peak matsutake mushrooms and Tamba chestnuts anchor both the Kaiseki and Kaname Teppanyaki menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake Kaiseki Course",
+          "scope": "on-property",
+          "detail": "Indulge in fragrant Kyoto matsutake broth and seasonal autumn delicacies."
+        },
+        {
+          "title": "Jidai Matsuri Festival of the Ages",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes north on October 22 to watch 2,000 participants in authentic period attire march past."
+        },
+        {
+          "title": "Kyoto Cooking & Market Walk",
+          "scope": "concierge-access",
+          "detail": "Explore neighboring Nishiki Market's autumn harvest with a local culinary guide."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead, especially if you want to dine at the intimate Kaname teppanyaki counter."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days turn the ryokan's own maple tree crimson outside Kagaribi suite while Kyoto's temples hit peak foliage.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mid-to-late November ignites the maple tree in Kanamean Nishitomiya's central garden—framed directly by the second-floor Kagaribi Deluxe Room—alongside Kyoto's grand foliage temples. Returning from crowded autumn illuminations to steaming hinoki baths and warm family hospitality is unforgettable.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Maple Viewing from Kagaribi Suite",
+          "scope": "on-property",
+          "detail": "Admire the ryokan's own glowing autumn maple tree from your quiet study window."
+        },
+        {
+          "title": "Peak Autumn Kaiseki & Sake Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate koyo season with meticulously plated autumn delicacies and rare Kyoto sakes."
+        },
+        {
+          "title": "Early-Morning Excursion to Tofuku-ji or Nanzen-ji",
+          "scope": "nearby-cultural",
+          "detail": "Head out at dawn via nearby subway or taxi to beat peak-season foliage queues."
+        }
+      ],
+      "insiderTip": "Reserve mid-November 8 to 10 months in advance; request the Kagaribi Deluxe Room for direct views of the garden's autumn maple."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs festive year-end kaiseki with serene pre-New Year hospitality and Nishiki Market holiday energy.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "In late December, neighboring Nishiki Market buzzes with locals buying traditional osechi New Year delicacies. Inside the ryokan, warm hinoki baths, festive winter kaiseki, and December 31 temple bell-ringing round out the year.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Year-End Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate the season with winter crab, black truffle accents, and celebratory Kyoto sake."
+        },
+        {
+          "title": "Year-End Osechi Browsing at Nishiki Market",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes south in late December to experience Kyoto's liveliest traditional food-shopping season."
+        },
+        {
+          "title": "Joya no Kane New Year's Eve Bell Ringing",
+          "scope": "nearby-cultural",
+          "detail": "Bundle up on December 31 to hear historic temple bells echo across central Kyoto."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) is a serene luxury sweet spot with low crowds before New Year's week holiday closures."
+    }
+  }
+}

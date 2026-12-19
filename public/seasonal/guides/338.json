@@ -1,0 +1,417 @@
+{
+  "hotelId": 338,
+  "hotelName": "Hacienda Vison Hotel",
+  "city": "Taki",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Set on a quiet forested knoll inside Mie Prefecture's vast VISON culinary and wellness village, this intimate six-room manor house—the world's first hotel creatively directed by The Conran Shop—pairs bespoke design suites with complimentary access to Honzo-yu medicinal herb baths and VISON Sauna. Crisp autumn-through-spring Ise-ebi lobster and Matsusaka beef seasons alongside nearby Ise Jingu define its finest months.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny winter days (1 to 9C, low rain) pair steaming Honzo-yu medicinal herb baths with peak Matsusaka beef, Ise-ebi lobster, and Ise Jingu hatsumode.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "New Year pilgrims flock to nearby Ise Jingu (25 minutes away) while VISON's Marche, Mikumano Beef Steak Mendi, and Ama Hut Nakagawa serve peak winter Mie seafood and beef, paired with warming seasonal herb infusions at Honzo-yu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Complimentary Honzo-yu Medicinal Herb Bath & VISON Sauna",
+          "scope": "on-property",
+          "detail": "Ride the hotel shuttle to soak in rotating 72-micro-season medicinal herb baths overlooking Taki's quiet hills."
+        },
+        {
+          "title": "Mikumano Beef Steak Dinner at Mendi or Basque Dining at IZURUN",
+          "scope": "on-property",
+          "detail": "Savor Mie's prized winter beef or San Sebastián-inspired tasting menus across VISON's acclaimed culinary village."
+        },
+        {
+          "title": "Sacred Morning Visit to Ise Jingu",
+          "scope": "concierge-access",
+          "detail": "Drive 25 minutes east to walk beneath ancient cedar groves at Japan's most revered Shinto shrine."
+        }
+      ],
+      "insiderTip": "Note that Honzo-yu and VISON Sauna are located within the VISON resort rather than inside the 6-room manor—use the complimentary on-demand internal shuttle to glide between venues effortlessly."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry winter weather (1 to 10C, low rain) keeps VISON's culinary alleys peaceful while winter oysters, strawberries, and Conran-curated interiors shine.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Peak Mie winter strawberries star at VISON's Sweets Village (including Tsujiguchi's Confiture H) alongside steaming winter herbal baths and quiet San Sebastian Street pinchos.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sweets Village & Artisanal Fermented Food Walk",
+          "scope": "on-property",
+          "detail": "Stroll VISON's timber lanes tasting freshly baked French pastries, soy sauce, mirin, and miso from heritage Mie makers."
+        },
+        {
+          "title": "Design Immersion in Your Conran Shop Suite",
+          "scope": "on-property",
+          "detail": "Unwind amid sculptural mid-century modern furnishings, curated art, and expansive forest-view balconies."
+        }
+      ],
+      "insiderTip": "With only six uniquely themed suites (including the Terence Conran-inspired room and Dog Room 102), choose your preferred design aesthetic when booking."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sunny spring days (5 to 14C, moderate rain) make strolling VISON's outdoor markets and herb gardens a delight.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Warming spring sunshine awakens VISON's organic farm and herb gardens while Ise-ebi spiny lobster and spring Mie seafood highlight evening dining.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "French Toast & Seasonal Buffet Breakfast at Nounier",
+          "scope": "on-property",
+          "detail": "Start crisp spring mornings with savory French toast and organic Mie farm salads overlooking the valley."
+        },
+        {
+          "title": "San Sebastian Street Pinchos & Wine Crawl",
+          "scope": "on-property",
+          "detail": "Sample Basque tapas, Spanish sherries, and local Mie craft beers along VISON's sister-city dining lane."
+        }
+      ],
+      "insiderTip": "Book your preferred Nounier breakfast seating (7:30, 8:30, or 9:30 AM) and dinner restaurant when reserving your suite."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring temperatures (10 to 20C, moderate rain) dress Ise's Miyagawa River and Taki's hills in blooming sakura alongside final-month Ise-ebi lobster.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Over 1,000 cherry trees bloom along nearby Ise's Miyagawa Embankment in early April, overlapping with the final weeks of Ise-ebi spiny lobster season (closing April 30).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Miyagawa Embankment Cherry Blossom Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath a kilometer-long canopy of blooming sakura 20 minutes east of Taki."
+        },
+        {
+          "title": "Ama Hut Nakagawa Charcoal-Grilled Seafood Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy freshly landed Ise-Shima lobster and shellfish grilled tableside inside VISON."
+        }
+      ],
+      "insiderTip": "Book April stays 3-4 months ahead—especially if you want to pair cherry blossoms with Ise-ebi lobster before May 1."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (15 to 24C, moderate rain) showcase emerald Taki hills, Mie's first-harvest Ise tea, and wild abalone season after Golden Week.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Mie's celebrated Ise-cha first-harvest green tea debuts across VISON's tea houses while wild summer abalone opens on Ise-Shima menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Harvest Ise Tea Tasting & Atelier VISON Visit",
+          "scope": "on-property",
+          "detail": "Sample fragrant newly picked Mie green teas and browse Japanese ceramics and woodwork in Atelier VISON."
+        },
+        {
+          "title": "Matsusaka Historic Merchant & Castle Ruins Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes north to walk Edo-era samurai lanes and stone castle walls."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (early May) when VISON's daytime food markets fill with domestic road-trippers; mid-to-late May is wonderfully calm."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (19 to 26C, high rain), dampening VISON's open-air village strolling.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rain-washed hydrangeas bloom across Taki's forested slopes while Honzo-yu's warm medicinal herb baths and VISON Sauna offer cozy indoor refuge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Honzo-yu Herbal Bath & I'm SPA Retreat",
+          "scope": "on-property",
+          "detail": "Use the hotel shuttle to move dryly between medicinal baths, sauna rounds, and bespoke wellness treatments."
+        },
+        {
+          "title": "Leisurely Conran Suite & In-Room Dining Afternoon",
+          "scope": "on-property",
+          "detail": "Enjoy slow rainy-day design living in your 70-square-meter manor suite."
+        }
+      ],
+      "insiderTip": "Rely on Hacienda Vison's complimentary internal shuttle during June downpours so you never have to walk across the sprawling VISON complex in rain."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (23 to 31C, high rain) makes walking VISON's sunlit avenues strenuous, favoring indoor dining and evening herb baths.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer Ise-Shima abalone, chilled artisanal gelato, and shaded forest breezes at dusk define July across VISON.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Morning Marche VISON Produce Stroll",
+          "scope": "on-property",
+          "detail": "Browse local Mie peaches, melons, and fresh coastal seafood before midday heat rises."
+        },
+        {
+          "title": "Evening Cocktails at BAR LAGRIMA",
+          "scope": "on-property",
+          "detail": "Cool down after sunset with botanical cocktails and Spanish wines."
+        }
+      ],
+      "insiderTip": "Schedule Honzo-yu baths for early morning (6 AM opening) or after 8 PM to enjoy cooler mountain air."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer heat (24 to 32C, moderate rain) and typhoon potential favor air-conditioned culinary stops and twilight lounging.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer peaches, sweet corn, and Matsusaka beef anchor evening menus while VISON hosts family-friendly summer evening markets.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Midday Conran Suite Retreat & Evening IZURUN Dinner",
+          "scope": "on-property",
+          "detail": "Relax in your cool, spacious suite midday before savoring Basque-Mie fine dining after dusk."
+        },
+        {
+          "title": "Twilight Medicinal Herb Bath at Honzo-yu",
+          "scope": "on-property",
+          "detail": "Unwind beneath starry Taki skies once valley breezes cool the open-air decks."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter VISON dining lanes and easier highway access."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into pleasant evenings and early-autumn Mie harvest menus.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Newly harvested Mie rice, autumn chestnuts, and figs arrive at Marche VISON and Sweets Village as summer crowds depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Chestnut & Pastry Tasting at Sweets Village",
+          "scope": "on-property",
+          "detail": "Sample freshly launched autumn Mont Blanc and Mie fruit tarts."
+        },
+        {
+          "title": "Quiet Weekday Honzo-yu & Sauna Circuit",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded medicinal herb baths as September humidity fades."
+        }
+      ],
+      "insiderTip": "Late September offers tranquil suite availability and mild 22C weather for strolling the entire VISON complex."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn days (14 to 22C, moderate rain) celebrate the opening of Ise-ebi spiny lobster season and Ise Jingu's Kannamesai.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Ise-ebi spiny lobster season opens October 1 across VISON's restaurants, coinciding with Ise Jingu's sacred Kannamesai harvest thanksgiving (mid-October) and crisp hillside breezes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Ise-Ebi Lobster & Matsusaka Beef Feast",
+          "scope": "on-property",
+          "detail": "Celebrate Mie's premier culinary month across Mendi, Ama Hut Nakagawa, and Marche VISON."
+        },
+        {
+          "title": "Ise Jingu Kannamesai Autumn Harvest Festival",
+          "scope": "concierge-access",
+          "detail": "Visit Ise Jingu 25 minutes east during its most important annual Shinto thanksgiving."
+        }
+      ],
+      "insiderTip": "October is ideal for pairing Hacienda Vison's six design suites with Ise-Shima's peak seafood harvest—book 3-4 months ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, sunny weather (8 to 17C, low rain) delivers crimson maple foliage across Taki's forested hills and Ise Jingu's Isuzu River.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Fiery autumn foliage surrounds VISON's hillside campus and Ise Jingu in mid-to-late November, paired with crisp soaking air at Honzo-yu and peak Matsusaka beef.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Soak at Honzo-yu Medicinal Bath",
+          "scope": "on-property",
+          "detail": "Soak in steaming herbal waters looking out over Taki's glowing crimson-and-gold hillsides."
+        },
+        {
+          "title": "Ise Jingu & Okage Yokocho Autumn Maple Walk",
+          "scope": "concierge-access",
+          "detail": "Admire scarlet maples reflected in the Isuzu River before sampling freshly made Akafuku mochi."
+        }
+      ],
+      "insiderTip": "Request a second-floor corner balcony suite in November to wake up overlooking Taki's autumn-tinted forest canopy."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Chilly, dry early-winter days (3 to 12C, low rain) pair festive VISON culinary menus with warming medicinal herb baths.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Winter solstice yuzu-infused baths at Honzo-yu, peak Ise-ebi lobster, and festive Basque and Japanese holiday dinners close out the year.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Solstice Yuzu Herb Bath at Honzo-yu",
+          "scope": "on-property",
+          "detail": "Warm up in fragrant citrus-infused medicinal waters during crisp December evenings."
+        },
+        {
+          "title": "Festive Dinner at Mikumano Beef Steak Mendi",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with prime Mie beef and fine Spanish or French wines."
+        }
+      ],
+      "insiderTip": "Reserve late-December stays early, as the six manor suites fill rapidly with travelers combining VISON with New Year visits to Ise Jingu."
+    }
+  }
+}

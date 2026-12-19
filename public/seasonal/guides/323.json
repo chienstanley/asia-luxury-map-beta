@@ -1,0 +1,554 @@
+{
+  "hotelId": 323,
+  "hotelName": "Four Seasons Resort Koh Samui",
+  "city": "Koh Samui",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    1,
+    5,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    11
+  ],
+  "annualOverview": "Draped across an untouched 42-acre hillside coconut plantation descending to a serene northwest cove at Laem Yai, Bill Bensley's Four Seasons Resort Koh Samui—famously showcased in The White Lotus Season 3—pairs 60 soaring teak-and-aqua pool villas with sunset southern gastronomy at KOH Thai Kitchen, rum artistry at CoCoRum, and effortless private yacht crossings to Ang Thong Marine Park. It glows brightest Feb–Apr and sunny Jun–Aug while offering unmatched Bensley hillside serenity during November's monsoon.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Northeast monsoon winds taper rapidly across January, leaving lush hills, refreshing breezes, and increasingly calm turquoise coves by mid-month.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Visit Koh Samui's gilded 12-meter seated Buddha and 18-armed Guanyin island sanctuary in crisp January air before coastal tour vans arrive. Back at Four Seasons Resort Koh Samui, dine in Bill Bensley's open-air hillside pavilion overlooking 850 preserved coconut palms and Koh Phangan as January skies clear into molten gold.",
+      "oneTimeEvents": [
+        {
+          "title": "Gulf Dry-Season Transition & Calm Northeastern Coves",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Northeast monsoon rains ease rapidly after December, revealing bright emerald jungles and newly reopened Ang Thong National Marine Park."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "KOH Thai Kitchen Sunset Southern Curries Over the Coconut Canopy",
+          "scope": "on-property",
+          "detail": "Dine in Bill Bensley's open-air hillside pavilion overlooking 850 preserved coconut palms and Koh Phangan as January skies clear into molten gold."
+        },
+        {
+          "title": "Direct West-Coast Access to Mu Ko Ang Thong Marine Park",
+          "scope": "concierge-access",
+          "detail": "Four Seasons' northwest Laem Yai location sits closest on Samui to Ang Thong—cruising aboard the resort's private yacht takes just 45 minutes in clearing January seas."
+        },
+        {
+          "title": "Wat Phra Yai (Big Buddha) & Wat Plai Laem Dawn Pilgrimage",
+          "scope": "nearby-cultural",
+          "detail": "Visit Koh Samui's gilded 12-meter seated Buddha and 18-armed Guanyin island sanctuary in crisp January air before coastal tour vans arrive."
+        }
+      ],
+      "insiderTip": "Book well in advance—following The White Lotus Season 3 fame, One-Bedroom Premier Ocean View Villas and Multi-Bedroom Residences fill 6–9 months ahead for January–April."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunlit Gulf of Thailand perfection—calm glassy waters, low humidity, and crisp visibility for Ang Thong Marine Park crossings.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Witness lion dances at Koh Samui's monumental bronze Guan Yu Shrine in Hua Thanon, followed by candlelit Makha Bucha temple walks Feb 21. Back at Four Seasons Resort Koh Samui, sample rare aged rums, house-infused Samui coconut spirits, and artisanal cigars beside the turquoise beachfront infinity pool in crisp February air.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Gulf Blue Skies, Lunar New Year & Makha Bucha",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Samui and Koh Phangan enter prime cloudless sunshine—celebrate Hainanese-Thai Lunar New Year in Maenam and candlelit Makha Bucha at Wat Plai Laem."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "CoCoRum Asia's Only Latin-Caribbean Rum Vault by the Infinity Pool",
+          "scope": "on-property",
+          "detail": "Sample rare aged rums, house-infused Samui coconut spirits, and artisanal cigars beside the turquoise beachfront infinity pool in crisp February air."
+        },
+        {
+          "title": "Private Yacht Sunset Sail & Koh Phangan Secret Bays",
+          "scope": "concierge-access",
+          "detail": "Glide across flat February waters to untouched northern Koh Phangan coves for secluded swimming and Champagne sunsets."
+        },
+        {
+          "title": "Maenam & Nathon Guan Yu Lunar New Year (Feb 6) & Makha Bucha (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Witness lion dances at Koh Samui's monumental bronze Guan Yu Shrine in Hua Thanon, followed by candlelit Makha Bucha temple walks Feb 21."
+        }
+      ],
+      "insiderTip": "Take advantage of Four Seasons' northwest Laem Yai orientation—unlike east-coast Chaweng resorts, you get direct blazing sunsets over the ocean every dry evening."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm cloudless skies and mirror-calm reefs create peak dry-season visibility for snorkeling Koh Tao and sailing the Samui archipelago.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Stroll 19th-century Hainanese-Chinese timber shophouses lining Bophut Bay, alive with southern seafood grills, local craft, and fire performers. Back at Four Seasons Resort Koh Samui, walk straight off powdery Laem Yai sands into calm March waters home to the resort's coral-restoration nursery before sunset grilled Gulf prawns.",
+      "oneTimeEvents": [
+        {
+          "title": "Mirror-Calm Gulf Seas & Peak Ang Thong / Sail Rock Diving",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Arguably the flattest, clearest water month of Koh Samui's entire year—prime window for whale-shark sightings at Sail Rock and Ang Thong kayaking."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Pla Pla Beachfront Seafood & Private Cove House-Reef Swim",
+          "scope": "on-property",
+          "detail": "Walk straight off powdery Laem Yai sands into calm March waters home to the resort's coral-restoration nursery before sunset grilled Gulf prawns."
+        },
+        {
+          "title": "Nathon Heritage Pier & Authentic Southern Seafood Trail",
+          "scope": "concierge-access",
+          "detail": "Just 15 minutes south, wander Samui's historic Hainanese trading port and sunset street-food stalls during golden dry March evenings."
+        },
+        {
+          "title": "Bophut Fisherman's Village Historic Teak Shophouses & Friday Market",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 19th-century Hainanese-Chinese timber shophouses lining Bophut Bay, alive with southern seafood grills, local craft, and fire performers."
+        }
+      ],
+      "insiderTip": "Reserve the resort's private yacht Minor Affair early in March for a 45-minute hop straight into Mu Ko Ang Thong National Marine Park."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month on Koh Samui; crystalline flat seas and bright sunshine make early morning swims and Songkran water celebrations ideal.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "Join jubilant coastal water blessings along Chaweng and Lamai alongside quiet temple visits to Koh Samui's revered mummified monk at Wat Khunaram. Back at Four Seasons Resort Koh Samui, celebrate Thai New Year with morning saffron monk chanting under towering palms before retreating into Bensley's forested Secret Garden Spa.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Island Celebrations & Hot-Season Reef Clarity",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Sun-drenched beaches and joyful water blessings across Chaweng, Bophut Fisherman's Village, and Thong Nai Pan with glassy offshore reefs."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songkran Coconut-Grove Blessings & Secret Garden Spa",
+          "scope": "on-property",
+          "detail": "Celebrate Thai New Year with morning saffron monk chanting under towering palms before retreating into Bensley's forested Secret Garden Spa."
+        },
+        {
+          "title": "Songkran Cultural Morning in Maenam & Bophut",
+          "scope": "concierge-access",
+          "detail": "Pair tranquil morning blessings at Maenam's historic Chinese temple with lively coastal water celebrations before retreating to Laem Yai."
+        },
+        {
+          "title": "Songkran Island-Wide Celebrations (Apr 13–15, 2027) & Wat Khunaram",
+          "scope": "nearby-cultural",
+          "detail": "Join jubilant coastal water blessings along Chaweng and Lamai alongside quiet temple visits to Koh Samui's revered mummified monk at Wat Khunaram."
+        }
+      ],
+      "insiderTip": "Request a buggy to the cliffside Muay Thai boxing ring at 07:30 in April to train in cool dawn light with sweeping Gulf panoramas."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm breezes and occasional brief tropical showers alternate with sunny skies; brisk trade winds kick off Samui Regatta sailing.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Watch international racing keelboats slice past Chaweng and Bophut while local temples glow with Visakha Bucha candlelit processions. Back at Four Seasons Resort Koh Samui, train in Koh Samui's most photogenic cliff-edge boxing ring overlooking the Gulf during breezy May mornings followed by herbal compresses.",
+      "oneTimeEvents": [
+        {
+          "title": "Samui Regatta & Visakha Bucha (While Andaman Enters Monsoon!)",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-29",
+          "note": "Unlike monsoon-hit Phuket, Koh Samui stays bright and sail-ready—hosting the prestigious Samui Regatta alongside May 20 Visakha Bucha vigils."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Villa Private Muay Thai Ring & Cliffside Wellness",
+          "scope": "on-property",
+          "detail": "Train in Koh Samui's most photogenic cliff-edge boxing ring overlooking the Gulf during breezy May mornings followed by herbal compresses."
+        },
+        {
+          "title": "Samui Regatta & Santiburi Championship Golf",
+          "scope": "concierge-access",
+          "detail": "Enjoy breezy May mornings on neighboring Santiburi's dramatic coconut-palm fairways just 15 minutes east."
+        },
+        {
+          "title": "Samui Regatta (Late May / Early June) & Visakha Bucha (May 20, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Watch international racing keelboats slice past Chaweng and Bophut while local temples glow with Visakha Bucha candlelit processions."
+        }
+      ],
+      "insiderTip": "Late May / early June brings soft shoulder pricing just before the European summer rush—a brilliant insider window."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Unlike monsoon-hit Phuket and Krabi, Koh Samui enters its coveted dry summer window—bright skies, calm seas, and light breezes.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Explore Nim Thongsuk's surreal mossy hilltop stone sculptures hidden deep inside Samui's cool durian-and-coconut mountain interior. Back at Four Seasons Resort Koh Samui, while Andaman west coasts brace for June rain, Four Seasons' northwest cove glows mirror-calm for torchlit barefoot dining on the sand.",
+      "oneTimeEvents": [
+        {
+          "title": "Prime Summer Gulf Sunshine & Fisherman's Village Night Markets",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Protected by the mainland peninsula from southwest monsoon swells, June brings calm turquoise bays, warm dry evenings, and vibrant Friday walking streets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunny Gulf Summer: Beachfront Castaway Dinner & Starlight",
+          "scope": "on-property",
+          "detail": "While Andaman west coasts brace for June rain, Four Seasons' northwest cove glows mirror-calm for torchlit barefoot dining on the sand."
+        },
+        {
+          "title": "June Dry-Season Expedition to Koh Tao & Koh Nang Yuan",
+          "scope": "concierge-access",
+          "detail": "Capitalize on Samui's sunniest summer micro-climate for high-visibility turtle snorkeling while Andaman sites rest monsoon-closed."
+        },
+        {
+          "title": "Secret Buddha Garden (Tarnim Magic Garden) & Na Muang Highland Mist",
+          "scope": "nearby-cultural",
+          "detail": "Explore Nim Thongsuk's surreal mossy hilltop stone sculptures hidden deep inside Samui's cool durian-and-coconut mountain interior."
+        }
+      ],
+      "insiderTip": "June through August is peak sunny season on Koh Samui; pair Four Seasons Samui with Bangkok or Chiang Mai instead of monsoon-hit Phuket."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak Gulf summer sunshine—dry, warm days and flat turquoise waters make Samui Thailand's undisputed luxury beach star in July.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Observe ornate beeswax Buddhist Lent candle offerings at island monasteries during Samui's sunniest summer month for sailing Ang Thong's 42 emerald islets. Back at Four Seasons Resort Koh Samui, join the resident marine biologist in crystal July shallows to observe newly propagated coral colonies before returning to multi-bedroom hillside residences.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak European-Summer Sun, Asalha Bucha & Ang Thong Yachting",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "One of Samui and Koh Phangan's best dry-sunshine months—ideal for yacht charters to Ang Thong and Koh Tao alongside sacred July temple rites."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak July Dry-Season Family Residence & Coral Biology Walk",
+          "scope": "on-property",
+          "detail": "Join the resident marine biologist in crystal July shallows to observe newly propagated coral colonies before returning to multi-bedroom hillside residences."
+        },
+        {
+          "title": "Peak-Summer Ang Thong Kayaking & Emerald Lake Climb",
+          "scope": "concierge-access",
+          "detail": "July delivers flat turquoise seas for paddling limestone arches and ascending Talay Nai's famous inland saltwater crater."
+        },
+        {
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) & Peak Ang Thong Voyages",
+          "scope": "nearby-cultural",
+          "detail": "Observe ornate beeswax Buddhist Lent candle offerings at island monasteries during Samui's sunniest summer month for sailing Ang Thong's 42 emerald islets."
+        }
+      ],
+      "insiderTip": "Ask CoCoRum's rum sommelier in July for a guided flight of rare Caribbean and Thai sugarcane distillations paired with dark Thai craft chocolate."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "High-summer dry perfection holds across August with luminous coral visibility, balmy starry nights, and lively coastal dining.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Celebrate Mother's Day with jasmine garlands across the island and discover Nathon's century-old Sino-Thai trading pier and sunset food stalls. Back at Four Seasons Resort Koh Samui, pair dry August evening skies with bespoke Thai-Mediterranean seafood feasts served beneath lantern-draped coconut palms on your terrace.",
+      "oneTimeEvents": [
+        {
+          "title": "Prime Dry-Season Gulf Sun & Queen Mother's Day Celebrations",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Clear August skies make Koh Samui Thailand's undisputed luxury beach capital all summer long, capped by Mother's Day seaside dining."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Sunset Yacht Aperitifs & In-Villa Chef's Table",
+          "scope": "on-property",
+          "detail": "Pair dry August evening skies with bespoke Thai-Mediterranean seafood feasts served beneath lantern-draped coconut palms on your terrace."
+        },
+        {
+          "title": "Ethical Samui Elephant Sanctuary & Highland Secret Garden",
+          "scope": "concierge-access",
+          "detail": "Visit Koh Samui's pioneering no-riding elephant retirement sanctuary in lush coconut hills paired with misty jungle sculpture gardens."
+        },
+        {
+          "title": "Queen Mother's Day (Aug 12, 2027) & Hainanese Heritage in Nathon",
+          "scope": "nearby-cultural",
+          "detail": "Celebrate Mother's Day with jasmine garlands across the island and discover Nathon's century-old Sino-Thai trading pier and sunset food stalls."
+        }
+      ],
+      "insiderTip": "Book the Two-to-Five Bedroom Private Residences in August if traveling with family—each has a dedicated residential assistant and sprawling infinity decks."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Gentle shoulder-season calm—mostly sunny mornings punctuated by brief late-afternoon showers and far softer island crowds.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Experience Southern Thailand's tenth-lunar-month merit rituals with woven Khanom La pastries and unhurried shoulder-season village visits. Back at Four Seasons Resort Koh Samui, embrace September's tranquil shoulder season with multi-hour Chakra-balancing treatments, Tibetan singing bowls, and unhurried poolside reading.",
+      "oneTimeEvents": [
+        {
+          "title": "Samui Festival & Quiet Shoulder-Season Reefs",
+          "startDate": "2027-09-10",
+          "endDate": "2027-09-16",
+          "note": "Local southern Thai culture, coconut heritage parades, and seafood feasts at Nathon before autumn northeast rains arrive in late October."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Secret Garden Spa Rain-Forest Herbal Healing & Shoulder Calm",
+          "scope": "on-property",
+          "detail": "Embrace September's tranquil shoulder season with multi-hour Chakra-balancing treatments, Tibetan singing bowls, and unhurried poolside reading."
+        },
+        {
+          "title": "Private Coconut-Oil Craft & Local Batik Artisan Studio",
+          "scope": "concierge-access",
+          "detail": "Discover Koh Samui's century-old coconut-harvesting culture and hand-dyed island textiles during peaceful September mornings."
+        },
+        {
+          "title": "Sart Thai Southern Ancestral Festival (Ching Pret) on Koh Samui",
+          "scope": "nearby-cultural",
+          "detail": "Experience Southern Thailand's tenth-lunar-month merit rituals with woven Khanom La pastries and unhurried shoulder-season village visits."
+        }
+      ],
+      "insiderTip": "September brings quieter poolside calm and effortless reservations at KOH Thai Kitchen's best sunset-edge tables."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Transition toward the northeast monsoon brings moody skies, heavier passing squalls, and lush emerald coconut hillsides.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Unique to Surat Thani & Koh Samui right after Ok Phansa (Oct 16): gilded Naga-shaped Buddha floats parade through Nathon accompanied by drums and folk dances. Back at Four Seasons Resort Koh Samui, discover southern Thai culinary secrets with Chef's herb-garden walks and hands-on mortar-and-pestle sessions as October showers nourish the hills.",
+      "oneTimeEvents": [
+        {
+          "title": "Samui Vegetarian Festival & Final Weeks Before Ang Thong Closure",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Hainanese shrines in Nathon and Maenam celebrate Nine Emperor Gods week; plan Ang Thong excursions early before rains build and the park closes Nov 1."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "KOH Thai Kitchen Monsoon Foraging & Spice-Paste Mastery",
+          "scope": "on-property",
+          "detail": "Discover southern Thai culinary secrets with Chef's herb-garden walks and hands-on mortar-and-pestle sessions as October showers nourish the hills."
+        },
+        {
+          "title": "Chak Phra Gilded Buddha-Boat Festival in Nathon (Mid-Oct)",
+          "scope": "concierge-access",
+          "detail": "Being just 15 minutes from Nathon gives Four Seasons guests effortless front-row access to Koh Samui's most dazzling mid-October festival."
+        },
+        {
+          "title": "Chak Phra (Pulling the Buddha) Boat & Chariot Festival (Mid-Oct 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Unique to Surat Thani & Koh Samui right after Ok Phansa (Oct 16): gilded Naga-shaped Buddha floats parade through Nathon accompanied by drums and folk dances."
+        }
+      ],
+      "insiderTip": "Plan an October stay around Oct 16–18 to catch nearby Nathon's exuberant Chak Phra Buddha-boat procession right after Ok Phansa."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak Gulf of Thailand monsoon—heavy tropical rainstorms, lively surf, and the annual Nov 1–Dec 15 closure of Mu Ko Ang Thong Marine Park.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "festivals"
+      ],
+      "seasonalHighlights": "Release handcrafted banana-leaf krathongs onto sheltered Chaweng Lake while Mu Ko Ang Thong Marine Park rests closed Nov 1–Dec 15. Back at Four Seasons Resort Koh Samui, during November's heavy Gulf rains (and Ang Thong's closure), Four Seasons' spacious indoor-outdoor salas, CoCoRum flights, and forest spa turn rain magical.",
+      "oneTimeEvents": [
+        {
+          "title": "Gulf Northeast Monsoon Peak & Ang Thong Marine Park Closure",
+          "startDate": "2027-11-01",
+          "endDate": "2027-12-15",
+          "note": "Unlike dry Phuket, November is Samui's wettest month and Ang Thong National Marine Park closes Nov 1–Dec 15; Loy Krathong (Nov 13) still brings warm local temple charm."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Monsoon Hideaway: Bill Bensley Villas, Rum Tastings & Spa",
+          "scope": "on-property",
+          "detail": "During November's heavy Gulf rains (and Ang Thong's closure), Four Seasons' spacious indoor-outdoor salas, CoCoRum flights, and forest spa turn rain magical."
+        },
+        {
+          "title": "Loy Krathong on Sheltered Laem Yai Bay (Nov 13)",
+          "scope": "concierge-access",
+          "detail": "While Ang Thong closes Nov 1–Dec 15, float eco-friendly banana-leaf krathongs right off Four Seasons' beach with warm island hospitality."
+        },
+        {
+          "title": "Loy Krathong at Chaweng Lake & Bophut (Nov 13, 2027) & Ang Thong Closure",
+          "scope": "nearby-cultural",
+          "detail": "Release handcrafted banana-leaf krathongs onto sheltered Chaweng Lake while Mu Ko Ang Thong Marine Park rests closed Nov 1–Dec 15."
+        }
+      ],
+      "insiderTip": "Remember Mu Ko Ang Thong closes strictly Nov 1–Dec 15 and November is Samui's wettest month—come in November only for spa, gastronomy, and hushed Bensley villas."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Early-December rain eases sharply by mid-month; Ang Thong reopens December 16 as dry breezes usher in festive holiday sunshine.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "seasonal-closure",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Celebrate Thailand's National Day & Father's Day (Dec 5) and mid-December's marine-park reopening as crisp skies illuminate Koh Samui's beachfront year-end celebrations. Back at Four Seasons Resort Koh Samui, close the year as mid-December clears the sky—toasting vintage Champagne beside glowing palms and fireworks across the Gulf.",
+      "oneTimeEvents": [
+        {
+          "title": "Ang Thong Marine Park Reopens (Dec 16) & Clearing Festive Sun",
+          "startDate": "2027-12-16",
+          "endDate": "2027-12-31",
+          "note": "Early December can still see passing Gulf showers, then skies clear sharply after mid-month right as Ang Thong reopens Dec 16 for sparkling Christmas and New Year galas."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Laem Yai Gala, Live Jazz & Returning Dry-Season Stars",
+          "scope": "on-property",
+          "detail": "Close the year as mid-December clears the sky—toasting vintage Champagne beside glowing palms and fireworks across the Gulf."
+        },
+        {
+          "title": "Dec 16 First-Wave Yacht Back to Mu Ko Ang Thong",
+          "scope": "concierge-access",
+          "detail": "Celebrate the mid-December marine-park reopening aboard Four Seasons' luxury yacht Minor Affair as dry skies return."
+        },
+        {
+          "title": "Ang Thong Reopening (Dec 16) & Fisherman's Village Festive Lanterns",
+          "scope": "nearby-cultural",
+          "detail": "Celebrate Thailand's National Day & Father's Day (Dec 5) and mid-December's marine-park reopening as crisp skies illuminate Koh Samui's beachfront year-end celebrations."
+        }
+      ],
+      "insiderTip": "December weather improves dramatically after Dec 15 right as Ang Thong reopens; lock in Christmas–New Year dates 9–12 months ahead."
+    }
+  }
+}

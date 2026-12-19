@@ -1,0 +1,580 @@
+{
+  "hotelId": 122,
+  "hotelName": "Grand Hyatt Seoul",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Perched mid-slope on Mount Namsan overlooking the Han River and Gangnam skyline across 18 acres of private hillside gardens, Grand Hyatt Seoul has been Korea's diplomatic and cultural landmark since 1978. Its unmistakable seasonal rhythm revolves around Korea's most iconic outdoor winter Ice Rink (December–February), Sowol-gil cherry blossoms and crimson maples right outside the lobby, a sprawling summer resort pool deck, and the celebrated 322 Sowol-ro culinary alley (Kauri hinoki sushi, Tenkai charcoal yakitori, Teppan, Steak House) plus Paris Bar and JJ Mahoney's—just minutes from Leeum Museum of Art and Hannam-dong's blue-chip galleries.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp sub-zero winter (-6 to 2°C): Grand Hyatt Seoul's legendary outdoor hillside Ice Rink glows under thousands of fairy lights against a snowy Namsan backdrop.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "January delivers clear blue skies and crisp frost across Mount Namsan, making Grand Hyatt Seoul's iconic outdoor Ice Rink—framed by twinkling garden trees and panoramic Han River lights—the quintessential winter date spot in Korea. Afterward, warm up along 322 Sowol-ro with bubbling charcoal-grilled skewers at Tenkai or seasonal yellowtail sashimi over a 200-year-old hinoki counter at Kauri.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Hyatt Seoul Outdoor Ice Rink Peak Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-02-28",
+          "note": "Nightly skate sessions beneath illuminated Namsan pines overlooking Gangnam; private proposal and twilight packages book out weeks ahead."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Twilight Ice Skating & Mulled Wine by the Outdoor Rink",
+          "scope": "on-property",
+          "detail": "Glide across Seoul's most famous hotel ice rink as dusk settles over the Han River, followed by hot spiced chocolate and snacks in the rinkside chalet."
+        },
+        {
+          "title": "322 Sowol-ro Culinary Crawl: Kauri & Tenkai",
+          "scope": "on-property",
+          "detail": "Savor winter omakase over aged hinoki wood at Kauri before migrating next door to Tenkai for binchotan yakitori and warmed artisanal sake."
+        },
+        {
+          "title": "Leeum Museum of Art Winter Exhibition in Hannam-dong",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes down the hillside to Mario Botta, Jean Nouvel, and Rem Koolhaas's architectural museum housing Korea's finest celadon and contemporary art."
+        }
+      ],
+      "insiderTip": "Book the 5:00 PM twilight Ice Rink session in January so you catch both crisp sunset light over the Han River and the moment the thousands of hillside fairy lights switch on."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Late winter (-3 to 5°C): final weeks of the famous Ice Rink coincide with Seollal Lunar New Year (Feb 6–9) and quiet, gallery-rich Hannam-dong strolls.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February marks the final curtain call for Grand Hyatt Seoul's outdoor Ice Rink alongside Korea's four-day Seollal Lunar New Year holiday (Feb 6–9), when royal palaces open free and traditional tteokguk rice cake soup anchors morning feasts. Indoors, the sun-drenched Gallery Lounge serves peak Korean strawberry afternoon tea framed by floor-to-ceiling views of snowy Namsan and the river valley.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Final Month of Namsan Ice Rink",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "Four-day Seollal holiday (Feb 6–9) features free palace entry and folk games; the hotel's outdoor rink closes at February's end."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Gallery Panoramic Strawberry Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Settle into window-facing armchairs at The Gallery for freshly harvested Korean strawberries, house-made scones, and live evening jazz overlooking glittering Gangnam."
+        },
+        {
+          "title": "Club Olympus Thermal Sauna & Heated Indoor Pool",
+          "scope": "on-property",
+          "detail": "Alternate between hot mineral baths, eucalyptus steam rooms, and the sunlit indoor lap pool after brisk February walks around Mount Namsan."
+        },
+        {
+          "title": "Namsangol Hanok Village Seollal Folk Games",
+          "scope": "nearby-cultural",
+          "detail": "Descend the north slope of Namsan during Feb 6–9 to witness traditional yutnori games, calligraphy, and ancestral rite demonstrations inside five restored Joseon nobleman houses."
+        }
+      ],
+      "insiderTip": "Reserve a Han River View Grand Club room for Seollal week—the Grand Club Lounge stays serene even during the holiday and serves complimentary evening champagne with south-facing skyline views."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring awakening (2–11°C): bright yellow forsythia blankets Namsan's slopes ahead of April crowds while Seoul Fashion Week energizes the city's design districts.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March paints Namsan's stone walls and Sowol-gil hillside in luminous ribbons of golden forsythia and early plum blossoms weeks before cherry blossom peak. As Seoul Fashion Week takes over Dongdaemun Design Plaza, Hannam-dong's concept boutiques and cafes right below the hotel hum with stylists, while The Terrace launches spring Korean mountain-herb dishes.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Fashion Week & Namsan Forsythia Bloom",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-31",
+          "note": "Runway shows at DDP pair with vibrant yellow gaenari (forsythia) carpeting Namsan's south-facing walking loops right beside the hotel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Namsan South-Slope Forsythia Walk via Sowol-gil",
+          "scope": "nearby-cultural",
+          "detail": "Step directly from the hotel driveway onto Namsan's paved botanical loop as bright yellow forsythia and magenta azaleas burst against historic fortress stone."
+        },
+        {
+          "title": "Teppan Seasonal Spring Seafood & Hanwoo Table",
+          "scope": "on-property",
+          "detail": "Watch chefs sear Korean 1++ Hanwoo beef and spring baby octopus tableside with panoramic floor-to-ceiling views of Seoul's brightening dusk."
+        },
+        {
+          "title": "Hannam-dong Boutique & Indie Fragrance Trail",
+          "scope": "concierge-access",
+          "detail": "Have the concierge map a private downhill loop through Nonfiction, Granhand, and Korean menswear/ceramics studios along Itaewon-ro 54-gil."
+        }
+      ],
+      "insiderTip": "March brings occasional yellow-dust days from China—check the AirKorea app at breakfast and pivot to Hannam-dong's indoor Hyundai Card Music Library and Leeum Museum whenever PM2.5 spikes."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak spring majesty (8–18°C): Sowol-gil directly outside the hotel becomes Seoul's most romantic cherry blossom tunnel with sweeping pink canopy views from Namsan.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April transforms Sowol-gil—the winding hillside boulevard right outside Grand Hyatt Seoul's front gates—into a continuous canopy of pale-pink King Cherry blossoms curving up toward N Seoul Tower. Guests enjoy effortless dawn access to Namsan's blossom trails before tour buses arrive, then return to The Terrace's sunlit windows or Paris Bar's artisanal cocktails overlooking the floral slopes.",
+      "oneTimeEvents": [
+        {
+          "title": "Sowol-gil & Mount Namsan Cherry Blossom Peak",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-14",
+          "note": "Because Namsan sits slightly higher than Yeouido, blossoms along Sowol-gil and Namsan Dulle-gil often linger 3–4 days longer than riverside trees."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Blossom Ascent Along Sowol-gil to N Seoul Tower",
+          "scope": "nearby-cultural",
+          "detail": "Slip out at 6:30 AM directly from the lobby to walk beneath uninterrupted cherry blossom arches along Sowol-gil and Namsan Library stairs before crowds arrive."
+        },
+        {
+          "title": "Steak House Dry-Aged Hanwoo & Spring Asparagus Dinner",
+          "scope": "on-property",
+          "detail": "Dine in intimate wood-paneled luxury on Pira charcoal-oven Hanwoo ribeye and spring morels after a full day exploring blossoms across Namsan and Seokchon."
+        },
+        {
+          "title": "Private Concierge Transfer to Yeouido & Royal Palaces",
+          "scope": "concierge-access",
+          "detail": "Combine Namsan's hillside blooms with an early-morning hotel car to Changgyeonggung Palace, where weeping cherries frame centuries-old wooden pavilions."
+        }
+      ],
+      "insiderTip": "Request a Mountain View (Namsan-facing) room specifically for the first two weeks of April—looking straight down into Sowol-gil's sea of pink cherry crowns beats even the Han River view during peak bloom."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Balmy emerald spring (14–24°C): Grand Hyatt Seoul's famous outdoor resort pool opens amid lush gardens alongside UNESCO Yeon Deung Hoe Lantern Parade (May 8–9).",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "May brings dazzling emerald foliage across Namsan's 18-acre gardens and the much-anticipated opening of Grand Hyatt Seoul's outdoor resort pool and poolside BBQ terrace. Down in historic central Seoul, the UNESCO-listed Yeon Deung Hoe Lotus Lantern Parade illuminates Jongno on May 8 ahead of Buddha's Birthday on May 13, easily reached via a 12-minute taxi ride down the mountain.",
+      "oneTimeEvents": [
+        {
+          "title": "Yeon Deung Hoe (UNESCO Lotus Lantern Parade)",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-09",
+          "note": "Over 100,000 illuminated paper lanterns parade along Jongno on Saturday evening May 8, followed by Buddhist cultural booths outside Jogyesa on Sunday May 9."
+        },
+        {
+          "title": "Buddha's Birthday Temple Illuminations",
+          "startDate": "2027-05-13",
+          "endDate": "2027-05-13",
+          "note": "Jogyesa and Bongeunsa temples glow beneath multi-tiered canopies of colorful prayer lanterns well into the night."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Opening-Season Poolside BBQ & Waterfall Garden Lounge",
+          "scope": "on-property",
+          "detail": "Claim a sunbed beside the 30-meter hillside pool overlooking the Han River by day, then linger for twilight grilled seafood and craft cocktails under Namsan breezes."
+        },
+        {
+          "title": "Yeon Deung Hoe Lantern Parade Front-Row Strategy",
+          "scope": "concierge-access",
+          "detail": "Have the concierge pre-arrange drop-off near Dongdaemun or Jonggak by 6:00 PM on May 8 before road closures, followed by a late-night cocktail return to Paris Bar."
+        },
+        {
+          "title": "Namsan Botanical Trail & Baekbeom Square Picnic",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the lush fortress wall trail descending toward Baekbeom Square as fragrant acacia trees bloom across the hillside."
+        }
+      ],
+      "insiderTip": "May weekends at Grand Hyatt Seoul's outdoor pool are famous across Seoul—book Poolside BBQ dinner tables at least two weeks in advance and claim your loungers right when gates open at 7:00 AM."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–28°C): prime poolside days and luxury Jeju apple-mango bingsu season before late-June monsoon rains arrive.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early-to-mid June delivers glowing resort weather across Grand Hyatt Seoul's hillside pool deck, feeling worlds away from the metropolis directly below. Inside The Gallery, Korea's iconic summer ritual—towering shaved-ice bingsu crowned with golden Jeju apple-mango—takes center stage alongside crisp twilight aperitifs overlooking the river.",
+      "oneTimeEvents": [
+        {
+          "title": "Jeju Apple-Mango Bingsu & Poolside Summer Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Seoul's grand hotels unveil peak summer apple-mango bingsu and evening open-air poolside grill sessions before Jangma monsoon intensifies late June."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Gallery Signature Mango Bingsu & Live Evening Jazz",
+          "scope": "on-property",
+          "detail": "Share finely spun milk-ice topped with fragrant Jeju apple-mango and house passionfruit sorbet while watching summer light linger over Gangnam until 8:00 PM."
+        },
+        {
+          "title": "Resort-Style Outdoor Pool & Cabana Afternoon",
+          "scope": "on-property",
+          "detail": "Reserve a private garden sunbed surrounded by Namsan pines, alternating laps with chilled rosé delivered from the poolside bar."
+        },
+        {
+          "title": "Haebangchon (HBC) Rooftop Cafes & Sinheung Market",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes west along Sowol-gil into hillside Haebangchon for indie vinyl bars, artisan bakeries, and sunset rooftops framing N Seoul Tower."
+        }
+      ],
+      "insiderTip": "Aim for the first three weeks of June to enjoy sunny outdoor pool afternoons before Korea's Jangma summer monsoon typically rolls in during the final week of the month."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain/humidity): frequent downpours dampen outdoor hiking, shifting focus to indoor dining along 322 Sowol-ro, spa rituals, and Hannam galleries.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July brings Korea's steamy Jangma rainy season, shrouding Mount Namsan in atmospheric mountain mist visible straight from Grand Hyatt Seoul's dramatic lobby windows. Rather than fighting downpours, guests treat the property as a self-contained hillside sanctuary—booking Korean ginseng-infused holistic treatments at The Spa, indulging in traditional Sambok restorative dishes, and hopping across Hannam-dong's indoor museums.",
+      "oneTimeEvents": [
+        {
+          "title": "Chobok & Jungbok (Korean Sambok Culinary Tradition)",
+          "startDate": "2027-07-15",
+          "endDate": "2027-07-25",
+          "note": "Koreans combat July's monsoon humidity with steaming ginseng chicken soup (samgyetang) and mineral-rich grilled eel during the traditional hottest days."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Spa Botanical Renewal & Club Olympus Hydro-Circuit",
+          "scope": "on-property",
+          "detail": "Retreat from monsoon rain into private garden-view spa suites for Korean red-ginseng body wraps and herbal steam therapy."
+        },
+        {
+          "title": "322 Sowol-ro Rainy-Day Progressive Tasting",
+          "scope": "on-property",
+          "detail": "Stay completely dry while moving from chilled champagne at Paris Bar to crispy tempura at Kauri and wood-fired prime steaks at Steak House."
+        },
+        {
+          "title": "Hannam-dong Indoor Gallery & Leeum Museum Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute hotel car downhill to Pace Gallery, Thaddaeus Ropac, and Leeum Museum of Art for world-class museum-grade air-conditioned culture."
+        }
+      ],
+      "insiderTip": "July offers some of the year's best luxury suite value at Grand Hyatt Seoul—if it rains heavily, book the late-afternoon indoor spa circuit followed by an unhurried counter dinner at Kauri."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot, lively high summer (23–31°C): Namsan's hilltop breezes keep Grand Hyatt's iconic outdoor pool lively day and night alongside Hangang Summer Festival.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "August brings sweltering urban heat down in central Seoul, making Grand Hyatt Seoul's elevated hillside pool deck one of the city's most coveted urban escapes—complete with late-summer evening Poolside BBQ and cool breezes rolling off Namsan. Down by the water, Hangang Summer Festival fills riverside parks with moonlight night markets, yacht cruises, and Liberation Day (Aug 15) celebrations.",
+      "oneTimeEvents": [
+        {
+          "title": "Hangang Summer Festival & Korea Liberation Day (Gwangbokjeol)",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Evening river cruises, moonlight night markets at Banpo Hangang Park, and national Liberation Day concerts on August 15."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunset Poolside BBQ & Night Swim Under Namsan",
+          "scope": "on-property",
+          "detail": "Escape August's midday glare with late-afternoon laps and open-flame seafood, galbi, and craft beer on the illuminated garden terrace."
+        },
+        {
+          "title": "Private Han River Sunset Yacht via Banpo Marina",
+          "scope": "concierge-access",
+          "detail": "Have the concierge book a 10-minute ride straight down to Banpo to board a private twilight yacht beneath the rainbow fountain of Banpo Bridge."
+        },
+        {
+          "title": "JJ Mahoney's & Paris Bar Late-Summer Nightlife",
+          "scope": "on-property",
+          "detail": "Dress up for signature cocktails, live music, and Seoul's cosmopolitan diplomatic crowd without stepping into the August humidity."
+        }
+      ],
+      "insiderTip": "In August, shift your outdoor sightseeing to after 5:30 PM—use the midday heat for the hotel's outdoor pool and shaded waterfall garden, then descend to Banpo Bridge for the Rainbow Fountain show after dark."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Electric early autumn (17–26°C): Frieze Seoul 2027 (Sep 8–12) turns neighboring Hannam-dong into Seoul's premier Gallery Night hub, followed by Chuseok (Sep 14–16).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September is Seoul's most glamorous cultural month, anchored by Frieze Seoul 2027 (Sep 8–12)—making its landmark debut at Dongdaemun Design Plaza alongside Kiaf at COEX—while Hannam-dong right below Grand Hyatt Seoul hosts the art week's hottest late-night gallery openings and collector dinners. Immediately afterward, Korea's Chuseok harvest holiday (Sep 14–16) blankets the city in crisp harvest moonlight and traditional songpyeon rice cakes.",
+      "oneTimeEvents": [
+        {
+          "title": "Frieze Seoul 2027 (DDP) & Hannam-dong Gallery Night",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Frieze Seoul moves to Zaha Hadid's DDP in 2027 (15 min from the hotel), while Pace, Lehmann Maupin, Thaddaeus Ropac, and Leeum in Hannam-dong host VIP evening openings right below Namsan."
+        },
+        {
+          "title": "Chuseok (Korean Harvest Moon Festival)",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Harvest full moon on Sep 15 brings serene traffic-free Seoul boulevards, free royal palace admission, and artisanal songpyeon gifts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hannam-dong Art Week VIP Gallery Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Walk downhill from the hotel to Pace, Lehmann Maupin, Thaddaeus Ropac, and Foundry Seoul during Frieze week's late-night champagne gallery openings."
+        },
+        {
+          "title": "Frieze Seoul at DDP & Collector After-Hours at Paris Bar",
+          "scope": "concierge-access",
+          "detail": "Take a swift 15-minute hotel car straight over Namsan Tunnel to DDP for Frieze VIP preview hours, then return to Paris Bar where international art dealers gather nightly."
+        },
+        {
+          "title": "Harvest Moon Dinner on The Terrace",
+          "scope": "on-property",
+          "detail": "Celebrate Chuseok's crisp September air with Korean pine mushrooms, roasted chestnuts, and autumn seafood overlooking the illuminated Han River."
+        }
+      ],
+      "insiderTip": "Book Frieze week (Sep 8–12) at least four months ahead—Grand Hyatt Seoul is the premier art-world headquarters thanks to its immediate walkability to Hannam-dong's mega-galleries and 15-minute hop to DDP."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Golden perfection (10–20°C, low rain): blazing crimson maples engulf Mount Namsan right outside the hotel, opening with Yeouido's Seoul International Fireworks Festival.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is Mount Namsan's crowning glory: crisp sapphire skies ignite the hillside surrounding Grand Hyatt Seoul in blazing crimson Korean maples and towering golden ginkgos. Early October opens with the Seoul International Fireworks Festival lighting up the western Han River horizon—visible straight from high-floor River View rooms—before peak late-October foliage turns Sowol-gil into an oil painting.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul International Fireworks Festival (Han River)",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-02",
+          "note": "Over 100,000 fireworks illuminate the Yeouido Han River skyline; Grand Hyatt's high-floor west-facing River View suites enjoy elevated panoramic vistas above the crowds."
+        },
+        {
+          "title": "Mount Namsan & Sowol-gil Peak Autumn Foliage",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-05",
+          "note": "Namsan's southern loop and fortress steps blaze in scarlet maple and butter-yellow ginkgo directly outside the hotel gates."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Namsan Dulle-gil Crimson Maple Morning Hike",
+          "scope": "nearby-cultural",
+          "detail": "Follow the 7.5 km forest loop wrapping Mount Namsan right from the hotel garden entrance, pausing at traditional octagonal pavilions framed in scarlet leaves."
+        },
+        {
+          "title": "Autumn Songi (Pine Mushroom) & Champagne Pairing at Steak House",
+          "scope": "on-property",
+          "detail": "Indulge in Korea's prized October wild pine mushrooms roasted alongside dry-aged Hanwoo tenderloin while gazing out over golden Namsan slopes."
+        },
+        {
+          "title": "Concierge Foliage Excursion to Changdeokgung Secret Garden",
+          "scope": "concierge-access",
+          "detail": "Ask the concierge to secure coveted timed English-tour tickets for Changdeokgung's Huwon Secret Garden, where centuries-old maples reflect in lotus ponds."
+        }
+      ],
+      "insiderTip": "For October 2 Fireworks night, request a high-floor (15F+) western-wing River View room—you can watch Yeouido's fireworks erupt across the river valley with room-service champagne and zero post-show gridlock."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): golden ginkgo carpets linger through early November before the hillside gardens begin transforming for winter's Ice Rink.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early November coats Namsan's stone staircases and Itaewon's backstreets in luminous carpets of fallen ginkgo leaves under crisp, dry skies. By mid-month, the hotel's lobby unveils soaring festive evergreens and warm cinnamon-scented afternoon teas as crews prepare the iconic hillside Ice Rink for December.",
+      "oneTimeEvents": [
+        {
+          "title": "Late Golden Ginkgo Carpets & Seoul Kimjang Season",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-18",
+          "note": "First ten days of November showcase peak yellow ginkgo leaves along Namsan and Deoksugung Stone Wall Road alongside Korea's UNESCO-listed Kimjang kimchi-making tradition."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Deoksugung Stone Wall & Namsan Late-Autumn Golden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Capture unhurried morning photos along Sowol-gil's golden ginkgo avenues and historic stone paths before winter's first frost."
+        },
+        {
+          "title": "Tenkai Artisanal Yakitori & Rare Sake Evening",
+          "scope": "on-property",
+          "detail": "Settle into the intimate smoky warmth of Tenkai along 322 Sowol-ro for seasonal ginkgo-nut skewers, charcoal-grilled chicken oysters, and crisp autumn sake."
+        },
+        {
+          "title": "Hannam-dong Craft Coffee & Vintage Vinyl Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Explore Anthracite Coffee and Hyundai Card Vinyl & Plastic down the hillside as brisk November air invites cozy indoor lingering."
+        }
+      ],
+      "insiderTip": "Visit during the first 10 days of November for the best hotel rates of autumn while Namsan's late-turning golden ginkgos are still glowing at peak brilliance."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Magical festive winter (-4 to 4°C): Grand Hyatt Seoul's world-famous outdoor Ice Rink opens beneath cascading fairy lights, making it Seoul's #1 holiday icon.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December is Grand Hyatt Seoul's signature fairytale month: the outdoor hillside Ice Rink officially opens in early December beneath thousands of shimmering white fairy lights, drawing Seoul's stylish couples and families for twilight skating and festive feasts. Inside, soaring gingerbread displays, The Gallery's live jazz holiday evenings, and sparkling New Year's Eve views across Gangnam create unmatched seasonal theatre.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Hyatt Seoul Outdoor Ice Rink Grand Opening",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Korea's most photographed winter ice rink illuminates Namsan's slopes nightly with festive music, rinkside mulled wine, and private holiday ice-shows."
+        },
+        {
+          "title": "Seoul Lantern Festival & New Year's Eve Skyline Countdown",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "Gwanghwamun and Cheonggyecheon glow with giant winter lanterns while New Year's Eve culminates in Bosingak Bell ringing and distant Lotte World Tower fireworks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Christmas Eve Skating & Festive Gala Dinner",
+          "scope": "on-property",
+          "detail": "Lace up skates under falling December snow and fairy-lit pines before warming up over lobster and roasted Hanwoo at The Terrace or Steak House."
+        },
+        {
+          "title": "New Year's Eve Countdown at The Gallery & Paris Bar",
+          "scope": "on-property",
+          "detail": "Toast midnight with vintage champagne facing south-east across the Han River toward Lotte World Tower's dazzling countdown light show."
+        },
+        {
+          "title": "Myeongdong Shinsegae Media Facade & Seoul Lantern Walk",
+          "scope": "concierge-access",
+          "detail": "Take a 10-minute taxi across Namsan Tunnel to admire Shinsegae Main Store's viral holiday projection facade and Gwanghwamun's winter Christmas Market."
+        }
+      ],
+      "insiderTip": "December 24–25 and December 31 sell out months in advance—book an Ice Rink-inclusive package directly with the hotel to guarantee prime evening skate slots without queuing."
+    }
+  }
+}

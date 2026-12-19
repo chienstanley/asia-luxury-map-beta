@@ -1,0 +1,480 @@
+{
+  "hotelId": 245,
+  "hotelName": "The Aoyama Grand Hotel",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A mid-century-modern 42-room boutique hotel in Kita-Aoyama steps from Gaienmae Station and Meiji Jingu Gaien's iconic Ginkgo Avenue, The Aoyama Grand Hotel pairs complimentary minibar rooms with six buzz-worthy venues: THE BELCOMO, SHIKAKU, Tonkatsu Jun-chan, Aoyama SUSHI KANESAKA, 20th-floor Rossi, and botanical rooftop bar The Top Its stylish rhythm peaks in spring and autumn when The Top operates (April–November), while winter closes the rooftop bar.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views from 20th-floor Rossi and cozy Omotesando strolling, though rooftop bar The Top is closed for winter (Dec–Mar).",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Note that 20th-floor botanical rooftop bar The Top is closed from December through March (reopening April 2027). Indoors, Rossi serves panoramic Italian winter dining, Aoyama SUSHI KANESAKA offers winter Edomae omakase, and Tonkatsu Jun-chan (supervised by Kurogi) serves coveted lunch-only tonkatsu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "20th-Floor Italian Dinner at Rossi",
+          "scope": "on-property",
+          "detail": "Dine on seasonal Italian cuisine from a lively open kitchen overlooking crystal-clear winter Tokyo."
+        },
+        {
+          "title": "Lunch-Only Tonkatsu at Tonkatsu Jun-chan",
+          "scope": "on-property",
+          "detail": "Experience elevated Japanese tonkatsu supervised by renowned kappo master Jun Kurogi."
+        },
+        {
+          "title": "Nezu Museum & Aoyama Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to Kengo Kuma's bamboo-lined museum and flagship boutiques along Omotesando."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary in-room minibar (restocked daily with craft beer, wine, and snacks), and note that rooftop bar The Top is closed until April."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to Aoyama SUSHI KANESAKA, SHIKAKU, and Omotesando's flagship boutiques while The Top remains closed for winter.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "While The Top remains closed through March, 4th-floor THE BELCOMO buzzes from breakfast through late-night cocktails, and SHIKAKU serves refined winter Japanese counter cuisine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Omakase at Aoyama SUSHI KANESAKA",
+          "scope": "on-property",
+          "detail": "Savor peak winter Toyosu seafood crafted by master Edomae sushi chefs right inside the hotel."
+        },
+        {
+          "title": "Japanese Counter Dinner at SHIKAKU",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal winter Japanese dishes and sake in an intimate mid-century-modern setting."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute counter seats at Aoyama SUSHI KANESAKA and sunny weekend brunch tables at THE BELCOMO."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Aoyama Cemetery's sakura tunnel, though rooftop bar The Top remains closed until April.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Late March transforms Aoyama Cemetery (an 8-minute walk south) into one of Tokyo's most dramatic cherry-blossom tunnels, while THE BELCOMO's 4th-floor terrace warms up for spring brunches.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Aoyama Cemetery Sakura Tunnel Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south at dawn to stroll beneath overhanging cherry boughs with Tokyo Tower in the distance."
+        },
+        {
+          "title": "Terrace Breakfast at THE BELCOMO",
+          "scope": "on-property",
+          "detail": "Start mild spring mornings with avocado toast, acai bowls, and coffee on the 4th-floor terrace."
+        }
+      ],
+      "insiderTip": "If experiencing the 20th-floor rooftop bar The Top is a must, time your spring visit for April rather than March."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) celebrate the April reopening of 20th-floor botanical rooftop bar The Top alongside peak Aoyama cherry blossoms.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Botanical rooftop bar The Top reopens for the season in April (happy hour 5:30–7:30 PM, ages 20+), pairing exotic global plants and skyline views with peak spring sakura across Aoyama and Meiji Jingu.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Reopening Sunset Happy Hour at The Top.",
+          "scope": "on-property",
+          "detail": "Sip exotic botanical cocktails 20 floors above Aoyama from 5:30 PM to 7:30 PM (no reservations; walk-in)."
+        },
+        {
+          "title": "Omotesando & Harajuku Spring Architecture Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes west past flagship buildings by Tadao Ando, SANAA, and Toyo Ito."
+        }
+      ],
+      "insiderTip": "Book April stays 4 to 6 months ahead—with only 42 rooms, Aoyama Grand sells out quickly once The Top reopens."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes 20th-floor rooftop drinks at The Top and walking Omotesando's shaded zelkova boulevard effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Lush emerald leaves shade Omotesando and Meiji Jingu Gaien right outside the hotel, while warm evenings make The Top one of Tokyo's most stylish open-air rooftop lounges.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 12 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Open-Air Evening Cocktails at The Top.",
+          "scope": "on-property",
+          "detail": "Unwind in balmy May air surrounded by exotic rooftop greenery overlooking Aoyama's skyline."
+        },
+        {
+          "title": "Nezu Museum Iris Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit nearby Nezu Museum in early-to-mid May when its woodland pond blooms with Japanese irises."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer effortless rooftop seating and calm Aoyama boutiques."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) frequently close open-air rooftop bar The Top., favoring indoor dining at Rossi and THE BELCOMO.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Rain pauses open-air seating at The Top., shifting evening energy indoors to Rossi's marble open kitchen and THE BELCOMO's lively 180-seat dining bar.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Italian Lunch at Rossi",
+          "scope": "on-property",
+          "detail": "Watch mist swirl over Aoyama from the 20th-floor dining room over handmade pasta."
+        },
+        {
+          "title": "Watari Museum of Contemporary Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to Mario Botta's triangular contemporary art museum sheltered from June rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy is ideal for booking the spacious Aoyama Suite (61 sqm) at softer rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday boutique strolling taxing, though breezy evening sessions at 20th-floor The Top shine after sunset.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "After sunset, 20th-floor rooftop bar The Top catches welcome summer breezes, while THE BELCOMO serves chilled parfaits, iced coffees, and late-night drinks.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Night Rooftop Drinks at The Top.",
+          "scope": "on-property",
+          "detail": "Cool down 20 floors above Aoyama with tropical cocktails after midday heat subsides."
+        },
+        {
+          "title": "Chilled Parfaits & Café Time at THE BELCOMO",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with pastry-chef parfaits and iced drinks in stylish 4th-floor comfort."
+        }
+      ],
+      "insiderTip": "Use Gaienmae Station (3 minutes on foot on the Ginza Line) to zip to Ginza or Shibuya in air-conditioned comfort."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though late-August Jingu Gaien Fireworks erupt right next door.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "In mid-to-late August, the annual Jingu Gaien Fireworks Festival launches 10,000 fireworks just steps from the hotel, creating electric summer energy across Kita-Aoyama.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jingu Gaien Fireworks Evening",
+          "scope": "nearby-cultural",
+          "detail": "Experience Tokyo's premier mid-August fireworks festival launching right beside Meiji Jingu Gaien."
+        },
+        {
+          "title": "Summer Omakase at Aoyama SUSHI KANESAKA",
+          "scope": "on-property",
+          "detail": "Cool down at the serene hinoki counter with seasonal summer Edomae sushi and chilled sake."
+        }
+      ],
+      "insiderTip": "Book months ahead if targeting the August Jingu Gaien Fireworks weekend, as Aoyama rooms sell out immediately."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit rooftop reliability at The Top., though Aoyama's autumn fashion launches and museum shows open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Omotesando and Minami-Aoyama's designer flagships launch autumn-winter collections while The National Art Center opens its major European masterpieces exhibition 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to explore European masterpieces on rainy September afternoons."
+        },
+        {
+          "title": "Early-Autumn Dinner at Rossi",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Italian courses indoors on the 20th floor when September rain closes The Top."
+        }
+      ],
+      "insiderTip": "Keep rooftop plans flexible in September; THE BELCOMO's 4th-floor bar offers over 150 drinks indoors."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 20th-floor cocktails at The Top and strolling Omotesando and Minami-Aoyama effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crisp 20°C evenings make The Top and THE BELCOMO's terrace shine, while SHIKAKU and Rossi celebrate peak autumn Japanese mushrooms and truffles.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Crisp Autumn Sunset at The Top.",
+          "scope": "on-property",
+          "detail": "Toast golden-hour twilight 20 floors above Aoyama in comfortable 18°C air."
+        },
+        {
+          "title": "Minami-Aoyama Design & Vintage Shopping",
+          "scope": "nearby-cultural",
+          "detail": "Explore independent Japanese fashion houses and concept stores steps from the hotel."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for fashion and design travelers in Aoyama."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) place you literally 3 minutes from Tokyo's iconic Meiji Jingu Gaien Golden Ginkgo Avenue alongside the final month of The Top.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Meiji Jingu Gaien's famous 300-meter Ginkgo Avenue turns blindingly luminous gold right down the street from the hotel, while November 30 marks the final evening of rooftop bar The Top before its winter closure.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Walk Along Jingu Gaien Ginkgo Avenue",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes east at 7:00 AM to photograph 146 towering golden ginkgos before crowds arrive."
+        },
+        {
+          "title": "Final-Month Rooftop Drinks at The Top.",
+          "scope": "on-property",
+          "detail": "Enjoy crisp autumn skyline views before the rooftop bar closes for winter on November 30."
+        }
+      ],
+      "insiderTip": "Book mid-to-late November stays 5 to 6 months ahead—this is The Aoyama Grand Hotel's single most coveted month."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring sparkling Omotesando Christmas illuminations and festive dining at Rossi and THE BELCOMO, though The Top is closed for winter.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Omotesando's zelkova trees glow with 900,000 champagne-gold Christmas lights just 8 minutes west, while Rossi and THE BELCOMO host festive holiday menus (note: The Top is closed Dec–Mar).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Omotesando Champagne-Gold Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 8 minutes west to walk beneath Tokyo's most romantic winter boulevard lights."
+        },
+        {
+          "title": "Festive Italian Dinner at 20F Rossi",
+          "scope": "on-property",
+          "detail": "Celebrate December with seasonal Italian tasting courses overlooking glittering Aoyama."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Omotesando illuminations and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

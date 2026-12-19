@@ -1,0 +1,456 @@
+{
+  "hotelId": 238,
+  "hotelName": "雪二世古 (Setsu Niseko)",
+  "city": "二世古",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "矗立於上比羅夫核心地段、坐擁羊蹄山與安努普利山壯闊全景的雪二世古，將 190 間靜謐的日式現代套房及住客專屬室內外溫泉聖殿，與 méli mélo -Yuki No Koe-、Shinonome Niseko、Tempura Araki 等六間備受讚譽的餐飲空間完美結合。深冬極致粉雪與北海道乾爽涼夏為其雙重巔峰季節，而融雪泥濘的春末與降雪前的十一月則建議避開。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下低溫（-10至-2°C，降雪豐沛）帶來二世古最乾爽深厚的粉雪，以及熱氣氤氳的住客專屬礦物溫泉。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "連綿不斷的西伯利亞冷氣團每日為格蘭比羅夫雪道與夜間滑雪降下及腰粉雪；Shinonome Niseko 的江戶前無菜單壽司與 Tempura Araki 的檜木板前天婦羅，則以北海道頂級冬季海味坐鎮餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shinonome Niseko 冬日無菜單壽司",
+          "scope": "on-property",
+          "detail": "於靜謐優雅的空間中，細品當季北海道鮮甜貝類、黑鮪魚大腹與精準細膩的江戶前握壽司。"
+        },
+        {
+          "title": "「睦月（Mutsuki）」私人湯屋靜泡",
+          "scope": "on-property",
+          "detail": "預約館內四間 60 分鐘私人礦物湯屋之一（冬季 ¥3,000），滑雪歸來後獨享不受打擾的泡湯時光。"
+        },
+        {
+          "title": "格蘭比羅夫粉雪與星夜滑雪體驗",
+          "scope": "concierge-access",
+          "detail": "透過雪二世古專屬滑雪管家與直達接駁車，搶先馳騁樹林頭班粉雪與點燈夜滑。"
+        }
+      ],
+      "insiderTip": "一月套房、Shinonome Niseko 與 Tempura Araki 請務必提前至少 6 個月預訂；雪溫泉（Setsu Onsen）嚴格限定住客使用，即使在隆冬旺季也能保有靜謐的泡湯品質。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽多雪的日子（-10至-1°C，降雪豐沛）結合無底樹林粉雪、Park90 珍釀佳釀與農曆新年歡慶氛圍。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "源源不絕的乾爽粉雪每日刷新雪道，農曆新年為比羅夫注入節慶活力，鄰近的札幌雪祭（2月4日至11日）與小樽雪燈之路亦同步綻放光彩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tempura Araki 冬季旬味天婦羅無菜單料理",
+          "scope": "on-property",
+          "detail": "圍坐於檜木板前，欣賞主廚現炸酥脆鮮甜的北海道冬季海鮮與根莖時蔬。"
+        },
+        {
+          "title": "Lounge Bar by Park90 滑雪後葡萄酒品鑑",
+          "scope": "on-property",
+          "detail": "結束零下滑雪後，在摩登高山酒廊細品酒窖精選勃根地名酒與珍稀年份佳釀。"
+        },
+        {
+          "title": "Rikka Spa 滑雪後深層組織舒緩療程",
+          "scope": "on-property",
+          "detail": "以日本植物系客製化芳療修復疲憊雙腿，再步入 40°C 礦物溫泉徹底放鬆。"
+        }
+      ],
+      "insiderTip": "二月易遇暴風雪白化現象，切勿自駕——請預訂新千歲機場私人專車接駁，夜間滑雪後別忘了到 AFURI 享用一碗暖心的柚子拉麵。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "氣溫回暖且陽光露臉（-6至3°C，降雪適中），能欣賞晴空下的羊蹄山絕景與鬆軟春雪，比羅夫人潮亦漸稀。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "明媚的三月陽光展現清晰無比的羊蹄山景致，夜間滑雪持續至三月二十二日，比羅夫各大名店板前亦變得容易預約許多。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "格蘭比羅夫晴空春季滑雪",
+          "scope": "concierge-access",
+          "detail": "在溫暖陽光下暢滑寬廣壓雪道，享受大幅縮短的纜車排隊時間。"
+        },
+        {
+          "title": "Luke's Alpine Club 北海道生蠔與炭烤牛排",
+          "scope": "on-property",
+          "detail": "於溫馨摩登的餐廳空間內，大啖肥美在地生蠔與炭火直烤頂級牛排。"
+        },
+        {
+          "title": "二世古蒸餾所與清酒廠私人巡禮",
+          "scope": "concierge-access",
+          "detail": "午後短程驅車品鑑小批次北海道工藝琴酒、威士忌與春季鮮榨清酒。"
+        }
+      ],
+      "insiderTip": "三月上旬至中旬能完美兼顧清晨粉雪、晴空羊蹄山景致，以及輕鬆預約 méli mélo -Yuki No Koe-。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與濕軟低海拔雪道（-1至9°C，降雨適中）適逢春季纜車減班與比羅夫村內季節性休館。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "格蘭比羅夫維持有限度春季滑雪至 2027 年 5 月 5 日，而雪二世古的綠季養生禮遇亦自四月一日起於 Rikka Spa 與 Studio En 正式展開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Studio En 綠季瑜珈與皮拉提斯課程",
+          "scope": "on-property",
+          "detail": "運用住客專屬禮遇，在陽光灑落的運動空間中重新平衡身心。"
+        },
+        {
+          "title": "清幽溫泉與 Rikka Spa 療癒聖殿",
+          "scope": "on-property",
+          "detail": "在比羅夫春季最寧靜的數週間，幾乎獨享室內外礦物浴場與桑拿設施。"
+        }
+      ],
+      "insiderTip": "四月預訂前請確認冬季限定餐廳的營業日；全日營業的 méli mélo -Yuki No Koe- 則持續供應北海道乳製品料理與札幌烘焙咖啡。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）在格蘭比羅夫纜車於五月五日關閉後，迎來山谷晚櫻綻放。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "格蘭比羅夫滑雪季於 2027 年 5 月 5 日落幕，正逢俱知安與真狩一帶的北海道晚櫻在雪頂羊蹄山映襯下盛開，內山農園的新鮮蘆筍亦同步上市。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "羊蹄山賞櫻與山麓景觀自駕",
+          "scope": "concierge-access",
+          "detail": "巡遊俱知安與真狩綻放的櫻花林，欣賞粉嫩花海與山頭殘雪交織的春景。"
+        },
+        {
+          "title": "méli mélo -Yuki No Koe- 春季蘆筍與乳製品菜單",
+          "scope": "on-property",
+          "detail": "品嚐主廚佐藤大典以細嫩在地蘆筍打造的春季料理，佐以 Baristart Coffee 精品咖啡。"
+        }
+      ],
+      "insiderTip": "五月入住雪二世古可享極具吸引力的淡季套房優惠，建議租車自駕串聯小樽、余市與洞爺湖。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的日子（9至20°C，降雨偏低）避開本州梅雨季，揭開泛舟、單車與清冽晨間泡湯的序幕。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "北海道幾乎不受本州梅雨季影響，六月將二世古白樺林染成翠綠，迎來蘆筍盛產、魯冰花開與尻別川融雪泛舟。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "尻別川春季融雪泛舟",
+          "scope": "concierge-access",
+          "detail": "由在地私人河流嚮導帶領，在清澈融雪溪流中穿梭蔥鬱白樺林谷。"
+        },
+        {
+          "title": "晨間礦物溫泉與冷水池三溫暖循環",
+          "scope": "on-property",
+          "detail": "在清冽 10°C 六月晨風中，交替體驗 40°C 露天風呂、桑拿與沁涼冷水池。"
+        },
+        {
+          "title": "AFURI 柚子鹽拉麵與精釀調酒",
+          "scope": "on-property",
+          "detail": "戶外探險歸來後，在北海道唯一的 AFURI 分店品嚐清爽柚子鹽拉麵與羽根煎餃。"
+        }
+      ],
+      "insiderTip": "六月擁有極致奢華CP 值——套房房價較冬季大幅回落，私人湯屋每 60 分鐘時段亦調降為 ¥2,000。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）提供涼爽高山避暑體驗，兼具積丹海膽巔峰與豐富戶外探險。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月迎來積丹半島傳奇的夏季海膽解禁、格蘭比羅夫夏季景觀纜車，以及數分鐘車程外花園雪場的夜間 Mountain Lights 光影裝置。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "積丹半島海膽與絕美海岸私人之旅",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 70 分鐘，飽覽鈷藍色海崖並於漁村享用鮮甜海膽午餐。"
+        },
+        {
+          "title": "二世古田園電動單車導覽",
+          "scope": "concierge-access",
+          "detail": "在 22°C 清涼山風中，騎行穿越馬鈴薯花田、職人烘焙坊與火山湧泉公園。"
+        },
+        {
+          "title": "Tempura Araki 盛夏無菜單天婦羅",
+          "scope": "on-property",
+          "detail": "於檜木板前品嚐輕盈酥炸的北海道夏季鮮蔬與甘甜海膽。"
+        }
+      ],
+      "insiderTip": "山區入夜氣溫降至 14°C，請攜帶輕薄刷毛外套；前往神仙沼林間健行時建議備妥防蚊液。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）讓雪二世古成為健行、高爾夫與品嚐夕張哈密瓜的理想避暑地。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄在 méli mélo -Yuki No Koe- 大放異彩，洞爺湖每晚施放的煙火與涼爽 16°C 夏夜更讓露天泡湯倍感愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "神仙沼亞高山濕原健行導覽",
+          "scope": "concierge-access",
+          "detail": "漫步木棧道深入火山群峰環抱的靜謐亞高山濕原。"
+        },
+        {
+          "title": "花園或二世古村錦標賽級高爾夫",
+          "scope": "nearby-cultural",
+          "detail": "遠離本州濕熱，在清涼高山空氣中暢打白樺林環繞的 18 洞球道。"
+        },
+        {
+          "title": "「葉月（Hazuki）」暮色私人湯屋靜泡",
+          "scope": "on-property",
+          "detail": "隨著山間夜風轉涼，在雪二世古以盛夏命名的私人礦物湯屋徹底放鬆。"
+        }
+      ],
+      "insiderTip": "若計畫於日本盂蘭盆節週（八月中旬）造訪，請務必提早預訂，此時北海道深受日本在地家庭旅客青睞。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）迎來北海道秋收、余市酒莊巡禮與楓紅前夕的靜謐步道。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "隨著暑期人潮散去，新採二世古馬鈴薯、南瓜、秋季鮭魚卵與余市葡萄豐收陸續躍上餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "余市酒鄉與 Nikka 威士忌巡禮",
+          "scope": "concierge-access",
+          "detail": "向北驅車 60 分鐘，品鑑北海道精品黑皮諾葡萄酒莊與歷史悠久的 Nikka 蒸餾所。"
+        },
+        {
+          "title": "méli mélo -Yuki No Koe- 秋收產地晚宴",
+          "scope": "on-property",
+          "detail": "以佐藤主廚的北海道產地直送料理與在地葡萄酒，慶賀九月豐饒收成。"
+        },
+        {
+          "title": "Rikka Spa 與 Studio En 身心療癒日",
+          "scope": "on-property",
+          "detail": "結合晨間皮拉提斯課程、植物芳療按摩與悠閒的礦物溫泉泡湯。"
+        }
+      ],
+      "insiderTip": "九月是美食美酒旅人的絕佳選擇，不僅訂位從容，也能漫步於清幽的比羅夫街頭。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）為安努普利山麓染上燦爛的金黃白樺與火紅楓葉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月初至中旬紅葉自神仙沼與安努普利山一路蔓延至山谷，羊蹄山頂亦常迎來初雪覆冠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "二世古全景線賞楓兜風",
+          "scope": "concierge-access",
+          "detail": "蜿蜒穿越山嶺公路，飽覽火紅花楸、金黃白樺與白煙裊裊的火山噴氣孔。"
+        },
+        {
+          "title": "「神無月（Kannazuki）」秋日私人湯屋靜泡",
+          "scope": "on-property",
+          "detail": "當 5°C 清冽秋夜降臨比羅夫，沉浸於以深秋命名的私人礦物湯屋中。"
+        },
+        {
+          "title": "Shinonome Niseko 秋季海味與清酒佐餐",
+          "scope": "on-property",
+          "detail": "品嚐肥美秋刀魚、鮮甜鮭魚卵與北海道干貝，佐以溫潤清酒。"
+        }
+      ],
+      "insiderTip": "賞楓黃金期鎖定 10 月 5 日至 20 日；二世古全景線於十月下旬初雪後即進行冬季封路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車須待十一月底方才開放。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "格蘭比羅夫滑雪纜車於十一月底開放前，酒店呈現寧靜的入冬過渡氛圍，溫泉休憩區與 Rikka Spa 格外清幽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "入冬前 Rikka Spa 與溫泉療癒避世",
+          "scope": "on-property",
+          "detail": "望著初冬細雪輕灑村莊，於礦物溫泉、乾蒸桑拿與芳療套房中靜養身心。"
+        },
+        {
+          "title": "AFURI 暖心柚子拉麵",
+          "scope": "on-property",
+          "detail": "無須步入濕冷雨雪的十一月街頭，即可享用熱騰騰的職人拉麵與煎餃。"
+        }
+      ],
+      "insiderTip": "除非專程為月底纜車開季而來，否則建議避開十一月；本月起北海道所有租車皆強制規定配備冬季雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪紛飛的節慶日子（-8至0°C，降雪豐沛）全面啟動冬季滑雪營運、夜間滑雪與六大餐飲空間的節慶美饌。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "格蘭比羅夫夜間滑雪於十二月中旬開跑，伴隨日漸豐厚的粉雪、méli mélo 與 Luke's Alpine Club 節慶菜單，以及比羅夫跨年夜火把滑雪遊行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "透過滑雪管家搶滑早季粉雪",
+          "scope": "concierge-access",
+          "detail": "穿上預先烘暖的雪靴，暢滑格蘭比羅夫十二月新降的豐厚粉雪。"
+        },
+        {
+          "title": "Luke's Alpine Club 節慶生蠔與美酒晚宴",
+          "scope": "on-property",
+          "detail": "以北海道肥美生蠔、頂級牛排與年份香檳，歡慶聖誕與歲末佳節。"
+        },
+        {
+          "title": "跨年夜火把滑雪與午夜煙火",
+          "scope": "nearby-cultural",
+          "detail": "欣賞滑雪者手持火把沿格蘭比羅夫雪道蜿蜒而下，隨後迎接璀璨跨年煙火。"
+        }
+      ],
+      "insiderTip": "十二月上旬（12月1日至15日）雪道人潮較少且房價親民，聖誕節至跨年期間則須提前 6 至 9 個月預訂。"
+    }
+  }
+}

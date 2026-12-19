@@ -1,0 +1,417 @@
+{
+  "hotelId": 101,
+  "hotelName": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
+  "city": "名古屋",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "於 2025 年 10 月盛大開幕、正對名古屋城古老護城河與金色鯱魚屋簷，ESPACIO 名古屋城是一座致敬尾張名古屋 260 年繁華底蘊的超奢華藝術博物館飯店，集結匠心日本工藝、氣派套房與面向天守閣的「天守之間（TENSHU）」宴會餐飲空間。其地標級景致於春日櫻花映襯城垣與秋日紅葉季步入巔峰，冬日則呈現澄澈天際線與靜謐文化沉浸。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（1至9°C，降雨偏低）隔著護城河呈現澄澈無霧的名古屋城景致，搭配清幽的藝術博物館飯店體驗與平緩年後房價。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "乾爽冬日空氣將窗外名古屋城石垣與金碧輝煌的本丸御殿勾勒得分外清晰。向南 20 分鐘的熱田神宮迎來新年初詣人潮，館內餐廳則以冬季伊勢灣鮮魚與愛知和牛展現旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "藝術博物館飯店館藏導覽",
+          "scope": "on-property",
+          "detail": "細賞陳列於全館的尾張名古屋漆藝、金箔屏風與日本當代藝術大師客製作品。"
+        },
+        {
+          "title": "名古屋城與本丸御殿冬日參訪",
+          "scope": "nearby-cultural",
+          "detail": "直接步行跨過護城河，在清冽靜謐的冬日空氣中細賞修復重生的本丸御殿金箔障壁畫。"
+        },
+        {
+          "title": "私密水療與養生聖殿",
+          "scope": "on-property",
+          "detail": "結束清冷晨間觀光後，以日式植物系客製芳療徹底暖身放鬆。"
+        }
+      ],
+      "insiderTip": "建議指定高樓層「城堡景觀套房（Castle View Suite）」，清晨一睜眼即可正面迎向名古屋城天守閣與宏偉石垣。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（2至11°C，降雨偏低）適合清幽參觀德川美術館百年雛人形特展，並欣賞名古屋城公園綻放的早梅。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "護城河對岸的名古屋城二之丸庭園迎來早梅初綻，鄰近的德川美術館亦盛大揭幕享譽盛名的「尾張德川家雛人形展」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "德川美術館尾張德川家雛人形展",
+          "scope": "nearby-cultural",
+          "detail": "搭乘 10 分鐘計程車，細賞傳承數百年的幕府大名嫁妝人偶與武家珍寶。"
+        },
+        {
+          "title": "冬日美饌與侍酒師餐酒搭配",
+          "scope": "on-property",
+          "detail": "品嚐愛知縣冬季旬味佳餚，佐以珍稀日本清酒與酒窖精選葡萄酒。"
+        }
+      ],
+      "insiderTip": "二月是全年最容易於臨近日期預訂城堡景觀套房與私人包廂的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（5至15°C，降雨適中）於三月下旬點燃酒店門外名古屋城護城河畔的 1,000 株櫻花。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "「名古屋城春祭」於三月下旬就在對街盛大展開，每晚點燈照亮沿著外護城河與古老城垣盛放的千株夜櫻。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "名古屋城護城河晨曦賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點步出飯店，趕在人潮湧現前捕捉垂櫻倒映護城河面的絕美畫面。"
+        },
+        {
+          "title": "暮色城堡景觀開胃酒時光",
+          "scope": "on-property",
+          "detail": "俯瞰夜燈點亮的粉櫻與歷史城廓剪影，舉杯敬迷人春夕。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月初是飯店全年最上鏡的黃金季節，城堡景觀套房請務必提前 6 個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（10至20°C，降雨適中）在緊鄰飯店的名古屋城與名城公園呈現極致櫻花滿開盛景。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初漫天櫻花花吹雪飄過名古屋城石垣與名城公園的荷蘭風車花圃，館內日西式餐廳亦同步推出繽紛春季品鑑菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "名城公園與名古屋城春日散步",
+          "scope": "nearby-cultural",
+          "detail": "緊鄰飯店漫步於滿開櫻花與鬱金香花海之間。"
+        },
+        {
+          "title": "春季旬味品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以春筍、伊勢灣櫻鯛與尾張職人器皿，細細品味春日美學。"
+        }
+      ],
+      "insiderTip": "善用飯店私人禮賓專車或計程車，僅 10 分鐘即可輕鬆銜接名古屋站新幹線月台。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的天氣（15至25°C，降雨適中）在黃金週過後展現名古屋城與名城公園蔥鬱耀眼的新綠。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月新綠環抱古老護城河，鄰近名城公園與天王川公園的紫藤花架亦於溫和春日午後綻放迷人花香。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "犬山城與有樂苑國寶茶室一日遊",
+          "scope": "concierge-access",
+          "detail": "搭乘 30 分鐘專車北上，探訪日本最古老的現存木造天守閣與國寶「如庵」茶室。"
+        },
+        {
+          "title": "城堡景觀西尾新茶下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰翠綠護城河，細品季節甜點與愛知西尾初摘新抹茶。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日城區清幽，飯店酒廊氛圍格外從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至27°C，降雨偏高）影響戶外城區散步，最適合館內藝術博物館沉浸與水療假期。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨水潤澤名古屋城石垣並點亮護城河畔的繡球花，而館內媲美美術館的室內空間成為絕佳的雨日避世之所。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日水療與室內養生靜養",
+          "scope": "on-property",
+          "detail": "避開六月豪雨，以日式植物療癒護理與靜謐休憩重拾身心平衡。"
+        },
+        {
+          "title": "豐田產業技術紀念館室內文化之旅",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車 10 分鐘即可於寬敞紅磚室內展館探索愛知工業設計傳奇。"
+        }
+      ],
+      "insiderTip": "六月較低的住房率為預訂頂級特色套房提供全年最充裕的選擇。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕的都會夏季（23至32°C，降雨偏高）使日間觀光吃力，但七月大相撲名古屋場所就在咫尺之遙的 IG Arena 舉行。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "每年七月為期 15 天的大相撲名古屋場所就在毗鄰名城公園的 IG Arena 熱血開戰，使 ESPACIO 名古屋城成為相撲貴賓無可爭議的首選據點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "七月大相撲名古屋場所觀賽",
+          "scope": "nearby-cultural",
+          "detail": "步行或搭車僅 3 分鐘即達 IG Arena，親臨日本熱血夏季相撲大賽現場。"
+        },
+        {
+          "title": "盛夏沁涼懷石與愛知清酒晚宴",
+          "scope": "on-property",
+          "detail": "午後相撲賽事後回到館內，以清爽夏季海味與冰鎮愛知清酒消暑。"
+        }
+      ],
+      "insiderTip": "七月客房與大相撲門票請務必於五月開賣時一併搶訂——鄰近 IG Arena 的地利優勢使飯店在賽期迅速滿房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至34°C，降雨偏高）與颱風風險使日間觀光吃力，但名古屋城夜間夏祭為夏夜增添熱鬧氛圍。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月中旬，護城河對岸的名古屋城舉辦夜間「夏祭」，於巨型中央櫓台周圍展開燈籠搖曳的傳統盆舞大會。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "名古屋城夏夜盆舞祭典",
+          "scope": "nearby-cultural",
+          "detail": "八月中旬日落後跨過護城河，融入燈火通明的熱鬧傳統夏夜盆舞。"
+        },
+        {
+          "title": "城堡景觀套房午間沁涼避暑",
+          "scope": "on-property",
+          "detail": "於正午酷暑留守冷氣套房，享受白手套級客房餐飲服務與館藏藝術欣賞。"
+        }
+      ],
+      "insiderTip": "八月任何戶外城區散步皆請安排於上午 9:00 前，避開名古屋著名的盛夏酷暑。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至29°C，降雨偏高）使氣候較不穩定，但初秋豐收菜單與美術館特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑氣漸褪，中秋明月倒映名古屋城護城河面，初秋野菇亦陸續躍上館內精緻餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋旬味品鑑晚宴",
+          "scope": "on-property",
+          "detail": "品嚐野生菇蕈、秋栗與伊勢灣時令鮮魚交織的季節轉換。"
+        },
+        {
+          "title": "則武之森工藝與瓷器博物館參訪",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車 8 分鐘即可於歷史紅磚瓷器工坊中優雅避開九月陣雨。"
+        }
+      ],
+      "insiderTip": "九月颱風預報期間，自名古屋站出發的東海道新幹線行程請預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（14至23°C，降雨適中）最適合漫步名古屋城、德川園與欣賞名古屋祭武士大遊行。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "名古屋城舉辦「秋祭」呈現菊花藝術展與傳統文化演出，十月中旬的名古屋祭亦在市中心大道上演盛大武士遊行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "名古屋城秋祭菊花展與工藝市集",
+          "scope": "nearby-cultural",
+          "detail": "於 20°C 清朗陽光下跨過護城河，欣賞傳統菊花花藝與江戶文化表演。"
+        },
+        {
+          "title": "深秋松茸與和牛品鑑晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰夜燈柔美照耀的古城垣，細品秋季頂級日本珍饈。"
+        }
+      ],
+      "insiderTip": "十月為名古屋奢華旅遊旺季，請務必提前 3 至 4 個月預訂住宿。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（8至18°C，降雨偏低）將名古屋城周圍染成金黃銀杏，鄰近德川園亦綻放火紅楓葉。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "金黃銀杏與火紅楓葉點亮門外的名古屋城二之丸庭園，車程僅 10 分鐘的德川園亦舉辦浪漫的夜間紅葉點燈。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "德川園夜間點燈紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車 10 分鐘，欣賞火紅楓葉倒映於歷史大名池畔的絕美夜色。"
+        },
+        {
+          "title": "城堡景觀套房秋楓晨間早餐",
+          "scope": "on-property",
+          "detail": "於房內享用精緻朝食，靜賞金黃銀杏映襯古老天守閣的動人畫面。"
+        }
+      ],
+      "insiderTip": "建議透過禮賓部預約平日私人專車前往香嵐溪（向東一小時），欣賞 4,000 株火紅楓樹。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（3至12°C，降雨偏低）帶來澄澈古城視野、節慶美饌與榮區及名古屋站璀璨冬日燈海。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "澄澈冬夜每晚映照著點燈的名古屋城天守閣，館內亦以精緻聖誕與歲末品鑑菜單搭配年份香檳歡慶佳節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "藝術殿堂節慶品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於藝術氣息濃郁的空間俯瞰古城夜景，歡度聖誕與跨年佳節。"
+        },
+        {
+          "title": "榮區與久屋大通冬日彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "向南搭計程車 5 分鐘，感受名古屋聖誕市集與閃耀冬夜燈海。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬古城視野澄澈且房價較平緩，能避開 12 月 23 日至 31 日的年末高峰價位。"
+    }
+  }
+}

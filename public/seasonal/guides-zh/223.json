@@ -1,0 +1,500 @@
+{
+  "hotelId": 223,
+  "hotelName": "竹楓庵 (Takefue)",
+  "city": "黑川溫泉",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "隱身於距黑川溫泉 10 分鐘車程、白川溫泉 5,000 坪蒼翠竹林秘境之中，竹楓庵將 12 棟獨棟離館、21 座天然源泉露天風呂、圍爐裏餐室與招牌「漂浮清酒竹盤」完美融合。座落於海拔 700 公尺的阿蘇高原，於秋楓、冬雪竹燈祭與清涼盛夏皆散發魔幻魅力，唯冬季自駕山道務必配備雪胎。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒冷高原冬日（-3–6°C）頻繁降雪，造就夢幻的雪見竹林溫泉與黑川溫泉每晚登場的「湯明竹燈祭」。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "白雪經常覆蓋竹楓庵的蒼翠竹林與巨岩露天風呂，成就日本最經典的「雪見風呂」。10 分鐘車程外的黑川溫泉更舉辦第 15 屆「湯明（Yuakari）」竹燈祭，每晚 17:00–21:30 點亮 300 盞手工竹燈球。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈，距離 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雪見露天風呂與漂浮竹盤溫清酒",
+          "scope": "on-property",
+          "detail": "浸潤於離館巨岩風呂（或預約「竹城之間」），一邊賞雪一邊啜飲漂浮水面上的溫熱熊本清酒。"
+        },
+        {
+          "title": "黑川溫泉「湯明」夜色竹燈散策",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後驅車 10 分鐘，漫步於 300 盞微光竹燈倒映雪溪的夢幻夜色。"
+        },
+        {
+          "title": "圍爐裏（Irori）冬季懷石晚宴",
+          "scope": "on-property",
+          "detail": "圍坐離館地爐旁，品嚐熊本赤牛、馬肉刺身與熱騰騰的冬日鍋物。"
+        }
+      ],
+      "insiderTip": "一、二月自駕阿蘇高原山道嚴格規定配備雪胎或雪鍊——建議亦可搭乘直達巴士至黑川溫泉，再由竹楓庵免費專車接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷高原氣候（-2–8°C）提供最高機率的雪中竹燈絕景，並可從容預約館內私人竹林湯屋。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "二月極致低溫放大了 21 座源泉掛流礦泉與黑川「湯明」竹燈的夢幻反差。每週六晚間黑川溫泉的「湯明橫丁」更免費奉上以炙烤竹筒溫熱的竹酒（Kappo-zake）。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川溫泉每晚登場的河畔竹燈點燈盛典，距離 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "預約制巨型竹林貸切風呂（竹城之間／笹舟之湯）",
+          "scope": "on-property",
+          "detail": "預訂竹楓庵經典的竹林巨岩私人湯屋，獨享 45 分鐘熱氣氤氳的冬日靜謐。"
+        },
+        {
+          "title": "黑川溫泉週六「湯明橫丁」與竹筒溫酒",
+          "scope": "nearby-cultural",
+          "detail": "於發光河畔竹燈旁，品飲自炙烤竹筒倒出的清香溫清酒。"
+        },
+        {
+          "title": "離館圍爐裏足湯與品茗儀式",
+          "scope": "on-property",
+          "detail": "於「小町庵（Omachi-an）」等套房內，一邊享受桌下流動溫泉足湯一邊品茗。"
+        }
+      ],
+      "insiderTip": "追求極致巨型私人岩風呂首選「小夜（Sayo）」（大到足以暢遊）或「古久庵（Kokyu-an）」，偏愛高挑竹林視野則選「天空（Tenku）」。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "微寒漸暖的高原春日（1–13°C）兼具湯明竹燈祭最終月份，以及阿蘇震撼人心的千年草原野燒（野焼き）。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月迎來阿蘇傳承千年的「野燒（Noyaki）」——透過控制性春燒讓火山破口草原重獲新生——同時黑川溫泉的湯明竹燈祭亦持續點亮至 3 月 31 日。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川溫泉每晚河畔竹燈點燈最終月份。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "湯明竹燈祭最終月夜遊",
+          "scope": "nearby-cultural",
+          "detail": "趁初春夜晚轉暖，把握最後幾週欣賞 300 盞發光河畔竹燈。"
+        },
+        {
+          "title": "春季山野菜與熊本赤牛圍爐裏懷石",
+          "scope": "on-property",
+          "detail": "於地爐旁品嚐熊本初春山菜與炭烤阿蘇赤牛。"
+        },
+        {
+          "title": "阿蘇破火山口野燒後景觀自駕",
+          "scope": "nearby-cultural",
+          "detail": "親睹野燒過後焦黑火山丘陵逐漸冒出鮮綠春芽的壯闊奇景。"
+        }
+      ],
+      "insiderTip": "三月自駕阿蘇牛奶之路（Milk Road）前請先確認野燒日期，施作期間部分山路將實施臨時管制。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–18°C 高原氣候帶來晚開山櫻，以及阿蘇破火山口重新萌發的翠綠草原。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "海拔 700 公尺的黑川與南小國一帶櫻花較晚盛放至四月上中旬，映襯著阿蘇新萌發的翡翠火山草原。竹楓庵的蒼翠竹海亦在清朗春陽中沙沙閃耀。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "黑川溫泉「入湯手形」三湯巡禮",
+          "scope": "nearby-cultural",
+          "detail": "持木製溫泉通行證漫步櫻花盛開的黑川河畔，一次體驗三座歷史露天風呂。"
+        },
+        {
+          "title": "竹林私人露天風呂暖浴",
+          "scope": "on-property",
+          "detail": "於 15°C 清朗春日午後，在搖曳翠竹與初綻楓芽下悠然泡湯。"
+        },
+        {
+          "title": "圍爐裏春季熊本懷石",
+          "scope": "on-property",
+          "detail": "品嚐鮮嫩竹筍、山溪虹鱒與頂級阿蘇赤牛。"
+        }
+      ],
+      "insiderTip": "全館僅 12 棟獨棟離館，四月賞櫻週極速售罄，務必提前 6 個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–22°C 的晴暖高原日子展現透亮新綠竹海與阿蘇最翠綠的火山牧場。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月將竹楓庵 5,000 坪竹林與青楓染成電光般的翡翠新綠。鄰近的大觀峰與草千里亦於澄澈春空中展現阿蘇山冒煙火山口的震撼全景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "新綠竹林與私人湯屋深度沉浸",
+          "scope": "on-property",
+          "detail": "於透亮翠竹與新綠楓枝之下，度過無拘無束的泡湯時光。"
+        },
+        {
+          "title": "大觀峰與阿蘇破火山口景觀自駕",
+          "scope": "nearby-cultural",
+          "detail": "往南駕車 30 分鐘，於清朗五月晴空下飽覽世界最大級破火山口全景。"
+        },
+        {
+          "title": "初夏熊本高原懷石",
+          "scope": "on-property",
+          "detail": "品嚐鮮嫩高原時蔬、山溪鮮魚與熊本米燒酎。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時黑川溫泉狹窄山道極易塞車。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 15–24°C 高原梅雨季豪雨常遮蔽火山口視野，惟煙雨竹林湯池與螢火蟲格外動人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月豪雨將竹楓庵的蒼翠竹海與覆苔巨岩洗滌得發亮，黃昏時分白川清溪旁更可見野生螢火蟲飛舞。遮雨木造室內湯池與迷霧露天風呂相得益彰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "聽雨竹林露天風呂",
+          "scope": "on-property",
+          "detail": "聆聽梅雨輕敲竹葉的療癒天籟，浸潤於熱氣騰騰的天然礦泉。"
+        },
+        {
+          "title": "白川溪畔黃昏賞螢",
+          "scope": "on-property",
+          "detail": "溫熱陣雨過後步出離館，於林間水岸尋覓閃爍飛舞的野生螢火蟲。"
+        },
+        {
+          "title": "離館慢活水療與客房餐飲",
+          "scope": "on-property",
+          "detail": "足不出戶盡享私人客房送餐、免費冰品與飲品服務。"
+        }
+      ],
+      "insiderTip": "六月豪雨偶爾可能引發阿蘇山區土石流警戒，自駕出發前務必先查詢最新路況。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 19–27°C 氣候伴隨月初梅雨與林間昆蟲，略顯悶熱，惟入夜仍較熊本市區涼爽許多。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "海拔 700 公尺的白川竹林明顯比酷熱的熊本或福岡市區涼爽。夏季懷石主打清甜高原玉米、冰鎮山蔬與新鮮香魚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暮色露天風呂與漂浮冰鎮清酒盤",
+          "scope": "on-property",
+          "detail": "日落後於涼爽高原夜氣中泡湯，佐以漂浮水面上的冰鎮熊本清酒。"
+        },
+        {
+          "title": "夏季高原懷石晚宴",
+          "scope": "on-property",
+          "detail": "於冷氣舒爽的圍爐裏餐室細品時令溪魚與清爽夏蔬。"
+        },
+        {
+          "title": "鍋瀑布（Nabegataki）清晨水簾秘境探訪",
+          "scope": "nearby-cultural",
+          "detail": "往西駕車 20 分鐘，走入清涼水霧瀰漫的瀑布水簾後方。"
+        }
+      ],
+      "insiderTip": "七、八月蒼翠竹林自然吸引甲蟲與蚊蟲，黃昏時分務必隨手關妥離館門窗。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的 20–28°C 高原白晝讓竹楓庵成為遠離 35°C 九州平地酷暑的避暑秘境，惟仍需留意颱風。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "於海拔 700 公尺、5,000 坪沙沙作響的竹海庇護下，竹楓庵帶來真正的盛夏清涼。晴朗高原夏夜更讓深夜泡湯旅人仰望璀璨繁星。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星夜竹林露天風呂",
+          "scope": "on-property",
+          "detail": "於 20°C 清爽山夜中，在參天竹海與繁星之下徹底放鬆。"
+        },
+        {
+          "title": "黑川溫泉咖啡館與烘焙坊晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "漫步林蔭河畔小徑，品嚐澤西牛乳泡芙與冰咖啡。"
+        },
+        {
+          "title": "炭烤阿蘇赤牛與夏收晚宴",
+          "scope": "on-property",
+          "detail": "品嚐肉質精瘦甘甜的熊本炭烤赤牛。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節週請提前數月訂房；若搭乘自福岡或熊本出發的高速巴士，請密切留意颱風警報。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（15–25°C），月初雖有颱風風險，但九月下旬迎來清朗秋氣與阿蘇銀白芒草原。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕消退，阿蘇破火山口開始隨風翻湧銀白芒草海，初秋蕈菇與秋栗亦陸續登上竹楓庵的圍爐裏餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋圍爐裏懷石晚宴",
+          "scope": "on-property",
+          "detail": "伴隨微涼高原秋夜回歸，品嚐熊本栗子、野生蕈菇與阿蘇赤牛。"
+        },
+        {
+          "title": "莊園貸切竹林湯屋巡禮",
+          "scope": "on-property",
+          "detail": "趁九月平季住房率較緩，輕鬆預約館內各座招牌森林湯屋。"
+        },
+        {
+          "title": "黑川溫泉平季午後漫步",
+          "scope": "nearby-cultural",
+          "detail": "避開賞楓人潮，從容探索黑川溫泉的木造露天浴場。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、離館房型選擇充裕且秋夜泡湯格外宜人。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 9–19°C 高原晴日降雨稀少，帶來金黃阿蘇草原、初紅楓葉與絕佳露天泡湯氣候。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "海拔 700 公尺讓垂掛於巨岩露天風呂之上的楓枝於十月下旬率先染紅。澄澈晴空更展現阿蘇金黃芒草原與冒煙火山口的銳利景致。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初紅楓葉下的露天風呂與漂浮清酒盤",
+          "scope": "on-property",
+          "detail": "於 12°C 清朗秋夜中，在初紅楓枝與翠竹環抱下小酌泡湯。"
+        },
+        {
+          "title": "秋季松茸與阿蘇赤牛圍爐裏懷石",
+          "scope": "on-property",
+          "detail": "於地爐暖火旁細品豐盛的熊本秋季山珍。"
+        },
+        {
+          "title": "阿蘇牛奶之路金黃芒草原自駕",
+          "scope": "nearby-cultural",
+          "detail": "往南駕車 25 分鐘，欣賞覆蓋破火山口邊緣的耀眼金黃芒草海。"
+        }
+      ],
+      "insiderTip": "竹楓庵 12 棟離館是九州最快滿房的奢華旅館之一，十月住宿務必提前 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 3–14°C 高原日子將垂掛湯池的楓枝與黑川溪谷點燃成極盛緋紅。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是竹楓庵的視覺巔峰：熾熱緋紅楓葉直接垂拱於「古久庵」與「小町庵」蒸氣裊裊的巨岩湯池之上，與周邊蒼翠竹林形成絕美對比。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "緋紅楓葉巨岩露天風呂沉浸",
+          "scope": "on-property",
+          "detail": "於完全私密的竹林秘境中，靜看火紅楓葉輕飄過熱氣騰騰的岩湯水面。"
+        },
+        {
+          "title": "黑川溫泉紅葉溪谷清晨散策",
+          "scope": "nearby-cultural",
+          "detail": "清晨漫步黑川木橋，欣賞秋霧自緋紅峽谷林間緩緩升起。"
+        },
+        {
+          "title": "盛秋圍爐裏懷石與熊本燒酎",
+          "scope": "on-property",
+          "detail": "結束 8°C 微寒暮色散步後，以地爐炭烤珍饈徹底暖身。"
+        }
+      ],
+      "insiderTip": "高原楓紅較平地城市更早見頃，十一月上中旬離館請務必提前 9 至 12 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冷高原冬日（-1–8°C）帶來初雪輕覆，並於 12 月 19 日迎來黑川溫泉「湯明」竹燈祭盛大開幕。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "festivals",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "12 月 19 日起，10 分鐘車程外的黑川溫泉正式點亮第 15 屆「湯明」竹燈祭。回到竹楓庵，霜冷空氣與偶降初雪讓私人巨岩風呂與圍爐裏暖鍋令人永生難忘。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈開幕首週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭開幕夜遊",
+          "scope": "nearby-cultural",
+          "detail": "12 月 19 日後造訪，搶先欣賞 300 盞手工竹燈點亮冬日溪谷。"
+        },
+        {
+          "title": "霜冷空氣中的露天風呂與漂浮溫清酒",
+          "scope": "on-property",
+          "detail": "感受零下十二月山氣與滾燙天然礦泉的極致療癒。"
+        },
+        {
+          "title": "冬季圍爐裏暖鍋與阿蘇赤牛晚宴",
+          "scope": "on-property",
+          "detail": "圍坐地爐暖火旁，大啖豐盛暖心的熊本冬日佳餚。"
+        }
+      ],
+      "insiderTip": "建議安排於 12 月 19 日之後入住以兼賞湯明竹燈祭，自駕租車務必確認配備雪胎以應對結冰山道。"
+    }
+  }
+}

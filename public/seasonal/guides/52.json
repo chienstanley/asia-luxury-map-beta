@@ -1,0 +1,486 @@
+{
+  "hotelId": 52,
+  "hotelName": "The St. Regis Osaka",
+  "city": "Osaka",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Commanding a prime address on tree-lined Midosuji Boulevard in Honmachi, The St. Regis Osaka pairs bespoke 24-hour Butler Service and a serene 12th-floor zen stone garden with French gastronomy at Brasserie RÉGINE and Italian fine dining at La Veduta. Golden autumn ginkgos and spring blossoms frame its boulevard views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (3-10C, low rain) bring tranquil butler-serviced luxury and quiet cultural touring after New Year's week.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "New Year's hatsumode shrine visits and Toka Ebisu (Jan 9-11) animate Osaka, while winter white truffle and crab dishes headline La Veduta and Teppanyaki Wajo.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major ukiyo-e showcase at Nakanoshima Museum of Art, 8 minutes north by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Champagne Sabering at The St. Regis Bar",
+          "scope": "on-property",
+          "detail": "Toast crisp winter dusk with the brand's signature sabering ritual and Osaka's yuzu-spiced Shogun Mary."
+        },
+        {
+          "title": "Winter Wagyu & Seafood at Teppanyaki Wajo",
+          "scope": "on-property",
+          "detail": "Watch master chefs prepare peak winter Matsuba crab and A5 wagyu on the 12th floor."
+        },
+        {
+          "title": "Sothys Winter Facial at Iridium Spa",
+          "scope": "on-property",
+          "detail": "Rehydrate winter skin with bespoke Parisian botanical treatments in a quiet 14th-floor sanctuary."
+        }
+      ],
+      "insiderTip": "Take advantage of complimentary St. Regis Butler Service for morning freshly brewed coffee delivered to your room and garment pressing."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry weather (3-10C, low rain) keeps rates favorable while strawberry afternoon teas and cozy Italian dining shine.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun bean-throwing ceremonies on February 3 and late-February plum blossoms at Osaka Castle pair with strawberry afternoon tea at The St. Regis Bar and French winter courses at Brasserie RÉGINE.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Seasonal Strawberry Afternoon Tea at The St. Regis Bar",
+          "scope": "on-property",
+          "detail": "Savor jewel-like Japanese winter strawberries and artisanal scones beneath Momoyama-inspired lacquer murals."
+        },
+        {
+          "title": "French Bistro Lunch at Brasserie RÉGINE",
+          "scope": "on-property",
+          "detail": "Enjoy refined multi-course French classics on the ground floor overlooking Midosuji Boulevard."
+        },
+        {
+          "title": "Osaka Castle Plum Grove Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi east to admire over 1,200 fragrant plum trees blooming ahead of spring."
+        }
+      ],
+      "insiderTip": "Request a Grand Deluxe Room on floors 22-27 facing east for dramatic winter sunrises over Osaka Castle and the Ikoma Mountains."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring weather (6-14C, moderate rain) pairs Osaka's Grand Sumo tournament with early cherry blossoms.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The 15-day Grand Sumo Spring Tournament (Haru Basho) takes place just two subway stops south in Namba, while early sakura buds open along the Okawa River and Utsubo Park in late March.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Grand Sumo Spring Tournament VIP Excursion",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange box seats at Edion Arena and private transfers for Osaka's premier March sporting event."
+        },
+        {
+          "title": "Spring Italian Tasting at La Veduta",
+          "scope": "on-property",
+          "detail": "Dine on handmade pastas, spring white asparagus, and Seto Inland Sea seafood in a soaring 12th-floor dining room."
+        },
+        {
+          "title": "Utsubo Park Early Blossom Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes northwest to Honmachi's beloved neighborhood park as early cherry trees begin to bloom."
+        }
+      ],
+      "insiderTip": "Honmachi Station (Midosuji, Chuo, and Yotsubashi lines) connects directly beneath the hotel, making Namba sumo trips effortless."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11-20C, moderate rain) deliver peak cherry blossoms across Osaka Castle, the Okawa River, and the Mint Bureau.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Full sakura bloom peaks in early April, followed by the Osaka Mint Bureau's mid-April late-blooming yaezakura corridor. The 12th-floor St. Regis Garden offers a peaceful spring oasis.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Okawa River & Mint Bureau Sakura Tour",
+          "scope": "concierge-access",
+          "detail": "Arrange a chauffeured morning itinerary combining Kema Sakuranomiya Park's riverbanks with the Mint's rare cherry corridor."
+        },
+        {
+          "title": "Spring Aperitifs in The St. Regis Garden",
+          "scope": "on-property",
+          "detail": "Relax amid sculpted pines and stone lanterns on the 12th-floor zen terrace as mild April evenings settle."
+        },
+        {
+          "title": "Spring Menu at Brasserie RÉGINE",
+          "scope": "on-property",
+          "detail": "Pair crisp Loire Valley whites with spring sea bream and tender Kansai vegetables."
+        }
+      ],
+      "insiderTip": "Book April stays 5 months ahead; ask for a Fuji or Matsuba Suite if you want extra living space and panoramic sakura-season city views."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy days (16-25C, moderate rain) shine with blooming Utsubo Park roses and serene terrace evenings after Golden Week.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Utsubo Park's Rose Garden (10 minutes away) and Nakanoshima Rose Garden burst into full bloom in mid-May, while lush green ginkgos shade Midosuji Boulevard outside.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Stroll Through Utsubo Park Rose Garden",
+          "scope": "nearby-cultural",
+          "detail": "Admire over 170 rose varieties in bloom before stopping at one of Honmachi's specialty coffee roasters."
+        },
+        {
+          "title": "Al Fresco Champagne in The St. Regis Garden",
+          "scope": "on-property",
+          "detail": "Sip chilled vintage champagne in the 12th-floor Japanese stone garden as warm May breezes blow."
+        },
+        {
+          "title": "Private Sakai Knife-Making Workshop",
+          "scope": "concierge-access",
+          "detail": "Arrange a half-day excursion south to Sakai to meet master bladesmiths forging world-renowned Japanese chef knives."
+        }
+      ],
+      "insiderTip": "Visit in mid-to-late May after Golden Week clears for quiet butler service and effortless reservations at La Veduta."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings heavy showers and muggy air (20-28C, high rain), making indoor dining and spa retreats ideal.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Hydrangeas flourish in rainy-season gardens and Sumiyoshi Taisha hosts the Otaue Rice Planting Festival on June 14. The hotel's direct subway access keeps guests dry during downpours.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Indulgence at Iridium Spa",
+          "scope": "on-property",
+          "detail": "Escape June humidity with a 90-minute aromatherapy massage and Sothys botanical facial."
+        },
+        {
+          "title": "Leisurely Italian Lunch at La Veduta",
+          "scope": "on-property",
+          "detail": "Watch monsoon rain streak the tall windows over wood-fired seasonal dishes and fine Italian wines."
+        },
+        {
+          "title": "Shinsaibashi Covered Arcade Shopping",
+          "scope": "nearby-cultural",
+          "detail": "Take the Midosuji Line one stop south from the basement to browse Osaka's historic covered shopping street dry."
+        }
+      ],
+      "insiderTip": "Use Honmachi Station's direct underground link beneath the hotel to reach Umeda, Namba, and Shinsaibashi without stepping into rain."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Steamy summer heat (24-32C, high rain) dominates daytime hours, balanced by Tenjin Matsuri and the 12th-floor Champagne Garden.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Tenjin Matsuri (July 24-25) lights up the Okawa River with lantern boats and fireworks, while the hotel's summer Champagne & Beer Garden transforms the 12th-floor zen terrace on warm evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Champagne Garden on the 12th-Floor Terrace",
+          "scope": "on-property",
+          "detail": "Enjoy free-flow chilled champagne and summer bites in the lantern-lit Japanese garden after sunset."
+        },
+        {
+          "title": "Tenjin Matsuri Concierge Viewing Access",
+          "scope": "concierge-access",
+          "detail": "Secure reserved riverside seating for the July 25 boat procession and dedication fireworks."
+        },
+        {
+          "title": "Summer Hamo & Wagyu at Teppanyaki Wajo",
+          "scope": "on-property",
+          "detail": "Sample delicate Kansai pike conger paired with chilled sake in crisp air-conditioned comfort."
+        }
+      ],
+      "insiderTip": "Reserve a terrace table for the summer Champagne Garden in advance on Fridays and Saturdays, as it is a favorite among Osaka locals."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense heat (25-34C, moderate rain) and typhoon potential make midday walking exhausting, favoring evening terrace drinks and indoor culture.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Naniwa Yodogawa Fireworks Festival illuminates early August, while Obon week brings quiet business streets in Honmachi and chilled summer fruit desserts at The St. Regis Bar.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Evening Drinks at The St. Regis Bar",
+          "scope": "on-property",
+          "detail": "Cool down with seasonal peach bellinis, Japanese craft gins, and live jazz notes high above Midosuji."
+        },
+        {
+          "title": "National Bunraku Theatre Evening Performance",
+          "scope": "concierge-access",
+          "detail": "Experience UNESCO-recognized traditional Japanese puppetry in cool theater comfort 10 minutes south in Nippombashi."
+        },
+        {
+          "title": "Private In-Suite Dining & Butler Service",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with a butler-set lunch of chilled pastas and fresh Japanese melon in your suite."
+        }
+      ],
+      "insiderTip": "Honmachi's office district is wonderfully tranquil during mid-August Obon week, making it an unexpectedly peaceful urban retreat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm days and typhoon risk (21-29C, high rain) gradually give way to crisp evenings and Brasserie RÉGINE's autumn menu launch.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "The Kishiwada Danjiri Festival brings high-speed wooden float racing to southern Osaka in mid-September, while Brasserie RÉGINE unveils its autumn French menu in late September.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Menu Debut at Brasserie RÉGINE",
+          "scope": "on-property",
+          "detail": "Savor rich seasonal French courses featuring early-autumn mushrooms, figs, and roasted meats."
+        },
+        {
+          "title": "Kishiwada Danjiri Festival Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private guide and Nankai rail tickets to experience Osaka's most thrilling autumn festival."
+        },
+        {
+          "title": "Semba Architectural Heritage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore historic early-20th-century merchant buildings and retro cafes surrounding Honmachi as humidity drops."
+        }
+      ],
+      "insiderTip": "Aim for the final week of September to enjoy Brasserie RÉGINE's new autumn menu and cooler evening air in The St. Regis Garden."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable days (15-23C, moderate rain) make October prime for exploring Semba, Nakanoshima, and autumn Italian truffles.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "White truffles, chestnuts, and autumn mushrooms star at La Veduta and Brasserie RÉGINE, while Utsubo Park and Nakanoshima Rose Gardens enjoy their second autumn bloom.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Truffle & Barolo Dinner at La Veduta",
+          "scope": "on-property",
+          "detail": "Indulge in shaved seasonal truffles over fresh tagliolini paired with cellar-aged Piedmont reds."
+        },
+        {
+          "title": "Nakanoshima Museum of Art & Rose Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 15 minutes north along crisp riverbanks for autumn roses and world-class contemporary art."
+        },
+        {
+          "title": "Rare Japanese Whisky Flight at The St. Regis Bar",
+          "scope": "on-property",
+          "detail": "Sample aged Yamazaki and Hibiki expressions beside the glowing muraled bar on cool autumn nights."
+        }
+      ],
+      "insiderTip": "October is peak business and leisure season in Honmachi; book La Veduta's window tables at least 2-3 weeks in advance."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, sunny weather (9-17C, low rain) delivers golden ginkgo canopies and the Midosuji Illumination directly outside the hotel.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Midosuji Boulevard's famous ginkgo trees turn brilliant gold right outside the entrance, illuminated nightly by Midosuji Illumination (Nov 3-Dec 31) while Minoo Park and Osaka Castle glow with red maples.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Front-Row Midosuji Ginkgo & Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step directly onto Midosuji Boulevard to stroll beneath golden ginkgo leaves lit by millions of winter LEDs."
+        },
+        {
+          "title": "Private Minoo Park Autumn Maple Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a chauffeured morning ride north to walk the maple-lined ravine to Minoo Waterfall."
+        },
+        {
+          "title": "Autumn Wagyu & Sake at Teppanyaki Wajo",
+          "scope": "on-property",
+          "detail": "Celebrate peak foliage season with sizzling Kobe beef and seasonal Kansai sake pairings."
+        }
+      ],
+      "insiderTip": "Request a Midosuji-facing room on floors 15-24 to watch the illuminated golden ginkgo boulevard right below your window."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, dry days (5-12C, low rain) sparkle with Midosuji lights, Nakanoshima's Light Renaissance, and festive French menus.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Midosuji Illumination (through Dec 31) glows outside the lobby, paired with OSAKA Light Renaissance (Dec 11-25) nearby. Brasserie RÉGINE serves its festive Christmas menus (Dec 18-25).",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major ukiyo-e showcase at Nakanoshima Museum of Art, 8 minutes north by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Christmas 5-Course Dinner at Brasserie RÉGINE",
+          "scope": "on-property",
+          "detail": "Celebrate the holiday season with classic French festive gastronomy and champagne overlooking Midosuji's lights."
+        },
+        {
+          "title": "OSAKA Light Renaissance Evening Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk north to Nakanoshima to see projection mapping on the historic Central Public Hall and riverside light tunnels."
+        },
+        {
+          "title": "Festive Afternoon Tea & Sabering at The St. Regis Bar",
+          "scope": "on-property",
+          "detail": "Enjoy holiday pastries by day and celebratory champagne sabering as winter dusk falls."
+        }
+      ],
+      "insiderTip": "Book Brasserie RÉGINE's December 18-25 Christmas dinner and New Year's Eve tables at La Veduta by mid-November."
+    }
+  }
+}

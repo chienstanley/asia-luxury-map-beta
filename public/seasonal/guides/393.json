@@ -1,0 +1,562 @@
+{
+  "hotelId": 393,
+  "hotelName": "The Ritz-Carlton, Bangkok",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Crowning the landmark One Bangkok precinct directly overlooking the emerald treetops of Lumphini Park, The Ritz-Carlton, Bangkok brings refined global-Thai luxury to Wireless Road—anchored by Duet by David Toutain (French culinary artistry in a glasshouse), Lily's contemporary dining, Caleō theatrical lounge, and bespoke Hacker-Craft wooden boat river charters. Cool Nov–Feb makes its park-facing terraces and One Bangkok art plaza sublime, while Mar–Oct rewards indoor haute gastronomy and spa indulgence.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest, driest Bangkok month—pleasant morning park air around Lumphini and Nai Lert, with crisp nights made for rooftop bars.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Watch morning Tai Chi and giant water monitors beside Lumphini Lake before riding the BTS to Charoen Krung's avant-garde Design Week installations. Back at The Ritz-Carlton, Bangkok, dine inside a soaring sunlit conservatory facing Lumphini Park on two-MICHELIN-star chef David Toutain's poetic menus celebrating rare Thai micro-farms and French technique.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Design Week 2027",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-07",
+          "note": "Citywide creative pavilions, light installations, and heritage shophouse showcases across Charoen Krung, Song Wat, Talat Noi, and Phra Nakhon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Duet by David Toutain Glasshouse Botanical Haute Gastronomy",
+          "scope": "on-property",
+          "detail": "Dine inside a soaring sunlit conservatory facing Lumphini Park on two-MICHELIN-star chef David Toutain's poetic menus celebrating rare Thai micro-farms and French technique."
+        },
+        {
+          "title": "One Bangkok Art Loop & Public Sculpture Trail Right Outside",
+          "scope": "concierge-access",
+          "detail": "Stroll straight out the lobby into Bangkok's newest curated collection of monumental international sculptures by Anish Kapoor and Tony Cragg in crisp January air."
+        },
+        {
+          "title": "Bangkok Design Week (Late Jan–Early Feb) & Lumphini Park Dawn",
+          "scope": "nearby-cultural",
+          "detail": "Watch morning Tai Chi and giant water monitors beside Lumphini Lake before riding the BTS to Charoen Krung's avant-garde Design Week installations."
+        }
+      ],
+      "insiderTip": "Reserve Duet by David Toutain 3–4 weeks ahead in January—its park-view glasshouse dining room has rapidly become one of Bangkok's toughest culinary reservations."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry sunny skies and comfortable evening breezes invite open-air terrace dining, skytrain gallery hops, and Chinatown festival walks.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Immerse in Chinatown's royal-attended crimson dragon parades, followed by candlelit Wian Tian spirals ascending Golden Mount on Makha Bucha. Back at The Ritz-Carlton, Bangkok, savor inventive theatrical pours and Parisian-Thai afternoon tea beneath sculptural chandeliers overlooking February's crisp emerald skyline.",
+      "oneTimeEvents": [
+        {
+          "title": "Yaowarat Lunar New Year Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-07",
+          "note": "Crimson lantern canopies, royal-attended lion and dragon dances, and festive street banquets along Yaowarat Road."
+        },
+        {
+          "title": "Makha Bucha Day Candlelit Processions",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "Evening Wian Tian lotus-candle processions ascending Wat Saket (Golden Mount) and surrounding Bangkok's royal monasteries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Caleō Dramatic Cocktail Salon & Artisanal Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Savor inventive theatrical pours and Parisian-Thai afternoon tea beneath sculptural chandeliers overlooking February's crisp emerald skyline."
+        },
+        {
+          "title": "Direct MRT Lumphini Link to Yaowarat Lunar New Year",
+          "scope": "concierge-access",
+          "detail": "Ride underground MRT Lumphini straight downstairs just 4 stops to Wat Mangkon for February's glowing Chinatown dragon parades."
+        },
+        {
+          "title": "Yaowarat Lunar New Year (Feb 6) & Makha Bucha at Wat Saket (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Immerse in Chinatown's royal-attended crimson dragon parades, followed by candlelit Wian Tian spirals ascending Golden Mount on Makha Bucha."
+        }
+      ],
+      "insiderTip": "Request a Deluxe or Club Lumphini Park View Room on higher floors; looking straight across the 142-acre green canopy transforms the Bangkok skyline experience."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot-season warmth pushes past 35°C by midday, making early park jogs, chilled royal Khao Chae lunches, and shaded infinity pools shine.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "extreme-heat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae and sweet-tart Mayongchid desserts. Back at The Ritz-Carlton, Bangkok, enjoy generous reimagined Thai favorites and seasonal hot-weather delicacies beside breezy shaded outdoor decks before March midday heat peaks.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid Culinary Season",
+          "startDate": "2027-03-15",
+          "endDate": "2027-04-30",
+          "note": "Fleeting six-week hot-season tradition when Bangkok's finest Thai kitchens serve jasmine-iced royal Khao Chae and sweet-tart Marian plum desserts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lily's Modern Thai-International Classics & Terrace Dining",
+          "scope": "on-property",
+          "detail": "Enjoy generous reimagined Thai favorites and seasonal hot-weather delicacies beside breezy shaded outdoor decks before March midday heat peaks."
+        },
+        {
+          "title": "Lumphini Park Dawn Run & Benjakitti Skywalk Loop",
+          "scope": "concierge-access",
+          "detail": "Cross Wireless Road at 06:30 in March for shaded lakeside jogging linking Bangkok's two premier urban parks before midday heat."
+        },
+        {
+          "title": "Royal Summer Khao Chae & Mayongchid (Marian Plum) Culinary Season",
+          "scope": "nearby-cultural",
+          "detail": "For six fleeting hot-season weeks, Bangkok's great kitchens serve delicate jasmine-iced royal Khao Chae and sweet-tart Mayongchid desserts."
+        }
+      ],
+      "insiderTip": "Splurge on Ritz-Carlton Club Level access—its five generous daily culinary presentations, Champagne pours, and dedicated Club Concierges set Bangkok's highest Club benchmark."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month of Bangkok's calendar (up to 37°C); intense sun turns Silom Songkran water celebrations and indoor wellness sanctuaries essential.",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 37,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Pair reverent morning royal Buddha bathing in Old Town with Silom Road's jubilant car-free Songkran festival steps from Lumphini. Back at The Ritz-Carlton, Bangkok, celebrate April Thai New Year with morning saffron blessings before escaping 37°C heat inside tranquil hydrotherapy pools and cooling botanical facials.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Thai New Year & Royal Phra Phuttha Sihing Bathing",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Reverent morning Buddha bathing at Sanam Luang paired with jubilant car-free water celebrations along Silom Road, Siam Square, and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songkran Cultural Courtyard & The Ritz-Carlton Spa Cooling",
+          "scope": "on-property",
+          "detail": "Celebrate April Thai New Year with morning saffron blessings before escaping 37°C heat inside tranquil hydrotherapy pools and cooling botanical facials."
+        },
+        {
+          "title": "Silom Songkran Festival & Quiet Wireless Retreat (Apr 13–15)",
+          "scope": "concierge-access",
+          "detail": "Walk 10 minutes west into Silom's joyous car-free water celebrations, then glide effortlessly back to One Bangkok's serene oasis."
+        },
+        {
+          "title": "Songkran on Silom Road & Sanam Luang Royal Bathing (Apr 13–15, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Pair reverent morning royal Buddha bathing in Old Town with Silom Road's jubilant car-free Songkran festival steps from Lumphini."
+        }
+      ],
+      "insiderTip": "Use the direct indoor MRT Lumphini connection beneath One Bangkok during April Songkran and rush hours to bypass Silom/Rama IV traffic completely."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Southwest monsoon arrives with sharp late-afternoon cloudbursts that cool Wireless Road's towering trees and turn Lumphini Lake vivid emerald.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha temple vigils across the city. Back at The Ritz-Carlton, Bangkok, indulge in The Ritz-Carlton's legendary Club Lounge hospitality—five daily artisanal spreads, chilled Champagne, and dedicated concierges above May's rain-washed park.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-20",
+          "note": "Ancient Brahmin rice-harvest prophecy ceremony at Sanam Luang in early May, followed by candlelit Visakha Bucha vigils on May 20."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Club Lounge 23F Park Views & Five Daily Culinary Presentations",
+          "scope": "on-property",
+          "detail": "Indulge in The Ritz-Carlton's legendary Club Lounge hospitality—five daily artisanal spreads, chilled Champagne, and dedicated concierges above May's rain-washed park."
+        },
+        {
+          "title": "Sathorn Michelin Dining Trail & Historic Embassies",
+          "scope": "concierge-access",
+          "detail": "Explore leafy diplomatic boulevards and Asia's finest contemporary Thai restaurants (Sühring, Gaggan, Potong) minutes away."
+        },
+        {
+          "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha temple vigils across the city."
+        }
+      ],
+      "insiderTip": "Allow 45 minutes in May to wander One Bangkok's free world-class public sculpture trail (Anish Kapoor, Tony Cragg) right outside the lobby."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Sunny mornings alternate with brief afternoon showers—prime value for Bangkok's booming Michelin dining, Pride parades, and thermal spas.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "Join vibrant Pride marches down Rama I Road and explore Bangkok Art & Culture Centre's summer exhibitions connected directly by BTS. Back at The Ritz-Carlton, Bangkok, swim laps suspended over One Bangkok's sculptural gardens and Lumphini's canopy between sunny June morning windows.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Pride Festival & Parade on Rama I",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Southeast Asia's largest Pride parade sweeping down Rama I Road past Siam Paragon and Central World alongside BACC art exhibitions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Saltwater Outdoor Infinity Pool Floating Above Wireless Road",
+          "scope": "on-property",
+          "detail": "Swim laps suspended over One Bangkok's sculptural gardens and Lumphini's canopy between sunny June morning windows."
+        },
+        {
+          "title": "Bangkok Pride Festivities & Rama I Design Galleries",
+          "scope": "concierge-access",
+          "detail": "Head north along Wireless Road for June's colorful Pride parades and BACC contemporary art openings."
+        },
+        {
+          "title": "Bangkok Pride Parade (June) & BACC Contemporary Art Season",
+          "scope": "nearby-cultural",
+          "detail": "Join vibrant Pride marches down Rama I Road and explore Bangkok Art & Culture Centre's summer exhibitions connected directly by BTS."
+        }
+      ],
+      "insiderTip": "June–September green season brings smoother availability at Duet and generous luxury-program dining credits for indoor gastronomic weekends."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Predictable late-afternoon rain showers clear into dramatic violet twilight over Bangkok's central park skyline.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Observe traditional Buddhist Lent candle offerings at central monasteries before golden royal illuminations light up Wireless and Ratchadamnoen. Back at The Ritz-Carlton, Bangkok, step out of Wireless Road's skyline onto The Ritz-Carlton's classic varnished mahogany cruiser for sunset Champagne along the Chao Phraya.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-28",
+          "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bespoke Hacker-Craft Mahogany Boat River Experience",
+          "scope": "on-property",
+          "detail": "Step out of Wireless Road's skyline onto The Ritz-Carlton's classic varnished mahogany cruiser for sunset Champagne along the Chao Phraya."
+        },
+        {
+          "title": "King's Birthday Golden Lights Along Wireless & Rama IV",
+          "scope": "concierge-access",
+          "detail": "Admire July's gilded royal illuminations lining Bangkok's grand diplomatic avenues after twilight."
+        },
+        {
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Observe traditional Buddhist Lent candle offerings at central monasteries before golden royal illuminations light up Wireless and Ratchadamnoen."
+        }
+      ],
+      "insiderTip": "Inquire with the concierge in July about booking The Ritz-Carlton's varnished mahogany Hacker-Craft cruiser for an unforgettable private twilight river trip."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Humid green-season days punctuated by intense tropical showers; indoor museums, fine dining rooms, and urban wellness sanctuaries excel.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House and MOCA Bangkok. Back at The Ritz-Carlton, Bangkok, unwind during humid August afternoons inside bespoke garden-inspired spa suites with warm herbal compresses and deeply restorative bodywork.",
+      "oneTimeEvents": [
+        {
+          "title": "Queen Mother's Day (Thailand Mother's Day)",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Fragrant white jasmine garlands honor mothers citywide, accompanied by special floral afternoon teas and silk heritage displays."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Ritz-Carlton Spa Holistic Thai Herbal & Sound Rituals",
+          "scope": "on-property",
+          "detail": "Unwind during humid August afternoons inside bespoke garden-inspired spa suites with warm herbal compresses and deeply restorative bodywork."
+        },
+        {
+          "title": "Jim Thompson House, MOCA & Rain-Free MRT Culture",
+          "scope": "concierge-access",
+          "detail": "Use direct MRT access beneath One Bangkok to visit Bangkok's top museums without facing August monsoon traffic."
+        },
+        {
+          "title": "Queen Mother's Day (Aug 12, 2027) & Jim Thompson Silk Heritage",
+          "scope": "nearby-cultural",
+          "detail": "Jasmine garlands honor Thai mothers citywide while rainy afternoons invite unhurried visits to Jim Thompson House and MOCA Bangkok."
+        }
+      ],
+      "insiderTip": "Book Caleō's cocktail salon for post-dinner pours in August—ask for their bespoke Thai-tea or spiced-botanical theatrical signatures."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Bangkok's wettest month with heavy evening downpours and rush-hour gridlock—lean on BTS/MRT stations and in-house destination dining.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "World-class ballet, opera, and orchestras take center stage while Bangkok's finest hotels unveil coveted Mid-Autumn mooncake editions. Back at The Ritz-Carlton, Bangkok, during September's wettest monsoon weeks, glide straight indoors from your suite into One Bangkok's flagship art galleries, boutiques, and dining without touching an umbrella.",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok's International Festival of Dance & Music",
+          "startDate": "2027-09-05",
+          "endDate": "2027-10-15",
+          "note": "World-class visiting ballet troupes, opera companies, and symphony orchestras performing at Thailand Cultural Centre alongside hotel Mid-Autumn mooncake season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rain-Free Luxury Ecosystem Attached to One Bangkok",
+          "scope": "on-property",
+          "detail": "During September's wettest monsoon weeks, glide straight indoors from your suite into One Bangkok's flagship art galleries, boutiques, and dining without touching an umbrella."
+        },
+        {
+          "title": "Thailand Cultural Centre Opera & Gala by Blue Line MRT",
+          "scope": "concierge-access",
+          "detail": "Glide effortlessly underground right to September's International Festival of Dance & Music regardless of rainstorms."
+        },
+        {
+          "title": "Bangkok International Festival of Dance & Music & Artisanal Mooncakes",
+          "scope": "nearby-cultural",
+          "detail": "World-class ballet, opera, and orchestras take center stage while Bangkok's finest hotels unveil coveted Mid-Autumn mooncake editions."
+        }
+      ],
+      "insiderTip": "September's rain makes One Bangkok's vast climate-controlled luxury mall, art spaces, and cinema directly attached downstairs a genuine superpower."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Monsoon rains subside after mid-October as cooler northern breezes edge in and Bangkok's international arts and festival calendar peaks.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central parks and galleries. Back at The Ritz-Carlton, Bangkok, david Toutain's renowned reverence for vegetables and wild herbs shines brilliantly alongside Bangkok's Nine Emperor Gods week (Sep 30–Oct 8).",
+      "oneTimeEvents": [
+        {
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vegetarian Festival Botanical Tasting at Duet by David Toutain",
+          "scope": "on-property",
+          "detail": "David Toutain's renowned reverence for vegetables and wild herbs shines brilliantly alongside Bangkok's Nine Emperor Gods week (Sep 30–Oct 8)."
+        },
+        {
+          "title": "Yaowarat Vegetarian Festival & Art Biennale Openings (Oct)",
+          "scope": "concierge-access",
+          "detail": "Sample Chinatown's nine-day vegan feasts (Sep 30–Oct 8) paired with One Bangkok's world-class October art exhibitions."
+        },
+        {
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central parks and galleries."
+        }
+      ],
+      "insiderTip": "Visit Yaowarat via direct MRT Lumphini → Wat Mangkon (12 mins) during Vegetarian Festival (Sep 30–Oct 8), then balance it with Duet's refined botanical lunch."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp dry northeast air transforms the city—low humidity, clear blue skies, and breezy full-moon evenings for Loy Krathong in Lumphini Park.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Join thousands of Bangkokians floating banana-leaf krathongs across Lumphini Lake beneath the full moon, plus nightly Vijit Chao Phraya river lights. Back at The Ritz-Carlton, Bangkok, walk minutes into Lumphini Park to float handcrafted banana-leaf krathongs, then return to Caleō's plush velvet lounge for full-moon cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Loy Krathong Parkside Reflection & Caleō Full-Moon Toasts (Nov 13)",
+          "scope": "on-property",
+          "detail": "Walk minutes into Lumphini Park to float handcrafted banana-leaf krathongs, then return to Caleō's plush velvet lounge for full-moon cocktails."
+        },
+        {
+          "title": "Lumphini Park Loy Krathong & Vijit Chao Phraya Boat Charter",
+          "scope": "concierge-access",
+          "detail": "Combine lakeside banana-leaf krathongs right across the street with a private riverboat viewing of November's nightly Vijit drone shows."
+        },
+        {
+          "title": "Loy Krathong at Lumphini Park & Benjakitti Forest Park (Nov 13, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Join thousands of Bangkokians floating banana-leaf krathongs across Lumphini Lake beneath the full moon, plus nightly Vijit Chao Phraya river lights."
+        }
+      ],
+      "insiderTip": "On Nov 14 Loy Krathong, walk 5 minutes into Lumphini Park right at dusk to watch glowing lotus candles mirror across the calm lake."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook cool-season perfection—mild 22°C mornings, sparkling sunset skies, and festive lights glowing across Ratchaprasong and One Bangkok.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Listen to free Sunday sunset performances by the Royal Bangkok Symphony Orchestra in Lumphini Park amid cool-season festive illuminations. Back at The Ritz-Carlton, Bangkok, celebrate crisp December nights surrounded by Bangkok's grandest new holiday light installations, gourmet galas, and panoramic midnight skyline fireworks.",
+      "oneTimeEvents": [
+        {
+          "title": "Concert in the Park (Lumphini) & Bangkok Countdown Fireworks",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "Free Sunday sunset Royal Bangkok Symphony concerts in Lumphini Park all month, culminating in dazzling Dec 31 fireworks at ICONSIAM and Central World."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive One Bangkok Plaza Illuminations & Park-View Countdown",
+          "scope": "on-property",
+          "detail": "Celebrate crisp December nights surrounded by Bangkok's grandest new holiday light installations, gourmet galas, and panoramic midnight skyline fireworks."
+        },
+        {
+          "title": "Royal Bangkok Symphony in Lumphini Park (Dec Sundays)",
+          "scope": "concierge-access",
+          "detail": "Cross the avenue every crisp December Sunday at 17:30 for free open-air sunset orchestral concerts amid holiday park lights."
+        },
+        {
+          "title": "Concert in the Park at Lumphini & Ratchaprasong Countdown Lights (Dec)",
+          "scope": "nearby-cultural",
+          "detail": "Listen to free Sunday sunset performances by the Royal Bangkok Symphony Orchestra in Lumphini Park amid cool-season festive illuminations."
+        }
+      ],
+      "insiderTip": "December's One Bangkok festive plaza lights and free Sunday Lumphini orchestral concerts right across the street make late-year stays magical—book 6 months early."
+    }
+  }
+}

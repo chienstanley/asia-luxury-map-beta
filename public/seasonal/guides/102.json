@@ -1,0 +1,511 @@
+{
+  "hotelId": 102,
+  "hotelName": "Atami Izusan Karaku",
+  "city": "Atami",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Perched on a quiet coastal hillside in Izusan overlooking Sagami Bay—just 7 minutes by complimentary shuttle from Atami Station—Atami Izusan Karaku features private open-air onsen baths in all 57 rooms, an infinity-style communal onsen, complimentary terrace lounge drinks, and prix-fixe seasonal kaiseki at Dining Mutsuki. Its mild coastal climate peaks during Japan's earliest January–February plum and Atami-zakura blossoms and crisp autumn, punctuated by Atami's year-round sea fireworks.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sunny coastal winter days (4 to 12°C, low rain) combine Japan's earliest blooming plum trees and Atami-zakura cherry blossoms with steaming Sagami Bay-view onsen soaking.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Atami Plum Garden's 469 ancient plum trees and the Itokawa Promenade's early-blooming Atami-zakura cherry trees burst into pink bloom in mid-to-late January—two months before Tokyo. Dining Mutsuki serves winter Sagami Bay golden-eye snapper (kinmedai) and Izu citrus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Open-Air Sagami Bay Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in natural Izusan thermal water on your balcony while listening to distant Sagami Bay waves."
+        },
+        {
+          "title": "Atami Plum Garden & Itokawa Early Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Experience Japan's earliest plum and cherry blossoms in mild coastal sunshine 15 minutes away."
+        },
+        {
+          "title": "Prix-Fixe Winter Kaiseki at Dining Mutsuki",
+          "scope": "on-property",
+          "detail": "Choose your main seafood dish and enjoy Arita-yaki plated courses paired with Shizuoka sake."
+        }
+      ],
+      "insiderTip": "Book a 6th-floor Karaku Room or Ocean View Room for completely unobstructed Sagami Bay horizons from your private open-air bath."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunny, mild coastal weather (4 to 13°C, low rain) delivers peak Atami Plum Festival blooms, clear winter sea fireworks on February 21, and restorative onsen luxury.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Atami's plum and early cherry blossoms peak throughout February, culminating in the crisp winter Atami Sea Fireworks Festival on February 21, 2027 (8:20–8:40 PM).",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Winter Sea Fireworks Festival",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "Crisp winter 20-minute fireworks over Atami Bay (8:20–8:40 PM), 10 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Atami Winter Sea Fireworks Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Watch fireworks echo off Atami's natural amphitheater bay on February 21 under crystal-clear skies."
+        },
+        {
+          "title": "MOA Museum of Art & Golden Tea Room Visit",
+          "scope": "nearby-cultural",
+          "detail": "Drive 5 minutes uphill to view National Treasures and panoramic Sagami Bay vistas."
+        }
+      ],
+      "insiderTip": "Use the hotel's complimentary shuttle from Atami Station (just 40 minutes from Tokyo via Tokaido Shinkansen)."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild spring temperatures (7 to 16°C, moderate rain) bring emerging coastal greens, tranquil Izusan Shrine walks, and fresh spring Sagami Bay seafood.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Historic Izusan Shrine—sacred to Minamoto no Yoritomo and Hojo Masako—sits just minutes uphill in fresh spring air, while Dining Mutsuki transitions to spring bamboo shoots and local sea bream.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Izusan Shrine Historic Forest Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit the ancient hilltop shrine famed for matchmaking and sweeping Sagami Bay panoramas."
+        },
+        {
+          "title": "Complimentary Terrace Lounge Drinks",
+          "scope": "on-property",
+          "detail": "Unwind overlooking the bay with complimentary wine, local beers, and seasonal snacks."
+        }
+      ],
+      "insiderTip": "Request an early 5:00 PM or 5:30 PM dinner seating at Dining Mutsuki to watch twilight fade over Sagami Bay during your first courses."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant spring days (11 to 20°C, moderate rain) pair blooming Somei Yoshino sakura at Atami Castle with two spring Atami Sea Fireworks nights.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Somei Yoshino cherry trees bloom around Atami Castle in early April, followed by two spring Atami Sea Fireworks displays on April 18 and April 29, 2027.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Spring Sea Fireworks Festival",
+          "startDate": "2027-04-18",
+          "endDate": "2027-04-18",
+          "note": "20-minute spring fireworks over Atami Bay (8:20–8:40 PM), 10 minutes away."
+        },
+        {
+          "title": "Atami Spring Sea Fireworks Festival (Showa Day)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-04-29",
+          "note": "Holiday-evening fireworks display over Atami Bay (8:20–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Akao Forest Coastal Rose & Herb Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit the cliffside botanical gardens and Kengo Kuma's Coeda House café overlooking the sea."
+        },
+        {
+          "title": "Spring Kaiseki & Clay-Pot Rice Breakfast",
+          "scope": "on-property",
+          "detail": "Savor Izusan Karaku's signature original rice blend cooked in a traditional pot with coastal accompaniments."
+        }
+      ],
+      "insiderTip": "Book April fireworks dates (April 18 and 29) months in advance, as Atami ryokans sell out quickly on show nights."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy coastal weather (16 to 24°C, moderate rain) brings peak spring roses at Akao Forest and May 23 sea fireworks once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Akao Forest's 4,000 coastal roses reach peak bloom in mid-May, while Atami Bay launches its late-spring fireworks on May 23, 2027.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Spring Sea Fireworks Festival",
+          "startDate": "2027-05-23",
+          "endDate": "2027-05-23",
+          "note": "20-minute fireworks over Atami Bay (8:20–8:40 PM), 10 minutes south."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Rose Season at Akao Forest",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 13 themed cliffside gardens bursting with fragrant spring roses above Sagami Bay."
+        },
+        {
+          "title": "Infinity-Style Communal Onsen Soak",
+          "scope": "on-property",
+          "detail": "Swim-gaze out over the Pacific horizon from the hotel's sleek open-air communal bath."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Atami's coastal roads gridlock; mid-to-late May weekdays are serene."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (19 to 26°C, high rain) obscure Sagami Bay views, though blooming purple jacarandas and June 6 fireworks brighten the coast.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Atami's seaside Jacaranda Promenade blooms vivid purple in June, and Atami Bay hosts an early-summer fireworks show on June 6, 2027.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Early-Summer Sea Fireworks Festival",
+          "startDate": "2027-06-06",
+          "endDate": "2027-06-06",
+          "note": "20-minute fireworks over Atami Bay (8:20–8:40 PM), proceeding rain or shine."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Private Balcony Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Listen to steady rain over Sagami Bay from your covered open-air hot spring bath."
+        },
+        {
+          "title": "MOA Museum of Art Indoor Visit",
+          "scope": "nearby-cultural",
+          "detail": "Spend a rainy afternoon indoors admiring Japanese art and the kaleidoscopic atrium 5 minutes away."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy is ideal for booking a high-floor Ocean View Suite at softer shoulder rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "High heat and humidity (23 to 30°C, high rain) make midday hillside walking muggy, though two summer fireworks nights (July 19 & 25) bring lively coastal energy.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Atami Sun Beach opens for summer swimming and Atami Bay hosts 25-minute summer fireworks on July 19 and July 25, 2027 (starting at 8:15 PM).",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Summer Sea Fireworks Festival",
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-19",
+          "note": "25-minute holiday-evening fireworks over Atami Bay (8:15–8:40 PM)."
+        },
+        {
+          "title": "Atami Summer Sea Fireworks Festival",
+          "startDate": "2027-07-25",
+          "endDate": "2027-07-25",
+          "note": "25-minute summer fireworks over Atami Bay (8:15–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chilled Summer Kaiseki at Dining Mutsuki",
+          "scope": "on-property",
+          "detail": "Cool down with seasonal Izu seafood, chilled broths, and crisp Shizuoka white wines."
+        },
+        {
+          "title": "Atami Summer Fireworks Evening",
+          "scope": "nearby-cultural",
+          "detail": "Head down to Atami Bay on July 19 or 25 to watch the booming Niagara Falls finale."
+        }
+      ],
+      "insiderTip": "Keep balcony screens closed at dusk in July to prevent coastal insects from entering your suite."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Sweltering temperatures (24 to 31°C, high rain), peak domestic beach crowds, and typhoon risk reduce daytime comfort, despite four August fireworks nights.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Atami Bay launches four summer fireworks shows in August 2027 (Aug 5, 15, 18, and 24), while Izusan's quiet hillside stays blissfully removed from downtown Sun Beach crowds.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Summer Sea Fireworks (Aug 5 & 15)",
+          "startDate": "2027-08-05",
+          "endDate": "2027-08-15",
+          "note": "25-minute summer fireworks over Atami Bay on August 5 and August 15 (8:15–8:40 PM)."
+        },
+        {
+          "title": "Atami Summer Sea Fireworks (Aug 18 & 24)",
+          "startDate": "2027-08-18",
+          "endDate": "2027-08-24",
+          "note": "25-minute summer fireworks over Atami Bay on August 18 and August 24 (8:15–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Midnight Private Balcony Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak after dark when ocean breezes cool the Izusan hillside."
+        },
+        {
+          "title": "Complimentary Lounge Chilled Drinks",
+          "scope": "on-property",
+          "detail": "Stay cool indoors enjoying chilled local craft beers and snacks overlooking the bay."
+        }
+      ],
+      "insiderTip": "Take the Shinkansen to Atami Station in August to avoid severe summer highway traffic along the Izu coast."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak typhoon season brings heavy rain risk and lingering coastal warmth (20 to 27°C, high rain), though September 20 fireworks and early-autumn menus add appeal.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Dining Mutsuki transitions to its limited-time autumn menu featuring yuzu miso, monkfish liver, and ginkgo nuts, while Atami Bay hosts autumn fireworks on September 20, 2027.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Autumn Sea Fireworks Festival",
+          "startDate": "2027-09-20",
+          "endDate": "2027-09-20",
+          "note": "20-minute holiday-evening fireworks over Atami Bay (8:20–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki at Dining Mutsuki",
+          "scope": "on-property",
+          "detail": "Savor Head Chef Ishizuka's autumn Izusan menu pairing sea and mountain harvests."
+        },
+        {
+          "title": "Kiunkaku Historic Villa Rainy-Day Tour",
+          "scope": "nearby-cultural",
+          "detail": "Explore Atami's 1919 Taisho-era architectural gem 10 minutes away."
+        }
+      ],
+      "insiderTip": "Monitor typhoon advisories 48 hours ahead, as Tokaido Shinkansen services can adjust during severe storms."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny coastal autumn days (15 to 22°C, moderate rain) combine peak autumn gastronomy at Mutsuki with two October fireworks nights and ideal onsen weather.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine, peak autumn menus at Dining Mutsuki, and two Atami Sea Fireworks nights (October 3 and October 24, 2027) make October a standout coastal month.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Autumn Sea Fireworks Festival (Oct 3)",
+          "startDate": "2027-10-03",
+          "endDate": "2027-10-03",
+          "note": "20-minute autumn fireworks over Atami Bay (8:20–8:40 PM)."
+        },
+        {
+          "title": "Atami Autumn Sea Fireworks Festival (Oct 24)",
+          "startDate": "2027-10-24",
+          "endDate": "2027-10-24",
+          "note": "20-minute autumn fireworks over Atami Bay (8:20–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Mutsuki Kaiseki & Sake",
+          "scope": "on-property",
+          "detail": "Indulge in autumn Sagami Bay seafood and mountain delicacies overlooking the dusk bay."
+        },
+        {
+          "title": "October Sea Fireworks & Evening Onsen",
+          "scope": "nearby-cultural",
+          "detail": "Watch October 3 or 24 fireworks before returning to a steaming private balcony soak."
+        }
+      ],
+      "insiderTip": "October offers the finest balance of warm open-air bathing, fireworks, and uncrowded hillside strolling."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 18°C, low rain) deliver late-turning crimson maples at Atami Plum Garden, November 7 fireworks, and crisp Sagami Bay panoramas.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Atami Plum Garden's 380 maple trees turn blazing crimson in mid-to-late November (billed as Japan's latest autumn foliage), complemented by Atami Sea Fireworks on November 7, 2027.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Autumn Sea Fireworks Festival",
+          "startDate": "2027-11-07",
+          "endDate": "2027-11-07",
+          "note": "20-minute crisp autumn fireworks over Atami Bay (8:20–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Atami Plum Garden Illuminated Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath 380 glowing red maple trees during the annual Momiji Festival."
+        },
+        {
+          "title": "Crisp Morning Infinity Onsen Soak",
+          "scope": "on-property",
+          "detail": "Watch sunrise break over a crystal-clear Sagami Bay from the steaming open-air bath."
+        }
+      ],
+      "insiderTip": "Book mid-to-late November stays 3 months ahead to catch both the autumn foliage festival and Dining Mutsuki's seasonal menu transition."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny winter days (6 to 14°C, low rain) bring Atami's special Christmas Day Sea Fireworks (Dec 25, 2026) and the hotel's Christmas Moon Stay Package.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Atami Bay launches its romantic Christmas Day Sea Fireworks on December 25, 2026 (8:20–8:40 PM), while Atami Izusan Karaku offers its 2026-only Christmas Moon Stay Package with festive kaiseki at Dining Mutsuki.",
+      "oneTimeEvents": [
+        {
+          "title": "Atami Christmas Sea Fireworks Festival",
+          "startDate": "2027-12-25",
+          "endDate": "2027-12-25",
+          "note": "Special Christmas-night 20-minute fireworks over Atami Bay (8:20–8:40 PM)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Christmas Moon Stay & Festive Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate December with winter Sagami Bay delicacies and private open-air hot spring soaking."
+        },
+        {
+          "title": "Christmas Night Fireworks Over Atami Bay",
+          "scope": "nearby-cultural",
+          "detail": "Watch winter fireworks sparkle over the bay on December 25 under clear skies."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers crisp Sagami Bay clarity and calmer rates before December 25–January 3 holiday surcharges."
+    }
+  }
+}

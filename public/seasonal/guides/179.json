@@ -1,0 +1,562 @@
+{
+  "hotelId": 179,
+  "hotelName": "Raffles Hotel Le Royal",
+  "city": "Phnom Penh",
+  "country": "Cambodia",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+  ],
+  "avoidMonths": [
+    8,
+    9
+  ],
+  "annualOverview": "Opened in 1929 by famed Indochina architect Ernest Hébrard, One-MICHELIN-Key Raffles Hotel Le Royal is Phnom Penh's living colonial-Khmer grand dame—once hosting Jacqueline Kennedy, Charlie Chaplin, and André Malraux. Its 175 restored Heritage and State rooms frame twin frangipani courtyard pools, anchored by the legendary Elephant Bar (birthplace of the Femme Fatale Champagne cocktail), Restaurant Le Royal (serving authentic Cambodian Royal Palace recipes), and Le Phnom 1929 brasserie just minutes from the Royal Palace, Silver Pagoda, and Mekong riverfront.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, breezy 22–32°C weather makes walking Phnom Penh's golden Royal Palace, Art Deco Central Market, and Mekong promenade pure pleasure.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "January brings crisp dry mornings to Phnom Penh's tree-lined boulevards and frangipani-scented Raffles courtyards. Clear river breezes set the ideal stage for private sunset wooden-boat cruises past the Chaktomuk four-river confluence and unhurried afternoon tea at the Conservatory.",
+      "oneTimeEvents": [
+        {
+          "title": "Phnom Penh Dry-Season Architecture & Vann Molyvann Tours",
+          "startDate": "2027-01-05",
+          "endDate": "2027-01-31",
+          "note": "Guided architectural tours explore Cambodia's iconic 1960s New Khmer Modernism—from the National Sports Complex to Chaktomuk Hall."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Femme Fatale Cocktail & Heritage History Walk at Elephant Bar",
+          "scope": "on-property",
+          "detail": "Sip the 1967 Champagne-and-crème-de-fraise cocktail created for Jacqueline Kennedy beneath original hand-painted frescoes."
+        },
+        {
+          "title": "Royal Palace, Silver Pagoda & National Museum Private Historian",
+          "scope": "concierge-access",
+          "detail": "Explore the emerald-floor Silver Pagoda and the world's finest collection of pre-Angkorian sandstone sculpture in cool morning light."
+        },
+        {
+          "title": "Private Mekong & Silk Island (Koh Dach) Sunset Cruise",
+          "scope": "concierge-access",
+          "detail": "Board a teak riverboat to watch hand-loom golden silk weavers on Koh Dach before gliding past the lit Royal Palace at dusk."
+        }
+      ],
+      "insiderTip": "Book a State Room or Landmark Room in the original 1929 heritage wing for soaring ceilings, vintage claw-foot bathtubs, and shuttered balconies overlooking the twin courtyard pools."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cloudless dry days (23–34°C) combine lively Sino-Khmer Lunar New Year lion dances, Meak Bochea temple lanterns, and vibrant Bassac Lane nights.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February buzzes with festive spirit across Phnom Penh: red lanterns and drumming lion-dance troupes sweep through Daun Penh and Orussey Market for Lunar New Year, followed by quiet full-moon candlelight devotions at nearby Wat Phnom during Meak Bochea.",
+      "oneTimeEvents": [
+        {
+          "title": "Sino-Khmer Lunar New Year & Meak Bochea at Wat Phnom",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Vibrant lion dances in Daun Penh followed by full-moon Buddhist candlelight processions atop historic Wat Phnom hill."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Royal Khmer Palace Tasting Menu at Restaurant Le Royal",
+          "scope": "on-property",
+          "detail": "Experience Cambodia's only restaurant granted official Royal Palace heritage recipes, crafted with organic Kampot pepper and Tonle Sap fish."
+        },
+        {
+          "title": "New Khmer Architecture Private Cyclo & Historian Tour",
+          "scope": "concierge-access",
+          "detail": "Trace master architect Vann Molyvann's 1960s tropical modernist landmarks across Phnom Penh's quiet morning avenues."
+        },
+        {
+          "title": "Wat Phnom Dusk Candlelight Walk & Art Deco Central Market",
+          "scope": "nearby-cultural",
+          "detail": "Walk five minutes from Raffles to Phnom Penh's 1372 founding hill temple and Jean Desbois' soaring 1937 yellow Art Deco dome."
+        }
+      ],
+      "insiderTip": "Reserve a Friday or Saturday evening at Restaurant Le Royal and ask the sommelier for the heritage Khmer pairing flight alongside live classical khim dulcimer melodies."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warming 35°C dry afternoons call for morning heritage walks, chilled colonial verandahs, and Phnom Penh's thriving contemporary art galleries.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "March brings blazing blue skies and peak dry-season river clarity before April's heat peak. Structure your days like a 1930s diplomat: early-morning visits to the Royal Palace and Tuol Sleng Museum, midday respite by Raffles' palm-shaded twin lap pools, and lively twilight cocktails along Bassac Lane and Street 240.",
+      "oneTimeEvents": [
+        {
+          "title": "Phnom Penh Contemporary Art & Design Gallery Season",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Spring exhibitions open at Sa Sa Art Projects, Sosoro Money Museum, and Factory Phnom Penh's creative studios."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SOSORO Museum & French Quarter Heritage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step inside Phnom Penh's air-cooled, museum-grade 1908 colonial bank mansion tracing 2,000 years of Khmer coinage and trade."
+        },
+        {
+          "title": "Le Phnom 1929 Sunday Champagne Brunch",
+          "scope": "on-property",
+          "detail": "Indulge in Brittany oysters, foie gras, artisanal cheeses, and free-flow Champagne inside Raffles' sunlit Parisian brasserie."
+        },
+        {
+          "title": "Street 240 Artisan Boutiques & Bassac Lane Cocktail Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Browse Cambodian silk, hand-poured botanical candles, and tucked-away speakeasies once evening breezes cool the city."
+        }
+      ],
+      "insiderTip": "Book Raffles' iconic Le Phnom 1929 Sunday Brunch at least a week ahead—it's a cherished institution among Phnom Penh's diplomatic corps and visiting tastemakers."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cambodia's hottest month (36°C) brings a rare, eerily peaceful capital as residents travel home for Khmer New Year (Apr 14–16), leaving Wat Phnom festive and avenues serene.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 36,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "During Chaul Chnam Thmey (Khmer New Year), Phnom Penh performs a magical vanishing act: everyday traffic evaporates as locals return to ancestral provinces, while Wat Phnom hosts joyous traditional games, sand-stupa blessings, and musical parades right beside Raffles' serene gardens.",
+      "oneTimeEvents": [
+        {
+          "title": "Wat Phnom Sankranta (Phnom Penh Khmer New Year)",
+          "startDate": "2027-04-14",
+          "endDate": "2027-04-16",
+          "note": "Traditional folk dances, gilded New Year shrines, and fragrant water blessings at the historic hill temple steps from Raffles."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Traffic-Free Cyclo Ride Along Empty Riverfront Boulevards",
+          "scope": "concierge-access",
+          "detail": "Experience a once-a-year hushed Phnom Penh as Khmer New Year clears the avenues around the Royal Palace and Chaktomuk."
+        },
+        {
+          "title": "Khmer New Year Afternoon Tea at The Conservatory",
+          "scope": "on-property",
+          "detail": "Escape 36°C afternoons in chilled heritage elegance with tropical mango-and-pandan pastries and fine loose-leaf teas."
+        },
+        {
+          "title": "Evening Cooling Ritual at Raffles Spa",
+          "scope": "on-property",
+          "detail": "Refresh with chilled jade rollers, aloe-and-mint body wraps, and aromatic Khmer steam therapy."
+        }
+      ],
+      "insiderTip": "Because many local restaurants close April 13–17 for Khmer New Year, Raffles' three dining venues—Restaurant Le Royal, Le Phnom 1929, and Elephant Bar—become Phnom Penh's most reliable culinary sanctuary."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early tropical showers cool the boulevards, bringing Cambodia's ceremonial Royal Ploughing Ceremony (Preah Reach Pithi Chrot Preah Neangkol) and low-season tranquility.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "May welcomes two deeply symbolic royal and spiritual occasions in Phnom Penh: the centuries-old Royal Ploughing Ceremony presided over by the King—where sacred white oxen choose among rice, corn, beans, and wine to foretell the coming harvest—and serene candlelit Visak Bochea ceremonies across riverfront pagodas.",
+      "oneTimeEvents": [
+        {
+          "title": "Royal Ploughing Ceremony (Preah Reach Pithi Chrot Preah Neangkol)",
+          "startDate": "2027-05-24",
+          "endDate": "2027-05-24",
+          "note": "Ancient Brahmin-Khmer royal ritual held near the Royal Palace where sacred oxen predict the agricultural harvest."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Historical Walk with Raffles Resident Butler-Historian",
+          "scope": "on-property",
+          "detail": "Uncover nearly a century of royal banquets, war-correspondent tales, and 1929 architectural relics inside the hotel's private gallery."
+        },
+        {
+          "title": "Private Visit to Cambodia's Royal Ballet Rehearsal & Chaktomuk",
+          "scope": "concierge-access",
+          "detail": "Arrange curator insights into UNESCO-listed Royal Ballet classical gestures and contemporary Khmer dance companies."
+        },
+        {
+          "title": "Sunset Gin Tasting (150+ Gins) at Elephant Bar",
+          "scope": "on-property",
+          "detail": "Explore Asia's most celebrated colonial gin library—including Raffles' own small-batch spiced botanical gin—as warm rains mist the courtyard."
+        }
+      ],
+      "insiderTip": "Take advantage of May's quiet diplomatic-calendar lulls to score coveted Personality Suites (named after Jacqueline Kennedy, Somerset Maugham, and Charles de Gaulle) at gentler shoulder rates."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Brief afternoon downpours keep mornings bright and frangipani gardens fragrant, ideal for museum immersion, silk shopping, and unhurried culinary exploration.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "June settles Phnom Penh into an atmospheric, painterly cadence: luminous mornings invite visits to the National Museum's terracotta courtyard and Russian Market's vintage treasures, while predictable late-afternoon cloudbursts turn Elephant Bar's leather armchairs and Raffles' twin pools into pure Indochine romance.",
+      "oneTimeEvents": [
+        {
+          "title": "Queen Mother's Birthday Royal Illuminations",
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-18",
+          "note": "Monumental illuminated portraits and festive riverfront lights brighten Independence Monument and Norodom Boulevard."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tuol Sleng (S-21) & Choeung Ek Respectful Historical Immersion",
+          "scope": "concierge-access",
+          "detail": "Engage a deeply knowledgeable Cambodian historian for a thoughtful morning reflection on modern Cambodia's resilience and renewal."
+        },
+        {
+          "title": "Private Khmer Culinary & Kampot-Pepper Tasting Class",
+          "scope": "on-property",
+          "detail": "Master fragrant fish amok and lotus-seed desserts with Raffles' culinary brigade before lunch at Le Royal."
+        },
+        {
+          "title": "Rainy-Afternoon Botanical Spa & Steam Sanctuary",
+          "scope": "on-property",
+          "detail": "Pair warm Cambodian jasmine-rice compresses with traditional Khmer pressure-point bodywork."
+        }
+      ],
+      "insiderTip": "Request a late-afternoon private tuk-tuk via Raffles' concierge to reach Factory Phnom Penh or Bassac Lane dry and relaxed right after the brief 4 PM shower passes."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Lush rain-freshened avenues, rising Mekong tides, and Phnom Penh's thriving fine-dining & craft-distillery scene make July rewarding indoors and out.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "In July, the Mekong swells majestically beside Sisowath Quay as Phnom Penh's creative renaissance shines indoors—from contemporary Khmer tasting menus at Kravanh and Malis to small-batch Cambodian botanical gin distilleries and private heritage art collections.",
+      "oneTimeEvents": [
+        {
+          "title": "Chol Vassa Monastic Offerings at Wat Ounalom",
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-19",
+          "note": "Cambodia's headquarters of the Mohanikay Buddhist order hosts serene candlelit offerings and chanting steps from the riverfront."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Tour of Cambodia's First Craft Botanical Distillery",
+          "scope": "concierge-access",
+          "detail": "Taste small-batch spirits infused with wild Kampot pepper, galangal, and kaffir lime at Mawsim's Phnom Penh distillery."
+        },
+        {
+          "title": "Wat Ounalom & National Museum Monsoon-Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Phnom Penh's 1443 founding monastery and serene lotus-pond museum galleries while skies stay clear."
+        },
+        {
+          "title": "Elephant Bar Jazz & Classic Colonial Cocktail Evenings",
+          "scope": "on-property",
+          "detail": "Settle into dark-wood heritage booths for live piano and rare vintage spirits as monsoon thunder rolls softly outside."
+        }
+      ],
+      "insiderTip": "Ask the concierge to pair an afternoon at the National Museum with dinner at Master Chef Luu Meng's Malis—just a 10-minute ride from Raffles."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy late-summer showers swell the Mekong and Tonle Sap confluence, making Raffles' historic salons, spa, and fine dining the star of a slow-paced stay.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "August brings dramatic tropical storms sweeping across the Chaktomuk confluence, yet mornings frequently break clear and golden. It is an intimate, atmospheric time to savor Raffles Le Royal's historic slow-luxury rhythm—long breakfasts in the courtyard, private Khmer art studio visits, and candlelit royal feasts.",
+      "oneTimeEvents": [
+        {
+          "title": "Mekong High-Water Confluence & Silk Island Green Season",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "Surging Mekong currents visibly push northward up the Tonle Sap River right before Phnom Penh's Royal Palace promenade."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Visit to Cambodian Living Arts & Contemporary Studios",
+          "scope": "concierge-access",
+          "detail": "Meet painters, ceramicists, and classical musicians shaping Phnom Penh's post-war cultural renaissance."
+        },
+        {
+          "title": "Grand Heritage Afternoon Tea & Sparkling Wine",
+          "scope": "on-property",
+          "detail": "Wait out afternoon cloudbursts in the Conservatory over warm scones, Khmer spiced chocolates, and vintage Champagne."
+        },
+        {
+          "title": "Two-Hour Royal Khmer Restoration Ritual at Raffles Spa",
+          "scope": "on-property",
+          "detail": "Rejuvenate with herbal steam, volcanic stone therapy, and organic Cambodian sesame-oil massage."
+        }
+      ],
+      "insiderTip": "Always carry a compact umbrella after 2 PM and schedule riverfront walking tours before 10:30 AM when skies are consistently brightest."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak monsoon rain meets Cambodia's deeply spiritual Pchum Ben (Ancestors' Day), offering rare insight into Phnom Penh's quiet, prayer-filled pagodas.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "September is Phnom Penh's wettest month, yet late September delivers a profoundly moving cultural window: during Pchum Ben, the capital quiets down as families gather at dawn inside Wat Langka and Wat Botum dressed in crisp white to honor seven generations of ancestors with sticky-rice dumplings and lotus blossoms.",
+      "oneTimeEvents": [
+        {
+          "title": "Pchum Ben (Ancestors' Day) Dawn Offerings at Wat Langka",
+          "startDate": "2027-09-29",
+          "endDate": "2027-10-01",
+          "note": "Solemn pre-dawn chanting, incense, and ancestral offerings at Phnom Penh's historic riverside monasteries."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Respectful Pchum Ben Dawn Pagoda Visit with Cultural Host",
+          "scope": "concierge-access",
+          "detail": "Observe traditional Bay Ben ancestral rituals at Wat Langka before returning to Raffles for warm Khmer noodle soup."
+        },
+        {
+          "title": "Private Gallery Crawl Along Street 178 ('Art Street')",
+          "scope": "nearby-cultural",
+          "detail": "Duck out of showers into traditional lacquerware, bronze-casting, and fine-art studios flanking the National Museum."
+        },
+        {
+          "title": "Chef's Seasonal Royal Khmer Dinner at Restaurant Le Royal",
+          "scope": "on-property",
+          "detail": "Savor Pchum Ben seasonal specialties including banana-leaf sticky-rice cakes alongside elevated royal curries."
+        }
+      ],
+      "insiderTip": "Expect heavy downpours in late afternoon—use Raffles' private chauffeur fleet for cross-town transfers so flooded side streets never dampen your evening."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Showers ease sharply by late October as the Mekong swells to majestic height and King Father Memorial & Coronation Day light up the Royal Palace.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October marks Phnom Penh's energizing pivot toward dry season. Royal commemorative holidays (including King Norodom Sihamoni's Coronation Day on October 29) illuminate the Royal Palace and riverside esplanade with fireworks and floral garlands, while evening rooftops reopen for breezy Mekong sunsets.",
+      "oneTimeEvents": [
+        {
+          "title": "Coronation Day of King Norodom Sihamoni & Royal Fireworks",
+          "startDate": "2027-10-29",
+          "endDate": "2027-10-29",
+          "note": "Evening fireworks burst over the Mekong confluence directly opposite the illuminated Royal Palace."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chaktomuk Riverfront Fireworks Cruise (Coronation Day)",
+          "scope": "concierge-access",
+          "detail": "Watch royal celebrations reflect across the wide Mekong from a private teak sunset boat."
+        },
+        {
+          "title": "Private Curator Tour of Independence Monument & Royal Quarter",
+          "scope": "nearby-cultural",
+          "detail": "Admire Vann Molyvann's lotus-stupa monument glowing amber against clearing October dusk clouds."
+        },
+        {
+          "title": "Poolside Colonial Grill & Champagne Evening",
+          "scope": "on-property",
+          "detail": "Dine beside Raffles' lantern-lit frangipani pools on grilled Mekong giant prawns and Kampot green peppercorns."
+        }
+      ],
+      "insiderTip": "Late October brings dramatic golden sunsets over the Mekong before November's Water Festival surge—book Heritage Suites early if planning to stay into November."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry breezes return alongside Cambodia's single greatest national spectacle: Phnom Penh's colossal Bon Om Touk Water Festival dragon-boat races right on the Mekong.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "November belongs unmistakably to Phnom Penh. During three electric days of Bon Om Touk (Water Festival), over 300 hand-carved 70-paddler royal racing boats from every Cambodian province thunder down the Tonle Sap–Mekong confluence before the King's floating pavilion, followed by towering illuminated floats, fireworks, and crisp Independence Day pageantry (Nov 9).",
+      "oneTimeEvents": [
+        {
+          "title": "Cambodia Independence Day Ceremony",
+          "startDate": "2027-11-09",
+          "endDate": "2027-11-09",
+          "note": "Royal flame-lighting ceremony at Independence Monument with floral parades and evening lights."
+        },
+        {
+          "title": "Bon Om Touk (Phnom Penh Grand Water Festival)",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-15",
+          "note": "Cambodia's largest festival: 300+ gilded racing boats, 20,000+ paddlers, illuminated Mekong floats, and nightly fireworks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Concierge Riverfront Terrace Viewing for Bon Om Touk Races",
+          "scope": "concierge-access",
+          "detail": "Watch 70-oar gilded racing skiffs clash on the Mekong from an elevated riverfront balcony far above the million-strong shoreline crowd."
+        },
+        {
+          "title": "Evening Illuminated Boat Float & Fireworks Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Witness towering neon-and-lantern ministry floats drifting down the Chaktomuk confluence under crisp November stars."
+        },
+        {
+          "title": "Retreat to Raffles' Quiet Frangipani Courtyard & Elephant Bar",
+          "scope": "on-property",
+          "detail": "Step back from the exhilarating festival roar into 1929 serenity for chilled Champagne and royal Khmer delicacies."
+        }
+      ],
+      "insiderTip": "Road closures sweep Sisowath Quay during Bon Om Touk—Raffles' Daun Penh location is close enough to walk straight to the riverfront races while staying peacefully insulated from street noise."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool 21°C dry evenings and radiant winter sunshine pair effortlessly with Raffles' historic Christmas courtyard traditions and Phnom Penh's liveliest arts season.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December brings out Raffles Hotel Le Royal's finest heritage magic: soaring colonial verandahs glow with warm gold festive lights, cool 21°C nights invite starlit Champagne dinners beside the twin courtyard pools, and the capital's music festivals, craft fairs, and Mekong riverfront cruises buzz in peak dry-season comfort.",
+      "oneTimeEvents": [
+        {
+          "title": "Raffles Festive Tree Lighting & New Year's Eve Courtyard Gala",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "Choral carols in the historic lobby, festive afternoon teas, and Phnom Penh's most glamorous black-tie New Year's Eve celebration."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Mekong Sunset Champagne Cruise on Classic Wooden Boat",
+          "scope": "concierge-access",
+          "detail": "Toast cool 24°C twilight skies gliding past the Royal Palace and floating fishing villages as dry-season air turns gold."
+        },
+        {
+          "title": "Festive Royal Khmer & French Tasting at Restaurant Le Royal",
+          "scope": "on-property",
+          "detail": "Celebrate the season with Champagne pairings, black truffle French classics, and heirloom Cambodian royal dishes."
+        },
+        {
+          "title": "Full-Day Oudong Former Royal Capital & Silversmith Village Trip",
+          "scope": "concierge-access",
+          "detail": "Climb the stupa-crowned hills of Cambodia's 17th-century capital and visit Kampong Luong master silversmiths in crisp winter sun."
+        }
+      ],
+      "insiderTip": "Pair a 2-night stay at Raffles Hotel Le Royal with Amansara in Siem Reap or Six Senses Krabey Island—direct 45-minute flights or private transfers link all three seamlessly in December."
+    }
+  }
+}

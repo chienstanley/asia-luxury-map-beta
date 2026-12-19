@@ -1,0 +1,525 @@
+{
+  "hotelId": 23,
+  "hotelName": "東京新大谷飯店 禪 (Hotel New Otani Tokyo Executive House Zen)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "佔據東京新大谷飯店本館11至12樓，榮獲富比士五星殊榮的87間客房精品秘境「東京新大谷飯店 禪（Hotel New Otani Tokyo Executive House Zen）」，將全景 ZEN LOUNGE 每日六場餐飲時段、免費使用黃金水療中心（Golden Spa）與館內36間餐飲空間（含東京銀塔餐廳 Tour d'Argent Tokyo 與久兵衛 Kyubey）相融合；擁有400年歷史、佔地約4萬平方公尺的日式庭園在春櫻、五月玫瑰與深秋紅葉時最盛，乾燥冬日則可眺望富士山。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來 ZEN LOUNGE 清晰富士山視野、茶道體驗與草莓甜品，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "ZEN LOUNGE 於2027年1月20日至21日推出專屬茶道體驗，並供應每日六場餐飲（含巴黎艾爾美可頌 Pierre Hermé Paris 與 PATISSERIE SATSUKI「Sweet Joys of Amaou Strawberries」博多甘王草莓系列，展期至3月31日）。",
+      "oneTimeEvents": [
+        {
+          "title": "ZEN LOUNGE 茶道體驗 (Tea Ceremony in the ZEN LOUNGE)",
+          "startDate": "2027-01-20",
+          "endDate": "2027-01-21",
+          "note": "於館內舉辦、僅限行政樓層「禪」住客參與的傳統抹茶茶道。"
+        },
+        {
+          "title": "博多甘王草莓饗宴 (Sweet Joys of Amaou Strawberries)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "於 PATISSERIE SATSUKI 與各酒廊推出的季節甘王草莓糕點與無酒精特調。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ZEN LOUNGE 每日六場餐飲時段",
+          "scope": "on-property",
+          "detail": "俯瞰富士山與日式庭園，享用早餐、下午茶、開胃小點與晚間巧克力。"
+        },
+        {
+          "title": "新大谷黃金水療中心泳池與桑拿",
+          "scope": "on-property",
+          "detail": "享會員俱樂部等級的免費設施使用，於加溫室內泳池暢遊並體驗桑拿與健身房。"
+        },
+        {
+          "title": "東京銀塔餐廳 (Tour d'Argent Tokyo) 經典法式晚宴",
+          "scope": "on-property",
+          "detail": "於全球唯一姐妹店中，品味傳承自1582年巴黎的鴨料理與美酒。"
+        }
+      ],
+      "insiderTip": "冬季若想欣賞瀑布、錦鯉池、日式庭園與遠方富士山景致，可優先挑選12樓面向日式庭園的豪華客房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度、甘王草莓甜品與 ZEN LOUNGE 茶道體驗。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "ZEN LOUNGE 二月茶道訂於2027年2月8日至9日舉行，下方400年日式庭園亦見早開梅花，PATISSERIE SATSUKI 新超級甘王草莓蛋糕亦處於美味期。",
+      "oneTimeEvents": [
+        {
+          "title": "ZEN LOUNGE 茶道體驗 (Tea Ceremony in the ZEN LOUNGE)",
+          "startDate": "2027-02-08",
+          "endDate": "2027-02-09",
+          "note": "於11樓全景 ZEN LOUNGE 舉行的傳統茶道體驗。"
+        },
+        {
+          "title": "博多甘王草莓饗宴 (Sweet Joys of Amaou Strawberries)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "季節甘王草莓甜點與特調企劃。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "久兵衛（本館）江戶前壽司割烹",
+          "scope": "on-property",
+          "detail": "免去外出奔波，於館內品味銀座名店壽司工藝。"
+        },
+        {
+          "title": "日式庭園晨間賞梅散步",
+          "scope": "on-property",
+          "detail": "於冬日陽光下漫步於歷史武士宅邸庭園後，再享用早餐。"
+        }
+      ],
+      "insiderTip": "二月訂房較為從容，若想於俯瞰庭園的包廂享用鐵板燒可提早洽詢石心亭（Sekishin-tei）。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓日式庭園19個品種櫻花與相鄰弁慶濠於三月下旬綻放。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "ZEN LOUNGE 春季茶道訂於2027年3月15日至16日舉行，恰逢點燈的4萬平方公尺日式庭園與鄰近紀尾井町早中開櫻花陸續綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "ZEN LOUNGE 茶道體驗 (Tea Ceremony in the ZEN LOUNGE)",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-16",
+          "note": "僅限行政樓層「禪」住客參與的春季茶道。"
+        },
+        {
+          "title": "博多甘王草莓饗宴 (Sweet Joys of Amaou Strawberries)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "甘王草莓糕點系列最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日式庭園夜間點燈賞櫻散步",
+          "scope": "on-property",
+          "detail": "漫步於錦鯉池與朱紅太鼓橋旁，欣賞點燈櫻花。"
+        },
+        {
+          "title": "Garden Lounge 賞櫻景致下午茶",
+          "scope": "on-property",
+          "detail": "隔著大片落地窗俯瞰花開武士庭園，享用季節甜品。"
+        }
+      ],
+      "insiderTip": "全館僅設87間客房，三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來4萬平方公尺日式庭園與相鄰赤坂迎賓館櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬日式庭園瀑布與池畔花瓣飄落，庭園內「なだ万本店 山茶花莊」亦於靜謐亭閣中呈獻春旬懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約12分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "なだ万本店 山茶花莊懷石料理",
+          "scope": "on-property",
+          "detail": "於花木環繞的庭園亭閣中，品味春筍與春旬真鯛。"
+        },
+        {
+          "title": "赤坂迎賓館散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約8分鐘，於春意庭園中走訪新巴洛克風格迎賓館。"
+        }
+      ],
+      "insiderTip": "可透過客房專線聯絡專屬禮賓團隊，協助安排庭園景觀餐廳席位。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後迎來約30,000平方公尺紅玫瑰園盛開。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "五月中旬屋頂「紅玫瑰園（Red Rose Garden）」32個品種、約30,000株深紅玫瑰進入盛花期，花香馥郁，住客可從容漫步。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約12分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "紅玫瑰園盛花散步",
+          "scope": "on-property",
+          "detail": "於約30,000株香氣玫瑰間漫步，眺望紀尾井町綠意。"
+        },
+        {
+          "title": "VIEW & DINING THE SKY 360° 全景自助餐",
+          "scope": "on-property",
+          "detail": "於17樓高空享用現製壽司、天婦羅與招牌烤牛肉。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享玫瑰花期與從容的 ZEN LOUNGE 午後。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響庭園散步，但館內36間餐飲與購物商場讓雨天移動便利。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "雨滴落入日式庭園青苔石階與紅橋，館內購物廊、藝廊與36間餐飲空間則免去外出淋雨。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨日黃金水療中心與桑拿巡禮",
+          "scope": "on-property",
+          "detail": "於六月霧氣午後，在室內泳池與會員專屬桑拿中放鬆。"
+        },
+        {
+          "title": "房內下午茶服務",
+          "scope": "on-property",
+          "detail": "點用行政樓層「禪」專屬房內下午茶，俯瞰雨中庭園。"
+        }
+      ],
+      "insiderTip": "六月人潮較少，適合從容享受 ZEN LOUNGE 每日六場餐飲時段。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但夏季戶外庭園泳池（Garden Pool）與夜間泳池（Night Pool）開放。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月中旬起新大谷戶外庭園泳池開放，並於晚間搭配 DJ 燈光推出夜間泳池時段，呈現市中心度假氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "戶外庭園泳池與夜間泳池",
+          "scope": "on-property",
+          "detail": "於東京知名戶外泳池消暑，日落後亦可體驗燈光與 DJ 氛圍。"
+        },
+        {
+          "title": "Trader Vic's Tokyo 調酒",
+          "scope": "on-property",
+          "detail": "於室內享用經典調酒與木火燒烤料理。"
+        }
+      ],
+      "insiderTip": "行政樓層「禪」住客於使用戶外庭園泳池與池畔小屋時，可留意專屬禮遇與預約規定。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "25～33°C暑氣、泳池家庭人潮與颱風潛勢讓八月較為熱鬧，11樓 ZEN LOUNGE 則維持安靜。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "戶外庭園泳池與夜間泳池處於暑假高峰，11樓 ZEN LOUNGE 則提供涼爽安靜的休憩空間。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ZEN LOUNGE 全日冰涼香檳靜休",
+          "scope": "on-property",
+          "detail": "於11樓酒廊享用每日六場餐飲，避開午後高溫。"
+        },
+        {
+          "title": "Bar Capri 經典調酒",
+          "scope": "on-property",
+          "detail": "日落後於歷史壁畫氛圍中品嚐冰涼馬丁尼。"
+        }
+      ],
+      "insiderTip": "八月盂蘭盆節期間若計畫使用庭園泳池小屋，建議提前數週預約。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但秋季甜品與美術館特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "暑氣漸退後，PATISSERIE SATSUKI 推出新超級蒙布朗（Super Mont Blanc）栗子蛋糕，大觀苑亦呈獻中秋粵菜。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約12分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SATSUKI 新超級蒙布朗品嚐",
+          "scope": "on-property",
+          "detail": "以新收穫和栗打造的季節經典栗子蛋糕。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約12分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "鄰近赤坂見附站與永田町站（步行約3分鐘），九月遇陣雨時搭地鐵較為便利。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣迎來約30,000株紅玫瑰園秋季二次開花，紀尾井町散步亦十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月中旬至下旬紅玫瑰園迎來秋季二次開花，香氣更顯濃郁，千羽鶴與なだ万亦推出松茸旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "紅玫瑰園秋季晨間散步",
+          "scope": "on-property",
+          "detail": "於約20°C秋陽下漫步於約30,000株秋玫瑰間。"
+        },
+        {
+          "title": "千羽鶴秋季松茸懷石",
+          "scope": "on-property",
+          "detail": "俯瞰武士庭園，品味當令日式旬味與松茸。"
+        }
+      ],
+      "insiderTip": "十月為外交與休閒旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日讓4萬平方公尺日式庭園染上紅楓，並迎來鳥取松葉蟹菜色。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月日式庭園逾百株楓樹染上紅黃秋色並伴隨夜間點燈，館內日式餐廳亦推出鳥取松葉蟹季節菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日式庭園夜間紅葉點燈散步",
+          "scope": "on-property",
+          "detail": "晚餐後沿著石徑漫步，欣賞紅楓倒映於池面。"
+        },
+        {
+          "title": "明治神宮外苑金黃銀杏行程",
+          "scope": "nearby-cultural",
+          "detail": "往西搭計程車約5分鐘，於十一月晴空下走訪銀杏大道。"
+        }
+      ],
+      "insiderTip": "十一月若想俯瞰整座4萬平方公尺庭園秋色，可留意庭園景觀套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來 ZEN LOUNGE 茶道、鳥取松葉蟹、Bella Vista 聖誕晚宴與甘王草莓甜品。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "2026年12月14日至15日 ZEN LOUNGE 舉行茶道，鳥取松葉蟹供應至12月29日，12月19日至25日 Bella Vista 推出聖誕晚宴，12月1日起亦推出甘王草莓系列。",
+      "oneTimeEvents": [
+        {
+          "title": "ZEN LOUNGE 茶道體驗 (Tea Ceremony in the ZEN LOUNGE)",
+          "startDate": "2026-12-14",
+          "endDate": "2026-12-15",
+          "note": "僅限行政樓層「禪」住客參與的傳統茶道。"
+        },
+        {
+          "title": "Bella Vista 頂級聖誕晚宴 (Bella Vista's Premium Christmas Dinner)",
+          "startDate": "2027-12-19",
+          "endDate": "2027-12-25",
+          "note": "於40樓俯瞰東京燈火的西式節慶晚宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bella Vista 或東京銀塔餐廳節慶晚宴",
+          "scope": "on-property",
+          "detail": "以法式或高空西式套餐歡慶聖誕與年末。"
+        },
+        {
+          "title": "鳥取松葉蟹季節晚宴",
+          "scope": "on-property",
+          "detail": "十二月二十九日前於日式餐廳品味冬日松葉蟹。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶燈飾與茶道活動，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "hotelId": 1,
+  "hotelName": "東京安縵 (Aman Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "高踞大手町大廈之巔、俯瞰皇居御苑的東京安縵，隨著日本細膩的七十二候悄然流轉——從挑高大廳的當季花道藝術、漢方水療旅程，到 Arva 與 Musashi by Aman 依循旬味而生的美饌饗宴。春日的澄澈櫻色與秋日楓紅交織出極致和風韻致，而冬日乾燥晴朗的清晨，更能遠眺天際線彼端晶瑩剔透的富士山輪廓。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴朗的天氣（2°C–10°C，少雨）帶來東京一年中最清晰的富士山景致，新年過後的靜謐氛圍亦與冬季大相撲相得益彰。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "新年伊始，可前往明治神宮與神田明神進行「初詣」新春參拜，隨後於 Musashi by Aman 品嚐冬日草莓與鮮美豐腴的冷水域江戶前海鮮。飯店 33 樓大廳的黑色玄武岩水池映照著冬日清冽日光，而安縵水療中心（Aman Spa）溫潤的漢方療程與深邃日式風呂，則為旅人驅散乾冷寒意。",
+      "oneTimeEvents": [
+        {
+          "title": "大相撲一月場所（初場所）",
+          "startDate": "2027-01-10",
+          "endDate": "2027-01-24",
+          "note": "於兩國國技館舉行的為期十五日新年相撲錦標賽，預售票券極為搶手。"
+        },
+        {
+          "title": "源氏物語：宮廷的輝煌（The Tale of Genji: The Radiance of the Court）",
+          "startDate": "2027-01-19",
+          "endDate": "2027-03-14",
+          "note": "東京國立博物館特別展，展出國寶級《源氏物語繪卷》。"
+        },
+        {
+          "title": "皇室珍寶展（Treasures of the Imperial Household）",
+          "startDate": "2026-11-03",
+          "endDate": "2027-01-24",
+          "note": "鄰近皇居東御苑內三之丸尚藏館的盛大開幕特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Musashi by Aman 冬季無菜單料理（Omakase）",
+          "scope": "on-property",
+          "detail": "於僅設八席的檜木吧檯前，細品冬令極品黑鮪魚、松葉蟹，以及主廚武藏弘幸自家栽種的越光米。"
+        },
+        {
+          "title": "大相撲晨間幕後私密參訪",
+          "scope": "concierge-access",
+          "detail": "透過飯店禮賓部安排，私人參訪兩國相撲部屋（訓練場）與相撲博物館。"
+        },
+        {
+          "title": "神田明神「初詣」新春散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步至鄰近的神田明神參與東京傳統新年首次參拜，祈求好運並品嚐暖心甘酒。"
+        }
+      ],
+      "insiderTip": "預訂 38 樓面西的「御苑景觀套房」（Garden View Suite），即可坐擁毫無遮蔽的冬日富士山晴朗晨景與落日絕景；另請留意 La Pâtisserie by Aman Tokyo 於 1 月 1 日至 3 日公休。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3°C–11°C，少雨）提供人潮稀少的美術館體驗、梅林幽香與靜謐水療假期。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "早開的梅花為皇居東御苑與湯島天滿宮染上幽香，預告春意漸近。二月初淺草寺的「節分」撒豆驅邪儀式熱鬧非凡，而 The Lounge by Aman 則於挑高和紙屏風下，以盛產的日本草莓呈獻冬日限定下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "丸之內彩燈節 2026–2027（Marunouchi Illumination）",
+          "startDate": "2026-11-12",
+          "endDate": "2027-02-14",
+          "note": "距離大手町大廈僅幾步之遙的丸之內仲通，綴滿香檳金冬日燈飾。"
+        },
+        {
+          "title": "源氏物語：宮廷的輝煌（The Tale of Genji: The Radiance of the Court）",
+          "startDate": "2027-01-19",
+          "endDate": "2027-03-14",
+          "note": "東京國立博物館展出平安時代宮廷手稿、屏風與國寶繪卷。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Aman Spa 冬季季節療程",
+          "scope": "on-property",
+          "detail": "享受 120 分鐘漢方草本磨砂、溫熱風呂浸泡與深層修復按摩，隨後於 30 公尺天際泳池暢泳。"
+        },
+        {
+          "title": "套房內私人日式茶道體驗",
+          "scope": "concierge-access",
+          "detail": "於極簡優雅的套房內體驗私密茶道儀式，佐以季節和菓子與現刷抹茶。"
+        },
+        {
+          "title": "皇居東御苑賞梅漫步",
+          "scope": "nearby-cultural",
+          "detail": "自大手町大廈步行五分鐘，即可欣賞沿著古城牆綻放的五十餘種芬芳梅樹。"
+        }
+      ],
+      "insiderTip": "旺季預訂期間禮賓部回覆時間可能較長，建議至少於抵達前兩個月去信預訂 Musashi by Aman 及銀座頂級壽司吧檯席位。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和宜人的氣溫（6°C–14°C，適度降雨）讓早開櫻花與大型藝術博覽會、活力春季活動交相輝映。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬，千鳥淵護城河與皇居周邊迎來賞櫻季，東京安縵大廳亦以氣勢磅礴的櫻花枝枒花道相呼應。Arva 春季菜單以威尼斯料理手法演繹鮮嫩竹筍與山菜，The Lounge 則推出賞櫻主題下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 東京馬拉松（第 20 屆）",
+          "startDate": "2027-03-07",
+          "endDate": "2027-03-07",
+          "note": "終點設於東京車站附近的里程碑賽事，大手町與丸之內周邊將實施大規模交通管制。"
+        },
+        {
+          "title": "2027 東京藝術博覽會（Art Fair Tokyo 2027）",
+          "startDate": "2027-03-12",
+          "endDate": "2027-03-14",
+          "note": "日本首屈一指的古董至當代藝術博覽會，於東京國際論壇舉行；3 月 11 日為 VIP 預展。"
+        },
+        {
+          "title": "馬諦斯：黑白之詩（Matisse: The Poetry of Black and White）",
+          "startDate": "2027-03-20",
+          "endDate": "2027-07-19",
+          "note": "國立西洋美術館展出皮埃爾與塔納・馬諦斯基金會珍藏版畫。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Lounge by Aman 賞櫻下午茶",
+          "scope": "on-property",
+          "detail": "於俯瞰皇居樹冠的落地天際線窗畔，細品季節櫻花甜點與鹹點。"
+        },
+        {
+          "title": "東京藝術博覽會與丸之內畫廊精選導覽",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排東京藝術博覽會預展入場，以及日本橋工藝畫廊的私人預約導覽。"
+        },
+        {
+          "title": "千鳥淵清晨賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "避開日間人潮，於黎明時分漫步在櫻花垂覆的皇居西側護城河畔。"
+        }
+      ],
+      "insiderTip": "建議預訂 The Lounge by Aman 上午 11:00 首場時段，享受最寧靜的下午茶氛圍；另因東京馬拉松交管，3 月 7 日請避免於大手町周邊搭乘汽車接駁。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "舒適春暖（11°C–19°C，適度降雨）正值櫻花滿開、花吹雪紛飛與庭園最美時節。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初，皇居御苑與上野公園迎來櫻花極盛期與如夢似幻的「花吹雪」，月底則由根津神社艷麗的杜鵑花接棒。飯店一樓大手町之森的 The Café by Aman 掩映於嫩綠春色中，Arva 則獻上當令蛤蜊、白蘆筍與春鯛料理。",
+      "oneTimeEvents": [
+        {
+          "title": "馬諦斯：黑白之詩（Matisse: The Poetry of Black and White）",
+          "startDate": "2027-03-20",
+          "endDate": "2027-07-19",
+          "note": "於上野勒・柯比意設計的國立西洋美術館舉行之大型版畫展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Café by Aman 森畔午餐",
+          "scope": "on-property",
+          "detail": "置身地面層佔地 3,600 平方公尺的鬱鬱大手町之森，享用輕鬆優雅的法式季節套餐與甜點。"
+        },
+        {
+          "title": "私人匠師與和服工坊參訪",
+          "scope": "concierge-access",
+          "detail": "透過東京安縵專屬引薦，探訪歷史悠久的日本橋織品與傳統工藝工坊。"
+        },
+        {
+          "title": "根津神社文京杜鵑花祭",
+          "scope": "nearby-cultural",
+          "detail": "穿梭於東京最古老神社之一的朱紅鳥居與三千株盛開杜鵑花叢間。"
+        }
+      ],
+      "insiderTip": "四月房價與住房率皆達年度高峰，務必提前六至九個月預訂「御苑景觀套房」，並善用 Virtuoso 或合作夥伴禮遇以享每日早餐與水療折抵。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "黃金週過後微風和煦（15°C–23°C，適度降雨），帶來盎然新綠、盛大江戶祭典與五月大相撲。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "五月初黃金週結束後，東京步入「新綠」燦爛的時節。五月中旬，淺草三社祭與鄰近大手町的神田祭（隔年舉行）帶來熱血沸騰的神轎遊行；根津美術館庭園燕子花盛開，館內亦同步展出尾形光琳國寶《燕子花圖》屏風。",
+      "oneTimeEvents": [
+        {
+          "title": "大相撲五月場所（夏場所）",
+          "startDate": "2027-05-09",
+          "endDate": "2027-05-23",
+          "note": "於兩國國技館舉行的夏季相撲錦標賽；一般票券於 2027 年 4 月 10 日開賣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日落調酒佐古箏或三味線現場演奏",
+          "scope": "on-property",
+          "detail": "於 30 公尺和紙燈籠挑高中庭下方的 The Lounge by Aman，啜飲日本草本精釀調酒並聆賞傳統弦樂。"
+        },
+        {
+          "title": "兩國大相撲包廂席位之旅",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排兩國國技館午後幕內力士對決席位與相撲火鍋（Chankonabe）饗宴。"
+        },
+        {
+          "title": "神田祭遊行與根津美術館燕子花",
+          "scope": "nearby-cultural",
+          "detail": "親睹途經大手町的江戶時代盛大御神輿遊行，並於青山靜謐的美術館庭園欣賞盛開燕子花。"
+        }
+      ],
+      "insiderTip": "避開五月第一週（黃金週）的日本國內旅遊高峰；五月中下旬街道更顯從容、套房價格更親民，且氣候極為適合漫步探索。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和氣溫（19°C–26°C）遇上梅雨季陣雨（多雨），正適合在安縵雲端水療與室內避世空間享受靜謐時光。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月梅雨將東京庭園化為晶瑩剔透的舞台，白山神社的藍紫繡球花與皇居東御苑的菖蒲田爭奇鬥豔。六月中旬山王祭為東京都心帶來古典優雅的遊行，而東京安縵雲霧繚繞的高空景致與修復身心的漢方水療，則讓雨日午後化為極致奢華的享受。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "30 公尺玄武岩天際泳池與日式風呂",
+          "scope": "on-property",
+          "detail": "於雨水洗滌後的摩天大樓群上方、黑色花崗岩室內泳池暢泳，隨後浸泡於 Aman Spa 傳統石造熱湯與蒸氣室。"
+        },
+        {
+          "title": "雨日私人美術館與工藝導覽行程",
+          "scope": "concierge-access",
+          "detail": "搭乘專屬禮賓座車，從容往返銀座私人藝廊與三菱一號館美術館之間。"
+        },
+        {
+          "title": "皇居花菖蒲園賞花",
+          "scope": "nearby-cultural",
+          "detail": "於距離飯店僅數分鐘路程的煙雨二之丸庭園，欣賞 84 種日本花菖蒲盛開之美。"
+        }
+      ],
+      "insiderTip": "善用大手町大廈直通五條地鐵線與東京車站的地下連通道，即便梅雨傾盆，也能完全不淋雨輕鬆暢遊銀座與丸之內。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱盛夏（23°C–30°C，適度降雨）考驗日間體力，但璀璨花火與沁涼水療儀式仍犒賞著入夜後的探索者。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月中旬梅雨季結束後，高溫濕氣伴隨東京繽紛夏日傳統而來：靖國神社「御靈祭」三萬盞璀璨燈籠，以及七月下旬經典的隅田川花火大會。Aman Spa 亦切換至沁涼的「夏日旅程」（Summer Journey），以日本薄荷、檜木與魚腥草漢方茶舒緩暑氣疲勞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Aman Spa 沁涼夏日旅程",
+          "scope": "on-property",
+          "detail": "以「禊」（Misogi）淨水儀式、黑文字精油嗅吸、新鮮薄荷足浴及喚醒活力的身體按摩重煥身心。"
+        },
+        {
+          "title": "私人屋形船（Yakatabune）花火遊船",
+          "scope": "concierge-access",
+          "detail": "包下點綴燈籠的傳統晚宴遊船，於東京灣或隅田川上避開人潮、仰望夏日花火綻放。"
+        },
+        {
+          "title": "御靈祭夜間燈籠漫步",
+          "scope": "nearby-cultural",
+          "detail": "待日落氣溫轉涼後，漫步於鄰近靖國神社高聳燦爛的紙燈籠牆下。"
+        }
+      ],
+      "insiderTip": "建議將戶外觀光安排於上午 9:30 前或傍晚 6:00 後；若想坐擁東京晴空塔與夏日花火全景，可指定預訂面東的「東京套房」（Tokyo Suite）。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱潮濕（24°C–32°C，適度降雨）加上颱風風險，使八月最適合專注於室內奢華體驗與美食避暑之旅。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月是東京最悶熱的月份，期間點綴著盂蘭盆節、熱鬧的盆踊舞，以及八月中旬豪邁潑水的深川八幡祭。遠離炙熱街道的高空之上，東京安縵於 The Lounge 供應冰鎮水蜜桃與夏日帕菲，Arva 則獻上清爽白葡萄酒與濱海風格義大利美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Arva 夏日旬味晚餐",
+          "scope": "on-property",
+          "detail": "於璀璨夜景相伴下，品嚐主廚平木正和以盛夏鮮蔬搭配冰鎮 Franciacorta 氣泡酒的輕盈威尼斯風和食饗宴。"
+        },
+        {
+          "title": "銀座與日本橋夜間私人精釀調酒巡禮",
+          "scope": "concierge-access",
+          "detail": "由禮賓部代訂銀座最隱密、僅設六席的頂級酒吧席位，逃離濕熱夏夜。"
+        },
+        {
+          "title": "深川八幡祭與清澄庭園納涼",
+          "scope": "nearby-cultural",
+          "detail": "於門前仲町體驗江戶豪邁的潑水祭典，隨後前往鄰近清澄庭園的歷史池泉石景中尋覓林蔭。"
+        }
+      ],
+      "insiderTip": "午後常有雷陣雨且偶爾可能因颱風影響鐵路運行；建議以 Aman Spa 為核心規劃彈性室內行程，並預留至少半日盡情享受套房內的日式風呂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "殘暑與颱風季高峰降雨（21°C–27°C，多雨）逐漸退場，迎來秋季大相撲與豐收葡萄季。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月中旬宣告秋日美食季來臨，東京安縵採用山梨縣北杜市契作農場鮮採葡萄，推出備受讚譽的「麝香葡萄下午茶」與帕菲。兩國國技館舉辦九月大相撲錦標賽，而向島百花園等歷史名園則點亮傳統「月見」（賞月）雅集。",
+      "oneTimeEvents": [
+        {
+          "title": "大相撲九月場所（秋場所）",
+          "startDate": "2027-09-12",
+          "endDate": "2027-09-26",
+          "note": "於兩國國技館舉行的秋季相撲錦標賽；一般票券於 2027 年 8 月 7 日開賣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山梨縣麝香葡萄下午茶",
+          "scope": "on-property",
+          "detail": "於 The Lounge 及 The Café by Aman 品嚐鮮採麝香葡萄塔、帕菲與日本栗子蒙布朗。"
+        },
+        {
+          "title": "秋場所大相撲與兩國文化導覽",
+          "scope": "concierge-access",
+          "detail": "結合午後大相撲賽事席位與專人導覽，深入探索相撲部屋與江戶浮世繪歷史。"
+        },
+        {
+          "title": "濱離宮恩賜庭園賞月夜",
+          "scope": "nearby-cultural",
+          "detail": "當秋風吹拂歷史悠久的將軍庭園，於俯瞰東京灣的潮汐茶屋細品抹茶。"
+        }
+      ],
+      "insiderTip": "九月為颱風高峰期，請密切留意新幹線與航班動態；若想在高空坐擁雙面採光的壯闊觀雨景致，可選擇「全景套房」（Panorama Suite）。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒適晴朗的日子（15°C–22°C，適度降雨）點燃東京秋季藝術設計盛會與豐收美饌高峰。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十月是東京首屈一指的設計與美食之月，天高氣爽之餘，松茸、秋刀魚與秋松露紛紛登上 Arva 與 Musashi by Aman 餐桌。全城創意能量隨著 Designart Tokyo 與鄰近比谷的東京國際影展達到頂峰，飯店大廳亦陳設極具雕塑感的秋枝花道。",
+      "oneTimeEvents": [
+        {
+          "title": "米爾頓・艾弗里展（Milton Avery Exhibition at MOMAT）",
+          "startDate": "2027-10-09",
+          "endDate": "2028-01-30",
+          "note": "鄰近的東京國立近代美術館舉辦日本首次米爾頓・艾弗里大型回顧展。"
+        },
+        {
+          "title": "新客觀主義：1960–1970 年代藝術現場（New Objectivity: Art Scene of 1960–1970）",
+          "startDate": "2027-10-16",
+          "endDate": "2028-01-30",
+          "note": "鄰近京橋 Artizon 美術館展出戰後藝術與裝置藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Arva 秋季豐收品鑑菜單",
+          "scope": "on-property",
+          "detail": "沉醉於充滿大地氣息的義日秋季套餐，以威尼斯料理技法演繹當令野菇與栗子。"
+        },
+        {
+          "title": "丸之內與京橋私人策展人藝術漫步",
+          "scope": "concierge-access",
+          "detail": "由專業藝術史學者陪同，探訪 MOMAT、Artizon 美術館及京橋歷史古董街上的藝術商。"
+        },
+        {
+          "title": "神田古書祭",
+          "scope": "nearby-cultural",
+          "detail": "步行十五分鐘即可抵達神保町傳奇書店街，尋覓珍稀浮世繪版畫與日本古美術書籍。"
+        }
+      ],
+      "insiderTip": "十月極為適合步行往返大手町、銀座與日比谷之間；建議預約 Arva 早場早餐或套房內日式早餐，以便準時於上午 10:00 美術館開館時入場。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽明媚的天氣（10°C–17°C，少雨）帶來極致楓紅、金黃銀杏大道與璀璨冬日點燈。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "十一月為東京年度盛景加冕，火紅楓葉與金黃銀杏點亮明治神宮外苑、六義園，以及近在東京安縵腳下的皇居御苑。十一月中旬起更悄然轉入節慶氛圍，丸之內香檳金街道點燈與東京安縵史多倫麵包（Stollen）、冬日調酒及早鳥佳節菜單陸續登場。",
+      "oneTimeEvents": [
+        {
+          "title": "米爾頓・艾弗里展（Milton Avery Exhibition at MOMAT）",
+          "startDate": "2027-10-09",
+          "endDate": "2028-01-30",
+          "note": "皇居旁舉辦美國色彩主義畫家米爾頓・艾弗里日本首次回顧展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Lounge 秋楓轉冬節慶帕菲與茗茶",
+          "scope": "on-property",
+          "detail": "欣賞金色夕陽灑落染秋的皇居樹冠，同時品嚐季節帕菲與單一莊園日本茗茶。"
+        },
+        {
+          "title": "閉園後夜間賞楓與庭園沉浸體驗",
+          "scope": "concierge-access",
+          "detail": "安排專屬座車於夜間造訪六義園點燈楓林，並搭配私人懷石料理晚宴。"
+        },
+        {
+          "title": "酉之市熊手市集與明治神宮外苑銀杏並木",
+          "scope": "nearby-cultural",
+          "detail": "日間漫步金黃銀杏拱門下，黃昏時分前往熱鬧的淺草酉之市神社市集選購招福竹耙（熊手）。"
+        }
+      ],
+      "insiderTip": "若想坐擁皇居極致楓紅景觀，請務必提前數月預訂面西的「御苑景觀套房」或「尊榮套房」（Deluxe Suite）；另請於十一月初開放預訂時搶先訂購 La Pâtisserie by Aman 限量聖誕蛋糕。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾冷晴朗的天空（5°C–12°C，少雨）帶來閃耀的丸之內點燈、節慶美食與清晰的富士山景致。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月的丸之內在香檳金大道燈飾與行幸通聖誕市集中熠熠生輝，東京安縵亦呈獻節慶美饌：Arva 的 Natale 聖誕套餐、Musashi by Aman 為大晦日限量手工製作的「御節料理」（Osechi）禮盒，以及 La Pâtisserie 宛如白雪覆蓋的大手町之森蛋糕。冬至時節，芳醇的柚子湯更帶來深層的日式暖意。",
+      "oneTimeEvents": [
+        {
+          "title": "東京安縵 2026 節慶季節菜單",
+          "startDate": "2026-11-16",
+          "endDate": "2027-01-10",
+          "note": "包含 Arva Natale 午晚餐、Musashi 搭餐酒單，以及 The Lounge 聖誕下午茶。"
+        },
+        {
+          "title": "丸之內彩燈節與 Bright Holiday 2026",
+          "startDate": "2026-11-12",
+          "endDate": "2027-02-14",
+          "note": "仲通香檳金街道燈飾點亮至午夜，行幸通聖誕市集則持續至 12 月 25 日。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Arva「光之餐桌」Natale 聖誕晚宴",
+          "scope": "on-property",
+          "detail": "於全景夜色相伴下，以七道式義日節慶品鑑菜單與安縵香檳歡慶聖誕週。"
+        },
+        {
+          "title": "Musashi by Aman 節慶無菜單料理與清酒搭餐",
+          "scope": "on-property",
+          "detail": "預訂僅八席的私密吧檯，品嚐冬令江戶前珍饈佐稀有清酒與安縵原創氣泡酒。"
+        },
+        {
+          "title": "丸之內仲通夜間點燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大手町大廈，即刻置身綿延 1.2 公里的香檳金燈樹大道與節慶小屋市集。"
+        }
+      ],
+      "insiderTip": "東京許多獨立餐廳與美術館於 12 月 29 日至 1 月 3 日公休，La Pâtisserie by Aman 亦於 12 月 31 日休息；建議提早預訂飯店內的所有跨年與新年餐飲。"
+    }
+  }
+}

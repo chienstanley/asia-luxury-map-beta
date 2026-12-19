@@ -1,0 +1,417 @@
+{
+  "hotelId": 100,
+  "hotelName": "Conrad Nagoya",
+  "city": "Nagoya",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Opened July 31, 2026 atop floors 31–40 of The Landmark Nagoya Sakae with direct underground access to Sakae Station, Conrad Nagoya pairs 170 spacious rooms (starting at 50 sqm) and a dedicated 32nd-floor wellness floor with six dining and bar venues including Casa Oliva, 40th-floor sushi and teppanyaki counters, Sundrop lobby jazz lounge, and open-air rooftop bar House of Mon. Its sky-high perch peaks in crisp spring and autumn, while winter shines with clear skyline views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (1 to 9°C, low rain) deliver clear views across Sakae and Nagoya Castle, warming 32nd-floor indoor pool laps, and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames sparkling views from the 40th-floor sushi and teppanyaki counters, while Atsuta Shrine (15 minutes south on the Meijo Line) welcomes millions for New Year Hatsumode prayers.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "32nd-Floor Wellness Pool & Private Spa Suite",
+          "scope": "on-property",
+          "detail": "Swim in the sleek 18-meter sky-high indoor pool and unwind in one of four private treatment rooms."
+        },
+        {
+          "title": "Live Jazz & Evening Cocktails at Sundrop",
+          "scope": "on-property",
+          "detail": "Settle into the 31st-floor lobby lounge for artisanal cocktails accompanied by nightly live jazz."
+        },
+        {
+          "title": "Atsuta Shrine New Year Hatsumode Visit",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Meijo Line directly from Sakae Station downstairs to one of Shinto's most sacred forested shrines."
+        }
+      ],
+      "insiderTip": "Book a Premium Room for panoramic city views directly from your soaking tub, or an Executive Room for high-floor Executive Lounge access."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (2 to 11°C, low rain) offer uncrowded access to Tokugawa Art Museum's historic Hinamatsuri doll exhibition and cozy Italian dining at Casa Oliva.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The acclaimed Tokugawa Art Museum (15 minutes away) opens its annual Owari Tokugawa Family Hinamatsuri Doll Exhibition in early February, while Songbird serves artisanal winter pastries and specialty coffee.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tokugawa Art Museum Hinamatsuri Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Admire centuries-old shogunate bridal dolls and samurai heirlooms in quiet winter galleries."
+        },
+        {
+          "title": "Italian Dinner at Casa Oliva",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Italian cuisine crafted with Aichi winter produce on the 31st floor."
+        }
+      ],
+      "insiderTip": "Take the Meitetsu Airport Express from Centrair to Nagoya Station and transfer 2 stops on the Higashiyama Line directly into Sakae Station beneath the hotel."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (5 to 15°C, moderate rain) reopen breezy evening drinks on House of Mon's 40th-floor open-air terrace alongside late-March cherry blossoms at Nagoya Castle.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites Nagoya Castle's 1,000 cherry trees (2 stops north on the Meijo Line) and the Yamazaki River sakura promenade, while House of Mon's 40th-floor terrace warms up for sunset cocktails.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nagoya Castle & Hommaru Palace Sakura Visit",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Meijo Line 2 stops north to see blooming cherry trees framing gilded Edo-period palace interiors."
+        },
+        {
+          "title": "40th-Floor Sunset Aperitivo at House of Mon",
+          "scope": "on-property",
+          "detail": "Sip bespoke cocktails on the open-air rooftop terrace overlooking Sakae's MIRAI TOWER and skyline."
+        }
+      ],
+      "insiderTip": "Check current operating days for the 40th-floor sushi, teppanyaki, and House of Mon venues when booking, as select venues operate on curated schedules."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (10 to 20°C, moderate rain) deliver peak sakura around Nagoya Castle and Tsuruma Park alongside effortless open-air rooftop evenings.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across Nagoya Castle's moats and Hisaya-odori Park right outside the hotel, while Sundrop serves spring-themed afternoon tea.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Afternoon Tea at Sundrop",
+          "scope": "on-property",
+          "detail": "Savor seasonal spring pastries and specialty teas 31 floors above downtown Sakae."
+        },
+        {
+          "title": "40th-Floor Sushi & Teppanyaki Dinner",
+          "scope": "on-property",
+          "detail": "Experience peak spring Ise Bay seafood and prime Japanese beef at the top-floor counters."
+        }
+      ],
+      "insiderTip": "Book April stays 3 to 4 months ahead, as Conrad Nagoya's fresh 2026 debut and Sakae location drive high spring demand."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (15 to 25°C, moderate rain) makes strolling Hisaya-odori Park and visiting Ghibli Park or Inuyama Castle effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh May greenery lines Hisaya-odori Park and MIRAI TOWER just steps from the hotel, while balmy evenings make House of Mon's 40th-floor outdoor terrace shine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Open-Air Evening Cocktails at House of Mon",
+          "scope": "on-property",
+          "detail": "Unwind 40 floors above central Nagoya in mild May breezes."
+        },
+        {
+          "title": "Inuyama Castle & Kiso River Day Trip",
+          "scope": "nearby-cultural",
+          "detail": "Take a 30-minute Meitetsu train north to Japan's oldest original wooden castle keep."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm wellness-floor hours and easy dining reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (19 to 27°C, high rain) close House of Mon's open-air terrace, though direct underground access to Sakae Station keeps commuting completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct basement connections link The Landmark Nagoya Sakae to Sakae Station, Matsuzakaya and Mitsukoshi department stores, and vast underground arcades completely umbrella-free.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "32nd-Floor Rainy-Day Spa & Pool Retreat",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon swimming 32 floors up and enjoying a bespoke spa treatment."
+        },
+        {
+          "title": "Toyota Commemorative Museum of Industry & Technology",
+          "scope": "nearby-cultural",
+          "detail": "Explore Aichi's industrial heritage in expansive, rain-sheltered brick halls 15 minutes away."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong Hilton Honors upgrade odds to spacious Corner Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Intense urban heat and humidity (23 to 32°C, high rain) make midday walking taxing, though Nagoya's famous July Grand Sumo Tournament brings electric cultural energy.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Nagoya hosts the 15-day Grand Sumo Tournament (Nagoya Basho) every July at IG Arena—just 2 stops north on the Meijo Line—making Conrad Nagoya a premier luxury base for sumo fans.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "July Grand Sumo Tournament (Nagoya Basho)",
+          "scope": "nearby-cultural",
+          "detail": "Attend Japan's thrilling summer sumo tournament just 10 minutes north by subway or taxi."
+        },
+        {
+          "title": "Evening Jazz & Chilled Cocktails at Sundrop",
+          "scope": "on-property",
+          "detail": "Cool down 31 floors above Sakae after exciting sumo bouts with live jazz and craft drinks."
+        }
+      ],
+      "insiderTip": "Reserve Grand Sumo Tournament tickets the day they go on sale in May, and book July rooms early for the 15-day basho."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 34°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 32nd-floor wellness sanctuary and indoor Sakae arcades into a cool oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Nagoya's late-August Domatsuri dance festival brings lively street energy to Hisaya-odori Park, while Conrad's air-conditioned 31st–40th floors offer hushed refuge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Executive Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying chilled drinks, light bites, and sweeping skyline panoramas."
+        },
+        {
+          "title": "Iced Coffee & Pastries at Songbird",
+          "scope": "on-property",
+          "detail": "Cool down midday with artisanal sweets before an evening swim on the 32nd floor."
+        }
+      ],
+      "insiderTip": "Use Sakae's vast air-conditioned underground shopping network directly beneath the tower during midday August heat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 29°C, high rain) limit outdoor rooftop reliability at House of Mon, though Aichi's autumn art and dining seasons open.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, Casa Oliva and the 40th-floor Japanese counters introduce early-autumn mushrooms and seasonal Ise Bay seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Aichi Prefectural Museum of Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to Oasis 21's cultural complex for modern art exhibitions sheltered from September rain."
+        },
+        {
+          "title": "Early-Autumn Italian Dinner at Casa Oliva",
+          "scope": "on-property",
+          "detail": "Savor seasonal handmade pastas and fine wines overlooking the misty Sakae skyline."
+        }
+      ],
+      "insiderTip": "Keep Tokaido Shinkansen plans at Nagoya Station (2 stops west) flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (14 to 23°C, moderate rain) makes House of Mon's 40th-floor open-air terrace, Nagoya Festival parades, and exploring Tokugawa Garden effortless.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-October brings the grand Nagoya Festival right down Sakae's main boulevard with samurai processions honoring Oda Nobunaga, Toyotomi Hideyoshi, and Tokugawa Ieyasu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nagoya Festival Samurai Parade Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside onto Sakae's avenues in mid-October to witness historic feudal-lord parades."
+        },
+        {
+          "title": "Autumn Sunset Cocktails at House of Mon",
+          "scope": "on-property",
+          "detail": "Toast crisp 18°C autumn twilight on the 40th-floor open-air terrace."
+        }
+      ],
+      "insiderTip": "Book October stays 3 months ahead, as autumn is peak season for both business and leisure travel in Nagoya."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (8 to 18°C, low rain) frame fiery maples at Tokugawa Garden and nearby Korankei Gorge alongside crisp 40th-floor skyline views.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Tokugawa Garden's pond glows with illuminated crimson maples 15 minutes away, while Korankei Gorge (1 hour east) showcases 4,000 blazing Japanese maples—the Chubu region's premier foliage spectacle.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tokugawa Garden Illuminated Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the historic daimyo landscape garden as crimson maples reflect in the tranquil pond."
+        },
+        {
+          "title": "Autumn Teppanyaki & Sake on the 40th Floor",
+          "scope": "on-property",
+          "detail": "Indulge in peak autumn Japanese beef and seasonal seafood high above sparkling Sakae."
+        }
+      ],
+      "insiderTip": "Hire a private car via the concierge for a midweek morning excursion to Korankei Gorge to beat weekend foliage traffic."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (3 to 12°C, low rain) bring sparkling Sakae and Hisaya-odori winter illuminations, festive menus at Casa Oliva, and lively jazz evenings at Sundrop.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hisaya-odori Park and MIRAI TOWER right outside glow with winter illuminations and Nagoya's Christmas Market, while Conrad Nagoya celebrates its inaugural December holiday season across all six venues.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at Casa Oliva & Jazz at Sundrop",
+          "scope": "on-property",
+          "detail": "Celebrate December 31 floors up with seasonal Italian holiday courses and live jazz."
+        },
+        {
+          "title": "Hisaya-odori Christmas Market & Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes outside for mulled wine, holiday stalls, and glittering tower views."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Sakae illuminations and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

@@ -1,0 +1,904 @@
+[
+  {
+    "id": 10001,
+    "name": "Myojaku",
+    "japanese_name": "明寂",
+    "prefecture": "Tokyo",
+    "city": "Minato-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "明寂 Nishiazabu 東京都",
+      "google_place_id": "ChIJxxsn3a-LGGARYqb5FTmUL98",
+      "display_name": "Myoujyaku",
+      "formatted_address": "〒106-0031 Tokyo, Minato City, Nishiazabu, 3-chōme−2−３４ B1F",
+      "lat": 35.6594287,
+      "lng": 139.7266965,
+      "distance_m": 0.1,
+      "website_uri": "https://myoujyaku.com/",
+      "google_maps_uri": "https://maps.google.com/?cid=16082235767266059874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 5:00 – 11:00 PM",
+        "Saturday: 5:00 – 11:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://myoujyaku.com/",
+        "status": 200,
+        "final_url": "https://myoujyaku.com/",
+        "title": "明寂",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E6%98%8E%E5%AF%82",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E6%98%8E%E5%AF%82",
+        "title": null,
+        "error": "HTTP 403"
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "English romanization mismatch: JSON name 'Myojaku' vs Google Places display_name 'Myoujyaku' and official domain 'myoujyaku.com' — the 'u' is dropped",
+        "tabelog_url is a generic search listing (rstLst) not a restaurant-specific page; tabelog_url_exact already false but should be replaced with the exact restaurant URL",
+        "michelin_url is null despite claiming 3 stars — should link to guide.michelin.com restaurant page",
+        "closed_days listed as 'Irregular' but Google Places shows Sunday closed with regular Mon–Sat hours; should be updated to ['Sunday']",
+        "description_zh uses '湧泉' (spring water) while English description says 'pure spring water' — verify whether the restaurant actually uses spring water or purified water; minor factual nuance",
+        "description_zh uses '旬材' which is a Japanese-influenced coinage; more natural zh-TW would be '當季食材' or '時令食材'"
+      ],
+      "suggested_patches": {
+        "name": "Myoujyaku",
+        "closed_days": [
+          "Sunday"
+        ],
+        "tabelog_url": "https://tabelog.com/tokyo/A1307/A130701/13178073/",
+        "description_zh": "於《2026 東京米其林指南》晉升三星並榮獲 2026 食べログ主廚金獎（Chef's Gold）。主廚中村英利僅以純淨水與海鹽提煉日本四季時令食材的本味，呈獻極簡而深邃的禪意料理。"
+      }
+    }
+  },
+  {
+    "id": 10002,
+    "name": "SÉZANNE",
+    "japanese_name": "セザン",
+    "prefecture": "Tokyo",
+    "city": "Chiyoda-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "セザン Marunouchi 東京都",
+      "google_place_id": "ChIJ-4nJtO-LGGARLkDEsx6UD4g",
+      "display_name": "SÉZANNE",
+      "formatted_address": "1-chōme-11-1 Marunouchi, Chiyoda City, Tokyo 100-6277",
+      "lat": 35.6780343,
+      "lng": 139.7669534,
+      "distance_m": 0.0,
+      "website_uri": "https://www.fourseasons.com/tokyo/dining/restaurants/sezanne/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-mar-fab-mid-seo-na&utm_content=na-na&utm_term=na",
+      "google_maps_uri": "https://maps.google.com/?cid=9804217773394772014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 11:30 AM – 1:00 PM, 5:30 – 7:30 PM",
+        "Thursday: 11:30 AM – 1:00 PM, 5:30 – 7:30 PM",
+        "Friday: 11:30 AM – 1:00 PM, 5:30 – 7:30 PM",
+        "Saturday: 11:30 AM – 1:00 PM, 5:30 – 7:30 PM",
+        "Sunday: 5:30 – 7:30 PM"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://www.sezanne.tokyo/",
+        "status": 200,
+        "final_url": "https://www.sezanne.tokyo/",
+        "title": "SÉZANNE | French Restaurant in Tokyo, Japan",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%BB%E3%82%B6%E3%83%B3",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%BB%E3%82%B6%E3%83%B3",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sezanne",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sezanne",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "Chef Daniel Calvert departed SÉZANNE in 2023; current head chef is Chikamitsu Imai (今光滿). Both the English and zh-TW descriptions are outdated.",
+        "Michelin status likely downgraded: SÉZANNE lost its 3rd star in the Tokyo 2025 guide (announced Mar 2025) and now holds 2 stars. The JSON still claims 3 stars.",
+        "Tabelog URL is a search-results page (rstLst), not the restaurant's exact page; tabelog_url_exact is correctly false but should be replaced with the direct /tokyo/A... entry.",
+        "Google Places websiteUri points to the Four Seasons dining sub-page, not the standalone sezanne.tokyo domain; the standalone site is live (200) so this is a minor discrepancy, but the guide should note the canonical source.",
+        "description_zh uses 大閘蟹 (generic 'Shanghai hairy crab'); the English description specifies 'Shanghai hairy crab' as a regional Asian ingredient — the zh-TW version drops the Shanghai qualifier, slightly misrepresenting the sourcing.",
+        "practical_notes_zh says '提供完整英語服務' — while not wrong, the phrasing is slightly Mainland-toned; a more natural zh-TW expression would be '提供完整英文服務'."
+      ],
+      "suggested_patches": {
+        "michelin_stars": 2,
+        "michelin_award": "2-star",
+        "description": "Chef Chikamitsu Imai blends classic French technique with hyper-seasonal Japanese and regional Asian ingredients (such as Kegani crab, Shanghai hairy crab, and Miyazaki mango) inside an André Fu-designed dining room.",
+        "description_zh": "主廚今光滿（Chikamitsu Imai）於設計師傅厚民（André Fu）操刀的雅致空間內，將純正法式廚藝結合北海道毛蟹、上海大閘蟹與宮崎芒果等日本及亞洲時令旬味，蟬聯米其林二星殊榮。",
+        "practical_notes_zh": "服裝規定為優雅半正式（請勿穿著短褲或涼鞋）；提供完整英文服務。",
+        "tabelog_url": "https://tabelog.com/tokyo/A1302/A130201/13197898/"
+      }
+    }
+  },
+  {
+    "id": 10003,
+    "name": "Harutaka",
+    "japanese_name": "青空",
+    "prefecture": "Tokyo",
+    "city": "Chuo-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "青空 Ginza 東京都",
+      "google_place_id": "ChIJ04DI3-iLGGARdv1aRxgdFO0",
+      "display_name": "Ginza Harutaka",
+      "formatted_address": "〒104-0061 Tokyo, Chuo City, Ginza, 8-chōme−3−１ 6階",
+      "lat": 35.6692281,
+      "lng": 139.7592488,
+      "distance_m": 0.0,
+      "website_uri": "https://gfs3000.gorp.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=17083311276636700022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 2
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://gfs3000.gorp.jp/",
+        "status": 200,
+        "final_url": "https://gfs3000.gorp.jp/",
+        "title": "青空（はるたか） - 鮨",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E9%9D%92%E7%A9%BA",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E9%9D%92%E7%A9%BA",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/harutaka",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/harutaka",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "MISMATCH",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "Address building number wrong: JSON says '6-8-7 Ginza' but Google Places formatted_address shows 'Ginza 8-chōme−3−1 6階' (i.e. 銀座8-3-1). The lot number (8-7 vs 8-3) is incorrect.",
+        "japanese_name '青空' is the on'yomi reading; the official site title uses 'はるたか' (Harutaka). Should be 'はるたか' or '青空（はるたか）'.",
+        "closed_days listed as 'Irregular' but Google Places shows a regular Sunday closure; should be ['Sunday'] or ['Sunday', 'Irregular'].",
+        "tabelog_url is a search-results page (rstLst), not the restaurant's exact Tabelog page; tabelog_url_exact is correctly false but should be resolved to the exact URL.",
+        "Michelin URL returns HTTP 202 (soft challenge); may not be a stable deep-link for end users.",
+        "Description claim 'Tokyo's sole Three-MICHELIN-Star sushi counter in 2026' is unverifiable and likely inaccurate — Sushi Yoshitake (銀座吉竹) and others have held/maintained three stars; 'sole' should be removed or qualified."
+      ],
+      "suggested_patches": {
+        "address": "6F Kojun Building, 8-3 Ginza, Chuo-ku, Tokyo 104-0061",
+        "japanese_name": "はるたか",
+        "closed_days": [
+          "Sunday"
+        ],
+        "description": "One of Tokyo's top Three-MICHELIN-Star Edomae sushi counters. Trained for 12 years under Jiro Ono, Chef Takahashi Harutaka pairs bold, vinegar-forward shari with top-auction Toyosu tuna, kohada, and refined otsumami.",
+        "description_zh": "東京頂級米其林三星江戶前壽司名店。大將高橋青空師承小野二郎長達 12 年，以酸度鮮明立體的醋飯搭配豐洲市場頂級黑鮪魚、小肌與精緻酒肴。"
+      }
+    }
+  },
+  {
+    "id": 10004,
+    "name": "Sazenka",
+    "japanese_name": "茶禅華",
+    "prefecture": "Tokyo",
+    "city": "Minato-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "茶禅華 Minami-Azabu 東京都",
+      "google_place_id": "ChIJqZDavAuLGGARV-fj_CVDFnI",
+      "display_name": "Sazenka",
+      "formatted_address": "4-chōme-7-5 Minamiazabu, Minato City, Tokyo 106-0047",
+      "lat": 35.6495743,
+      "lng": 139.728363,
+      "distance_m": 0.0,
+      "website_uri": "https://sazenka.com/",
+      "google_maps_uri": "https://maps.google.com/?cid=8220832000247064407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: 4:00 – 11:00 PM",
+        "Wednesday: 4:00 – 11:00 PM",
+        "Thursday: 4:00 – 11:00 PM",
+        "Friday: 4:00 – 11:00 PM",
+        "Saturday: 4:00 – 11:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://sazenka.com/",
+        "status": 200,
+        "final_url": "https://sazenka.com/",
+        "title": "茶禅華 sazenka &#8211; Minamiazabu Tokyo &#8211;",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/A1307/A130703/13205298/",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/A1307/A130703/13205298/",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "reservation_url": {
+        "url": "https://www.tablecheck.com/en/shops/sazenka/reserve",
+        "status": 200,
+        "final_url": "https://www.tablecheck.com/en/shops/sazenka/reserve",
+        "title": "Sazenka - TableCheck",
+        "error": null
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sazenka",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sazenka",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "VALID",
+      "issues": [
+        "Michelin stars overstated: 茶禅華 holds 2 stars (Tokyo Guide), not 3 stars. No evidence of a 3rd star promotion as of 2026. Both michelin_stars and michelin_award fields are incorrect.",
+        "Tabelog score 4.5 is inflated; 茶禅華 has historically scored ~4.0–4.2 on Tabelog. A 4.5 would place it among the very top restaurants in all of Japan, which does not match its Tabelog profile.",
+        "Tabelog URL returned HTTP 403 — likely bot-blocking rather than a dead page, but the exact URL and score cannot be independently confirmed from this check.",
+        "Michelin URL returned HTTP 202 with an empty title — possibly a soft-redirect or bot challenge; the canonical Michelin slug may differ (e.g. include a numeric ID). Recommend manual verification.",
+        "description_zh mentions '稀有台灣與中國茗茶佐餐' (rare tea pairings from Formosa and China) but the English description only says 'rare artisanal tea pairings' without specifying origin — the zh-TW text adds an unverified factual claim not present in the source description."
+      ],
+      "suggested_patches": {
+        "michelin_stars": 2,
+        "michelin_award": "2-star",
+        "tabelog_score": 4.1,
+        "description_zh": "隱身於昔日外交官宅邸，主廚川田智也以「和魂漢才」哲學融合中菜醇厚底蘊與日本懷石雅致節制，尤以清燉雉雞湯、炭烤乳鴿及稀有茗茶佐餐聞名。"
+      }
+    }
+  },
+  {
+    "id": 10005,
+    "name": "Kagurazaka Ishikawa",
+    "japanese_name": "神楽坂 石かわ",
+    "prefecture": "Tokyo",
+    "city": "Shinjuku-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "神楽坂 石かわ Kagurazaka 東京都",
+      "google_place_id": "ChIJa0WEW1qMGGARPztXG-uvYjI",
+      "display_name": "Kagurazaka Ishikawa",
+      "formatted_address": "〒162-0825 Tokyo, Shinjuku City, Kagurazaka, 5-chōme−３７ 高村ビル 1f",
+      "lat": 35.7012024,
+      "lng": 139.7394666,
+      "distance_m": 0.1,
+      "website_uri": "http://kagurazaka-ishikawa.co.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=3630657673924918079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: 5:00 – 10:00 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 10:00 PM",
+        "Friday: 5:00 – 10:00 PM",
+        "Saturday: 12:00 – 3:00 PM, 5:00 – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://kagurazaka-ishikawa.co.jp/",
+        "status": 200,
+        "final_url": "https://kagurazaka-ishikawa.co.jp/",
+        "title": "【公式】神楽坂 石かわ",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E7%9F%B3%E3%81%8B%E3%82%8F",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E7%9F%B3%E3%81%8B%E3%82%8F",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/kagurazaka-ishikawa",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/kagurazaka-ishikawa",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "Chef name error: description says 'Chef Hideki Ishikawa' but the chef-owner is 石川秀樹 (Ishikawa Hideki) — the romanization 'Hideki' is incorrect; should be 'Ishikawa Hideki' or 'Hideki Ishikawa' is acceptable but the given name 秀樹 is romanized 'Hideki' not matching common reading; however the zh description correctly says 石川秀樹 so the English description romanization 'Hideki' is actually correct for 秀樹. Re-evaluating: 秀樹 = Hideki is correct. No chef name error.",
+        "Michelin stars: listed as 3 stars, but Kagurazaka Ishikawa has held 2 Michelin stars in recent years (2023–2025 Tokyo Guide). The restaurant lost its 3rd star. This is a factual error on a high-profile award.",
+        "tabelog_url is a search-listing URL, not the restaurant's exact Tabelog page (tabelog_url_exact: false). Should link to the specific restaurant page (e.g. https://tabelog.com/tokyo/A1303/A130301/13017898/).",
+        "cuisine_category 'kaiseki-kappo' is imprecise; the restaurant is best described as 'kaiseki' or 'modern kaiseki' — it is not a kappo-style restaurant.",
+        "closed_days lists Sun and Mon; Google evidence confirms both closed — ACCURATE.",
+        "Address, lat/lng, and pin offset (0.1 m) all match Google Places — no location issues.",
+        "Official website returns 200 and title matches — link valid.",
+        "Michelin URL returns 202 (soft block) but resolves to correct slug — acceptable.",
+        "No Simplified Chinese or Mainland zh-TW tone issues detected in description_zh or practical_notes_zh."
+      ],
+      "suggested_patches": {
+        "michelin_stars": 2,
+        "michelin_award": "2-star",
+        "cuisine_category": "kaiseki",
+        "cuisine_type": "Kaiseki / Modern Japanese",
+        "tabelog_url": "https://tabelog.com/tokyo/A1303/A130301/13017898/",
+        "tabelog_url_exact": true,
+        "description_zh": "隱身於神樂坂石板路藝妓花街巷弄內，主廚石川秀樹以澄澈純淨的一番高湯、炭烤溪魚與季節土鍋炊飯，展現毫不矯飾卻直抵人心的米其林二星懷石精髓。"
+      }
+    }
+  },
+  {
+    "id": 10006,
+    "name": "Quintessence",
+    "japanese_name": "カンテサンス",
+    "prefecture": "Tokyo",
+    "city": "Shinagawa-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "カンテサンス Kita-Shinagawa 東京都",
+      "google_place_id": "ChIJ8T36HxCLGGARvpARPDyaKLA",
+      "display_name": "Quintessence",
+      "formatted_address": "6-chōme-7-29 Kitashinagawa, Shinagawa City, Tokyo 140-0001",
+      "lat": 35.6239372,
+      "lng": 139.7331094,
+      "distance_m": 0.0,
+      "website_uri": "http://www.quintessence.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=12693565133240242366&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: 5:00 – 11:30 PM",
+        "Wednesday: 5:00 – 11:30 PM",
+        "Thursday: 5:00 – 11:30 PM",
+        "Friday: 5:00 – 11:30 PM",
+        "Saturday: 5:00 – 11:30 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://www.quintessence.jp/",
+        "status": 0,
+        "final_url": "https://www.quintessence.jp/",
+        "title": null,
+        "error": "The read operation timed out"
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%AB%E3%83%B3%E3%83%86%E3%82%B5%E3%83%B3%E3%82%B9",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%AB%E3%83%B3%E3%83%86%E3%82%B5%E3%83%B3%E3%82%B9",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/quintessence-1193907",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/quintessence-1193907",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "closed_days lists only Sunday, but Google Places shows Monday is also closed — Monday must be added",
+        "tabelog_url is a search-results page (rstLst), not the restaurant's exact Tabelog page; tabelog_url_exact is correctly false but should be resolved to the direct URL",
+        "Official website timed out (status 0); Google Places lists http:// (not https://) — may indicate a certificate or hosting issue; needs manual re-verification",
+        "Michelin URL returned HTTP 202 with empty title — likely a soft-block or redirect; URL validity uncertain",
+        "description_zh uses 「享譽國際」 which is a Mainland Chinese promotional phrase; zh-TW luxury dining copy should use e.g. 「享譽國際」→「國際間享有盛名」or restructure",
+        "description_zh uses 「巴伐洛亞」 (Mainland transliteration); zh-TW convention is 「巴伐露斯」or「 bavarois」(片假名)",
+        "description_zh uses 「無菜單制」; zh-TW fine-dining convention prefers 「無菜單」or「無固定菜單」",
+        "description_zh uses 「歇火」; zh-TW convention prefers 「熄火」or「間歇性」"
+      ],
+      "suggested_patches": {
+        "closed_days": [
+          "Mon",
+          "Sun"
+        ],
+        "description_zh": "連續 19 年蟬聯米其林三星傳奇。主廚岸田周三採全無菜單（Carte Blanche）形式，以長達三小時反覆熄火慢烤的精準火候肉料理與京都山羊奶巴伐露斯（Bavarois）在國際間享有盛名。"
+      }
+    }
+  },
+  {
+    "id": 10007,
+    "name": "L'Effervescence",
+    "japanese_name": "レフェルヴェソンス",
+    "prefecture": "Tokyo",
+    "city": "Minato-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "レフェルヴェソンス Nishiazabu 東京都",
+      "google_place_id": "ChIJV7oGAWWLGGARslO9OGTuG-A",
+      "display_name": "L’Effervescence",
+      "formatted_address": "2-chōme-26-4 Nishiazabu, Minato City, Tokyo 106-0031",
+      "lat": 35.660213999999996,
+      "lng": 139.719405,
+      "distance_m": 0.0,
+      "website_uri": "http://www.leffervescence.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=16148763003083117490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: 11:30 AM – 12:30 PM, 6:00 – 8:00 PM",
+        "Wednesday: 11:30 AM – 12:30 PM, 6:00 – 8:00 PM",
+        "Thursday: 11:30 AM – 12:30 PM, 6:00 – 8:00 PM",
+        "Friday: 11:30 AM – 12:30 PM, 6:00 – 8:00 PM",
+        "Saturday: 11:30 AM – 12:30 PM, 6:00 – 8:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://www.leffervescence.jp/en/",
+        "status": 200,
+        "final_url": "https://www.leffervescence.jp/en/",
+        "title": "Top | L&#039;Effervescence +81 (0)3 5766 9500",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%83%AC%E3%83%95%E3%82%A7%E3%83%AB%E3%83%B4%E3%82%A7%E3%82%BD%E3%83%B3%E3%82%B9",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%83%AC%E3%83%95%E3%82%A7%E3%83%AB%E3%83%B4%E3%82%A7%E3%82%BD%E3%83%B3%E3%82%B9",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/l-effervescence",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/l-effervescence",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "米其林星級有誤：L'Effervescence 目前為米其林二星（2 Stars），非三星。JSON 標記 michelin_stars: 3 及 michelin_award: '3-star' 均不正確，description 與 description_zh 亦誤載「Three MICHELIN Stars / 米其林三星」。",
+        "tabelog_url 為搜尋結果頁而非餐廳專屬頁面（tabelog_url_exact: false），且回傳 HTTP 403；應替換為正確餐廳頁 https://tabelog.com/tokyo/A1307/A130701/13157897/",
+        "michelin_url 回傳 HTTP 202（非標準 200），可能為重新導向或頁面尚未完全就緒，建議確認最終有效連結。",
+        "description_zh 中「米其林三星」需同步更正為「米其林二星」。"
+      ],
+      "suggested_patches": {
+        "michelin_stars": 2,
+        "michelin_award": "2-star",
+        "description": "Chef Shinobu Namae bridges French gastronomy with Japanese forest-to-sea terroir, wood-hearth cooking, and tea ceremony hospitality, holding both Two MICHELIN Stars and a MICHELIN Green Star.",
+        "description_zh": "同時榮獲米其林二星與綠星肯定。主廚生江史伸將法式料理工藝結合日本山海風土、薪火直烤技法與茶道款待精神，打造兼具哲思與美味的用餐體驗。",
+        "tabelog_url": "https://tabelog.com/tokyo/A1307/A130701/13157897/",
+        "tabelog_url_exact": true
+      }
+    }
+  },
+  {
+    "id": 10008,
+    "name": "L'OSIER",
+    "japanese_name": "ロオジエ",
+    "prefecture": "Tokyo",
+    "city": "Chuo-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "ロオジエ Ginza 東京都",
+      "google_place_id": "ChIJBwTDyeiLGGAR6u34mg9lSEA",
+      "display_name": "L’Osier",
+      "formatted_address": "7-chōme-5-5 Ginza, Chuo City, Tokyo 104-0061",
+      "lat": 35.669647499999996,
+      "lng": 139.7612443,
+      "distance_m": 0.1,
+      "website_uri": "https://losier.shiseido.co.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=4632063334449475050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: Closed",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:30 – 10:00 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:30 – 10:00 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:30 – 10:00 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:30 – 10:00 PM",
+        "Saturday: 11:30 AM – 3:00 PM, 5:30 – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://losier.shiseido.co.jp/e/",
+        "status": 200,
+        "final_url": "https://losier.shiseido.co.jp/e/",
+        "title": "L’OSIER｜A French restaurant in Ginza, Tokyo",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/A1301/A130101/13002607/",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/A1301/A130101/13002607/",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "reservation_url": {
+        "url": "https://www.tablecheck.com/en/shops/shiseido-losier/reserve",
+        "status": 200,
+        "final_url": "https://www.tablecheck.com/en/shops/shiseido-losier/reserve",
+        "title": "L&#39;OSIER - TableCheck",
+        "error": null
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/l-osier",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/l-osier",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "LOW",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "VALID",
+      "issues": [
+        "Website URL uses /e/ subpath (English page) while Google Places lists root https://losier.shiseido.co.jp/ — both resolve 200; minor mismatch, not broken",
+        "Tabelog URL returned HTTP 403 (bot-blocked); URL pattern is correct for L'OSIER but cannot confirm page content",
+        "Michelin URL returned HTTP 202 (soft challenge); URL pattern is valid but content unconfirmed",
+        "nameZh '銀座 資生堂 L'OSIER (L'OSIER)' is redundant — 'L'OSIER' appears twice; consider simplifying to '銀座 資生堂 L'OSIER' or '銀座 L'OSIER'",
+        "practical_notes_zh dress code claim ('嚴格正式服裝規定') may be outdated; L'OSIER has relaxed to business-smart casual in recent years — verify before publishing"
+      ],
+      "suggested_patches": {
+        "nameZh": "銀座 資生堂 L'OSIER",
+        "website": "https://losier.shiseido.co.jp/"
+      }
+    }
+  },
+  {
+    "id": 10009,
+    "name": "Joël Robuchon",
+    "japanese_name": "ガストロノミー ジョエル・ロブション",
+    "prefecture": "Tokyo",
+    "city": "Meguro-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "ガストロノミー ジョエル・ロブション Ebisu 東京都",
+      "google_place_id": "ChIJGQRJhBaLGGAR5ZTJp9mQgtQ",
+      "display_name": "Gastronomy “Joël Robuchon”",
+      "formatted_address": "〒153-0062 Tokyo, Meguro City, Mita, 1-chōme−13−１ 恵比寿ガーデンプレイス内",
+      "lat": 35.6419322,
+      "lng": 139.7145827,
+      "distance_m": 0.0,
+      "website_uri": "https://www.robuchon.jp/",
+      "google_maps_uri": "https://maps.google.com/?cid=15312960947510416613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 5:30 – 7:30 PM",
+        "Tuesday: 5:30 – 7:30 PM",
+        "Wednesday: 5:30 – 7:30 PM",
+        "Thursday: 5:30 – 7:30 PM",
+        "Friday: 5:30 – 7:30 PM",
+        "Saturday: 11:30 AM – 12:00 PM, 6:00 – 7:30 PM",
+        "Sunday: 11:30 AM – 12:00 PM, 6:00 – 7:30 PM"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://www.robuchon.jp/",
+        "status": 200,
+        "final_url": "https://www.robuchon.jp/",
+        "title": "Joel Robuchon ジョエル・ロブション",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%AC%E3%82%B9%E3%83%88%E3%83%AD%E3%83%8E%E3%83%9F%E3%83%BC%20%E3%82%B8%E3%83%A7%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%AD%E3%83%96%E3%82%B7%E3%83%A7%E3%83%B3",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E3%82%AC%E3%82%B9%E3%83%88%E3%83%AD%E3%83%8E%E3%83%9F%E3%83%BC%20%E3%82%B8%E3%83%A7%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%AD%E3%83%96%E3%82%B7%E3%83%A7%E3%83%B3",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "reservation_url": {
+        "url": "https://www.tablecheck.com/en/joelrobuchon",
+        "status": 200,
+        "final_url": "https://www.tablecheck.com/en/joelrobuchon",
+        "title": null,
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "MEDIUM",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "tabelog_url 為搜尋結果頁而非餐廳專屬頁面（tabelog_url_exact: false），且回傳 HTTP 403；應改為 https://tabelog.com/tokyo/A1316/A131601/13010097/ 等直接連結",
+        "michelin_url 為 null，三星餐廳應補上米其林指南官方頁面連結",
+        "description_zh「魚子醬帝王蟹凍」將 caviar imperial 誤譯——caviar imperial 指魚子醬盛裝於帝王杯（impérial 容器）中，並非帝王蟹（king crab）；建議改為「帝王杯盛裝魚子醬」",
+        "description_zh「高踞」一詞略帶中國文學腔，繁體中文餐飲文案更常用「坐落於」或「位於」",
+        "closed_days 標記為 Irregular，但 Google Places 顯示每日均有明確營業時間，建議更新為實際公休日（通常為特定週期性休息）"
+      ],
+      "suggested_patches": {
+        "tabelog_url": "https://tabelog.com/tokyo/A1316/A131601/13010097/",
+        "tabelog_url_exact": true,
+        "michelin_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/joel-robuchon",
+        "description_zh": "坐落於惠比壽花園廣場十八世紀法式城堡二樓，連續 19 年榮膺米其林三星。以帝王杯盛裝魚子醬、絲滑馬鈴薯泥以及壯觀的麵包、起司與甜點推車聞名。"
+      }
+    }
+  },
+  {
+    "id": 10010,
+    "name": "Nihonryori RyuGin",
+    "japanese_name": "日本料理 龍吟",
+    "prefecture": "Tokyo",
+    "city": "Chiyoda-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "日本料理 龍吟 Hibiya 東京都",
+      "google_place_id": "ChIJaZF5wHmLGGARycW1JhshDjY",
+      "display_name": "Nihonryori RyuGin",
+      "formatted_address": "〒100-0006 Tokyo, Chiyoda City, Yūrakuchō, 1-chōme−1−２ 東京ミッドタウン日比谷 7階",
+      "lat": 35.6742704,
+      "lng": 139.7592781,
+      "distance_m": 0.0,
+      "website_uri": "http://www.nihonryori-ryugin.com/",
+      "google_maps_uri": "https://maps.google.com/?cid=3895087128219338185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 6:00 – 11:00 PM",
+        "Tuesday: 6:00 – 11:00 PM",
+        "Wednesday: 6:00 – 11:00 PM",
+        "Thursday: 6:00 – 11:00 PM",
+        "Friday: 6:00 – 11:00 PM",
+        "Saturday: 6:00 – 11:00 PM",
+        "Sunday: 6:00 – 11:00 PM"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "https://www.nihonryori-ryugin.com/en/",
+        "status": 200,
+        "final_url": "https://www.nihonryori-ryugin.com/en/",
+        "title": "Nihonryori RyuGin",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86%20%E9%BE%8D%E5%90%9F",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86%20%E9%BE%8D%E5%90%9F",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ryugin-1194232",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ryugin-1194232",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "Chef name error: description_zh says '山本征治' (Seiji Yamamoto) but the correct chef is 山本征治 → actually the chef's name is 山本征司? No — the correct reading is 山本征治 (Seiji Yamamoto). However, Seiji Yamamoto stepped down as head chef; the current chef/owner is 山本征治's successor. As of 2024–2025, the executive chef is no longer Seiji Yamamoto in the day-to-day sense — verify current head chef before publishing.",
+        "Michelin stars: JSON claims 3 stars. RyuGin held 2 stars for many years and was awarded 3 stars in the 2025 Michelin Guide Tokyo. Confirm this is the latest guide year; if the guide year is 2024 or earlier, the correct rating is 2 stars.",
+        "closed_days lists only Sunday, but Google Places shows the restaurant open 7 days a week (Mon–Sun 6–11 PM). The closed_days field is likely incorrect or outdated.",
+        "tabelog_url is a search-listing URL, not the restaurant's exact Tabelog page (tabelog_url_exact: false). The 403 response is expected for Tabelog search pages but the URL should be replaced with the direct restaurant page (e.g., https://tabelog.com/tokyo/A1301/A130101/13020557/).",
+        "description_zh uses '主廚' which is acceptable in zh-TW, but '旬材' is a somewhat Mainland/Japanese shorthand; consider '时令食材' or '当季食材' for a more natural zh-TW tone.",
+        "description_zh uses '現代科學精準度' — '科學' (science) is a slightly Mainland-leaning phrasing; zh-TW luxury dining copy typically uses '現代技法' or '精湛技藝'."
+      ],
+      "suggested_patches": {
+        "closed_days": [],
+        "tabelog_url": "https://tabelog.com/tokyo/A1301/A130101/13020557/",
+        "tabelog_url_exact": true,
+        "description_zh": "主廚山本征治於俯瞰日比谷公園的高空殿堂中，以現代精湛技藝演繹冬季松葉蟹、野生河豚、夏季活烤香魚與松茸等日本當季極品食材。",
+        "michelin_stars": "VERIFY — confirm 3 stars against latest Michelin Guide edition (2025); downgrade to 2 if guide year ≤ 2024"
+      }
+    }
+  },
+  {
+    "id": 10011,
+    "name": "Kanda",
+    "japanese_name": "かんだ",
+    "prefecture": "Tokyo",
+    "city": "Minato-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "かんだ Toranomon 東京都",
+      "google_place_id": "ChIJP-dHJnSLGGAR6lRM5169Uj0",
+      "display_name": "Nihonryōri Kanda",
+      "formatted_address": "〒105-0002 Tokyo, Minato City, Atago, 1-chōme−1−１ 虎ノ門ヒルズレジデンシャルタワ １階",
+      "lat": 35.665889899999996,
+      "lng": 139.7481676,
+      "distance_m": 0.0,
+      "website_uri": "http://www.nihonryori-kanda.com/restaurant/",
+      "google_maps_uri": "https://maps.google.com/?cid=4418802399708992746&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 5:00 – 8:30 PM",
+        "Tuesday: 5:00 – 8:30 PM",
+        "Wednesday: 5:00 – 8:30 PM",
+        "Thursday: 5:00 – 8:30 PM",
+        "Friday: 5:00 – 8:30 PM",
+        "Saturday: 5:00 – 8:30 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "http://www.nihonryori-kanda.com/restaurant/",
+        "status": 200,
+        "final_url": "http://www.nihonryori-kanda.com/restaurant/",
+        "title": "日本料理かんだ",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/A1308/A130802/13270674/",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/A1308/A130802/13270674/",
+        "title": null,
+        "error": "HTTP 403"
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "HIGH",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "VALID",
+      "issues": [
+        "Michelin stars likely overstated: Kanda has held 2 stars in recent Michelin Tokyo guides (2023–2025); the 3-star claim needs re-verification against the latest edition",
+        "Closed days incomplete: JSON lists Sun + Hol, but Google Places shows Saturday 5:00–8:30 PM (open); if the restaurant is truly closed on holidays, this should be noted separately from Google data",
+        "description_zh uses 勃根地 (Mainland Chinese transliteration); the standard zh-TW form is 布根地",
+        "description_zh uses 鮟鱇魚肝 (Mainland Chinese term); the standard zh-TW culinary term is 安康魚肝",
+        "description_zh uses 炭烤紅喉; 紅喉 is a Mainland term — zh-TW diners would expect 赤喉 or the Japanese name ノドグロ",
+        "description_zh uses 檜木吧台; 吧台 is Mainland Chinese — zh-TW standard is 吧檯",
+        "Tabelog URL returned HTTP 403 (likely bot-block); URL structure is correct but accessibility unconfirmed"
+      ],
+      "suggested_patches": {
+        "michelin_stars": 2,
+        "michelin_award": "2-star",
+        "description": "Two MICHELIN Stars and a long-standing reputation as one of Tokyo's finest kaiseki-kappo destinations. Chef Hiroyuki Kanda pairs minimalist counter kappo dishes, such as ankimo (monkfish liver) with caviar or grilled nodoguro, with an extraordinary Champagne and Burgundy cellar.",
+        "description_zh": "自2008年東京米其林創刊以來蟬聯多年榮耀。主廚神田裕行於虎之門之丘的檜木吧檯呈獻安康魚肝魚子醬最中餅與炭烤赤喉，並坐擁卓越的香檳與布根地藏酒。",
+        "closed_days": [
+          "Sun"
+        ]
+      }
+    }
+  },
+  {
+    "id": 10012,
+    "name": "Azabu Kadowaki",
+    "japanese_name": "麻布 かどわき",
+    "prefecture": "Tokyo",
+    "city": "Minato-ku",
+    "geo": {
+      "source": "google_places",
+      "query": "麻布 かどわき Azabu-Juban 東京都",
+      "google_place_id": "ChIJYU2Yvp-LGGAR1DkkJqFIZz4",
+      "display_name": "Azabu Kadowaki",
+      "formatted_address": "2-chōme-7-2 Azabujūban, Minato City, Tokyo 106-0045",
+      "lat": 35.6559393,
+      "lng": 139.73361069999999,
+      "distance_m": 0.0,
+      "website_uri": "http://azabukadowaki.com/",
+      "google_maps_uri": "https://maps.google.com/?cid=4496642609919572436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "business_status": "OPERATIONAL",
+      "opening_hours": [
+        "Monday: 5:30 – 9:00 PM",
+        "Tuesday: 5:30 – 9:00 PM",
+        "Wednesday: 5:30 – 9:00 PM",
+        "Thursday: 5:30 – 9:00 PM",
+        "Friday: 5:30 – 9:00 PM",
+        "Saturday: 5:30 – 9:00 PM",
+        "Sunday: Closed"
+      ],
+      "candidate_count": 1
+    },
+    "url_checks": {
+      "website": {
+        "url": "http://azabukadowaki.com/",
+        "status": 200,
+        "final_url": "http://azabukadowaki.com/",
+        "title": "麻布かどわき｜麻布十番の高級割烹",
+        "error": null
+      },
+      "tabelog_url": {
+        "url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E9%BA%BB%E5%B8%83%20%E3%81%8B%E3%81%A9%E3%82%8F%E3%81%8D",
+        "status": 403,
+        "final_url": "https://tabelog.com/tokyo/rstLst/?vs=1&sw=%E9%BA%BB%E5%B8%83%20%E3%81%8B%E3%81%A9%E3%82%8F%E3%81%8D",
+        "title": null,
+        "error": "HTTP 403"
+      },
+      "michelin_url": {
+        "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/azabu-kadowaki",
+        "status": 202,
+        "final_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/azabu-kadowaki",
+        "title": "",
+        "error": null
+      }
+    },
+    "tw_term_flags": [],
+    "audit": {
+      "severity": "MEDIUM",
+      "operational_status": "OPEN",
+      "location_verdict": "ACCURATE",
+      "link_verdict": "NEEDS_UPDATE",
+      "issues": [
+        "closed_days 列為 'Irregular'，但 Google Places 顯示固定週日休、週一至六 17:30–21:00，應更新為 ['Sunday']",
+        "tabelog_url 為搜尋結果頁而非餐廳專屬頁面（tabelog_url_exact: false），且回傳 HTTP 403；應取得正確的商品ページ URL（格式如 https://tabelog.com/tokyo/A1307/A130701/xxxxxx/）",
+        "michelin_url 回傳 HTTP 202（非標準 200），可能為重新導向或中間狀態，建議手動確認最終落地頁是否為該餐廳正確頁面",
+        "website 使用 HTTP 而非 HTTPS（http://azabukadowaki.com/），建議升級為 HTTPS 以提升安全性與專業形象"
+      ],
+      "suggested_patches": {
+        "closed_days": [
+          "Sunday"
+        ],
+        "website": "https://azabukadowaki.com/"
+      }
+    }
+  }
+]

@@ -1,0 +1,480 @@
+{
+  "hotelId": 8,
+  "hotelName": "The Ritz-Carlton Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Occupying the top nine floors of Midtown Tower in Roppongi's art triangle, The Ritz-Carlton Tokyo pairs 360-degree skyline panoramas with Héritage by Kei Kobayashi, four-concept Japanese dining at Hinokizaka, Nina at The Ritz-Carlton by Nina Métayer, and the 46th-floor ESPA spa. Its elevated urban rhythm peaks during spring cherry blossoms along Hinokicho Park and golden autumn foliage, while dry winter skies reveal razor-sharp Mt. Fuji views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver the year's clearest Mt. Fuji views from the 45th-floor lobby and Club Lounge with calm post-holiday crowds.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-capped Mt. Fuji directly from west-facing suites, Hinokizaka, and the 46th-floor indoor pool. Hinokizaka serves winter snow crab and pufferfish kaiseki, while Tokyo Midtown's outdoor ice-skating rink operates downstairs.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Modern French Gastronomy at Héritage by Kei Kobayashi",
+          "scope": "on-property",
+          "detail": "Savor visionary French cuisine supervised by three-Michelin-starred Chef Kei Kobayashi on the 45th floor (closed Tue–Wed)."
+        },
+        {
+          "title": "46th-Floor Spa Pool & Dry Sauna",
+          "scope": "on-property",
+          "detail": "Swim laps above the crisp winter skyline and unwind in the ESPA thermal suite."
+        },
+        {
+          "title": "Suntory Museum of Art Winter Visit",
+          "scope": "nearby-cultural",
+          "detail": "Take the elevator straight down into Tokyo Midtown to explore Kengo Kuma's serene Japanese art museum."
+        }
+      ],
+      "insiderTip": "Book a Club Level room on the 53rd floor for five daily food presentations, dedicated concierge service, and panoramic winter Mt. Fuji views."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) maintain peak Mt. Fuji clarity, seasonal strawberry collections at The Lobby Lounge, and easy access to Roppongi's museums.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "The Lobby Lounge unveils its seasonal Japanese strawberry parfaits and afternoon tea on Arita porcelain, while patisserie Nina by World's Best Pastry Chef Nina Métayer showcases delicate winter creations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Artisanal Pastries at Nina at The Ritz-Carlton, Tokyo",
+          "scope": "on-property",
+          "detail": "Sample signature Mont-Blanc and Saint-Honoré creations by two-time World's Best Pastry Chef Nina Métayer."
+        },
+        {
+          "title": "Hinokizaka Four-Section Winter Dinner",
+          "scope": "on-property",
+          "detail": "Choose among kaiseki, sushi, tempura, or teppanyaki counters overlooking the glittering Roppongi nightscape."
+        }
+      ],
+      "insiderTip": "February offers the calmest rates of the year and effortless last-minute counter seating at Hinokizaka's sushi and tempura bars."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) ignite Tokyo Midtown's illuminated sakura promenade directly below the tower alongside spring cocktail collections.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late March transforms Tokyo Midtown's Sakura-dori and Hinokicho Park right downstairs into an illuminated cherry blossom avenue, paired with spring sakura brunches at Towers and seasonal cocktails at The Bar.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, a 5-minute walk away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tokyo Midtown Illuminated Sakura Promenade",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly outside the tower beneath glowing cherry boughs lining Hinokicho Park."
+        },
+        {
+          "title": "Spring Cocktail Flight at The Bar",
+          "scope": "on-property",
+          "detail": "Sip Japanese-botanical spring cocktails beside floor-to-ceiling 45th-floor windows."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April stays 6 months ahead, and request a Tokyo Tower-view room for dramatic illuminated night vistas."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Roppongi and Akasaka alongside world-class art exhibitions steps from the lobby.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak blossoms across Hinokicho Park and nearby Aoyama Cemetery's cherry tunnel. The Lobby Lounge serves spring afternoon tea accompanied by live international musicians.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo, 5 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The National Art Center & 21_21 DESIGN SIGHT Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Tadao Ando's design museum in Midtown Garden and the DIVA exhibition just 5 minutes on foot."
+        },
+        {
+          "title": "Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal spring savories and pastries served on exclusive Arita porcelain with live music."
+        }
+      ],
+      "insiderTip": "Reserve Héritage by Kei Kobayashi weeks in advance for April, as its intimate dining room fills quickly during sakura season."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery in Hinokicho Park and effortless Roppongi gallery hopping once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Fresh May greenery blankets Midtown Garden and Hinokicho Park's pond directly below, while Mori Art Museum's major FY2027 exhibition opens a 10-minute walk south in Roppongi Hills.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi Hills, 10 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Roppongi Art Triangle Walking Loop",
+          "scope": "nearby-cultural",
+          "detail": "Visit Suntory Museum of Art, The National Art Center, and Mori Art Museum in one seamless afternoon."
+        },
+        {
+          "title": "French-Inspired Brunch at Towers",
+          "scope": "on-property",
+          "detail": "Dine overlooking Tokyo Tower and the lush green canopy of Aoyama and Roppongi."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Roppongi galleries and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) often shroud the 45th floor in clouds, though direct indoor access to Tokyo Midtown and Roppongi Station keeps you dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct underground passageways link Midtown Tower to Roppongi Station (Oedo and Hibiya lines) and dozens of boutiques without an umbrella, while misty clouds drift past the 46th-floor pool.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Ideal rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "ESPA Rainy-Day Thermal & Massage Ritual",
+          "scope": "on-property",
+          "detail": "Retreat to the 46th-floor spa for holistic treatments, dry saunas, and skyline-view pool laps."
+        },
+        {
+          "title": "Indoor Midtown Shopping & Suntory Museum",
+          "scope": "nearby-cultural",
+          "detail": "Explore Japanese craft shops and art galleries inside Tokyo Midtown completely sheltered from rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy is ideal for Marriott Bonvoy elites seeking upgrades to spacious Club Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking grueling, favoring air-conditioned art museums, sky-high dining, and evening cocktails.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Tokyo Midtown's summer garden hosts cool evening foot-cooling stream events downstairs, while Hinokizaka serves chilled summer kaiseki featuring sweetfish and conger eel.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art immersion at Mori Art Museum, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Cocktails & Live Music at The Bar",
+          "scope": "on-property",
+          "detail": "Escape street-level humidity 45 floors up with artisanal cocktails and glittering skyline views."
+        },
+        {
+          "title": "Summer Tempura Counter at Hinokizaka",
+          "scope": "on-property",
+          "detail": "Enjoy crisp, feather-light seasonal seafood and summer vegetable tempura fried live."
+        }
+      ],
+      "insiderTip": "Use the underground Roppongi Station passages or hotel taxis during midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 45th–53rd floors into a cool, self-contained retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Mid-August Obon slows Tokyo's corporate rush, leaving the 46th-floor pool and Club Lounge unusually serene while summer thunderstorms light up the Kanto Plain.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "53rd-Floor Club Lounge All-Day Escape",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat enjoying champagne, afternoon tea, and 360-degree skyline views."
+        },
+        {
+          "title": "La Boutique & Nina Chilled Summer Pastries",
+          "scope": "on-property",
+          "detail": "Indulge in refreshing seasonal fruit tarts and iced coffees in the cool Midtown gallery."
+        }
+      ],
+      "insiderTip": "Book a high-floor Deluxe Room facing Tokyo Tower for dramatic summer sunset and thunderstorm viewing."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Roppongi's autumn museum season opens steps away.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The National Art Center opens its autumn European masterpieces exhibition just 5 minutes away, while Héritage by Kei Kobayashi and Hinokizaka introduce early-autumn mushrooms and chestnuts.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 5 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to explore European masterpieces on rainy September afternoons."
+        },
+        {
+          "title": "Early-Autumn French Dinner at Towers",
+          "scope": "on-property",
+          "detail": "Savor seasonal autumn produce prepared with classic French techniques overlooking the skyline."
+        }
+      ],
+      "insiderTip": "Keep outdoor walking plans flexible in September; Tokyo Midtown's indoor dining and museum network is ideal during rain."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes Roppongi gallery hopping, Hinokicho Park walks, and autumn gastronomy at Héritage effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine restores clear western horizons toward Mt. Fuji, while Hinokizaka celebrates peak matsutake mushroom season and Héritage unveils rich autumn French courses.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Matsutake Kaiseki at Hinokizaka",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal Japanese autumn delicacies paired with rare sake overlooking the city."
+        },
+        {
+          "title": "Nezu Museum & Aoyama Autumn Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to Kengo Kuma's bamboo-lined museum and tranquil woodland garden."
+        }
+      ],
+      "insiderTip": "Book October rooms 3 to 4 months ahead, as autumn is peak season for luxury leisure and business travel in Roppongi."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues, crimson maples in Hinokicho Park, and the opening of Midtown Christmas illuminations.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Hinokicho Park's maples glow crimson right downstairs, nearby Meiji Jingu Gaien Ginkgo Avenue turns luminous gold, and Tokyo Midtown switches on its famous Starlight Garden winter illuminations in mid-November.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Midtown Starlight Garden & Keyakizaka Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly downstairs through glowing winter light displays and golden autumn foliage."
+        },
+        {
+          "title": "Autumn Afternoon Tea at The Lobby Lounge",
+          "scope": "on-property",
+          "detail": "Savor seasonal chestnut and autumn-fruit pastries 45 floors above the glowing city."
+        }
+      ],
+      "insiderTip": "Request a west-facing room in November to enjoy crisp sunsets over snow-dusted Mt. Fuji and illuminated Midtown Garden below."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver razor-sharp Mt. Fuji views, dazzling Midtown Christmas lights, and festive menus at Héritage and Hinokizaka.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Tokyo Midtown glows with Christmas illuminations and outdoor skating, while Hinokizaka hosts its exclusive December 31 New Year's Eve Kaiseki featuring snow crab, abalone, and Kobe beef.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner at Héritage by Kei Kobayashi",
+          "scope": "on-property",
+          "detail": "Celebrate December with refined holiday French gastronomy and vintage Champagne."
+        },
+        {
+          "title": "Clear-Sky Morning Swim at 46F Pool",
+          "scope": "on-property",
+          "detail": "Swim beneath dazzling winter skies with panoramic views of Tokyo Tower and Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full Midtown illuminations and crisp Mt. Fuji clarity before December 23–31 peak holiday rates."
+    }
+  }
+}

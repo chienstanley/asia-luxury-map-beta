@@ -1,0 +1,486 @@
+{
+  "hotelId": 19,
+  "hotelName": "1 Hotel Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Rising high above Akasaka inside Tokyo World Gate Akasaka, 1 Hotel Tokyo brings biophilic, nature-led luxury to the skyline with living moss walls, reclaimed timber, Bamford Wellness Spa, a sky-high indoor pool, and zero-waste Mediterranean-Japanese dining at 38th-floor NiNi, Spotted Stone, and Neighbors café. Its elevated urban sanctuary peaks in spring blossoms and crisp autumn, while dry winter skies deliver razor-sharp city views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear Akasaka skyline views and warming Bamford Wellness Spa rituals, though the swimming pool closes briefly Jan 26–27, 2027.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames crisp panoramas from 38th-floor NiNi Restaurant, which pairs Provençal-Mediterranean flavors with sustainably sourced winter Hyōgo Keisan beef and Miyabi tuna. Nearby Hie Shrine welcomes New Year Hatsumode visitors.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mediterranean-Japanese Dinner at NiNi (38F)",
+          "scope": "on-property",
+          "detail": "Savor seasonal zero-waste cuisine and Friday–Saturday resident DJ sets high above Akasaka."
+        },
+        {
+          "title": "Bamford Wellness Spa Organic Winter Ritual",
+          "scope": "on-property",
+          "detail": "Restore mind and body with holistic, plant-based treatments in a biophilic timber-and-stone sanctuary."
+        },
+        {
+          "title": "Hie Shrine Winter Hatsumode Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 6 minutes to ascend the historic vermilion torii tunnel of Edo Castle's guardian shrine."
+        }
+      ],
+      "insiderTip": "Note that the indoor swimming pool is scheduled for temporary maintenance closure on January 26–27, 2027."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded access to Bamford Wellness Spa, NiNi's weekend Le Brunch, and zero-waste mixology at Spotted Stone.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "NiNi hosts lively weekend Le Brunch and Wednesday 'La Vie en Rosé' free-flow evenings, while Spotted Stone pours creative zero-waste cocktails using spent espresso grounds and house-made citrus peels.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Zero-Waste Cocktail Innovation at Spotted Stone",
+          "scope": "on-property",
+          "detail": "Sample inventive drinks like the olive-oil-washed NiNi Martini and Second Life Espresso cocktails."
+        },
+        {
+          "title": "Weekend Le Brunch at NiNi",
+          "scope": "on-property",
+          "detail": "Linger over shared Mediterranean-Japanese plates and chilled pours 38 floors above Tokyo."
+        }
+      ],
+      "insiderTip": "Request a VIP window-seating table for NiNi's daily Afternoon Tea (12:00–4:30 PM) to enjoy Champagne with panoramic winter views."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to adjacent Ark Hills Sakura-zaka and Akasaka's quiet diplomatic avenues.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March ignites neighboring Ark Hills' Sakura-zaka (3 minutes away) and Akasaka Sacas with blooming cherry trees, while NiNi spotlights fresh spring greens from Tokyo Neo Farmers.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Ark Hills Sakura-zaka Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 3 minutes next door beneath a blooming tunnel of cherry blossoms framing Akasaka."
+        },
+        {
+          "title": "Garden-to-Table Spring Lunch at NiNi",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Tokyo Neo Farmers salads and market fish crudo 38 floors up."
+        }
+      ],
+      "insiderTip": "Stop by Neighbors café on your way out for organic matcha from The Matcha Tokyo and MAGURA organic granola."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Akasaka and Roppongi, though note the hotel's scheduled temporary closure on April 18–19, 2027.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms across Hie Shrine, Benkeibashi Moat, and Roppongi. Note that 1 Hotel Tokyo has a scheduled temporary hotel closure on April 18–19, 2027 for statutory maintenance.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hie Shrine & Benkeibashi Moat Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to photograph weeping cherry trees reflected in Edo Castle's outer moat."
+        },
+        {
+          "title": "Wednesday La Vie en Rosé at NiNi",
+          "scope": "on-property",
+          "detail": "Toast spring dusk 38 floors up with free-flowing rosé and Provençal-inspired small plates."
+        }
+      ],
+      "insiderTip": "Plan your April 2027 itinerary around the hotel's scheduled temporary closure on April 18–19, 2027."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) pairs biophilic indoor greenery with exclusive Sashiko craft workshops and lush Akasaka walks once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "On May 22–23, 2027, 1 Hotel Tokyo hosts a special Sashiko Gals Workshop for Mission members celebrating traditional Japanese textile mending, while Mori Art Museum's FY2027 exhibition runs 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Sashiko Gals Workshop for Mission Members",
+          "startDate": "2027-05-22",
+          "endDate": "2027-05-23",
+          "note": "On-property traditional Japanese sashiko stitching workshop celebrating sustainable craft."
+        },
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sashiko Sustainable Craft Workshop",
+          "scope": "on-property",
+          "detail": "Join Japanese artisans on May 22–23 to learn traditional indigo sashiko stitching."
+        },
+        {
+          "title": "Suntory Hall & Ark Hills Evening",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to Tokyo's premier classical concert hall after an early dinner at NiNi."
+        }
+      ],
+      "insiderTip": "Join 1 Hotels' complimentary Mission membership before arrival to unlock access to exclusive cultural workshops and spa perks."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor walking, though adjacent Hie Shrine's Sanno Matsuri and direct subway links shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Neighboring Hie Shrine celebrates Tokyo's historic Sanno Matsuri in mid-June, while 1 Hotel Tokyo's direct connection to Tameike-Sanno and Roppongi-itchome stations keeps commuting dry.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bamford Wellness Spa Rainy-Day Reset",
+          "scope": "on-property",
+          "detail": "Escape June storms with organic botanical body treatments and serene indoor pool laps."
+        },
+        {
+          "title": "Hie Shrine Sanno Matsuri Cultural Events",
+          "scope": "nearby-cultural",
+          "detail": "Experience sacred Shinto dances and traditional Edo festival atmosphere 6 minutes away."
+        }
+      ],
+      "insiderTip": "Use the direct underground connection from Tokyo World Gate Akasaka to stay completely umbrella-free during June downpours."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned sky lounges, organic spa treatments, and weekend DJ nights at NiNi.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled Provençal-inspired crudo, crisp rosé pours, and Friday–Saturday resident DJ sets at 38th-floor NiNi create a breezy, Riviera-meets-Tokyo summer escape.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Friday & Saturday Resident DJ Nights at NiNi",
+          "scope": "on-property",
+          "detail": "Cool down 38 floors up with Rosé Riviera cocktails and electric weekend energy."
+        },
+        {
+          "title": "Mori Art Museum & Roppongi Hills Escape",
+          "scope": "nearby-cultural",
+          "detail": "Spend peak midday heat in air-conditioned contemporary galleries 10 minutes away."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary filtered-water taps in every room and reusable glassware—part of 1 Hotel's zero-plastic mission."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the biophilic 38th-floor sanctuary into a cool indoor retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Akasaka's corporate towers quiet during mid-August Obon, the indoor swimming pool and Bamford Wellness Spa feel remarkably calm.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Skyline Indoor Pool & Cold-Towel Recovery",
+          "scope": "on-property",
+          "detail": "Swim in cool indoor comfort overlooking the sunlit Akasaka skyline."
+        },
+        {
+          "title": "24-Hour Seasonal In-Room Dining",
+          "scope": "on-property",
+          "detail": "Enjoy locally sourced organic bowls and chilled juices in your moss-and-timber suite."
+        }
+      ],
+      "insiderTip": "Book a Retreat Collection suite for generous living space and panoramic corner windows ideal for slow summer afternoons."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Tokyo's autumn museum season opens 10 minutes away.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, NiNi introduces early-autumn mushrooms, persimmon cocktails, and roasted pumpkin pistou soup.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner & Sake at NiNi",
+          "scope": "on-property",
+          "detail": "Pair mushroom carpaccio and sustainable seafood with rare IWA 5 or Dassai sake."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 10 minutes away on wet September afternoons."
+        }
+      ],
+      "insiderTip": "Use Akasaka's direct subway access to navigate Tokyo dry during passing September typhoon bands."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Akasaka, Roppongi, and Azabudai Hills effortless alongside peak autumn gastronomy at NiNi.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Comfortable 20°C sunshine illuminates Akasaka's leafy avenues, while NiNi celebrates autumn harvest with persimmon cocktails, roasted squash, and sustainable Hyōgo Keisan beef.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Harvest Tasting at NiNi",
+          "scope": "on-property",
+          "detail": "Savor Persimmon Palais cocktails and peak autumn farm-to-table dishes 38 floors up."
+        },
+        {
+          "title": "Akasaka Palace State Guest House Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to tour Japan's opulent Neo-Baroque guest palace in crisp October sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travelers in Akasaka and Roppongi."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples at Hie Shrine and Meiji Jingu Gaien's golden ginkgos with early winter illuminations.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crimson maples frame nearby Hie Shrine while Meiji Jingu Gaien's famous Ginkgo Avenue turns luminous yellow just two stops west on the Ginza Line.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hie Shrine & Jingu Gaien Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Admire red maples and golden ginkgo boulevards under crisp, dry November skies."
+        },
+        {
+          "title": "Afternoon Tea at NiNi Overlooking Dusk",
+          "scope": "on-property",
+          "detail": "Warm up with seasonal organic teas and pastries as crisp autumn twilight settles over Tokyo."
+        }
+      ],
+      "insiderTip": "Request an upper-floor room facing west in November to enjoy golden sunsets and occasional clear-sky Mt. Fuji views."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring 1 Hotel Tokyo's Winter Solstice offers, festive zero-waste dining at NiNi, and sparkling Akasaka and Roppongi illuminations.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The hotel celebrates Winter Solstice and the festive season with sustainable holiday decor, special menus at NiNi, and weekend Le Brunch overlooking sparkling Roppongi and Akasaka lights.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Dinner & Resident DJ at NiNi",
+          "scope": "on-property",
+          "detail": "Celebrate December 38 floors up with Mediterranean-Japanese holiday courses and Champagne."
+        },
+        {
+          "title": "Roppongi & Azabudai Christmas Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes south to stroll Tokyo's most dazzling winter light displays."
+        }
+      ],
+      "insiderTip": "Check the official website's Winter Solstice Offer for early-December value before December 23–31 peak holiday rates."
+    }
+  }
+}

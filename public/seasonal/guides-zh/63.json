@@ -1,0 +1,455 @@
+{
+  "hotelId": 63,
+  "hotelName": "坐忘林 (Zaborin)",
+  "city": "二世古",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "隱身於二世古花園（北海道俱知安）靜謐白樺林中的現代奢華溫泉旅館，僅設 15 棟獨立別墅，每棟皆配備地暖石材地板以及室內與露天雙座源泉掛流火山溫泉浴池。主廚瀨野嘉寬匠心打造的「北懷石（Kita-Kaiseki）」貫穿四季，在深冬大雪、涼爽夏收與金黃十月楓紅間展現極致美學。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下暴雪氣候（-10至-2°C，降雪豐沛）帶來及腰的二世古粉雪，以及高聳雪牆環繞的夢幻私人露天風呂。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "連綿不斷的西伯利亞粉雪為白樺林覆上兩公尺厚的純白積雪，主廚瀨野嘉寬則以北海道毛蟹、海膽與白老和牛譜寫冬日北懷石饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪牆環繞的私人火山露天風呂",
+          "scope": "on-property",
+          "detail": "浸入別墅專屬的源泉掛流露天火山溫泉，靜賞一月粉雪悄然穿過打燈的白樺枝枒。"
+        },
+        {
+          "title": "主廚瀨野嘉寬冬日北懷石晚宴",
+          "scope": "on-property",
+          "detail": "在隱密獨立包廂中從容品嚐多道式北國懷石料理，佐以珍稀北海道清酒。"
+        },
+        {
+          "title": "專屬接駁車直達二世古花園滑雪",
+          "scope": "concierge-access",
+          "detail": "搭乘坐忘林專屬冬季接駁車，10 分鐘即達花園雪場暢滑未經觸碰的樹林粉雪。"
+        }
+      ],
+      "insiderTip": "一月別墅務必提前 9 至 12 個月預訂；請於入住前至少 3 天提交坐忘林飲食禁忌表，並為冬季暴雪預留充裕的機場接駁時間。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽深冬氣候（-10至-1°C，降雪豐沛）兼具巔峰粉雪雪況與被白雪溫柔包覆的靜謐旅館隱居氛圍。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "厚實冬雪勾勒出極簡建築的純粹線條，私人包廂餐桌則正值冬季貝類、鱈魚白子與北海道清酒佐餐的極致時刻。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "野雪粉雪與雪鞋私人秘境導覽",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排私人嚮導深入二世古寂靜野雪樹林，歸來後立刻跳進熱氣氤氳的私人湯池。"
+        },
+        {
+          "title": "爐邊日本威士忌與清酒品鑑",
+          "scope": "on-property",
+          "detail": "於雪松與清水模交織的靜謐酒廊，細細品味珍稀北海道威士忌與精選在地佳釀。"
+        },
+        {
+          "title": "別墅內專屬指壓與芳療按摩",
+          "scope": "on-property",
+          "detail": "輪流浸泡室內外雙座火山溫泉後，於絕對私密的房內徹底舒緩滑雪後的肌肉緊繃。"
+        }
+      ],
+      "insiderTip": "預訂時請務必明確註明偏好「洋室（Yoshitsu，西式床鋪）」或「和室（Washitsu，榻榻米日式床墊）」別墅。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "回暖且晴朗的晚冬日子（-6至3°C，降雪適中）呈現清晰的羊蹄山遠景、春季滑雪與較充裕的訂房選擇。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "日照漸長的晴朗三月天，讓白雪覆頂的羊蹄山在雪原彼端清晰現身，冬日北懷石亦悄然融入初春海味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花園雪場晴空晨間滑雪",
+          "scope": "concierge-access",
+          "detail": "享受暖陽下的平整春雪與極短排隊人潮，午後回到坐忘林的靜謐森林懷抱。"
+        },
+        {
+          "title": "二世古蒸餾所與清酒廠私人參訪",
+          "scope": "concierge-access",
+          "detail": "午後短程驅車品嚐小批次北海道工藝琴酒、威士忌與春季鮮榨清酒。"
+        },
+        {
+          "title": "日式或西式晨曦饗宴早餐",
+          "scope": "on-property",
+          "detail": "伴隨陽光灑落白樺林，品嚐現炊北海道米飯、炭烤鮮魚與牧場新鮮乳製品。"
+        }
+      ],
+      "insiderTip": "三月房價相較一、二月滑雪巔峰期明顯親民，卻依然保有環繞露天風呂的深厚雪景。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與泥濘林道（-1至9°C，降雨適中）適逢花園滑雪纜車於四月初關閉，周邊區域進入極致沉靜期。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "隨著冬季纜車於四月初歇業，坐忘林化為純粹的避世之所，適合整日沉浸於溫泉、雪松圖書室閱讀與初春北海道貝類料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日室內外雙湯私人溫泉沉浸",
+          "scope": "on-property",
+          "detail": "在淡季極致寂靜的晨昏之間，於別墅兩座富含礦物質的浴池中忘卻時光。"
+        },
+        {
+          "title": "初春過渡期北懷石晚宴",
+          "scope": "on-property",
+          "detail": "搶先品嚐年度第一批野生山菜與冰冷海域的北海道鮮美海味。"
+        }
+      ],
+      "insiderTip": "此時二世古多數滑雪纜車與比羅夫季節餐廳皆未營業，建議將四月視為純粹的溫泉與美食隱居假期。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）迎來山谷晚櫻綻放，但高山健行步道仍覆蓋積雪。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月初至中旬俱知安與真狩一帶的北海道晚櫻在雪頂羊蹄山映襯下盛開，鮮嫩綠蘆筍亦正式登上坐忘林春季菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "羊蹄山麓賞櫻與田園景觀自駕",
+          "scope": "concierge-access",
+          "detail": "巡遊俱知安與真狩的櫻花林，欣賞粉嫩櫻花與山頭殘雪交織的春景。"
+        },
+        {
+          "title": "春季蘆筍與山菜北懷石",
+          "scope": "on-property",
+          "detail": "以甘甜在地蘆筍與細膩春季高湯，品味北海道大地甦醒的滋味。"
+        }
+      ],
+      "insiderTip": "淡季接駁車班次較精簡，若計畫於五月順遊小樽海岸或洞爺湖，建議租車自駕。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的森林氣候（9至20°C，降雨偏低）避開本州梅雨季，迎來翠綠白樺林、涼爽泡湯氣溫與泛舟體驗。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "北海道乾爽的六月將坐忘林的白樺林染成一片翠綠，清冽的 10°C 清晨最適合露天泡湯，搭配融雪泛舟與盛產綠蘆筍更顯愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "尻別川春季融雪泛舟",
+          "scope": "concierge-access",
+          "detail": "由私人嚮導帶領，在清澈融雪溪流中穿梭靜謐的白樺林谷。"
+        },
+        {
+          "title": "晨間林鳥鳴唱與露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在清新的六月晨風中泡湯，聆聽蓬勃林間與山鳥的晨間交響。"
+        },
+        {
+          "title": "初夏北懷石晚宴",
+          "scope": "on-property",
+          "detail": "細品新採二世古時蔬、北海道干貝與在地職人乳製品。"
+        }
+      ],
+      "insiderTip": "六月是避開東京梅雨季的私房時節，不僅能以遠低於冬季的房價入住，清晨氣溫亦極為適合露天泡湯。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）化為靜謐高山避暑勝地，兼具積丹海膽巔峰與涼爽夏夜。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月迎來積丹半島傳奇的夏季海膽解禁與高山野花盛開，距離僅數分鐘車程的花園雪場更於入夜點亮布魯斯・曼羅的 Mountain Lights 光影裝置。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛夏海膽北懷石饗宴",
+          "scope": "on-property",
+          "detail": "品嚐瀨野主廚以甘甜綿密的北海道夏海膽與當令農產匠心打造的極致料理。"
+        },
+        {
+          "title": "積丹半島海岸與海膽一日遊",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 70 分鐘，飽覽鈷藍色絕美海崖並享用漁村海膽午餐。"
+        },
+        {
+          "title": "花園 Mountain Lights 夜間纜車巡禮",
+          "scope": "nearby-cultural",
+          "detail": "入夜後驅車 10 分鐘前往花園，搭纜車靜靜滑過 18 萬盞光纖交織的璀璨山坡。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請務必隨手關閉紗門，避免山林飛蛾與昆蟲被明亮的別墅燈光吸引入內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）使坐忘林成為高爾夫、健行與品嚐北海道哈密瓜的理想夏日聖殿。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄在瀨野主廚的廚房中大放異彩，涼爽的 16°C 山林夏夜更讓私人露天火山溫泉即使在八月中旬依然迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "神仙沼亞高山濕原健行導覽",
+          "scope": "concierge-access",
+          "detail": "漫步木棧道穿越薄霧繚繞的高山濕原，遠眺二世古火山群峰。"
+        },
+        {
+          "title": "花園高爾夫球場晨間揮桿",
+          "scope": "nearby-cultural",
+          "detail": "於 10 分鐘車程外的白樺球道開球，感受北海道涼爽乾爽的山間空氣。"
+        },
+        {
+          "title": "星空下的暮色露天風呂",
+          "scope": "on-property",
+          "detail": "當夜溫降至舒爽的 16°C，沉浸於富含礦物質的火山溫泉中仰望繁星。"
+        }
+      ],
+      "insiderTip": "建議安排於下午 2 點至 5 點間辦理入住，預留充裕時間在晚間北懷石開席前先享受一場靜謐的森林泡湯。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）迎來北海道豐饒秋收、余市酒莊巡禮與靜謐別墅隱私。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "隨著涼爽泡湯氣溫回歸，北海道秋收季節以鮮甜鮭魚卵、南瓜、野生菇蕈與余市葡萄採收華麗揭幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "余市酒鄉與 Nikka 威士忌專車之旅",
+          "scope": "concierge-access",
+          "detail": "預約私人司機向北驅車 60 分鐘，探訪精品黑皮諾酒莊與歷史悠久的 Nikka 蒸餾所。"
+        },
+        {
+          "title": "秋收北懷石與余市葡萄酒佐餐",
+          "scope": "on-property",
+          "detail": "以坐忘林酒窖珍藏的稀少余市在地葡萄酒，佐配瀨野主廚的初秋北海道佳餚。"
+        },
+        {
+          "title": "靜謐晨茶與圖書室冥想",
+          "scope": "on-property",
+          "detail": "在九月寧靜白樺林間，細細體悟旅館「坐忘（靜坐忘憂）」的禪意哲學。"
+        }
+      ],
+      "insiderTip": "九月是葡萄酒愛好者的夢幻季節——不妨請坐忘林侍酒師為您的懷石料理搭配坊間難尋的余市自然酒。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）將坐忘林周圍的白樺林染成耀眼的金黃與火紅紅葉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中旬紅葉步入巔峰，將坐忘林私人白樺林染成一片璀璨金黃，搭配 5°C 清冽夜晚的露天溫泉與秋季菇蕈海鮮菜單，堪稱絕配。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金黃白樺紅葉露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "浸泡於蒸氣裊裊的火山溫泉中，任由金黃白樺葉緩緩飄落於私人石造湯池畔。"
+        },
+        {
+          "title": "二世古全景線賞楓兜風",
+          "scope": "concierge-access",
+          "detail": "馳騁山嶺公路，飽覽火紅花楸、金黃白樺與白煙裊裊的火山噴氣孔。"
+        },
+        {
+          "title": "秋蕈與鮭魚卵北懷石饗宴",
+          "scope": "on-property",
+          "detail": "以香氣濃郁的北海道秋蕈、鮮甜鮭魚卵與溫熱純米酒，頌讚深秋極致美味。"
+        }
+      ],
+      "insiderTip": "金黃白樺最盛期請提早預訂 10 月 5 日至 20 日；二世古全景線將於十月下旬冬季封路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車尚未開放，僅適合純粹館內靜養。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "落葉後的白樺枝幹與飄落的初雪勾勒出寂寥詩意的禪境，旅館正為冬季滑雪季暖身，初冬海鮮亦陸續上桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雙湯私人溫泉深度靜養",
+          "scope": "on-property",
+          "detail": "避開十一月濕冷雨雪，沉浸於溫熱地暖與室內外雙座火山溫泉的極致療癒中。"
+        },
+        {
+          "title": "初冬北懷石品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於靜謐私密包廂內享用暖胃高湯、冬季根莖時蔬與北海道冷水鮮魚。"
+        }
+      ],
+      "insiderTip": "若以滑雪或賞楓為目的建議避開十一月；十一月初起北海道自駕已強制配備冬季雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪紛飛的節慶日子（-8至0°C，降雪豐沛）為白樺林披上新雪，並迎來花園滑雪場開季。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月新雪將 15 棟別墅化為水墨冬景，花園滑雪纜車於月初開放，北海道鮮蟹與和牛亦成為節慶餐桌的主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "搭乘坐忘林接駁車搶滑早季粉雪",
+          "scope": "concierge-access",
+          "detail": "搭乘 10 分鐘專屬接駁車前往剛開季的花園雪場，暢享早冬粉雪。"
+        },
+        {
+          "title": "節慶冬日北懷石晚宴",
+          "scope": "on-property",
+          "detail": "以北海道螃蟹、頂級和牛與精選清酒佐餐，歡度聖誕與歲末佳節。"
+        },
+        {
+          "title": "雪夜私人露天溫泉靜泡",
+          "scope": "on-property",
+          "detail": "置身溫暖露天浴池，靜看十二月無聲落雪層層堆積於深色火山岩上。"
+        }
+      ],
+      "insiderTip": "十二月上旬（12月1日至15日）訂房較為從容且房價親民，聖誕節至跨年期間則適用旺季高價與最低連住規範。"
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "hotelId": 25,
+  "hotelName": "Kimpton Shinjuku Tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A stylish, pet-friendly Manhattan-meets-Tokyo boutique hotel in Nishi-Shinjuku steps from Shinjuku Central Park, Kimpton Shinjuku Tokyo pairs complimentary Evening Social Hour wine and bites with 2nd-floor District Brasserie, Bar & Lounge (reimagined in 2026 as a NY Steakhouse & California Lounge), ground-floor The Jones Café & Bar, and rooftop speakeasy 86. Its lively urban rhythm peaks in spring blossoms and autumn foliage, while winter shines for cozy hot-pot dinners.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) pair District's Winter Feast Hot Pot and daily complimentary Evening Social Hour with calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "District Brasserie, Bar & Lounge serves its inventive 'Winter Feast Hot Pot' (red wine-infused sukiyaki and butter-dashi broth with truffle-cheese egg) through February 28, while The Jones pours Birch Coffee alongside NYC-style croissants.",
+      "oneTimeEvents": [
+        {
+          "title": "Winter Feast Hot Pot at District",
+          "startDate": "2026-11-02",
+          "endDate": "2027-02-28",
+          "note": "On-property Western-style red wine sukiyaki and butter-dashi hot pot with 2-hour free-flow drinks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Complimentary Evening Social Hour",
+          "scope": "on-property",
+          "detail": "Mingle with fellow travelers and locals over complimentary wine, cocktails, and seasonal bites."
+        },
+        {
+          "title": "Winter Feast Hot Pot at District",
+          "scope": "on-property",
+          "detail": "Warm up with red-wine sukiyaki, truffle-cheese egg, and risotto finish in a buzzy 2F setting."
+        },
+        {
+          "title": "Meiji Jingu Winter Hatsumode Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes south to Tokyo's sacred evergreen forest shrine in crisp winter sunshine."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary Morning Kickstart coffee and tea service in the lobby before grabbing NYC-style pastries at The Jones."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) deliver uncrowded luxury, final weeks of District's Winter Feast Hot Pot, and cozy late-night cocktails at speakeasy 86.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "District concludes its Winter Feast Hot Pot on February 28, while the 17th-floor speakeasy bar 86 offers moody, vinyl-backed winter cocktails above Nishi-Shinjuku's skyscrapers.",
+      "oneTimeEvents": [
+        {
+          "title": "Winter Feast Hot Pot at District",
+          "startDate": "2026-11-02",
+          "endDate": "2027-02-28",
+          "note": "Final month of District's red-wine sukiyaki and butter-dashi winter hot pot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Late-Night Cocktails at Rooftop Bar 86",
+          "scope": "on-property",
+          "detail": "Slip into the intimate 17th-floor speakeasy for inventive craft cocktails and Nishi-Shinjuku night views."
+        },
+        {
+          "title": "Tokyo Metropolitan Government Building Clear-Sky View",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes north to the free 45th-floor observatory for razor-sharp winter Mt. Fuji views."
+        }
+      ],
+      "insiderTip": "Note that Kimpton Shinjuku Tokyo does not have a swimming pool—use the 24-hour fitness center or borrow complimentary cruiser bikes."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) reopen breezy terrace brunching at District alongside late-March cherry blossoms in Shinjuku Central Park and Shinjuku Gyoen.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings blooming cherry trees to Shinjuku Central Park (3 minutes away) and Shinjuku Gyoen (15 minutes east), while District's NY Steakhouse & California Lounge terrace welcomes sunny spring brunches.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NYC-Style Terrace Brunch at District",
+          "scope": "on-property",
+          "detail": "Linger over avocado toast, steak-and-eggs, and mimosas on the pet-friendly 2nd-floor terrace."
+        },
+        {
+          "title": "Shinjuku Central Park & Gyoen Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes to the neighboring park or 15 minutes to Shinjuku Gyoen's 1,000+ cherry trees."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, and request a higher-floor Premium Room facing Shinjuku Central Park."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak double-petalled Yaezakura cherry blossoms in Shinjuku Gyoen and lively open-air terrace dining.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's late-blooming Yaezakura trees keep sakura vibrant well into mid-April, while mild evenings make strolling Koshu-Kaido into Yoyogi and Harajuku effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NY Steakhouse Dinner at District",
+          "scope": "on-property",
+          "detail": "Experience District's signature New York steakhouse cuts and California-inspired sides."
+        },
+        {
+          "title": "Complimentary Bike Ride to Yoyogi Park",
+          "scope": "on-property",
+          "detail": "Borrow a hotel cruiser bike to pedal south through blooming April parks and cafés."
+        }
+      ],
+      "insiderTip": "Reserve District's popular weekend brunch online weeks ahead during April, as Tokyo's stylish crowd fills the terrace."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes outdoor patio coffee at The Jones and walking to Meiji Shrine and Shinjuku Gyoen's rose garden effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen's French Formal Garden blooms with 100+ varieties of fragrant roses in mid-May, while mild nights elevate rooftop drinks at 86.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Birch Coffee & Croffles at The Jones",
+          "scope": "on-property",
+          "detail": "Start mild May mornings at the buzzing ground-floor Manhattan-style café."
+        },
+        {
+          "title": "Tokyo Opera City Art Gallery Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes west to explore contemporary art exhibitions and architectural acoustics."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm terrace seating and easy IHG elite upgrades."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) close District's outdoor terrace, favoring cozy indoor café mornings and evening Social Hours.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Meiji Jingu's Inner Garden blooms with 1,500 purple irises in mid-June rain, while Kimpton's art-filled lobby and The Jones Café & Bar offer stylish shelter from downpours.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Art & Afternoon Tea at District",
+          "scope": "on-property",
+          "detail": "Enjoy playful New York-inspired themed afternoon teas in the design-forward 2nd-floor lounge."
+        },
+        {
+          "title": "Meiji Jingu Inner Garden Iris Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll under an umbrella to see vivid Japanese irises peak in June rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing upgrades to spacious Corner Suites with deep soaking tubs much easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned café lounging, evening Social Hours, and late-night speakeasy drinks.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled smoothies, iced Birch Coffee lattes at The Jones, and California-inspired summer seafood plates at District provide stylish relief from Shinjuku's humid July heat.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Wine Social Hour & Steakhouse Dinner",
+          "scope": "on-property",
+          "detail": "Transition seamlessly from complimentary sunset drinks into District's cool, buzzy dining room."
+        },
+        {
+          "title": "Isetan & NEWoMan Shinjuku Indoor Shopping",
+          "scope": "nearby-cultural",
+          "detail": "Duck into Shinjuku's premier air-conditioned fashion and food halls 10 minutes east."
+        }
+      ],
+      "insiderTip": "Use taxis from the hotel entrance during midday July heat rather than walking the 10–12 minutes to Shinjuku Station."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the hotel's stylish rooms and cafés into a cool indoor retreat.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "In-room yoga mats, curated local art, and lively evening Social Hours keep August stays upbeat despite intense midday urban heat.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "All-Day Brunch & Cold Brew at The Jones",
+          "scope": "on-property",
+          "detail": "Stay cool indoors with artisanal pastries, cold-brew coffees, and NYC-style deli favorites."
+        },
+        {
+          "title": "Late-Night Speakeasy Cocktails at 86",
+          "scope": "on-property",
+          "detail": "Unwind high above Nishi-Shinjuku after sunset cools the city."
+        }
+      ],
+      "insiderTip": "Mention Kimpton's seasonal 'Password' at check-in (posted on Kimpton social media) for a fun complimentary perk."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit terrace reliability, though autumn museum exhibitions and harvest menus begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, District introduces autumn-inspired afternoon teas and richer steakhouse pairings.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 20 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at District",
+          "scope": "on-property",
+          "detail": "Savor bold New York steakhouse flavors paired with California wines in cool indoor comfort."
+        },
+        {
+          "title": "SOMPO Museum of Art Rainy-Day Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north to view Van Gogh's 'Sunflowers' on wet September afternoons."
+        }
+      ],
+      "insiderTip": "Keep outdoor terrace brunch reservations flexible in September; District's sleek indoor dining room has the same vibrant energy."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes District's outdoor terrace, Shinjuku Central Park walks, and exploring Yoyogi effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Nishi-Shinjuku's parks and cafés, while District's terrace becomes a prime autumn spot for weekend brunch and evening wine.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Terrace Brunch at District",
+          "scope": "on-property",
+          "detail": "Enjoy crisp autumn sunshine, free-flow mimosas, and bold American-Japanese brunch plates."
+        },
+        {
+          "title": "Meiji Jingu & Yoyogi Park Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll south into Tokyo's largest green oasis in comfortable 20°C sunshine."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for design-focused luxury travelers in Shinjuku."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples in Shinjuku Gyoen with the launch of District's Winter Feast Hot Pot and NYC holiday afternoon tea.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Shinjuku Gyoen blazes with crimson maples throughout November, while District launches its Winter Feast Hot Pot (Nov 2) and New York Christmas-inspired Afternoon Tea (Nov 1).",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Shinjuku Gyoen Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes east to wander among fiery maple groves and peaceful reflection ponds."
+        },
+        {
+          "title": "Early-Winter Hot Pot at District",
+          "scope": "on-property",
+          "detail": "Warm up after crisp autumn walks with red-wine sukiyaki and truffle-cheese egg."
+        }
+      ],
+      "insiderTip": "Request an upper-floor room in November for crisp autumn sunsets over western Tokyo."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring Kimpton's festive NYC-style Christmas Brunch (Dec 1–25), holiday dinners at District, and sparkling Shinjuku illuminations.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kimpton Shinjuku Tokyo transforms into a festive New York holiday escape with NYC-Style Christmas Brunch (Dec 1–25), District Christmas Dinners (Dec 19–25), and artisanal holiday cakes at The Jones.",
+      "oneTimeEvents": [
+        {
+          "title": "NYC-Style Christmas Brunch at District",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-25",
+          "note": "On-property festive New York holiday brunch with optional free-flow mimosas (11:30 AM–5:00 PM)."
+        },
+        {
+          "title": "Winter Feast Hot Pot at District",
+          "startDate": "2026-11-02",
+          "endDate": "2027-02-28",
+          "note": "On-property red wine sukiyaki and butter-dashi winter hot pot with free-flow drinks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive NYC Christmas Brunch at District",
+          "scope": "on-property",
+          "detail": "Celebrate December with New York holiday favorites, welcome smoothies, and free-flow mimosas."
+        },
+        {
+          "title": "Shinjuku Southern Terrace Winter Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east to stroll sparkling holiday light tunnels leading to Shinjuku Station."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full NYC holiday decor and Christmas Brunch before December 23–31 peak holiday rates."
+    }
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "hotelId": 124,
+  "hotelName": "Park Hyatt Busan",
+  "city": "Busan",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    12
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Rising like a billowing sail sculpted by Daniel Libeskind inside Marine City right opposite the illuminated span of Gwangan Bridge, Park Hyatt Busan delivers Super Potato's warm granite-and-oak minimalism, 32F Dining Room wood-fired Hanwoo steaks, 30F Living Room & Lounge afternoon tea, and a dramatic indoor granite-framed pool staring straight across Suyeong Bay. April–May and September–November bring crystal bridge views, BIFF proximity (5 minutes from Busan Cinema Center), and the ultimate front-row seat in Korea for November's Busan Fireworks Festival.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny maritime winter (0–8°C, low rain)—much milder than Seoul, famed for Haeundae New Year sunrise crowds, winter snow crab, and steaming sea-view thermal spas.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "January's razor-sharp blue skies frame Marine City's futuristic towers alongside Dongbaekseom's forested island headland and coastal winter walks. At Park Hyatt Busan, swim beneath towering glass walls facing Gwangan Bridge in crisp January light before warming up over seasonal strawberry afternoon tea in the 30th-floor Lounge.",
+      "oneTimeEvents": [
+        {
+          "title": "Haeundae Polar Bear Festival & New Year Sunrise",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-10",
+          "note": "Thousands greet Korea's first sunrise along Haeundae Beach, followed by the joyful winter Polar Bear ocean plunge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "30F Sky Lobby Winter Sunrise & Granite-Framed Indoor Pool",
+          "scope": "on-property",
+          "detail": "Swim beneath towering glass walls facing Gwangan Bridge in crisp January light before warming up over seasonal strawberry afternoon tea in the 30th-floor Lounge."
+        },
+        {
+          "title": "Marine City Seawall Jog & Dongbaekseom Winter Sunrise",
+          "scope": "concierge-access",
+          "detail": "Step right outside onto Marine City's gleaming waterfront promenade for crisp January walks curving straight onto Dongbaekseom Island and Nurimaru APEC House."
+        },
+        {
+          "title": "Marine City Skyscraper Coastline & Dongbaekseom Camellias",
+          "scope": "nearby-cultural",
+          "detail": "January's razor-sharp blue skies frame Marine City's futuristic towers alongside Dongbaekseom's forested island headland and coastal winter walks."
+        }
+      ],
+      "insiderTip": "Always book a 'Gwangan Bridge Ocean View' room (not City/Marina side)—waking up to the entire illuminated suspension bridge framed in floor-to-ceiling glass defines Park Hyatt Busan."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry late-winter clarity (2–10°C) with brilliant cobalt seas, Seollal coastal feasts (Feb 6–9), and early camellias blooming on Dongbaekseom Island.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February pairs Korean New Year warmth (Feb 6–9) with blooming red camellias framing the iconic octagonal Nurimaru APEC House right across the harbor. At Park Hyatt Busan, celebrate Seollal (Feb 6–9) 32 stories above Suyeong Bay over prime charcoal-grilled Korean Hanwoo beef and freshly shucked oysters as Gwangan Bridge glows blue and gold.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Dongbaekseom Camellia Bloom",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Korean Lunar New Year holiday paired with red camellias framing the coastal boardwalk around Nurimaru APEC House."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dining Room 32F Wood-Fired Hanwoo & Seollal Bridge Lights",
+          "scope": "on-property",
+          "detail": "Celebrate Seollal (Feb 6–9) 32 stories above Suyeong Bay over prime charcoal-grilled Korean Hanwoo beef and freshly shucked oysters as Gwangan Bridge glows blue and gold."
+        },
+        {
+          "title": "Gwangalli Beach Cafés & Namcheon-dong Traditional Eats",
+          "scope": "concierge-access",
+          "detail": "Cross the bridge in 10 minutes to Gwangalli's stylish indie coffee roasters and seaside raw-fish halls during quiet February Seollal afternoons."
+        },
+        {
+          "title": "Seollal Coastal Traditions & Early Camellias at APEC House",
+          "scope": "nearby-cultural",
+          "detail": "February pairs Korean New Year warmth (Feb 6–9) with blooming red camellias framing the iconic octagonal Nurimaru APEC House right across the harbor."
+        }
+      ],
+      "insiderTip": "Reserve 32F Dining Room for a window booth by 6:00 PM in February to catch both sunset gold over Suyeong Bay and Gwangan Bridge's nightly LED illumination switch-on."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Rapid coastal warming (6–14°C) brings late-March cherry blossoms along Dalmaji-gil Hill and neighboring Jinhae—one of Korea's earliest spring displays.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings Busan's beloved residential cherry-blossom canopy across Suyeong Bay in Namcheon-dong alongside regional Jinhae blossoms. At Park Hyatt Busan, shake off winter chill inside Lumi Spa's serene timber sanctuaries before watching white sails return to Suyeong Bay Yachting Center directly below your floor-to-ceiling window.",
+      "oneTimeEvents": [
+        {
+          "title": "Jinhae Gunhangje Cherry Blossom Festival Opens",
+          "startDate": "2027-03-26",
+          "endDate": "2027-04-04",
+          "note": "Korea's grandest cherry blossom festival unfolds 50 minutes west of Busan along Yeojwacheon Stream and Gyeonghwa Station."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lumi Spa Botanical Renewal & Early Spring Yacht Harbor Views",
+          "scope": "on-property",
+          "detail": "Shake off winter chill inside Lumi Spa's serene timber sanctuaries before watching white sails return to Suyeong Bay Yachting Center directly below your floor-to-ceiling window."
+        },
+        {
+          "title": "Namcheon-dong Samik Beach Cherry Tunnel & Jinhae Day Trip",
+          "scope": "concierge-access",
+          "detail": "Stroll 10 minutes across to Namcheon-dong's legendary cherry-blossom residential alleys in late March or book a private dawn car to Jinhae Gunhangje."
+        },
+        {
+          "title": "Namcheon-dong Cherry Alley & Jinhae Spring Preview",
+          "scope": "nearby-cultural",
+          "detail": "Late March brings Busan's beloved residential cherry-blossom canopy across Suyeong Bay in Namcheon-dong alongside regional Jinhae blossoms."
+        }
+      ],
+      "insiderTip": "Walk 10 minutes across Suyeong River to Namcheon-dong's Samik Beach Apartments in late March—locals consider its cherry-blossom canopy even more enchanting than crowded tourist streets."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak coastal spring (10–18°C): cherry petals snow over Dalmaji-gil and Oncheoncheon Stream, Haeundae Blueline Sky Capsules glide over turquoise surf, and spring flounder peaks.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April unites blooming cherry avenues across Haeundae and Oncheoncheon with serene visits to Tadao Ando's concrete Lee Ufan Space nearby. At Park Hyatt Busan, enjoy breezy April twilight over handmade Busan-seafood pastas and crisp Italian whites at Living Room after a day among Dalmaji-gil's blooming cherry blossoms.",
+      "oneTimeEvents": [
+        {
+          "title": "Dalmaji-gil Moontan Road Cherry Blossoms & Blueline Spring",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-12",
+          "note": "Busan's famed ocean-view cherry tunnel arcs directly above Haeundae's eastern headland."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Living Room 31F Italian Coastal Dining & Cherry-Season Calm",
+          "scope": "on-property",
+          "detail": "Enjoy breezy April twilight over handmade Busan-seafood pastas and crisp Italian whites at Living Room after a day among Dalmaji-gil's blooming cherry blossoms."
+        },
+        {
+          "title": "Dalmaji-gil Blossoms & Blueline Coastal Sky Capsule",
+          "scope": "concierge-access",
+          "detail": "Take a 7-minute taxi along Haeundae Beach to Mipo Station for April's Sky Capsule cliff ride and blooming cherry canopies crowning Dalmaji Hill."
+        },
+        {
+          "title": "Peak Busan Cherry Blossoms & Lee Ufan Modern Art",
+          "scope": "nearby-cultural",
+          "detail": "April unites blooming cherry avenues across Haeundae and Oncheoncheon with serene visits to Tadao Ando's concrete Lee Ufan Space nearby."
+        }
+      ],
+      "insiderTip": "Pair an April afternoon tea in the 30th-floor Lounge with a stroll along Marine City's seawall—try their signature Busan-inspired sweet pastries while sailboats glide underneath."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunlit 14–22°C perfection: Haeundae Sand Festival sculptures rise on the shore, Samgwangsa Temple lights 40,000 Buddha's Birthday lanterns (May 13), and Suyeong Bay yachting shines.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "May lights up Busan with Buddha's Birthday's 40,000 temple lanterns (May 13) and gentle spring winds across Korea's premier yachting harbor. At Park Hyatt Busan, linger in the 30th-floor Lounge during mild May evenings as twilight turns Gwangan Bridge neon-indigo and sailboats glide straight past Marine City's seawall.",
+      "oneTimeEvents": [
+        {
+          "title": "Buddha's Birthday 40,000 Lanterns at Samgwangsa & Haeundae Sand Festival",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-24",
+          "note": "Samgwangsa Temple's CNN-famed hillside lantern canyon peaks for Buddha's Birthday (May 13), followed by international sand sculptures on Haeundae Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "30F Lounge Sunset Aperitifs & Suyeong Bay Yacht Panorama",
+          "scope": "on-property",
+          "detail": "Linger in the 30th-floor Lounge during mild May evenings as twilight turns Gwangan Bridge neon-indigo and sailboats glide straight past Marine City's seawall."
+        },
+        {
+          "title": "Suyeong Bay Private Yacht Launch Literally Next Door",
+          "scope": "concierge-access",
+          "detail": "Walk 3 minutes straight to Busan Yachting Center for a private sunset sail beneath Gwangan Bridge—no commute required from Park Hyatt's doorstep."
+        },
+        {
+          "title": "Samgwangsa 40,000 Lanterns & Suyeong Bay Yachting",
+          "scope": "nearby-cultural",
+          "detail": "May lights up Busan with Buddha's Birthday's 40,000 temple lanterns (May 13) and gentle spring winds across Korea's premier yachting harbor."
+        }
+      ],
+      "insiderTip": "Walk 3 minutes next door to Suyeong Bay Yachting Center for a 6:30 PM May sunset cruise—sailing right beneath Gwangan Bridge costs far less when booked directly at the marina."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (18–25°C) with Haeundae Beach officially opening June 1 and coastal blue hydrangeas blooming across Taejongdae before late-June Jangma monsoon arrives.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June bathes Busan's cliffs in vivid blue hydrangeas while Centum City's museums and cinema centers shine during late-month rain transitions. At Park Hyatt Busan, escape warming June midday humidity inside serene Super Potato oak-and-stone suites—complete with deep soaking tubs staring straight across Gwangan Bay.",
+      "oneTimeEvents": [
+        {
+          "title": "Taejongdae Coastal Hydrangea Season & Haeundae Beach Opening",
+          "startDate": "2027-06-15",
+          "endDate": "2027-07-05",
+          "note": "Cliffside Taejongsa Temple bursts into thousands of vivid blue and violet hydrangeas overlooking the Korea Strait."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Summer Culinary Pairing & Shaded High-Floor Refuge",
+          "scope": "on-property",
+          "detail": "Escape warming June midday humidity inside serene Super Potato oak-and-stone suites—complete with deep soaking tubs staring straight across Gwangan Bay."
+        },
+        {
+          "title": "Shinsegae Centum City & Busan Museum of Art 5 Minutes Away",
+          "scope": "concierge-access",
+          "detail": "Cross Suyeong River in 5 minutes to browse Korea's largest luxury department store, Spa Land thermal halls, and the Busan Museum of Art's Lee Ufan Space."
+        },
+        {
+          "title": "Taejongdae Hydrangeas & Centum Cultural District",
+          "scope": "nearby-cultural",
+          "detail": "June bathes Busan's cliffs in vivid blue hydrangeas while Centum City's museums and cinema centers shine during late-month rain transitions."
+        }
+      ],
+      "insiderTip": "Ask concierge in June for tickets to the Lee Ufan Space inside Busan Museum of Art (5 minutes away)—Tadao Ando's serene concrete pavilion pairs brilliantly with Park Hyatt's design ethos."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Busan's wettest Jangma monsoon month (22–28°C, high rain and sea fog)—shift toward ocean-view spas, Centum City galleries, and steaming Milmyeon or Jagalchi seafood halls.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July's atmospheric sea mist over Gwangan Bridge pairs effortlessly with F1963's celebrated industrial-chic bookstore, bamboo garden, and art exhibitions. At Park Hyatt Busan, turn July's heavy monsoon rains and cinematic sea fog into Park Hyatt's moodiest asset—watching clouds weave through Gwangan Bridge towers from a steaming hot sauna and 32F grill.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Sea Fog (Haemu) & Indoor Museum/Spa Season",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-25",
+          "note": "Dramatic summer sea mist drifts between Haeundae skyscrapers during Jangma rains—making Shinsegae Centum City and F1963 cultural halls ideal refuges."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jangma Sea-Mist Drama from 32F & Indoor Pool Sanctuary",
+          "scope": "on-property",
+          "detail": "Turn July's heavy monsoon rains and cinematic sea fog into Park Hyatt's moodiest asset—watching clouds weave through Gwangan Bridge towers from a steaming hot sauna and 32F grill."
+        },
+        {
+          "title": "F1963 Cultural Complex & Rainy-Day Millak the Market",
+          "scope": "concierge-access",
+          "detail": "Beat July's Jangma rains 8 minutes away at F1963's regenerated steel-wire factory galleries and Millak the Market's ocean-view artisan food hall."
+        },
+        {
+          "title": "Jangma Sea-Fog Aesthetics & F1963 Regenerated Culture",
+          "scope": "nearby-cultural",
+          "detail": "July's atmospheric sea mist over Gwangan Bridge pairs effortlessly with F1963's celebrated industrial-chic bookstore, bamboo garden, and art exhibitions."
+        }
+      ],
+      "insiderTip": "Swim in the indoor granite-framed pool on rainy July afternoons—its glass walls overlook Gwangan Bridge draped in sea fog, followed immediately by the panoramic cedar dry sauna."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak Korean summer beach energy (24–31°C): Haeundae's iconic parasol sea, Busan Sea Festival, and Gwangalli drone shows—hot and crowded with occasional typhoon watches.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "August brings peak Korean summer energy across Gwangalli and Haeundae, illuminated every Saturday night by synchronized aerial drone art over the bridge. At Park Hyatt Busan, skip crowded beaches in August and watch Gwangalli's famous Saturday night drone light shows and yachts shimmer directly across the bay from air-conditioned tranquility.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Sea Festival & Gwangalli M Drone Light Show",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-07",
+          "note": "Nightly beach concerts along Haeundae and Dadaepo plus Saturday evening drone constellations hovering above Gwangan Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cooling Above Summer Crowds & Saturday Drone-Show Views",
+          "scope": "on-property",
+          "detail": "Skip crowded beaches in August and watch Gwangalli's famous Saturday night drone light shows and yachts shimmer directly across the bay from air-conditioned tranquility."
+        },
+        {
+          "title": "Gwangalli Summer Night Drone Show & Millak Raw Fish",
+          "scope": "concierge-access",
+          "detail": "Zip 10 minutes across to Gwangalli Waterfront Park on August Saturday nights for live busking, fresh sliced sashimi, and overhead drone constellations."
+        },
+        {
+          "title": "Gwangalli Summer Drone Shows & Haeundae Beach Energy",
+          "scope": "nearby-cultural",
+          "detail": "August brings peak Korean summer energy across Gwangalli and Haeundae, illuminated every Saturday night by synchronized aerial drone art over the bridge."
+        }
+      ],
+      "insiderTip": "Check the Saturday schedule for Gwangalli's M Drone Light Show (typically 8:00 PM & 10:00 PM in August)—you can watch the aerial choreography clearly right from Gwangan Bridge-view rooms!"
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Post-summer bliss (20–27°C): sweltering humidity lifts, beach crowds vanish, Chuseok full-moon tides sparkle (Sep 14–16), and autumn gizzard shad (Jeoneo) arrives in markets.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September's Harvest Moon (Sep 14–16) illuminates Gwangan Bay while cooling breezes make Millak Waterfront Park's evening sea-breeze picnics iconic. At Park Hyatt Busan, watch the luminous September 15 Harvest Moon rise straight behind Gwangan Bridge's suspension cables while Dining Room pairs peak autumn Korean seafood with fine Burgundy.",
+      "oneTimeEvents": [
+        {
+          "title": "Chuseok Harvest Moon (Sep 14–16) & Autumn Gizzard Shad Season",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Korea's Harvest Festival turns Dalmaji-gil Moon-Viewing Pavilion magical under the full moon as savory autumn Jeoneo sashimi peaks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chuseok Harvest Moon Over Gwangan Bridge (Sep 14–16)",
+          "scope": "on-property",
+          "detail": "Watch the luminous September 15 Harvest Moon rise straight behind Gwangan Bridge's suspension cables while Dining Room pairs peak autumn Korean seafood with fine Burgundy."
+        },
+        {
+          "title": "Haeundae The Bay 101 & Chuseok Coastal Night Walk",
+          "scope": "concierge-access",
+          "detail": "Walk 8 minutes past The Bay 101's glowing skyscraper reflections onto Haeundae Beach for breezy September full-moon seaside strolls."
+        },
+        {
+          "title": "Chuseok Harvest Moon & Millak Autumn Seafood Culture",
+          "scope": "nearby-cultural",
+          "detail": "September's Harvest Moon (Sep 14–16) illuminates Gwangan Bay while cooling breezes make Millak Waterfront Park's evening sea-breeze picnics iconic."
+        }
+      ],
+      "insiderTip": "During Chuseok (Sep 14–16), confirm Dining Room and Living Room hours ahead, and request a west-facing high floor to watch the giant harvest moon track across Suyeong Bay."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Busan's undisputed golden crown (14–22°C, crisp blue skies): the Busan International Film Festival (BIFF) brings global cinema royalty to Haeundae and Centum City.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October centers global film culture right across Suyeong River at Busan Cinema Center—red carpets, outdoor screenings, and autumn sea clarity. At Park Hyatt Busan, base yourself at Busan's smartest BIFF luxury address—quietly separated from Haeundae's traffic yet just a 5-minute drive across the bridge to Busan Cinema Center's red carpets.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan International Film Festival (BIFF 2027)",
+          "startDate": "2027-10-06",
+          "endDate": "2027-10-15",
+          "note": "Asia's premier film festival fills Busan Cinema Center and Haeundae BIFF Village with red-carpet premieres, outdoor screenings, and director talks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "BIFF VIP Haven: 5 Minutes from Busan Cinema Center",
+          "scope": "on-property",
+          "detail": "Base yourself at Busan's smartest BIFF luxury address—quietly separated from Haeundae's traffic yet just a 5-minute drive across the bridge to Busan Cinema Center's red carpets."
+        },
+        {
+          "title": "BIFF Busan Cinema Center 5-Minute VIP Transfers",
+          "scope": "concierge-access",
+          "detail": "Glide straight from Park Hyatt to October's Busan International Film Festival red-carpet premieres and director Q&As in just five minutes across Suyeong Bridge."
+        },
+        {
+          "title": "Busan International Film Festival (BIFF) at Centum City",
+          "scope": "nearby-cultural",
+          "detail": "October centers global film culture right across Suyeong River at Busan Cinema Center—red carpets, outdoor screenings, and autumn sea clarity."
+        }
+      ],
+      "insiderTip": "Book Park Hyatt Busan 5–6 months ahead for October's BIFF—being 5 minutes from Busan Cinema Center makes it the single most convenient luxury hotel for film-festival attendees."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sparkling crisp skies (8–17°C, low rain): the thunderous Busan Fireworks Festival lights up Gwangan Bridge while ancient Beomeosa Temple blazes crimson and gold.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November delivers South Korea's most iconic pyrotechnic festival directly above Gwangan Bridge, paired with fiery autumn foliage across Geumjeongsan. At Park Hyatt Busan, claim the single most coveted hotel window in all of South Korea—watching millions of fireworks cascade straight off Gwangan Bridge right in front of your floor-to-ceiling glass.",
+      "oneTimeEvents": [
+        {
+          "title": "Busan Fireworks Festival over Gwangan Bridge",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-06",
+          "note": "Korea's grandest maritime pyrotechnic spectacle synchronized with music across Gwangan Bridge and Gwangalli Bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Korea's #1 Front-Row Seat for Busan Fireworks Festival (Nov)",
+          "scope": "on-property",
+          "detail": "Claim the single most coveted hotel window in all of South Korea—watching millions of fireworks cascade straight off Gwangan Bridge right in front of your floor-to-ceiling glass."
+        },
+        {
+          "title": "Beomeosa Foliage Excursion & Fireworks-Day Staying Put",
+          "scope": "concierge-access",
+          "detail": "Explore fiery November maples at Beomeosa Temple by morning—then return to Marine City by early afternoon before Fireworks Festival road closures seal the peninsula."
+        },
+        {
+          "title": "Busan Fireworks Festival over Gwangan Bridge",
+          "scope": "nearby-cultural",
+          "detail": "November delivers South Korea's most iconic pyrotechnic festival directly above Gwangan Bridge, paired with fiery autumn foliage across Geumjeongsan."
+        }
+      ],
+      "insiderTip": "For November's Busan Fireworks Festival, reserve a Gwangan Bridge View room 6–9 months in advance—it is genuinely the #1 private fireworks viewing perch in all of South Korea."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Sunny, invigorating winter coast (2–10°C, dry): Haeundae Light Festival illuminates Gunam-ro and the sands, paired with steaming sea-view pools and winter yellowtail (Bang-eo).",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December glows with coastal light installations from Marine City to Haeundae Beach while winter cod soup (Daegutang) and yellowtail peak across local kitchens. At Park Hyatt Busan, celebrate December's crisp skies with festive artisanal bûche de Noël from Patisserie, sparkling winter sunsets over Suyeong Bay, and intimate New Year's Eve dinners at Dining Room.",
+      "oneTimeEvents": [
+        {
+          "title": "Haeundae Light Festival & Year-End Coastal Countdown",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Millions of ocean-wave LED installations glow nightly down Gunam-ro promenade onto Haeundae Beach."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Year-End Festive Patisserie, Winter Bridge Glow & Countdown",
+          "scope": "on-property",
+          "detail": "Celebrate December's crisp skies with festive artisanal bûche de Noël from Patisserie, sparkling winter sunsets over Suyeong Bay, and intimate New Year's Eve dinners at Dining Room."
+        },
+        {
+          "title": "Haeundae Light Festival & Centum Festive Shopping",
+          "scope": "concierge-access",
+          "detail": "Stroll 15 minutes along the glittering harbor to Haeundae's December Light Festival promenade, paired with luxury holiday shopping 5 minutes away at Centum City."
+        },
+        {
+          "title": "Haeundae Light Festival & Winter Maritime Culinary Peak",
+          "scope": "nearby-cultural",
+          "detail": "December glows with coastal light installations from Marine City to Haeundae Beach while winter cod soup (Daegutang) and yellowtail peak across local kitchens."
+        }
+      ],
+      "insiderTip": "Order a festive artisanal cake or seasonal pastries from the 1st-floor Patisserie in December and enjoy them in your soaking tub overlooking winter bridge lights."
+    }
+  }
+}

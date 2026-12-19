@@ -1,0 +1,457 @@
+{
+  "hotelId": 59,
+  "hotelName": "東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
+  "city": "二世古",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "隱身於二世古安努普利山腳、坐擁羊蹄山無遮蔽壯麗景致的日本首間麗思卡爾頓隱世酒店，結合滑進滑出（Ski-in/Ski-out）頂級粉雪體驗、富含礦物質的露天風呂，以及 Yukibana 產地直送料理與 Sushi Nagi 壽司無菜單饗宴。隆冬深厚粉雪與北海道涼爽翠綠的盛夏構成其雙重黃金季節，而融雪泥濘的春末與降雪前的十一月則建議避開。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下低溫（-10至-2°C，降雪豐沛）帶來二世古最乾爽深厚的粉雪，以及雪景環繞的夢幻露天風呂體驗。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "來自西伯利亞的冷氣團源源不絕帶來及腰粉雪，覆蓋二世古村的樹林雪道；館內 Yukibana 與 Sushi Nagi 晚宴則以當令北海道毛蟹、海膽與白老和牛揭開冬日味蕾序幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "頭班車野雪與樹林滑雪體驗",
+          "scope": "concierge-access",
+          "detail": "由私人山岳嚮導帶領，直接從滑雪管家中心出發，在二世古村的白樺林間馳騁一月未經觸碰的極致粉雪。"
+        },
+        {
+          "title": "雪景礦物露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "沉浸於熱氣氤氳的鹼性天然溫泉中，靜賞飄落於羊蹄山麓的細緻新雪。"
+        },
+        {
+          "title": "Sushi Nagi 冬日板前無菜單料理",
+          "scope": "on-property",
+          "detail": "預約席次稀少的板前座位，品嚐北海道當季貝類、油脂豐腴的黑鮪魚大腹與在地二世古清酒。"
+        }
+      ],
+      "insiderTip": "一月住宿、私人滑雪嚮導與 Sushi Nagi（週三及週日公休）請務必提前至少 6 個月預訂；二世古冬季易遇暴風雪白化現象，切勿自駕，建議預約酒店私人專車接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽多雪的氣候（-10至-1°C，降雪豐沛）兼具深厚粉雪與較高晴朗機率，能清晰遠眺羊蹄山絕景。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "每日持續降下的乾爽粉雪讓雪況維持巔峰，農曆新年更為山谷增添節慶氣息；鄰近的札幌雪祭（2月4日至11日）與小樽雪燈之路亦點亮北海道中部的冬夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "白樺林雪鞋健行導覽",
+          "scope": "concierge-access",
+          "detail": "跟隨東山自然生態嚮導深入靜謐積雪的山林秘境，歸來後以香濃熱可可暖身。"
+        },
+        {
+          "title": "Ume Lounge 滑雪後高山調酒時光",
+          "scope": "on-property",
+          "detail": "在熊熊燃燒的壁爐旁，啜飲以北海道植物特製的創意調酒與珍稀日本威士忌。"
+        },
+        {
+          "title": "Spa Chasi 溫泉水療舒緩修復",
+          "scope": "on-property",
+          "detail": "以在地白樺與艾草精油進行深層組織按摩，徹底釋放滑雪後的肌肉疲勞。"
+        }
+      ],
+      "insiderTip": "建議指定高樓層的「羊蹄山隱世客房（Yotei Reserve Room）」，在清冽的二月清晨欣賞羊蹄山從冬雲中緩緩現身的絕美瞬間。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "氣溫回暖且陽光露臉（-6至3°C，降雪適中），適合在晴空下遠眺羊蹄山並享受較少排隊人潮的春季滑雪。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "日照時間拉長加上頻繁的晴朗清晨，使三月成為冬季拍攝羊蹄山的最佳月份，高海拔雪碗仍有細雪持續補充。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "二世古聯合雪場晴空春季滑雪",
+          "scope": "on-property",
+          "detail": "在明媚的三月暖陽下暢滑寬敞平整的雪道，享受極短的纜車排隊時間。"
+        },
+        {
+          "title": "二世古清酒與威士忌酒廠私人巡禮",
+          "scope": "concierge-access",
+          "detail": "午後驅車短程造訪二世古蒸餾所（工藝琴酒與威士忌）及二世古酒造清酒廠。"
+        },
+        {
+          "title": "Yukibana 產地直送景觀午餐",
+          "scope": "on-property",
+          "detail": "佐著陽光灑落的羊蹄山景致，細品北海道乳製品、冬季根莖時蔬與炭烤海鮮。"
+        }
+      ],
+      "insiderTip": "三月上旬至中旬能完美兼顧清晨粉雪與午後暖陽，避開月底低海拔雪道轉趨濕軟的時期。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與泥濘步道（-1至9°C，降雨適中）適逢二世古村滑雪纜車於四月初關閉，周邊餐飲亦多進入休季。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "二世古村滑雪纜車通常於四月初結束營運，山谷進入融雪期，隱世酒店也迎來全年最靜謐的純粹泡湯與水療時光。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "靜謐溫泉與 Spa Chasi 療癒假期",
+          "scope": "on-property",
+          "detail": "在春季最寧靜的數週間，幾乎獨享富含礦物質的室內外溫泉浴池與芳療服務。"
+        },
+        {
+          "title": "Yukibana 春季懷石與海鮮料理",
+          "scope": "on-property",
+          "detail": "避開旺季人潮，從容品嚐初春北海道蘆筍與沿岸鮮甜貝類。"
+        }
+      ],
+      "insiderTip": "此時二世古村多數纜車及比羅夫季節性餐廳皆已休館；若計畫探訪小樽海岸或洞爺湖，建議租車自駕。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽的換季氣候（4至15°C，降雨適中）迎來山谷晚櫻綻放，但高海拔山岳步道仍被積雪覆蓋。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "北海道的晚櫻於五月初至中旬在俱知安與真狩一帶綻放，隨著山谷積雪消退，二世古村高爾夫球場也正式揭開綠季序幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "羊蹄山麓晚春賞櫻自駕巡禮",
+          "scope": "concierge-access",
+          "detail": "於五月初穿梭綻放的櫻花林，捕捉粉嫩花海與白雪皚皚羊蹄山同框的絕美畫面。"
+        },
+        {
+          "title": "二世古村高爾夫球場開季揮桿",
+          "scope": "nearby-cultural",
+          "detail": "在緊鄰酒店的阿諾帕瑪（Arnold Palmer）設計球場開球，感受初醒的翠綠果嶺。"
+        }
+      ],
+      "insiderTip": "多數高山健行步道至六月前仍泥濘或積雪未融，建議將行程聚焦於景觀兜風、高爾夫與溫泉療癒。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的氣候（9至20°C，降雨偏低）避開日本本州梅雨季，迎來綠季高爾夫、泛舟與鮮甜蘆筍盛產期。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "北海道幾乎不受梅雨季影響，六月空氣清朗，魯冰花盛開、二世古綠蘆筍正值巔峰，尻別川更迎來春季融雪泛舟的絕佳水位。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "尻別川春季融雪泛舟",
+          "scope": "concierge-access",
+          "detail": "由私人河流嚮導帶領，划行於清澈見底的融雪溪流，穿梭蔥鬱的白樺林谷。"
+        },
+        {
+          "title": "東山產地直送農園市集之旅",
+          "scope": "concierge-access",
+          "detail": "走訪二世古在地乳牛牧場與蘆筍農園，晚間再於 Yukibana 品嚐當日鮮採的豐收滋味。"
+        },
+        {
+          "title": "Ume Lounge 暮色壁爐微醺時光",
+          "scope": "on-property",
+          "detail": "在涼爽的六月黃昏遠眺羊蹄山，啜飲冰涼的北海道工藝琴通寧。"
+        }
+      ],
+      "insiderTip": "六月是避開東京與京都梅雨濕熱的私房秘境時節，且房價僅為冬季旺季的一小部分。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的山間氣候（14至24°C，降雨適中）是避開本州酷暑的清涼避暑勝地，正值夏季物產與戶外探險高峰。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月迎來羊蹄山高山野花綻放與積丹半島傳奇的夏季海膽解禁，二世古村的 Pure 戶外探險樂園亦在明亮的夏夜充滿活力。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "積丹半島海膽與絕美海岸私人之旅",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 75 分鐘，品嚐當令極品夏季海膽並飽覽鈷藍色的懸崖海景。"
+        },
+        {
+          "title": "Sushi Nagi 盛夏無菜單壽司饗宴",
+          "scope": "on-property",
+          "detail": "於檜木板前細品甘甜綿密的北海道夏海膽與在地現流白身魚。"
+        },
+        {
+          "title": "二世古田園電動單車導覽",
+          "scope": "concierge-access",
+          "detail": "在 22°C 的宜人陽光下，騎行穿越馬鈴薯花田、職人烘焙坊與羊蹄山全景道路。"
+        }
+      ],
+      "insiderTip": "山區入夜微涼，建議攜帶輕薄刷毛外套；若前往神仙沼林間步道健行，請備妥防蚊液。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽宜人的山間暖意（15至25°C，降雨適中）使東山成為健行、高爾夫與品嚐北海道哈密瓜的頂級避暑殿堂。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄躍上 Yukibana 餐桌；驅車 45 分鐘向南即可欣賞洞爺湖每晚施放的夏季煙火與澄澈星空。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "神仙沼與安努普利山健行導覽",
+          "scope": "concierge-access",
+          "detail": "漫步高架木棧道，深入火山群峰環抱的靜謐亞高山濕原。"
+        },
+        {
+          "title": "二世古村錦標賽級高爾夫揮桿",
+          "scope": "nearby-cultural",
+          "detail": "在毫無本州悶熱濕氣的清涼高山空氣中，暢打 18 洞山林球道。"
+        },
+        {
+          "title": "洞爺湖夕陽與夜間煙火專車之旅",
+          "scope": "concierge-access",
+          "detail": "午後預約私人專車前往火山口湖洞爺湖，享受湖畔晚宴與夜空煙火。"
+        }
+      ],
+      "insiderTip": "避開日本盂蘭盆節週（八月中旬）可享有更從容的高爾夫開球時段；八月初與八月底皆極為寧靜。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）迎來初秋豐收、澄澈山氣與楓紅前夕的靜謐步道。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "北海道秋收序幕揭開，新採馬鈴薯、南瓜、鮭魚卵以及余市果園的葡萄與蘋果陸續上市，高海拔山脊也悄然染上第一抹金黃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "余市葡萄酒莊與 Nikka 威士忌私人巡禮",
+          "scope": "concierge-access",
+          "detail": "向北驅車 60 分鐘，品鑑北海道精品黑皮諾酒莊與歷史悠久的 Nikka 余市蒸餾所。"
+        },
+        {
+          "title": "Yukibana 秋季豐收饗宴",
+          "scope": "on-property",
+          "detail": "以爐烤南瓜、秋鮭與在地起司，慶賀北海道九月的豐饒物產。"
+        },
+        {
+          "title": "晨間礦物露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在 12°C 的清冽晨風中，於靜謐白樺林環繞的熱氣溫泉裡甦醒身心。"
+        }
+      ],
+      "insiderTip": "九月是美食美酒旅人的理想季節，既能暢遊余市酒莊，也能避開夏季家庭人潮悠閒揮桿。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）為二世古火山山坡染上燦爛的金黃白樺與火紅楓葉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月初至中旬，紅葉美景自安努普利山與神仙沼一路蔓延至山谷，羊蹄山頂亦常在此時迎來初雪覆冠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "二世古全景線賞楓兜風",
+          "scope": "concierge-access",
+          "detail": "蜿蜒穿越山嶺公路，飽覽金黃白樺、赤紅花楸與白煙裊裊的火山噴氣孔。"
+        },
+        {
+          "title": "紅葉露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在漸涼的秋風中浸泡於溫熱礦物泉水，靜看金黃落葉隨風飄散。"
+        },
+        {
+          "title": "Sushi Nagi 秋季清酒與壽司佐餐",
+          "scope": "on-property",
+          "detail": "於私密板前品嚐肥美秋刀魚、鮮甜鮭魚卵與熟成北海道清酒。"
+        }
+      ],
+      "insiderTip": "賞楓黃金期鎖定 10 月 5 日至 20 日；請留意二世古全景線在十月下旬初雪降臨後即會進行冬季封路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車尚未開放至十一月底或十二月初。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "高爾夫球場與山區公路均已冬季封閉，雪道積雪仍在累積中，使十一月成為純粹適合水療與溫泉靜養的過渡季節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spa Chasi 與溫泉療癒避世之旅",
+          "scope": "on-property",
+          "detail": "在入冬前最寧靜的日子裡，悠閒穿梭於溫熱礦物浴池、乾蒸桑拿與客製化按摩療程之間。"
+        },
+        {
+          "title": "Ume Lounge 壁爐威士忌與暖心美饌",
+          "scope": "on-property",
+          "detail": "依偎在酒廊壁爐旁，靜賞初冬細雪掠過山谷。"
+        }
+      ],
+      "insiderTip": "若以滑雪或健行為目的建議避開十一月；本月起北海道所有租賃車輛皆強制規定配備冬季雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪紛飛的節慶時節（-8至0°C，降雪豐沛）揭開二世古滑雪季序幕，十二月下旬更洋溢濃厚的聖誕與跨年氛圍。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "二世古村滑雪纜車於十二月初開放，至聖誕節前已累積完整地形雪況；館內則以節慶高山晚宴、Ume Lounge 香檳祝酒與跨年慶典點亮冬夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "早季粉雪滑雪與滑雪管家服務",
+          "scope": "on-property",
+          "detail": "穿上預先烘暖的雪靴直接滑入雪道，體驗十二月暴雪堆疊出的傳奇粉雪基底。"
+        },
+        {
+          "title": "Yukibana 節慶北海道饗宴",
+          "scope": "on-property",
+          "detail": "以北海道螃蟹、頂級和牛與年份香檳，歡慶聖誕與跨年夜。"
+        },
+        {
+          "title": "雪夜露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在新雪覆蓋白樺林的冬日星空下，浸泡於溫暖溫泉中徹底放鬆。"
+        }
+      ],
+      "insiderTip": "十二月上旬（12月1日至15日）雪道人潮較少且房價相對親民；聖誕節至跨年期間則須提前 6 至 9 個月預訂。"
+    }
+  }
+}

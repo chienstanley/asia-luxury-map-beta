@@ -1,0 +1,447 @@
+{
+  "hotelId": 251,
+  "hotelName": "Hitotsu Notojima",
+  "city": "Nanao",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Set on the quiet eastern shore of Notojima Island overlooking Nanao Bay and the distant Tateyama Mountain Range, Hokuriku's first sushi auberge pairs eight oceanfront suites with counter omakase crafted by a Noto-born chef. Winter's legendary cold-water yellowtail, oysters, and snow crab alongside crisp spring and autumn coastal days define its prime seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, snow-dusted coastal days (0 to 6C, high precipitation/snow) deliver peak winter kan-buri yellowtail, Nanao Bay oysters, and clear Tateyama views.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Winter is gastronomic heaven on the Noto Peninsula, with fatty kan-buri (winter yellowtail), sweet Kano snow crab, cod milt (shirako), and plump Noto oysters peaking across the sushi counter.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Noto Sushi Omakase Counter",
+          "scope": "on-property",
+          "detail": "Savor peak-season Noto yellowtail, snow crab, and cold-water shellfish prepared live by a Noto-born master chef."
+        },
+        {
+          "title": "Oceanfront Private Bath & Bay Viewing",
+          "scope": "on-property",
+          "detail": "Soak in your suite's panoramic bath while watching snow-capped Tateyama peaks emerge across tranquil Nanao Bay."
+        },
+        {
+          "title": "Noto Craft Sake Pairing Session",
+          "scope": "on-property",
+          "detail": "Taste rare small-batch Noto junmai daiginjo sakes brewed with local spring water and winter rice."
+        }
+      ],
+      "insiderTip": "Allow extra transit buffer from Kanazawa via the JR Nanao Line in winter, and reserve the sushi counter at least 3 days ahead (omakase begins at 6 PM)."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, invigorating winter weather (0 to 7C, high precipitation/snow) sustains peak Noto oyster and crab season with tranquil island seclusion.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Nanao Bay's winter oyster harvest reaches its creamiest peak alongside Kano snow crab and sweet shrimp (amaebi), while snowy skies frame quiet walks along the island shore.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak-Season Noto Oyster & Crab Omakase",
+          "scope": "on-property",
+          "detail": "Experience the full bounty of Sea of Japan winter shellfish paired with warm Ishikawa sakes."
+        },
+        {
+          "title": "Wakura Onsen Thermal Excursion",
+          "scope": "concierge-access",
+          "detail": "Cross the Notojima Bridge (15 minutes) to soak in Wakura's historic salt-rich seaside hot springs."
+        },
+        {
+          "title": "Notojima Glass Art Museum Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore contemporary glass sculptures indoors on the island overlooking winter-lit Nanao Bay."
+        }
+      ],
+      "insiderTip": "Winter snow tires are essential if driving across the Notojima Bridge in February; otherwise arrange private transfers from Wakura Onsen Station."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, brightening coastal days (3 to 11C, moderate rain) offer the final weeks of winter snow crab and oysters with easing winds.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Kano snow crab season closes March 20 while early spring firefly squid (hotaru ika) and sea bream begin arriving in Nanao Bay.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Final-Season Crab & Early Spring Sushi Course",
+          "scope": "on-property",
+          "detail": "Catch the brief culinary overlap of late-winter snow crab and delicate spring Sea of Japan firefly squid."
+        },
+        {
+          "title": "Sunrise Coffee on Your Bayfront Terrace",
+          "scope": "on-property",
+          "detail": "Watch fishing boats glide across calm March waters with clear views of the snow-draped Tateyama Alps."
+        },
+        {
+          "title": "Nanao Ipponsugi Street Heritage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Browse 600-year-old merchant shops selling traditional Japanese candles, soy sauce, and lacquerware."
+        }
+      ],
+      "insiderTip": "Book before March 20 if Kano snow crab is your priority; late March is calmer and transitions into spring coastal seafood."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, breezy spring days (8 to 17C, moderate rain) bring island cherry blossoms, calm bay waters, and fresh Noto mountain vegetables.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom across Nanao's Komaruyama Park and Notojima's rural lanes in early-to-mid April, while spring sea bream (sakura-dai) and Noto wild vegetables enliven the omakase counter.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Sakura-Dai & Noto Sansai Omakase",
+          "scope": "on-property",
+          "detail": "Taste sweet spring sea bream, firefly squid, and freshly foraged Noto peninsula mountain sprouts."
+        },
+        {
+          "title": "Komaruyama Park & Nanao Castle Ruins Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath blooming sakura trees overlooking Nanao Bay and the Notojima Bridge."
+        },
+        {
+          "title": "Nanao Bay Dolphin-Watching Boat Charter",
+          "scope": "concierge-access",
+          "detail": "Spot the wild Indo-Pacific bottlenose dolphins that reside year-round in Notojima's calm coastal waters."
+        }
+      ],
+      "insiderTip": "Bring a light windbreaker for April bayfront walks—sea breezes off Toyama Bay stay crisp until May."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny coastal days (13 to 22C, low rain) pair Nanao's monumental Seihaku-sai Dekayama float festival with lush island greenery.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Nanao's UNESCO-listed Seihaku-sai Dekayama Festival (May 3-5) hauls three 12-meter, 20-tonne wooden floats through central Nanao, while calm seas make May prime for dolphin watching and kayaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Seihaku-sai Dekayama Giant Float Festival (May 3-5)",
+          "scope": "nearby-cultural",
+          "detail": "Witness Japan's largest wooden festival floats turning sharp corners at Otokonushi Shrine and Sentai Bridge."
+        },
+        {
+          "title": "Private Nanao Bay Dolphin & Coastal Cruise",
+          "scope": "concierge-access",
+          "detail": "Glide across mirror-calm emerald waters beside wild bottlenose dolphins under bright May sunshine."
+        },
+        {
+          "title": "Early-Summer Noto Seafood Omakase",
+          "scope": "on-property",
+          "detail": "Savor crisp, sweet early-summer white fish, abalone, and locally grown island vegetables."
+        }
+      ],
+      "insiderTip": "Book early May well in advance if targeting the May 3-5 Seihaku-sai festival; mid-to-late May offers equally lovely weather and total island tranquility."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent showers and humid coastal air (17 to 25C, high rain), obscuring views of the Tateyama Alps.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rainy-season hydrangeas bloom along Notojima's quiet lanes while plump summer rock oysters (iwagaki) begin their season across Nanao Bay.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Noto Rock Oyster Omakase",
+          "scope": "on-property",
+          "detail": "Indulge in rich, mineral-forward summer iwagaki oysters and seasonal nigiri without leaving the auberge."
+        },
+        {
+          "title": "Rainy-Day Suite & Private Bath Retreat",
+          "scope": "on-property",
+          "detail": "Watch monsoon mist drift across Nanao Bay from your private ocean-view bath and lounge."
+        }
+      ],
+      "insiderTip": "June is best treated as a purely culinary, slow-paced hideaway; pack waterproof footwear if exploring Nanao town."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (22 to 29C, high rain) makes midday island cycling intense, though rock oysters and sea breezes shine after dusk.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer rock oysters (iwagaki), Noto abalone, and sweet sea urchin peak in July, while coastal swimming and dolphin cruises run in calm morning seas.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Abalone & Rock Oyster Sushi Course",
+          "scope": "on-property",
+          "detail": "Enjoy chilled, crisp summer Noto shellfish paired with ice-cold Ishikawa sake."
+        },
+        {
+          "title": "Early-Morning Dolphin Swim & Kayaking",
+          "scope": "concierge-access",
+          "detail": "Head out on Nanao Bay before 9 AM to beat peak heat and paddle alongside wild dolphins."
+        }
+      ],
+      "insiderTip": "Schedule outdoor coastal excursions strictly in the morning, retreating to your air-conditioned oceanfront suite during 1-4 PM heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (23 to 31C, moderate rain) and summer humidity dominate daytime hours, offset by the dramatic Ishizaki Hoto lantern festival.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The spectacular Ishizaki Hoto Festival (first Saturday of August) parades towering 15-meter illuminated kiriko lanterns through nearby Nanao fishing streets, accompanied by summer fireworks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ishizaki Hoto Towering Lantern Festival",
+          "scope": "nearby-cultural",
+          "detail": "Witness six massive, glowing wooden kiriko floats carried through Nanao's coastal alleys on the first Saturday of August."
+        },
+        {
+          "title": "Twilight Oceanfront Bath & Sushi Dinner",
+          "scope": "on-property",
+          "detail": "Cool down after sunset with a breezy coastal soak followed by Chef's summer Noto omakase."
+        }
+      ],
+      "insiderTip": "Book well ahead for the first weekend of August (Ishizaki Hoto Festival) and arrange private transport, as coastal roads close for the lantern parade."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm coastal days with occasional typhoon showers (19 to 26C, high rain) ease into crisp evenings and early autumn harvests.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Autumn sweetfish, newly harvested Noto Koshihikari rice (shari for the sushi counter), and early autumn red snow crab arrive as summer crowds depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "New-Harvest Noto Rice & Autumn Sushi Omakase",
+          "scope": "on-property",
+          "detail": "Taste the year's first freshly harvested Noto rice paired with rich early-autumn Sea of Japan fish."
+        },
+        {
+          "title": "Notojima Island E-Bike & Pottery Studio Ride",
+          "scope": "concierge-access",
+          "detail": "Cycle quiet coastal lanes lined with golden rice paddies once late-September temperatures cool."
+        }
+      ],
+      "insiderTip": "Late September offers a tranquil sweet spot of newly harvested sushi rice, calm bay breezes, and effortless counter reservations."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, clear autumn days (13 to 21C, moderate rain) deliver mirror-calm Nanao Bay reflections, golden coastal hills, and peak autumn fish.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Clear autumn skies sharpen views of the Tateyama Alps across Toyama Bay while fatty autumn mackerel, blackthroat seaperch (nodoguro), and Noto mushrooms peak at the sushi counter.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Nodoguro & Noto Harvest Omakase",
+          "scope": "on-property",
+          "detail": "Savor charcoal-seared blackthroat seaperch and peak autumn coastal fish at the intimate counter."
+        },
+        {
+          "title": "Sunrise Coastal Walk & Dolphin Spotting",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the crisp October shoreline watching calm bay waters and migrating seabirds."
+        },
+        {
+          "title": "Noto Peninsula Scenic Wine & Salt Farm Drive",
+          "scope": "concierge-access",
+          "detail": "Visit Noto Wine's Anamizu vineyards and traditional coastal sea-salt makers."
+        }
+      ],
+      "insiderTip": "October is arguably the single best month for combining comfortable island touring with elite autumn Sea of Japan sushi."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, invigorating days (7 to 15C, moderate rain) launch Ishikawa's celebrated Kano snow crab season on November 6 alongside autumn foliage.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Kano crab (Ishikawa's tagged male snow crab) and kobako-gani (female snow crab with rich roe, available only Nov-Dec) open November 6, turning Hitotsu Notojima into a premier culinary pilgrimage.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Kano Crab & Kobako-Gani Omakase",
+          "scope": "on-property",
+          "detail": "Taste rare, brief-season female snow crab roe and sweet male crab alongside winter-ready Noto fish."
+        },
+        {
+          "title": "Steaming Oceanfront Bath at Dusk",
+          "scope": "on-property",
+          "detail": "Soak in hot water overlooking dramatic late-autumn clouds gathering over Nanao Bay."
+        },
+        {
+          "title": "Nanao & Wakura Autumn Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Explore crimson-tinted hillsides and historic temples across Nanao before winter storms arrive."
+        }
+      ],
+      "insiderTip": "Book November stays on or after November 7 months in advance—kobako-gani (female snow crab) is only legally harvested through late December."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Chilly, blustery early-winter days (3 to 9C, high precipitation/snow) bring peak winter yellowtail, oysters, and final-weeks kobako-gani crab.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 9,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December delivers the final weeks of prized kobako-gani female snow crab alongside surging kan-buri yellowtail and plump Noto oysters as first snow dusts the island.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Year-End Winter Seafood & Crab Omakase",
+          "scope": "on-property",
+          "detail": "Celebrate the close of the year with Hokkaido-rivaling Noto crab, winter buri, and celebratory sake."
+        },
+        {
+          "title": "Private Suite Thermal Soak & Winter Stargazing",
+          "scope": "on-property",
+          "detail": "Unwind indoors listening to winter Sea of Japan winds while soaking in panoramic bayfront warmth."
+        }
+      ],
+      "insiderTip": "Confirm holiday operating dates for late December early, as this 8-suite auberge fills rapidly with domestic gastronomy travelers."
+    }
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "hotelId": 342,
+  "hotelName": "鶴幸 (Tsuruko)",
+  "city": "金澤",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隱身於金澤市中心高岡町、距近江町市場與兼六園皆步行可達，這座米其林一星鑰且以成人旅客為主的割烹旅館僅設四間套房，每間皆配私人露天溫泉浴池與專屬房內用餐空間；由表千家茶師主持的迎賓抹茶茶道與精緻割烹料理，在冬季加能蟹季、春日賞櫻與十一月紅葉及雪吊（Yukitsuri）景致中最為迷人。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "1～7°C覆雪清冽的冬日伴隨較高降雪與降水，讓兼六園雪吊景致與加能蟹懷石料理相得益彰。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "白雪覆蓋兼六園圓錐狀雪吊松繩，套房專屬用餐空間則呈獻石川當令加能蟹、寒鰤與甜蝦，並搭配北陸清酒。",
+      "oneTimeEvents": [
+        {
+          "title": "從今日到明日：作品的守護 (From Today to Tomorrow: On the Stewardship of a Work)",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "距此約15分鐘步程的金澤21世紀美術館休館整修前的最終特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "傳統茶室表千家迎賓茶道",
+          "scope": "on-property",
+          "detail": "於靜謐冬日氛圍中，由表千家茶師現刷抹茶開啟住宿體驗。"
+        },
+        {
+          "title": "房內冬季加能蟹割烹晚宴",
+          "scope": "on-property",
+          "detail": "於套房專屬用餐空間中，近賞主廚現場料理石川雪蟹與冷水海鮮。"
+        },
+        {
+          "title": "兼六園覆雪晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "往東步行約15分鐘於清晨抵達，欣賞覆雪吊繩倒映於霞之池水面。"
+        }
+      ],
+      "insiderTip": "全館僅設四間套房且以成人旅客為主，若希望同時擁有私人露天溫泉浴池與私人桑拿可考慮約95平方公尺的「KOJU」套房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "1～8°C寒冷多雪的北陸冬日延續加能蟹旬味與冬日點燈，人潮亦較一月緩和。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "兼六園於二月部分週末夜晚舉行冬日點燈，加能蟹、金澤甜蝦與冬日牡蠣亦處於美味期。",
+      "oneTimeEvents": [
+        {
+          "title": "從今日到明日：作品的守護 (From Today to Tomorrow: On the Stewardship of a Work)",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "金澤21世紀美術館於2027年5月整修前的最終特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬雪紛飛中的私人露天溫泉泡湯",
+          "scope": "on-property",
+          "detail": "漫步於覆雪武士街巷後，於套房熱氣礦物泉湯中放鬆。"
+        },
+        {
+          "title": "兼六園冬日點燈與東茶屋街散步",
+          "scope": "nearby-cultural",
+          "detail": "欣賞點燈雪吊後，漫步於燈火映照的東茶屋街木造茶屋巷弄。"
+        }
+      ],
+      "insiderTip": "二月濕雪與降雨可能讓長町武家屋敷周邊石板路較滑，建議穿著防水且具防滑鞋底的靴履。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～12°C涼爽漸暖的春日帶來三月二十日前的加能蟹季尾聲與早春梅花。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "加能蟹季於三月二十日結束，兼六園梅林綻放清香紅白梅花，富山灣螢烏賊亦陸續登場。",
+      "oneTimeEvents": [
+        {
+          "title": "從今日到明日：作品的守護 (From Today to Tomorrow: On the Stewardship of a Work)",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "金澤21世紀美術館於2027年5月整修前的最終特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "季末加能蟹與早春割烹晚宴",
+          "scope": "on-property",
+          "detail": "把握晚冬石川雪蟹與細緻春旬螢烏賊交會的時節。"
+        },
+        {
+          "title": "鈴木大拙館與兼六園梅林散步",
+          "scope": "nearby-cultural",
+          "detail": "於水鏡之庭感受禪意建築後，欣賞約200株梅花。"
+        }
+      ],
+      "insiderTip": "若以加能蟹為重可安排三月二十日前，三月中旬至下旬則較為從容，為四月賞櫻暖身。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "9～18°C溫和宜人的春日，讓兼六園、金澤城與淺野川染上櫻花。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬兼六園逾400株櫻花（盛開週常伴隨夜櫻開放）與主計町茶屋旁淺野川櫻花盛開，金澤21世紀美術館整修前特展亦進入尾聲。",
+      "oneTimeEvents": [
+        {
+          "title": "從今日到明日：作品的守護 (From Today to Tomorrow: On the Stewardship of a Work)",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "金澤21世紀美術館展開約11個月整修前的閉幕特展尾聲。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "兼六園與金澤城清晨賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分自鶴幸步行出發，趁日間人潮前欣賞櫻花映襯的名園景致。"
+        },
+        {
+          "title": "春季加賀蔬菜與真鯛房內晚宴",
+          "scope": "on-property",
+          "detail": "於房內享用金澤春筍、春旬真鯛與北陸清酒佐餐。"
+        }
+      ],
+      "insiderTip": "全館僅設四間套房，四月賞櫻檔期建議提前5至6個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C溫暖清新的春日，在黃金週後展現翠綠庭園與清幽茶屋街區。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "兼六園苔原翠綠、鳶尾花綻放，近江町市場亦匯聚春夏日本海貝類與加賀傳統蔬菜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "近江町市場晨間散步與主廚早餐",
+          "scope": "on-property",
+          "detail": "步行數分鐘走訪金澤歷史海鮮市場後，享用細緻日式早餐。"
+        },
+        {
+          "title": "國立工藝館與加賀友禪工坊參訪",
+          "scope": "concierge-access",
+          "detail": "於金澤藝文園區探索漆器、陶瓷與手繪絲綢和服工藝。"
+        }
+      ],
+      "insiderTip": "金澤21世紀美術館於2027年5月6日至2028年3月進行大型整修，可改安排國立工藝館與鈴木大拙館。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～26°C梅雨帶來陣雨與高濕度，但六月初百萬石祭增添熱鬧氛圍。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "六月首個週末舉行的金澤百萬石祭有盛大武士行列與淺野川加賀友禪燈籠流，其後則進入多雨梅雨週。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金澤百萬石祭武士行列與燈籠流",
+          "scope": "nearby-cultural",
+          "detail": "六月初欣賞古裝行列與順著淺野川漂流的燈籠。"
+        },
+        {
+          "title": "雨日私人露天溫泉與割烹靜休",
+          "scope": "on-property",
+          "detail": "於數寄屋造簷廊聽雨，並於有頂私人溫泉浴池中放鬆。"
+        }
+      ],
+      "insiderTip": "若於六月造訪可鎖定首個週末的百萬石祭，下旬則較清幽且適合以美食為主的行程。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～30°C高溫潮濕讓正午庭園散步較悶熱，適合品嚐能登岩牡蠣與室內工藝展館。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "肥美的能登夏季岩牡蠣、加賀太胡瓜與冰涼北陸純米酒，為房內用餐帶來清爽滋味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季能登岩牡蠣與加賀蔬菜晚宴",
+          "scope": "on-property",
+          "detail": "於專屬用餐空間中，享用冰涼日本海貝類與夏蔬。"
+        },
+        {
+          "title": "金箔與漆器室內職人行程",
+          "scope": "concierge-access",
+          "detail": "避開正午濕氣，走訪東茶屋街歷史金箔與漆器工坊。"
+        }
+      ],
+      "insiderTip": "七月兼六園散步建議安排於7:00開園時段，避開日間高溫與濕氣。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～32°C暑氣讓日間走動較吃力，適合以冰涼割烹與暮色茶屋街散步為主。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月中旬兼六園有短暫夏日夜間點燈，主計町茶屋河畔燈火亦於日落後亮起。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "主計町茶屋與東茶屋街暮色散步",
+          "scope": "nearby-cultural",
+          "detail": "日落後於歷史木造茶屋巷弄漫步，欣賞燈火倒映淺野川。"
+        },
+        {
+          "title": "晚間私人溫泉與冰涼清酒",
+          "scope": "on-property",
+          "detail": "待市中心晚風轉涼後，於套房露天浴池中放鬆。"
+        }
+      ],
+      "insiderTip": "建議避開八月中旬盂蘭盆節新幹線與展館人潮高峰。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～27°C溫暖天候偶有颱風陣雨，隨晚間轉涼與喉黑魚季節漸入佳境。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "金澤代表性白身魚「喉黑魚」隨秋意漸豐油脂，石川新米與秋梨亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋喉黑魚與新米晚宴",
+          "scope": "on-property",
+          "detail": "於套房內品味炭烤喉黑魚與新收穫石川米。"
+        },
+        {
+          "title": "長町武家屋敷與野村家散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約10分鐘，於九月濕度緩和後走訪土牆武士巷弄。"
+        }
+      ],
+      "insiderTip": "九月下旬四間套房訂房較為從容，約22°C散步氣溫宜人。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～21°C清爽舒適的秋日，適合工藝工坊、茶道文化與喉黑魚美食體驗。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "秋旬喉黑魚、金澤甜蝦與野生菇蕈點亮鶴幸餐桌，清爽秋空亦適合走訪三大茶屋街。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季喉黑魚與北陸清酒佐餐",
+          "scope": "on-property",
+          "detail": "由侍酒師搭配珍稀石川純米大吟釀，細品秋旬魚鮮與菇蕈。"
+        },
+        {
+          "title": "茶屋街私人藝妓座敷文化之夜",
+          "scope": "concierge-access",
+          "detail": "透過禮賓部安排，於東茶屋街或西茶屋街體驗傳統樂舞。"
+        }
+      ],
+      "insiderTip": "十月兼具舒適的工藝與美食探索氣候，且避開十一月賞楓高峰溢價。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "8～16°C涼爽清爽的秋日，結合兼六園雪吊與紅楓，以及十一月六日加能蟹開季。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十一月一日起兼六園展開雪吊繩索架設並伴隨紅楓盛期，十一月六日則迎來石川加能蟹與短暫產季的香箱蟹（雌蟹）開季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季加能蟹與香箱蟹割烹盛宴",
+          "scope": "on-property",
+          "detail": "於眼前享用香甜雄蟹與濃郁雌蟹內子膏黃，開啟金澤秋冬美食高峰。"
+        },
+        {
+          "title": "兼六園紅葉與雪吊點燈",
+          "scope": "nearby-cultural",
+          "detail": "欣賞點燈丹楓與松樹雪吊倒映於庭園池水。"
+        }
+      ],
+      "insiderTip": "十一月七日以後的住宿建議提前5至6個月預訂，紅葉與香箱蟹重疊使此時訂房相當熱門。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "3～10°C微寒具冬意的初冬，帶來私人溫泉暖意、加能蟹盛宴與香箱蟹尾聲旬味。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "初雪輕覆兼六園雪吊，十二月可把握珍稀香箱蟹最後幾週旬味與寒鰤美味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歲末加能蟹與香箱蟹晚宴",
+          "scope": "on-property",
+          "detail": "於雌蟹年末產季結束前，品味石川冬旬海鮮。"
+        },
+        {
+          "title": "冬至茶道與私人露天溫泉泡湯",
+          "scope": "on-property",
+          "detail": "於從容抹茶儀式後，浸入套房露天泉湯暖身。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期建議提前半年以上預訂，並及早確認前往金澤站的北陸新幹線車票。"
+    }
+  }
+}

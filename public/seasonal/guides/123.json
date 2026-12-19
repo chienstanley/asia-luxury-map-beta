@@ -1,0 +1,574 @@
+{
+  "hotelId": 123,
+  "hotelName": "Andaz Seoul Gangnam",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Anchored directly above Apgujeong Station (Line 3) and seamlessly linked underground to Hyundai Department Store Apgujeong Main, Andaz Seoul Gangnam is Gangnam's vibrant couture-district lifestyle powerhouse. Designed by Dutch studio Piet Boon around Korea's traditional bojagi patchwork textile colors, it boasts Jogakbo Kitchen's theatrical open-grill dining (Seafood Grill, Meat & Co. Steakhouse, Bites & Wine), The Summer House's heated indoor pool backed by a towering 7-meter LED sky-wall and thermal spa, and effortless walking access to Garosu-gil, Dosan Park, Apgujeong Rodeo, and Cheongdam's blue-chip galleries.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp sub-zero winter (-6 to 2°C): coat-free underground access to Hyundai Department Store Apgujeong Main and Line 3 Subway pairs with The Summer House's warm 7m LED sky-pool & sauna.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January highlights Andaz Seoul Gangnam's chic urban convenience: slip underground directly from the lobby into Hyundai Department Store Apgujeong Main—long favored by Gangnam's stylish locals—or board Subway Line 3 straight across the Han River to Gyeongbokgung Palace in 15 minutes. Back indoors, The Summer House's heated indoor pool and hot Jacuzzi glow beneath a giant 7-meter LED sky-screen while Bites & Wine unveils vibrant winter Nonsan strawberry desserts.",
+      "oneTimeEvents": [
+        {
+          "title": "Bites & Wine Winter Strawberry Season & Apgujeong Luxury Sales",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Direct indoor entry to Hyundai Department Store Apgujeong Main pairs with seasonal Korean strawberry patisserie at Jogakbo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Summer House 7m LED Sky-Pool & Thermal Jacuzzi",
+          "scope": "on-property",
+          "detail": "Float in warm 30°C waters watching shifting serene Seoul landscapes across a 7-meter LED wall, then unwind in the dry and wet saunas."
+        },
+        {
+          "title": "Jogakbo Meat & Co. Charcoal-Grilled Hanwoo Dinner",
+          "scope": "on-property",
+          "detail": "Savor 400°C charcoal-oven Korean Hanwoo steaks and smoked seasonal vegetables in Piet Boon's vibrant patchwork-inspired dining hall."
+        },
+        {
+          "title": "Underground Coat-Free Walk to Hyundai Dept. Store Apgujeong Main",
+          "scope": "nearby-cultural",
+          "detail": "Browse Korea's premier luxury flagship department store and gourmet food hall directly beneath the intersection."
+        }
+      ],
+      "insiderTip": "Every room at Andaz Seoul Gangnam includes a complimentary minibar stocked with local Korean snacks and non-alcoholic craft drinks (replenished daily)—perfect after a brisk January shopping sprint."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late winter (-3 to 5°C): direct Line 3 subway reaches Gyeongbokgung's free Seollal celebrations (Feb 6–9) in 15 minutes while Apgujeong & Garosu-gil stay wonderfully calm.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February unlocks Andaz Seoul Gangnam's golden north-south link: during Korea's four-day Seollal Lunar New Year (Feb 6–9), ride Subway Line 3 directly from the hotel's basement straight to Gyeongbokgung and Anguk (Bukchon Hanok Village) in 15 minutes for free royal palace celebrations, then return to tranquil Apgujeong for Meat & Co. steaks and basement arcade cafes.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year Royal Palaces via Direct Line 3",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Basement Subway Line 3 connects Apgujeong straight to Anguk (Bukchon/Changdeokgung) and Gyeongbokgung with zero transfers."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zero-Transfer Line 3 Seollal Palace & Bukchon Day",
+          "scope": "nearby-cultural",
+          "detail": "Glide straight from Andaz's basement to Gyeongbokgung and Bukchon Hanok Village for Seollal guard ceremonies and traditional tea houses."
+        },
+        {
+          "title": "Bites & Wine Artisanal Strawberry Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Relax in Piet Boon's colorful 2F lounge with peak February Nonsan strawberry tarts and sparkling cocktails."
+        },
+        {
+          "title": "Apgujeong B1 Gourmet Arcade & Speakeasy Night",
+          "scope": "on-property",
+          "detail": "Explore Andaz's own vibrant basement arcade featuring Blue Bottle Coffee, artisan bakeries, and modern Korean eateries."
+        }
+      ],
+      "insiderTip": "Don't miss the basement arcade directly beneath Andaz Seoul Gangnam—it's home to a sleek Blue Bottle Coffee, cult Korean bakeries, and chic restaurants ideal on Seollal when neighborhood shops close."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Stylish early spring (2–11°C): Seoul Fashion Week fills walkable Dosan Park, Garosu-gil, and Apgujeong Rodeo with concept pop-ups, indie fragrance ateliers, and spring runway energy.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March puts Andaz Seoul Gangnam right in the epicenter of Seoul's fashion-and-beauty zeitgeist: walk 10 minutes west to Garosu-gil's iconic Tamburins, Nonfiction, and designer concept stores, or stroll 12 minutes east to Dosan Park's Haus Dosan (Gentle Monster / Nudake) and luxury patisseries buzzing with Seoul Fashion Week stylists.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Fashion Week & Dosan-Garosu-gil Flagship Pop-Up Month",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-28",
+          "note": "Apgujeong Rodeo, Dosan Park, and Garosu-gil—all walkable from Andaz—host Seoul's most inventive fashion and K-beauty pop-ups."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Walkable Design Loop: Garosu-gil to Dosan Park",
+          "scope": "nearby-cultural",
+          "detail": "Stroll Seoul's most fashionable neighborhoods—from Tamburins and Granhand on Garosu-gil to Gentle Monster's Haus Dosan and chic cafes around Dosan Park."
+        },
+        {
+          "title": "Jogakbo Seafood Grill Spring Shellfish & Natural Wine",
+          "scope": "on-property",
+          "detail": "Feast on charcoal-grilled Korean sea bream, spring clams, and crisp natural wines inside Andaz's lively 2F dining theater."
+        },
+        {
+          "title": "The Summer House Spa Spring Botanical Facial",
+          "scope": "on-property",
+          "detail": "Refresh dry winter skin with customized Korean-botanical treatments in tranquil basement spa suites."
+        }
+      ],
+      "insiderTip": "Ask the front desk for a high-floor 'Andaz Large King' or 'Gangnam Penthouse'—Piet Boon's sunlit warm-wood corners make staging your Garosu-gil & Apgujeong shopping finds effortless."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Chic cherry blossom spring (8–18°C): 5 minutes across Dongho Bridge to Seoul Forest's famous cherry blossom avenues & deer park, plus walkable Jamwon Hangang Park and Dosan Park blooms.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "April unveils one of Seoul's prettiest spring pairings just minutes from Andaz Seoul Gangnam: hop five minutes across Dongho Bridge (or two stops on Line 3 + Suin-Bundang) into Seoul Forest's sweeping cherry blossom pedestrian bridge and magnolia trails, stroll walkable Dosan Park's blossoms, or jog down to Jamwon Hangang Park's breezy riverside blooms before returning to Bites & Wine's lively aperitivo hour.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Forest & Jamwon Hangang Park Cherry Blossom Peak",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "Five minutes north across the river, Seoul Forest's famous cherry blossom pedestrian bridge and deer meadow bloom alongside neighboring Seongsu-dong cafes."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seoul Forest Cherry Blossom Bridge & Seongsu-dong Brunch",
+          "scope": "nearby-cultural",
+          "detail": "Cross Dongho Bridge at 8:00 AM to walk Seoul Forest's photogenic elevated cherry walkway before popping into Seongsu-dong's indie roasteries."
+        },
+        {
+          "title": "Jamwon Hangang Park Riverside Blossom Jog",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes north from Andaz directly to the Han River embankment lined with blossoming spring trees and willow greens."
+        },
+        {
+          "title": "Jogakbo Spring Bubble Brunch & Rosé",
+          "scope": "on-property",
+          "detail": "Celebrate April weekends with Andaz's buzzy unlimited-champagne/prosecco brunch, seafood tower, and live carving stations."
+        }
+      ],
+      "insiderTip": "Skip the crowded afternoon rush at Seoul Forest's Cherry Blossom Bridge—take a 5-minute taxi from Andaz at 7:30 AM, walk directly through the empty pink canopy, and reward yourself with artisan coffee in Seongsu."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Breezy sunlit spring (14–24°C): Garosu-gil & Apgujeong Rodeo terrace cafes open wide while direct Line 3 subway takes you straight to Jongno's UNESCO Yeon Deung Hoe Lantern Parade (May 8–9).",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "May brings dazzling 22°C terrace weather across Apgujeong, Cheongdam, and Garosu-gil—cafes fold open glass walls onto sun-dappled sidewalks while Jamwon Hangang Park invites sunset riverside picnics twelve minutes north. For Korea's iconic cultural highlight, ride Subway Line 3 directly from Andaz's basement to Jongno 3-ga for the UNESCO Yeon Deung Hoe Lotus Lantern Parade (May 8) and Buddha's Birthday (May 13).",
+      "oneTimeEvents": [
+        {
+          "title": "Yeon Deung Hoe (UNESCO Lotus Lantern Parade) via Direct Line 3",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Subway Line 3 runs directly from Apgujeong beneath Andaz to Jongno 3-ga (18 min) for May 8's lantern parade and Jogyesa's Buddha's Birthday illuminations."
+        },
+        {
+          "title": "Dosan Park & Apgujeong Rodeo Spring Terrace Season",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "Seoul's chicest open-air wine bars, bakeries, and flagship courtyards open fully under balmy May skies."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zero-Traffic Line 3 Excursion to Yeon Deung Hoe Lantern Parade",
+          "scope": "nearby-cultural",
+          "detail": "Ride straight to Jongno on May 8 to experience 100,000 illuminated lotus lanterns parading past historic Seoul."
+        },
+        {
+          "title": "Apgujeong Rodeo & Dosan Open-Air Wine Bar Crawl",
+          "scope": "concierge-access",
+          "detail": "Have Andaz's lifestyle hosts map out Seoul's hottest natural-wine terraces and modern Korean tapas counters ten minutes away."
+        },
+        {
+          "title": "Bites & Wine Craft Gin & Korean Botanical Cocktails",
+          "scope": "on-property",
+          "detail": "Unwind in Andaz's buzzing 2F social hub over inventive infusions using Korean hallabong citrus and pine needles."
+        }
+      ],
+      "insiderTip": "On May 8 (Yeon Deung Hoe), use Apgujeong Station Line 3 directly beneath the hotel to reach Jongno 3-ga in 18 minutes—crossing the Han River bridges by taxi during the parade takes over an hour."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–28°C): Bites & Wine launches creative Jeju apple-mango & seasonal melon bingsu while Apgujeong's evening patios buzz before late-June rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early-to-mid June brings sunny, breezy afternoons ideal for strolling Garosu-gil's tree-shaded boutiques and cooling off inside Andaz's Bites & Wine over sculptural Jeju apple-mango bingsu or creamy milk shaved ice. After dusk, Jamwon Hangang Park's floating cafes and Apgujeong Rodeo's lively neo-Korean bistros keep summer evenings vibrant.",
+      "oneTimeEvents": [
+        {
+          "title": "Andaz Summer Apple-Mango Bingsu & Apgujeong Patio Nights",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-28",
+          "note": "Seasonal luxury shaved ice launches at Bites & Wine alongside warm pre-monsoon evenings across Dosan and Garosu-gil."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bites & Wine Jeju Apple-Mango & Pistachio Bingsu",
+          "scope": "on-property",
+          "detail": "Cool down in Piet Boon's contemporary lounge with fresh Jeju apple-mango shaved ice crowned with artisanal sorbet and crumble."
+        },
+        {
+          "title": "Jamwon Hangang Park Floating Cafe & River Sunset",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes north to watch golden sunset light ripple across the Han River from Seoul's chic waterfront Starbucks and river decks."
+        },
+        {
+          "title": "Cheongdam K-Beauty Hair & Scalp Spa Experience",
+          "scope": "concierge-access",
+          "detail": "Have Andaz concierge book a coveted celebrity-stylist 15-step Korean scalp spa treatment ten minutes away in Cheongdam-dong."
+        }
+      ],
+      "insiderTip": "Apgujeong and Cheongdam are the global epicenter of K-beauty and celebrity scalp spas—ask Andaz's concierge to book an English-friendly Cheongdam clinic or 15-step scalp treatment at least 2 weeks before arrival."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain): direct indoor tunnel to Hyundai Department Store Apgujeong Main, Line 3 Subway, and The Summer House's LED sky-pool keep stays dry and glowing.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Even when July downpours soak Gangnam, Andaz Seoul Gangnam stays effortlessly connected: step straight through the basement passage into Hyundai Department Store Apgujeong Main, sip Blue Bottle espresso in Andaz's indoor arcade, or trade gloomy skies for sunny digital horizons inside The Summer House's 7-meter LED sky-pool and steaming thermal Jacuzzis.",
+      "oneTimeEvents": [
+        {
+          "title": "Rain-Proof Apgujeong Luxury & Sambok Gastronomy",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "Zero-rain underground entry to Hyundai Dept. Store Main and Line 3 Subway pairs with restorative Korean summer broths."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Summer House LED Sky-Pool & Herbal Sauna Escape",
+          "scope": "on-property",
+          "detail": "Escape monsoon rain beneath glowing 7-meter digital skies with warm thermal whirlpools and rejuvenating spa rituals."
+        },
+        {
+          "title": "Jogakbo Meat & Co. + Seafood Grill Rainy-Day Feast",
+          "scope": "on-property",
+          "detail": "Stay completely dry inside Andaz's lively 2F dining complex enjoying wood-fired steaks, chilled oysters, and bold reds."
+        },
+        {
+          "title": "Hyundai Dept. Store Main & K-Museum of Contemporary Art",
+          "scope": "nearby-cultural",
+          "detail": "Combine coat-free luxury shopping underground with a 5-minute taxi hop to Apgujeong's indoor contemporary art museum."
+        }
+      ],
+      "insiderTip": "In July, grab a morning pour-over at Andaz's basement Blue Bottle Coffee before ducking directly into Hyundai Department Store Main at 10:30 AM—not a single umbrella needed."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot vibrant summer (23–31°C): frosty indoor luxury, Apgujeong's legendary late-night dining & speakeasies, and evening Jamwon Hangang Park breezes beat daytime heat.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "August heat shifts Apgujeong onto a nocturnal timetable—spend scorching midday hours swimming in The Summer House's chilled oasis or browsing glacial boutiques at Hyundai Department Store and Galleria Luxury Hall, then emerge after 7:00 PM as Apgujeong Rodeo, Dosan Park, and nearby Jamwon Hangang Park ignite with Seoul's most stylish summer nightlife.",
+      "oneTimeEvents": [
+        {
+          "title": "Hangang Summer Festival (Jamwon & Banpo) & Liberation Day",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Evening watersports, riverside jazz, and Banpo Bridge's Rainbow Fountain light up the river minutes north of Andaz."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Apgujeong Rodeo & Cheongdam Speakeasy Hop After Dark",
+          "scope": "concierge-access",
+          "detail": "Discover hidden cocktail bars like Alice Cheongdam and Le Chamber—minutes from Andaz—once evening temperatures drop."
+        },
+        {
+          "title": "The Summer House Pool & Afternoon Cool-Down",
+          "scope": "on-property",
+          "detail": "Trade 31°C sidewalks for serene indoor laps, chilled towels, and complimentary minibar refreshments."
+        },
+        {
+          "title": "Banpo Bridge Moonlight Rainbow Fountain Evening",
+          "scope": "nearby-cultural",
+          "detail": "Ride 8 minutes west along the river after dinner to watch colorful illuminated fountains dance to music."
+        }
+      ],
+      "insiderTip": "Ask Andaz's concierge to reserve Alice Cheongdam (Asia's 50 Best fairy-tale speakeasy hidden inside a flower shop 10 minutes east) for a cool, theatrical August evening."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Unbeatable Cheongdam Gallery Night base (17–26°C): walkable to Cheongdam's blue-chip galleries (SongEun, Perrotin, Gladstone) during Seoul Art Week (Sep 8–12) with easy links to DDP & COEX.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September turns Andaz Seoul Gangnam into the ultimate art-and-fashion insider base: during Frieze Seoul 2027 (newly at DDP) & Kiaf (COEX) on Sep 8–12, you are within a breezy stroll of Cheongdam Gallery Night's blue-chip openings (SongEun, Perrotin, Gladstone, König) and 15 minutes straight across Dongho Bridge to DDP—followed by Chuseok's luminous harvest moon (Sep 14–16) and serene Garosu-gil strolls.",
+      "oneTimeEvents": [
+        {
+          "title": "Cheongdam Gallery Night, Frieze Seoul 2027 (DDP) & Kiaf (COEX)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Walkable to Dosan/Cheongdam galleries (SongEun, Perrotin, Gladstone) and just 15 min across Dongho Bridge to Frieze's new 2027 home at DDP."
+        },
+        {
+          "title": "Chuseok Harvest Moon Festival",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Clear autumn skies and free palace entry (15 min via direct Line 3) over Korea's harvest holiday."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cheongdam & Dosan Gallery Night VIP Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk east along Dosan-daero to hop between SongEun Art Space, Perrotin, and Gladstone's late-night champagne gallery openings."
+        },
+        {
+          "title": "Direct Cross-Bridge Hop to Frieze Seoul 2027 at DDP",
+          "scope": "concierge-access",
+          "detail": "Cross Dongho Bridge straight north to Zaha Hadid's DDP in 15 minutes before returning to Bites & Wine for collector nightcaps."
+        },
+        {
+          "title": "Direct Line 3 Chuseok Full-Moon Palace Evening",
+          "scope": "nearby-cultural",
+          "detail": "Ride 15 minutes straight to Gyeongbokgung and Bukchon during Chuseok's crisp harvest nights."
+        }
+      ],
+      "insiderTip": "For Frieze Seoul 2027 (Sep 8–12), Andaz sits right on the bridge axis linking DDP (Frieze), Cheongdam Gallery Night, and COEX (Kiaf)—book early and plan your Cheongdam gallery hop on foot from 5:00 PM."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Iconic golden ginkgo autumn (10–20°C, low rain): Garosu-gil ('Tree-Lined Street') and Seoul Forest's golden ginkgo avenues blaze minutes from Andaz under sapphire October skies.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is made for Garosu-gil—literally 'Tree-Lined Street'—whose iconic boulevard of mature ginkgo trees turns luminous gold just a 10-minute walk west of Andaz Seoul Gangnam. Five minutes across Dongho Bridge, Seoul Forest ignites in soaring yellow ginkgo alleys and scarlet maples, while Meat & Co. Steakhouse celebrates autumn with rich truffle and Hanwoo menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Garosu-gil & Seoul Forest Peak Golden Ginkgo Foliage",
+          "startDate": "2027-10-18",
+          "endDate": "2027-11-05",
+          "note": "Garosu-gil's iconic ginkgo boulevard (10 min walk) and Seoul Forest's towering yellow ginkgo grove (5 min across Dongho Bridge) reach peak brilliance."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Garosu-gil Golden Ginkgo & Boutique Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath glowing butter-yellow ginkgo canopies popping into indie Korean perfumeries, bakeries, and design ateliers."
+        },
+        {
+          "title": "Seoul Forest Ginkgo Grove & Deer Park Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Cross Dongho Bridge for towering golden ginkgo tunnels, crimson lake reflections, and trendy Seongsu-dong cafes right next door."
+        },
+        {
+          "title": "Meat & Co. Autumn Pine Mushroom & Hanwoo Tasting",
+          "scope": "on-property",
+          "detail": "Pair Korea's fragrant October wild mushrooms with charcoal-seared Hanwoo striploin and bold Napa or Piedmont reds."
+        }
+      ],
+      "insiderTip": "Walk Seoul Forest's straight Ginkgo Tree Forest path around 9:00 AM in late October when morning sun beams diagonally through golden leaves—it's just 5 minutes by taxi across Dongho Bridge from Andaz."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): golden ginkgo carpets shimmer along Garosu-gil and Dosan Park through early November before Galleria & Hyundai Dept. unveil haute couture holiday facades.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early November coats Garosu-gil and Dosan Park in bright yellow carpets of fallen ginkgo leaves under crisp jacket-weather skies. By mid-month, nearby Galleria Luxury Hall unveils its famous annual couture holiday exterior (often partnered with global fashion houses like Prada or Dior) alongside cozy mulled-wine and roasted-chestnut menus at Bites & Wine.",
+      "oneTimeEvents": [
+        {
+          "title": "Garosu-gil Late Ginkgo Carpets & Galleria Couture Christmas Unveiling",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Golden ginkgos peak early November before Apgujeong's Galleria Luxury Hall debuts its iconic designer holiday facade mid-month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dosan Park & Apgujeong Rodeo Golden Leaf Coffee Walk",
+          "scope": "nearby-cultural",
+          "detail": "Wander crisp yellow-carpeted lanes pausing at Camel Coffee, London Bagel Museum Dosan, and luxury concept stores."
+        },
+        {
+          "title": "Early Viewing of Galleria Luxury Hall Designer Holiday Facade",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes east along Apgujeong-ro to admire Korea's most fashion-forward luxury Christmas display before December crowds surge."
+        },
+        {
+          "title": "The Summer House Warm Sauna & Indoor Pool Evening",
+          "scope": "on-property",
+          "detail": "Unwind from brisk 8°C evening walks inside Andaz's glowing 7-meter LED pool and steamy thermal baths."
+        }
+      ],
+      "insiderTip": "Visit London Bagel Museum Dosan (a 12-minute walk from Andaz) right at 8:00 AM on a crisp November weekday—you'll beat the 90-minute weekend lines and stroll back through golden Dosan Park."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Couture festive winter (-4 to 4°C): walkable to Galleria Luxury Hall's iconic designer Christmas tree, sparkling Cheongdam/Apgujeong luxury facades, and Andaz's lively festive feasts.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December turns Apgujeong and Cheongdam-dong into Seoul's most glamorous open-air couture runway: Dior, Louis Vuitton, Chanel, and Galleria Luxury Hall light up Apgujeong-ro in dazzling architectural Christmas installations just a brisk walk from Andaz. Inside, Jogakbo hosts buoyant champagne-fueled Christmas Eve feasts while underground Line 3 zips directly to Gwanghwamun's winter lanterns and Shinsegae Myeongdong's viral facade.",
+      "oneTimeEvents": [
+        {
+          "title": "Apgujeong-Cheongdam Couture Holiday Lights & Galleria Tree",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Korea's most opulent fashion-house holiday facades illuminate Apgujeong-ro and Cheongdam Luxury Street right beside Andaz."
+        },
+        {
+          "title": "Shinsegae Myeongdong Media Facade & Seoul Lantern Festival",
+          "startDate": "2027-12-10",
+          "endDate": "2027-12-31",
+          "note": "Direct Subway Line 3 reaches Chungmuro/Myeongdong and Gwanghwamun's winter holiday spectacles in 15 minutes."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Apgujeong-ro & Cheongdam Couture Christmas Walk",
+          "scope": "nearby-cultural",
+          "detail": "Bundle up for a glittering evening stroll past Galleria Luxury Hall's designer tree, Dior's sculptural glowing boutique, and twinkling Dosan cafes."
+        },
+        {
+          "title": "Jogakbo Festive Bubble Brunch & Christmas Eve Gala",
+          "scope": "on-property",
+          "detail": "Celebrate in vibrant Piet Boon style over roasted prime rib, lobster grill, artisanal yule logs, and free-flowing Champagne."
+        },
+        {
+          "title": "Andaz Penthouse Suite Private New Year's Eve Celebration",
+          "scope": "on-property",
+          "detail": "Toast midnight overlooking Gangnam's glittering skyline or head down to Bites & Wine's lively countdown cocktail night."
+        }
+      ],
+      "insiderTip": "Walk east from Andaz at 6:00 PM in December to catch Galleria Luxury Hall, Louis Vuitton Maison (Frank Gehry), and Christian Dior Cheongdam all lit up in sequence—it's Seoul's chicest 25-minute holiday stroll."
+    }
+  }
+}

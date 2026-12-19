@@ -1,0 +1,431 @@
+{
+  "hotelId": 72,
+  "hotelName": "Fufu Kawaguchiko",
+  "city": "Fujikawaguchiko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Tucked into a fragrant pine forest on the north shore of Lake Kawaguchi, Fufu Kawaguchiko offers 32 wood-and-stone suites—every one with a direct Mt. Fuji view and private volcanic-stone onsen bath. Because dry winter and late-autumn skies maximize Mt. Fuji visibility, crisp cold-weather stays outperform cloud-prone summer months.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, crystal-clear skies (-6 to 5°C, low rain) deliver the year's highest Mt. Fuji visibility alongside private volcanic-stone onsen soaking and weekend lakeside fireworks.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "Snow-draped Mt. Fuji stands razor-sharp above Lake Kawaguchi most mornings. Restaurant Yamanoha serves wood-fired winter kaiseki featuring Koshu beef and warming broths, while Kawaguchiko Winter Fireworks light up weekend skies starting late January.",
+      "oneTimeEvents": [
+        {
+          "title": "2027 Kawaguchiko Winter Fireworks",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-23",
+          "note": "Weekend 8:00 PM fireworks over Lake Kawaguchi, easily viewed from the north shore."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Mt. Fuji View Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in your suite's lava-stone bath at dawn as pink alpenglow hits snow-capped Mt. Fuji."
+        },
+        {
+          "title": "Winter Morning Canoeing on Lake Kawaguchi",
+          "scope": "concierge-access",
+          "detail": "Glide across mirror-still 7:00 AM waters for inverted Mt. Fuji reflections and lakeside tea."
+        },
+        {
+          "title": "Fufu Kawaguchiko Aroma Water Workshop",
+          "scope": "on-property",
+          "detail": "Distill local forest botanicals into a custom room mist capturing the scent of Lake Kawaguchi."
+        }
+      ],
+      "insiderTip": "Request a 3rd or 4th-floor suite for elevated Mt. Fuji views above the pine treetops, and use snow tires if driving."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Frigid, dry air (-5 to 6°C, low rain) ensures peak Mt. Fuji clarity, paired with weekend winter fireworks and peaceful, uncrowded luxury.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "Kawaguchiko Winter Fireworks continue every Saturday and Sunday, culminating on February 23 (Mt. Fuji Day). After dark, guests gather around Fufu's outdoor bio-ethanol fireplaces with complimentary Yamanashi wines.",
+      "oneTimeEvents": [
+        {
+          "title": "2027 Kawaguchiko Winter Fireworks",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-23",
+          "note": "Weekend lakeside fireworks culminating on Mt. Fuji Day (February 23)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yamanoha Wood-Fired Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Dine at the counter or in a private booth on lava-stone-grilled Koshu beef and winter delicacies."
+        },
+        {
+          "title": "Mt. Fuji Day Lakeside Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch the February 23 celebratory fireworks reflect across the icy north shore."
+        }
+      ],
+      "insiderTip": "Book the hotel's complimentary shuttle from Kawaguchiko Station in advance, as local taxis can be scarce during winter evenings."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp mornings and mild afternoons (-1 to 10°C, moderate rain) maintain strong Mt. Fuji visibility while transitioning into early-spring outdoor excursions.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Early-morning canoeing shifts to 6:00 AM starts on March 1 as daylight lengthens. Clear March mornings still frame snow-heavy Mt. Fuji before spring haze arrives in the afternoon.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Jukai Forest Stroll & Tea",
+          "scope": "concierge-access",
+          "detail": "Walk through the mossy Aokigahara lava forest followed by lakeside tea time."
+        },
+        {
+          "title": "Morning Bath & Forest Terrace Coffee",
+          "scope": "on-property",
+          "detail": "Enjoy a steaming soak on your private balcony while watching morning light clear the valley."
+        }
+      ],
+      "insiderTip": "Stay at least two nights in March to double your odds of waking up to a completely cloudless Mt. Fuji."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Mild temperatures (4 to 15°C, moderate rain) bring iconic lakeside cherry blossoms and exclusive sakura canoeing, though peak crowds and spring haze require early starts.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "The Fuji-Kawaguchiko Cherry Blossom Festival blooms along the north shore in early-to-mid April, right near the hotel. Fufu's concierge offers special Cherry Blossom Canoeing tours with coffee breaks on uninhabited Unoshima Island.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sakura & Unoshima Island Canoe Tour",
+          "scope": "concierge-access",
+          "detail": "Paddle past blooming lakeside cherry trees and land on Unoshima Island for coffee (early–mid April)."
+        },
+        {
+          "title": "Chureito Pagoda Dawn Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Arrive by 6:30 AM to capture the iconic five-story pagoda framed by sakura and Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Reserve JR Fuji Excursion train seats 30 days ahead for April weekends to bypass severe expressway bus delays."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant temperatures (9 to 20°C, moderate rain) and lush forest greenery shine after Golden Week, with Mt. Fuji 5th-station trekking open and shibazakura in bloom.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Fuji Shibazakura Festival carpets the Motosu foothills in pink moss phlox through late May, while Fufu's guided Mt. Fuji 5th-station alpine treks showcase fresh greenery and seas of clouds.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mt. Fuji 5th Station Alpine Trek",
+          "scope": "concierge-access",
+          "detail": "Hike above the clouds with a private guide to spot alpine flora and Southern Alps vistas."
+        },
+        {
+          "title": "Spring Sansai & Lava-Grill Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged mountain vegetables and wood-fired dishes at Restaurant Yamanoha."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (Apr 29–May 5); mid-to-late May weekdays offer calm lakeside roads and lush forest air."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season clouds and high humidity (13 to 22°C, high rain) frequently hide Mt. Fuji, making this best for quiet indoor onsen soaking and late-June lavender.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Fragrant purple lavender begins blooming at nearby Oishi Park in late June for the Kawaguchiko Herb Festival. Rainy forest mists enhance the quiet, wood-scented ambiance of Fufu's spa and suites.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spa by Sisley Forest Treatment",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June rainstorms for botanical facials and massages."
+        },
+        {
+          "title": "Oishi Park Lavender Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the lakeside herb gardens in late June as purple lavender reaches early bloom."
+        }
+      ],
+      "insiderTip": "If Mt. Fuji stays hidden in June clouds, take advantage of the resort's Aroma Water workshop and Kubota Itchiku Art Museum nearby."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Summer humidity and cloud cover (17 to 26°C, high rain) yield the year's lowest Mt. Fuji visibility, though highland temperatures stay cooler than Tokyo.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Mt. Fuji's official climbing season opens July 1, and Oishi Park's lavender peaks in early-to-mid July. Yamanashi's celebrated summer peach harvest arrives on Yamanoha's dessert and breakfast menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunrise Canoeing Before Clouds Form",
+          "scope": "concierge-access",
+          "detail": "Head onto Lake Kawaguchi at 6:00 AM for the best summer chance of glimpsing Mt. Fuji."
+        },
+        {
+          "title": "Yamanashi Peach & Summer Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy chilled summer courses and juicy local peaches at Restaurant Yamanoha."
+        }
+      ],
+      "insiderTip": "Note that Mt. Fuji 5th-station trekking incurs a high-season surcharge from July 1 to September 10."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak domestic summer crowds, afternoon storms, and heavy haze (18 to 27°C, high rain) obscure Mt. Fuji, though lakeside fireworks add festive energy.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Lake Kawaguchi celebrates summer with the Kawaguchiko Lake Festival (August 5) and Oku-Kawaguchiko Furusato Festival (August 15). Shaded pine groves keep Fufu's grounds refreshingly cooler than Tokyo.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kawaguchiko Lake Festival Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch 10,000 fireworks illuminate the lake on August 5 from the nearby northern shoreline."
+        },
+        {
+          "title": "Evening Balcony Onsen & Wine",
+          "scope": "on-property",
+          "detail": "Unwind in your private bath after dark with chilled Yamanashi Koshu white wine."
+        }
+      ],
+      "insiderTip": "Keep sliding terrace doors closed at night in August to keep summer forest insects out of your suite."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak typhoon season and lingering clouds (14 to 23°C, high rain) make visibility unpredictable, though Yamanashi's grape harvest shines at the table.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Yamanashi's prized Shine Muscat and Kyoho grapes peak in September, paired with local wines at Yamanoha. Guided Mt. Fuji 5th-station autumn treks resume after September 10 once summer climbing crowds depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamanashi Harvest Wine & Kaiseki",
+          "scope": "on-property",
+          "detail": "Pair wood-fired autumn dishes with freshly released local wines and Shine Muscat desserts."
+        },
+        {
+          "title": "Sunset Lakeside Canoeing",
+          "scope": "concierge-access",
+          "detail": "Paddle at dusk as golden-hour light reflects off Lake Kawaguchi."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts closely and book refundable transit if traveling in mid-September."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Crisper autumn air (8 to 17°C, moderate rain) sharply improves Mt. Fuji visibility, while Oishi Park's crimson kochia and early maples brighten the lakeshore.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Mt. Fuji typically receives its first snowcap in October, contrasting dramatically with Oishi Park's glowing red kochia bushes. Yamanoha's autumn menu highlights matsutake mushrooms, chestnuts, and Koshu beef.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Mt. Fuji 5th-Station Trek",
+          "scope": "concierge-access",
+          "detail": "Hike among red-and-gold alpine larch trees with crisp views across the Five Lakes."
+        },
+        {
+          "title": "Fireside Lounge & Autumn Sake",
+          "scope": "on-property",
+          "detail": "Sip local Yamanashi sake by the outdoor fire pits as cool autumn air settles into the pines."
+        }
+      ],
+      "insiderTip": "Target late October to catch the opening days of the Fujikawaguchiko Autumn Leaves Festival (starting October 31) before peak November crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp air (2 to 12°C, low rain) combines the illuminated Maple Corridor right down the road with razor-sharp, snow-capped Mt. Fuji views.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Fujikawaguchiko Autumn Leaves Festival (Oct 31–Nov 23) illuminates the iconic Momiji Corridor just minutes from Fufu. Clear, low-humidity mornings offer some of the year's finest Mt. Fuji panoramas from every suite.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Momiji Corridor Dawn & Night Walks",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath glowing crimson maples minutes from the hotel—at dawn for solitude or evening for illuminations."
+        },
+        {
+          "title": "Private Onsen & Autumn Kaiseki",
+          "scope": "on-property",
+          "detail": "Soak in hot lava-stone spring water overlooking autumn pines before Yamanoha's wood-fired dinner."
+        }
+      ],
+      "insiderTip": "Book 6 months ahead for November stays, and visit the Kubota Itchiku Art Museum (5 minutes away) to see its moss-and-maple garden."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny winter skies (-3 to 7°C, low rain) deliver extraordinary Mt. Fuji clarity and cozy private-onsen luxury with calm crowds until year-end.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early-to-mid December offers crystalline winter views of snow-covered Mt. Fuji without New Year's traffic. Outdoor fire pits glow nightly in the pine forest, and Yamanoha shifts to hearty winter kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Clear-Sky Sunrise Onsen Soak",
+          "scope": "on-property",
+          "detail": "Watch the sun rise over a crystal-clear, snow-clad Mt. Fuji from your steaming balcony bath."
+        },
+        {
+          "title": "Winter Jukai Forest Walk",
+          "scope": "concierge-access",
+          "detail": "Explore the hushed, frost-dusted lava forest with a private naturalist guide."
+        }
+      ],
+      "insiderTip": "Early-to-mid December is the ultimate insider window for guaranteed winter Mt. Fuji clarity at calmer rates."
+    }
+  }
+}

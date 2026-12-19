@@ -1,0 +1,472 @@
+{
+  "hotelId": 64,
+  "hotelName": "Nishimuraya Honkan",
+  "city": "Kinosaki",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Founded over 165 years ago in the willow-lined hot-spring town of Kinosaki Onsen (Toyooka, Hyogo), this Two-Michelin-Key Relais & Châteaux ryokan surrounds a classical Japanese garden with 29 serene tatami suites, three thermal baths, and in-room kaiseki by Head Chef Etsunobu Takahashi. Winter Matsuba crab season (Nov-Mar) and spring riverside cherry blossoms are its undisputed highlights.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, often snow-dusted winter days (0 to 7C, high precipitation/snow) represent the pinnacle of Kinosaki's steaming onsen atmosphere and Matsuba crab season.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Snow dusts the willow-lined Otani River bridges while Matsuba crab (male Sea of Japan snow crab, Nov 7-Mar 31) hits peak sweetness, served sashimi, grilled, boiled, and in umami-rich hot pot in your room.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Course Matsuba Crab In-Room Kaiseki",
+          "scope": "on-property",
+          "detail": "Feast on locally tagged Tsuiyama Port Matsuba crab prepared multiple ways, finishing with crab-infused rice porridge."
+        },
+        {
+          "title": "Bamboo-Garden Soak at Kichi-no-yu",
+          "scope": "on-property",
+          "detail": "Relax in the ryokan's hinoki indoor bath and lit open-air bamboo-garden thermal pool (open until 12:30 AM)."
+        },
+        {
+          "title": "Yukata Sotoyu Bath-Hopping Tour",
+          "scope": "nearby-cultural",
+          "detail": "Don Nishimuraya's tailored yukata and haori coat to stroll snowy streets using your complimentary pass to Kinosaki's public baths."
+        }
+      ],
+      "insiderTip": "Note that Nishimuraya Honkan welcomes guests aged 10 and older only; book the highest-tier Matsuba crab and Tajima beef course months ahead, and remember in-room tubs use heated tap water while the 3 shared baths use genuine spring water."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cold, snowy Sea of Japan winter weather (0 to 8C, high precipitation/snow) delivers peak Matsuba crab feasts and magical snow-lit bathhouse hopping.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "Peak winter snowfall transforms Nishimuraya's central garden into an ink painting while Matsuba crab and Tajima beef kaiseki warm guests after evening walks along the steaming canal.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Forest Onsen Spa at Shogetsutei",
+          "scope": "concierge-access",
+          "detail": "Take the complimentary shuttle to sister property Shogetsutei for a 70-minute private open-air forest bath and rock sauna."
+        },
+        {
+          "title": "Hyogo Artisanal Sake Tasting in the Sake Room",
+          "scope": "on-property",
+          "detail": "Sample rare local Hyogo junmai sakes curated to pair with delicate winter crab and Tajima wagyu."
+        },
+        {
+          "title": "Early-Morning Open-Air Soak at Kono-yu",
+          "scope": "nearby-cultural",
+          "detail": "Walk to Kinosaki's oldest forest-backed public bathhouse (newly renovated in late 2026) at 7 AM."
+        }
+      ],
+      "insiderTip": "Check each public bathhouse's weekly maintenance day before planning your sotoyu route (Sato-no-yu remains closed for rebuilding, leaving 6 public baths rotating weekly)."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, brightening spring days (3 to 12C, moderate rain) offer the final weeks of Matsuba crab season with easing snow and thinner winter crowds.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Matsuba crab season concludes on March 31, making March your final chance to savor winter snow crab alongside budding willow shoots and early spring Sea of Japan firefly squid.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Final-Season Matsuba Crab & Tajima Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy one last winter feast of sweet snow crab and melt-in-your-mouth Tajima beef served course by course in your room."
+        },
+        {
+          "title": "Kinosaki Ropeway & Onsenji Temple Ascent",
+          "scope": "nearby-cultural",
+          "detail": "Ride the cable car to Mount Taishi's summit for panoramic Sea of Japan views and visit the town's ancient guardian temple."
+        },
+        {
+          "title": "Hiratakan Sukiya Architecture Appreciation",
+          "scope": "on-property",
+          "detail": "Admire the 1960 Hiratakan annex designed by master sukiya architect Masaya Hirata and soak in its quiet Shou-no-yu bath."
+        }
+      ],
+      "insiderTip": "Mid-to-late March gives you Matsuba crab luxury without mid-winter rail snow delays or peak February pricing."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, pleasant spring days (8 to 18C, moderate rain) dress Kiyamachi Street in cherry blossoms and host the historic Kinosaki Onsen Festival.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Hundreds of cherry trees bloom along Kiyamachi Street and the willow-lined canal in early April, followed by the traditional Kinosaki Onsen Matsuri (April 23-24) honoring the town's founder Dochi Shonin.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Yozakura Yukata Stroll on Kiyamachi Street",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath illuminated cherry blossom canopies arching over the canal in traditional wooden geta sandals."
+        },
+        {
+          "title": "Spring Kaiseki Featuring Firefly Squid & Bamboo Shoots",
+          "scope": "on-property",
+          "detail": "Savor Chef Takahashi's vibrant spring menu pairing tender Tajima bamboo shoots, Sea of Japan flatfish, and Tajima beef."
+        },
+        {
+          "title": "Kinosaki Onsen Matsuri Procession (April 23-24)",
+          "scope": "nearby-cultural",
+          "detail": "Witness monks and townspeople in period attire celebrating the 8th-century founding of Kinosaki's healing springs."
+        }
+      ],
+      "insiderTip": "Request a Garden View suite or one of the renovated open-air-bath suites (Horai, Kangetsu, or Honjin) months ahead for early-April sakura bloom."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, fresh days (13 to 23C, moderate rain) showcase swaying emerald willows, calm bathhouses after Golden Week, and serene garden views.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Fresh emerald willow fronds trail over Kinosaki's stone bridges while nearby Genbudo Park's basalt caves and Toyooka's Oriental White Stork sanctuary shine in mild spring sun.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Genbudo Park Basalt Caves & Stork Park Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a short private ride to marvel at towering hexagonal volcanic caves and Japan's endangered Oriental White Storks."
+        },
+        {
+          "title": "Open-Air Rock Bath at Fuku-no-yu",
+          "scope": "on-property",
+          "detail": "Soak beneath lush green garden trees in Nishimuraya's tranquil rock-lined rotenburo."
+        },
+        {
+          "title": "Kinosaki Straw Craft (Mugiwara Zaiku) Workshop",
+          "scope": "nearby-cultural",
+          "detail": "Learn Kinosaki's 300-year-old colored barley-straw mosaic craft from local artisans along the canal."
+        }
+      ],
+      "insiderTip": "Avoid early May's Golden Week surge; mid-to-late May delivers peaceful bath-hopping and significantly lower nightly rates than crab season."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent showers and rising humidity (17 to 26C, high rain), dampening open-air yukata strolling between bathhouses.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rain-slicked stone bridges and blooming hydrangeas give Kinosaki a melancholic literary charm, while Nishimuraya Honkan's private garden and quiet indoor baths offer serene refuge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Garden Viewing & Matcha Welcome",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain patter on moss and lanterns in the 165-year-old central garden from your tatami veranda."
+        },
+        {
+          "title": "Kinosaki Literature Museum (Bungeikan) Visit",
+          "scope": "nearby-cultural",
+          "detail": "Duck indoors to explore the town's literary heritage, including Naoya Shiga's classic story 'At Kinosaki'."
+        },
+        {
+          "title": "Early-Summer Abalone & Tajima Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Dine in your room on fresh Sea of Japan abalone, river sweetfish, and charcoal-seared Tajima beef."
+        }
+      ],
+      "insiderTip": "Borrow Nishimuraya's traditional wagasa paper umbrellas for short walks to Mandara-yu (just 2 minutes away) during light rain."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (22 to 30C, high rain) makes hot-spring soaking warm, though festive late-July summer fireworks enliven the nights.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Kinosaki Onsen's Summer Story (Yume Hanabi) launches nightly weekday fireworks over the willow-lined canal from late July through August, paired with summer night markets and Tajima beef feasts.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yume Hanabi Canal Fireworks in Yukata",
+          "scope": "nearby-cultural",
+          "detail": "Stroll out at 9 PM on late-July weekdays to watch colorful fireworks burst directly over the historic wooden bridges."
+        },
+        {
+          "title": "Summer Abalone, Sweetfish & Tajima Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor chilled Sea of Japan sashimi, grilled ayu sweetfish, and rich Tajima wagyu in cool tatami comfort."
+        },
+        {
+          "title": "Takeno Beach Coastal Morning Trip",
+          "scope": "concierge-access",
+          "detail": "Take a 15-minute train or taxi north to swim in the clear turquoise waters of the San'in Kaigan UNESCO Global Geopark."
+        }
+      ],
+      "insiderTip": "Save your sotoyu bath-hopping for early morning (7 AM) or after 9:30 PM when summer humidity dips."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer heat (23 to 32C, moderate rain) makes thermal bathing intense, balanced by lively summer fireworks and Obon lantern floating.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Weekday Yume Hanabi fireworks illuminate the town through late August alongside the Furusato Matsuri (early August) and Toro Nagashi floating-lantern ceremony along the Otani River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Yume Hanabi Fireworks & Night Fair",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy nostalgic Japanese festival stalls, shaved ice, and evening fireworks along the willow-shaded canal."
+        },
+        {
+          "title": "Late-Night Thermal Soak at Kichi-no-yu",
+          "scope": "on-property",
+          "detail": "Wait until 11 PM when night breezes cool the bamboo garden for a peaceful, unhurried soak."
+        },
+        {
+          "title": "Sanpou Nishimuraya Craft Lunch",
+          "scope": "nearby-cultural",
+          "detail": "Visit Nishimuraya's stylish sister restaurant on main street for hearth-grilled Tajima delicacies and local craft beers."
+        }
+      ],
+      "insiderTip": "Remember that Nishimuraya Honkan does not accept children under 10; families with younger kids should book sister property Nishimuraya Hotel Shogetsutei instead."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm days with occasional typhoon showers (19 to 27C, high rain) transition into mild evenings and early autumn red snow crab harvests.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Kasumi red snow crab (beni-zuwaigani) season opens in September alongside freshly harvested Tajima Konotori rice, Japanese chestnuts, and quieter post-summer bathhouses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Red Snow Crab & Matsutake Kaiseki",
+          "scope": "on-property",
+          "detail": "Be among the first to enjoy sweet autumn red snow crab, fragrant mushrooms, and newly harvested Tajima rice."
+        },
+        {
+          "title": "Quiet Weekday Sotoyu Bath Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy Kinosaki's six open public bathhouses—including Goshono-yu's waterfall rotenburo—with minimal September crowds."
+        },
+        {
+          "title": "Izushi Castle Town Soba Day Trip",
+          "scope": "concierge-access",
+          "detail": "Drive 35 minutes south to 'Little Kyoto of Tajima' for historic samurai streets and traditional sara-soba plates."
+        }
+      ],
+      "insiderTip": "Late September offers a tranquil sweet spot of crisp evening bathing weather and autumn harvest cuisine before winter crab surcharges begin."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable autumn days (12 to 21C, moderate rain) are ideal for yukata strolling, Kinosaki's Danjiri Festival, and matsutake kaiseki.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "The dramatic Kinosaki Danjiri Autumn Festival (October 14-15) fills the narrow streets with clashing wooden mikoshi floats and taiko drums, while matsutake mushrooms and chestnuts peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kinosaki Danjiri Autumn Festival (Oct 14-15)",
+          "scope": "nearby-cultural",
+          "detail": "Witness the thrilling, centuries-old ritual of rival wooden floats clashing along Kinosaki's historic streets."
+        },
+        {
+          "title": "Autumn Matsutake & Tajima Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Dine in-room on aromatic matsutake dobin-mushi broth, chestnuts, and marbled Tajima beef."
+        },
+        {
+          "title": "Kinosaki Ropeway & Early Autumn Ridge Views",
+          "scope": "nearby-cultural",
+          "detail": "Ride to Mount Taishi's summit terrace for crisp October panoramas over the Maruyama River estuary."
+        }
+      ],
+      "insiderTip": "Book early if targeting the October 14-15 Danjiri Festival, as local festival enthusiasts fill Kinosaki's top ryokans."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, crisp days (7 to 16C, moderate rain) unite peak crimson autumn foliage around Onsenji Temple with the opening of Matsuba crab season on November 7.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Matsuba crab season officially opens on November 7, celebrated with the Kinosaki Crab Thanksgiving Festival (late Nov), while fiery red maples frame Nishimuraya's garden and Onsenji Temple.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Matsuba Crab Kaiseki Feast",
+          "scope": "on-property",
+          "detail": "Celebrate the arrival of fresh Sea of Japan Matsuba crab served raw, grilled, and simmered in dashi in your suite."
+        },
+        {
+          "title": "Autumn Maple Viewing at Onsenji & Nishimuraya Garden",
+          "scope": "nearby-cultural",
+          "detail": "Admire crimson maples illuminating the forested slopes behind Onsenji Temple and the ryokan's moss garden."
+        },
+        {
+          "title": "Post-Dinner Soak at Mandara-yu & Fuku-no-yu",
+          "scope": "on-property",
+          "detail": "Step into steaming outdoor thermal baths under crisp 8C autumn skies."
+        }
+      ],
+      "insiderTip": "Book November stays on or after November 7 at least 4-6 months in advance—the overlap of autumn foliage and opening crab season is Kinosaki's hottest ticket."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, festive early-winter days (2 to 10C, high precipitation/snow) pair steaming thermal baths with peak Matsuba crab and early snowfall.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "First snowfalls often dust Kinosaki's tiled rooftops in mid-to-late December, creating classic winter onsen scenery alongside peak Matsuba crab banquets and traditional New Year's Eve preparations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Matsuba Crab & Tajima Beef Kaiseki",
+          "scope": "on-property",
+          "detail": "Indulge in Chef Takahashi's signature winter banquet served beside glowing shoji screens in your room."
+        },
+        {
+          "title": "Evening Thermal Soak at Kichi-no-yu",
+          "scope": "on-property",
+          "detail": "Warm up in the lit bamboo-garden open-air bath as crisp December night air settles over the town."
+        },
+        {
+          "title": "Limited Express Kinosaki Scenic Winter Train",
+          "scope": "concierge-access",
+          "detail": "Arrive directly from Kyoto (2.5 hours) through misty cedar mountains to Kinosaki Onsen Station, then ride the free ryokan shuttle."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, and check-in by 4 PM so you can enjoy at least two public baths before your 6 PM crab dinner."
+    }
+  }
+}

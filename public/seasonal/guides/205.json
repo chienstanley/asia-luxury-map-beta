@@ -1,0 +1,500 @@
+{
+  "hotelId": 205,
+  "hotelName": "Hotel Toranomon Hills",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Occupying floors 11–14 of Toranomon Hills Station Tower with serene Danish-Japanese interiors by Space Copenhagen, this Unbound Collection by Hyatt property pairs direct Hibiya Line access with Michelin-starred Chef Sergio Herman's Le Pristine Tokyo Restaurant & Café and the 11th-floor guests-only Lounge. Its urban rhythm peaks during spring cherry blossoms and crisp autumn, while dry winter skies deliver clear Tokyo Tower views and festive Dutch-Italian dining.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views of Tokyo Tower, New Year Festive Brunch at Le Pristine Tokyo, and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Le Pristine Tokyo wraps up its 7-course Festive Brunch on January 1–3, 2027, followed by Chef Sergio Herman's winter 'New Italian' menus blending Zeeland and Japanese seafood. Nearby Atago Shrine welcomes New Year Hatsumode climbers.",
+      "oneTimeEvents": [
+        {
+          "title": "Le Pristine Tokyo Festive Brunch",
+          "startDate": "2026-12-26",
+          "endDate": "2027-01-03",
+          "note": "On-property 7-course holiday brunch by Chef Sergio Herman at Le Pristine Restaurant Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "New Italian Winter Dinner at Le Pristine Tokyo",
+          "scope": "on-property",
+          "detail": "Savor Sergio Herman's signature Zeeland-meets-Japan seafood dishes in a sleek, art-filled dining room."
+        },
+        {
+          "title": "Atago Shrine Winter Hatsumode Climb",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to ascend the 86 stone 'Stairs of Success' to Tokyo's highest natural hilltop shrine."
+        },
+        {
+          "title": "The Lounge 11F Early-Arrival Refresh",
+          "scope": "on-property",
+          "detail": "Use the guests-only lounge's complimentary shower rooms, espresso bar, and quiet workspaces overlooking Tokyo Tower."
+        }
+      ],
+      "insiderTip": "Note that Hotel Toranomon Hills does not have a swimming pool or full spa; instead, take advantage of its direct indoor link to TOKYO NODE exhibitions and T-Market."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer crisp Tokyo Tower visibility, uncrowded dining at Le Pristine Café, and easy strolls to Shiba Park's early plum blossoms.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Shiba Park's plum grove blooms beneath Tokyo Tower 12 minutes south, while Le Pristine Café Tokyo serves relaxed Dutch-Italian winter lunches, pizzettes, and artisanal cocktails.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Casual Aperitivo & Pizzettes at Le Pristine Café",
+          "scope": "on-property",
+          "detail": "Drop into the 1st-floor café for seasonal cocktails, oysters, and inventive European-Japanese small plates."
+        },
+        {
+          "title": "TOKYO NODE Sky-High Art & Tech Gallery",
+          "scope": "nearby-cultural",
+          "detail": "Take the elevator inside the same tower to the 45th-floor interactive cultural space."
+        }
+      ],
+      "insiderTip": "Request a Tower View King or Toranomon Suite on the 14th floor for framed views of illuminated Tokyo Tower."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Atago Shrine, Shiba Park, and Azabudai Hills' Central Green.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings blooming cherry trees to Atago Shrine, Zojoji Temple, and neighboring Azabudai Hills (8 minutes south), while Le Pristine Tokyo transitions to vibrant spring Japanese seafood and herbs.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zojoji Temple & Shiba Park Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes south to photograph cherry blossoms framing historic temple roofs and Tokyo Tower."
+        },
+        {
+          "title": "Spring Tasting Menu at Le Pristine Tokyo",
+          "scope": "on-property",
+          "detail": "Pair bright spring Japanese produce with Dutch-Italian culinary precision and fine European wines."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 4 to 6 months ahead, as direct Hibiya Line access to Ginza, Roppongi, and Nakameguro makes this a prime sakura base."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around Toranomon and Azabudai Hills alongside effortless walking to Ginza and Roppongi.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak cherry blossoms across Minato-ku and Nakameguro (a direct 12-minute ride on the Hibiya Line downstairs), while Le Pristine Café hosts lively weekend brunches.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Azabudai Hills & teamLab Borderless Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south to explore Tokyo's garden-city complex and immersive digital art."
+        },
+        {
+          "title": "Toranomon Yokocho Izakaya Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Cross the skybridge to sample 26 celebrated Tokyo eateries in one lively culinary hall."
+        }
+      ],
+      "insiderTip": "Take the Hibiya Line directly from Toranomon Hills Station downstairs to Nakameguro at 7:00 AM for crowd-free Meguro River cherry blossoms."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery around Atago Shrine and Le Pristine's early-summer Italian regional menus once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Le Pristine Tokyo typically launches its early-summer Italian regional dinner courses and seasonal fruit afternoon teas in May, while Toranomon Hills' outdoor plazas buzz in mild 22°C sunshine.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi Hills, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Summer Afternoon Tea at Le Pristine Café",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Japanese melon and fruit pastries paired with specialty teas in Space Copenhagen's warm interiors."
+        },
+        {
+          "title": "Mori Art Museum & Roppongi Hills Visit",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Hibiya Line 2 stops west to Roppongi for contemporary art and skyline views."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Lounge hours and easy Le Pristine bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen outdoor strolling, though direct underground access to Toranomon Hills Station keeps transit completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Direct basement connections link Station Tower to Toranomon Hills Station (Hibiya Line), T-Market's 27 artisanal food stalls, and Toranomon Station (Ginza Line) without stepping into June rain.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day T-Market Culinary Exploration",
+          "scope": "nearby-cultural",
+          "detail": "Ride the elevator straight down to B2F for craft coffee, ramen, and wine bars completely sheltered from rain."
+        },
+        {
+          "title": "Evening Canapé & Wine Plan at Le Pristine",
+          "scope": "on-property",
+          "detail": "Unwind indoors during June squalls with European wines and Sergio Herman's seasonal bites."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong World of Hyatt Globalist upgrade odds to spacious Corner or Toranomon Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned dining at Le Pristine and underground subway hops.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Le Pristine Tokyo typically rolls out southern Italy-themed summer menus and Peach & Mango Afternoon Teas in July, offering vibrant, chilled relief from Tokyo's humid heat.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Southern Italian Summer Dinner at Le Pristine",
+          "scope": "on-property",
+          "detail": "Cool down with chilled crudo, bright citrus pastas, and crisp white wines."
+        },
+        {
+          "title": "teamLab Borderless Midday Escape",
+          "scope": "nearby-cultural",
+          "detail": "Spend peak afternoon heat immersed in air-conditioned digital art 8 minutes south."
+        }
+      ],
+      "insiderTip": "Use the direct underground Hibiya Line connection downstairs to reach Ginza (2 stops) and Roppongi (2 stops) without facing midday July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Toranomon's business towers turn blissfully quiet during Obon.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "With Toranomon's office district hushed during mid-August Obon, the minimalist Scandinavian-Japanese rooms and 11th-floor Lounge feel remarkably serene.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Slow Morning & Cold Brew in The Lounge",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary espresso, tea, and pastries in cool Danish-Japanese calm overlooking the city."
+        },
+        {
+          "title": "Evening Cocktails at Le Pristine Café",
+          "scope": "on-property",
+          "detail": "Unwind after sunset with inventive summer cocktails and chilled oysters."
+        }
+      ],
+      "insiderTip": "Book a high-floor Tower View room to enjoy Tokyo Tower's cool silver-white summer lighting after dusk."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though Tokyo's autumn museum season opens 10 minutes away.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, Le Pristine Tokyo transitions to early-autumn mushrooms and richer sauces, while The National Art Center opens its European masterpieces showcase.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 10 minutes away on rainy September afternoons."
+        },
+        {
+          "title": "Early-Autumn Dinner at Le Pristine Tokyo",
+          "scope": "on-property",
+          "detail": "Taste Sergio Herman's transition toward autumn Japanese harvest ingredients and bold Italian reds."
+        }
+      ],
+      "insiderTip": "Use the direct underground subway network to navigate Tokyo completely dry during passing September typhoon bands."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes walking to Atago Shrine, Azabudai Hills, and Ginza effortless alongside peak autumn gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine illuminates Toranomon's sleek pedestrian plazas, while Tokyo Tower returns to its warm orange autumn-winter lighting directly visible from Tower View rooms.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Harvest Tasting at Le Pristine Tokyo",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal truffles, mushrooms, and Japanese seafood with curated wine pairings."
+        },
+        {
+          "title": "Atago Shrine & Hibiya Park Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through historic hilltop shrines and leafy central parks in comfortable 20°C sun."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for both business and design-focused leisure travelers in Toranomon."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine fiery maples at Atago Shrine and Shiba Park with early winter illuminations across Toranomon and Azabudai.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crimson maples glow on Atago Shrine's forested hillside just 5 minutes away, while Azabudai Hills and Roppongi switch on their winter illuminations in mid-to-late November.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Atago Shrine & Shiba Park Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Admire red maples and golden ginkgos framing Tokyo Tower under crisp November skies."
+        },
+        {
+          "title": "Autumn Dinner & Wine Pairing at Le Pristine",
+          "scope": "on-property",
+          "detail": "Warm up after evening illumination walks with Chef Sergio Herman's seasonal tasting menu."
+        }
+      ],
+      "insiderTip": "Request a Tower View room in November for crisp autumn sunsets and sparkling early holiday lights."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring Le Pristine Tokyo's Festive Dinner, Christmas Gala, and New Year's Eve celebrations alongside sparkling holiday markets nearby.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Le Pristine Tokyo hosts Festive Dinner Courses (Dec 1–30), an exclusive 7-course Christmas Dinner featuring kinmedai ravioli and black-truffle red wagyu (Dec 24–25), Festive Brunch, and a two-seating New Year's Eve Celebration on Dec 31.",
+      "oneTimeEvents": [
+        {
+          "title": "Le Pristine Tokyo Festive & Christmas Dinners",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-30",
+          "note": "On-property seasonal winter dinner courses, including the 7-course Christmas Dinner on Dec 24–25."
+        },
+        {
+          "title": "Le Pristine Tokyo Festive Brunch",
+          "startDate": "2026-12-26",
+          "endDate": "2027-01-03",
+          "note": "On-property 7-course holiday brunch by Chef Sergio Herman at Le Pristine Restaurant Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Dinner & Free-Flow at Le Pristine",
+          "scope": "on-property",
+          "detail": "Celebrate December with Sergio Herman's winter tasting menu or festive sharing dinner in the Café."
+        },
+        {
+          "title": "Azabudai Hills Christmas Market Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes south for mulled wine, artisan crafts, and glowing winter illuminations."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive dining and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

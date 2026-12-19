@@ -1,0 +1,456 @@
+{
+  "hotelId": 237,
+  "hotelName": "MUWA NISEKO",
+  "city": "二世古",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "三度榮獲米其林一星鑰肯定、緊鄰格蘭比羅夫國王纜車（King Gondola）並享有滑進滑出（Ski-in/Ski-out）優勢的 MUWA NISEKO，以 113 間日式當代寓所與正對羊蹄山的壯麗無邊際溫泉（Infinity Onsen）聞名，並匯聚米其林血統的 HITO by TACUBO 與東京百年傳奇「壽喜燒 日山（Sukiyaki HIYAMA）」。深冬粉雪與涼爽活力的北海道盛夏為其黃金季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下低溫（-10至-2°C，降雪豐沛）帶來及腰的格蘭比羅夫粉雪、國王纜車直通便利與熱氣氤氳的無邊際溫泉絕景。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "連綿暴雪每日刷新格蘭比羅夫雪道與夜間滑雪（至3月22日）；「壽喜燒 日山」的黑毛和牛壽喜燒與 HITO by TACUBO 的薪火炭烤牛排溫暖每個冬夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "滑進滑出直通國王纜車（King Gondola）",
+          "scope": "on-property",
+          "detail": "無須搭乘接駁車，步出酒店即可直接滑上格蘭比羅夫粉雪雪道搶佔頭香。"
+        },
+        {
+          "title": "壽喜燒 日山米其林血統黑毛和牛饗宴",
+          "scope": "on-property",
+          "detail": "品嚐創立於 1935 年的東京壽喜燒名門嚴選頂級和牛，佐以北海道時蔬與秘製割下醬汁。"
+        },
+        {
+          "title": "羊蹄山無邊際溫泉（Infinity Onsen）泡湯",
+          "scope": "on-property",
+          "detail": "沉浸於蒸氣裊裊的天然地熱溫泉，正面遠眺白雪覆蓋的雪道與羊蹄山火山錐體。"
+        }
+      ],
+      "insiderTip": "壽喜燒 日山僅設 32 席且每週三公休；一月套房與日山席次請務必提前 6 至 9 個月預訂。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽多雪的日子（-10至-1°C，降雪豐沛）結合深厚粉雪、薪火義式料理與熱絡的農曆新年氛圍。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "無底深厚粉雪讓格蘭比羅夫的雪碗與樹林雪道維持極致雪況，農曆新年帶來歡樂的滑雪後社交時光，兩小時車程外的札幌雪祭（2月4日至11日）亦正盛大舉行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "HITO by TACUBO 薪火炭烤義式牛排晚宴",
+          "scope": "on-property",
+          "detail": "體驗東京名廚田窪大祐（Daisuke Takubo）打造的薪火日本和牛與北海道季節分享料理。"
+        },
+        {
+          "title": "野雪粉雪私人嚮導探險",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排專業山岳嚮導，深入探索二世古傳奇的野雪邊界雪門。"
+        },
+        {
+          "title": "房內私人溫泉與水療修復",
+          "scope": "on-property",
+          "detail": "預訂附設私人溫泉的頂樓閣樓或套房，在零下滑雪日後於絕對隱私中泡湯舒緩。"
+        }
+      ],
+      "insiderTip": "二月旺季假期建議考慮加購格蘭比羅夫團體快速通關（12月18日至3月22日適用），享有國王纜車優先登車禮遇。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "回暖且晴朗的滑雪天氣（-6至3°C，降雪適中）在無邊際溫泉展現清晰的羊蹄山全景，雪道亦更為寬敞。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "頻繁的晴朗清晨讓羊蹄山清晰無比，夜間滑雪持續至三月二十二日，比羅夫頂級餐廳亦變得容易預約許多。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "格蘭比羅夫晴空春季滑雪",
+          "scope": "on-property",
+          "detail": "直接從酒店雪具管家中心出發，在極短排隊人潮下暢滑清晨暖陽壓雪道。"
+        },
+        {
+          "title": "壽喜燒 日山優雅午間饗宴",
+          "scope": "on-property",
+          "detail": "滑雪途中直接滑入五間私密包廂之一，享用精緻的黑毛和牛壽喜燒午間套餐。"
+        },
+        {
+          "title": "二世古蒸餾所與清酒廠私人之旅",
+          "scope": "concierge-access",
+          "detail": "午後短程驅車品嚐北海道工藝琴酒、威士忌與春季鮮榨清酒。"
+        }
+      ],
+      "insiderTip": "三月上旬至中旬能完美結合晴空羊蹄山景致、鬆軟春雪與輕鬆的餐廳訂位。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與濕軟低海拔雪道（-1至9°C，降雨適中）適逢春季纜車減班與村內季節性休館。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "格蘭比羅夫維持有限度春季滑雪至 2027 年 5 月 5 日，但山谷積雪轉趨泥濘，比羅夫眾多餐廳亦進入春季休整。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清幽無邊際溫泉與水療假期",
+          "scope": "on-property",
+          "detail": "在比羅夫春季最寧靜的空窗期，獨享俯瞰羊蹄山的地熱溫泉療癒。"
+        },
+        {
+          "title": "HITO by TACUBO 全日薪火美饌",
+          "scope": "on-property",
+          "detail": "避開冬季旺季人潮，從容品嚐北海道時令食材與義式經典料理。"
+        }
+      ],
+      "insiderTip": "預訂四月行程前請先確認壽喜燒 日山的季節營業時段；若計畫探訪小樽海岸建議租車自駕。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）在格蘭比羅夫纜車於五月五日關閉後，迎來山谷晚櫻綻放。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "格蘭比羅夫冬季滑雪於 2027 年 5 月 5 日落幕，正逢俱知安與真狩一帶的北海道晚櫻在雪頂羊蹄山映襯下盛開。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "羊蹄山賞櫻與山麓景觀自駕",
+          "scope": "concierge-access",
+          "detail": "巡遊俱知安與真狩的櫻花林，欣賞粉嫩花海與山頭殘雪交織的春景。"
+        },
+        {
+          "title": "HITO by TACUBO 春季北海道蘆筍",
+          "scope": "on-property",
+          "detail": "品嚐炭火炙烤的鮮甜在地綠蘆筍與春季義式佳餚。"
+        }
+      ],
+      "insiderTip": "五月可享極具吸引力的淡季套房房價，非常適合租車自駕探訪小樽、余市與洞爺湖。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的山間日子（9至20°C，降雨偏低）避開本州梅雨季，迎來泛舟、單車與清冽晨間泡湯。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "北海道不受梅雨季侵擾，六月將二世古山丘染成翠綠，迎來蘆筍盛產、魯冰花開與尻別川融雪泛舟。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "尻別川春季融雪泛舟",
+          "scope": "concierge-access",
+          "detail": "由私人嚮導帶領，在清澈融雪溪流中穿梭蔥鬱白樺林谷。"
+        },
+        {
+          "title": "晨間無邊際溫泉靜泡",
+          "scope": "on-property",
+          "detail": "在 10°C 清冽六月晨風中泡湯，欣賞綠季羊蹄山的開闊全景。"
+        },
+        {
+          "title": "HITO by TACUBO 初夏晚宴",
+          "scope": "on-property",
+          "detail": "在輕鬆奢華的氛圍中，品嚐薪火炭烤北海道和牛與春夏新鮮農產。"
+        }
+      ],
+      "insiderTip": "六月兼具 18°C 乾爽晴空、零梅雨濕氣，以及遠低於冬季的米其林星鑰套房房價，CP 值無可匹敵。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）使 MUWA NISEKO 成為涼爽高山避暑勝地，集結夏季海膽、單車與 Mountain Lights。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月迎來積丹半島傳奇的夏季海膽解禁、格蘭比羅夫夏季景觀纜車，以及花園雪場的夜間 Mountain Lights 光影裝置。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "積丹半島海膽與絕美海岸私人之旅",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 70 分鐘，飽覽鈷藍色海崖並大啖當令極品夏季海膽。"
+        },
+        {
+          "title": "二世古田園電動單車導覽",
+          "scope": "concierge-access",
+          "detail": "在 22°C 宜人陽光下，騎行穿越馬鈴薯花田、職人烘焙坊與羊蹄山全景道路。"
+        },
+        {
+          "title": "花園 Mountain Lights 夜間纜車巡禮",
+          "scope": "nearby-cultural",
+          "detail": "入夜後驅車 10 分鐘前往花園，搭纜車靜靜滑過 18 萬盞光纖交織的璀璨山坡。"
+        }
+      ],
+      "insiderTip": "山區入夜氣溫降至 14°C，請攜帶輕薄外套；前往神仙沼林間健行時建議備妥防蚊液。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）提供健行、高爾夫、單車與品嚐北海道哈密瓜的絕佳條件。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄成為在地菜單主角，洞爺湖每晚施放的煙火與涼爽 16°C 夏夜更讓無邊際溫泉倍感迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "神仙沼亞高山濕原健行導覽",
+          "scope": "concierge-access",
+          "detail": "漫步木棧道穿越薄霧繚繞的高山濕原，遠眺二世古火山群峰。"
+        },
+        {
+          "title": "花園或二世古村錦標賽級高爾夫",
+          "scope": "nearby-cultural",
+          "detail": "遠離本州酷暑，在清涼高山空氣中暢打白樺林環繞的 18 洞球道。"
+        },
+        {
+          "title": "壽喜燒 日山盛夏黑毛和牛晚宴",
+          "scope": "on-property",
+          "detail": "以頂級日本和牛、在地豆腐與北海道夏季時蔬歡度清涼夏夜。"
+        }
+      ],
+      "insiderTip": "若計畫於日本盂蘭盆節週（八月中旬）造訪，請務必提早訂房，此時北海道深受日本在地家庭旅客青睞。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "秋高氣爽的舒適日子（10至20°C，降雨適中）迎來北海道秋收、余市酒莊巡禮與楓紅前夕的靜謐步道。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "隨著涼爽泡湯氣溫回歸，北海道秋收季節以新採馬鈴薯、南瓜、鮭魚卵與余市葡萄採收華麗揭幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "余市酒鄉與 Nikka 威士忌巡禮",
+          "scope": "concierge-access",
+          "detail": "向北驅車 60 分鐘，品鑑北海道精品黑皮諾葡萄酒與單一麥芽威士忌。"
+        },
+        {
+          "title": "HITO by TACUBO 秋收分享套餐",
+          "scope": "on-property",
+          "detail": "以精選義大利葡萄酒佐配薪火炭烤北海道和牛與秋季根莖時蔬。"
+        },
+        {
+          "title": "靜謐晨間無邊際溫泉泡湯",
+          "scope": "on-property",
+          "detail": "在清冽 12°C 清晨享受熱氣氤氳的礦物溫泉，飽覽無遮蔽羊蹄山景。"
+        }
+      ],
+      "insiderTip": "九月不僅能輕鬆預約 HITO by TACUBO 與壽喜燒 日山，更是造訪余市葡萄酒採收季的絕佳時機。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）為格蘭比羅夫山坡披上燦爛的金黃白樺與火紅楓葉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月初至中旬紅葉自神仙沼與安努普利山一路蔓延至山谷，羊蹄山頂亦常迎來初雪覆冠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "二世古全景線賞楓兜風",
+          "scope": "concierge-access",
+          "detail": "蜿蜒穿越山嶺公路，飽覽火紅花楸、金黃白樺與白煙裊裊的火山噴氣孔。"
+        },
+        {
+          "title": "紅葉無邊際溫泉靜泡",
+          "scope": "on-property",
+          "detail": "在 5°C 清冽秋風中浸泡於溫熱地熱泉水，俯瞰染上秋色的山坡。"
+        },
+        {
+          "title": "壽喜燒 日山秋季和牛與清酒佐餐",
+          "scope": "on-property",
+          "detail": "以油花細密的黑毛和牛、秋季菇蕈與北海道清酒溫暖微涼秋夜。"
+        }
+      ],
+      "insiderTip": "賞楓黃金期鎖定 10 月 5 日至 20 日；二世古全景線於十月下旬初雪後即進行冬季封路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車須待十一月二十八日方才開放。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "格蘭比羅夫滑雪纜車預計於十一月底（11月28日）開放，此前酒店呈現寧靜的入冬過渡氛圍，適合純粹水療與泡湯靜養。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "入冬前無邊際溫泉與療癒靜養",
+          "scope": "on-property",
+          "detail": "望著初冬細雪輕灑門外雪道，於蒸氣裊裊的礦物溫泉中徹底放鬆。"
+        },
+        {
+          "title": "HITO by TACUBO 暖心薪火料理",
+          "scope": "on-property",
+          "detail": "趁冬季人潮湧入前，從容享用薪火炭烤北海道和牛與溫潤義大利麵。"
+        }
+      ],
+      "insiderTip": "除非專程為月底纜車開季而來，否則建議避開十一月；本月起北海道所有租車皆強制規定配備冬季雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪紛飛的節慶日子（-8至0°C，降雪豐沛）全面啟動滑進滑出冬季營運、夜間滑雪（12月12日）與節慶慶典。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "格蘭比羅夫夜間滑雪於十二月十二日開跑，伴隨日漸豐厚的粉雪、HITO by TACUBO 節慶菜單與比羅夫跨年夜火把滑雪遊行。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "國王纜車早季粉雪暢滑",
+          "scope": "on-property",
+          "detail": "直接從 MUWA 雪具管家中心步出，搶先馳騁十二月新降的豐厚粉雪。"
+        },
+        {
+          "title": "HITO by TACUBO 或壽喜燒 日山節慶晚宴",
+          "scope": "on-property",
+          "detail": "以頂級日本和牛、北海道海鮮與年份香檳歡慶聖誕與歲末佳節。"
+        },
+        {
+          "title": "跨年夜火把滑雪遊行與煙火",
+          "scope": "nearby-cultural",
+          "detail": "欣賞滑雪者手持火把滑下格蘭比羅夫雪道，隨後迎接璀璨午夜煙火。"
+        }
+      ],
+      "insiderTip": "十二月上旬（12月1日至15日）雪道人潮較少且房價親民，聖誕節至跨年期間則須提前 6 至 9 個月預訂。"
+    }
+  }
+}

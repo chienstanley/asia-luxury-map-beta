@@ -1,0 +1,554 @@
+{
+  "hotelId": 39,
+  "hotelName": "Ace Hotel Kyoto",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Occupying Kengo Kuma's architectural reimagining of the 1926 red-brick Kyoto Central Telephone Office inside the ShinPuhKan complex, Ace Hotel Kyoto is the city's creative hub for design, vinyl, craft coffee, and lively social dining. Connected directly to Karasuma Oike Station, it excels year-round as a walkable urban base for Nishiki Market, Gion Matsuri, and independent galleries.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mostly dry winter days (1–9°C) with low crowds after January 3 make exploring central Kyoto's cafes, vinyl bars, and museums effortless.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After New Year's shrine visits, Ace Hotel Kyoto's sunlit copper-and-timber lobby buzzes with local creatives over Stumptown Coffee. Upstairs, Mr. Maurice's Italian serves wood-fired winter pizzas and pastas, while direct underground subway access makes winter transit effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 12 minutes by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Stumptown Coffee & Lobby Design Immersion",
+          "scope": "on-property",
+          "detail": "Start crisp winter mornings in Japan's only Stumptown Coffee Roasters admiring Kengo Kuma's timber grid and Samiro Yunoki textiles."
+        },
+        {
+          "title": "Vinyl Listening & Deep Soaking Tub in Your Room",
+          "scope": "on-property",
+          "detail": "Spin curated Japanese jazz and city-pop LPs on your in-room turntable after brisk temple walks."
+        },
+        {
+          "title": "Morning Walk to Nishiki Market & Museum of Kyoto",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 to 10 minutes south to sample winter Kyoto pickles, grilled mochi, and local crafts."
+        }
+      ],
+      "insiderTip": "Request a Historic Wing room inside the original 1926 Tetsuro Yoshida red-brick building for soaring ceilings and architectural character."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (1–10°C) pairs Kyoto's quietest month with cozy indoor DJ nights, craft dining at Kōsa, and easy city transit.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals (February 3) and late-month plum blossoms at Nijo Castle and the Kyoto Imperial Palace (15 minutes on foot) anchor winter days. Evenings center around Kōsa's lively taco-and-mezcal bar and weekend DJ sets in the lobby.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tacos & Mezcal Cocktails at Kōsa",
+          "scope": "on-property",
+          "detail": "Warm up on chilly winter nights with Wes Avila's Kyoto-ingredient tacos and vibrant mezcal pours."
+        },
+        {
+          "title": "ShinPuhKan Boutique & Indie Cinema Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Browse curated Japanese lifestyle boutiques and catch an art-house film at Uplink Kyoto right downstairs."
+        },
+        {
+          "title": "Plum Blossom Stroll at Kyoto Imperial Palace Park",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes north in late February to see fragrant pink and white plum groves."
+        }
+      ],
+      "insiderTip": "Because Ace Hotel Kyoto has no spa or pool, take advantage of its direct underground connection to Karasuma Oike Station to reach Kyoto's historic sento bathhouses."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain bring early cherry blossoms to neighboring Nijo Castle and lively spring courtyard gatherings.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As spring arrives, the hotel's lush central courtyard garden comes alive with locals and guests sipping coffee outdoors. Nearby Nijo Castle (15 minutes west) launches its evening Sakura Nights illuminations in late March.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto, minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Courtyard Coffee & Spring People-Watching",
+          "scope": "on-property",
+          "detail": "Grab a Stumptown pour-over and relax in Kengo Kuma's landscaped central courtyard as spring greenery returns."
+        },
+        {
+          "title": "Nijo Castle Sakura Nights Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes west in late March for illuminated cherry blossoms and projection art."
+        },
+        {
+          "title": "Rooftop Terrace Dinner at Mr. Maurice's Italian",
+          "scope": "on-property",
+          "detail": "Enjoy Marc Vetri's handmade pastas and spring Kyoto vegetables on the sunlit third-floor terrace."
+        }
+      ],
+      "insiderTip": "Book Historic Wing rooms or Tatami Suites well in advance for late March, as design-minded spring travelers fill them quickly."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather pairs peak cherry blossoms along nearby Kiyamachi Canal with effortless subway access across Kyoto.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "Early April wraps Kiyamachi Canal and the Kamogawa Riverbanks (10 minutes east) in full-bloom sakura, while Kyoto's premier art museums host major spring exhibitions. Ace Hotel's central location lets you dodge Kyoto's notorious cherry-blossom bus traffic via the subway downstairs.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art, 10 minutes east."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Sakura Stroll Along Kiyamachi & Kamogawa",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes east at dusk to see illuminated cherry trees overhanging the historic canal."
+        },
+        {
+          "title": "Weekend Lobby DJ Sets & Cocktails",
+          "scope": "on-property",
+          "detail": "Soak in Kyoto's contemporary creative energy with local vinyl selectors and craft drinks."
+        },
+        {
+          "title": "Spring Cycling Through Central Kyoto",
+          "scope": "nearby-cultural",
+          "detail": "Rent a bicycle nearby to pedal north to the Imperial Palace and Shimogamo Shrine."
+        }
+      ],
+      "insiderTip": "Use Karasuma Oike Station directly beneath the hotel to bypass gridlocked April street traffic when heading to Kyoto Station or Higashiyama."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days after Golden Week (May 5) make rooftop terrace dining and neighborhood walking shine.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May brings ideal 22°C weather for Mr. Maurice's open-air terrace and strolling through Nakagyo's independent coffee roasters and boutiques. On May 15, the Aoi Matsuri procession marches just north of the hotel.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Al Fresco Lunch at Mr. Maurice's Italian",
+          "scope": "on-property",
+          "detail": "Dine outdoors on the leafy third-floor terrace in crisp spring sunshine."
+        },
+        {
+          "title": "Kamogawa Noryo-Yuka Riverside Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes east to Pontocho for open-air riverside dining decks."
+        },
+        {
+          "title": "Aoi Matsuri Imperial Procession",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes north on May 15 to watch Heian-era courtiers depart the Imperial Palace."
+        }
+      ],
+      "insiderTip": "Skip Golden Week (April 29–May 5); mid-to-late May offers the best terrace weather and vibrant local gallery openings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain highlights the hotel's direct underground subway access and lively indoor dining.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Rainy season makes Ace Hotel Kyoto's covered ShinPuhKan arcades, underground subway link, and in-room vinyl turntables a major asset. Watch rain mist the central courtyard garden from the airy lobby while waiting out passing downpours.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Vinyl & Coffee Session",
+          "scope": "on-property",
+          "detail": "Browse curated records in the lobby and linger over Stumptown espresso while showers pass."
+        },
+        {
+          "title": "Subway Hop to Okazaki Park Museums",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Tozai Line directly from downstairs to Kyoto's contemporary art museums without getting wet."
+        },
+        {
+          "title": "Evening Tacos & Natural Wine at Kōsa",
+          "scope": "on-property",
+          "detail": "Enjoy upbeat music and bold flavors without leaving the building on stormy nights."
+        }
+      ],
+      "insiderTip": "June is a great value window for Ace Hotel Kyoto, with softer rates and easy walk-in seating at Kōsa and Mr. Maurice's."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "Sweltering heat (24–31°C) and heavy humidity are intense, though the hotel sits right on Gion Matsuri's doorstep.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Ace Hotel Kyoto is steps from the heart of Gion Matsuri: towering Yamaboko floats are assembled on neighboring Karasuma and Muromachi streets (July 10–16 and 18–23), and the grand parades turn right along Oike-dori outside the hotel on July 17 and 24.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gion Matsuri Yamaboko Float Viewing & Parade",
+          "scope": "nearby-cultural",
+          "detail": "Walk two minutes outside on July 14–17 and 21–24 to experience Kyoto's greatest festival right on your block."
+        },
+        {
+          "title": "Iced Stumptown Cold Brew & Lobby Retreat",
+          "scope": "on-property",
+          "detail": "Duck back into air-conditioned comfort between festival walks for cold brew and craft sodas."
+        },
+        {
+          "title": "Late-Night Mezcal & Tacos at Kōsa",
+          "scope": "on-property",
+          "detail": "Keep the festival energy going indoors after Yoiyama street evenings wrap up."
+        }
+      ],
+      "insiderTip": "If visiting specifically for Gion Matsuri (July 14–17), book 6 months ahead—rooms sell out early due to the prime Oike-dori parade location."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Kyoto's hottest month (25–33°C) brings stifling humidity and occasional typhoon squalls, making midday outdoor walking draining.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Gozan Okuribi mountain bonfires light up the night sky, easily viewed from the Kamogawa River a 12-minute walk east. Shaded arcades along Teramachi and Shinkyogoku shopping streets offer air-conditioned strolling nearby.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Gozan Okuribi Viewing Along the Kamogawa",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes east on August 16 to watch the Daimonji bonfire glow across the hills."
+        },
+        {
+          "title": "Indie Cinema & Air-Conditioned Boutique Browsing",
+          "scope": "nearby-cultural",
+          "detail": "Spend peak 33°C midday hours inside ShinPuhKan's shops and Uplink Kyoto theater."
+        },
+        {
+          "title": "Chilled Aperitivo at Mr. Maurice's Bar",
+          "scope": "on-property",
+          "detail": "Cool down at dusk with spritzes and Italian small plates."
+        }
+      ],
+      "insiderTip": "Use the subway directly beneath the hotel to hop between air-conditioned museums and cafes rather than walking long stretches in midday sun."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 20–28°C days carry early-month typhoon rain risk, but late September brings calm streets and vibrant cultural pop-ups.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "As summer humidity eases late in the month, outdoor courtyard lounging returns to ShinPuhKan alongside rotating design pop-ups and live music nights. Nearby Pontocho hosts the final weeks of Kamogawa riverside dining through September 30.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Closing-Season Kamogawa Yuka Dinner",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes east in late September for breezy open-air riverside dining before platforms close."
+        },
+        {
+          "title": "Neighborhood Craft Coffee & Vintage Crawl",
+          "scope": "nearby-cultural",
+          "detail": "Explore Nakagyo's independent roasters and vintage clothing shops without peak-season crowds."
+        },
+        {
+          "title": "Evening Cocktails & Vinyl in the Lobby",
+          "scope": "on-property",
+          "detail": "Unwind with local DJs and seasonal cocktails during passing autumn showers."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier Historic Wing availability, and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal walking conditions and front-row access to Jidai Matsuri.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "On October 22, the Jidai Matsuri historical costume procession marches directly along Oike-dori right beside the hotel. Crisp autumn sunshine makes rooftop dining at Mr. Maurice's and exploring Kyoto's autumn art exhibitions effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jidai Matsuri Festival of the Ages",
+          "scope": "nearby-cultural",
+          "detail": "Step outside onto Oike-dori on October 22 to watch 2,000 participants in authentic period attire march past."
+        },
+        {
+          "title": "Autumn Terrace Dinner at Mr. Maurice's Italian",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal autumn pastas and Italian wines under crisp October skies."
+        },
+        {
+          "title": "Kyoto International Manga Museum & Nakagyo Galleries",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes north to explore Kyoto's quirky cultural institutions in 18°C sunshine."
+        }
+      ],
+      "insiderTip": "Book October weekend rooms and Mr. Maurice's terrace tables at least 2 months ahead, especially around the October 22 festival."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days and peak crimson maples across Kyoto pair well with the hotel's subway-connected urban hub.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late November ignites Kyoto's temples in scarlet maples, and Karasuma Oike Station downstairs lets you reach Nanzen-ji, Tofuku-ji, and Arashiyama while bypassing gridlocked buses. Evenings bring lively warmth to Kōsa and the timber-clad lobby.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Morning Subway Hop to Nanzen-ji & Eikan-do",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Tozai Line directly from downstairs to reach Kyoto's premier crimson-maple temples at opening time."
+        },
+        {
+          "title": "Evening Tacos, Mezcal & Lobby DJs",
+          "scope": "on-property",
+          "detail": "Trade hushed temple crowds for lively music, warm lighting, and bold flavors after dark."
+        },
+        {
+          "title": "Courtyard Autumn Coffee at Stumptown",
+          "scope": "on-property",
+          "detail": "Start crisp 10°C mornings with fresh espresso surrounded by turning foliage in ShinPuhKan."
+        }
+      ],
+      "insiderTip": "Book mid-November 4 to 6 months ahead; request a courtyard-facing room if you are sensitive to Karasuma-dori street noise."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs festive courtyard illuminations with lively holiday dining and easy winter transit.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "ShinPuhKan's central courtyard glows with festive winter lights, while Ace Hotel Kyoto hosts seasonal holiday markets, DJ nights, and celebratory menus at Mr. Maurice's Italian. On December 31, temple bells echo across central Kyoto for Joya no Kane.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Italian Feast at Mr. Maurice's",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays with wood-fired dishes, seasonal truffles, and lively rooftop energy."
+        },
+        {
+          "title": "Winter Shopping at ShinPuhKan & Teramachi",
+          "scope": "nearby-cultural",
+          "detail": "Pick up Kyoto design gifts and craft goods steps from the lobby."
+        },
+        {
+          "title": "New Year's Eve Lobby Countdown & Temple Bells",
+          "scope": "on-property",
+          "detail": "Enjoy festive music at the hotel before walking to nearby temples for midnight Joya no Kane bell-ringing."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) offers a fun, lower-crowd window with festive courtyard lights and softer rates before New Year's Eve."
+    }
+  }
+}

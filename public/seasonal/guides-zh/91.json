@@ -1,0 +1,472 @@
+{
+  "hotelId": 91,
+  "hotelName": "龜之井別莊 (Kamenoi Besso)",
+  "city": "由布院",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "名列由布院傳奇「御三家」頂級旅館之一，龜之井別莊坐擁緊鄰金鱗湖的 30,000 平方公尺廣袤森林莊園，設有 15 棟獨棟離館、6 間本館客房與歷久彌新的大分款待美學。經典的「天井棧敷」咖啡廳（入夜化身為貓酒吧 Bar Neko）、「湯之岳庵」鄉土料理與青苔森林露天風呂，於秋楓、冬霧與春櫻時節皆光彩奪目。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷冬日（-2–7°C）降雨稀少，步出大門即置身金鱗湖濃郁朝霧，並享熱氣騰騰的森林露天風呂。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "清晨推開龜之井別莊木門，即置身濃霧翻騰的金鱗湖畔。館內溫潤的大分懷石端出豐後牛、野豬肉鍋與在地溪魚，在寒冬中倍感溫暖。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 自旅館大門步行一分鐘即達湖畔，親睹由布院最著名的冬日朝霧奇觀。"
+        },
+        {
+          "title": "森林露天風呂雪見泡湯",
+          "scope": "on-property",
+          "detail": "浸潤於天然礦泉中，仰望白雪輕覆的參天雪松與楓枝。"
+        },
+        {
+          "title": "貓酒吧（Bar Neko）冬夜威士忌與古典樂",
+          "scope": "on-property",
+          "detail": "於移築自江戶時代的百年酒造閣樓內，伴隨葛利果聖歌、爵士樂與珍稀日本威士忌暖身。"
+        }
+      ],
+      "insiderTip": "冬季建議預訂附設私人露天風呂的獨棟離館（Hanare），而非需爬樓梯的本館二樓客房，享有極致私密暖湯。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（-1–9°C）結合由布院全年最靜謐的月份，不僅容易入座湯之岳庵，更適合流連天井棧敷。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "幽靜的二月午後最宜消磨於充滿韻味的木造咖啡廳「天井棧敷」，細品招牌「蒙布朗由布（Mont Yufu）」奶油起司蛋糕與手沖咖啡，隨後至莊園內的「鍵屋（Kagiya）」採購手作大分果醬與工藝品。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天井棧敷手沖咖啡與蒙布朗由布蛋糕",
+          "scope": "on-property",
+          "detail": "於江戶原木閣樓中聆聽古典樂，靜賞冬日陽光穿透高聳松林。"
+        },
+        {
+          "title": "湯之岳庵鄉土大分午宴",
+          "scope": "on-property",
+          "detail": "品嚐炭烤豐後牛、慢燉地雞與季節山野菜。"
+        },
+        {
+          "title": "鍵屋（Kagiya）職人選物採買",
+          "scope": "on-property",
+          "detail": "於莊園內挑揀自家製柚子胡椒、大分手工果醬與精選九州陶磁。"
+        }
+      ],
+      "insiderTip": "龜之井別莊平時需提前數月預訂，二月是全年最有機會臨時釋出名額臨時釋出客房的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，喚醒 30,000 平方公尺莊園的初春嫩芽與大分川畔三月下旬櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬為由布院河畔小徑染上粉櫻與金黃油菜花，野生山菜與春筍亦陸續登上龜之井別莊的季節懷石菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季大分懷石晚宴",
+          "scope": "on-property",
+          "detail": "品嚐現採春季山野菜、豐後水道櫻鯛與炭烤豐後牛。"
+        },
+        {
+          "title": "大分川三月下旬櫻花散策",
+          "scope": "nearby-cultural",
+          "detail": "自莊園漫步 10 分鐘，欣賞櫻樹與油菜花映襯由布岳的春日畫卷。"
+        },
+        {
+          "title": "晨間森林大浴場泡湯",
+          "scope": "on-property",
+          "detail": "在清朗春氣中浸潤暖湯，被青苔石景與清脆鳥鳴溫柔環抱。"
+        }
+      ],
+      "insiderTip": "建議於下午 3:00 前抵達，趁天井棧敷結束日間咖啡營業、轉場為貓酒吧（Bar Neko）前先品嚐經典甜點。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–19°C 氣候為金鱗湖畔帶來四月初滿開櫻花，而圍牆內的森林莊園依然極致靜謐。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬滿開櫻花簇擁金鱗湖與龜之井別莊的蒼翠林地。當湯之坪街道湧滿正午一日遊客時，30,000 平方公尺的莊園依然宛如與世隔絕的世外桃源。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步出大門，獨享毫無遊客干擾的櫻花倒映湖面絕景。"
+        },
+        {
+          "title": "獨棟離館私人溫泉與緣側小憩",
+          "scope": "on-property",
+          "detail": "正午人潮高峰時退回別墅木廊，俯瞰春意盎然的林間庭園。"
+        },
+        {
+          "title": "貓酒吧（Bar Neko）春夜經典調酒",
+          "scope": "on-property",
+          "detail": "於氣氛迷人的百年酒造閣樓內，以經典調酒為溫和春夜畫下句點。"
+        }
+      ],
+      "insiderTip": "四月獨棟離館請提前 6 個月預訂，並避開 4 月 29 日至 5 月 5 日的黃金週，屆時金鱗湖周邊窄路車潮壅塞。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–23°C 的晴暖日子將 30,000 平方公尺莊園化作一片透亮新綠森林。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "5 月 6 日黃金週車潮散去後，生機盎然的新綠青楓遮蔭著龜之井別莊的青苔石徑與露天風呂。20°C 清朗陽光最適合漫步探訪由布院獨立工藝店。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "新綠森林浴與莊園漫步",
+          "scope": "on-property",
+          "detail": "於 30,000 平方公尺蒼翠林地間，漫步於透亮如玉的翡翠楓蔭之下。"
+        },
+        {
+          "title": "湯之岳庵陽光露台午宴",
+          "scope": "on-property",
+          "detail": "俯瞰陽光灑落的森林綠意，品嚐炭烤豐後牛與大分季節小菜。"
+        },
+        {
+          "title": "宇奈岐日女神社田園晨間漫步",
+          "scope": "nearby-cultural",
+          "detail": "穿梭被春季水田環繞的幽靜由布院鄉間小道。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，行車順暢、園區清幽且正值新綠極盛期。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（16–25°C）伴隨豪雨限制戶外行程，惟青苔古園與湖畔螢火蟲格外動人。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月綿綿細雨將龜之井別莊古老的青苔庭園與石燈籠洗滌得翠綠發亮，同時大幅減少一日遊客。潮濕夏夜裡，注入金鱗湖的清溪旁更可見野生螢火蟲飛舞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日森林露天風呂",
+          "scope": "on-property",
+          "detail": "於設有遮蔽的林間露天浴池中，靜聽梅雨輕敲楓葉。"
+        },
+        {
+          "title": "天井棧敷聽雨咖啡與古典黑膠",
+          "scope": "on-property",
+          "detail": "於溫暖原木閣樓內伴隨古典黑膠樂聲，從容等候豪雨停歇。"
+        },
+        {
+          "title": "金鱗湖畔黃昏賞螢散策",
+          "scope": "nearby-cultural",
+          "detail": "晚宴後步出大門，尋覓於迷霧湖畔溪流間閃爍的點點螢光。"
+        }
+      ],
+      "insiderTip": "六月人潮稀少且詩意濃厚，是預訂龜之井別莊最搶手獨棟離館的絕佳空檔。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 20–29°C 氣候伴隨月初梅雨令白天步行略顯悶熱，惟濃密森林莊園仍較平地城市涼爽。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "濃密森林樹蔭在濕熱七月午後為木造離館帶來天然涼意。夏季懷石主打豐後水道香魚、冰鎮大分夏蔬與清爽柚子風味佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季香魚與豐後海味懷石",
+          "scope": "on-property",
+          "detail": "於涼爽榻榻米包廂內細品時令溪魚與冰鎮大分地酒。"
+        },
+        {
+          "title": "金鱗湖清晨納涼散策",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 趁正午濕氣上升前沿湖畔悠閒漫步。"
+        },
+        {
+          "title": "貓酒吧（Bar Neko）冰涼臭橙調酒",
+          "scope": "on-property",
+          "detail": "日落後於百年原木閣樓品飲大分臭橙（Kabosu）琴酒特調。"
+        }
+      ],
+      "insiderTip": "夏季黃昏時分務必隨手關妥離館障子門與紗門，以防林間昆蟲飛入室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "溫暖的 21–30°C 高原氣候明顯較九州平地涼爽，惟暑假人潮與颱風風險仍需提前規劃。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "在金鱗湖畔參天雪松的濃蔭庇護下，龜之井別莊提供經典的高原避暑假期。八月下旬鎮上更迎來充滿藝文氣息的「由布院電影節」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "由布院電影節觀影",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬欣賞日本獨立電影與導演現場對談。"
+        },
+        {
+          "title": "林蔭莊園漫步與天井棧敷冰咖啡",
+          "scope": "on-property",
+          "detail": "於莊園濃密樹冠之下徹底躲避正午烈日。"
+        },
+        {
+          "title": "盛夏星空下的私人露天溫泉",
+          "scope": "on-property",
+          "detail": "於離館專屬湯池享受 21°C 清爽高原夏夜。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節週請提前數月訂房，並密切留意九州颱風預報以調整列車或自駕行程。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（16–26°C），月初雖有颱風風險，但九月下旬迎來清幽巷弄與初現的湖畔朝霧。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑濕消散，清晨朝霧重新回到門外的金鱗湖。大分清香的青臭橙與初秋蕈菇亦相繼現身旅館廚房。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋大分懷石晚宴",
+          "scope": "on-property",
+          "detail": "細品新鮮臭橙提香的高湯、初秋蕈菇與炭烤豐後牛。"
+        },
+        {
+          "title": "金鱗湖與天祖神社清晨靜遊",
+          "scope": "nearby-cultural",
+          "detail": "步行一分鐘至湖畔鳥居，靜賞初秋薄霧自水面緩緩升起。"
+        },
+        {
+          "title": "貓酒吧（Bar Neko）爵士與威士忌之夜",
+          "scope": "on-property",
+          "detail": "遇九月陣雨時於歷史原木酒廊悠然微醺。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、人潮稀少且較容易預訂理想離館。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 10–20°C 晴日降雨稀少，帶來金鱗湖絕美朝霧與初綻的迷人秋色。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "微涼十月夜穩定催生出門外金鱗湖的日出朝霧。由布岳山坡閃耀著金黃芒草，秋栗與松茸則成為懷石菜單的主角。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖日出朝霧攝影",
+          "scope": "nearby-cultural",
+          "detail": "清晨步出大門，捕捉金色陽光穿透湖面鳥居晨霧的夢幻瞬間。"
+        },
+        {
+          "title": "秋季懷石與大分清酒搭餐",
+          "scope": "on-property",
+          "detail": "以松茸、豐後牛與九州精選地酒歡慶秋收。"
+        },
+        {
+          "title": "天井棧敷秋日午後咖啡",
+          "scope": "on-property",
+          "detail": "靜賞清朗十月陽光穿透漸次轉紅的楓葉。"
+        }
+      ],
+      "insiderTip": "十月住宿請提前 4 至 6 個月預訂，並建議於下午 4:00 前抵達以避開湯之坪周邊的黃昏車潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 4–15°C 日子將龜之井別莊的楓林莊園與金鱗湖點燃成極盛緋紅。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是龜之井別莊的巔峰季節：熾熱緋紅楓葉覆蓋 30,000 平方公尺莊園，並倒映於門外金鱗湖的清晨朝霧之中。住客獨享一日遊客抵達前的靜謐湖景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖清晨紅葉與朝霧漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步出大門，在無任何觀光巴士的靜謐中獨享紅楓湖霧。"
+        },
+        {
+          "title": "緋紅楓蔭下的森林露天風呂",
+          "scope": "on-property",
+          "detail": "浸潤於天然溫泉中，任火紅秋葉飄落青苔庭園。"
+        },
+        {
+          "title": "盛秋晚宴與貓酒吧單一麥芽威士忌",
+          "scope": "on-property",
+          "detail": "品嚐大分秋季懷石後，移步百年酒造閣樓小酌暖身。"
+        }
+      ],
+      "insiderTip": "十一月上中旬離館務必提前 6 至 9 個月預訂——此處堪稱九州最夢幻的賞楓名宿之一。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 0–9°C 氣候，結合全年最濃郁的金鱗湖冬霧、熱騰騰森林浴場與歲末靜謐款待。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "霜冷的十二月清晨於金鱗湖催生全年最濃厚的朝霧。館內溫暖的木造離館、暖心冬季懷石與 12 月 31 日傳統跨年蕎麥麵，洋溢雋永的冬日韻味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金鱗湖冬日清晨濃霧散策",
+          "scope": "nearby-cultural",
+          "detail": "於零下清冷晨氣中親睹蒸氣翻騰的震撼湖景。"
+        },
+        {
+          "title": "離館私人溫泉與冬季懷石",
+          "scope": "on-property",
+          "detail": "感受冰冷山氣與滾燙天然礦泉的極致療癒，佐以豐盛大分冬宴。"
+        },
+        {
+          "title": "貓酒吧（Bar Neko）爐火冬夜",
+          "scope": "on-property",
+          "detail": "伴隨悠揚古典樂於百年原木閣樓品飲陳年日本威士忌。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 5–22 日）兼享絕美冬霧與較充裕的訂房空間，尚未進入跨年週加價期。"
+    }
+  }
+}

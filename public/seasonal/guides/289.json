@@ -1,0 +1,417 @@
+{
+  "hotelId": 289,
+  "hotelName": "Ochiairo",
+  "city": "Izu",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Founded in 1874 at the dramatic confluence of two mountain rivers in Yugashima, Ochiairo is a National Tangible Cultural Property offering 16 heritage rooms, all-inclusive hospitality, and five celebrated saunas including the SAUNACHELIN-winning Tea Room Sauna. Its lush forest valley peaks during spring blossoms and fiery November maples, while crisp winter air elevates its riverside onsen and sauna circuit.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny valley air (0 to 9°C, low rain) makes Ochiairo's five saunas, cold river plunges, and steaming cave onsen extraordinary with low winter crowds.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Freezing mornings heighten the contrast between Ochiairo's Tea Room Sauna, outdoor Star Sauna, and natural hot springs. All-inclusive winter kaiseki highlights Suruga Bay seafood, Izu spiny lobster, and Amagi wasabi.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SAUNACHELIN Tea Room & Star Sauna Circuit",
+          "scope": "on-property",
+          "detail": "Alternate between the fragrant tea-room sauna, forest star sauna, and crisp mountain air cooling."
+        },
+        {
+          "title": "Dokutsu-buro Cave Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind inside Ochiairo's atmospheric stone cave bath fed by natural Yugashima hot springs."
+        },
+        {
+          "title": "All-Inclusive Fireside Lounge & Winter Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy complimentary local sake and craft drinks before a multi-course winter Izu dinner."
+        }
+      ],
+      "insiderTip": "Use Ochiairo's complimentary pick-up shuttle from Shuzenji Station rather than driving winding mountain roads in winter."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, dry days (1 to 10°C, low rain) pair intimate heritage onsen-and-sauna luxury with easy day trips to Izu's early Kawazu cherry blossoms.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Just 35 minutes south over Amagi Pass, 8,000 Kawazu-zakura trees bloom in deep pink from mid-February. Back at Ochiairo, guests admire 150-year-old kumiko latticework and warm up in the Tengu Sauna.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kawazu-zakura Early Blossom Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Head south to see Japan's earliest major cherry blossom river promenade."
+        },
+        {
+          "title": "Heritage Architecture & Lounge Tour",
+          "scope": "on-property",
+          "detail": "Admire intricate Meiji-era woodwork and historic guestbooks with complimentary afternoon tea."
+        }
+      ],
+      "insiderTip": "Arrive right at 3:00 PM check-in to maximize the all-inclusive lounge, five saunas, and riverside baths before dinner."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild spring temperatures (4 to 14°C, moderate rain) and emerging valley greenery create an ideal balance of outdoor sauna cooling and tranquil heritage stays.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh spring mountain vegetables (sansai), bamboo shoots, and Suruga Bay seafood refresh the kaiseki menu. Mild air makes resting on the riverside deck between sauna rounds deeply restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Sansai Kaiseki & Sake Pairing",
+          "scope": "on-property",
+          "detail": "Savor seasonal Izu mountain vegetables and freshly grated Amagi wasabi with all-inclusive sake."
+        },
+        {
+          "title": "Joren Falls & Wasabi Terrace Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit the roaring 25-meter waterfall and spring-fed stone wasabi fields 10 minutes away."
+        }
+      ],
+      "insiderTip": "Request a river-confluence-facing heritage room to fall asleep to the soothing sound of both meeting streams."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Comfortable spring weather (8 to 18°C, moderate rain) brings blooming mountain cherry trees along the Kano River and peak seasonal elegance.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Wild mountain cherry blossoms dot the steep forested banks around Ochiairo in early-to-mid April, while nearby Shuzenji's Katsura River glows with weeping sakura.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Riverside Open-Air Onsen Beneath Spring Trees",
+          "scope": "on-property",
+          "detail": "Soak beside the rushing river confluence as spring petals drift through the valley."
+        },
+        {
+          "title": "Shuzenji Bamboo Path & Sakura Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take a 20-minute drive north to stroll Shuzenji's historic temple and cherry-lined bridges."
+        }
+      ],
+      "insiderTip": "Book 4 to 6 months ahead for April weekends, as Ochiairo's 16 rooms sell out quickly during blossom season."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brilliant emerald greenery and mild temperatures (13 to 22°C, moderate rain) transform the valley into a lush forest sanctuary once Golden Week passes.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Fresh May greenery (shinryoku) envelops the historic wooden eaves and outdoor Star Sauna. Clear mountain streams herald the opening of Kano River sweetfish (ayu) season.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Forest Star Sauna & Shinryoku Bathing",
+          "scope": "on-property",
+          "detail": "Relax in the woodland sauna surrounded by glowing emerald maple leaves and birdsong."
+        },
+        {
+          "title": "Amagi Old Tunnel Cedar Hike",
+          "scope": "nearby-cultural",
+          "detail": "Walk the mossy historic trail made famous by Yasunari Kawabata's 'The Izu Dancer'."
+        }
+      ],
+      "insiderTip": "Skip Apr 29–May 5 (Golden Week) and target mid-May weekdays for serene, uncrowded sauna sessions."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy rainy-season downpours (16 to 24°C, high rain) limit daytime sightseeing, though glowing June fireflies right outside the ryokan create evening magic.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "Yugashima's Amagi Firefly Festival illuminates the riverbanks around nearby Deai-bashi in early-to-mid June, when thousands of Genji fireflies dance over the water after dusk.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Deai-bashi Genji Firefly Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll to the river confluence after dinner to watch glowing June fireflies."
+        },
+        {
+          "title": "Rainy-Day Cave Bath & Tea Sauna",
+          "scope": "on-property",
+          "detail": "Embrace misty mountain rain from the warmth of the indoor Tea Room Sauna and cave onsen."
+        }
+      ],
+      "insiderTip": "Pack rain-ready walking shoes for damp riverside firefly paths, and enjoy Ochiairo's generous indoor lounge on stormy afternoons."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "High humidity and lingering summer rains (20 to 28°C, high rain) make midday outings muggy, though the shaded river valley stays cooler than Tokyo.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Summer kaiseki celebrates charcoal-grilled Kano River sweetfish (ayu), chilled seasonal dashi, and crisp mountain vegetables. Cool river plunges after sauna sessions feel especially invigorating.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Ayu & Craft Beer Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste freshly caught Kano River sweetfish paired with all-inclusive chilled sake or beer."
+        },
+        {
+          "title": "Sauna & Cool Mountain Water Plunge",
+          "scope": "on-property",
+          "detail": "Beat summer humidity with alternating heat and cold-water recovery in the shaded forest."
+        }
+      ],
+      "insiderTip": "Keep sliding shoji and veranda screens closed after dusk to keep summer river insects outside."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Peak summer heat (21 to 29°C, high rain), Obon holiday crowds, and typhoon risk reduce daytime comfort, making this strictly an indoor-outdoor forest hideaway.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Thick mountain canopy and rushing river waters provide natural shade in Yugashima. After dark, guests gather in the cool riverside lounge for complimentary nightcaps and starry-sky open-air soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Starlit Open-Air Onsen & Nightcap",
+          "scope": "on-property",
+          "detail": "Soak after sunset when mountain breezes cool the valley, followed by a drink in the heritage lounge."
+        },
+        {
+          "title": "Morning Joren Falls Mist Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cool off in the spray of the 25-meter basalt waterfall before midday heat builds."
+        }
+      ],
+      "insiderTip": "Book August Obon dates 6 months ahead, and take the Odoriko Limited Express to Shuzenji Station to avoid coastal highway gridlock."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak typhoon season brings heavy rain risk (18 to 25°C, high rain), though quieter occupancy and early autumn harvest menus reward flexible travelers.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Late September brings cooler mountain nights, harvest moon reflections on the river confluence, and the return of autumn mushrooms and Izu spiny lobster to the kaiseki table.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy the culinary shift toward matsutake mushrooms, chestnuts, and Suruga Bay autumn fish."
+        },
+        {
+          "title": "Quiet Weekday Five-Sauna Retreat",
+          "scope": "on-property",
+          "detail": "Experience all five signature saunas with virtually no wait during calm September weekdays."
+        }
+      ],
+      "insiderTip": "Monitor typhoon forecasts 3 days prior, as heavy rain can temporarily raise the river level beside the open-air baths."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable autumn air (12 to 20°C, moderate rain) delivers peak autumn gastronomy and ideal sauna-and-onsen weather before November's foliage rush.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Ochiairo's autumn kaiseki shines with peak Izu spiny lobster, aromatic matsutake broths, and local game. Crisp evenings make moving between the Tengu Sauna and steaming outdoor baths sublime.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak Autumn Izu Kaiseki & Sake",
+          "scope": "on-property",
+          "detail": "Indulge in autumn spiny lobster, wild mushrooms, and freshly grated wasabi with all-inclusive pairings."
+        },
+        {
+          "title": "Amagi Forest Autumn Hiking",
+          "scope": "nearby-cultural",
+          "detail": "Explore cool cedar trails around Amagi Pass as higher ridges begin turning gold."
+        }
+      ],
+      "insiderTip": "October is the insider sweet spot for enjoying Ochiairo's acclaimed autumn menu and saunas without November's peak foliage crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Blazing crimson maples and dry, cool days (7 to 16°C, low rain) frame Ochiairo's 150-year-old wooden architecture in breathtaking autumn color.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fiery red and gold maples overhang the river confluence right outside Ochiairo's windows, while nearby Shuzenji Nature Park's 1,000 maple trees peak from mid-November into early December.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage Riverside Onsen & Sauna",
+          "scope": "on-property",
+          "detail": "Soak in hot spring water and rest on the Star Sauna deck surrounded by glowing crimson maples."
+        },
+        {
+          "title": "Shuzenji Momiji Forest Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes north to walk beneath 1,000 illuminated red maple trees."
+        }
+      ],
+      "insiderTip": "Reserve mid-to-late November stays 6 months in advance, and book midweek to avoid weekend traffic on Route 414."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny early-winter days (2 to 11°C, low rain) catch late-lingering maples in the first week and offer cozy, uncrowded sauna-and-onsen luxury.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "autumn-foliage",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early December retains late autumn color along the sheltered riverbanks before settling into crisp winter stillness. Winter solstice brings warming seasonal kaiseki and soothing hot-cold sauna rituals.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Tea Room Sauna & Cave Bath",
+          "scope": "on-property",
+          "detail": "Melt away winter chill in the fragrant Tea Room Sauna followed by a deep cave-bath soak."
+        },
+        {
+          "title": "All-Inclusive Winter Fireside Evening",
+          "scope": "on-property",
+          "detail": "Relax in the historic Meiji-era lounge with complimentary sake and seasonal sweets."
+        }
+      ],
+      "insiderTip": "Target December 1–15 for lingering late-autumn leaves, crisp sauna weather, and calmer rates before New Year's week."
+    }
+  }
+}

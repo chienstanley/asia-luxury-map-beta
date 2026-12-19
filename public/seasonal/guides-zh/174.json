@@ -1,0 +1,512 @@
+{
+  "hotelId": 174,
+  "hotelName": "圓山大飯店 (The Grand Hotel)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "雄踞圓山山腰、俯瞰基隆河與台北盆地的 14 層朱紅宮殿建築，創立於 1952 年的台北圓山大飯店是台灣最具傳奇色彩的歷史地標——以冷戰時期興建的東西密道溜滑梯、金龍餐廳百年三爪銅龍噴泉與圓苑餐廳宋美齡鍾愛的紅豆鬆糕聞名中外。10 至 12 月及 3 至 4 月氣候最宜在寬闊南向宮殿陽台遠眺台北 101 並順遊北美館與故宮，盛夏更坐擁遠眺大稻埕河岸煙火的居高臨下視野。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬霧微寒（13°C–19°C、中等降雨），最宜深入冷戰地下密道探險、品嚐圓苑熱騰騰北方江浙菜並走逛年味沸騰的迪化街。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "一月薄霧輕鎖圓山山頭，十四層朱柱金瓦宛如懸浮台北雲端的傳奇宮殿。山腳下士林官邸冬梅吐芳、迪化街化身為張燈結綵的年貨大街，而館內開放導覽的東西地下秘道與溫暖老派國宴菜色更顯迷人歷史厚度。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "圓山東西密道冷戰逃生滑梯與孔二小姐故居深度導覽",
+          "scope": "on-property",
+          "detail": "走入 1973 年為元首與外賓打造的防空地下通道，親見世界最長的 20 公尺磨石子逃生溜滑梯與直通秘境花園的東密道。"
+        },
+        {
+          "title": "圓苑餐廳北方點心與蔣夫人招牌熱騰騰紅豆鬆糕",
+          "scope": "on-property",
+          "detail": "在古色古香木雕雅座大啖清燉獅子頭、蟹粉湯包與傳承數十載、外軟內綿的經典御用紅豆鬆糕。"
+        },
+        {
+          "title": "迪化街年貨大街採買與大龍峒保安宮古蹟祈福",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘穿梭烏魚子與乾貨飄香的百年街屋，順訪獲聯合國亞太文化資產獎肯定的保安宮交趾陶剪黏工藝。"
+        }
+      ],
+      "insiderTip": "訂房請務必指定「面南市景陽台客房（天際客房或麒麟翼）」——部分低價無窗房型無法賞景，而面南寬闊陽台可將台北 101、松山機場跑道與夜景一網打盡。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "新春喜氣鼎盛（14°C–20°C、中等降雨），朱紅大廳響起古箏樂音與舞獅賀歲，鄰近士林官邸鬱金香展亦繽紛綻放。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "全台沒有任何飯店比圓山大飯店更具農曆新年排場：高聳朱紅大柱、巨型宮燈、迴盪在梅花藻井下的現場國樂演奏與金龍廳年節盆菜，洋溢無可取代的經典年味；車程 10 分鐘的士林官邸同時盛開數萬株荷蘭鬱金香。",
+      "oneTimeEvents": [
+        {
+          "title": "圓山宮殿新春雅樂與士林官邸鬱金香展",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "飯店大廳年節民俗演出搭配鄰近士林官邸萬株鬱金香花海。"
+        },
+        {
+          "title": "2027 台北國際書展",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "亞洲重量級書展，自圓山站搭紅線捷運直達世貿中心。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "金龍餐廳百年三爪銅金龍噴泉畔享正宗港式飲茶",
+          "scope": "on-property",
+          "detail": "在俯瞰基隆河的大片玻璃窗景旁品嚐精緻港點，並近距離欣賞源自 1919 年台灣神社遺存的百年鍍金三爪銅龍。"
+        },
+        {
+          "title": "士林官邸鬱金香花展與蔣公歷史官邸庭園散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步繽紛歐式花圃與百年老樹之間，深入閱讀與圓山大飯店一脈相承的戰後台北歷史。"
+        },
+        {
+          "title": "台北孔廟祈福與台北燈節紅線夜遊",
+          "scope": "nearby-cultural",
+          "detail": "先於圓山腳下典雅寧靜的孔廟感受書香，再搭捷運直奔市區欣賞璀璨元宵主燈。"
+        }
+      ],
+      "insiderTip": "東密道（含孔二小姐故居）與西密道（磨石子滑梯）分屬兩條獨立預約路線，建議訂房時即透過禮賓一次預約雙密道體驗。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春氣和煦舒爽（16°C–22°C、中等降雨），山腳新生公園台北玫瑰園八百品種齊放，後方劍潭山老地方步道展望極佳。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月把滿園花香送到圓山腳下：僅 5 分鐘車程的新生公園「台北玫瑰園」迎來逾 800 個世界珍稀玫瑰品種的春季盛開，鄰近林安泰古厝紅牆映花美不勝收，午後回到飯店南向陽台吹著春風賞飛機起降格外愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北玫瑰園春季玫瑰展與林安泰百年閩南古厝漫步",
+          "scope": "nearby-cultural",
+          "detail": "在全台最大免費玫瑰花園裡沉醉花香，順訪清代豪門古宅曲橋流水與假山亭台。"
+        },
+        {
+          "title": "飯店後方劍潭山「老地方觀機平台」晨間健行",
+          "scope": "nearby-cultural",
+          "detail": "直接自圓山飯店後山起登約 40 分鐘綠蔭稜線，俯瞰松山機場班機起降與台北 101 同框的絕佳視角。"
+        },
+        {
+          "title": "覓到酒吧／花園咖啡廳阿里山手沖咖啡與大廳藻井巡禮",
+          "scope": "on-property",
+          "detail": "仰望大廳正中央象徵團結吉祥的巨型金龍梅花藻井，細品台灣高山單品咖啡與經典宮廷糕點。"
+        }
+      ],
+      "insiderTip": "善用飯店每 20 至 30 分鐘一班直達捷運圓山站與劍潭站的免費接駁車，省去拖行李或走逛一天後爬上圓山陡坡的體力。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春風宜人（19°C–26°C、中等降雨），鄰近大龍峒保安宮「保生文化祭」夜夜上演經典歌仔戲，往返故宮與北美館僅須 5 至 15 分鐘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月是圓山周邊民俗藝術最活色生香的月份：距飯店僅 8 分鐘的大龍峒保安宮盛大舉辦「保生文化祭」，連續數週在古廟埕上演精采家姓戲（歌仔戲）、三獻古禮與熱鬧放火獅；白晝則能從容走訪故宮國寶與北美館特展。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大龍峒保安宮「保生文化祭」廟埕歌仔戲與古禮觀禮",
+          "scope": "nearby-cultural",
+          "detail": "在百年香火與傳統鑼鼓聲中欣賞台灣頂尖劇團輪番登台，感受最原汁原味的台北庶民文化。"
+        },
+        {
+          "title": "國立故宮博物院清晨開館國寶導覽與至善園漫遊",
+          "scope": "concierge-access",
+          "detail": "車程 15 分鐘於 9:00 搶先入館避開團體人潮，細賞宋畫明瓷後漫步宋代風格庭園至善園。"
+        },
+        {
+          "title": "覓到酒吧（MEET）歷史主題調酒與陽台暮色賞機",
+          "scope": "on-property",
+          "detail": "品嚐向歷史元首致敬的館內特調，在四月粉霞中靜賞班機劃過基隆河畔。"
+        }
+      ],
+      "insiderTip": "住客預訂密道導覽享有優先早晨場次，避開白天校外教學與一日遊散客，拍照與聆聽冷戰故事體驗倍增。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨輕雲籠罩山腰（22°C–29°C、高降雨），正好串聯北美館、庫哈斯「台北表演藝術中心」球體劇院與台北當代藝博會。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月適逢台北當代藝術博覽會揭幕，從圓山古典紅瓦下山只要一站捷運，便是台灣當代藝術重鎮「台北市立美術館」與普立茲克獎大師庫哈斯操刀的前衛球體建築「台北表演藝術中心」，古今建築張力震撼人心。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北市立美術館與庫哈斯「台北表演藝術中心」古今建築雙響",
+          "scope": "nearby-cultural",
+          "detail": "一天之內穿越 1950 年代中國宮殿、1980 年代現代美術館與當代懸浮巨球劇院，見證台北建築演進。"
+        },
+        {
+          "title": "圓山國宴歷史文物走廊與典藏高粱紀念酒鑑賞",
+          "scope": "on-property",
+          "detail": "細覽艾森豪、柴契爾夫人與曼德拉等百位國際元首下榻珍貴影像，並認識圓山炙手可熱的國宴紀念酒款。"
+        },
+        {
+          "title": "五月鮮甜綠竹筍與花雕醉雞雨日午宴",
+          "scope": "on-property",
+          "detail": "聽著梅雨輕敲朱紅屋簷，品嚐清脆如梨的北台灣五月綠竹筍與經典冷盤美饌。"
+        }
+      ],
+      "insiderTip": "五月強烈推薦選擇高樓層寬陽台房型——躲在深邃朱紅宮殿飛簷下，看午後雷雨雲牆橫掃整座台北盆地，壯觀至極。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "初夏濕熱（25°C–32°C、高降雨），但「台北國際龍舟錦標賽」就在圓山腳下的大佳河濱公園隆重開划，復古奧運規格戶外大泳池亦開放暢遊。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "六月最熱血的端午盛典就在圓山大飯店正下方的基隆河上演——「台北國際龍舟錦標賽（2027 年 6 月 7–9 日）」鑼鼓聲傳遍河岸；館內圓山聯誼會極具 1950 年代外交名流風韻的 50 公尺標準戶外大泳池也迎來盛夏泳季。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際龍舟錦標賽（大佳河濱公園）",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "於圓山腳下基隆河大佳段舉行，距飯店僅約 10 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "基隆河大佳河濱公園台北國際龍舟賽現場觀戰",
+          "scope": "nearby-cultural",
+          "detail": "在圓山紅瓦宮殿倒影作為背景的壯闊河道旁為海內外龍舟隊加油，並體驗端午立蛋民俗。"
+        },
+        {
+          "title": "圓山聯誼會懷舊 50 公尺奧運規格戶外大泳池晨泳",
+          "scope": "on-property",
+          "detail": "在老榕樹影與金黃宮頂環抱的經典會員制大泳池暢遊，感受老台北名流社交黃金年代的風華。"
+        },
+        {
+          "title": "圓山牛排館喜馬拉雅岩鹽乾式熟成午宴",
+          "scope": "on-property",
+          "detail": "躲避 32°C 正午高溫，在台灣首創玫瑰鹽磚熟成室坐鎮的復古奢華牛排館品味頂級肋眼與夏季荔枝特調。"
+        }
+      ],
+      "insiderTip": "房客可免費使用極具歷史韻味的圓山聯誼會戶外標準大泳池，提醒台灣標準泳池嚴格規定須配戴泳帽方可下水。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏炙熱與颱風季（26°C–34°C、高降雨），但高居圓山半山腰的陽台可遠眺週三大稻埕夏日煙火，入夜步行可訪士林夜市。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月的圓山展現獨特的高地優勢：每逢週三大稻埕夏日節煙火夜，無須到河岸忍受濕熱人擠人，從高樓層西南向宮殿陽台即可優雅遠眺淡水河空煙花；入夜後則能輕鬆下山逛遍士林夜市大啖藥燉排骨與芒果雪花冰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮殿陽台私密遠眺大稻埕夏日節淡水河煙火",
+          "scope": "on-property",
+          "detail": "手握冰茶坐在涼爽高地陽台欣賞西側河岸綻放的夏日煙花，享受零人潮壓迫的台北夏夜。"
+        },
+        {
+          "title": "晚間 8 點後士林夜市米其林必比登老饕巡禮（車程 5 分鐘）",
+          "scope": "nearby-cultural",
+          "detail": "一網打盡炭烤胡椒餅、海友十全排骨、豪大雞排與綿密新鮮愛文芒果冰。"
+        },
+        {
+          "title": "正午 34°C 避暑奇招：天然涼爽地下混凝土密道探秘與港點午茶",
+          "scope": "on-property",
+          "detail": "走進終年恆溫清涼的防空秘道避開正午烈日，隨後於金龍廳啜飲冰涼茉莉花茶。"
+        }
+      ],
+      "insiderTip": "七月逛士林夜市務必選在平日晚間 20:30 後，搭飯店免費接駁車到劍潭站下車步行 3 分鐘即達核心美食區。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑與颱風觀察高峰（26°C–34°C、高降雨），最宜安排台北表演藝術中心台北藝術節演出與大稻埕七夕壓軸煙火夜宴。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月以浪漫的大稻埕七夕情人節壓軸煙火掀起夏末高潮，而鄰近劍潭的台北表演藝術中心正值「台北藝術節」前衛劇場檔期，加上故宮與北美館三大冷氣文化地標環繞，讓盛夏避暑與藝文滋養毫不妥協。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北表演藝術中心「台北藝術節」前衛戲劇與舞蹈首演",
+          "scope": "nearby-cultural",
+          "detail": "在國際矚目的巨球建築內欣賞亞洲當代表演藝術精華，散場十分鐘即返圓山。"
+        },
+        {
+          "title": "七夕情人節金龍廳河景粵宴與遠眺壓軸煙火",
+          "scope": "on-property",
+          "detail": "伴著基隆河夜景品味經典粵式海鮮佳餚，優雅共度七夕浪漫之夜。"
+        },
+        {
+          "title": "圓山花博公園 MAJI 集食行樂夏夜精釀市集",
+          "scope": "nearby-cultural",
+          "detail": "傍晚下山逛逛由老屋改建的異國露天市集、台灣精釀啤酒吧與週末現場不插電演出。"
+        }
+      ],
+      "insiderTip": "八月遇午後陣雨時室內採光格外重要，訂房切勿貪便宜選擇無窗標準房，務必挑選豪華或天際陽台房型。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "暑氣漸收（24°C–31°C、中等降雨），圓山月餅與宮殿陽台中秋賞月韻味十足，9 月 28 日鄰近台北孔廟更上演罕見黎明祭孔「八佾舞」。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "九月帶來台北最莊嚴罕見的文化盛典：9 月 28 日教師節（孔子誕辰）清晨六點，距飯店僅 8 分鐘的台北孔廟舉行完整保存明代禮制的「釋奠典禮」，鐘鼓齊鳴、64 名黃袍佾生手執籥翟跳起古樸八佾舞；中秋則能手捧圓山搶手月餅禮盒在朱紅陽台賞月。",
+      "oneTimeEvents": [
+        {
+          "title": "圓山宮殿陽台中秋賞月與經典月餅品茗",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "於私人宮殿陽台品嚐圓山限量收藏盒月餅，遙望滿月高懸台北 101 上方。"
+        },
+        {
+          "title": "台北孔廟孔子誕辰「釋奠典禮」黎明祭孔大典與八佾舞",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "距飯店僅 8 分鐘車程的百年古禮盛典，須於九月初提前申請觀禮證。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "9 月 28 日清晨台北孔廟釋奠古禮與六十四人八佾舞觀禮",
+          "scope": "nearby-cultural",
+          "detail": "親眼見證台灣完整傳承的雅樂編鐘與羽籥古舞，感受東方儒家禮樂的莊嚴震撼。"
+        },
+        {
+          "title": "宮殿朱欄陽台中秋賞月與圓山經典廣式蓮蓉月餅茶席",
+          "scope": "on-property",
+          "detail": "在漸涼九月晚風中細嚐圓山長年熱銷的懷舊宮廷月餅與凍頂烏龍。"
+        },
+        {
+          "title": "基隆河大佳至大稻埕黃昏水岸單車回望圓山金頂",
+          "scope": "nearby-cultural",
+          "detail": "沿平坦開闊河濱單車道迎風慢騎，回眸欣賞夕陽灑落圓山十四層金瓦的壯麗剪影。"
+        }
+      ],
+      "insiderTip": "若想親臨 9 月 28 日台北孔廟黎明祭孔盛典，請於九月上旬提前請圓山禮賓協助確認官方索票與清晨接駁細節。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C、中等降雨），雙十國慶讓這座外交地標氛圍達最高峰，鄰近故宮亦迎來年度最珍稀宋元國寶書畫限展期。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月最能觸動圓山大飯店的時代靈魂：雙十國慶期間旗海飄揚、經典國宴菜與秋蟹料理齊登場；而僅 15 分鐘車程的國立故宮博物院，更慣例於十月秋涼乾爽之際祭出最珍貴、每次僅展出 40 天的宋元書畫「限展國寶」重磅特展。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金龍廳與圓苑雙十復刻國宴菜色與肥美秋蟹饗宴",
+          "scope": "on-property",
+          "detail": "細嚐台灣外交史上的經典元首國宴佳餚與當季清蒸秋蟹，佐以溫潤老薑茶。"
+        },
+        {
+          "title": "國立故宮博物院十月「宋元書畫限展國寶」朝聖行",
+          "scope": "concierge-access",
+          "detail": "把握秋季恆濕限展檔期，一睹如范寬《谿山行旅圖》等平日深藏庫房的鎮院級墨寶真跡。"
+        },
+        {
+          "title": "搭紅線捷運 20 分鐘順遊北投秋季溫泉季與神轎踩街",
+          "scope": "nearby-cultural",
+          "detail": "白天住宮殿、午後直奔北投泡火山硫磺湯與看日本神轎祭典，一趟盡覽台北雙面經典。"
+        }
+      ],
+      "insiderTip": "行前務必查詢國立故宮博物院十月「限展書畫」名單——許多國寶名畫三年才輪展短短 40 天，正是十月專程住圓山跑故宮的最大彩蛋。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清爽舒心深秋（18°C–24°C、中等降雨），士林官邸菊展千朵大立菊盛開，同步銜接金馬影展與白晝之夜台北全城藝文高潮。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月的台北北區充滿雅致秋意：沿中山北路北行 10 分鐘即抵士林官邸盛大的「菊花展」，單株綻放逾千朵的傳奇大立菊與懸崖菊令人歎為觀止；南下中山赤峰街區與市區影院則洋溢金馬影展與白晝之夜的奔放創意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "士林官邸年度菊展「千朵大立菊」園藝奇觀",
+          "scope": "nearby-cultural",
+          "detail": "近賞園藝師耗時兩年細心培育的壯麗大立菊與主題花藝造景，感受清涼秋陽。"
+        },
+        {
+          "title": "金馬影展口碑新片與中山北路、赤峰街文青老巷漫步",
+          "scope": "nearby-cultural",
+          "detail": "觀賞華語與國際影壇年度焦點電影，順遊綠蔭林立的中山區選物店與老宅咖啡廳。"
+        },
+        {
+          "title": "宮殿朱欄藍調時刻攝影與國宴雞尾酒微醺",
+          "scope": "on-property",
+          "detail": "在清透十一月黃昏捕捉朱紅飛簷與遠方台北 101 華燈初上同框的經典大片。"
+        }
+      ],
+      "insiderTip": "十一月推薦要求面南 7 至 10 樓陽台客房——高度恰好既能把優雅飛簷納入構圖前景，又能無遮蔽遠眺整片台北盆地天際線。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冷節慶冬意（15°C–21°C、中等降雨），高居圓山半山腰的南向宮殿陽台成為全台最從容壯觀的台北 101 跨年煙火全景包廂。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月讓圓山大飯店的地理制高點成為全台最令人稱羨的跨年秘密武器：當數十萬人擠在信義區街頭吹風，圓山南向陽台與 12 樓大會廳露台上的賓客卻能優雅端著香檳，把台北 101 午夜煙火與整座盆地燈海盡收眼底。",
+      "oneTimeEvents": [
+        {
+          "title": "圓山高地遠眺台北 101 跨年高空煙火秀",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "從圓山半山腰南向陽台與露台無遮蔽全景欣賞台北 101 跨年煙火，徹底免去信義區散場人潮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "圓山跨年宮殿倒數派對與台北 101 全景煙火之夜",
+          "scope": "on-property",
+          "detail": "在氣勢恢宏的朱柱殿堂伴隨爵士樂團倒數，午夜步上開闊陽台舉杯迎接滿天星火。"
+        },
+        {
+          "title": "圓苑冬至酸菜白肉銅鍋與現蒸芝麻大湯圓",
+          "scope": "on-property",
+          "detail": "在 15°C 台北濕冷冬夜圍坐炭火銅鍋大啖酸香爽脆的北方白肉鍋與暖心湯圓。"
+        },
+        {
+          "title": "內湖大湖公園錦帶橋與金紅落羽松冬日秘境",
+          "scope": "concierge-access",
+          "detail": "驅車 20 分鐘東行，在澄澈冬日拍下拱橋倒影與火紅落羽松林交織的台北最美冬色。"
+        }
+      ],
+      "insiderTip": "12 月 31 日面南天際陽台客房通常提前半年即售罄；若訂不到客房，亦可購買圓山 12 樓大會廳跨年派對入場券，同樣享有絕佳露台煙火視野。"
+    }
+  }
+}

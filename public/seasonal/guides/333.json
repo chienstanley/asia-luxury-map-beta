@@ -1,0 +1,554 @@
+{
+  "hotelId": 333,
+  "hotelName": "Trisara",
+  "city": "Phuket",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "Blanketing a private northwestern headland facing the Andaman Sea, Trisara ('The Garden in the Third Heaven') is Phuket's culinary and residential pinnacle—home to Thailand's first MICHELIN Green Star & One-Star restaurant PRU, zero-waste live-fire sibling JAMPA at Pru Jampa Organic Farm, and expansive teak-and-marble pool villas where every infinity pool stares straight at sunset. Nov–Apr brings glassy private-cove swimming and yachting; May–Oct shifts effortlessly into wood-fire gastronomy, farm foraging, and Jara Spa healing.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry northeast trade winds sweep Phuket's west coast, leaving Andaman coves glassy and ideal for yachting and coral crossings.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "Explore Thalang Road's pastel Sino-Portuguese shophouses and Phuket's vibrant late-January Wat Chalong temple fair with folk music and street food. Back at Trisara, experience Chef Jimmy Ophorst's extraordinary hyper-local tasting menu—aged Phuket duck, Andaman mud crab, and rare Thai heirloom botanicals harvested hours earlier.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Andaman Glassy Seas & Similan–Surin Open Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Maximum 20m+ underwater visibility across Similan, Surin, Racha, and Phi Phi marine parks under calm northeast trade winds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PRU (MICHELIN Star & Green Star) Community-to-Fork Tasting",
+          "scope": "on-property",
+          "detail": "Experience Chef Jimmy Ophorst's extraordinary hyper-local tasting menu—aged Phuket duck, Andaman mud crab, and rare Thai heirloom botanicals harvested hours earlier."
+        },
+        {
+          "title": "Private Motor Yacht Charter From Trisara's Cove to Phang Nga",
+          "scope": "concierge-access",
+          "detail": "Board directly from Trisara's seasonal pier in glassy January seas to explore Hong Island's sea caves and quiet beaches."
+        },
+        {
+          "title": "Old Phuket Town Peranakan Heritage & Wat Chalong Fair",
+          "scope": "nearby-cultural",
+          "detail": "Explore Thalang Road's pastel Sino-Portuguese shophouses and Phuket's vibrant late-January Wat Chalong temple fair with folk music and street food."
+        }
+      ],
+      "insiderTip": "Reserve PRU the moment you confirm your January booking—its 20-seat dining room fills weeks out, and Sunday Jazz Brunch also sells out early."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cloudless skies and calm emerald seas hold all month, creating vivid red-gold sunsets over Phuket's western headlands.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Follow Feb 6 Lunar New Year into Old Town's famed lantern-draped street festival celebrating Baba-Peranakan culture, plus Makha Bucha candlelit rituals Feb 21. Back at Trisara, dine beneath towering palms on charcoal-grilled Andaman lobster and southern Thai curries overlooking February's mirror-calm bay.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Old Town Festival & Baba Peranakan Lunar New Year",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Sino-Portuguese Thalang Road glows with red lanterns, Baba-Nyonya cultural parades, and Makha Bucha temple candlelight on Feb 21."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cielo & Spice Sunset Seafood Deck Above Private Cove",
+          "scope": "on-property",
+          "detail": "Dine beneath towering palms on charcoal-grilled Andaman lobster and southern Thai curries overlooking February's mirror-calm bay."
+        },
+        {
+          "title": "Pru Jampa Organic Farm Guided Foraging & Seed-to-Table Walk",
+          "scope": "concierge-access",
+          "detail": "Stroll Trisara's thriving permaculture estate with farm botanists tasting rare southern Thai herbs, organic eggs, and tropical fruits."
+        },
+        {
+          "title": "Phuket Old Town Festival (Feb 2027) & Makha Bucha (Feb 21, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Follow Feb 6 Lunar New Year into Old Town's famed lantern-draped street festival celebrating Baba-Peranakan culture, plus Makha Bucha candlelit rituals Feb 21."
+        }
+      ],
+      "insiderTip": "Every villa at Trisara faces west with a private marble infinity pool; Ocean Front Pool Villas put you closest to February's gentle surf soundtrack."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm dry-season perfection with clear morning visibility and gentle offshore breezes before afternoon tropical heat builds.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Witness dramatic historical light-and-sound pageants honoring the two 1785 sisters who defended Thalang, paired with traditional Southern Thai bazaars. Back at Trisara, swim off Trisara's seasonal floating pontoon into clear March waters before watching crimson sunsets straight from your 10-meter marble infinity pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Thao Thep Krasattri & Thao Si Sunthon Heroines Festival",
+          "startDate": "2027-03-13",
+          "endDate": "2027-03-15",
+          "note": "Phuket's proudest local historical celebration featuring theatrical light-and-sound performances honoring the island's 1785 heroines."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Sunset Pool Villa Aperitifs & Floating Reef Dock",
+          "scope": "on-property",
+          "detail": "Swim off Trisara's seasonal floating pontoon into clear March waters before watching crimson sunsets straight from your 10-meter marble infinity pool."
+        },
+        {
+          "title": "Private Speedboat to Similan Islands Peak Visibility",
+          "scope": "concierge-access",
+          "detail": "Depart early on calm March mornings for crystal-clear snorkeling among Similan's granite boulders and sea turtles."
+        },
+        {
+          "title": "Thao Thep Krasattri & Thao Si Sunthon Heroines Festival (Mid-March)",
+          "scope": "nearby-cultural",
+          "detail": "Witness dramatic historical light-and-sound pageants honoring the two 1785 sisters who defended Thalang, paired with traditional Southern Thai bazaars."
+        }
+      ],
+      "insiderTip": "Use Trisara's private floating jetty during March's calm seas to slip directly into the house reef without crossing rocky shore tidepools."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hottest month of the year on Phuket; bright pre-monsoon mornings give way to late-afternoon heat thunderheads.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Experience morning jasmine-water blessings in Old Phuket Town, royal summer Khao Chae delicacies, and festive island-wide water celebrations. Back at Trisara, mark April Thai New Year with morning courtyard blessings and Jara Spa's signature six-hand rhythmic treatment rooted in the ancient Ficus tree.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran Water Blessings & Final Month Before Similan Closure",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "Traditional scented water blessings and island Songkran parades—plus the final prime month to dive Similan and Surin before May 15 closure."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songkran Alms & Jara Spa Royal Six-Hand Massage",
+          "scope": "on-property",
+          "detail": "Mark April Thai New Year with morning courtyard blessings and Jara Spa's signature six-hand rhythmic treatment rooted in the ancient Ficus tree."
+        },
+        {
+          "title": "Sirinat National Park Coastal Pine Walk & Songkran Heritage",
+          "scope": "concierge-access",
+          "detail": "Explore pristine northern Phuket beaches and quiet Thalang temples before returning for chilled pool-villa afternoon refuge."
+        },
+        {
+          "title": "Songkran on Bangla, Thalang Road & Khao Chae Season (Apr 13–15, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Experience morning jasmine-water blessings in Old Phuket Town, royal summer Khao Chae delicacies, and festive island-wide water celebrations."
+        }
+      ],
+      "insiderTip": "Book JAMPA's weekend 'Hideaway' Saturday live-fire lunch at Pru Jampa Organic Farm in April for a shaded, breezy open-air culinary highlight."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Southwest monsoon winds arrive mid-month, closing outer Similan/Surin parks May 15 and sending surf swells onto west beaches.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Observe candlelit temple walks on Visakha Bucha and Rawai sea-gypsy elders floating their ceremonial wooden prayer boat on the sixth full moon. Back at Trisara, drive 15 minutes inland to Trisara's organic farm to watch chefs cook rain-washed seasonal produce, local line fish, and sourdough entirely over open wood fire.",
+      "oneTimeEvents": [
+        {
+          "title": "Similan & Surin National Marine Parks Seasonal Closure Begins",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
+          "note": "Thailand's Department of National Parks closes Similan and Surin Islands annually for reef regeneration during southwest monsoon swells; sheltered Phang Nga Bay remains open."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "JAMPA Zero-Waste Live-Fire Experience at Pru Jampa Farm",
+          "scope": "on-property",
+          "detail": "Drive 15 minutes inland to Trisara's organic farm to watch chefs cook rain-washed seasonal produce, local line fish, and sourdough entirely over open wood fire."
+        },
+        {
+          "title": "Sheltered Phang Nga Bay & Samet Nangshe Sunrise Excursion",
+          "scope": "concierge-access",
+          "detail": "After outer parks close May 15, trade open surf for tranquil karst views and misty eastern-bay cruising."
+        },
+        {
+          "title": "Visakha Bucha (May 20, 2027) & Rawai Chao Leh Sixth-Moon Loi Ruea",
+          "scope": "nearby-cultural",
+          "detail": "Observe candlelit temple walks on Visakha Bucha and Rawai sea-gypsy elders floating their ceremonial wooden prayer boat on the sixth full moon."
+        }
+      ],
+      "insiderTip": "Trisara's seasonal floating pier is removed during May–October monsoon swells; focus green-season stays on PRU, JAMPA, Jara Spa, and in-villa dining."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm onshore swells attract monsoon surfers to Kamala and Kata while inland hills glow emerald between passing tropical showers.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Marvel at ornate Straits-Chinese bridal processions winding through Old Phuket Town in embroidered kebaya, phoenix crowns, and brass-band accompaniment. Back at Trisara, collaborate with Trisara's unique in-house documentary film and photography studio to capture atmospheric green-season family portraits.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Baba Wedding Festival & West-Coast Surf Swells",
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-20",
+          "note": "Heritage Peranakan bridal processions wind through Phuket Old Town while gentle southwest swells bring surf season to Kata and Kamala."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "DDEN Photography & Cinematography Studio Heritage Portraits",
+          "scope": "on-property",
+          "detail": "Collaborate with Trisara's unique in-house documentary film and photography studio to capture atmospheric green-season family portraits."
+        },
+        {
+          "title": "Old Phuket Town Peranakan Wedding Festival & Culinary Walk",
+          "scope": "concierge-access",
+          "detail": "Discover June's ornate Straits-Chinese bridal parade paired with private tastings along Thalang and Dibuk Roads."
+        },
+        {
+          "title": "Phuket Baba Peranakan Wedding Festival (June)",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at ornate Straits-Chinese bridal processions winding through Old Phuket Town in embroidered kebaya, phoenix crowns, and brass-band accompaniment."
+        }
+      ],
+      "insiderTip": "Take advantage of June's proximity (just 15 minutes from Phuket Airport) for an effortless long-weekend culinary pilgrimage to PRU and JAMPA."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Alternating bright mornings and brisk afternoon squalls; west beaches post red swim flags while dining, spa, and Old Town thrive.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Experience carved beeswax Khao Phansa candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage. Back at Trisara, let Trisara's private chefs grill Andaman prawns and fragrant banana-leaf fish in your teak dining pavilion while July rain showers cool the hillside.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha, Khao Phansa & Phuket Rainforest Waterfall Peak",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "Sacred Buddhist Lent candle processions at Wat Chalong paired with lush Khao Phra Thaeo rainforest trails and tranquil green-season wellness rates."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "In-Villa Private Thai Seafood Barbecue Under Covered Sala",
+          "scope": "on-property",
+          "detail": "Let Trisara's private chefs grill Andaman prawns and fragrant banana-leaf fish in your teak dining pavilion while July rain showers cool the hillside."
+        },
+        {
+          "title": "Bang Pae Waterfall & Gibbon Rehabilitation Project",
+          "scope": "concierge-access",
+          "detail": "Hike rain-fed jungle trails inside Khao Phra Thaeo Wildlife Sanctuary to hear rehabilitated white-handed gibbons calling through the canopy."
+        },
+        {
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) & Kathu Street Food",
+          "scope": "nearby-cultural",
+          "detail": "Experience carved beeswax Khao Phansa candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage."
+        }
+      ],
+      "insiderTip": "In July, request Jara Spa's signature Royal Trisara Six-Hand Massage—three synchronized therapists make rainy afternoons unforgettable."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dynamic southwest winds keep open beaches rough for swimming, rewarding travelers with lush jungle vistas and unhurried luxury value.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Unique to Phuket's Hokkien heritage: crimson Ang Ku turtle-shaped cakes pile high at Seng Tek Bel Shrine and Phuket Fresh Market throughout August. Back at Trisara, spend lush August afternoons immersed in ocean-view spa suites with warm herbal poultices, sound healing, and beachfront yoga.",
+      "oneTimeEvents": [
+        {
+          "title": "Por Tor (Phuket Hungry Ghost) Red-Turtle Cake Festival",
+          "startDate": "2027-08-16",
+          "endDate": "2027-09-02",
+          "note": "Uniquely Phuketian Hokkien heritage festival filling Old Town shrines and markets with crimson Ang Ku (red tortoise) longevity cakes."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jara Spa Monsoon Herbal Steam & Ayurvedic Balancing",
+          "scope": "on-property",
+          "detail": "Spend lush August afternoons immersed in ocean-view spa suites with warm herbal poultices, sound healing, and beachfront yoga."
+        },
+        {
+          "title": "Por Tor Festival & Southern Fruit-Orchard Tasting",
+          "scope": "concierge-access",
+          "detail": "August delivers peak mangosteen and rambutan harvests alongside Phuket Town's vibrant crimson turtle-cake shrines."
+        },
+        {
+          "title": "Por Tor (Hungry Ghost) Red Turtle-Cake Festival & Mother's Day (Aug 12)",
+          "scope": "nearby-cultural",
+          "detail": "Unique to Phuket's Hokkien heritage: crimson Ang Ku turtle-shaped cakes pile high at Seng Tek Bel Shrine and Phuket Fresh Market throughout August."
+        }
+      ],
+      "insiderTip": "Multi-generational families visiting in August should book one of Trisara's 2-to-8 bedroom Private Residences, each staffed by a dedicated live-in cook and butler."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Wettest month on Phuket's Andaman coast with frequent cloudbursts and heavy surf, ideal for sanctuary-focused culinary and wellness stays.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Discover Southern Thai Sart Thai woven pastries across local markets before Phuket's Taoist shrines prepare bamboo lantern poles for the Vegetarian Festival. Back at Trisara, september's quietest season grants effortless access to PRU's coveted chef's counter and rare biodynamic wine pairings from the resort cellar.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Andaman Southwest Monsoon & Indoor Spa Gastronomy Season",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Wettest Andaman month with red-flag west-coast surf—ideal for private pool villas, Michelin dining, and sheltered Phang Nga Bay cruises."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PRU Culinary Immersion & Wine-Cellar Pairing Evenings",
+          "scope": "on-property",
+          "detail": "September's quietest season grants effortless access to PRU's coveted chef's counter and rare biodynamic wine pairings from the resort cellar."
+        },
+        {
+          "title": "Private Artisanal Ceramic, Batik & Specialty Coffee Trail",
+          "scope": "concierge-access",
+          "detail": "Spend quiet September mornings exploring northern Phuket's stylish Layan-Cherng Talay design studios and roasteries."
+        },
+        {
+          "title": "Sart Thai Ancestral Merit & Pre-Festival Shrine Purification",
+          "scope": "nearby-cultural",
+          "detail": "Discover Southern Thai Sart Thai woven pastries across local markets before Phuket's Taoist shrines prepare bamboo lantern poles for the Vegetarian Festival."
+        }
+      ],
+      "insiderTip": "September brings Trisara's softest rates and easiest PRU chef-counter reservations—an insider dream for serious food lovers."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Monsoon squalls ease through October; outer national marine parks reopen October 15 and golden evening light returns.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Asia's most extraordinary Nine Emperor Gods festival fills Jui Tui and Bang Neow Shrines with firecrackers, spirit-medium processions, and extraordinary vegan Hokkien feasts. Back at Trisara, celebrate Phuket's Nine Emperor Gods week (Sep 30–Oct 8) with inspired vegan farm-to-fire menus harvested from Pru Jampa Organic Farm.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket Vegetarian Festival (Nine Emperor Gods) & Similan Reopening",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-15",
+          "note": "Thailand's most dramatic Taoist shrine processions and firecracker parades (Sep 30–Oct 8), followed immediately by Similan & Surin Islands reopening on Oct 15."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vegetarian Festival Sustainable Plant-Based PRU & JAMPA Menus",
+          "scope": "on-property",
+          "detail": "Celebrate Phuket's Nine Emperor Gods week (Sep 30–Oct 8) with inspired vegan farm-to-fire menus harvested from Pru Jampa Organic Farm."
+        },
+        {
+          "title": "Phuket Vegetarian Festival Shrine Escort & Oct 15 Similan Reopen",
+          "scope": "concierge-access",
+          "detail": "Witness Jui Tui and Bang Neow Shrines' Nine Emperor Gods rituals (Sep 30–Oct 8), then celebrate mid-October's marine-park reopening."
+        },
+        {
+          "title": "Phuket Vegetarian Festival (Sep 30 – Oct 8, 2027) & Oct 15 Marine Reopening",
+          "scope": "nearby-cultural",
+          "detail": "Asia's most extraordinary Nine Emperor Gods festival fills Jui Tui and Bang Neow Shrines with firecrackers, spirit-medium processions, and extraordinary vegan Hokkien feasts."
+        }
+      ],
+      "insiderTip": "During Sep 30–Oct 8 Vegetarian Festival, ask PRU and JAMPA in advance for their dedicated plant-based tasting variations."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Northeast breezes flatten Phuket's west-coast surf by mid-month, unveiling crystalline dry-season water for Loy Krathong.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Float banana-leaf krathongs at Nai Harn Lake, Saphan Hin, and west-coast bays on the full moon while clear skies welcome Phuket's international triathlon. Back at Trisara, float organic banana-leaf krathongs from Trisara's tranquil cove beneath November's full moon as dry northeast breezes flatten the sea.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Full Moon & Patong Carnival Opening Season",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-13",
+          "note": "Northeast trade winds flatten the Andaman Sea just in time for candlelit krathongs drifting from Phuket and Phang Nga beaches under the full moon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Loy Krathong Candlelit Cove Reflection & Jazz (Nov 13)",
+          "scope": "on-property",
+          "detail": "Float organic banana-leaf krathongs from Trisara's tranquil cove beneath November's full moon as dry northeast breezes flatten the sea."
+        },
+        {
+          "title": "Laguna Phuket Golf & Loy Krathong Coastal Evening",
+          "scope": "concierge-access",
+          "detail": "Enjoy crisp November mornings on lush championship greens just 15 minutes away before evening krathong ceremonies."
+        },
+        {
+          "title": "Loy Krathong (Nov 13, 2027) & Laguna Phuket Triathlon",
+          "scope": "nearby-cultural",
+          "detail": "Float banana-leaf krathongs at Nai Harn Lake, Saphan Hin, and west-coast bays on the full moon while clear skies welcome Phuket's international triathlon."
+        }
+      ],
+      "insiderTip": "On Nov 14 Loy Krathong, dine early at Cielo & Spice so you can float your banana-leaf krathong from the cove beach at peak moonrise."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak-season perfection—crisp dry evenings, brisk regatta sailing winds, and calm turquoise coves all along the west coast.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Watch Asia's most prestigious keelboat fleet race off Kata and Phuket's southwestern headlands against crisp blue December skies. Back at Trisara, indulge in Phuket's most coveted December ritual—free-flow vintage Champagne, live jazz, shucked oysters, and lobster beside sparkling winter waters.",
+      "oneTimeEvents": [
+        {
+          "title": "Phuket King's Cup Regatta & Peak Festive Beach Season",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-11",
+          "note": "Asia's premier yachting regatta fills Kata and Nai Harn horizons with racing sails, leading into textbook cool-dry Christmas and New Year beach galas."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Legendary Trisara Sunday Jazz Brunch & Festive Gala",
+          "scope": "on-property",
+          "detail": "Indulge in Phuket's most coveted December ritual—free-flow vintage Champagne, live jazz, shucked oysters, and lobster beside sparkling winter waters."
+        },
+        {
+          "title": "King's Cup Regatta Yacht Viewing & Dry-Season Island Hop",
+          "scope": "concierge-access",
+          "detail": "Charter Trisara's luxury yacht in December to watch international keelboats race against clear cobalt skies."
+        },
+        {
+          "title": "Phuket King's Cup Regatta (Early Dec) & National Day & Father's Day (Dec 5, 2027)",
+          "scope": "nearby-cultural",
+          "detail": "Watch Asia's most prestigious keelboat fleet race off Kata and Phuket's southwestern headlands against crisp blue December skies."
+        }
+      ],
+      "insiderTip": "December's Sunday Jazz Brunch and New Year's Eve Gala book out months in advance—secure seats alongside your villa reservation."
+    }
+  }
+}

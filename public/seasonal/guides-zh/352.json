@@ -1,0 +1,506 @@
+{
+  "hotelId": 352,
+  "hotelName": "台北晶華酒店 (Regent Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐鎮林蔭交織的中山北路官道核心，台北晶華酒店堪稱台灣餐飲與精品奢華的傳奇殿堂——坐擁老饕一位難求的米其林推薦粵菜「晶華軒」（西施泡飯與秋蟹名動全城）、Robin's 牛排與鐵板燒、全台自助餐霸主栢麗廳、匯聚一線名品的麗晶精品，以及舉辦星空電影院的頂樓溫水泳池。步出大門即達台北最潮的赤峰街選物巷弄、光點台北、當代藝術館、條通日式老街與寧夏夜市。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "台北冬雨微寒（13°C–19°C、中等降雨），最宜在晶華軒大啖熱騰騰西澳龍蝦西施泡飯與冠軍牛肉麵，並步行順逛迪化街年貨大街。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月微寒冬霧襯托出中山北路優雅的老台北底蘊：往西十分鐘即是香氣沸騰的迪化街年貨大街，歸來躲進晶華美食殿堂，一碗熱氣翻滾的晶華軒「西施泡飯」或中庭 Azie 冠軍清燉牛肉麵瞬間暖透人心。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晶華軒（Silks House）桌邊滾燙西澳龍蝦西施泡飯與名廚粵菜",
+          "scope": "on-property",
+          "detail": "欣賞師傅於桌邊將金黃濃郁蝦湯沖入酥脆炸米與鮮甜龍蝦肉中，體驗台北最難訂位的頂級粵菜魅力。"
+        },
+        {
+          "title": "迪化街年貨百年老舖與寧夏夜市米其林必比登尋味",
+          "scope": "nearby-cultural",
+          "detail": "白天採買手工烏魚子與南北貨，入夜步行 12 分鐘直奔寧夏夜市大啖劉芋仔蛋黃芋餅與圓環邊蚵仔煎。"
+        },
+        {
+          "title": "沐蘭 Wellspring SPA 峇里島四手溫石舒壓與頂樓溫水泳池",
+          "scope": "on-property",
+          "detail": "在頂樓芳療套房釋放冬日寒意，隨後在俯瞰林森公園綠意的溫水池畔靜心放鬆。"
+        }
+      ],
+      "insiderTip": "極力推薦入住 18 至 19 樓「大班廊（Tai Pan Residence & Club）」——享有 24 小時專屬私人管家與全日歐式書房酒廊，與熱鬧大廳形成絕妙靜謐反差。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "新春喜氣鼎盛（14°C–20°C、中等降雨），集結全台口碑年菜宴席、周邊條通懷舊日式巷弄與台北燈節、書展熱力。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "二月讓晶華酒店成為台北年味最濃厚的美食地標：從晶華軒圍爐大菜到 Robin's 鐵板燒賀歲套餐一位難求；一旁林森公園早櫻初綻，步出後門更能立即融入迷人的「條通」昭和風情日式居酒屋巷弄。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節團圓宴與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "晶華軒與 Robin's 年節訂位極為搶手；鄰近中山與西門燈區璀璨迷人。"
+        },
+        {
+          "title": "2027 台北國際書展",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "步行 5 分鐘至捷運中山站搭紅線直達世貿展場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Robin's 鐵板燒冬令宮崎和牛與桌邊火焰甜點秀",
+          "scope": "on-property",
+          "detail": "在台北經典名流鐵板吧台品嚐香煎日本和牛、北海道干貝與招牌現煎法式薄餅。"
+        },
+        {
+          "title": "光點台北（1926 年前美國大使官邸）藝術電影與純白庭園咖啡",
+          "scope": "nearby-cultural",
+          "detail": "步行 4 分鐘拜訪老榕樹環繞的兩層樓白色洋房，看場獨立電影並細逛文創書店。"
+        },
+        {
+          "title": "林森北路「條通」昭和日式老巷鰻魚飯與燒鳥巡禮",
+          "scope": "nearby-cultural",
+          "detail": "踏入飯店東側保留日治棋盤格局的條通街區，探訪藏身靜巷的炭烤鰻魚飯與深夜黑膠酒吧。"
+        }
+      ],
+      "insiderTip": "別錯過晶華獨創的「晶華郵輪式管家導覽（Regent Academy）」——專人帶隊走讀條通日式文化與台北百年飲食故事，極具深度。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春風宜人（16°C–22°C、中等降雨），步行 5 分鐘赤峰街文青老巷生機盎然，飯店頂樓星空電影院更在舒爽春夜重啟。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "cherry-blossom"
+      ],
+      "seasonalHighlights": "三月是中山區最迷人的漫步季節：緊鄰酒店的赤峰街從昔日「打鐵街」蛻變為台北最火紅的文創選物與復古喫茶聚落，北行 10 分鐘台北玫瑰園八百品種齊放，夜晚更能在 19°C 的舒爽頂樓泳池畔看露天電影。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "赤峰街獨立設計小店、古著選物與職人烘焙巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘鑽進台北最時髦的老屋巷弄，發掘手工皮件工坊、抹茶甜點室與獨立雜誌書店。"
+        },
+        {
+          "title": "頂樓溫水泳池「城市星空電影院」春夜放映",
+          "scope": "on-property",
+          "detail": "在中山北路高空晚風中斜倚池畔躺椅欣賞大銀幕經典電影，享受獨特都會度假感。"
+        },
+        {
+          "title": "Azie 中庭現場弦樂伴奏與台北冠軍牛肉麵",
+          "scope": "on-property",
+          "detail": "在挑高玻璃天幕下細嚐曾奪台北國際牛肉麵節冠軍的紅燒或清燉頂級牛肉麵。"
+        }
+      ],
+      "insiderTip": "訂房強烈建議指定面向林森與康樂公園的「公園景觀房」——在寸土寸金的中山區坐享一整片寧靜樹海視野，夜裡也更為清幽。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖春微風（19°C–26°C、中等降雨），步行串聯台北當代藝術館、大稻埕老茶行與 Robin's 炭烤牛排招牌沙拉吧。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "四月 24°C 的乾爽白晝讓以晶華為圓心的台北文化步行圈發揮極致魅力：南行 8 分鐘至紅磚古蹟台北當代藝術館、西行 12 分鐘至大稻埕茶香老街與霞海城隍廟，歸來再以 Robin's 炭烤牛排犒賞自己。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "台北當代藝術館（1921 年日治紅磚古蹟校舍）春季特展",
+          "scope": "nearby-cultural",
+          "detail": "步行 8 分鐘探訪台灣當代前衛藝術重鎮，欣賞百年紅磚拱廊與實驗性裝置的視覺碰撞。"
+        },
+        {
+          "title": "Robin's 牛排屋炭烤熟成肋眼與台北最強有機沙拉甜點吧",
+          "scope": "on-property",
+          "detail": "品嚐直火炭烤頂級牛排，搭配台北饕客津津樂道的台灣小農水耕沙拉吧與手工法式甜點。"
+        },
+        {
+          "title": "大稻埕百年焙茶行與霞海城隍廟文化散步",
+          "scope": "nearby-cultural",
+          "detail": "循著貴德街與迪化街飄散的炭焙烏龍茶香，感受百年前台北國際茶葉貿易港的輝煌記憶。"
+        }
+      ],
+      "insiderTip": "步行 5 分鐘即達紅線與綠線雙捷運交會的「中山站」，四月無須受困塞車即可一線直達台北 101、北投溫泉、西門町與中正紀念堂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季節（22°C–29°C、高降雨）最顯麗晶精品零淋雨奢華購物優勢，加上飯店頻繁邀請海外名廚客座快閃，雨天精彩不減。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月適逢台北當代藝博會與春末梅雨，晶華地下層「麗晶精品（Regent Galleria）」匯聚 Chanel、Hermès、Harry Winston 等一線品牌，加上晶華幾乎月月策劃國際米其林星廚與東京名店甜點快閃，讓人足不出戶也能緊跟世界潮流。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "麗晶精品地下奢華廊道私密購物與國際名廚快閃饗宴",
+          "scope": "on-property",
+          "detail": "完全避開五月細雨盡享頂級精品選購，並鎖定館內當月限定的日韓歐美名廚或人氣甜點客座。"
+        },
+        {
+          "title": "三燔本家日式頂級和牛壽喜燒與春筍鍋物午宴",
+          "scope": "on-property",
+          "detail": "在地下三樓沉靜木格空間品味油花細緻的日本和牛涮涮鍋與五月清甜綠竹筍。"
+        },
+        {
+          "title": "台北市立美術館與中山線型公園雨歇散步",
+          "scope": "nearby-cultural",
+          "detail": "搭紅線捷運兩站直達北美館欣賞當代大展，沿綠意盎然的中山捷運散步帶慢飲咖啡。"
+        }
+      ],
+      "insiderTip": "出發前務必查看台北晶華官網當月的「國際客座名廚／日韓排隊甜點快閃」公告——晶華跨國策展頻率居全台五星酒店之冠。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "盛夏初至（25°C–32°C、高降雨），栢麗廳夏季海鮮與芒果甜點、晶華軒端午名粽與頂樓暮色泳池成為避暑焦點。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "六月暑氣初起，有「天下第一廳」美譽的栢麗廳換上豐盛夏季現流海鮮與愛文芒果甜點季，晶華軒同步推出搶手粵式端午粽，傍晚則可登上頂樓溫水池畔吹著都會晚風消暑。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際龍舟錦標賽（大佳河濱公園）",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "車程 15 分鐘即可抵基隆河大佳段觀賞端午國際龍舟盛會。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「天下第一廳」栢麗廳（Brasserie）夏季海鮮與愛文芒果自助盛宴",
+          "scope": "on-property",
+          "detail": "體驗全台北人氣最高奢華自助餐的現切生魚片、爐烤牛排與滿桌六月金黃芒果甜品。"
+        },
+        {
+          "title": "頂樓泳池暮色暢遊與星空電影夜",
+          "scope": "on-property",
+          "detail": "入夜暑氣稍退後在中山區制高點邊戲水邊看露天電影。"
+        },
+        {
+          "title": "華山 1914 文創園區百年酒廠冷氣特展與光點華山電影院",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘探索老酒廠紅磚建築群裡的設計大展與特色手作市集。"
+        }
+      ],
+      "insiderTip": "栢麗廳無論午餐、下午茶或晚餐皆是全台北最難訂位的自助餐，即便身為房客也務必提前 2 至 3 週訂座。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱盛夏（26°C–34°C、高降雨），距週三施放煙火的大稻埕碼頭僅 10 分鐘，白晝以晶華軒冬瓜盅與冷氣名品避暑最愜意。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月讓晶華酒店坐享地利之便：距淡水河大稻埕夏日節煙火碼頭僅 10 分鐘車程，每週三晚間吹著河風看煙火、逛五號碼頭貨櫃酒吧，白天則悠閒留在飯店享用清潤冬瓜湯與綿密鮮芒雪花冰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大稻埕五號碼頭週三夏日煙火與河岸精釀晚風",
+          "scope": "nearby-cultural",
+          "detail": "傍晚驅車 10 分鐘直抵河畔，在現場音樂與冰涼精釀中欣賞盛夏河面煙火秀。"
+        },
+        {
+          "title": "晶華軒盛夏消暑八寶冬瓜盅與招牌片皮鴨",
+          "scope": "on-property",
+          "detail": "避開街頭 34°C 豔陽，在典雅粵菜廳細嚐清甜解暑的慢燉冬瓜海味。"
+        },
+        {
+          "title": "深夜條通百年日式鰻魚飯與冰涼 Highball 巡禮",
+          "scope": "nearby-cultural",
+          "detail": "待 20:30 後步入飯店旁條通巷弄，品嚐肥前屋或在地老字號炭烤鰻魚與串燒。"
+        }
+      ],
+      "insiderTip": "七月晶華常推出結合兒童體驗營與頂樓電影的暑期郵輪式假期專案，親子旅客訂房時值得優先查詢官網直訂禮遇。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏高溫與颱風觀察高峰（26°C–34°C、高降雨），館內八間餐廳、精品商場與沐蘭芳療構成完美避雨據點，亦近大稻埕七夕煙火。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月以大稻埕盛大的七夕壓軸煙火把台北浪漫推上最高點；面對午後驟雨與颱風觀察期，晶華龐大的八廳餐飲、地下精品長廊與沐蘭 SPA 讓人完全不受天候干擾。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Robin's 鐵板燒七夕和牛龍蝦晚宴與大稻埕七夕壓軸煙火",
+          "scope": "on-property",
+          "detail": "先在炙熱鐵板前享受頂級浪漫饗宴，餐後短程搭車直赴河岸共賞七夕高空煙火。"
+        },
+        {
+          "title": "沐蘭 SPA 午後熱藥草球舒壓與三溫暖排濕",
+          "scope": "on-property",
+          "detail": "在濃郁南洋芳療香氛中徹底忘卻窗外八月豪雨與暑濕。"
+        },
+        {
+          "title": "國立台灣博物館百年穹頂建築與大稻埕騎樓避雨散步",
+          "scope": "nearby-cultural",
+          "detail": "探索 1908 年新古典希臘柱式老博物館與巴洛克有頂騎樓，晴雨皆宜。"
+        }
+      ],
+      "insiderTip": "八月陣雨頻繁時，可善用晶華串聯麗晶精品與步行 5 分鐘即達的新光三越南西商圈地下連通街，優雅購物不淋濕。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "暑濕漸退（24°C–31°C、中等降雨），迎來晶華人氣爆棚的中秋鳳梨澄沙奶黃月餅與微涼夜晚的寧夏夜市覓食。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月讓中山北路逐漸吹起清爽秋風，晶華招牌「賞月」鳳梨澄沙奶黃月餅與廣式禮盒成為全台送禮熱門；入夜暑氣消散後，步行 12 分鐘到寧夏夜市大啖必比登小吃再回大班廊小酌格外愜意。",
+      "oneTimeEvents": [
+        {
+          "title": "晶華中秋人氣月餅季與頂樓秋月夜",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "於館內品味招牌鳳梨澄沙奶黃與廣式蓮蓉月餅，在舒爽秋風中賞月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "上庭酒廊鋼琴樂聲與晶華招牌鳳梨澄沙奶黃月餅茶席",
+          "scope": "on-property",
+          "detail": "細品晶華長年熱銷的鹹蛋黃鳳梨奶黃酥與焙火烏龍，佐搭現場優雅琴音。"
+        },
+        {
+          "title": "微涼九月夜遊寧夏夜市米其林必比登美食全制霸",
+          "scope": "nearby-cultural",
+          "detail": "輕鬆步行探訪劉芋仔、方家雞肉飯、豬肝榮仔與古早味花生湯等在地名攤。"
+        },
+        {
+          "title": "大班廊高樓層香檳晚間微醺與中山林蔭夜景",
+          "scope": "on-property",
+          "detail": "在私密書房氛圍裡細啜單一麥芽威士忌與精緻佐酒小點。"
+        }
+      ],
+      "insiderTip": "一樓晶華點心坊販售的招牌「鳳梨澄沙奶黃（鳳凰酥）」是全台灣最受歡迎的精品級伴手禮之一，返國前別忘了順手帶盒。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C、中等降雨），晶華軒迎來全城轟動的萬里花蟹與大閘蟹盛宴，鄰近大稻埕更上演復古「大稻埕國際藝術節」。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月讓晶華軒成為全台北老饕的終極朝聖地——港籍總監鄔海明推出萬里花蟹、沙公與大閘蟹的年度秋蟹大秀；同時距飯店僅 10 分鐘的大稻埕舉辦極具魅力的「大稻埕國際藝術節（Tua-Tiu-Tiann）」，重現 1920 年代旗袍西裝復古大遊行與老屋劇場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晶華軒年度巔峰「萬里花蟹與肥美大閘蟹」名廚粵宴",
+          "scope": "on-property",
+          "detail": "細品花雕雞油蒸花蟹、膏黃濃郁的清蒸大閘蟹與生拆蟹粉泡飯，體驗台北秋蟹最高水準。"
+        },
+        {
+          "title": "大稻埕國際藝術節 1920 年代變裝大遊行與百年老屋劇場",
+          "scope": "nearby-cultural",
+          "detail": "每年十月走入穿越百年的大稻埕街區，觀賞數百名身著復古旗袍與紳士西裝的狂歡遊行與實驗戲劇。"
+        },
+        {
+          "title": "捷運中山站紅線直達北投秋季溫泉季半日行",
+          "scope": "nearby-cultural",
+          "detail": "25 分鐘輕鬆往返北投泡火山湯、看日本神轎祭典，晚上回到市中心大啖秋蟹。"
+        }
+      ],
+      "insiderTip": "十月大稻埕國際藝術節的「1920 變裝遊行」通常在月中週末舉行，距離晶華僅 10 分鐘車程，畫面極具時空穿越魔力，絕不可錯過。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "涼爽深秋（18°C–24°C、中等降雨），步行 4 分鐘光點台北洋溢金馬影展氛圍，三燔本家和牛壽喜燒暖胃，月底更有傳奇三層樓高耶誕樹點燈。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月充滿濃郁的電影與歲末前奏氣息：鄰近光點台北與中山區影院接力放映金馬影展佳作，18°C 的涼夜最適合躲進三燔本家大啖日本和牛壽喜燒；十一月下旬中庭更將點亮傳承逾三十載的 15 公尺三層樓高巨型聖誕樹。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金馬影展精選放映與光點台北百年洋房電影沙龍",
+          "scope": "nearby-cultural",
+          "detail": "步行 4 分鐘投入華語電影界年度盛事，並細逛台灣藏書最豐富的電影主題書店。"
+        },
+        {
+          "title": "三燔本家深秋日本和牛壽喜燒與松茸涮涮鍋",
+          "scope": "on-property",
+          "detail": "在清爽深秋夜裡品味沾裹台灣有機生蛋液的入口即化頂級和牛與鮮甜秋菇。"
+        },
+        {
+          "title": "台北晶華傳奇 15 公尺三層樓中庭耶誕樹年度點燈典禮",
+          "scope": "on-property",
+          "detail": "見證深植台北人記憶三十年的經典節慶傳統，在詩班歌聲中迎接滿室金光。"
+        }
+      ],
+      "insiderTip": "十一月下旬聖誕樹點燈後，建議預訂二樓上庭酒廊靠欄杆的下午茶座位，能平視璀璨樹冠並聆聽現場樂音。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冷節慶高潮（15°C–21°C、中等降雨），中庭三層樓巨型聖誕樹與心中山線型公園璀璨燈海共築全台北最具人氣的耶誕街景。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月的晶華酒店洋溢溫馨懷舊的都會佳節氣場：聳立中庭的 15 公尺巨型歐式聖誕樹是全台北最具代表性的節慶打卡地標，步出門外 5 分鐘即達「心中山線型公園」浪漫燈海與聖誕手作市集，熱鬧又溫暖。",
+      "oneTimeEvents": [
+        {
+          "title": "台北晶華 15 公尺巨型聖誕樹慶典與歲末倒數饗宴",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "全台北最具傳奇色彩的室內三層樓高聖誕樹，搭配 Robin's 與栢麗廳歲末佳節大餐。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "15 公尺聖誕樹下香檳烤火雞佳節晚宴與現場弦樂四重奏",
+          "scope": "on-property",
+          "detail": "在 Azie 中庭或 Robin's 品味爐烤火雞、熟成牛排與暖心熱紅酒，沉浸滿滿聖誕氣氛。"
+        },
+        {
+          "title": "心中山線型公園璀璨冬夜燈海與赤峰街聖誕文創市集",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘漫步於星光燈廊與獨立品牌節慶市集，挑選別具心意的台灣設計禮物。"
+        },
+        {
+          "title": "冬至暖心手工芝麻湯圓與晶華軒脆皮燒鵝",
+          "scope": "on-property",
+          "detail": "在 15°C 的台北冬夜優雅品味傳統暖胃佳餚，告別寒風。"
+        }
+      ],
+      "insiderTip": "跨年夜若計畫前往信義區看台北 101 煙火，自中山站搭紅線捷運直達最穩妥——務必穿好走的鞋，晚間 8 點後信義區周邊全面交管難以叫車。"
+    }
+  }
+}

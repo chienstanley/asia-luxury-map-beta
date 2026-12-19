@@ -1,0 +1,556 @@
+{
+  "hotelId": 113,
+  "hotelName": "釜山喜格尼爾酒店 (Signiel Busan)",
+  "city": "釜山",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    12
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "雄踞海雲台東端地標 LCT 摩天塔 3 至 19 樓，釜山喜格尼爾酒店以全海景私人陽台客房傲視大韓海峽——匯聚米其林入選 1920 年代老香港風情粵菜殿堂 Chaoran、全景海鮮名廳 The View、全住客專屬免費香檳沙龍 Salon de Signiel 與四季恆溫無邊際海景泳池。四至五月與九至十一月氣候無敵、適逢迎月櫻花與釜山國際影展，冬季則以高空迎日出與熱水無邊際泳池獨領風騷。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴朗清爽的港都暖冬（0–8°C、少雨）比首爾溫和許多，以海雲台元旦迎日出、肥美冬蟹與看海露天溫泉聞名。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "見證海雲台沙灘萬人迎新年曙光，以及各國勇者躍入冬季冰涼大海的年度北極熊冬泳嘉年華。 回到釜山喜格尼爾酒店，在一月清冽晨光裡泡進蒸氣氤氳的四季恆溫無邊際泳池迎尾浦日出，隨後至住客專屬沙龍品免費香檳。",
+      "oneTimeEvents": [
+        {
+          "title": "海雲台元旦迎日出與極地北極熊冬泳節",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-10",
+          "note": "數萬民眾齊聚海雲台迎接新年第一道曙光，緊接著登場熱血沸騰的冬季海泳嘉年華。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "一月海雲台元旦日出恆溫無邊際泳池與 Salon de Signiel 香檳沙龍",
+          "scope": "on-property",
+          "detail": "在一月清冽晨光裡泡進蒸氣氤氳的四季恆溫無邊際泳池迎尾浦日出，隨後至住客專屬沙龍品免費香檳。"
+        },
+        {
+          "title": "同棟直上 100 樓 Busan X the SKY 觀景台與全球最高星巴克",
+          "scope": "concierge-access",
+          "detail": "免受冬風吹襲、同棟搭高速電梯直抵 100 樓觀景台，一月通透能見度下俯瞰全釜山與海峽絕景。"
+        },
+        {
+          "title": "海雲台元旦曙光盛典與熱血極地北極熊冬泳節",
+          "scope": "nearby-cultural",
+          "detail": "見證海雲台沙灘萬人迎新年曙光，以及各國勇者躍入冬季冰涼大海的年度北極熊冬泳嘉年華。"
+        }
+      ],
+      "insiderTip": "一月訂房務必指定面西南「海雲台海景房」，私人陽台可同時把海雲台灣弧線與冬柏島冬日晴海盡收眼底。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽澄澈的冬末晴空（2–10°C），湛藍大海映襯農曆春節（2/6–9）港都年味與冬柏島初綻的緋紅山茶花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "沿松林環抱的冬柏島環海步道慢行至世峰樓，二月滿地落紅的山茶花與海雲台天際線美如明信片。 回到釜山喜格尼爾酒店，在華麗復古的 1920 年代香港風格餐廳 Chaoran 歡慶韓國春節，細品脆皮片皮鴨、鮑魚點心與名茶調酒。",
+      "oneTimeEvents": [
+        {
+          "title": "韓國農曆春節（2/6–9）與冬柏島山茶花季",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "歡慶韓國春節連假，同時漫步冬柏島環海棧道欣賞滿樹嫣紅山茶花與世峰樓海景。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "二月春節朝聖米其林入選 Chaoran 老香港摩登粵菜御宴",
+          "scope": "on-property",
+          "detail": "在華麗復古的 1920 年代香港風格餐廳 Chaoran 歡慶韓國春節，細品脆皮片皮鴨、鮑魚點心與名茶調酒。"
+        },
+        {
+          "title": "步行三分鐘直達尾浦站（Mipo）搶搭人氣海雲台天空膠囊列車",
+          "scope": "concierge-access",
+          "detail": "飯店東側步行三分鐘即達尾浦起點站，搶搭早班彩色空中膠囊列車一路飽覽湛藍海岸懸崖。"
+        },
+        {
+          "title": "冬柏島海岸棧道紅山茶花與春節海濱民俗體驗",
+          "scope": "nearby-cultural",
+          "detail": "沿松林環抱的冬柏島環海步道慢行至世峰樓，二月滿地落紅的山茶花與海雲台天際線美如明信片。"
+        }
+      ],
+      "insiderTip": "二月春節連假（2/6–9）期間 Chaoran 粵菜廳極為搶手，務必提前兩週訂位並預約招牌片皮鴨與摩登茶調酒。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "海風迅速轉暖（6–14°C），三月下旬迎月路與鄰近鎮海率先綻放粉白櫻花，搶先揭開韓國春季序幕。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "南韓最早綻放的櫻花海自三月底點亮海雲台迎月山坡，並延伸至坐擁 36 萬株櫻花的鎮海港口。 回到釜山喜格尼爾酒店，拉開大片海景陽台門感受轉暖海風，午後於大廳甜點沙龍品味當令論山草莓千層派與海峽全景。",
+      "oneTimeEvents": [
+        {
+          "title": "鎮海軍港節櫻花季揭幕（3/26–4/4）",
+          "startDate": "2027-03-26",
+          "endDate": "2027-04-04",
+          "note": "距釜山僅 50 分鐘車程的韓國最大賞櫻聖地，余佐川羅曼史橋與慶和火車站化作無盡櫻花隧道。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "三月春暖推開私人海景陽台與 Pastry Salon 韓國草莓千層午茶",
+          "scope": "on-property",
+          "detail": "拉開大片海景陽台門感受轉暖海風，午後於大廳甜點沙龍品味當令論山草莓千層派與海峽全景。"
+        },
+        {
+          "title": "三月專車早出發搶攻鎮海軍港節（Jinhae）櫻花鐵道秘境",
+          "scope": "concierge-access",
+          "detail": "請禮賓安排清早專車 50 分鐘直達鎮海，在團體客湧入前獨佔余佐川橋與慶和火車站滿天櫻雪。"
+        },
+        {
+          "title": "三月底迎月路初綻春櫻與南韓最大鎮海軍港節",
+          "scope": "nearby-cultural",
+          "detail": "南韓最早綻放的櫻花海自三月底點亮海雲台迎月山坡，並延伸至坐擁 36 萬株櫻花的鎮海港口。"
+        }
+      ],
+      "insiderTip": "三月想搭步行三分鐘可達的尾浦站「天空膠囊列車」，務必提前兩週上網預約早班次，現場購票旺季極易完售。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "港都最夢幻的春櫻巔峰（10–18°C）——迎月路與溫泉川櫻吹雪飄落、海雲台天空膠囊列車凌空看碧海，春季比目魚最鮮甜。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初滿開的粉白櫻花與海雲台蔚藍大海同框，微風拂過時落櫻紛飛堪稱釜山春季最經典畫面。 回到釜山喜格尼爾酒店，從私人陽台一眼望盡海雲台海灣與綻放粉櫻的迎月山坡，黃昏於景觀酒廊舉杯迎接四月溫柔海風。",
+      "oneTimeEvents": [
+        {
+          "title": "海雲台迎月路櫻花海景隧道與天空膠囊春季黃金期",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-12",
+          "note": "釜山最浪漫的海景櫻花大道綿延海雲台東側山坡，晴朗海風最適合搭海岸列車漫遊。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "四月陽台同時俯瞰海雲台金沙灣與迎月嶺滿山粉櫻",
+          "scope": "on-property",
+          "detail": "從私人陽台一眼望盡海雲台海灣與綻放粉櫻的迎月山坡，黃昏於景觀酒廊舉杯迎接四月溫柔海風。"
+        },
+        {
+          "title": "四月從尾浦直登迎月路櫻花海景步道與青沙浦炭烤貝類午餐",
+          "scope": "concierge-access",
+          "detail": "從尾浦拾級而上漫遊四月盛開的迎月路櫻花林蔭，下山到青沙浦漁港大啖現烤奶油扇貝配海風。"
+        },
+        {
+          "title": "四月迎月路櫻花大道與溫泉川櫻吹雪浪漫散步",
+          "scope": "nearby-cultural",
+          "detail": "四月初滿開的粉白櫻花與海雲台蔚藍大海同框，微風拂過時落櫻紛飛堪稱釜山春季最經典畫面。"
+        }
+      ],
+      "insiderTip": "四月櫻花季推薦指定 16 至 19 樓面東（尾浦／迎月嶺）高樓房，開窗同時框進盛開山櫻與遼闊大韓海峽。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "陽光和煦的 14–22°C 黃金五月：海雲台沙雕節登場、三光寺點亮四萬盞燃燈（5/13 佛誕節），水營灣遊艇出海極致愜意。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "親睹點亮整座山谷的三光寺萬盞彩燈，以及月底於海雲台白沙灘盛大展開的國際主題沙雕展。 回到釜山喜格尼爾酒店，居高臨下觀賞樓下沙灘國際沙雕大師創作，午後走進全韓國獨家進駐的香緹卡芳療殿堂深層修護。",
+      "oneTimeEvents": [
+        {
+          "title": "三光寺四萬盞佛誕燃燈奇觀（5/13）與海雲台國際沙雕節",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-24",
+          "note": "獲 CNN 評為必訪奇景的三光寺滿山萬盞彩燈在佛誕節達巔峰，月底接棒海雲台沙灘巨型沙雕藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "五月全韓唯一香緹卡頂級水療（Chantecaille Spa）與俯瞰沙雕節",
+          "scope": "on-property",
+          "detail": "居高臨下觀賞樓下沙灘國際沙雕大師創作，午後走進全韓國獨家進駐的香緹卡芳療殿堂深層修護。"
+        },
+        {
+          "title": "五月水營灣私人雙體帆船夕陽航行與海東龍宮寺懸崖古剎",
+          "scope": "concierge-access",
+          "detail": "安排黃昏私人遊艇穿行廣安大橋下，並驅車 20 分鐘參訪坐落海蝕岩壁上的千年海東龍宮寺。"
+        },
+        {
+          "title": "五月三光寺四萬盞佛誕燃燈奇景（5/13）與海雲台沙雕藝術節",
+          "scope": "nearby-cultural",
+          "detail": "親睹點亮整座山谷的三光寺萬盞彩燈，以及月底於海雲台白沙灘盛大展開的國際主題沙雕展。"
+        }
+      ],
+      "insiderTip": "別忘了所有住客皆可免費使用八樓專屬 Salon de Signiel！五月 17:00 歡樂時光供應免費香檳與小點，絕不可錯過。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖初夏（18–25°C），海雲台海水浴場六月一日正式開海，太宗台懸崖滿開湛藍繡球花，月底轉入梅雨前奏。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月太宗台古寺周圍綻放萬株藍紫繡球花，海雲台海灘同時揭開盛夏水上活動與沙灘微風序幕。 回到釜山喜格尼爾酒店，在落地海景前大啖現烤釜山貝類、長腳蟹與刺身，趁梅雨未盛前於無邊際泳池畔獨享海風藍天。",
+      "oneTimeEvents": [
+        {
+          "title": "太宗台海岸繡球花季與海雲台開海盛夏序曲",
+          "startDate": "2027-06-15",
+          "endDate": "2027-07-05",
+          "note": "太宗台古寺與海岸峭壁綻放漫山藍紫繡球花，六月中旬是避開酷暑與暑假人潮前的賞花甜密點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六月初夏 The View 現場炭烤港都海鮮盛宴與高空無邊際涼亭",
+          "scope": "on-property",
+          "detail": "在落地海景前大啖現烤釜山貝類、長腳蟹與刺身，趁梅雨未盛前於無邊際泳池畔獨享海風藍天。"
+        },
+        {
+          "title": "六月太宗台懸崖藍紫繡球花與松島海上透明纜車巡禮",
+          "scope": "concierge-access",
+          "detail": "趁六月花季探訪太宗台古寺漫山繡球花，串聯松島透明底海上纜車飽覽釜山壯麗南岸地形。"
+        },
+        {
+          "title": "六月太宗台懸崖繡球花季與海雲台盛夏開海",
+          "scope": "nearby-cultural",
+          "detail": "六月太宗台古寺周圍綻放萬株藍紫繡球花，海雲台海灘同時揭開盛夏水上活動與沙灘微風序幕。"
+        }
+      ],
+      "insiderTip": "六月平日務必預約全韓國獨家的「香緹卡水療（Chantecaille Spa）」，海邊曬完太陽來場瑞士植物精萃修護極為奢華。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "釜山梅雨季（Jangma）降雨高峰期（22–28°C、多雨海霧），最適合轉往高空看海沙龍、水療溫泉與地道釜山小麥冷麵饗宴。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "當梅雨海霧為海雲台披上神秘面紗，最適合轉進 F1963 與在地老字號品嚐清爽彈牙的釜山名物小麥冷麵。 回到釜山喜格尼爾酒店，看奇幻海霧漫過 LCT 玻璃帷幕，輪流沉浸看海熱湯桑拿、Chaoran 松露港點與 Salon de Signiel 午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "海雲台奇幻海霧季與 F1963、Centum City 室內藝文避雨行",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-25",
+          "note": "梅雨季海雲台高樓群常現如電影般的夢幻海霧，最適合走訪 F1963 再生藝術園區與全球最大新世界百貨。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "七月海霧梅雨避世方案：海景桑拿、Chaoran 港點與免費香檳沙龍",
+          "scope": "on-property",
+          "detail": "看奇幻海霧漫過 LCT 玻璃帷幕，輪流沉浸看海熱湯桑拿、Chaoran 松露港點與 Salon de Signiel 午茶。"
+        },
+        {
+          "title": "七月雨季十分鐘直達新世界 Centum City 與 F1963 鋼線廠文創園",
+          "scope": "concierge-access",
+          "detail": "車程十分鐘即可在世界最大百貨避雨購物，順訪廢棄鋼線廠改建的 F1963 藝廊、竹林與名店咖啡。"
+        },
+        {
+          "title": "七月奇幻海霧季與釜山當代藝廊、地道小麥冷麵文化",
+          "scope": "nearby-cultural",
+          "detail": "當梅雨海霧為海雲台披上神秘面紗，最適合轉進 F1963 與在地老字號品嚐清爽彈牙的釜山名物小麥冷麵。"
+        }
+      ],
+      "insiderTip": "七月遇梅雨或海雲台大霧時，六樓看海恆溫泳池與大面落地窗桑拿浴是絕佳享受，看海霧包圍摩天樓如夢似幻。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "韓國最熱血的盛夏海濱（24–31°C）：海雲台萬把遮陽傘奇觀、釜山海洋節與廣安里無人機秀，人潮鼎沸且須留意颱風動態。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "盛夏港都夜色不眠——從海雲台沙灘派對到每週六晚間點亮廣安大橋夜空的千架無人機光影秀。 回到釜山喜格尼爾酒店，居高俯瞰全韓最熱鬧的海雲台遮陽傘海，隨時退回專屬高空泳池涼亭大啖季節芒果與哈密瓜刨冰。",
+      "oneTimeEvents": [
+        {
+          "title": "釜山盛夏海洋節與廣安里週六高空無人機大秀",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-07",
+          "note": "海雲台與多大浦熱力上演仲夏海灘音樂節，每週六夜廣安大橋上空更有千架無人機光影秀。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "八月凌空俯瞰海雲台萬傘奇觀與靜謐池畔雪花冰消暑",
+          "scope": "on-property",
+          "detail": "居高俯瞰全韓最熱鬧的海雲台遮陽傘海，隨時退回專屬高空泳池涼亭大啖季節芒果與哈密瓜刨冰。"
+        },
+        {
+          "title": "八月避人潮 15 分鐘直奔松亭衝浪灣與機張懸崖建築師咖啡館",
+          "scope": "concierge-access",
+          "detail": "避開海雲台盛夏人海，沿東北岸 15 分鐘探索松亭海灘與機張一整排震撼建築美學的海景烘焙咖啡廳。"
+        },
+        {
+          "title": "八月釜山海洋節沙灘音樂祭與廣安里週六無人機燈光秀",
+          "scope": "nearby-cultural",
+          "detail": "盛夏港都夜色不眠——從海雲台沙灘派對到每週六晚間點亮廣安大橋夜空的千架無人機光影秀。"
+        }
+      ],
+      "insiderTip": "八月盛夏建議 08:30 前從飯店專屬沙灘動線踏上海雲台，享受十萬戲水人潮與遮陽傘大軍抵達前的最後靜謐。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏退潮後的絕美平季（20–27°C）：海灘重歸清幽、中秋滿月（9/14–16）映照海面，秋季肥美錢魚與青蟹正式上市。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "依循百年傳統在中秋滿月夜登上「迎月嶺」賞月，並大啖當地諺語讚頌「香氣逼回離家媳婦」的秋烤錢魚。 回到釜山喜格尼爾酒店，中秋滿月夜從私人海景陽台欣賞海上升明月奇景，入秋的 Chaoran 更端出當令秋蟹與溫潤燉湯。",
+      "oneTimeEvents": [
+        {
+          "title": "韓國中秋節（9/14–16）迎月嶺賞月與秋旬肥美錢魚季",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "中秋滿月夜登上名副其實的迎月嶺賞海上升明月，港口海鮮市場同步迎來「秋錢魚」最肥美時節。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月中秋滿月（9/14–16）私人海景陽台賞月與秋旬蟹饌",
+          "scope": "on-property",
+          "detail": "中秋滿月夜從私人海景陽台欣賞海上升明月奇景，入秋的 Chaoran 更端出當令秋蟹與溫潤燉湯。"
+        },
+        {
+          "title": "九月清爽秋晨探訪甘川洞彩色山城與札嘎其市場秋旬海鮮",
+          "scope": "concierge-access",
+          "detail": "在九月舒爽氣溫中漫步如積木般繽紛的甘川文化村，午間赴札嘎其魚市現挑當季肥美比目魚與螃蟹。"
+        },
+        {
+          "title": "九月中秋迎月嶺賞月古韻（9/14–16）與秋旬海味",
+          "scope": "nearby-cultural",
+          "detail": "依循百年傳統在中秋滿月夜登上「迎月嶺」賞月，並大啖當地諺語讚頌「香氣逼回離家媳婦」的秋烤錢魚。"
+        }
+      ],
+      "insiderTip": "九月中秋連假（9/14–16）傍晚強烈推薦從飯店步行直上迎月嶺（Moontan Road），在松林間欣賞正統海上升明月。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "釜山全年最耀眼的黃金十月（14–22°C、秋高氣爽）：釜山國際影展（BIFF）星光雲集海雲台與電影殿堂，海風清朗宜人。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月海雲台滿街影迷與國際劇組齊聚，露天星光放映、海灘舞台訪談與涼爽秋陽共織釜山最迷人月分。 回到釜山喜格尼爾酒店，身為釜山影展最受國際影人青睞的頂級下榻地，在大廳沙龍與 Chaoran 酒吧盡享星光熠熠的十月電影之夜。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 釜山國際影展（BIFF）紅毯星光與露天電影之夜",
+          "startDate": "2027-10-06",
+          "endDate": "2027-10-15",
+          "note": "亞洲最具影響力的影壇盛事於海雲台與電影殿堂盛大展開，紅毯首映、名導座談與海濱放映熱度破表。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十月釜山國際影展（BIFF）名導星光主場與 Chaoran 微醺夜",
+          "scope": "on-property",
+          "detail": "身為釜山影展最受國際影人青睞的頂級下榻地，在大廳沙龍與 Chaoran 酒吧盡享星光熠熠的十月電影之夜。"
+        },
+        {
+          "title": "十月禮賓協助安排釜山電影殿堂影展首映與海雲台影人派對",
+          "scope": "concierge-access",
+          "detail": "由禮賓掌握十月釜山國際影展最新放映場次，朝聖建築傑作電影殿堂紅毯首映與海濱露天電影。"
+        },
+        {
+          "title": "十月釜山國際影展（BIFF）亞洲電影之都盛事",
+          "scope": "nearby-cultural",
+          "detail": "十月海雲台滿街影迷與國際劇組齊聚，露天星光放映、海灘舞台訪談與涼爽秋陽共織釜山最迷人月分。"
+        }
+      ],
+      "insiderTip": "十月釜山國際影展（BIFF）期間本館常為國際巨星與名導下榻首選，房價飆升且極快滿房，務必提前四至六個月訂房。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "澄澈少雨的深秋（8–17°C）：震撼全韓的釜山國際煙火節在廣安大橋華麗綻放，同時千年古剎梵魚寺楓紅層林盡染。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日間沉醉金井山千年古剎的火紅秋楓，夜間見證點亮整座廣安海灣的釜山國際煙火節震撼奇觀。 回到釜山喜格尼爾酒店，十一月晴日能見度極高、甚至能遠眺日本對馬島，傍晚在微涼秋風中泡進溫熱泳池欣賞魔幻紫霞。",
+      "oneTimeEvents": [
+        {
+          "title": "釜山國際煙火節（廣安大橋百萬級海上煙火大秀）",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-06",
+          "note": "每年十一月吸引百萬旅人朝聖的海上煙火盛典，巨型瀑布煙火自廣安大橋傾瀉海面震撼人心。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十一月清澈能見度遠眺對馬島與微涼黃昏蒸氣無邊際泳池",
+          "scope": "on-property",
+          "detail": "十一月晴日能見度極高、甚至能遠眺日本對馬島，傍晚在微涼秋風中泡進溫熱泳池欣賞魔幻紫霞。"
+        },
+        {
+          "title": "十一月千年古剎梵魚寺賞楓與包船出海直擊廣安大橋煙火節",
+          "scope": "concierge-access",
+          "detail": "白天上金井山千年古剎梵魚寺賞絕美楓紅，煙火節當晚登私人遊艇在海面第一排震撼欣賞百萬煙火。"
+        },
+        {
+          "title": "十一月廣安大橋百萬煙火盛典與千年梵魚寺賞楓",
+          "scope": "nearby-cultural",
+          "detail": "日間沉醉金井山千年古剎的火紅秋楓，夜間見證點亮整座廣安海灣的釜山國際煙火節震撼奇觀。"
+        }
+      ],
+      "insiderTip": "十一月釜山煙火節當日下午三點起海雲台周邊即大塞車，建議提早搭地鐵赴廣安里或透過禮賓預約海上遊艇觀賞。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "晴朗乾爽的冬日海濱（2–10°C）：海雲台光影慶典點亮龜南路與沙灘，最宜邊泡海景溫水池、邊大啖冬季肥美鰤魚。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "冬夜沿閃耀藍白燈海漫步海雲台沙灘，白日則驅車機張傳統市場大啖正值最肥美飽滿的清蒸松葉蟹。 回到釜山喜格尼爾酒店，夜晚從高樓陽台俯瞰海雲台冬日光影慶典閃耀海岸線，以 The View 豐盛海鮮與香檳晚宴迎接新年。",
+      "oneTimeEvents": [
+        {
+          "title": "海雲台冬季光影慶典與港都歲末煙火跨年",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "龜南路大道與海雲台沙灘化作夢幻光影銀河，每晚點亮冷冽清澈的港都冬夜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月俯瞰海雲台夢幻燈海與歲末香檳海鮮跨年盛宴",
+          "scope": "on-property",
+          "detail": "夜晚從高樓陽台俯瞰海雲台冬日光影慶典閃耀海岸線，以 The View 豐盛海鮮與香檳晚宴迎接新年。"
+        },
+        {
+          "title": "十二月漫步海雲台光影大道深入傳統市場大啖黑糖堅果糖餅",
+          "scope": "concierge-access",
+          "detail": "步行八分鐘沿閃耀燈海走入海雲台傳統市場，手捧熱騰騰現炸黑糖糖餅、魚板湯與盲鰻料理暖胃。"
+        },
+        {
+          "title": "十二月海雲台冬季光影慶典與機張市場肥美冬蟹季",
+          "scope": "nearby-cultural",
+          "detail": "冬夜沿閃耀藍白燈海漫步海雲台沙灘，白日則驅車機張傳統市場大啖正值最肥美飽滿的清蒸松葉蟹。"
+        }
+      ],
+      "insiderTip": "十二月傍晚 17:00 泡進 36°C 戶外恆溫無邊際泳池最震撼——冷空氣中白煙裊裊，腳下海雲台光影節同步點亮全灘。"
+    }
+  }
+}

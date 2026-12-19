@@ -1,0 +1,417 @@
+{
+  "hotelId": 101,
+  "hotelName": "Espacio Nagoya Castle",
+  "city": "Nagoya",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Opened in October 2025 directly opposite Nagoya Castle's historic moat and golden shachihoko rooftops, Espacio Nagoya Castle is an ultra-luxury art-museum hotel celebrating 260 years of Owari-Nagoya heritage through bespoke Japanese craftsmanship, grand suites, and the castle-facing TENSHU banquet and dining venues. Its landmark setting peaks during spring cherry blossoms framing the castle walls and crisp autumn foliage, while winter brings clear skyline views and serene cultural immersion.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (1 to 9°C, low rain) deliver clear views of Nagoya Castle directly across the moat alongside uncrowded museum-hotel luxury and calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dry winter air frames Nagoya Castle's stone ramparts and gilded Hommaru Palace directly outside the hotel's windows. Atsuta Shrine (20 minutes south) draws New Year Hatsumode pilgrims, while the hotel's dining venues showcase winter Ise Bay seafood and Aichi Wagyu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Curated Art-Museum Hotel Architecture Tour",
+          "scope": "on-property",
+          "detail": "Explore bespoke Owari-Nagoya lacquerware, gilded screens, and contemporary Japanese artworks displayed throughout the property."
+        },
+        {
+          "title": "Nagoya Castle & Hommaru Palace Winter Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk directly across the moat to admire the restored gilded sliding doors of Hommaru Palace in quiet winter air."
+        },
+        {
+          "title": "Private Wellness & Spa Sanctuary",
+          "scope": "on-property",
+          "detail": "Warm up after crisp morning sightseeing with bespoke Japanese botanical spa therapies."
+        }
+      ],
+      "insiderTip": "Request a Castle View Suite on the upper floors to wake up directly facing Nagoya Castle's keep and stone walls."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (2 to 11°C, low rain) offer tranquil access to Tokugawa Art Museum's historic Hinamatsuri doll exhibition and blooming plum groves inside Nagoya Castle Park.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Early plum blossoms bloom inside Nagoya Castle's Ninomaru Garden just across the moat, while the nearby Tokugawa Art Museum opens its renowned Owari Tokugawa Family Hinamatsuri Doll Exhibition.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tokugawa Art Museum Hinamatsuri Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to view centuries-old shogunate bridal dolls and samurai treasures."
+        },
+        {
+          "title": "Winter Gastronomy & Sommelier Pairing",
+          "scope": "on-property",
+          "detail": "Savor seasonal winter Aichi delicacies paired with rare Japanese sake and fine wines."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute Castle View Suites and private dining rooms."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (5 to 15°C, moderate rain) ignite 1,000 cherry trees lining Nagoya Castle's moat right outside the hotel in late March.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "The Nagoya Castle Spring Festival launches in late March directly across the street, illuminating 1,000 blooming cherry trees along the outer moat and castle ramparts nightly.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Nagoya Castle Moat Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Step outside at 7:00 AM to photograph weeping cherry boughs reflected in the castle moat before crowds arrive."
+        },
+        {
+          "title": "Evening Castle-View Aperitif",
+          "scope": "on-property",
+          "detail": "Toast spring dusk overlooking illuminated cherry blossoms and the historic castle silhouette."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April Castle View Suites 6 months ahead—this is the hotel's single most photogenic season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (10 to 20°C, moderate rain) deliver peak cherry blossoms across Nagoya Castle and Meijo Park directly adjacent to the hotel.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April brings peak sakura petals drifting across Nagoya Castle's stone walls and Meijo Park's Dutch-windmill flower gardens, paired with vibrant spring Japanese and Western tasting menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Meijo Park & Castle Grounds Spring Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through blooming cherry trees and spring tulips right beside the hotel."
+        },
+        {
+          "title": "Spring Seasonal Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate spring bamboo shoots, Ise Bay sea bream, and artisanal Owari tableware."
+        }
+      ],
+      "insiderTip": "Use the hotel's private chauffeur service or taxis to easily connect with Nagoya Station's Shinkansen platforms (10 minutes away)."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (15 to 25°C, moderate rain) highlights lush emerald greenery around Nagoya Castle and nearby Meijo Park once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Vibrant May greenery (shinryoku) surrounds the castle moat, while blooming wisteria trellises at nearby Meijo Park and Tenno-gawa Park brighten mild spring afternoons.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Inuyama Castle & Urakuen Tea Garden Day Trip",
+          "scope": "concierge-access",
+          "detail": "Take a 30-minute private car north to Japan's oldest original wooden castle and National Treasure Jo-an tea house."
+        },
+        {
+          "title": "Castle-View Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal pastries and first-harvest Nishio matcha overlooking the emerald moat."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm castle grounds and serene hotel lounges."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and high humidity (19 to 27°C, high rain) dampen outdoor castle walks, favoring indoor art-museum immersion and spa retreats.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Raindrops glisten across Nagoya Castle's stone walls and hydrangeas bloom along the outer moat, while the hotel's museum-caliber interiors offer an inspiring rainy-day cocoon.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Spa & Indoor Wellness Retreat",
+          "scope": "on-property",
+          "detail": "Escape June downpours with restorative Japanese botanical therapies and tranquil lounging."
+        },
+        {
+          "title": "Toyota Commemorative Museum of Industry & Technology",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to explore Aichi's industrial heritage in expansive, rain-sheltered brick halls."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers the year's best availability for top-tier specialty suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Intense urban heat and humidity (23 to 32°C, high rain) make midday sightseeing grueling, though Nagoya's July Grand Sumo Tournament takes place literally steps away at IG Arena.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "The 15-day Grand Sumo Tournament (Nagoya Basho) is held every July right in neighboring Meijo Park at IG Arena, making Espacio Nagoya Castle the undisputed premier address for sumo patrons.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "July Grand Sumo Tournament (Nagoya Basho)",
+          "scope": "nearby-cultural",
+          "detail": "Walk or take a 3-minute car ride to IG Arena to witness Japan's thrilling summer sumo tournament."
+        },
+        {
+          "title": "Chilled Summer Kaiseki & Sake Dinner",
+          "scope": "on-property",
+          "detail": "Cool down after afternoon sumo bouts with refreshing summer seafood and chilled Aichi sake."
+        }
+      ],
+      "insiderTip": "Book July rooms and Grand Sumo Tournament tickets in May—Espacio's proximity to IG Arena makes it sell out rapidly during the basho."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 34°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Nagoya Castle's evening Summer Festival adds festive night energy.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "In mid-August, Nagoya Castle hosts its evening Summer Festival (Natsu Matsuri) with traditional Bon Odori dancing around a giant central yagura tower right across the moat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nagoya Castle Evening Bon Odori Festival",
+          "scope": "nearby-cultural",
+          "detail": "Cross the moat after sunset in mid-August for lively lantern-lit summer dancing."
+        },
+        {
+          "title": "Air-Conditioned Castle-View Suite Retreat",
+          "scope": "on-property",
+          "detail": "Stay cool indoors enjoying white-glove room service and curated art during peak midday heat."
+        }
+      ],
+      "insiderTip": "Schedule any outdoor castle walks before 9:00 AM in August to avoid Nagoya's notorious summer heat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 29°C, high rain) create unpredictable weather, though early-autumn harvest menus and museum exhibitions begin opening.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat fades in late September, harvest moon views reflect off Nagoya Castle's moat and early-autumn mushrooms enter the hotel's fine-dining menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Taste the culinary shift toward wild mushrooms, chestnuts, and seasonal Ise Bay fish."
+        },
+        {
+          "title": "Noritake Garden Craft & Porcelain Museum",
+          "scope": "nearby-cultural",
+          "detail": "Take an 8-minute taxi to explore historic red-brick porcelain studios sheltered from September rain."
+        }
+      ],
+      "insiderTip": "Keep Tokaido Shinkansen departure times at Nagoya Station flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (14 to 23°C, moderate rain) makes strolling Nagoya Castle, Tokugawa Garden, and the Nagoya Festival samurai parades effortless.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nagoya Castle hosts its Autumn Festival with chrysanthemum displays and cultural performances, while mid-October's Nagoya Festival parades samurai through central avenues.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nagoya Castle Autumn Chrysanthemum & Craft Fair",
+          "scope": "nearby-cultural",
+          "detail": "Walk across the moat in crisp 20°C sun to admire traditional floral artistry and Edo performances."
+        },
+        {
+          "title": "Peak Autumn Matsutake & Wagyu Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal Japanese autumn delicacies overlooking the softly lit castle walls."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travelers in Nagoya."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (8 to 18°C, low rain) frame golden ginkgo trees around Nagoya Castle and fiery crimson maples at nearby Tokugawa Garden.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Golden ginkgos and crimson maples illuminate Nagoya Castle's Ninomaru Garden right outside, while nearby Tokugawa Garden hosts evening autumn-foliage illuminations.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tokugawa Garden Illuminated Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi to see fiery red maples reflected in the historic daimyo pond."
+        },
+        {
+          "title": "Autumn Foliage Castle-View Suite Morning",
+          "scope": "on-property",
+          "detail": "Enjoy in-room breakfast gazing out over golden ginkgos framing the historic castle keep."
+        }
+      ],
+      "insiderTip": "Arrange a private midweek car through the concierge to visit Korankei Gorge's 4,000 crimson maples (1 hour east)."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (3 to 12°C, low rain) deliver crisp castle views, festive holiday gastronomy, and sparkling winter illuminations across Sakae and Nagoya Station.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Clear winter skies frame Nagoya Castle's illuminated keep nightly, while the hotel celebrates the festive season with refined holiday tasting menus and vintage Champagne pairings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Holiday Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end in art-filled luxury overlooking the softly lit castle."
+        },
+        {
+          "title": "Sakae & Hisaya-odori Winter Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Take a 5-minute taxi south to stroll Nagoya's Christmas Market and glittering winter lights."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers crisp castle visibility and calmer rates before December 23–31 peak holiday pricing."
+    }
+  }
+}

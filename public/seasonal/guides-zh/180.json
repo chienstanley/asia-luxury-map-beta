@@ -1,0 +1,567 @@
+{
+  "hotelId": 180,
+  "hotelName": "Amantaka",
+  "city": "Luang Prabang",
+  "country": "Laos",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    9
+  ],
+  "avoidMonths": [
+    3,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於神聖普西山（Mount Phousi）山麓、由1923年法屬中南半島殖民醫院優雅修復而成，榮獲米其林三星鑰匙的安縵塔迦（Amantaka）堪稱龍坡邦建築與靈性之巔。24間白牆百葉窗套房環繞靜謐芒果樹中庭，配有專屬湄公河木造遊船（Amantaka Khan）、駐館佛教文化顧問與寮式草藥蒸氣水療，步行即可探訪香通寺（Wat Xieng Thong）、清晨佈施（Tak Bat）與半島世界遺產古寺群。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 27,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "festivals"
+      ],
+      "ratingReason": "清晨14°C薄霧微涼、午後27°C晴朗乾爽，是騎行探訪古寺、造訪光西瀑布與湄公河漫遊的全年最佳氣候。",
+      "seasonalHighlights": "晨霧繚繞普西山麓，身披藏紅袈裟的僧侶沿安縵塔迦白牆展開清晨托缽佈施。乾爽微涼的夜晚極適合在芒果樹中庭享用燭光寮國宮廷晚宴，枯水期露出的湄公河金色沙洲則是搭乘專屬木船舉辦日落野餐的秘境舞台。",
+      "oneTimeEvents": [
+        {
+          "title": "龍坡邦山區苗族新年慶典",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-07",
+          "note": "城北山谷苗族村落舉行傳統拋繡球（Pov Pob）、銀飾盛裝與蘆笙舞慶典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "文化顧問引領清晨托缽佈施",
+          "scope": "concierge-access",
+          "detail": "清晨5:45由曾為僧侶的駐館顧問陪同，手捧溫熱糯米飯於靜謐的Wat Nong小巷虔誠佈施，遠離觀光人潮。"
+        },
+        {
+          "title": "專屬柚木船Amantaka Khan湄公河日落巡航",
+          "scope": "on-property",
+          "detail": "搭乘私人柚木遊船逆流前往帕烏千佛洞，佐以寮式草本調酒與酥炸河苔小點。"
+        },
+        {
+          "title": "光西瀑布開園首波秘境探訪",
+          "scope": "nearby-cultural",
+          "detail": "7:30搭乘酒店古董專車搶先抵達，在冬日暖陽中獨享松石藍石灰華水潭與亞洲黑熊保育中心。"
+        }
+      ],
+      "insiderTip": "清晨六點遊河與登普西山頗具涼意，請備輕薄羊絨披肩；一月為全年最旺檔期，湄公泳池套房建議提前4個月以上預訂。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "ratingReason": "乾爽晴朗（15至30°C）且尚未進入三月燒山霾季，結合微涼晨光、萬佛節燭光巡禮與農曆春節慶典。",
+      "seasonalHighlights": "二月是泰北與寮北農耕燒墾煙霾來臨前最後的澄澈晴空期。萬佛節（Boun Makha Bucha）之夜僧眾持燭繞行香通寺三圈，南康河季節性竹橋亦完整架設，最適合單車漫遊至手工絲織坊。",
+      "oneTimeEvents": [
+        {
+          "title": "萬佛節（Boun Makha Bucha）古寺燭光繞佛",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "滿月之夜於香通寺等千年古寺舉行莊嚴持燭繞佛儀式，滿城金頂映照燭海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "中庭傳統巴希（Baci）繫繩祈福儀式",
+          "scope": "on-property",
+          "detail": "由龍坡邦村落長老圍繞香蕉葉鮮花塔吟誦古語祝禱，為旅人繫上象徵平安聚魂的白棉線。"
+        },
+        {
+          "title": "Ock Pop Tok湄公河畔天然染織絲綢大師課",
+          "scope": "concierge-access",
+          "detail": "在寮國織藝大師指導下，以紫膠蟲、藍靛與蘇木等天然植物染料體驗傳統織錦。"
+        },
+        {
+          "title": "香通寺生命之樹琉璃馬賽克與皇家靈車殿",
+          "scope": "nearby-cultural",
+          "detail": "趁晨光柔和細賞1560年建成的蘭滄建築瑰寶，觀摩貼金皇家靈車與精緻琉璃壁畫。"
+        }
+      ],
+      "insiderTip": "若想拍攝毫無薄霾的普西山日落與湄公河遠景，建議鎖定二月上中旬造訪，避開月底漸起的山區農耕煙霧。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "extreme-heat",
+        "wellness-retreat"
+      ],
+      "ratingReason": "山谷進入寮北農耕燒墾高峰期，空氣煙霾較重且午後氣溫升至34°C乾熱，山巒視野受限。",
+      "seasonalHighlights": "三月因北部山區刀耕火種農作進入高峰，龍坡邦河谷常籠罩煙霾且日間乾熱達34°C。安縵塔迦高牆環繞的芒果庭園、清涼殖民長廊與四間寮式草藥水療套房，成為遠離暑氣、專注美食與靜養的避世桃源。",
+      "oneTimeEvents": [
+        {
+          "title": "寮國大象文化季與馴象師傳統祈福",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-10",
+          "note": "呼應寮國「百萬大象之國」古稱，展現傳統象夫文化與保育精神。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "寮式草藥蒸氣浴與溫熱藥草球療癒",
+          "scope": "on-property",
+          "detail": "以香茅、生薑與泰國薑調製的專屬草藥蒸氣舒緩乾季燥熱，搭配溫熱草藥球深層按摩。"
+        },
+        {
+          "title": "前皇宮博物館（Haw Kham）歷史學者導覽",
+          "scope": "concierge-access",
+          "detail": "走入1904年融合法國與寮式美學的涼爽皇宮，瞻仰鎮國金佛勃拉邦佛與珍貴法式壁畫。"
+        },
+        {
+          "title": "安縵塔迦藏書室與寮國宮廷料理廚藝課",
+          "scope": "on-property",
+          "detail": "隨駐館寮國主廚學作正宗龍坡邦木椒燉肉（Or Lam）與香蕉葉蒸湄公河魚（Mok Pa）。"
+        }
+      ],
+      "insiderTip": "行程具彈性建議改排二月或十一月；若三月造訪，務必預訂泳池套房，午後1至4點高溫時段可在私密綠蔭泳池消暑。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "ratingReason": "雨季前夕雖高達35°C酷熱，卻迎來龍坡邦全年最盛大且神聖的寮國新年潑水節（Boun Pi Mai，4月14至16日）。",
+      "seasonalHighlights": "四月中旬一連三天，龍坡邦沉浸在東南亞最具古韻的寮國新年（Boun Pi Mai）。湄公河沙洲堆起插滿彩旗的祈福沙塔，信眾以雞蛋花香水浴佛，古老守護神Pu Yer與Ya Yer面具遊行經過安縵塔迦門前，初降的熱帶雷陣雨亦逐漸洗淨煙霾。",
+      "oneTimeEvents": [
+        {
+          "title": "寮國新年（Boun Pi Mai）與勃拉邦金佛浴佛大典",
+          "startDate": "2027-04-14",
+          "endDate": "2027-04-16",
+          "note": "盛大的新年女神花車巡遊行經洋人街、湄公河沙洲堆沙塔祈福，以及邁佛寺（Wat Mai）神聖浴佛儀式。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "專屬視野觀賞新年女神花車大遊行",
+          "scope": "concierge-access",
+          "detail": "由安縵塔迦安排歷史街屋遮蔭陽台席位，從容欣賞寮國新年女神花車與守護神古舞巡遊。"
+        },
+        {
+          "title": "邁佛寺（Wat Mai）勃拉邦金佛龍槽浴佛",
+          "scope": "nearby-cultural",
+          "detail": "將浸泡茉莉與薑黃的聖水注入鍍金龍形水槽，親手為寮國最神聖的國寶金佛沐浴祈福。"
+        },
+        {
+          "title": "湄公河沙洲堆沙塔祈福體驗",
+          "scope": "concierge-access",
+          "detail": "搭船渡河登上沙洲，在酒店文化團隊陪伴下親手堆砌飾以萬壽菊與彩旗的祈福沙塔。"
+        }
+      ],
+      "insiderTip": "寮國新年檔期須提前6個月預訂；4月13至17日街頭處處歡樂潑水祝福，步出酒店高牆務必為手機與相機備妥防水袋。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "初降陣雨徹底洗淨山谷空氣，群山轉為翠綠且遊客稀少，夜空點亮衛塞節（Visakha Bucha）莊嚴燈海。",
+      "seasonalHighlights": "五月為龍坡邦帶來新生氣象：午後短暫陣雨洗去四月暑氣與煙霾，殖民林蔭大道鳳凰木與雞蛋花盛放，安縵塔迦重歸極致靜謐。周邊村落施放竹製祈雨火箭（Boun Bang Fai），祈願稻作豐收。",
+      "oneTimeEvents": [
+        {
+          "title": "寮國火箭節（Boun Bang Fai）村落祈雨慶典",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-15",
+          "note": "龍坡邦周邊農村敲鑼打鼓施放手工竹製祈雨火箭，充滿濃厚民俗生命力。"
+        },
+        {
+          "title": "衛塞節（Boun Visakha Bucha）滿月點燈",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-20",
+          "note": "紀念佛陀誕生、成道與涅槃，邁佛寺與森寺夜裡舉行寧靜莊嚴的持燈繞寺儀式。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "永續水牛牧場與初綠稻田秘境探訪",
+          "scope": "concierge-access",
+          "detail": "造訪寮國首座公益水牛乳品牧場與雨後清新的山谷梯田，體驗在地農村日常。"
+        },
+        {
+          "title": "雨後湄公河濱鳳凰木林蔭漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿靜謐的Khem Khong河岸漫行於火紅鳳凰木下，欣賞雨洗後澄澈的紫金色喀斯特群峰晚霞。"
+        },
+        {
+          "title": "中庭頌缽冥想與寮式靜心療程",
+          "scope": "on-property",
+          "detail": "伴隨瓦簷滴雨聲，在安縵塔迦身心靈導師引領下進行頌缽音療與呼吸冥想。"
+        }
+      ],
+      "insiderTip": "建議將古寺單車巡禮與光西瀑布排在晴朗透亮的上午7至11點，午後短暫雷陣雨時段則留給酒店下午茶與草藥水療。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "綠季初期稻田一片翠綠、光西瀑布水量豐沛壯觀，古寺與湄公河遊船近乎包場。",
+      "seasonalHighlights": "六月揭開寮國詩意綠季序幕：農人於梯田插秧、山林瀑布奔騰壯麗，積雨雲在黃昏折射出絕美耶穌光。此時遊人稀少，無論是千年世界遺產佛寺或安縵塔迦庭園皆靜謐如私宅。",
+      "oneTimeEvents": [
+        {
+          "title": "班帕儂山谷（Ban Phanom）綠季手工插秧農景",
+          "startDate": "2027-06-05",
+          "endDate": "2027-06-30",
+          "note": "山谷水田倒映天光雲影，展現寮北百年傳統糯米耕作風情。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Living Land有機農場傳統糯米插秧體驗",
+          "scope": "concierge-access",
+          "detail": "赤腳走入如鏡水田，向在地農民學習從水牛耕田到插秧的14道傳統寮國糯米工序。"
+        },
+        {
+          "title": "香滿寺（Wat Xieng Mouane）僧侶深度對談",
+          "scope": "concierge-access",
+          "detail": "在古寺涼亭品飲寮國綠茶，與研習巴利文經典與傳統木雕的年輕僧侶自在交流。"
+        },
+        {
+          "title": "殖民迴廊波羅芬高原手沖咖啡與法寮午茶",
+          "scope": "on-property",
+          "detail": "細品寮南波羅芬高原單品咖啡與現烤班蘭椰香法式點心，靜賞中庭雨色。"
+        }
+      ],
+      "insiderTip": "六月綠季房價與高階泳池套房選擇極佳，預訂時不妨洽詢禮賓部綠季專屬禮遇（如免費巴希祈福或水療療程）。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "盛夏雨季降雨頻繁、湄公河水位高漲且瀑布易帶泥色，但守夏節（Khao Phansa）展現最純粹的僧院佛法氛圍。",
+      "seasonalHighlights": "七月豐沛季風暴雨使南康河與湄公河氣勢磅礴，卻也是龍坡邦佛門氣息最濃厚的時節。隨著為期三個月的佛教守夏節（Khao Phansa）展開，眾僧齊聚本寺潛修，破曉時分古寺梵音迴盪全城。",
+      "oneTimeEvents": [
+        {
+          "title": "佛教守夏節（Boun Khao Phansa）結夏安居大典",
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-19",
+          "note": "滿月日信眾向各古寺敬獻巨型蜂蠟燭、袈裟與鮮花，開啟僧侶三個月雨季閉關修行。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "邁佛寺守夏節手作蜂蠟燭供養儀式",
+          "scope": "concierge-access",
+          "detail": "隨安縵塔迦文化專員向駐寺僧侶敬獻傳統手工蜂蠟燭，親身參與寮國重要佛教節日。"
+        },
+        {
+          "title": "傳統藝術與民族學中心（TAEC）策展導覽",
+          "scope": "nearby-cultural",
+          "detail": "雨日深入探索阿卡、苗族與克木族的百年織錦、青銅鼓與銀飾文化典藏。"
+        },
+        {
+          "title": "安縵塔迦雨季身心平衡草藥水療計畫",
+          "scope": "on-property",
+          "detail": "結合溫熱羅望子敷體、寮式草藥球與個人化草本茶飲，徹底祛除雨季濕氣。"
+        }
+      ],
+      "insiderTip": "南康河竹橋於雨季漲水前會拆除，往返對岸手工村落可改乘酒店古董嘟嘟車或單車經百年法式鐵橋前往。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "全年降雨最高峰使乘船行程較受天候牽制，但盂蘭中元法會（Khao Padap Din）與龍舟預賽充滿在地民俗張力。",
+      "seasonalHighlights": "八月為龍坡邦全年降雨高峰，普西山常被銀白雲霧輕籠。八月底農曆下弦月清晨四點，居民於古寺圍牆擺放香蕉葉糯米包祭祖（Khao Padap Din），白天則於南康河舉行熱血沸騰的傳統長舟競渡。",
+      "oneTimeEvents": [
+        {
+          "title": "寮國中元祭祖法會與南康河傳統龍舟賽",
+          "startDate": "2027-08-31",
+          "endDate": "2027-09-01",
+          "note": "龍坡邦歷史最悠久的年度划船盛會，逾30支村落長舟隊於奔騰南康河競速，河岸市集沸騰。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "南康河畔觀禮席直擊傳統長舟競渡",
+          "scope": "concierge-access",
+          "detail": "在遮蔭河畔露台為50人座柚木長舟吶喊助威，同時品嚐現搗木瓜沙拉與炭烤河魚。"
+        },
+        {
+          "title": "破曉古寺牆垣中元祭祖巡禮",
+          "scope": "nearby-cultural",
+          "detail": "見證龍坡邦居民於黎明前靜默獻上香蕉葉米飯包與微光燭火，體會溫厚慎終追遠文化。"
+        },
+        {
+          "title": "中南半島經典影展與私房酒窖品酩",
+          "scope": "on-property",
+          "detail": "午後雷雨時在安縵塔迦藏書室欣賞經典中南半島影像，搭配侍酒師精選舊世界佳釀。"
+        }
+      ],
+      "insiderTip": "豪雨翌日光西瀑布水色易轉混濁，出發前可先請禮賓部確認水質，若遇混水可靈活改訪Ban Xang Khong桑皮紙手作工坊。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "九月中旬起降雨明顯趨緩，翠綠梯田與瑰麗晚霞交織，迎來充滿溫情的抽籤佈施節（Boun Khao Salak）。",
+      "seasonalHighlights": "九月迎來雨季尾聲的魔幻轉折：陣雨縮短、陽光穿透翡翠群峰，滿月時分的抽籤佈施節（Boun Khao Salak）更是全城盛事，信眾將祖先姓名置入缽中由僧侶誦經迴向，是旺季回歸前攝影師私藏的黃金空檔。",
+      "oneTimeEvents": [
+        {
+          "title": "抽籤佈施節（Boun Khao Salak）古寺感恩法會",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "各家攜帶繽紛蜂蠟花樹與供籃走入古寺，以溫馨熱鬧的儀式感念先祖恩澤。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "普西山黃金時刻雲海攝影健行",
+          "scope": "nearby-cultural",
+          "detail": "由酒店正對面拾級而上328階雞蛋花石梯，俯瞰雙河匯流與雨季尾聲的壯麗雲彩。"
+        },
+        {
+          "title": "Ban Xang Khong桑皮紙與織布村單車輕旅",
+          "scope": "concierge-access",
+          "detail": "騎行穿過綠意村道，隨在地匠人將新鮮九重葛花瓣壓入傳統手工桑皮紙。"
+        },
+        {
+          "title": "放晴夜空池畔寮國宮廷料理晚宴",
+          "scope": "on-property",
+          "detail": "於燈籠搖曳的中庭池畔享用湄公河魚拉普（Laap）、香脆河苔與山谷有機時蔬。"
+        }
+      ],
+      "insiderTip": "九月下旬已兼具乾季透徹視野與綠季翠綠山谷，且人潮極少，是安縵塔迦回訪熟客最鍾愛的私房時段。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "ratingReason": "十月重返乾爽晴朗，並迎來龍坡邦全年最夢幻的解夏節與水燈火船節（Boun Lai Heua Fai）。",
+      "seasonalHighlights": "十月是龍坡邦最具魔力的月份。滿月解夏節（Awk Phansa）之際，全城僧眾與居民耗時數週紮製逾十米高的巨型納迦神龍彩燈花船；火船節（Boun Lai Heua Fai）當夜，璀璨火船遊行隊伍緩緩行經安縵塔迦門前，數千盞香蕉葉水燈漂滿湄公河，化作人間星河。",
+      "oneTimeEvents": [
+        {
+          "title": "解夏節與水燈火船節（Boun Lai Heua Fai）",
+          "startDate": "2027-10-15",
+          "endDate": "2027-10-16",
+          "note": "龍坡邦全年最絕美之夜：巨型彩燈火船遊行至香通寺並施放於湄公河，滿城星燈點亮千年古都。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "手作香蕉葉水燈並於專屬碼頭施放",
+          "scope": "on-property",
+          "detail": "與安縵塔迦寮國團隊以香蕉葉、萬壽菊與蜂蠟燭編織祈福水燈，夜幕低垂時由私人碼頭輕放湄公河。"
+        },
+        {
+          "title": "前排細賞古寺火船花車星夜大遊行",
+          "scope": "concierge-access",
+          "detail": "由文化說書人陪同欣賞各古寺匠心打造的巨型彩燈火船巡遊洋人街，解讀每艘船的佛教神話寓意。"
+        },
+        {
+          "title": "搭乘Amantaka Khan置身湄公河漂浮燈海",
+          "scope": "on-property",
+          "detail": "黃昏登船緩航於萬千盞燭光水燈之間，收穫永生難忘的靈性夜景。"
+        }
+      ],
+      "insiderTip": "火船節滿月週為龍坡邦全年最一房難求的黃金檔期，安縵塔迦僅24間套房，務必提前8至10個月鎖定預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "ratingReason": "雨季甫歇的巔峰完美季節：金色稻浪收割、17至29°C澄澈藍天、光西瀑布重現松石藍且晨霧迷人。",
+      "seasonalHighlights": "十一月呈現龍坡邦最完美的平衡之美：山林仍保雨後翠綠、光西瀑布恢復純淨松石藍，晨霧自湄公河面緩緩升起如水墨長卷。南康河手工竹橋重新架通，連接半島古寺與對岸織布村落。",
+      "oneTimeEvents": [
+        {
+          "title": "南康河季節性手工竹橋重啟與金色稻作收成",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "在地工匠再度編織架設標誌性竹橋，同時迎來山谷金色稻浪秋收時節。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "專屬柚木船帕烏千佛洞與釀酒村全日巡航",
+          "scope": "on-property",
+          "detail": "逆流穿越壯麗石灰岩峽谷，探訪藏有逾4,000尊百年佛像的上下千佛岩洞與傳統米酒村。"
+        },
+        {
+          "title": "晨曦漫步新建南康河手工竹橋",
+          "scope": "nearby-cultural",
+          "detail": "日出時分踏過剛落成的手工竹橋前往班帕儂皇室織絲村，於河畔品飲寮國咖啡。"
+        },
+        {
+          "title": "主廚帶路早市尋味與河畔私房野餐",
+          "scope": "concierge-access",
+          "detail": "走訪在地早市挑選野生南薑、湄公河苔與山林香草，隨後於清幽河岸享用專屬午宴。"
+        }
+      ],
+      "insiderTip": "十一月兼具全年最佳氣候且尚未湧入十二月聖誕人潮，推薦指定面向芒果樹內庭的泳池套房，私密靜謐度滿分。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 27,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "ratingReason": "14至27°C涼爽晴朗的乾季巔峰，適逢龍坡邦國際影展露天星空放映與歲末節慶氛圍。",
+      "seasonalHighlights": "十二月以清朗冬陽與宜人涼夜擁抱龍坡邦。月初東南亞影人齊聚龍坡邦國際影展，於普西山腳露天廣場星空放映；下旬安縵塔迦殖民迴廊點起滿庭燭光，呈現極致優雅內斂的歲末靜謐節慶。",
+      "oneTimeEvents": [
+        {
+          "title": "龍坡邦國際影展（普西山腳星空露天放映）",
+          "startDate": "2027-12-03",
+          "endDate": "2027-12-08",
+          "note": "於普西山金色佛塔映照下的夜空免費放映東南亞精選佳作，文藝氣息濃厚。"
+        },
+        {
+          "title": "寮國國慶與歲末湄公河畔燭光跨年晚宴",
+          "startDate": "2027-12-02",
+          "endDate": "2027-12-31",
+          "note": "全月節慶氛圍濃厚，歲末於安縵塔迦中庭享用燭光盛宴並迎來元旦僧侶祈福。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行直達龍坡邦影展星空露天電影院",
+          "scope": "nearby-cultural",
+          "detail": "自酒店大門步行五分鐘，在清涼十二月星空與普西山金塔下欣賞東南亞獨立電影首映。"
+        },
+        {
+          "title": "湄公河冬季沙洲私人營火香檳日落",
+          "scope": "concierge-access",
+          "detail": "乘專屬木船停泊於冬季露出的純淨河心沙洲，伴隨營火微光與冰鎮香檳送別夕陽。"
+        },
+        {
+          "title": "芒果樹中庭歲末饗宴與傳統蘆笙（Khene）樂音",
+          "scope": "on-property",
+          "detail": "在滿庭燈籠下細品歲末限定菜單，佐以寮國傳統竹製蘆笙現場演奏與高山古樹茶。"
+        }
+      ],
+      "insiderTip": "聖誕跨年週（12月22日至1月2日）通常提前9個月以上客滿；若偏愛同等乾爽氣候與影展文藝氣息，鎖定12月3至14日最為從容。"
+    }
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "hotelId": 111,
+  "hotelName": "首爾喜格尼爾酒店 (Signiel Seoul)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "雄踞全韓第一高樓——555米樂天世界塔76至101樓，首爾喜格尼爾酒店（Signiel Seoul）是全球海拔最高的雲端奢華酒店之一。酒店集81樓米其林一星現代韓食「BICENA」、法國名廚亞尼克·亞蘭諾（Yannick Alléno）掌舵的「STAY」、亞洲最高香檳吧「Bar 81」、79樓住客專屬免費香檳酒廊「Salon de Signiel」與85樓雲端室內泳池於一身，正下方即是四月櫻花與十月楓紅絕美的石村湖、樂天世界購物城與12月31日跨年倒數地標。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "澄澈乾冷（-6至2°C）為76至101樓帶來逾50公里極致能見度，俯瞰覆雪首爾與奧林匹克公園宛如立體模型，樓下樂天購物城全程免受冬寒。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月乾冷晴朗為76至101樓帶來全年最透徹的雲端視界，雪白北漢山與蜿蜒漢江一覽無遺。住客可搭乘專屬高速電梯直抵樓下樂天世界購物城、樂天音樂廳與樂天美術館，午後返抵79樓Salon de Signiel免費暢飲香檳並於81樓品嚐冬季米其林珍饈。",
+      "oneTimeEvents": [
+        {
+          "title": "樂天美術館冬日特展與蠶室室內冰場",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "搭電梯免外出即可直連7樓樂天美術館大展、樂天交響音樂廳與室內溜冰場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "85樓雲端恆溫無邊際泳池與高空桑拿",
+          "scope": "on-property",
+          "detail": "高踞冰封首爾上空85層，在雲霧繚繞的室內泳池與景觀芬蘭桑拿中徹底暖身。"
+        },
+        {
+          "title": "81樓米其林一星BICENA冬日現代韓食",
+          "scope": "on-property",
+          "detail": "以廣州窯手作瓷器盛裝松露鮑魚粥與熟成韓牛，於雲端品味頂級韓國宮廷美學。"
+        },
+        {
+          "title": "樓下樂天音樂廳冬日交響樂之夜",
+          "scope": "nearby-cultural",
+          "detail": "免出大樓即可步入首爾聲學最頂級的葡萄園式交響音樂廳，聆賞冬季名家演出。"
+        }
+      ],
+      "insiderTip": "一月強烈推薦預訂西北向「漢江景觀房」，冬日澄澈空氣零霧霾，日落金光直射漢江與遠方南山塔，視野堪稱全年之最。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽晚冬（-3至5°C）：農曆新年（2月6至9日）在81樓BICENA享用現代韓式年菜、79樓酒廊品嚐頂級草莓甜點，享受靜謐高空假期。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月將韓國農曆新年（2月6至9日）與喜格尼爾雲端待客美學完美融合——於81樓米其林一星BICENA品嚐精緻年糕湯套餐、在79樓The Lounge享用由Yannick Alléno甜點團隊打造的論山草莓午茶，並登上123樓Seoul Sky俯瞰清朗冬城。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆新年（Seollal）與樂天世界民俗博物館歲時慶典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "樓下樂天民俗博物館舉辦傳統新年民俗活動，81樓雲端餐廳同步呈獻應景年節美饌。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "79樓Salon de Signiel免費雲端香檳時光",
+          "scope": "on-property",
+          "detail": "所有喜格尼爾住客皆可於79樓專屬酒廊免費享用精緻茶點與傍晚香檳，盡覽華燈初上。"
+        },
+        {
+          "title": "81樓STAY法式高空頂級料理",
+          "scope": "on-property",
+          "detail": "在璀璨金黃水晶空間內品嚐法國傳奇主廚Yannick Alléno融合韓國冬季食材的法式醬汁藝術。"
+        },
+        {
+          "title": "禮賓優先登上117至123樓Seoul Sky觀景台",
+          "scope": "concierge-access",
+          "detail": "趁二月晴朗早晨由禮賓安排優先通關，站上全韓最高透明玻璃地板俯瞰首都。"
+        }
+      ],
+      "insiderTip": "別錯過79樓Salon de Signiel每日17:00至20:00免費香檳時段，新年連假建議16:50提早入座以搶佔轉角落地窗沙發位。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春輕旅（2至11°C）：奧林匹克公園雕塑丘陵與松理團路文青街區率先綻放早梅，避開四月石村湖萬人賞櫻潮。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月在四月櫻花人海來臨前為蠶室帶來清朗春陽：漫步鄰近的「松理團路」發掘人氣烘焙坊與質感咖啡廳、探訪奧林匹克公園百濟古土城遺跡，傍晚回到亞洲最高香檳吧Bar 81品味小農香檳看日落。",
+      "oneTimeEvents": [
+        {
+          "title": "石村湖早春漫步與奧林匹克公園雕塑群",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-31",
+          "note": "松坡石村湖畔與奧林匹克公園「孤獨之樹」草坡率先迎來木蘭與迎春花，清幽宜人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "松理團路人氣甜點與獨立咖啡館散策",
+          "scope": "nearby-cultural",
+          "detail": "繞過石村湖步行8分鐘走入蠶室最具文青魅力的松理團路，串訪首爾當紅烘焙店與創意小館。"
+        },
+        {
+          "title": "Bar 81亞洲最高香檳吧小農年份品鑑",
+          "scope": "on-property",
+          "detail": "在亞洲最豐富的高空香檳酒單中細品珍稀年份氣泡，俯瞰江南漸亮的城市燈火。"
+        },
+        {
+          "title": "奧林匹克公園SOMA美術館與夢村土城健行",
+          "scope": "nearby-cultural",
+          "detail": "往東10分鐘暢遊逾200座國際巨型戶外雕塑與兩千年百濟夢村土城歷史步道。"
+        }
+      ],
+      "insiderTip": "入住別忘了善用喜格尼爾免費熨燙與迎賓韓茶服務；三月平季房價相對親民，是升等尊貴漢江景觀房的高 CP 值月份。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "全韓唯一雲端俯瞰櫻花環湖奇景（8至18°C）：逾千株王櫻將酒店正下方的石村湖圍成粉紅花環，住客同時獨享清晨湖畔無人櫻花隧道。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月在喜格尼爾窗下綻放全亞洲最震撼的春季奇景：逾千株王櫻沿2.5公里石村湖畔盛開成完整粉紅花環，迎來盛大的「石村湖櫻花節」。從76至101樓垂直俯瞰如童話城堡般的粉櫻環湖與湖心島，清晨6:30下樓更能趕在百萬遊客抵達前獨享湖畔櫻吹雪。",
+      "oneTimeEvents": [
+        {
+          "title": "石村湖櫻花節（酒店正下方湖畔）",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "逾千株王櫻環繞樂天世界塔腳下的東西石村湖，夜間點燈與湖畔音樂會浪漫非凡。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨6:30石村湖東西雙湖無人賞櫻環步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分直接走出高塔，在平靜湖面倒映的粉櫻拱廊下獨享2.5公里無遮蔽櫻花步道。"
+        },
+        {
+          "title": "79樓The Lounge雲端俯瞰櫻花環湖午茶",
+          "scope": "on-property",
+          "detail": "於350米高空細品春季花果茶點，垂直鳥瞰整片將石村湖團團圍住的夢幻粉紅光環。"
+        },
+        {
+          "title": "81樓BICENA米其林一星春季時令饗宴",
+          "scope": "on-property",
+          "detail": "以春季野生山菜、濟州紅甘鯛與花韻擺盤，在雲端歡慶韓國最美四月天。"
+        }
+      ],
+      "insiderTip": "四月前兩週強烈建議反其道而行，指定南向「石村湖景觀房」——由雲端垂直俯瞰整圈粉白櫻花環繞石村湖與夜櫻點燈，震撼度甚至超越江景。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "翠綠暖春（14至24°C）：奧林匹克公園萬朵玫瑰園盛開，搭配蠶室漢江微風與5月8至9日首爾燃燈會大遊行，氣候無可挑剔。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月讓蠶室被濃郁新綠包圍：鄰近的奧林匹克公園逾兩萬株玫瑰齊放飄香，石村湖畔於22°C微風下上演露天爵士樂。搭車片刻即可探訪奉恩寺5月13日佛誕日萬盞蓮花燈海，以及5月8日鍾路聯合國無形文化遺產燃燈會大遊行。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾燃燈會大遊行與奉恩寺佛誕萬燈夜",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "5月8日鍾路花燈大遊行外，距酒店僅10分鐘車程的江南千年古剎奉恩寺直至5月13日佛誕夜皆懸掛壯觀彩燈。"
+        },
+        {
+          "title": "奧林匹克公園玫瑰節",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-31",
+          "note": "逾200種玫瑰於酒店東側奧林匹克公園階梯花園盛放，香氣襲人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "奉恩寺佛誕黃昏萬燈祈福參拜",
+          "scope": "concierge-access",
+          "detail": "搭酒店專車10分鐘探訪江南千年古剎奉恩寺，欣賞萬盞彩色蓮花燈與摩天樓同框的絕景。"
+        },
+        {
+          "title": "奧林匹克公園玫瑰廣場與孤獨之樹夕陽",
+          "scope": "nearby-cultural",
+          "detail": "漫步綻放的玫瑰階梯與碧綠草原，感受首爾五月最舒爽的公園文化。"
+        },
+        {
+          "title": "81樓STAY春季品嚐菜單與粉紅香檳",
+          "scope": "on-property",
+          "detail": "在81樓雲端細味Yannick Alléno春季白蘆筍與龍蝦佳餚，佐以冰鎮粉紅香檳。"
+        }
+      ],
+      "insiderTip": "推薦午後漫步奧林匹克公園玫瑰園並於松理團路用晚餐，晚間9:30再登回Bar 81伴隨DJ樂韻俯瞰首爾全景夜色。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "明媚初夏（19至28°C）：六月底梅雨前，於79樓雲端酒廊品嚐全首爾最頂級的濟州蘋果芒果雪花冰並俯瞰盛夏漢江，奢華消暑。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月揭開喜格尼爾最受矚目的夏日儀式——在79樓The Lounge享用由Yannick Alléno團隊監製、堆滿香甜濟州蘋果芒果與果醬的頂級雪花冰，窗外正是延續至近晚間8點的漢江金霞。六月底雨季來臨前，蠶室漢江公園亦是傍晚騎車吹風的絕佳去處。",
+      "oneTimeEvents": [
+        {
+          "title": "喜格尼爾79樓頂級濟州蘋果芒果刨冰季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "全韓最具人氣的雲端奢華芒果冰於79樓登場，每日限量供應，視野與風味雙絕。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "79樓The Lounge招牌雲端蘋果芒果雪花冰",
+          "scope": "on-property",
+          "detail": "在320米高空細味入口即化的牛奶雪花冰、新鮮濟州蘋果芒果與精緻法式點綴。"
+        },
+        {
+          "title": "86樓Retreat Signiel Spa高空沁涼水療",
+          "scope": "on-property",
+          "detail": "於86樓雲端芳療室享受深層補水臉部與舒緩按摩，徹底隔絕初夏暑氣。"
+        },
+        {
+          "title": "蠶室漢江公園夕陽單車與風帆景觀",
+          "scope": "nearby-cultural",
+          "detail": "步出高塔往北五分鐘即達寬闊的漢江東岸，欣賞夕陽下風帆與立槳穿梭水面。"
+        }
+      ],
+      "insiderTip": "六月欲品嚐79樓招牌濟州蘋果芒果冰，務必提前三天預訂窗邊席次，因頂級濟州芒果每日到貨限量供應。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，高濕多雨）：低空雨雲甚至直接飄過85樓窗外，幸而大樓直連樂天購物城、水族館與音樂廳，全程零淋雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "七月梅雨將喜格尼爾化為名副其實的雲中城堡——豪雨來襲時85樓窗外白霧翻湧，彷彿漂浮雲端之上。受惠於樂天世界塔垂直都會機能，住客可全程免撐傘享受米其林星級饗宴、樂天百貨精品、美術館與水族館，雨季依舊華麗從容。",
+      "oneTimeEvents": [
+        {
+          "title": "垂直都會零淋濕度假與BICENA三伏滋補料理",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "免踏出大樓暢享首爾最大頂級購物與文化複合城，並於81樓品嚐精緻三伏補氣韓食。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "85樓穿雲室內泳池與三溫暖賞雨霧",
+          "scope": "on-property",
+          "detail": "在溫暖高空池水中看著梅雨雲霧貼著落地窗翻滾飄過，體驗全球罕見的奇幻感官。"
+        },
+        {
+          "title": "免淋雨暢遊樂天美術館、VIP影廳與水族館",
+          "scope": "nearby-cultural",
+          "detail": "搭電梯直達樓下超級複合城，一日打包當代藝術展、尊榮影廳與奢華名品購物。"
+        },
+        {
+          "title": "81樓BICENA精緻三伏天韓式食補饗宴",
+          "scope": "on-property",
+          "detail": "以頂級韓式鮑魚補氣清湯與職人馬格利酒配餐，優雅度過七月濕熱梅雨。"
+        }
+      ],
+      "insiderTip": "七月低雲豪雨日76至101樓可能整天處於白茫茫雲霧之中；若將極致高空視野列為首選，建議優先考慮春秋或晴朗冬季。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "熾熱盛夏（23至31°C）：80樓雲端清涼奢華空間與夜間蠶室漢江夏季慶典、石村湖微風散步相得益彰。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月31°C高溫更凸顯喜格尼爾的高空避暑優勢：酷熱午後留給85樓雲端泳池、樂天精品商場與79樓冰鎮香檳，待太陽下山後再步出大樓漫步點燈的石村湖畔與熱鬧的蠶室漢江夏季水岸慶典。",
+      "oneTimeEvents": [
+        {
+          "title": "漢江夏季慶典（蠶室區）與光復節",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "蠶室漢江水岸推出夏夜露天音樂會、水上運動展演與8月15日光復節活動。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bar 81盛夏晚霞香檳魚子醬饗宴",
+          "scope": "on-property",
+          "detail": "在亞洲最高香檳吧吹著冷氣細品魚子醬與陳年香檳，欣賞八月壯麗火燒雲晚霞。"
+        },
+        {
+          "title": "石村湖夏夜涼風散步與魔幻島城堡夜景",
+          "scope": "nearby-cultural",
+          "detail": "待晚間7:30氣溫轉涼後環湖散步，欣賞點燈的樂天世界城堡倒映湖面。"
+        },
+        {
+          "title": "禮賓代訂蠶室棒球場KBO韓職夏夜應援體驗",
+          "scope": "concierge-access",
+          "detail": "往西10分鐘親臨韓國最具感染力的蠶室棒球場，在全場大合唱與炸雞啤酒中感受韓式夏夜熱情。"
+        }
+      ],
+      "insiderTip": "八月強烈推薦搭2號線10分鐘前往蠶室棒球場體驗韓職夜間應援文化，請禮賓代訂熱血「應援席」感受全場歡唱震撼。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清朗藝文初秋（17至26°C）：距COEX的Kiaf僅10分鐘、至DDP弗里茲藝博會亦極為便捷，9月15日更能在雲端平視中秋超級滿月。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月為漢江流域重現鑽石般清澈的能見度，正好迎接2027首爾藝術週（9月8至12日）——距COEX的Kiaf僅10分鐘車程，搭地鐵2號線更直通首度移師DDP的首爾弗里茲藝博會！緊接著9月15日中秋夜，從76至101樓平視碩大滿月升起，奧林匹克公園波斯菊花海亦同步綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "2027首爾Kiaf（COEX）與弗里茲藝博會（DDP）",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "10分鐘抵COEX參觀Kiaf，地鐵2號線直達DDP參觀2027年全新落腳的Frieze藝博會。"
+        },
+        {
+          "title": "400米雲端中秋望月與奧林匹克公園波斯菊花海",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "於81樓與9月15日中秋圓月平視對酌，白日則漫遊奧林匹克公園大片金黃波斯菊田。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "藝博週雙館專線與Bar 81藏家夜聚",
+          "scope": "concierge-access",
+          "detail": "高效串聯COEX的Kiaf與DDP的Frieze兩大展場，入夜回到81樓香檳吧與國際藝界人士小酌。"
+        },
+        {
+          "title": "81樓BICENA中秋滿月米其林一星晚宴",
+          "scope": "on-property",
+          "detail": "於9月15日滿月夜細味自然松茸、秋收新米與手作松餅，在雲端歡度韓國中秋。"
+        },
+        {
+          "title": "奧林匹克公園野花坡金黃波斯菊漫遊",
+          "scope": "nearby-cultural",
+          "detail": "趁23°C舒爽秋陽漫步開滿大片金黃硫華菊的起伏花丘，拍出韓劇般唯美秋景。"
+        }
+      ],
+      "insiderTip": "9月15日中秋夜強烈建議預訂東向房型或預約Bar 81晚間7:30東側窗席，親眼見證巨碩琥珀滿月自南漢山城稜線平視升起，畢生難忘。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "雲端俯瞰丹楓環湖（10至20°C）：酒店正下方的石村湖化作火紅楓葉與金黃銀杏環帶，奧林匹克公園夢幻粉黛亂子草亦達最美巔峰。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月以熾烈秋色重演四月的空中奇觀：樂天世界塔腳下的石村湖轉化為火紅楓葉與金黃銀杏交織的寶石環帶，鄰近的奧林匹克公園則綻放如煙似霧的粉紅亂子草花海。81樓STAY與BICENA雙雙端出十月限定的韓國野生自然松茸珍饈。",
+      "oneTimeEvents": [
+        {
+          "title": "石村湖秋楓季與奧林匹克公園粉黛亂子草高峰",
+          "startDate": "2027-10-15",
+          "endDate": "2027-11-02",
+          "note": "酒店正下方的石村湖倒映漫天丹楓與銀杏，奧林匹克公園野花坡同步綻放夢幻粉紅亂子草。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "石村湖晨曦楓紅倒影環湖散策",
+          "scope": "nearby-cultural",
+          "detail": "於12°C清冽晨氣中漫步寧靜湖畔，欣賞火紅楓冠與樂天世界塔同時倒映如鏡湖面。"
+        },
+        {
+          "title": "奧林匹克公園粉黛亂子草與銀杏大道秋遊",
+          "scope": "nearby-cultural",
+          "detail": "一次收盡首爾最豐富秋色——如霧粉黛亂子草、金黃銀杏林道與滿坡紅葉。"
+        },
+        {
+          "title": "81樓BICENA江原道野生自然松茸秋季懷石",
+          "scope": "on-property",
+          "detail": "於81樓雲端細品十月最珍貴的江原道野生自然松茸配搭頂級韓牛。"
+        }
+      ],
+      "insiderTip": "十月中旬推薦下午4:30造訪奧林匹克公園粉黛亂子草，逆光夕陽將花穗照得夢幻發亮，隨後趕在5:00準時返抵79樓酒廊享免費香檳。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽深秋（3至12°C）：石村湖畔深秋金黃銀杏正美，而樂天世界塔廣場更於十一月中旬搶先點亮夢幻歐風大型聖誕市集。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月在喜格尼爾門前上演最迷人的季節交接：月初石村湖與松坡大道依然鋪滿金黃銀杏，進入中旬樂天世界塔廣場隨即盛大揭幕巨型歐風戶外聖誕市集——22米音樂巨樹、復古旋轉木馬與熱紅酒木屋璀璨登場。",
+      "oneTimeEvents": [
+        {
+          "title": "樂天世界塔廣場巨型歐風聖誕市集搶先開幕",
+          "startDate": "2027-11-14",
+          "endDate": "2027-11-30",
+          "note": "22米高音樂聖誕樹、夢幻雙層旋轉木馬與歐風木屋市集於十一月中旬於高塔廣場點燈開張。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "搶先漫遊樂天世界塔廣場歐風聖誕市集",
+          "scope": "nearby-cultural",
+          "detail": "趁十一月平日夜晚搶先下樓品味香料熱紅酒、選購手作飾品並拍下免排隊旋轉木馬大片。"
+        },
+        {
+          "title": "石村湖深秋金黃銀杏落葉晨步",
+          "scope": "nearby-cultural",
+          "detail": "趁9°C晴朗藍天沿鋪滿落葉的湖畔林道享受靜謐深秋時光。"
+        },
+        {
+          "title": "81樓STAY秋季白松露與陳年佳釀晚宴",
+          "scope": "on-property",
+          "detail": "在雲端81樓細味現刨義大利白松露與經典法式高訂料理。"
+        }
+      ],
+      "insiderTip": "樂天世界塔聖誕市集週末人潮洶湧且需預約入場，建議趁十一月下旬週一至週四晚間搶先造訪，從容感受最純粹的聖誕浪漫。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "韓國無可爭議的跨年第一地標（-4至4°C）：樂天世界塔廣場璀璨歐風聖誕市集與12月31日全國矚目的高塔跨年燈光倒數秀就在腳下震撼上演。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "十二月是首爾喜格尼爾年度最耀眼的夢幻時刻：腳下樂天世界塔廣場化身全首爾最壯觀的歐風聖誕村與旋轉木馬燈海；樓上79至81樓STAY、BICENA與Bar 81輪番呈獻極致華麗的聖誕與跨年香檳晚宴，並於12月31日午夜置身全韓最受矚目的樂天世界塔跨年倒數中心。",
+      "oneTimeEvents": [
+        {
+          "title": "樂天世界塔聖誕村與夜間飄雪燈光秀",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "高塔廣場每晚定時上演人工飄雪、巨型聖誕樹聲光秀與歐風美食木屋市集。"
+        },
+        {
+          "title": "樂天世界塔跨年午夜倒數盛典",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "555米全韓第一高塔化作巨型跨年倒數光柱，與數十萬首爾市民共迎新年。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bar 81 81樓雲端跨年香檳倒數派對",
+          "scope": "on-property",
+          "detail": "於81樓高空舉杯頂級年份香檳，在午夜鐘聲中俯瞰整座首爾盆地綻放的新年煙火。"
+        },
+        {
+          "title": "81樓STAY平安夜黑松露與魚子醬法式盛宴",
+          "scope": "on-property",
+          "detail": "細味法國名廚團隊一年一度打造的聖誕限定法式珍饈，佐以璀璨江南冬夜。"
+        },
+        {
+          "title": "高塔廣場歐風聖誕市集飄雪夜遊",
+          "scope": "nearby-cultural",
+          "detail": "披上大衣下樓30分鐘，在飄落雪花與旋轉木馬燈海中手握熱紅酒感受濃厚冬日浪漫。"
+        }
+      ],
+      "insiderTip": "12月24日與31日的喜格尼爾往往提前4至6個月客滿，訂房當日務必同步鎖定STAY或Bar 81跨年席次，並向禮賓洽詢住客專屬的樓下聖誕市集快速通道。"
+    }
+  }
+}

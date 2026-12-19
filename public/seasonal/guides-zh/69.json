@@ -1,0 +1,501 @@
+{
+  "hotelId": 69,
+  "hotelName": "平松酒店及度假村 仙石原 (The Hiramatsu Hotels & Resorts Sengokuhara)",
+  "city": "箱根",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隱身於高原仙石原的20間私密美食旅宿，平松將行政主廚佐佐木健一郎的精緻義式料理與每間套房源泉掛流的新姥子溫泉結合；山谷景致在金黃芒草秋日與晴朗冬日尤為出眾，夏季梅雨則帶來濃重山霧。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-2～6°C清冽澄澈的高原空氣與低降雨適合私人泡湯與冬季義式饗宴，惟積雪與黑冰會影響山路行車。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "行政主廚佐佐木健一郎運用相模灣海味、冬季松露與清甜高原根菜設計冬季義式品嚐菜單；四周仙石原山谷靜謐安寧，偶見薄雪覆蓋。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年特展，車程僅約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬季義式品嚐菜單與葡萄酒佐餐",
+          "scope": "on-property",
+          "detail": "搭配酒窖珍藏義大利與法國佳釀，細品佐佐木主廚的當令冬日菜色。"
+        },
+        {
+          "title": "新姥子溫泉景觀窗泡湯",
+          "scope": "on-property",
+          "detail": "在源泉掛流熱湯中眺望覆霜的仙石原群峰。"
+        },
+        {
+          "title": "波拉美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "將館內藝術氛圍延伸至數分鐘車程外的亞洲頂級莫內館藏。"
+        }
+      ],
+      "insiderTip": "一月若未裝配雪胎，建議自小田原站搭乘計程車（約50分鐘）前往，避免自行駕車上山。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-1～7°C靜謐霜寒的天候帶來高度私密性與從容用餐節奏，惟零下夜溫與偶發雪勢限制戶外活動。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "仙石原高海拔帶來清朗星夜與清幽美術館展廳；餐桌聚焦晚冬柑橘、慢燉肉品以及伴隨山景享用的現烤早餐麵包。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "冬日人潮較少的波拉美術館莫內特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "本館藝術與酒廊午後時光",
+          "scope": "on-property",
+          "detail": "於下午5:30晚餐前，邊品嚐濃縮咖啡邊欣賞館藏藝術品。"
+        },
+        {
+          "title": "箱根拉利克美術館參觀",
+          "scope": "nearby-cultural",
+          "detail": "前往約5分鐘車程外欣賞勒內·拉利克玻璃工藝與東方快車茶沙龍。"
+        }
+      ],
+      "insiderTip": "館內餐廳不提供午餐，中午12:00至下午2:00可至鄰近仙石原美術館咖啡廳用餐或預約客房餐飲。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～11°C溫和氣溫與仙石原燒山傳統，讓三月成為別具特色且人潮較少的文化時節。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月中旬至下旬（視天候而定），仙石原舉行傳統燒山活動以促進春草新生；佐佐木主廚菜單亦轉向早春時蔬與鮮明海味義大利麵。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "仙石原燒山觀賞",
+          "scope": "nearby-cultural",
+          "detail": "見證清理枯芒、迎來春芽的歷史山坡控管燒山儀式。"
+        },
+        {
+          "title": "早春義式品嚐菜單",
+          "scope": "on-property",
+          "detail": "品味現採春草、在地蔬菜與侍酒師精選白酒。"
+        }
+      ],
+      "insiderTip": "若想自浴池欣賞寬幅山景可選本館，若偏好更私密的獨立浴屋氛圍則可考慮別館。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～15°C舒適春日帶來較晚綻放的高原櫻花與當令旬味，仙石原亦較強羅更顯從容。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月中旬至下旬，仙石原與鄰近蘆之湖周邊櫻花陸續綻放；春陽灑入餐廳時，自家烘焙麵包、時令湯品與在地蔬菜組成的西式早餐格外迷人。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館25週年特展，匯集莫內、草間彌生與里希特，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "蘆之湖與恩賜箱根公園賞櫻",
+          "scope": "nearby-cultural",
+          "detail": "於晴朗晨間欣賞蘆之湖、富士山與晚開櫻花交織的景致。"
+        },
+        {
+          "title": "平松侍酒師葡萄酒佐餐晚宴",
+          "scope": "on-property",
+          "detail": "品嚐以神奈川與靜岡春旬食材演繹的精緻義式料理。"
+        }
+      ],
+      "insiderTip": "建議至少提前30天預訂，以享有平松一泊二食的提前預訂優惠方案。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "11～19°C高原新綠與宜人氣溫，在五月黃金週車潮散去後表現最佳。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "仙石原的箱根濕生花園迎來多種高山與濕地花卉綻放；推開新姥子溫泉窗戶，清涼翠綠的山景令人神清氣爽。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館週年特展，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "箱根濕生花園散步",
+          "scope": "nearby-cultural",
+          "detail": "沿木棧道走過1,700種濕地與高山植物。"
+        },
+        {
+          "title": "波拉美術館森林步道",
+          "scope": "nearby-cultural",
+          "detail": "於五月明亮新綠中走訪美術館旁1公里長的山毛櫸林徑。"
+        }
+      ],
+      "insiderTip": "平松仙石原全館皆為雙床配置，若同行情侶或夫妻希望併床請務必提前告知。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "14～21°C多雨與濃霧遮蔽山谷視野，適合以室內美食與泡湯為主的行程。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "梅雨雲霧流轉於仙石原高原之上，為美術館巡禮與從容的義式長餐增添沉靜氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館室內印象派與當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "仙石原美術館巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於雨天午後室內造訪波拉美術館與箱根玻璃之森美術館。"
+        },
+        {
+          "title": "從容泡湯與美食住宿",
+          "scope": "on-property",
+          "detail": "在私人泉湯放鬆後，細細品味長達約2.5小時的義式晚餐。"
+        }
+      ],
+      "insiderTip": "若重視安靜用餐勝於戶外景觀，六月較少住客讓用餐氛圍更顯從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～25°C潮濕多雨的天候延續至七月下旬並遮蔽山峰，惟海拔仍較東京涼爽。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "佐佐木主廚夏季菜單凸顯完熟番茄、高原香草與冰鎮海鮮前菜；距此約15分鐘車程的蘆之湖夏季煙火則於七月三十一日揭幕。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館涼爽展館，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "夏季高原義式晚宴",
+          "scope": "on-property",
+          "detail": "品嚐佐佐木主廚嚴選在地生產者的鮮明夏旬蔬菜。"
+        },
+        {
+          "title": "蘆之湖煙火行程",
+          "scope": "nearby-cultural",
+          "detail": "七月三十一日前往元箱根灣欣賞蘆之湖六日煙火的首夜施放。"
+        }
+      ],
+      "insiderTip": "若打算觀賞七月三十一日晚間8:00蘆之湖煙火，晚餐建議預約下午5:30場次。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "19～26°C伴隨暑假人潮、濕度與颱風風險（高降雨）限制戶外吸引力，但夜晚較沿海涼爽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "海拔較高的仙石原提供逃離東京酷暑的微風去處，八月四日湖尻龍神祭煙火與八月五日鳥居燒煙火亦可自此前往。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館週年特展，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "湖尻灣煙火觀賞",
+          "scope": "nearby-cultural",
+          "detail": "八月四日於湖尻灣欣賞煙火在群山環抱間迴盪。"
+        },
+        {
+          "title": "箱根玻璃之森美術館",
+          "scope": "nearby-cultural",
+          "detail": "於距飯店約5分鐘的水晶玻璃庭園中悠閒散步。"
+        }
+      ],
+      "insiderTip": "全館僅20間客房且僅設一間私人包廂（無法提前指定預約），八月盂蘭盆節檔期請提前數月預訂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～22°C氣溫轉涼預示芒草季來臨，但颱風帶仍是主要天候變數。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "距飯店僅數分鐘的仙石原芒草原於九月下旬開始轉為銀白搖曳；晚間菜單亦逐步加入初秋菇蕈與無花果。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館25週年特展，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "晨間芒草原散步",
+          "scope": "nearby-cultural",
+          "detail": "趁大型遊覽車抵達前，於清晨走進仙石原銀白芒草徑。"
+        },
+        {
+          "title": "初秋義式品嚐菜單",
+          "scope": "on-property",
+          "detail": "品味佐佐木主廚轉向牛肝菌、秋旬醬汁與在地野味的菜色。"
+        }
+      ],
+      "insiderTip": "若遇九月雨勢，可先將大型行李自東京以宅急便寄送，讓移動更輕鬆。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C清爽晴朗的高原秋日恰逢飯店旁金黃芒草盛景，是仙石原最具代表性的月份。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月陽光讓仙石原大片芒草原閃耀金黃光芒，吸引攝影與自然旅人；餐廳則以松露、栗子與醇厚紅酒佐餐展現深秋旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "於仙石原秋色中欣賞波拉美術館週年特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "仙石原芒草原黃金時刻散步",
+          "scope": "nearby-cultural",
+          "detail": "晚餐前於距飯店數分鐘的金黃芒草徑中漫步。"
+        },
+        {
+          "title": "秋旬松露與美酒品嚐饗宴",
+          "scope": "on-property",
+          "detail": "搭配酒窖巴羅洛（Barolo）或布魯內洛（Brunello），享用佐佐木主廚秋季義式套餐。"
+        }
+      ],
+      "insiderTip": "建議於上午9:00前或下午4:00後造訪芒草原，可避開正午團體人潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "4～13°C乾爽空氣與絢麗紅葉讓每間套房浴池皆坐擁絕景，惟週末道路容易壅塞。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "紅葉與金黃銀杏點綴仙石原山谷與鄰近蘆之湖；低濕度冬晨更常可見白雪覆頂的富士山自箱根空中纜車清晰現身。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館週年特展最終月，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "紅葉景窗泡湯體驗",
+          "scope": "on-property",
+          "detail": "在火紅與金黃高原樹影相伴下，浸泡新姥子溫泉熱湯。"
+        },
+        {
+          "title": "蘆之湖秋日遊船",
+          "scope": "nearby-cultural",
+          "detail": "沿著紅葉林岸航行，於晴朗破曉時分眺望火山口湖上的富士山。"
+        }
+      ],
+      "insiderTip": "建議預約十一月平日入住，可免去國道138號週末賞楓時段長達數小時的塞車。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "0～8°C乾爽冬日帶來晴朗天色與節慶義式料理，人潮直至年底最後一週才明顯增加。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "仙石原步入安靜冬日節奏，讓藝術氛圍濃厚的餐廳顯得格外私密；十二月節慶菜單聚焦冬鮮海味、醇厚義大利麵與香檳佐餐。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年特展，車程約8分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "節慶冬日義式套餐",
+          "scope": "on-property",
+          "detail": "搭配精選酒款，品味佐佐木主廚冬季品嚐菜單歡慶佳節。"
+        },
+        {
+          "title": "晴空大涌谷空中纜車",
+          "scope": "nearby-cultural",
+          "detail": "善用十二月乾燥空氣，欣賞白雪覆蓋的富士山清晰輪廓。"
+        }
+      ],
+      "insiderTip": "仙石原海拔約650公尺，日落後氣溫迅速降至冰點附近，外出請備妥保暖衣物。"
+    }
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "hotelId": 314,
+  "hotelName": "首爾康萊德酒店 (Conrad Seoul)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "雄踞汝矣島國際金融中心（IFC）之巔、以全景落地窗飽覽壯闊漢江景致，並與IFC商場及地鐵5/9號線雙線無縫直連，首爾康萊德酒店是汝矣島最具代表性的高空奢華經典。酒店以全首爾視野最震撼的37樓高空牛排海鮮餐廳37 Grill & Bar、9樓都市秘境森林天台酒吧Vvertigo、Zest自助百匯、Atrio義式餐廳與Pulse8恆溫泳池三溫暖聞名，不僅穩居四月汝矣島櫻花節與十月首爾世界煙火節頭排寶座，經地下連通道步行3分鐘更可直抵現代首爾百貨。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴冷一月（-6至2°C）：37樓高空漢江景致在澄澈冬空中格外清晰，且地下暖氣廊道直連IFC商場、地鐵站與現代首爾百貨，冬遊零受凍。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月漢江畔的凜冽北風完全被隔絕在首爾康萊德溫潤典雅的空間之外，地下連通道無縫銜接IFC商場、地鐵5/9號線與現代首爾百貨。登上37樓37 Grill & Bar享用熟成韓牛午餐時，澄澈冬空讓視野一路延伸至覆雪的北漢山稜線，樓下酒廊則飄散著論山草莓甜點香氣。",
+      "oneTimeEvents": [
+        {
+          "title": "高空冬日絕佳能見度與汝矣島地下商場購物季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "全年能見度最高的清朗冬日可從37樓遠眺北漢山與南山，並免穿大衣暢遊IFC與現代首爾雙百貨。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37 Grill & Bar 37樓高空熟成牛排午宴",
+          "scope": "on-property",
+          "detail": "於37樓高空俯瞰閃耀漢江與遠山雪景，品嚐炭烤韓國韓牛與冬季肥美鮮蠔。"
+        },
+        {
+          "title": "Pulse8 25米恆溫泳池與韓式熱療三溫暖",
+          "scope": "on-property",
+          "detail": "在寬敞的Pulse8康體中心暢泳，並輪流體驗熱礦物湯池與雪松乾蒸桑拿驅寒。"
+        },
+        {
+          "title": "地下通道免受凍暢遊IFC與現代首爾雙商場",
+          "scope": "nearby-cultural",
+          "detail": "全程免穿厚重羽絨衣即可逛遍IFC商場、豪華影城與現代首爾ALT.1冬季特展。"
+        }
+      ],
+      "insiderTip": "一月強烈推薦預訂30樓以上行政漢江景觀房，康萊德標誌性的寬幅全景落地窗能將結霜漢江與北漢山冬景盡收眼底。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷晚冬（-3至5°C）：農曆新年（2月6至9日）行政酒廊清幽宜人，Zest推出年節美饌，且搭5號線直抵免費古宮慶典極為便捷。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "2月6至9日韓國農曆新年連假期間，汝矣島商辦區難得靜謐悠閒，首爾康萊德住客可在37樓行政酒廊從容享用早餐，再從地下層直搭地鐵5號線赴光化門五大宮參與免費新年慶典。午後回到挑高28米玻璃中庭的Atrio義式餐廳，伴隨冬日暖陽品嚐手作義大利麵與草莓甜點。",
+      "oneTimeEvents": [
+        {
+          "title": "韓國農曆新年（Seollal）與古宮慶典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "由酒店地下層直搭地鐵5號線，15分鐘即抵光化門免費欣賞新年王宮守門將交接與民俗體驗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37樓行政酒廊新年日落與香檳時光",
+          "scope": "on-property",
+          "detail": "高踞寧靜的年節汝矣島上空，一邊品嚐香檳與傳統韓式年節點心，一邊遠眺南山夕陽。"
+        },
+        {
+          "title": "Atrio 28米挑高玻璃中庭義式美饌",
+          "scope": "on-property",
+          "detail": "在冬日陽光傾瀉的壯麗中庭品嚐松露手工麵、窯烤海鱸與當季論山草莓帕菲。"
+        },
+        {
+          "title": "德壽宮與景福宮農曆新年民俗巡禮",
+          "scope": "nearby-cultural",
+          "detail": "搭地鐵5號線直赴古宮參與免費新年傳統射箭、擲柶戲與宮廷國樂演出。"
+        }
+      ],
+      "insiderTip": "入住別忘了收藏首爾康萊德招牌的免費紀念小熊與小鴨，農曆新年與重要節日期間大廳精品櫃偶爾還會推出限量節慶版。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春序曲（2至11°C）：金黃迎春花率先點綴汝矣島公園與漢江步道，賞櫻人潮湧入前正是獨享Conrad Spa與高空江景的好時機。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "三月為酒店門外的汝矣島公園點綴金黃迎春花，清涼江風最適合在四月賞櫻人海前沿漢江晨跑或騎行。室內Conrad Spa推出竹韻人蔘春季煥活療程，Zest自助餐廳亦換上春季海產與韓國山野菜菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "汝矣島迎春花季與漢江春季步道開騎",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-31",
+          "note": "明黃迎春花沿汝矣島公園與汊江步道綻放，氣候舒爽且觀光客稀少。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Conrad Spa 9樓春季竹韻芳療水療",
+          "scope": "on-property",
+          "detail": "於靜謐的9樓水療中心體驗溫熱韓國竹療與草本蒸汽，徹底舒緩旅途疲憊。"
+        },
+        {
+          "title": "汝矣島公園與汊江濕地初春晨間漫步",
+          "scope": "nearby-cultural",
+          "detail": "從IFC過街即達汝矣島林蔭步道，欣賞早春候鳥與初綻迎春花。"
+        },
+        {
+          "title": "鷺梁津水產市場現挑春季海鮮體驗",
+          "scope": "concierge-access",
+          "detail": "搭車7分鐘跨過汝矣島南橋即抵首爾傳奇水產市場，現挑帝王蟹、海鞘與肥美春比目魚現做刺身。"
+        }
+      ],
+      "insiderTip": "鷺梁津水產市場距首爾康萊德僅7分鐘車程，三月平日早晨造訪可品嚐正值肥美期的松葉蟹與春季比目魚，傍晚再返37樓酒吧小酌。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "汝矣島櫻花節頭排殿堂（8至18°C）：輪中路逾1,800株王櫻花近在咫尺，37樓高空俯瞰粉櫻之島與9樓Vvertigo森林天台同步揭幕。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月將汝矣島化為全韓最具人氣的櫻花之島，首爾康萊德住客清晨步行即能搶先獨享輪中路1,800株濟州王櫻花海。賞花之餘，可於37樓37 Grill & Bar高空俯瞰被粉櫻鑲邊的漢江，或赴9樓都市秘境天台酒吧Vvertigo歡慶開春。",
+      "oneTimeEvents": [
+        {
+          "title": "汝矣島春花節（輪中路櫻花大道）",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "全韓規模最盛大的櫻花慶典沿汝矣島北岸展開，距康萊德僅數分鐘步程，夜櫻點燈同樣迷人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日出輪中路與汝矣島公園無人櫻花漫步",
+          "scope": "nearby-cultural",
+          "detail": "趁早上6:30交通管制與人潮湧入前出發，獨享國會議事堂旁如雪花紛飛的夢幻櫻吹雪。"
+        },
+        {
+          "title": "Vvertigo 9樓都市森林天台春季開席",
+          "scope": "on-property",
+          "detail": "在摩天玻璃大樓包圍的白樺林隱藏天台酒吧裡，伴隨春夜星燈細品植物系特調。"
+        },
+        {
+          "title": "37 Grill & Bar高空櫻花季早午餐",
+          "scope": "on-property",
+          "detail": "於37樓享用海鮮塔與冰鎮香檳，居高俯瞰沿著汝矣島河岸綿延的粉紅櫻花絲帶。"
+        }
+      ],
+      "insiderTip": "避開午後人擠人的輪中路，改於早上7點賞晨櫻、晚間8:30再賞夜櫻——燈火映照的櫻花與漢江倒影絕美，且一日遊客多已散去。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "天台秘境黃金季（14至24°C）：9樓Vvertigo都市森林露台酒吧迎來最迷人的夏夜微風，並串聯汝矣島漢江野餐與5月8至9日燃燈會大遊行。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月讓隱藏於汝矣島摩天大樓間的9樓空中森林酒吧Vvertigo進入全年最迷人時刻——暖風徐徐、原音駐唱、炭烤串燒與精釀特調令人流連忘返。地面汝矣島漢江公園滿是春日野餐氣息，搭地鐵5號線更能無塞車直達5月8日鍾路燃燈會大遊行。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾燃燈會大遊行與釋迦誕辰日",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "由酒店地下直達地鐵5號線赴鍾路欣賞5月8日萬燈大遊行，以及5月13日佛誕夜古剎燈海。"
+        },
+        {
+          "title": "Vvertigo春日森林音樂夜與漢江野餐季",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "20°C宜人晚風點亮9樓空中森林酒廊與汝矣島漢江週末水岸市集。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vvertigo摩天樓間的森林天台爵士炭烤夜",
+          "scope": "on-property",
+          "detail": "搶佔9樓森林天台火爐沙發席，在IFC摩天燈火環繞下品嚐炭烤拼盤與花香琴酒特調。"
+        },
+        {
+          "title": "汝矣島漢江日落私人帆船與水岸野餐",
+          "scope": "concierge-access",
+          "detail": "請禮賓部安排由首爾碼頭出航的日落帆船，下船後沿熱鬧的汝矣島江畔漫步吹風。"
+        },
+        {
+          "title": "免塞車搭5號線直擊聯合國無形文化遺產燃燈會",
+          "scope": "nearby-cultural",
+          "detail": "5月8日從酒店地下站直達鍾路，零阻力欣賞逾十萬盞手工蓮花燈遊行盛況。"
+        }
+      ],
+      "insiderTip": "五月週五與週六晚間Vvertigo極為熱門，建議當日中午即透過禮賓預訂傍晚6點席次，完整飽覽摩天樓間由琥珀晚霞轉入霓虹夜幕的魔幻光影。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "明媚初夏（19至28°C）：六月底梅雨前最適合享受Vvertigo露天晚風、37樓濟州蘋果芒果冰與漢江單車夕陽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月上中旬為首爾康萊德帶來白晝悠長的江畔夏夜，不僅適合在Vvertigo綠意露台暢飲精釀，更可在37樓37 Grill & Bar邊俯瞰高空漢江邊品嚐頂級濟州蘋果芒果雪花冰。正午暑熱時段，樓下IFC商場與Pulse8 25米室內泳池隨時恭候。",
+      "oneTimeEvents": [
+        {
+          "title": "37樓高空蘋果芒果冰季與Vvertigo初夏夜",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-26",
+          "note": "六月底梅雨來臨前，在高空江景伴隨下品嚐當季頂級芒果刨冰並享受清朗天台微風。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37 Bar 37樓雲端濟州蘋果芒果雪花冰",
+          "scope": "on-property",
+          "detail": "高踞汝矣島橋樑與翠綠江島之上37層樓，細味鋪滿金黃濟州蘋果芒果的綿密牛奶冰。"
+        },
+        {
+          "title": "Vvertigo 9樓星燈花園日落小酌",
+          "scope": "on-property",
+          "detail": "在延續至近晚間8點的初夏餘暉中，於點滿星燈的9樓秘境花園享用精調與木烤小食。"
+        },
+        {
+          "title": "汝矣島至仙遊島漢江單車綠洲騎行",
+          "scope": "nearby-cultural",
+          "detail": "沿漢江單車道往西騎抵仙遊島生態公園，漫步藤蔓垂掛的清水混凝土水道與荷花池。"
+        }
+      ],
+      "insiderTip": "建議平日下午3點左右前往37 Bar點用招牌蘋果芒果冰，無須排隊即可輕鬆坐擁落地窗正江景黃金席位。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，高濕多雨）：康萊德地下直連IFC商場、地鐵雙線與現代首爾百貨，讓雨季首爾之旅全程優雅乾爽。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月綿密梅雨絲毫無損首爾康萊德的從容格調：酒店龐大的地下恆溫連通道網直連IFC商場、豪華影廳、地鐵急行雙線，再步行三分鐘即達現代首爾室內植物園與ALT.1美術館。回到37樓看著雨霧籠罩漢江享用悠長午宴或赴Conrad Spa水療，格外愜意。",
+      "oneTimeEvents": [
+        {
+          "title": "梅雨季地下雙商場避雨巡禮與三伏食補",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "全程免撐傘暢遊IFC與現代首爾雙百貨，Zest亦推出三伏天滋補韓式燉湯料理。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Conrad Spa梅雨排毒水療與Pulse8三溫暖",
+          "scope": "on-property",
+          "detail": "將窗外潮濕梅雨拋諸腦後，於9樓水療享受90分鐘深層按摩、尤加利蒸汽與熱礦物湯池。"
+        },
+        {
+          "title": "零淋濕IFC商場與現代首爾百貨全日漫遊",
+          "scope": "nearby-cultural",
+          "detail": "免撐傘暢逛國際品牌、韓妝旗艦店、CGV奢華影廳與ALT.1藝術展覽。"
+        },
+        {
+          "title": "Zest互動式開放廚房與三伏滋補美饌",
+          "scope": "on-property",
+          "detail": "於2樓宏偉餐廳現享新鮮刺身、三伏天人蔘雞湯與多國手作料理。"
+        }
+      ],
+      "insiderTip": "七月雨天強烈推薦直接從康萊德地下連通道搭地鐵5號或9號線，免淋一滴雨即可直達江南COEX、弘大或光化門。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "熱烈盛夏（23至31°C）：傍晚汝矣島漢江夏季慶典與Vvertigo涼夜微醺，完美平衡正午IFC商場與Pulse8的清涼避暑時光。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月白日酷暑最適合在Pulse8 25米泳池與IFC商場涼爽度過，日落後飯店旁的汝矣島漢江公園立即引爆「漢江夏季慶典」熱潮。入夜後9樓Vvertigo森林天台晚風陣陣，37 Grill & Bar則俯瞰點亮燈火的漢江夏夜遊船。",
+      "oneTimeEvents": [
+        {
+          "title": "漢江夏季慶典與光復節（8月15日）",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "距酒店數分鐘步程的汝矣島漢江公園每晚推出橋下露天電影、月光餐車市集與8月15日光復節演出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vvertigo盛夏精釀啤酒與高空晚風",
+          "scope": "on-property",
+          "detail": "於9樓星燈林蔭天台大口品嚐冰涼韓國精釀啤酒與柑橘調酒，享受夏夜微風。"
+        },
+        {
+          "title": "汝矣島漢江月光夜市與露天電影夜",
+          "scope": "nearby-cultural",
+          "detail": "入夜後步行六分鐘直抵水岸，體驗韓國夏日必備的江畔炸雞野餐與現場街頭演唱。"
+        },
+        {
+          "title": "37 Bar高空冷氣香檳夜景微醺",
+          "scope": "on-property",
+          "detail": "徹底隔絕八月悶熱濕氣，在37樓高空細品冰鎮香檳，俯瞰麻浦與元曉大橋流光溢彩。"
+        }
+      ],
+      "insiderTip": "八月親子出遊強烈推薦預訂康萊德高樓層江景轉角套房，空間寬敞舒適，且地下直連IFC影廳與書店讓炎夏遛娃零壓力。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "秋高氣爽藝文月（17至26°C）：地下直連5/9號線急行雙軌直通DDP弗里茲藝博會與COEX的Kiaf，月中更迎來漢江中秋滿月（9月14至16日）。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月展現首爾康萊德無可匹敵的交通戰略優勢：由酒店地下地鐵樞紐出發，5號線直通2027年首度移師DDP的首爾弗里茲藝博會，9號線急行則直奔COEX的Kiaf（9月8至12日）！微涼19°C秋夜裡，Vvertigo森林天台與37樓行政酒廊更迎來9月15日澄澈的中秋滿月。",
+      "oneTimeEvents": [
+        {
+          "title": "2027首爾弗里茲藝博會（DDP）與Kiaf（COEX）",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "由康萊德地下層直搭5號線（DDP）與9號線急行（COEX），零塞車穿梭兩大國際藝博展場。"
+        },
+        {
+          "title": "韓國中秋節（Chuseok）滿月連假",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "秋清月朗映照汝矣島壯闊漢江，首爾五大宮連假免費入園。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "地下快軌零塞車暢遊DDP與COEX藝博雙展",
+          "scope": "concierge-access",
+          "detail": "善用酒店地下直達快線避開首爾藝術週的跨江塞車，從容看展並銜接晚間藏家派對。"
+        },
+        {
+          "title": "37 Grill & Bar中秋滿月秋收晚宴",
+          "scope": "on-property",
+          "detail": "於9月15日中秋夜在37樓邊賞皎潔江月，邊品嚐松茸韓牛與陳年波爾多佳釀。"
+        },
+        {
+          "title": "Vvertigo 9樓微涼秋夜爵士小酌",
+          "scope": "on-property",
+          "detail": "在最適合披上薄針織衫的九月晚風中，於點燈白樺樹露台聆聽微醺秋夜樂章。"
+        }
+      ],
+      "insiderTip": "9月8至12日藝博週當江南房價飆漲時，首爾康萊德是內行藏家的聰明首選——從酒店地下搭9號線急行僅18分鐘即直抵COEX會場。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "無敵煙火與金秋王座（10至20°C）：康萊德高樓層江景房與37樓餐廳穩坐十月首爾世界煙火節頭排寶座，中下旬更迎來全城最美楓紅。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是首爾康萊德年度最輝煌的巔峰舞台：十月初「首爾世界煙火節」就在汝矣島漢江正前方震撼上演，讓酒店漢江景觀套房與37 Grill & Bar成為全韓最夢寐以求的私人高空VIP包廂。進入十月中下旬，湛藍秋空下的汝矣島公園丹楓與天空公園銀白芒草雙雙美得令人屏息。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾世界煙火節（康萊德頭排正景）",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-02",
+          "note": "逾十萬發煙花就在首爾康萊德江景立面正前方綻放，37樓餐廳與行政江景套房坐擁與煙火平視的極致視野。"
+        },
+        {
+          "title": "天空公園紫芒節與首爾楓紅巔峰",
+          "startDate": "2027-10-16",
+          "endDate": "2027-10-31",
+          "note": "世界盃公園山頂夜間點燈的銀白芒草海，配搭酒店門外火紅的汝矣島公園楓道。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "高空江景套房或37 Grill世界煙火節之夜",
+          "scope": "on-property",
+          "detail": "在寬幅全景江景窗前開啟陳年香檳，平視各國團隊在汝矣島夜空綻放的震撼煙火大秀。"
+        },
+        {
+          "title": "汝矣島公園古亭紅楓與銀杏晨步",
+          "scope": "nearby-cultural",
+          "detail": "過馬路步入汝矣島公園傳統池亭，欣賞火紅楓葉與參天金黃銀杏交織的秋日畫卷。"
+        },
+        {
+          "title": "天空公園夕陽金黃紫芒海健行",
+          "scope": "concierge-access",
+          "detail": "搭車15分鐘跨江登上天空公園，於黃昏與夜間點燈時分漫步齊肩銀白芒草坡。"
+        }
+      ],
+      "insiderTip": "十月初世界煙火節當晚的康萊德漢江景觀房堪稱全亞洲最搶手房型之一，務必於年度日期一確定便火速鎖房，或向禮賓預訂37樓煙火節限定晚宴。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清朗深秋（3至12°C）：汝矣島公園金黃銀杏落葉紛飛，且經地下連通道步行3分鐘即搶先造訪十一月開幕的現代首爾室內聖誕村。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月在首爾康萊德能一次收穫雙重驚喜：月初清朗晴空下汝矣島公園鋪滿金黃銀杏落葉，而沿地下連通道步行三分鐘即可搶先走進十一月初開幕的現代首爾夢幻聖誕村，巧妙避開十二月高峰人潮。",
+      "oneTimeEvents": [
+        {
+          "title": "深秋銀杏落葉季與現代首爾聖誕村搶先看",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "十一月前十日門外銀杏正黃，同時步行三分鐘室內即達搶先點燈的現代首爾5樓聖誕村。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "地下連通道步行3分鐘搶先逛現代首爾聖誕村",
+          "scope": "nearby-cultural",
+          "detail": "趁十一月平日早晨從容朝聖全韓人氣第一的5樓室內聖誕村，免受十二月人海推擠。"
+        },
+        {
+          "title": "37 Grill & Bar深秋松露熟成韓牛晚宴",
+          "scope": "on-property",
+          "detail": "在37樓高空夜景陪伴下，品嚐黑松露醬汁熟成韓牛與秋日烤根莖時蔬。"
+        },
+        {
+          "title": "德壽宮石牆路深秋銀杏浪漫散策",
+          "scope": "nearby-cultural",
+          "detail": "搭5號線15分鐘赴市中心，於10°C清冽秋氣中漫步鋪滿金黃落葉的古宮石牆大道。"
+        }
+      ],
+      "insiderTip": "十一月介於十月煙火楓葉高峰與十二月聖誕旺季之間，是首爾康萊德CP 值最優的黃金空檔，升等行政江景房的機會也最高。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "雲端璀璨聖誕冬日（-4至4°C）：康萊德標誌性螺旋梯大廳點亮巨型聖誕樹，37樓高空聖誕晚宴配搭步行3分鐘直達的全韓第一室內聖誕村，節慶體驗滿分。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月讓首爾康萊德極具雕塑感的螺旋階梯大廳與IFC商場全面換上閃耀聖誕盛裝，經地下連通道三分鐘更直抵全韓最火紅的現代首爾聖誕村。登上37樓，37 Grill & Bar的平安夜與跨年燭光晚宴俯瞰漢江橋樑冬夜燈海，歲末儀式感無與倫比。",
+      "oneTimeEvents": [
+        {
+          "title": "IFC商場與現代首爾雙聖誕王國",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "樓下IFC商場與地下步行3分鐘的現代首爾5樓聖誕村雙雙點亮華麗冬日造景，全程免受寒風。"
+        },
+        {
+          "title": "37樓高空節慶晚宴與首爾冬日燈節",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "結合37 Grill & Bar雲端聖誕盛宴，並搭5號線直赴光化門欣賞巨型韓紙花燈展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "37 Grill & Bar平安夜與跨年雲端晚宴",
+          "scope": "on-property",
+          "detail": "在漢江之上37層高空舉杯陳年香檳，大啖法式焗龍蝦與頂級熟成韓牛菲力歡慶佳節。"
+        },
+        {
+          "title": "地下零寒風串遊IFC與現代首爾聖誕村",
+          "scope": "nearby-cultural",
+          "detail": "全程在暖氣通道內一口氣打卡汝矣島兩大冬季華麗聖誕展區與精品快閃市集。"
+        },
+        {
+          "title": "光化門聖誕市集與首爾廣場溜冰場夜遊",
+          "scope": "concierge-access",
+          "detail": "搭地鐵5號線15分鐘直達光化門，手捧熱紅酒漫步清溪川花燈倒影與聖誕市集。"
+        }
+      ],
+      "insiderTip": "12月24、25與31日的37 Grill & Bar窗邊席次務必提前至少一個月預訂；別忘了在大廳標誌性螺旋樓梯與巨型聖誕樹前留影，免穿厚外套也能拍出滿滿節日氛圍。"
+    }
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "hotelId": 251,
+  "hotelName": "一能登島 (Hitotsu Notojima)",
+  "city": "七尾",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於能登島靜謐東岸並俯瞰七尾灣與遠方立山連峰，北陸首間壽司旅宿「一能登島（Hitotsu Notojima）」將八間海景套房與能登出身主廚呈獻的板前割烹（Omakase）相結合；冬季傳奇的寒鰤、牡蠣與松葉蟹，搭配清爽春秋海島時光，構成其最具魅力的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "0～6°C覆雪清冽的海岸冬日伴隨較高降雪與降水，帶來極致冬季寒鰤、七尾灣牡蠣與清晰的立山景致。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "冬季是能登半島的美食天堂，油脂豐厚的寒鰤、香甜加能蟹（雄性松葉蟹）、白子與飽滿能登牡蠣皆於壽司板前迎來盛季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬季能登壽司割烹板前饗宴",
+          "scope": "on-property",
+          "detail": "由能登出身主廚於板前現製當令能登寒鰤、松葉蟹與冷水貝類。"
+        },
+        {
+          "title": "海景私人浴池與海灣觀景",
+          "scope": "on-property",
+          "detail": "於套房全景浴池中泡湯，隔著平靜七尾灣眺望白雪覆頂的立山群峰。"
+        },
+        {
+          "title": "能登手工清酒佐餐體驗",
+          "scope": "on-property",
+          "detail": "品嚐以在地湧泉與冬米釀造的少量能登純米大吟釀。"
+        }
+      ],
+      "insiderTip": "冬季自金澤搭乘 JR 七尾線前往請多預留交通緩衝，壽司板前建議至少提前三天預約（割烹晚宴多自18:00開始）。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "0～7°C寒冷振奮的冬日天候延續能登牡蠣與蟹季，海島氛圍清幽。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "七尾灣冬季牡蠣進入最為肥美濃郁的時刻，搭配加能蟹與甜蝦，雪景亦襯托島岸靜謐散步氛圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "極致能登牡蠣與松葉蟹割烹",
+          "scope": "on-property",
+          "detail": "搭配溫熱石川清酒，盡享日本海冬季貝類與蟹味旬鮮。"
+        },
+        {
+          "title": "和倉溫泉名湯行程",
+          "scope": "concierge-access",
+          "detail": "跨越能登島大橋（車程約15分鐘），體驗和倉歷史悠久的鹽分海濱溫泉。"
+        },
+        {
+          "title": "能登島玻璃美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "於島上室內欣賞俯瞰冬夜七尾灣燈火的當代玻璃藝術作品。"
+        }
+      ],
+      "insiderTip": "二月跨越能登島大橋自駕務必換裝雪胎，或可提前安排自和倉溫泉站出發的專車接送。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C涼爽漸暖的海岸春日帶來松葉蟹與牡蠣季尾聲，海風亦漸轉和緩。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "加能蟹漁季於三月二十日結束，七尾灣則迎來早春螢烏賊與真鯛登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末蟹味與早春壽司套餐",
+          "scope": "on-property",
+          "detail": "把握晚冬松葉蟹與細緻春旬日本海螢烏賊交會的短暫時節。"
+        },
+        {
+          "title": "海灣露台晨間咖啡",
+          "scope": "on-property",
+          "detail": "於平靜三月海面上看漁船航行，遠眺覆雪立山阿爾卑斯山脈。"
+        },
+        {
+          "title": "七尾一本杉通歷史散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪擁有600年歷史的商家老街，選購傳統和蠟燭、醬油與漆器。"
+        }
+      ],
+      "insiderTip": "若以加能蟹為重，建議安排三月二十日前入住；三月下旬則較清幽並轉向春季海味。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "8～17°C溫和清爽的春日帶來島嶼賞櫻、平穩灣景與鮮嫩能登山菜。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬至中旬，七尾小丸山公園與能登島鄉間小徑染上櫻花，櫻鯛與能登山菜亦為板前增添春意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春季櫻鯛與能登山菜割烹",
+          "scope": "on-property",
+          "detail": "品嚐甘甜春旬真鯛、螢烏賊與現採能登半島山菜芽。"
+        },
+        {
+          "title": "小丸山公園與七尾城跡賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "於盛開櫻花樹下俯瞰七尾灣與能登島大橋。"
+        },
+        {
+          "title": "七尾灣海豚觀賞包船",
+          "scope": "concierge-access",
+          "detail": "於能登島平穩近海尋找全年棲息的野生印太瓶鼻海豚。"
+        }
+      ],
+      "insiderTip": "四月海灣散步建議攜帶輕薄防風外套，富山灣吹來的海風至五月前仍帶些涼意。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～22°C溫暖晴朗的海岸天氣結合七尾青柏祭巨型山車與翠綠島嶼風光。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "列入聯合國教科文組織非物質文化遺產的七尾「青柏祭（Seihaku-sai Dekayama）」於五月三日至五日登場，三座高12公尺、重約20公噸的巨型木造山車巡行市區；五月平穩海況亦適合賞海豚與划獨木舟。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "青柏祭巨型山車祭典（五月三日至五日）",
+          "scope": "nearby-cultural",
+          "detail": "於大地主神社與仙對橋見證日本最大級木造山車在狹窄街角迴轉的壯觀場面。"
+        },
+        {
+          "title": "七尾灣私人賞海豚與海岸遊船",
+          "scope": "concierge-access",
+          "detail": "於五月明亮陽光與翡翠般平靜海面上，與野生瓶鼻海豚同行。"
+        },
+        {
+          "title": "初夏能登海鮮割烹",
+          "scope": "on-property",
+          "detail": "享用爽脆清甜的初夏白身魚、鮑魚與在地島蔬。"
+        }
+      ],
+      "insiderTip": "若為五月三日至五日青柏祭而來請提早預約；五月中旬至下旬則兼具宜人天氣與海島寧靜。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "17～25°C梅雨帶來陣雨與潮濕海氣，並遮蔽立山阿爾卑斯山脈視野。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "能登島靜謐小徑旁繡球花綻放，七尾灣肥美的夏季岩牡蠣（Iwagaki）亦開始進入產季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "當季能登岩牡蠣割烹饗宴",
+          "scope": "on-property",
+          "detail": "足不出館即可品嚐濃郁礦物風味的夏季岩牡蠣與當令握壽司。"
+        },
+        {
+          "title": "雨日套房與私人浴池靜休",
+          "scope": "on-property",
+          "detail": "於私人海景浴池與酒廊欣賞梅雨雲霧飄過七尾灣。"
+        }
+      ],
+      "insiderTip": "六月適合以純粹美食與慢步調靜休為主，若前往七尾市區請備妥防水鞋履。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～29°C高溫潮濕讓正午島上騎行較吃力，但岩牡蠣與日落後海風具特色。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月岩牡蠣、能登鮑魚與香甜海膽進入盛期，清晨海況平穩時亦適合戲水與賞海豚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季鮑魚與岩牡蠣壽司套餐",
+          "scope": "on-property",
+          "detail": "搭配冰涼石川清酒，享用清冽爽口的夏日能登貝類。"
+        },
+        {
+          "title": "清晨賞海豚與划獨木舟",
+          "scope": "concierge-access",
+          "detail": "上午9:00前趁暑氣升起前出海，於七尾灣與野生海豚相遇。"
+        }
+      ],
+      "insiderTip": "戶外海岸行程建議安排於上午，下午1:00至4:00高溫時段回到冷氣海景套房休息。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "23～31°C暑氣與夏日濕度讓日間較悶熱，但石崎奉燈祭增添壯觀夜色。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月首個週六舉行的石崎奉燈祭，於鄰近七尾漁港街巷抬行六座高達15公尺的發光木造奉燈（Kiriko），並伴隨夏季煙火。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "石崎奉燈祭巨型燈籠巡遊",
+          "scope": "nearby-cultural",
+          "detail": "八月首個週六於七尾沿海巷弄見證六座巨型發光奉燈前行。"
+        },
+        {
+          "title": "黃昏海景泡湯與壽司晚宴",
+          "scope": "on-property",
+          "detail": "日落後於清爽海風中泡湯，隨後享用主廚夏日能登割烹。"
+        }
+      ],
+      "insiderTip": "八月首個週末適逢石崎奉燈祭，奉燈巡遊期間沿海道路將實施交通管制，建議提早預約並安排專車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C溫暖海日偶有颱風陣雨，隨氣溫轉涼與秋收登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "隨著暑期人潮退去，秋旬香魚、新米能登越光米（壽司醋飯用米）與早秋紅楚蟹陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "新米能登越光米與秋季壽司割烹",
+          "scope": "on-property",
+          "detail": "品嚐當年新收穫的能登米搭配漸趨肥美的初秋日本海魚鮮。"
+        },
+        {
+          "title": "能登島電動單車與陶藝工坊騎行",
+          "scope": "concierge-access",
+          "detail": "九月下旬氣溫轉涼後，沿著稻田與海岸小徑輕鬆騎行。"
+        }
+      ],
+      "insiderTip": "九月下旬兼具新米醋飯、海灣微風與較彈性的板前預約時段。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～21°C清爽晴朗的秋日帶來鏡面般的七尾灣倒影、金黃山丘與秋旬魚鮮。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "清朗秋空讓隔著富山灣的立山阿爾卑斯山脈輪廓分明，油脂豐厚的秋鯖、喉黑魚（Nodoguro）與能登菇蕈亦於板前展現最佳風味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季喉黑魚與能登秋收割烹",
+          "scope": "on-property",
+          "detail": "於私密板前品味炭烤喉黑魚與當令日本海秋旬魚鮮。"
+        },
+        {
+          "title": "晨間海岸散步與賞海豚",
+          "scope": "nearby-cultural",
+          "detail": "於清爽十月海濱漫步，欣賞平靜灣景與海鳥生態。"
+        },
+        {
+          "title": "能登半島酒莊與製鹽行程",
+          "scope": "concierge-access",
+          "detail": "走訪穴水能登葡萄酒莊與傳統海鹽製作工坊。"
+        }
+      ],
+      "insiderTip": "十月兼具舒適的島嶼探索氣候與水準出色的秋季日本海壽司。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "7～15°C涼爽振奮的天候迎來十一月六日石川加能蟹開季，並伴隨紅葉景致。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "石川縣加能蟹（雄蟹）與僅於十一月至十二月短暫捕撈的香箱蟹（雌蟹，富含蟹膏與內子）於十一月六日開季，讓此處成為美食朝聖地。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季加能蟹與香箱蟹割烹",
+          "scope": "on-property",
+          "detail": "品嚐短暫產季的香箱蟹膏與鮮甜加能蟹，並搭配冬旬能登魚鮮。"
+        },
+        {
+          "title": "黃昏海景浴池泡湯",
+          "scope": "on-property",
+          "detail": "於熱湯中眺望深秋雲層掠過七尾灣的戲劇光影。"
+        },
+        {
+          "title": "七尾與和倉紅葉自駕行程",
+          "scope": "concierge-access",
+          "detail": "於冬日風暴前走訪染上秋色的山坡與歷史寺院。"
+        }
+      ],
+      "insiderTip": "十一月七日以後的住宿建議提前數月預訂，香箱蟹法定捕撈期僅至十二月下旬。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "3～9°C微寒多風的初冬帶來冬季寒鰤、牡蠣與香箱蟹最後幾週旬味。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 9,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月可把握珍貴的香箱蟹尾聲，同時迎來油脂漸豐的寒鰤與能登牡蠣，海島亦逐漸披上初雪。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歲末冬鮮與蟹味割烹饗宴",
+          "scope": "on-property",
+          "detail": "搭配節慶清酒，以能登蟹味、寒鰤與冬鮮為年末畫下句點。"
+        },
+        {
+          "title": "套房熱湯與冬夜觀星",
+          "scope": "on-property",
+          "detail": "聆聽日本海冬風吹拂，於溫暖海景套房中享受泡湯與靜謐。"
+        }
+      ],
+      "insiderTip": "全館僅八間套房，十二月下旬假期檔期常受日本老饕青睞，建議提早確認營業日期。"
+    }
+  }
+}

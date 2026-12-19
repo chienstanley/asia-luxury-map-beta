@@ -1,0 +1,437 @@
+{
+  "hotelId": 255,
+  "hotelName": "湯田中溫泉清風莊 (Shoraiso)",
+  "city": "山之內",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    11
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "於2024年3月開幕並連續兩年獲米其林一星鑰肯定，這座位於湯田中溫泉、僅接待13歲以上賓客的五間套房秘境，每間套房皆配私人天然溫泉露天風呂，並可完整體驗相鄰萬屋（Yorozuya）登錄有形文化財「桃山風呂」；冬日地獄谷雪猴泡湯、志賀高原粉雪與十月高山紅葉構成其最具魅力的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "-6～2°C覆雪清冽的天候伴隨較高降雪，帶來地獄谷雪猴泡湯盛景與志賀高原深厚粉雪。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "距此約15分鐘車程的地獄谷野猿公苑每日可見野生日本獼猴於白雪圍繞的熱氣池中泡湯，志賀高原擁有日本規模龐大的滑雪場群，館內鈉氯化物硫酸鹽泉亦溫暖身心。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地獄谷野猿公苑晨間賞猴行程",
+          "scope": "concierge-access",
+          "detail": "趁正午團體人潮抵達前於9:00開園時造訪，欣賞覆雪獼猴在熱氣火山池中泡湯。"
+        },
+        {
+          "title": "歷史桃山風呂與私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "體驗相鄰萬屋氣勢宏偉的木造桃山風呂，並搭配套房私人天然溫泉露天風呂。"
+        },
+        {
+          "title": "酒廊「Den」免費信州清酒與私密晚宴",
+          "scope": "on-property",
+          "detail": "於酒廊暢飲在地長野清酒與手工飲品後，在客房或包廂享用信州冬旬懷石料理。"
+        }
+      ],
+      "insiderTip": "僅接待13歲以上賓客且全館僅五間套房，一月建議提前6至9個月預訂；前往地獄谷約30分鐘林徑請穿著具冰爪或止滑功能的防水靴。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "-6～3°C零下雪季天候延續雪猴泡湯、志賀高原粉雪與富有氛圍的溫泉體驗。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "深冬積雪映襯澀溫泉燈籠石板巷弄與地獄谷熱氣猴池，信州和牛與冬日根菜亦為晚間懷石料理增添暖意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "120分鐘私人水療與芬蘭浴桑拿體驗",
+          "scope": "on-property",
+          "detail": "預約相鄰萬屋私人水療空間，體驗芬蘭浴與蒸氣桑拿、冷水池、私人溫泉與刨冰。"
+        },
+        {
+          "title": "志賀高原高海拔粉雪滑雪",
+          "scope": "concierge-access",
+          "detail": "車程約30分鐘上山，於志賀高原18座相連雪區享受乾燥高海拔長野粉雪。"
+        },
+        {
+          "title": "雪夜澀溫泉散步",
+          "scope": "nearby-cultural",
+          "detail": "沿著山谷步行約15分鐘，欣賞白雪映照下的歷史木造旅館立面。"
+        }
+      ],
+      "insiderTip": "二月雪勢較大時，建議搭乘長野電鐵至湯田中站並預約免費接駁（約15:00～18:30），避免自行駕車。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-2～8°C漸暖晴朗的春日提供志賀高原春雪滑雪與較為清幽的賞猴步道。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "三月清冷晨間仍常見雪猴泡湯，志賀高原迎來明亮春雪滑雪，套房訂房亦較隆冬從容。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "志賀高原晴空春雪滑雪",
+          "scope": "concierge-access",
+          "detail": "於開闊雪道滑行，遠眺北日本阿爾卑斯山脈全景。"
+        },
+        {
+          "title": "小布施葛飾北齋館與酒藏一日遊",
+          "scope": "nearby-cultural",
+          "detail": "搭乘地方鐵道往西約25分鐘，欣賞葛飾北齋晚年傑作並造訪枡一市村酒造。"
+        }
+      ],
+      "insiderTip": "若有飲食忌口或過敏需求，請務必於抵達前至少一週告知，以便廚房調整多道式晚餐。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "3～15°C涼爽漸暖的春日帶來四月中旬山谷櫻花，志賀高原高處仍留有殘雪。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月中旬夜間瀨川與鄰近小布施櫻花綻放，志賀草津高原路線亦常於四月下旬重新開放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "湯田中與小布施賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "在志賀高原仍覆白雪的山峰映襯下，欣賞粉紅谷地櫻花。"
+        },
+        {
+          "title": "早春山菜懷石晚宴",
+          "scope": "on-property",
+          "detail": "品味現採長野山菜、信州鮭魚與在地蘋果。"
+        }
+      ],
+      "insiderTip": "若希望擁有私人庭園露台可選一樓「菊」或「萩」，若偏好和室搭配西式雙床則可考慮「撫子」。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "9～21°C清爽晴朗的高原春日展現明亮新綠、地獄谷小猴萌態與高山雪壁。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "五月是地獄谷小猴誕生的季節，志賀草津國道亦穿越海拔最高達2,172公尺的春季雪壁與翠綠火山湖泊。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地獄谷小猴觀賞",
+          "scope": "nearby-cultural",
+          "detail": "於清爽山間空氣中走訪杉木林徑，觀察依偎在母猴身旁的小獼猴。"
+        },
+        {
+          "title": "志賀草津高原雪壁景觀兜風",
+          "scope": "concierge-access",
+          "detail": "行駛日本最高國道，經過高聳春雪壁與碧綠火山湖。"
+        },
+        {
+          "title": "私人露台晨間品茶與露天泡湯",
+          "scope": "on-property",
+          "detail": "於露台享用長野綠茶後，浸入湯田中柔潤鹼性泉水。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週人潮，改選五月中旬至下旬，可享明亮新綠與較易預約的五間套房。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "14～24°C梅雨帶來山間陣雨與潮濕步道，適合以室內浴池與桑拿為主的靜休。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢加深私人庭園苔原綠意，志賀高原高海拔濕地亦開始綻放高山植物。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日桃山風呂與私人桑拿巡禮",
+          "scope": "on-property",
+          "detail": "於陣雨午後在歷史木造浴池、芬蘭浴桑拿與酒廊「Den」間從容休憩。"
+        },
+        {
+          "title": "玉村本店清酒與志賀高原精釀啤酒品鑑",
+          "scope": "nearby-cultural",
+          "detail": "於山之內室內造訪知名精釀啤酒廠與擁有200年歷史的酒藏。"
+        }
+      ],
+      "insiderTip": "六月適合安靜、自給自足的溫泉與桑拿假期，訂房較為從容。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～28°C山谷日間略暖，但聯合國教科文組織生物圈保護區志賀高原約18°C涼氣帶來宜人避暑。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "志賀高原大沼池與高山花草甸涼爽宜人，七月下旬石之湯池更有日本海拔較高的源氏螢火蟲飛舞。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "志賀高原石之湯池高山賞螢之夜",
+          "scope": "concierge-access",
+          "detail": "日落後前往海拔約1,650公尺處，欣賞山澗上方飛舞的螢火蟲。"
+        },
+        {
+          "title": "湛藍大沼池森林健行",
+          "scope": "concierge-access",
+          "detail": "穿行於涼爽原生山毛櫸林，前往志賀高原火山湖。"
+        }
+      ],
+      "insiderTip": "七月建議上午9:00前前往志賀高原，私人露天泡湯則可留待涼爽的晚間。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "20～30°C夏季山谷日間較暖，但志賀高原山風、星空與長野水蜜桃增添魅力。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "長野白桃、油桃與高原時蔬登上夏季菜單，車程約20分鐘外龍王山公園 SORA Terrace 亦可在海拔1,770公尺欣賞雲海夕陽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "龍王 SORA Terrace 夕陽與雲海",
+          "scope": "nearby-cultural",
+          "detail": "搭乘大型空中纜車前往海拔1,770公尺，享受涼爽山風與夕陽雲海。"
+        },
+        {
+          "title": "夏季信州懷石與冰涼清酒",
+          "scope": "on-property",
+          "detail": "於私密用餐空間品味冰涼長野夏旬菜色與香甜在地水蜜桃。"
+        }
+      ],
+      "insiderTip": "建議避開八月中旬盂蘭盆節車流高峰，套房露天浴池於清晨泡湯格外清爽。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～25°C舒適清爽的秋氣迎來小布施栗子收穫與長野葡萄。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "鄰近小布施迎來知名秋栗產季，現擠蒙布朗甜點與信州蘋果、香印麝香葡萄皆處於美味時節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "小布施栗子收穫與蒙布朗行程",
+          "scope": "nearby-cultural",
+          "detail": "九月中旬造訪小布施歷史製菓店，品嚐期間限定的新鮮栗子甜點。"
+        },
+        {
+          "title": "初秋收穫懷石與酒廊暢飲",
+          "scope": "on-property",
+          "detail": "於靜謐氛圍中享用長野菇蕈、葡萄與在地清酒。"
+        }
+      ],
+      "insiderTip": "九月下旬位於暑假人潮與十月高山紅葉高峰之間，節奏較為從容。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "8～18°C清爽晴朗的秋日讓志賀高原染上絢爛紅葉，是日本具代表性的秋景之一。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "紅葉自十月上旬至中旬志賀高原橫手山與琵琶池一路染紅至十月下旬湯田中山谷，並搭配信州松茸與爽脆蘋果。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "志賀高原高山紅葉與湖畔散步",
+          "scope": "concierge-access",
+          "detail": "欣賞火紅花楸與金黃白樺映照於志賀高原火山湖面。"
+        },
+        {
+          "title": "秋日桃山風呂與私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "高原健行後，於歷史木造浴池與套房湯池中暖身放鬆。"
+        },
+        {
+          "title": "秋季松茸與信州和牛懷石",
+          "scope": "on-property",
+          "detail": "以馥郁野菇與油花細緻的在地牛肉禮讚長野秋收。"
+        }
+      ],
+      "insiderTip": "志賀高原海拔較高，紅葉較京都或東京早開，十月五日至二十五日檔期建議提前數月預約。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～11°C微寒清冽的初冬可在十一月初捕捉山谷殘楓，隨後山區道路逐步進入冬休。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "autumn-foliage",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十一月初湯田中與長野善光寺仍可見秋色尾聲，志賀草津高原路線則於月中旬起進入冬季封閉，山頂亦迎來初雪。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初雪時分地獄谷野猿公苑散步",
+          "scope": "nearby-cultural",
+          "detail": "十一月氣溫降至冰點附近時，獼猴常再度回到熱氣溫泉池中。"
+        },
+        {
+          "title": "私人桑拿與泉湯靜休",
+          "scope": "on-property",
+          "detail": "於冬雪來臨前的安靜時光，享受私人湯池與萬屋歷史浴池。"
+        }
+      ],
+      "insiderTip": "志賀草津高原路線於十一月中旬起冬季封閉，十一月下旬山區自駕請務必換裝雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "-3～5°C覆雪且具節慶氣息的冬日，迎來志賀高原滑雪季與白雪圍繞的地獄谷猴池。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "志賀高原滑雪纜車於十二月上旬開放，十二月中旬起厚雪覆蓋地獄谷猴谷，呈現經典的冬日溫泉景致。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初雪地獄谷雪猴行程",
+          "scope": "concierge-access",
+          "detail": "於十二月新雪映襯下，欣賞獼猴在火山熱湯中泡湯。"
+        },
+        {
+          "title": "志賀高原季初滑雪",
+          "scope": "concierge-access",
+          "detail": "於日本海拔較高的滑雪度假區體驗十二月初冬粉雪。"
+        },
+        {
+          "title": "歲末冬季懷石與酒廊「Den」清酒",
+          "scope": "on-property",
+          "detail": "搭配免費在地清酒，以信州冬旬料理歡慶佳節。"
+        }
+      ],
+      "insiderTip": "十二月一日至十五日訂房較為從容且房價較平穩，聖誕至跨年檔期則建議提前6個月以上預約。"
+    }
+  }
+}

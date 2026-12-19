@@ -1,0 +1,555 @@
+{
+  "hotelId": 117,
+  "hotelName": "Art Paradiso at Paradise City",
+  "city": "Incheon",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11
+  ],
+  "avoidMonths": [],
+  "annualOverview": "An ultra-exclusive, adults-only (19+) 58-suite European boutique sanctuary tucked inside Incheon's Paradise City art-tainment resort just five minutes from Incheon Airport, Art Paradiso blends dramatic monochrome-and-brass suites and new-Korean fine dining at Serase with effortless access to 3,000 blue-chip artworks (Yayoi Kusama, Damien Hirst, Jeff Koons), Paradise Art Space, and Cimer's dazzling European-Korean thermal aqua spa. April–May, September's Frieze-week Paradise Art Night, October's crisp sunsets, and December's fairy-tale indoor Christmas Market shine brightest, while freezing winter and July monsoons turn its all-weather thermal-art nexus into an unbeatable retreat.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp freezing winter (-5 to 2°C) outside, pure 30°C thermal-spa and blue-chip art heaven inside—making January one of Korea's smartest zero-cold luxury weekend retreats.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "While winter winds sweep across the Yellow Sea, Art Paradiso's adults-only 58-suite sanctuary thrives indoors—pairing museum-caliber Kusama, Damien Hirst, and Jeff Koons works with Cimer's steaming European-Korean aqua-spa pools and private winter dining at Serase.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise Art Space Winter Exhibition & Cimer Winter Thermal Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Curated international contemporary art shows inside Paradise Art Space paired with steaming outdoor infinity hot pools at Cimer."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private 3,000-Piece Blue-Chip Art Walk & Cimer Thermal Pools",
+          "scope": "on-property",
+          "detail": "Tour Damien Hirst's Golden Legend, Yayoi Kusama's Great Gigantic Pumpkin, and Jeff Koons' Gazing Ball before soaking in Cimer's heated outdoor infinity pool and Korean jjimjilbang saunas."
+        },
+        {
+          "title": "Serase New-Korean Fine Dining & Private Spa Suite",
+          "scope": "on-property",
+          "detail": "Savor refined winter tasting courses combining Korean seasonal ingredients with French technique at Art Paradiso's intimate signature restaurant Serase."
+        },
+        {
+          "title": "Incheon Chinatown & Wolmido Winter Sunset Coastal Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 25 minutes across Incheon Bridge to historic Incheon Chinatown—birthplace of Korean Jajangmyeon—and brick open-port heritage cafés."
+        }
+      ],
+      "insiderTip": "Book Art Paradiso's complimentary private art-docent tour in January—the 3,000-piece Paradise City collection rivals Seoul's top private museums with zero winter chill."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunny late-winter clarity (-2 to 5°C): Seollal holiday art-tainment packages (Feb 6–9), dramatic Yellow Sea sunsets from Yeongjongdo, and Cimer steaming thermal nights.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Seollal (Feb 6–9) brings festive installations across Paradise City's grand European Plaza while dry winter sunsets paint Yeongjongdo's tidal flats rose-gold. Art Paradiso's adults-only duplex suites and Cimer's glowing aqua club offer serene glamour 5 minutes from Incheon Airport.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Art-Tainment Gala & Plaza Cultural Showcase",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Festive Lunar New Year gourmet menus, media-art projections in the Plaza, and extended Cimer thermal spa sessions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Art Paradiso Adults-Only Duplex Suite & Lounge Champagne",
+          "scope": "on-property",
+          "detail": "Retreat to dramatic European-modernist duplex suites with private minibars, bespoke bath rituals, and twilight aperitifs at Lounge & Bar Serase."
+        },
+        {
+          "title": "Cimer Aqua Club & Heated Outdoor Cave Pool",
+          "scope": "concierge-access",
+          "detail": "Move seamlessly from Cimer's glowing Italian-plaza water temple into steamy outdoor salt-and-cypress baths beneath crisp February stars."
+        },
+        {
+          "title": "Masian Beach Tidal Flat Cafés & Eulwangni Grilled Clams",
+          "scope": "nearby-cultural",
+          "detail": "Drive 15 minutes west on Yeongjongdo to stylish seaside bakery cafés along Masian Beach and steaming charcoal-grilled shellfish pots."
+        }
+      ],
+      "insiderTip": "Take full advantage of Art Paradiso's complimentary private-spa booking privilege (Private Spa on 3F) in February—reserve upon arrival for an exclusive thermal suite session."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring awakening (3–11°C): milder coastal breezes return to Yeongjongdo's pine islands, Paradise Art Space debuts spring exhibitions, and shoulder-season suite rates shine.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March bridges winter wellness and coastal spring—clear days unlock dramatic bridges over to Muuido Island's Hanagae Beach cliffs while Paradise Art Space unveils fresh international exhibitions.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise Art Space Spring Contemporary Exhibition Opening",
+          "startDate": "2027-03-10",
+          "endDate": "2027-05-31",
+          "note": "Rotating museum-grade installations by global contemporary masters in Paradise City's two-story exhibition gallery."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Serase Spring Seasonal Tasting & Craft Wine Pairing",
+          "scope": "on-property",
+          "detail": "Savor March's first wild Korean spring greens (namul) and Yellow Sea seafood reimagined through crisp European culinary craftsmanship at Serase."
+        },
+        {
+          "title": "Paradise Art Space Gallery & Rubik Live Jazz Night",
+          "scope": "concierge-access",
+          "detail": "Pair an afternoon gallery stroll past Subodh Gupta and Lee Bae works with soulful live jazz bands at Paradise City's plush velvet lounge Rubik."
+        },
+        {
+          "title": "Muuido Island Hanagae Coastal Cliff Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cross the bridge 20 minutes southwest to hike Muuido's dramatic wooden cliffside boardwalk hovering straight above crashing Yellow Sea tides."
+        }
+      ],
+      "insiderTip": "Pair a March international arrival or departure through Incheon Airport (5 minutes away by free shuttle) with a 2-night Art Paradiso stay to reset jet lag in Cimer's thermal circuit."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Peak spring coastal sunshine (9–17°C): cherry blossoms frame Incheon's Jayu Park and Songdo Central Park, outdoor Cimer pools gleam in crisp air, and AREX reaches Seoul blossoms in 43 minutes.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "April brings Korea's cherry-blossom wave right to Yeongjongdo and neighboring Incheon—blossoms drape historic Jayu Park and Songdo's sleek waterways, while Art Paradiso's tranquil outdoor gardens and Cimer rooftop terrace burst into breezy spring energy.",
+      "oneTimeEvents": [
+        {
+          "title": "Incheon Jayu Park & Songdo Central Park Cherry Blossoms",
+          "startDate": "2027-04-06",
+          "endDate": "2027-04-16",
+          "note": "Historic hillside cherry canopies overlooking Incheon Harbor alongside modern water-taxi blossom views in Songdo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Art Paradiso Boutique Sanctuary & Spring Terrace Cocktails",
+          "scope": "on-property",
+          "detail": "Enjoy peaceful morning espresso inside your light-filled suite before spring-blossom cocktails and Italian-Korean bites in the sun-splashed Plaza."
+        },
+        {
+          "title": "Cimer Outdoor Rooftop Infinity Pool & Thermal Garden",
+          "scope": "concierge-access",
+          "detail": "Bask in mild 16°C sunshine across Cimer's sunlit outdoor pools—spotting wide-body jets banking silently over the gleaming Yellow Sea horizon."
+        },
+        {
+          "title": "Songdo Central Park Water-Taxi & Incheon Open Port Blossoms",
+          "scope": "nearby-cultural",
+          "detail": "Cross Incheon Bridge in 25 minutes for cherry-lined Songdo canals, Tri-Bowl futuristic architecture, and historic brick art cafés in Jemulpo."
+        }
+      ],
+      "insiderTip": "Request a high-floor Junior Suite facing Paradise City's central art gardens in April—and take the quick Maglev/shuttle to Incheon Terminal 1 if hopping the AREX Express straight into Seoul."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sun-drenched 14–22°C coastal perfection: mild Yellow Sea evenings, Songdo & Yeongjongdo cycling paths, glowing Buddha's Birthday lanterns (May 13), and Cimer open-air pool season.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "May brings effortless coastal sunshine across Yeongjongdo—ideal for sunset rides along Seaside Park's salt-pan boardwalks, visiting historic Yonggungsa Temple draped in Buddha's Birthday lanterns (May 13), and lounging beside Cimer's sunlit outdoor infinity deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Yeongjongdo Yonggungsa Temple Buddha's Birthday Lanterns",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-15",
+          "note": "Historic 7th-century mountain monastery on Yeongjongdo glows with vibrant paper lotus lanterns beneath 1,300-year-old zelkova trees."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Outdoor Poolside Sun Loungers & Serase Al Fresco Flavors",
+          "scope": "on-property",
+          "detail": "Pair bright 21°C afternoons on Paradise's resort-style pool deck with Serase's bold May seafood tasting menu and vibrant biodynamic wines."
+        },
+        {
+          "title": "Cimer Aqua Spa Sunset Terrace & Rubik Live Music",
+          "scope": "concierge-access",
+          "detail": "Watch fiery Yellow Sea sunsets from Cimer's open-air terrace before late-night live soul and jazz sets at Rubik Lounge."
+        },
+        {
+          "title": "Yeongjongdo Yonggungsa 1,300-Year Zelkovas & Seaside Rail Bike",
+          "scope": "nearby-cultural",
+          "detail": "Discover Yeongjongdo's hidden 7th-century Yonggungsa Temple glowing with May lanterns and pedal coastal rail bikes overlooking Incheon Bridge."
+        }
+      ],
+      "insiderTip": "Skip standard tourist routes and ask concierge for a 15-minute taxi to Yeongjongdo's hidden Yonggungsa Temple in May—its 1,300-year-old zelkova trees and colorful lanterns feel worlds from an airport hub."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–26°C) with lively pool-party energy at Cimer and glowing indoor art galleries before late-June Jangma monsoon showers roll off the Yellow Sea.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June delivers sunny early-summer mornings for coastal drives around Wangsan Marina and cool indoor afternoons immersed in Paradise City's 3,000-piece art collection and Japanese fine dining at Raku before summer rains build.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise City Summer Pool Season & Contemporary Art Talks",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Extended evening outdoor pool hours and curated seasonal showcases inside Paradise Art Space."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Art Paradiso Cool Minimalist Sanctuary & Private Poolside Daybeds",
+          "scope": "on-property",
+          "detail": "Enjoy tranquil adults-only mornings in sculptural monochrome-and-brass suites before reserving shaded poolside cabanas."
+        },
+        {
+          "title": "Raku Japanese Kaiseki & Imperial Treasure Fine Cantonese",
+          "scope": "concierge-access",
+          "detail": "Step through the glass-roofed Plaza to sample Michelin-pedigree Cantonese dim sum at Imperial Treasure or Kyoto-inspired seafood at Raku."
+        },
+        {
+          "title": "Wangsan Marina Yacht Stroll & Eulwangni Coastal Sunset",
+          "scope": "nearby-cultural",
+          "detail": "Drive 15 minutes to Wangsan Marina to watch sleek sailboats anchor beneath rosy June sunsets over the Yellow Sea."
+        }
+      ],
+      "insiderTip": "Book a weekday stay in June to enjoy Cimer's massive aqua-spa pools and Paradise Art Space nearly crowd-free before July's school holidays surge."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Heavy Jangma monsoon month (23–29°C, high rain)—yet Art Paradiso's 100% connected indoor art-tainment complex (Cimer, Paradise Art Space, Wonderbox, fine dining) beats rain better than anywhere in Korea.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "While July's Jangma rains drench outdoor itineraries across Seoul, Paradise City's vast interconnected indoor realm keeps you dry and exhilarated—moving effortlessly from museum-grade Kusama and Koons works to Cimer's LED-lit aqua caves and Serase's summer tasting menu.",
+      "oneTimeEvents": [
+        {
+          "title": "Cimer Monsoon Aqua-Club Nights & Indoor Media Art Season",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "Weekend DJ pool sessions inside Cimer's dramatic vaulted LED water hall—100% weather-proof summer glamour."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "100% Weather-Proof Art-Tainment Loop & Serase Summer Menu",
+          "scope": "on-property",
+          "detail": "Spend rainy July days completely dry gliding between Art Paradiso's tranquil suites, Paradise Art Space, and Serase's bright chilled summer plates."
+        },
+        {
+          "title": "Cimer LED Virtual Spa & Korean Jjimjilbang Rain Escape",
+          "scope": "concierge-access",
+          "detail": "Float beneath 360-degree projected northern-lights and underwater-reef murals inside Cimer's Virtual Spa, followed by detoxifying charcoal and amethyst sauna rooms."
+        },
+        {
+          "title": "Songdo Tri-Bowl & National Museum of World Writing Systems",
+          "scope": "nearby-cultural",
+          "detail": "Hop across Incheon Bridge on wet afternoons to explore Korea's sleek new National Museum of World Writing Systems in Songdo completely indoors."
+        }
+      ],
+      "insiderTip": "Art Paradiso is arguably Korea's smartest July monsoon booking—everything from Kusama sculptures to Cimer's massive aqua spa and Michelin-grade Cantonese dining links indoors without an umbrella."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Hot humid summer peak (24–31°C) buzzing with pool-club glamour, Pentaport Rock Festival nearby in Songdo, and air-conditioned contemporary art bliss—watch occasional typhoons.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "August heats up Yeongjongdo and neighboring Songdo with Korea's legendary Incheon Pentaport Rock Festival and electric Cimer pool-club nights, while Art Paradiso's adults-only 58 suites remain a hushed, hyper-stylish sanctuary above the summer buzz.",
+      "oneTimeEvents": [
+        {
+          "title": "Incheon Pentaport Rock Festival (Songdo Moonlight Park)",
+          "startDate": "2027-08-06",
+          "endDate": "2027-08-08",
+          "note": "South Korea's premier outdoor international rock and indie music festival, 25 minutes across Incheon Bridge."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Adults-Only Calm Sanctuary & Chilled Summer Bingsu",
+          "scope": "on-property",
+          "detail": "Escape peak August vacation crowds inside Art Paradiso's serene 19+ suites, cooling down with bespoke tropical fruit bingsu and vintage Champagne."
+        },
+        {
+          "title": "Cimer Aqua-Party Twilight & Wonderbox Night Carnival",
+          "scope": "concierge-access",
+          "detail": "Pair glamorous twilight DJ sets beside Cimer's illuminated pools with whimsical evening photography inside Wonderbox's air-conditioned nighttime-carnival atrium."
+        },
+        {
+          "title": "Pentaport Rock Festival & Songdo Craft Beer Nights",
+          "scope": "nearby-cultural",
+          "detail": "Catch international headliners at Songdo's Pentaport Rock Festival or enjoy breezy August skyline patios overlooking Songdo Central Park."
+        }
+      ],
+      "insiderTip": "Because Art Paradiso is strictly adults-only (19+), it is the ultimate August haven if you want Paradise City's world-class pools and restaurants without peak summer school-holiday noise."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Golden art-world pinnacle (19–26°C): Paradise Art Night ignites Frieze Seoul week (Sep 8–12), crisp skies return, and Chuseok full moon (Sep 14–16) glows over the Yellow Sea.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September is Paradise City's cultural zenith: coinciding with Frieze Seoul (Sep 8–12, 2027 at DDP) and Kiaf Seoul, Paradise Art Space hosts blockbuster museum exhibitions and its coveted Paradise Art Night gala—just as Chuseok moonlight (Sep 14–16) clears the autumn skies.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise Art Night (Frieze Seoul 2027 Week) & Chuseok Moon",
+          "startDate": "2027-09-07",
+          "endDate": "2027-09-16",
+          "note": "Global art collectors gather at Paradise Art Space for flagship contemporary exhibitions tied to Frieze Seoul (Sep 8–12), followed by Chuseok (Sep 14–16)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Flagship Frieze-Week Exhibition at Paradise Art Space",
+          "scope": "on-property",
+          "detail": "Enjoy privileged walking access to Paradise City's headline September contemporary exhibition—past editions unveiled landmark shows by Josh Sperling, Joel Mesler, and global icons."
+        },
+        {
+          "title": "Serase Autumn Harvest Tasting & Rubik Collector Nights",
+          "scope": "concierge-access",
+          "detail": "Toast art-week evenings over autumn matsutake and Korean abalone dishes at Serase before live jazz and rare Japanese whiskies at Rubik."
+        },
+        {
+          "title": "AREX Express to Frieze Seoul at DDP & Kiaf at COEX",
+          "scope": "nearby-cultural",
+          "detail": "Glide from nearby Incheon Airport onto AREX Express into central Seoul for Frieze Seoul 2027's landmark debut at Zaha Hadid's DDP."
+        }
+      ],
+      "insiderTip": "Visit in the second week of September (around Sep 7–13, 2027)—Paradise City unveils its biggest contemporary art exhibition of the entire year to align with Frieze Seoul."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp blue-sky perfection (12–20°C, low rain): golden ginkgo trails across Yeongjongdo and Songdo, peak Yellow Sea autumn blue crab (Kkotge), and glowing Cimer sunset dips.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October wraps Yeongjongdo in crystal-clear sapphire skies and crisp 18°C breezes—ideal for golden-hour walks along Masian's tidal flats, feasting on sweet autumn Yellow Sea blue crab (Kkotge), and pairing museum-grade art with outdoor Cimer thermal soaks.",
+      "oneTimeEvents": [
+        {
+          "title": "Incheon Ink Concert & Yellow Sea Autumn Blue Crab Season",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-31",
+          "note": "Peak autumn harvest for sweet meaty West Sea blue crab (Kkotge) across Yeongjongdo and Sorae Port alongside crisp coastal foliage."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Golden-Hour Cimer Infinity Thermal Soak & Art Stroll",
+          "scope": "on-property",
+          "detail": "Alternate crisp morning walks past Anish Kapoor and Ugo Rondinone sculptures with golden-hour soaks in Cimer's heated outdoor infinity pool."
+        },
+        {
+          "title": "Imperial Treasure Autumn Crab & Serase Truffle Menu",
+          "scope": "concierge-access",
+          "detail": "Celebrate October's famed West Sea crab season with live steamed or pepper-fried crab at Imperial Treasure and autumn truffle pairings at Serase."
+        },
+        {
+          "title": "Incheon Grand Park Foliage & Ganghwa Island Heritage",
+          "scope": "nearby-cultural",
+          "detail": "Take a scenic 45-minute autumn drive north to UNESCO dolmen sites and crimson mountain temples on historic Ganghwa Island."
+        }
+      ],
+      "insiderTip": "October's razor-sharp skies produce the single best Yellow Sea sunsets of the year—claim an outdoor lounger on Cimer's 3rd-floor infinity terrace 30 minutes before sundown."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, quiet late autumn (5–13°C, low rain): peaceful shoulder-season galleries, steaming Cimer outdoor mineral pools in crisp air, and early holiday lights in the Plaza.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "November brings tranquil breathing room to Paradise City—cool 10°C sea air makes Cimer's steaming outdoor pools and Finnish saunas heavenly, while late November unveils Korea's grandest European Christmas Market inside the glass-roofed Plaza.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise City Magical Christmas Market Opens (Late Nov)",
+          "startDate": "2027-11-20",
+          "endDate": "2027-12-31",
+          "note": "The vast European Plaza transforms into a snow-dusted Santa village with wooden chalet markets, giant ornaments, and nightly media-facade shows."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Access European Christmas Market & Plaza Media Show",
+          "scope": "on-property",
+          "detail": "Experience Paradise City's renowned indoor Christmas market in late November before December crowds pack the chalets, mulled wine in hand."
+        },
+        {
+          "title": "Cimer Steaming Autumn Sauna & Jjimjilbang Ritual",
+          "scope": "concierge-access",
+          "detail": "Embrace brisk November nights alternating 40°C open-air pools with Cimer's Himalayan salt room, wave dream lounge, and Korean sweet sikhye rice drink."
+        },
+        {
+          "title": "Yeongjongdo Pine Trails & Sorae Port Autumn Shrimp",
+          "scope": "nearby-cultural",
+          "detail": "Walk tranquil late-autumn trails around Baegunsan Peak on Yeongjongdo before sampling plump seasonal salted-shrimp and seafood stews at Sorae Port."
+        }
+      ],
+      "insiderTip": "Visit during the final week of November—you get the full splendor of Paradise City's legendary European Christmas Market and media shows at quieter shoulder-season room rates."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Korea's #1 indoor European Christmas wonderland (-3 to 4°C, dry): dazzling Santa village markets, steaming snow-air Cimer thermal pools, and glamorous adults-only New Year's galas.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "December is pure theatrical magic at Art Paradiso: the soaring Plaza glows with Korea's most Instagrammed indoor Christmas Market and fairy-tale projections, Cimer's steaming outdoor pools turn winter chill into luxury, and Serase hosts intimate candlelit festive dinners.",
+      "oneTimeEvents": [
+        {
+          "title": "Paradise City Magical Christmas Village & Dec 31 Countdown",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Daily holiday chalets, choir performances, monumental Plaza light projections, and a glittering New Year's Eve countdown gala."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Magical Indoor Christmas Village & Serase Festive Gala",
+          "scope": "on-property",
+          "detail": "Wander straight from Art Paradiso's hushed halls into Korea's grandest European Christmas village before a celebratory multi-course dinner at Serase."
+        },
+        {
+          "title": "Cimer Winter-Steam Infinity Pool & Rubik Live Countdown",
+          "scope": "concierge-access",
+          "detail": "Soak in steaming 40°C outdoor thermal waters under crisp sub-zero skies before ringing in the New Year with live jazz and Champagne at Rubik."
+        },
+        {
+          "title": "Incheon Songdo Winter Lights & Year-End Yellow Sea Sunset",
+          "scope": "nearby-cultural",
+          "detail": "Pair an afternoon drive to Masian Beach for Korea's final glowing sunset of the year with sparkling holiday illuminations across Songdo Central Park."
+        }
+      ],
+      "insiderTip": "Book December weekends 3–4 months ahead—Paradise City's indoor European Christmas Market draws visitors nationwide, and Art Paradiso's 58 adults-only suites sell out first."
+    }
+  }
+}

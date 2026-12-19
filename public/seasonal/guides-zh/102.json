@@ -1,0 +1,511 @@
+{
+  "hotelId": 102,
+  "hotelName": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
+  "city": "熱海",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於伊豆山靜謐海岸山坡、俯瞰壯闊相模灣——自熱海站搭乘免費接駁車僅 7 分鐘——熱海・伊豆山 佳ら久全館 57 間客房皆配備私人露天風呂，並擁有無邊際海景展望大浴場、免費露台酒廊飲品與「六つ喜（Mutsuki）」自選式季節懷石料理。溫和海岸氣候於全日本最早綻放的一至二月梅花與熱海櫻及清朗深秋步入巔峰，全年更有熱海海上煙火大會點綴夜空。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和晴朗的海岸冬日（4至12°C，降雨偏低）完美結合全日本最早綻放的熱海梅花與熱海櫻，以及相模灣全景露天風呂泡湯。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "熱海梅園 469 株古梅與糸川遊步道的早開「熱海櫻」於一月中下旬率先盛放——比東京早整整兩個月；館內「六つ喜」則以相模灣冬季金目鯛與伊豆柑橘演繹旬味懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "相模灣全景陽台私人露天風呂",
+          "scope": "on-property",
+          "detail": "於客房陽台沉浸在伊豆山天然溫泉中，聆聽遠方相模灣的陣陣浪濤。"
+        },
+        {
+          "title": "熱海梅園與糸川早春熱海櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "車程 15 分鐘即可在溫和海岸冬陽下，搶先欣賞全日本最早綻放的梅花與粉櫻。"
+        },
+        {
+          "title": "「六つ喜（Mutsuki）」自選式冬日懷石",
+          "scope": "on-property",
+          "detail": "自由挑選心儀海味主菜，於有田燒器皿中細品佳餚並佐以靜岡地酒。"
+        }
+      ],
+      "insiderTip": "推薦預訂六樓「佳ら久客房（Karaku Room）」或海景客房，於私人露天風呂享有毫無遮蔽的相模灣海平線。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴朗溫和的海岸氣候（4至13°C，降雨偏低）展現熱海梅園祭最盛花況、2 月 21 日冬日海上煙火與療癒溫泉奢華。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "整個二月熱海梅花與早櫻皆處於滿開巔峰，並於 2027 年 2 月 21 日（20:20至20:40）迎來清澈冬夜限定的「熱海冬季海上煙火大會」。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海冬季海上煙火大會",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "於向南 10 分鐘車程的熱海灣舉行 20 分鐘冬日煙火秀（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "熱海冬季海上煙火大會鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "於 2 月 21 日澄澈冬空下，感受煙火在熱海天然環形海灣中迴盪的震撼音效。"
+        },
+        {
+          "title": "MOA 美術館與黃金茶室參訪",
+          "scope": "nearby-cultural",
+          "detail": "向上驅車 5 分鐘，細賞國寶藝術珍藏與俯瞰相模灣的壯闊全景。"
+        }
+      ],
+      "insiderTip": "自東京搭乘東海道新幹線僅 40 分鐘即達熱海站，再預約轉乘飯店免費接駁車輕鬆抵達。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和春氣（7至16°C，降雨適中）帶來初露海岸新綠、靜謐伊豆山神社散步與相模灣春季鮮魚。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "歷史悠久的伊豆山神社（源賴朝與北條政子結緣聖地）就在上方數分鐘步程處，「六つ喜」亦換上春筍與在地櫻鯛等春季旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "伊豆山神社千年林蔭散步",
+          "scope": "nearby-cultural",
+          "detail": "參拜以結緣聞名的山丘古社，居高臨下遠眺遼闊相模灣全景。"
+        },
+        {
+          "title": "露台酒廊免費美酒與點心時光",
+          "scope": "on-property",
+          "detail": "俯瞰蔚藍海灣，悠閒享用免費葡萄酒、在地精釀啤酒與季節茶點。"
+        }
+      ],
+      "insiderTip": "推薦預約「六つ喜」傍晚 5:00 或 5:30 的早場晚宴，邊品嚐前菜邊欣賞相模灣漸暗的魔幻暮色。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "宜人春光（11至20°C，降雨適中）結合熱海城盛開的染井吉野櫻與兩場春季熱海海上煙火之夜。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月初熱海城周邊染井吉野櫻滿開，2027 年 4 月 18 日與 4 月 29 日更舉辦兩場春季熱海海上煙火大會。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海春季海上煙火大會",
+          "startDate": "2027-04-18",
+          "endDate": "2027-04-18",
+          "note": "於向南 10 分鐘車程的熱海灣施放 20 分鐘春季煙火（20:20–20:40）。"
+        },
+        {
+          "title": "熱海春季海上煙火大會（昭和之日）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-04-29",
+          "note": "國定假日夜間熱海灣海上煙火秀（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "AKAO FOREST 懸崖玫瑰與香草庭園散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪俯瞰大海的懸崖植物園，並於隈研吾設計的 Coeda House 咖啡館小憩。"
+        },
+        {
+          "title": "春季懷石與土鍋炊飯和風朝食",
+          "scope": "on-property",
+          "detail": "細品伊豆山佳ら久獨家調配的傳統土鍋炊飯與相模灣鮮美配菜。"
+        }
+      ],
+      "insiderTip": "熱海溫泉旅館於煙火施放日極易滿房，4 月 18 日與 29 日住宿請務必提前數月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的海岸氣候（16至24°C，降雨適中）在黃金週過後展現 AKAO FOREST 玫瑰花海與 5 月 23 日海上煙火。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "AKAO FOREST 的 4,000 株海岸玫瑰於五月中旬步入盛花巔峰，熱海灣亦於 2027 年 5 月 23 日施放晚春海上煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海春季海上煙火大會",
+          "startDate": "2027-05-23",
+          "endDate": "2027-05-23",
+          "note": "於向南 10 分鐘車程的熱海灣施放 20 分鐘煙火（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "AKAO FOREST 玫瑰花季巔峰漫步",
+          "scope": "nearby-cultural",
+          "detail": "漫步相模灣上空的 13 座主題懸崖庭園，沉醉於馥郁春玫瑰花香。"
+        },
+        {
+          "title": "無邊際海景展望大浴場泡湯",
+          "scope": "on-property",
+          "detail": "於設計俐落的露天大浴場望向太平洋海平線，感受海天一色的極致開闊。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週海岸道路塞車高峰；五月中下旬平日格外清幽。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）常遮蔽相模灣視野，但盛開的紫色藍花楹與 6 月 6 日煙火仍為海岸增色。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "熱海海濱「藍花楹遊步道」於六月綻放夢幻紫花，熱海灣亦於 2027 年 6 月 6 日風雨無阻施放初夏海上煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海初夏海上煙火大會",
+          "startDate": "2027-06-06",
+          "endDate": "2027-06-06",
+          "note": "於熱海灣施放 20 分鐘海上煙火（20:20–20:40），風雨無阻舉行。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨日陽台私人露天風呂靜養",
+          "scope": "on-property",
+          "detail": "於有頂私人露天溫泉中，靜聽梅雨淅瀝灑落相模灣。"
+        },
+        {
+          "title": "MOA 美術館雨日室內藝文巡禮",
+          "scope": "nearby-cultural",
+          "detail": "車程 5 分鐘即可在室內細賞日本國寶藝術與璀璨萬花筒穹頂。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，極適合以親民淡季房價入住高樓層海景套房。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "高溫潮濕（23至30°C，降雨偏高）使日間山坡步行略顯悶熱，但 7 月 19 與 25 日兩場盛夏煙火帶來熱鬧海岸氛圍。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "熱海陽光海灘開放夏季戲水，熱海灣則於 2027 年 7 月 19 日與 25 日（20:15起）盛大施放長達 25 分鐘的夏季海上煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海夏季海上煙火大會",
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-19",
+          "note": "海之日國定假日 25 分鐘熱海灣海上煙火秀（20:15–20:40）。"
+        },
+        {
+          "title": "熱海夏季海上煙火大會",
+          "startDate": "2027-07-25",
+          "endDate": "2027-07-25",
+          "note": "25 分鐘盛夏熱海灣海上煙火秀（20:15–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「六つ喜」盛夏沁涼懷石晚宴",
+          "scope": "on-property",
+          "detail": "以伊豆夏季鮮魚、冰鎮高湯與清爽靜岡白酒消暑解熱。"
+        },
+        {
+          "title": "熱海夏季海上煙火之夜",
+          "scope": "nearby-cultural",
+          "detail": "於 7 月 19 或 25 日前往熱海灣，親睹壓軸震撼的大空中尼加拉瓜瀑布煙火。"
+        }
+      ],
+      "insiderTip": "七月黃昏後請關閉陽台紗門，避免海岸昆蟲飛入套房。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "酷暑高溫（24至31°C，降雨偏高）、海灘旺季人潮與颱風風險降低日間舒適度，惟八月共有四場盛大海上煙火。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "2027 年 8 月熱海灣共舉辦四場夏季海上煙火（8月5日、15日、18日、24日），而伊豆山靜謐山坡恰好讓賓客遠離市區海灘的喧囂。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海夏季海上煙火大會（8月5日、15日）",
+          "startDate": "2027-08-05",
+          "endDate": "2027-08-15",
+          "note": "8 月 5 日與 15 日於熱海灣施放 25 分鐘盛夏煙火（20:15–20:40）。"
+        },
+        {
+          "title": "熱海夏季海上煙火大會（8月18日、24日）",
+          "startDate": "2027-08-18",
+          "endDate": "2027-08-24",
+          "note": "8 月 18 日與 24 日於熱海灣施放 25 分鐘盛夏煙火（20:15–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "深夜陽台私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "待入夜海風吹散伊豆山暑氣後，於星光下享受清涼愜意的泡湯時光。"
+        },
+        {
+          "title": "酒廊免費冰鎮精釀啤酒與點心",
+          "scope": "on-property",
+          "detail": "於冷氣酒廊俯瞰相模灣，悠閒享用冰涼在地飲品與茶點。"
+        }
+      ],
+      "insiderTip": "八月強烈建議搭乘新幹線前往熱海站，完美避開伊豆海岸嚴重的夏季公路塞車。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "颱風旺季帶來較高降雨風險與餘暑（20至27°C，降雨偏高），惟 9 月 20 日秋季煙火與初秋菜單增添魅力。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "「六つ喜」推出秋季限定菜單，融入柚子味噌、鮟鱇魚肝與銀杏果等秋味；熱海灣亦於 2027 年 9 月 20 日施放秋季海上煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海秋季海上煙火大會",
+          "startDate": "2027-09-20",
+          "endDate": "2027-09-20",
+          "note": "敬老之日國定假日 20 分鐘熱海灣海上煙火（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「六つ喜」初秋伊豆山懷石",
+          "scope": "on-property",
+          "detail": "品嚐石塚料理長以山海秋收打造的秋季限定懷石饗宴。"
+        },
+        {
+          "title": "起雲閣大正名邸雨日參觀",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘即可在室內細賞 1919 年落成的熱海經典大正建築名邸。"
+        }
+      ],
+      "insiderTip": "出發前 48 小時請留意颱風預報，強風豪雨期間東海道新幹線班次可能彈性調整。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的晴朗海岸秋日（15至22°C，降雨適中）結合「六つ喜」秋季美食巔峰、兩場十月煙火與理想泡湯氣溫。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "舒爽的 20°C 暖陽、「六つ喜」秋季巔峰菜單，加上 2027 年 10 月 3 日與 24 日兩場熱海海上煙火，使十月成為最迷人的海岸月份。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海秋季海上煙火大會（10月3日）",
+          "startDate": "2027-10-03",
+          "endDate": "2027-10-03",
+          "note": "20 分鐘秋夜熱海灣海上煙火秀（20:20–20:40）。"
+        },
+        {
+          "title": "熱海秋季海上煙火大會（10月24日）",
+          "startDate": "2027-10-24",
+          "endDate": "2027-10-24",
+          "note": "20 分鐘秋夜熱海灣海上煙火秀（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "「六つ喜」深秋懷石與清酒佐餐",
+          "scope": "on-property",
+          "detail": "俯瞰相模灣暮色，細品秋季鮮魚與山珍交織的精緻懷石。"
+        },
+        {
+          "title": "十月海上煙火與暮色陽台泡湯",
+          "scope": "nearby-cultural",
+          "detail": "欣賞 10 月 3 或 24 日的秋夜煙火後，回到房內享受熱氣騰騰的私人露天風呂。"
+        }
+      ],
+      "insiderTip": "十月完美兼顧溫潤露天泡湯、璀璨煙火與清幽山坡散步，堪稱全年最佳平衡點。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至18°C，降雨偏低）展現熱海梅園壓軸火紅楓葉、11 月 7 日煙火與澄澈相模灣全景。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "熱海梅園 380 株楓樹於十一月中下旬轉為耀眼火紅（被譽為全日本最晚轉紅的紅葉名所），並搭配 2027 年 11 月 7 日的熱海海上煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海秋季海上煙火大會",
+          "startDate": "2027-11-07",
+          "endDate": "2027-11-07",
+          "note": "20 分鐘清冽秋夜熱海灣海上煙火秀（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "熱海梅園紅葉祭夜間點燈散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步於 380 株夜間點燈的火紅楓樹下，感受熱海獨有的晚秋風情。"
+        },
+        {
+          "title": "晨曦無邊際展望大浴場泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣氤氳的露天溫泉中，迎接朝陽自澄澈相模灣海平面升起。"
+        }
+      ],
+      "insiderTip": "十一月中下旬住宿請提前 3 個月預訂，一次捕捉熱海紅葉祭與「六つ喜」季節換菜單。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽晴朗的冬日（6至14°C，降雨偏低）迎來 2026 年 12 月 25 日聖誕夜特別海上煙火與館內「聖誕月夜住宿方案」。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "熱海灣於 2026 年 12 月 25 日（20:20至20:40）施放浪漫聖誕夜特別海上煙火，館內亦推出 2026 限定「聖誕月夜住宿方案」搭配「六つ喜」節慶懷石。",
+      "oneTimeEvents": [
+        {
+          "title": "熱海聖誕夜特別海上煙火大會",
+          "startDate": "2027-12-25",
+          "endDate": "2027-12-25",
+          "note": "12 月 25 日聖誕夜限定 20 分鐘熱海灣海上煙火秀（20:20–20:40）。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "聖誕月夜方案與節慶懷石晚宴",
+          "scope": "on-property",
+          "detail": "以相模灣冬季珍饈與陽台私人露天風呂歡度溫馨十二月。"
+        },
+        {
+          "title": "熱海灣聖誕夜煙火鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "於 12 月 25 日澄澈冬夜星空下，欣賞璀璨煙火綻放海面。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬相模灣視野極為清晰且房價平緩，能避開 12 月 25 日至 1 月 3 日的節慶高價。"
+    }
+  }
+}

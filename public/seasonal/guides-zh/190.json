@@ -1,0 +1,567 @@
+{
+  "hotelId": 190,
+  "hotelName": "Park Hyatt Siem Reap",
+  "city": "Siem Reap",
+  "country": "Cambodia",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "avoidMonths": [],
+  "annualOverview": "由設計鬼才Bill Bensley圍繞百年神聖老榕樹中庭傾心重塑，榮獲米其林二星鑰的暹粒柏悅酒店（Park Hyatt Siem Reap）完美融合吳哥現代美學與市中心漫步便利性。館內擁有鹽水潟湖與標準泳道雙泳池、The Dining Room每晚現場阿普莎拉古典舞與博卡托武術演出、The Glasshouse法式玻璃屋甜點坊，步行即可抵達坎達村設計街區、百年波寺與法爾高棉馬戲團。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "ratingReason": "清晨19°C微涼乾爽、午後31°C晴空萬里，是全年探索吳哥古蹟群與叢林石窟的最佳黃金月分。",
+      "seasonalHighlights": "一月迎來暹粒全年最清朗乾爽的氣息：黎明薄霧輕繞吳哥窟五座蓮花塔，低濕度讓攀登巴肯山或漫遊聖劍寺青苔長廊格外從容。毗鄰坎達村（Kandal Village）文創選物街與法爾高棉馬戲團，設計大師Bill Bensley打造的柏悅中庭每晚都在百年神聖老榕樹下化作燈影搖曳的文化舞台。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥古蹟冬日澄澈曙光季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "冬日低斜金光勾勒巴戎寺216張高棉微笑與女王宮粉紅砂岩精雕的立體層次。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "百年老榕樹中庭高棉古典舞與博卡托武術晚宴",
+          "scope": "on-property",
+          "detail": "於The Dining Room品嚐精緻高棉品味菜單，同步欣賞百年榕樹下點亮夜色的阿普莎拉舞與古武術。"
+        },
+        {
+          "title": "法爾高棉當代馬戲團（Phare）前排貴賓席",
+          "scope": "concierge-access",
+          "detail": "欣賞馬德望藝術學校畢業生融合高難度特技、現場搖滾民樂與高棉故事的震撼演出。"
+        },
+        {
+          "title": "吳哥日出歸來漫步坎達村（Kandal Village）設計街區",
+          "scope": "nearby-cultural",
+          "detail": "距酒店僅兩街口，輕鬆探索柬埔寨當代陶藝、貢布胡椒選物店與精品手沖咖啡館。"
+        }
+      ],
+      "insiderTip": "一月旺季推薦預訂一樓附私人高牆庭園泳池的泳池套房，位處暹粒核心地段卻能享有極致靜謐。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "ratingReason": "晴朗乾爽（21至33°C），適逢滿月萬佛節（Meak Bochea）吳哥古寺燭光繞行祈福。",
+      "seasonalHighlights": "二月幾乎零降雨，金色乾季光影灑滿高棉帝國砂岩神殿。萬佛節（Meak Bochea）滿月夜裡，僧眾與信徒手持蓮花與線香於暹粒佛寺繞行祈福，氛圍莊嚴動人。柏悅絕佳市中心位置讓二月夜晚從容寫意：步行即可造訪波寺（Wat Bo）萬佛節燭光巡禮，歸來於The Living Room銀絲典雅酒廊小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "高棉萬佛節（Meak Bochea）古寺燭光繞佛",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "滿月之夜於波寺（Wat Bo）與吳哥園區佛寺舉行莊嚴誦經與持燭巡禮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行造訪百年波寺（Wat Bo）萬佛節燭光夜",
+          "scope": "nearby-cultural",
+          "detail": "步行十分鐘跨河至暹粒最古老佛寺之一，在滿月燭影中細賞19世紀《羅摩衍那》彩繪壁畫。"
+        },
+        {
+          "title": "The Glasshouse法式玻璃屋午茶與手工義式冰淇淋",
+          "scope": "on-property",
+          "detail": "午後33°C暖陽下退入採光玻璃屋，品味棕櫚糖馬卡龍、法柬甜點與熱帶水果雪酪。"
+        },
+        {
+          "title": "禮賓專人引領大吳哥秘門單車深度導覽",
+          "scope": "concierge-access",
+          "detail": "深入鮮有團客踏足的死亡之門與林間小徑，聆聽高棉帝國鮮活史話。"
+        }
+      ],
+      "insiderTip": "入住時記得請禮賓部優先保留中庭百年榕樹前排餐席，二月旺季夜間阿普莎拉古典舞表演時段往往一座難求。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "extreme-heat"
+      ],
+      "ratingReason": "午後雖漸升至35°C乾熱，卻迎來全年僅兩次的天文奇景——3月21日春分日出精準升起於吳哥窟中央主塔正上方。",
+      "seasonalHighlights": "每年僅有兩次能親見蘇利耶跋摩二世的千年天文奇蹟：3月21日春分破曉，太陽精準升起於吳哥窟中央主塔尖頂正中並倒映於蓮花池。建議把握清晨至上午10點探寺，午後退回清涼庭院歇息。拍完三月春分吳哥日出懸塔後，柏悅兩座風格迥異的泳池——綠蔭黑石鹽水潟湖池與樓上標準泳道池——瞬間洗去熱浪。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥窟春分日出懸塔天文奇觀",
+          "startDate": "2027-03-20",
+          "endDate": "2027-03-22",
+          "note": "清晨約6:05朝陽精準落於中央蓮花塔正上方，重現千年高棉宇宙觀建築奇蹟。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "春分日出專車與The Glasshouse手工早餐盒",
+          "scope": "concierge-access",
+          "detail": "清晨4:45攜帶現烤法式糕點與冰萃咖啡出發，從容見證3月21日春分懸塔奇景。"
+        },
+        {
+          "title": "雙泳池消暑與檀香黃瓜冰涼水療",
+          "scope": "on-property",
+          "detail": "於雞蛋花環繞的鹽水潟湖池暢泳後，轉往水療中心以清涼檀香黃瓜敷體降溫。"
+        },
+        {
+          "title": "禮賓代訂Cuisine Wat Damnak等暹粒頂級高棉名廚餐廳",
+          "scope": "concierge-access",
+          "detail": "由柏悅禮賓團隊搶先預約暹粒最具代表性的現代高棉創意料理餐廳席次。"
+        }
+      ],
+      "insiderTip": "三月正午炎熱，推薦升等挑高寬敞的柏悅行政套房，於滿室高棉當代藝術與深浸浴缸中享受慵懶午休。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 36,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "ratingReason": "雖為全年最高溫（36°C），但柬埔寨新年吳哥宋干節（Angkor Sankranta，4月14至16日）將吳哥草坪化作全國最歡騰的傳統文化盛典。",
+      "seasonalHighlights": "四月中旬迎來柬埔寨新年（Chaul Chnam Thmey），吳哥宋干節於吳哥窟與巴戎寺周邊熱鬧登場，傳統高棉古武術博卡托（Kun Bokator）、民俗遊戲、巨型手作燈籠與星空阿普莎拉舞演點亮古都。四月歡騰的吳哥宋干節期間，坐落市中心的柏悅讓您步行即融入暹粒河畔新年慶典，亦能隨時步回清涼藝術空間。",
+      "oneTimeEvents": [
+        {
+          "title": "柬埔寨新年吳哥宋干節（Angkor Sankranta）",
+          "startDate": "2027-04-14",
+          "endDate": "2027-04-16",
+          "note": "吳哥遺址盛大舉行三天傳統高棉民俗遊戲、古武術表演、祈福沙山與夜間古典舞展演。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行探訪普倫拉特寺（Wat Preah Prom Rath）新年祈福沙塔",
+          "scope": "nearby-cultural",
+          "detail": "步行五分鐘至暹粒河畔古寺，觀摩高棉家庭堆砌香花沙塔並向長輩灑水致福。"
+        },
+        {
+          "title": "The Dining Room柬埔寨新年節慶品味菜單",
+          "scope": "on-property",
+          "detail": "品嚐貢布鮮蟹咖哩、青芒果沙拉與冰鎮香茅特調，慶賀高棉新歲。"
+        },
+        {
+          "title": "午後避暑造訪吳哥國家博物館千佛廊",
+          "scope": "nearby-cultural",
+          "detail": "車程五分鐘即可步入涼爽展館，細賞千尊古佛與吳哥原件砂岩門楣真跡。"
+        }
+      ],
+      "insiderTip": "4月14至16日暹粒河畔與酒吧街洋溢歡樂潑水祝福，步出酒店大門建議為相機手機做好防水措施。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "ratingReason": "初降陣雨降溫洗塵、遊客銳減，御耕節與衛塞節展現最真摯的高棉民間信仰。",
+      "seasonalHighlights": "五月午後陣雨一掃四月酷暑，塔普倫寺巨樹盤根重綻青翠苔痕、大吳哥護城河水波粼粼。觀光團大幅減少，讓旅人能於衛塞節滿月祈福季從容漫步千年石廊。五月人潮退場讓暹粒化身為藝術與美食愛好者的秘境天堂：清晨從容探訪古寺，午後伴隨細雨在Bill Bensley美學空間細品調酒與午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥衛塞節（Visak Bochea）滿月法會",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-20",
+          "note": "暹粒在地家庭齊聚佛寺供僧與點燈祈福，展現純樸虔誠的高棉佛教日常。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "淡季獨享班提色瑪寺（Banteay Samre）與東梅奔寺",
+          "scope": "concierge-access",
+          "detail": "在雨後初晴的柔光中細賞修復精美的砂岩古剎，享有幾近包場的攝影視角。"
+        },
+        {
+          "title": "拜訪高棉藝術大師Lim Muy Theam私人花園美術館",
+          "scope": "concierge-access",
+          "detail": "造訪暹粒最具代表性的當代藝術家故居工坊，欣賞漆藝佛像、油畫與傳統工藝復興。"
+        },
+        {
+          "title": "The Living Room高棉草本工藝調酒夜",
+          "scope": "on-property",
+          "detail": "在Bill Bensley打造的銀箔藝術沙龍內，細品貢布胡椒馬丁尼與羅望子琴酒特調。"
+        }
+      ],
+      "insiderTip": "五月為柏悅超高 CP 值檔期，凱悅天地會員經常能順利升等俯瞰百年老榕樹中庭的柏悅套房。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "ratingReason": "綠季初期絕美光景：塔普倫寺與崩密列覆滿絲絨青苔、護城河倒映湛藍雲影，幾乎包場漫遊千年神殿。",
+      "seasonalHighlights": "六月是攝影師與重訪行家私藏的吳哥秘季。每天午後短暫一小時左右的陣雨，令乾燥砂岩轉為潤澤深赭色並鑲嵌翡翠苔蘚，塔普倫寺與崩密列重現十九世紀探險手繪般的神秘魔力。六月絲絨般翠綠青苔令吳哥叢林寺廟美得如詩如畫，柏悅的市中心優勢更讓您能在驟雨空檔輕鬆穿梭藝廊與特色小館。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥綠季青苔與護城河鏡面最佳攝影窗",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "新雨滋潤浮雕石壁、蓮花池水位飽滿，且全園區幾乎免排隊。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "晨光七點直擊青苔滿溢的塔普倫寺與塔遜寺",
+          "scope": "concierge-access",
+          "detail": "捕捉雨季清晨七點斜陽灑落巨樹盤根與翡翠苔痕的絕美光影。"
+        },
+        {
+          "title": "探訪柬埔寨文創市集與Satcha當代工藝聚落",
+          "scope": "nearby-cultural",
+          "detail": "走進綠意亭閣與年輕高棉織藝、石雕與銀器匠人交流，發掘精緻設計選物。"
+        },
+        {
+          "title": "吳哥石殿風格水療中心高棉四手舒壓按摩",
+          "scope": "on-property",
+          "detail": "在以吳哥古剎為靈感的燭光水療室內，徹底釋放健行疲勞與夏日濕氣。"
+        }
+      ],
+      "insiderTip": "建議上午6:30至11:30完成古寺行程，中午享用精緻午宴，午後三點左右的短暫陣雨正好留給鹽水潟湖泳池與水療。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "荔枝山（Phnom Kulen）瀑布水量充沛、叢林濃綠，上午多為晴朗空檔且遊客稀疏。",
+      "seasonalHighlights": "七月豐沛雨水令高棉帝國發源地荔枝山瀑布奔騰如練，河床千年水底浮雕（Kbal Spean）清泉潺潺。清晨依舊明亮適合單車穿梭翠綠稻田與外圈秘境古寺，午後雷雨正好回館享受水療。七月生機盎然，柏悅將奔騰壯麗的荔枝山雨季瀑布與大門外蓬勃發展的暹粒當代美食、藝廊夜色無縫串聯。",
+      "oneTimeEvents": [
+        {
+          "title": "高棉入夏節（Chol Vassa）古寺結夏安居法會",
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-19",
+          "note": "暹粒各大佛寺敬獻巨型蠟燭並誦經祈福，展開僧侶三個月雨季閉關研習。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "聖山荔枝山（Phnom Kulen）雙層瀑布與巨型臥佛之旅",
+          "scope": "concierge-access",
+          "detail": "趁七月水量充沛登上高棉聖山，飽覽壯觀雙層飛瀑並參拜巨岩雕鑿的百年臥佛。"
+        },
+        {
+          "title": "探訪APOPO英雄掃雷鼠保育教育中心",
+          "scope": "nearby-cultural",
+          "detail": "認識聰敏的非洲巨頰囊鼠如何協助柬埔寨安全清除地雷，是極具意義與啟發的日間行程。"
+        },
+        {
+          "title": "主廚團隊引領暹粒高棉街頭美食與夜市尋味",
+          "scope": "concierge-access",
+          "detail": "深入在地食肆品嚐炭烤牛肉串、高棉咖哩米粉（Nom Banh Chok）與現烤棕櫚糖點心。"
+        }
+      ],
+      "insiderTip": "推薦上午深入荔枝山，晚間回到The Living Room聆聽每日現場演奏的高棉傳統樂音，淡季亦絲毫不減儀式感。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "ratingReason": "洞里薩湖開始奇蹟般倒流漲水，淹沒空邦魯水上紅樹林，開啟乘木船穿越淹水森林的魔幻水鄉巡航。",
+      "seasonalHighlights": "八月見證地球罕見的水文奇蹟——湄公河水倒灌入洞里薩湖，湖面擴張數倍並使空邦魯高腳屋村落漂浮於鏡面淹水紅樹林之上。上午乘木船穿行水中樹冠，午後雨歇後造訪雨潤的粉紅砂岩女王宮。八月洞里薩湖高水位敞開空邦魯水上紅樹林航道，返城後則於柏悅雨夜燈影中庭享受慢活美學。",
+      "oneTimeEvents": [
+        {
+          "title": "洞里薩湖淹水紅樹林高水位行舟季展開",
+          "startDate": "2027-08-10",
+          "endDate": "2027-08-31",
+          "note": "湖水倒灌淹沒紅樹林根系，輕舟可靜靜滑行於水林樹冠之間，宛如水上秘境。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "空邦魯高腳屋與淹水紅樹林輕舟獨木體驗",
+          "scope": "concierge-access",
+          "detail": "乘手划小舟靜靜穿行於半淹沒的紅樹林枝枒之間，黃昏時分欣賞洞里薩湖壯闊日落。"
+        },
+        {
+          "title": "蒙多基里單一產區高棉手工巧克力與咖啡品鑑",
+          "scope": "nearby-cultural",
+          "detail": "雨天走入波寺區精品可可工坊，發掘柬埔寨高原單品可可豆製成的獲獎黑巧克力。"
+        },
+        {
+          "title": "行政主廚帶路Phsar Leu大市場採買與高棉廚藝課",
+          "scope": "on-property",
+          "detail": "走訪在地人日常的Phsar Leu傳統市場挑選鮮嫩蓮莖與野生香草，親手烹調三道經典高棉菜。"
+        }
+      ],
+      "insiderTip": "造訪空邦魯木造碼頭建議穿著快乾亞麻服飾與防滑涼鞋，柏悅禮賓部貼心提供免費雨傘與防水袋。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "ratingReason": "雖逢降雨高峰，卻擁有兩大年度奇景：9月22日秋分日出懸於吳哥主塔正中，以及柬埔寨最感人的亡人節（Pchum Ben）。",
+      "seasonalHighlights": "九月承載柬埔寨最深厚的信仰溫度。長達十五天的亡人節（Pchum Ben）期間，居民於凌晨四點齊聚微光佛寺拋撒糯米芝麻球（Bay Ben）布施先靈；9月22日前後更再現秋分朝陽精準昇起於吳哥主塔之上的天文奇觀。九月莊嚴感人的亡人節祈福與秋分吳哥日出交織，柏悅讓您身處城市核心近距離感受最真摯的高棉家族文化。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥窟秋分日出懸塔天文奇景",
+          "startDate": "2027-09-21",
+          "endDate": "2027-09-23",
+          "note": "全年第二次朝陽精準落於中央主塔尖頂正中，配以豐沛蓮池鏡面倒影氣勢非凡。"
+        },
+        {
+          "title": "高棉亡人節（Pchum Ben）清晨祭祖大典",
+          "startDate": "2027-09-29",
+          "endDate": "2027-10-01",
+          "note": "柬埔寨最深情莊嚴的傳統節日，黎明佛寺迴盪巴利文誦經與祈福供養。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "秋分清晨吳哥窟蓮池日出懸塔專車導覽",
+          "scope": "concierge-access",
+          "detail": "捕捉9月22日前後朝陽精準落於中央主塔尖頂與滿盈蓮池倒影的絕美對稱構圖。"
+        },
+        {
+          "title": "步行走訪丹納寺與波寺亡人節清晨供僧儀式",
+          "scope": "nearby-cultural",
+          "detail": "見證身著純白素衣的在地老少虔誠獻上糯米供品，體會高棉深厚的家族敬祖傳統。"
+        },
+        {
+          "title": "午後雨聲伴隨香茅薑黃熱草藥球水療",
+          "scope": "on-property",
+          "detail": "於驟雨午後以溫熱香茅薑黃草藥球與茉莉精油舒緩身心，盡享靜謐療癒。"
+        }
+      ],
+      "insiderTip": "亡人節三天核心假期部分獨立餐廳會休假，入住前可先請柏悅禮賓部確認營業名單並安排訂位。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "ratingReason": "十月下旬降雨急遽減少，吳哥護城河碧波滿盈、洞里薩湖處於全年最壯闊水位，郊野稻田翠綠欲滴。",
+      "seasonalHighlights": "十月銜接綠季豐沛與乾季序曲。洞里薩湖達到全年最深水位，最適合深入普雷托鳥類保護區水上樹冠觀賞鵜鶘與彩鸛群飛；吳哥各大古水池（Baray）亦蓄滿明鏡碧水。十月降雨漸歇，柏悅完美串聯洞里薩湖高水位賞鳥巡航，以及夜晚煥發活力的暹粒河濱文青步道。",
+      "oneTimeEvents": [
+        {
+          "title": "洞里薩湖普雷托生態保護區高水位觀鳥季",
+          "startDate": "2027-10-05",
+          "endDate": "2027-10-31",
+          "note": "湖水滿盈打通林間航道，可乘船深入東南亞最重要瀕危水鳥棲息地。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十月高水位普雷托水上保護區瀕危水鳥巡禮",
+          "scope": "concierge-access",
+          "detail": "把握全年最佳湖水深度乘船深入淹水森林，近距離觀賞珍稀彩鸛、大禿鸛與鵜鶘群落。"
+        },
+        {
+          "title": "變身塔（Pre Rup）十世紀紅磚金字塔夕陽奇光",
+          "scope": "nearby-cultural",
+          "detail": "趁十月放晴攀登紅土磚塔，看夕陽將整座千年神廟染成熾熱琥珀紅。"
+        },
+        {
+          "title": "漫步坎達村與Miss Wong復古雞尾酒吧夜未眠",
+          "scope": "nearby-cultural",
+          "detail": "距酒店僅數分鐘步程，暢享暹粒最具格調的手工琴酒酒吧與1930年代復古酒館。"
+        }
+      ],
+      "insiderTip": "十月下旬夜空澄澈放晴、遊人又明顯少於十一月，是兼顧明鏡倒影與從容步調的黃金平季。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "乾爽東北季風降臨（22至31°C），叢林猶保雨後翠綠，暹粒河更迎來熱鬧非凡的送水節（Bon Om Touk）龍舟競渡。",
+      "seasonalHighlights": "十一月公認為暹粒綜合條件最無可挑剔的月份：天氣轉為乾爽晴朗，古寺護城河與叢林卻仍保留雨後最飽滿的翠綠生機。滿月送水節（Bon Om Touk）期間，暹粒河上演鑼鼓喧天的彩繪龍舟賽與拜月品嚐新米扁米（Ambok）習俗。十一月暹粒河送水節龍舟盛會就在柏悅門外數分鐘步程處沸騰上演，搭配乾爽清涼的吳哥晨光與中庭燈影晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "暹粒河送水節（Bon Om Touk）龍舟賽與拜月慶典",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-15",
+          "note": "慶祝洞里薩湖河水轉向回流，暹粒河畔龍舟競渡、彩燈遊船與滿月品嚐香烤新米扁米。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行五分鐘直擊暹粒河送水節龍舟競渡",
+          "scope": "nearby-cultural",
+          "detail": "出門即置身鑼鼓喧天的彩繪木舟賽事與夜間水上彩燈花船盛典。"
+        },
+        {
+          "title": "雨後翠綠季私人直升機俯瞰吳哥窟與護城河",
+          "scope": "concierge-access",
+          "detail": "趁十一月晴朗能見度凌空俯瞰雨後最濃綠的叢林神殿與壯闊護城河幾何奇景。"
+        },
+        {
+          "title": "百年榕樹中庭新米秋收高棉晚宴與扁米甜點",
+          "scope": "on-property",
+          "detail": "在滿樹華燈下品嚐高棉秋收季節饗宴與傳統拜月香烤扁米（Ambok）。"
+        }
+      ],
+      "insiderTip": "送水節三天下午四點後河畔多實施徒步管制，下榻市中心柏悅正好能輕鬆步行往返賽道，毫無塞車困擾。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "ratingReason": "涼爽宜人（20至30°C）、日出晴朗無雲，迎來吳哥窟國際半程馬拉松與星空高棉古典歲末饗宴。",
+      "seasonalHighlights": "十二月以全年最涼爽透徹的晨曦迎接歲末歡慶。月初來自七十餘國的跑者在晨曦中奔馳於吳哥窟、巴戎寺與塔普倫寺間參與吳哥國際半馬，吳哥國際攝影節亦於全城庭園展開免費星空投影展覽。十二月讓柏悅成為暹粒冬日文化心臟：信步即達吳哥攝影節展館、清涼馬拉松起點與中庭星夜節慶晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "吳哥窟國際半程馬拉松（古蹟日出賽道）",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-05",
+          "note": "慈善公益賽事，破曉時分奔馳於吳哥窟護城河、巴戎寺與塔普倫寺千年石道之間。"
+        },
+        {
+          "title": "吳哥國際攝影節星空露天投影展",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-13",
+          "note": "東南亞歷史最悠久的攝影盛會，於暹粒多處戶外庭園舉辦夜間免費影像放映與展覽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "吳哥窟國際半程馬拉松清晨能量補給與賽後腿部水療",
+          "scope": "nearby-cultural",
+          "detail": "酒店貼心備妥清晨4:30能量早餐與專車接駁，完賽歸來即享深層高棉足腿放鬆療程。"
+        },
+        {
+          "title": "漫步造訪吳哥國際攝影節河畔星空投影展",
+          "scope": "nearby-cultural",
+          "detail": "於20°C涼爽夜色中步行參觀亞洲紀實攝影展覽與戶外放映會。"
+        },
+        {
+          "title": "百年榕樹中庭歲末香檳晚宴與阿普莎拉古典舞秀",
+          "scope": "on-property",
+          "detail": "在Bill Bensley美學中庭舉杯共迎新年，細品現代高棉佳餚與華麗宮廷舞劇。"
+        }
+      ],
+      "insiderTip": "十二月半馬週末與聖誕跨年檔期極為熱門，建議提前4至6個月預訂；喜愛中庭樂音氛圍可指定面向百年榕樹的高樓層套房。"
+    }
+  }
+}

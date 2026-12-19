@@ -1,0 +1,585 @@
+{
+  "hotelId": 345,
+  "hotelName": "金普頓大安酒店 (Kimpton Da An Taipei)",
+  "city": "台北",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隱身捷運忠孝復興站旁靜謐巷弄、榮獲米其林一星鑰肯定的金普頓大安酒店，由建築名家如恩設計（Neri&Hu）以白瓷磚、黃銅隔柵與植栽陽台勾勒出台北巷弄的詩意靜奢。旅宿以充滿人情味的特色儀式聞名：每日免費的傍晚品酒社交時光（Evening Social Hour）、全台最真正友善且不限體型免收清潔費的寵物政策、免費借用的荷蘭 Lekker 單車，以及 12 樓坐擁台北 101 景觀與露台的米其林推薦餐廳 The Tavernist。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "冬日微涼霧氣（13°C–19°C）最能襯托大安靜巷美學，傍晚客廳免費紅白酒微醺銜接 12 樓 The Tavernist 探險風冬令饗宴。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "一月細雨為大安區復興南路 27 巷鋪上溫潤詩意，巷弄內獨立咖啡館與選物店透出暖黃微光。踏入如恩設計打造的靜謐客廳，17:30 登場的免費 Evening Social Hour 端出冬日暖酒與台灣小食，12 樓 The Tavernist 則以世界香料演繹台灣冬旬食材。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "17:30 免費 Evening Social Hour 客廳微醺社交時光",
+          "scope": "on-property",
+          "detail": "每日傍晚於如恩設計木質書牆客廳免費品飲精選紅白酒、台灣風土特調與在地小點，與各國設計旅人及毛孩自在寒暄。"
+        },
+        {
+          "title": "12 樓米其林推薦 The Tavernist 冬季探險風品味菜單",
+          "scope": "on-property",
+          "detail": "在銅弧天花與摩登光影間，細品以全球香料手法重新詮釋台灣冬季根莖、牧場肉品與草本醬汁的創意料理。"
+        },
+        {
+          "title": "東區 181 巷獨立選物與大稻埕迪化街年貨大街巡禮",
+          "scope": "nearby-cultural",
+          "detail": "出門漫步東區設計師小店與手沖咖啡館，午後搭捷運板南線 12 分鐘直抵大稻埕感受熱鬧年貨香氣。"
+        }
+      ],
+      "insiderTip": "強烈建議指定 8 至 11 樓「陽台房」——即便一月微涼，清晨端著大廳免費現煮咖啡走上私密植栽陽台，俯瞰靜謐大安巷弄甦醒的日常格外療癒。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "冬末氣溫舒緩（14°C–20°C），靜巷離塵不離城，步行 3 分鐘搭捷運即暢遊台北國際書展、台北燈節與大安森林公園早櫻。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月讓台北東區掛起新春喜氣，而退居靜巷一隅的金普頓大安始終保有住宅般的安靜優雅。步行 3 分鐘抵捷運忠孝復興站，輕鬆串聯台北國際書展（2027 年 2 月 16–21 日）、華山冬季特展與大安森林公園初綻春櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節與台北燈節",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "大安巷弄春節氣氛溫馨寧靜，多數質感餐酒館於除夕短休後大年初二即熱鬧復業。"
+        },
+        {
+          "title": "台北國際書展與平溪天燈節",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-27",
+          "note": "書展於 2 月 16–21 日世貿一館登場；平溪天燈夜於 2 月 20 與 27 日點亮山谷。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "客廳晨間免費台灣手沖咖啡與傳統糕點喚醒儀式",
+          "scope": "on-property",
+          "detail": "微霧二月早晨先在大廳享用免費在地烘焙手沖咖啡、熱茶與台灣古早味點心，再神清氣爽出發逛書展。"
+        },
+        {
+          "title": "平溪天燈節與九份老茶樓私密專車夜遊",
+          "scope": "concierge-access",
+          "detail": "請金普頓在地達人安排專車來回平溪見證天燈冉冉升空，返館後正好銜接 The Tavernist 深夜調酒。"
+        },
+        {
+          "title": "華山 1914 文創園區冬季藝術特展（捷運僅兩站）",
+          "scope": "nearby-cultural",
+          "detail": "搭板南線兩站抵忠孝新生站，在百年酒廠紅磚倉庫間欣賞插畫大展、光點華山藝術電影與小酒館。"
+        }
+      ],
+      "insiderTip": "農曆大年初一至初二是台北車流最稀少的奇幻時刻——向大廳免費借用荷蘭 Lekker 單車，獨享平日熙攘的仁愛路林蔭大道。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "春意和暖明朗（16°C–23°C），12 樓 The Tavernist 戶外空中花園露台重回黃金時光，更適合騎單車漫遊仁愛路與大安杜鵑花季。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "三月讓大安區綻放滿城春色：台北杜鵑花季以逾二十萬株粉白杜鵑染亮大安森林公園與台大椰林大道，而和煦夕陽也讓 12 樓 The Tavernist 植栽露台重新成為台北最迷人的露天微醺花園，正對台北 101 暮色。",
+      "oneTimeEvents": [
+        {
+          "title": "台北杜鵑花季（大安森林公園與城南）",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "騎乘飯店免費單車約 10 分鐘即達大安森林公園滿園杜鵑與春季花海。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "免費 Lekker 單車慢騎仁愛路林蔭與大安森林公園賞花",
+          "scope": "on-property",
+          "detail": "跨上飯店免費提供的荷蘭單車沿仁愛路濃密榕樹綠廊前行，直抵大安森林公園杜鵑花坡與週末建國花市。"
+        },
+        {
+          "title": "12 樓 The Tavernist 空中露台黃金時刻草本調酒",
+          "scope": "on-property",
+          "detail": "在綠植環繞的高樓露天雅座欣賞春陽染金台北 101，啜飲融合台灣原生香草的創意調酒。"
+        },
+        {
+          "title": "建國假日花市與玉市週末尋寶漫步",
+          "scope": "nearby-cultural",
+          "detail": "週六或週日上午步行 8 分鐘至建國高架橋下，沉浸於蘭花幽香、台灣盆景職人攤位與溫潤玉器市集。"
+        }
+      ],
+      "insiderTip": "週六上午 10:30 前走逛建國花市挑選一束鮮切台灣蝴蝶蘭或春枝帶回房內，飯店貼心人員會為您備妥極簡陶藝花器點綴如恩客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "暖春舒爽怡人（19°C–26°C），大安森林公園都會野生賞螢季稀世登場，搭配青田街老屋品茗與 12 樓露天晚餐絕配。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月的大安區藏著亞洲都會極為罕見的自然奇蹟：連續三週黃昏，大安森林公園生態復育池畔閃爍點點野生螢光。白天漫步青田街 1930 年代日式教授宿舍群喝春茶，入夜再回到 24°C 微風輕拂的 The Tavernist 空中花園露台共享晚餐。",
+      "oneTimeEvents": [
+        {
+          "title": "大安森林公園都會野生賞螢季",
+          "startDate": "2027-04-10",
+          "endDate": "2027-04-30",
+          "note": "每日 18:45–20:15 生態池畔螢光閃爍，距金普頓大安步行約 12 分鐘或搭車 5 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "青田街日式老屋春茗接力大安森林公園暮色賞螢",
+          "scope": "nearby-cultural",
+          "detail": "午後在青田街檜木老屋細品四月春茶，傍晚步入大安森林公園靜候黃緣螢於睡蓮池畔點點升空。"
+        },
+        {
+          "title": "The Tavernist 12 樓空中花園春季露天晚宴",
+          "scope": "on-property",
+          "detail": "預訂戶外露台席次，在微風中品嚐結合四月綠竹筍、台灣沿岸鮮魚與奔放香料釉汁的春日佳餚。"
+        },
+        {
+          "title": "客房專屬瑜珈墊晨間私密陽台伸展",
+          "scope": "on-property",
+          "detail": "攤開每間客房衣櫃內皆配備的質感瑜珈墊，伴隨四月暖陽在私密陽台或 24 小時健身空間舒展身心。"
+        }
+      ],
+      "insiderTip": "四月舒爽氣溫最受攜寵旅人青睞——大安森林公園與 27 巷極適合遛狗，且金普頓免費提供寵物睡墊、食碗、點心且完全不收寵物清潔費。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初夏溫熱夾帶梅雨陣雨（22°C–29°C），台北當代藝博會藏家與建築設計師雲集於此，室內畫廊與東區黑膠喫茶室正迷人。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "五月台北當代藝術博覽會（Taipei Dangdai）登場期間，講究品味的策展人、建築師與藏家紛紛下榻金普頓大安，既可從巷口忠孝復興站搭板南線一車直抵南港展館，遇午後梅雨更能從容鑽進周邊設計畫廊與 The Tavernist 酒吧。",
+      "oneTimeEvents": [
+        {
+          "title": "台北當代藝術博覽會（Taipei Dangdai）",
+          "startDate": "2027-05-07",
+          "endDate": "2027-05-09",
+          "note": "自 27 巷口忠孝復興站搭板南線捷運約 18 分鐘免轉車直達南港展覽館。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大安與仁愛路當代設計畫廊與老件家具雨天散步地圖",
+          "scope": "concierge-access",
+          "detail": "請金普頓達人繪製步行可達的獨立畫廊、北歐老件選品店與藝術書店路線，在細雨中細細品味台北美學。"
+        },
+        {
+          "title": "The Tavernist 藝博會展後微醺特調之夜",
+          "scope": "on-property",
+          "detail": "在銅質拱頂吧檯點一杯烏龍澄清調酒或香料蘭姆酒特調，與來自亞洲各地的藝文創意人暢談交流。"
+        },
+        {
+          "title": "SOGO 復興館地下街與鼎泰豐遮雨尋味",
+          "scope": "nearby-cultural",
+          "detail": "午後突遇梅雨時只需步行 3 分鐘走進 SOGO 復興館 B2 美食街與鼎泰豐大啖小籠包。"
+        }
+      ],
+      "insiderTip": "別忘了體驗金普頓招牌「Forgot It? We've Got It!」備品百寶箱與當季社群通關密語（Secret Password），辦理入住時輕聲說出即可獲得驚喜台灣小禮或飲品招待。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏濕熱且午後雷雨頻繁（25°C–33°C），成為 Computex 科技創辦人避開信義喧囂的靜謐據點，搭配端午龍舟與冰涼夜酌。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "六月伴隨盛夏暑氣與 Computex 國際電腦展、端午節（2027 年 6 月 7–9 日）熱鬧展開。對於渴望在白天展會後逃離信義巨型商務飯店喧囂的創辦人與設計旅人，金普頓大安白瓷簡約的靜巷住宅氛圍無疑是清涼心靈避風港。",
+      "oneTimeEvents": [
+        {
+          "title": "台北國際電腦展（Computex）",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-04",
+          "note": "深獲國際新創創辦人與設計總監青睞的靜奢下榻地，搭捷運往返展場僅約 10–18 分鐘。"
+        },
+        {
+          "title": "台北國際龍舟錦標賽",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "基隆河大佳河濱公園登場的熱血龍舟賽事與端午民俗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "如恩靜謐客廳冰鎮氣泡酒社交時光與建築書架閱讀",
+          "scope": "on-property",
+          "detail": "自 33°C 午後暑氣踏入沁涼白瓷客廳，啜飲冰鎮白酒與草本氣泡特調，翻閱精選設計建築畫冊。"
+        },
+        {
+          "title": "12 樓 The Tavernist 夏日青芒果酸鮮海鮮與金桔特調",
+          "scope": "on-property",
+          "detail": "以清爽青芒果生醃海鮮、炭烤串燒與台灣金桔調酒喚醒夏日食慾。"
+        },
+        {
+          "title": "東區巷弄黑糖芋圓冰與敦南深夜黑膠聆聽酒吧",
+          "scope": "nearby-cultural",
+          "detail": "19:30 暑氣消退後散步品嚐老字號手工粉圓冰，再鑽進敦化南路靜巷的質感音樂酒吧小酌。"
+        }
+      ],
+      "insiderTip": "六月正午酷熱時善用 3 分鐘外的捷運文湖線忠孝復興站，只要 7 分鐘即抵台北松山機場，無縫銜接飛往澎湖或花東的離島小旅行。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "盛夏酷暑高溫（26°C–35°C）與颱風觀測期適合轉入夜行模式：午後靜享質感浴缸與咖啡，入夜逛永康芒果冰與大稻埕週三煙火。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月烈日與西北雨勾勒出台北特有的盛夏節奏，大安區的魅力全面轉移至涼爽黃昏與午夜。正午於如恩設計的石材大浴缸搭配 Atelier Bloem 沐浴備品放鬆消暑，日落後再啟程赴大稻埕週三煙火或永康街大啖正值產季的愛文芒果雪花冰。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節每週三河岸煙火",
+          "startDate": "2027-07-07",
+          "endDate": "2027-07-28",
+          "note": "每週三晚間於大稻埕碼頭上演璀璨煙火秀與河岸貨櫃美食市集。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日落後 12 樓露台台灣精釀啤酒與炭烤下酒小點",
+          "scope": "on-property",
+          "detail": "待 19:30 晚風吹起，坐上 The Tavernist 空中露台大口暢飲冰涼台灣精釀啤酒配辛香串烤。"
+        },
+        {
+          "title": "正午酷暑客房深浴缸泡澡與手沖冰咖啡宅度假",
+          "scope": "on-property",
+          "detail": "避開 35°C 烈陽高峰，在極簡石材衛浴內舒緩身心並享受寧靜午後閱讀與影視時光。"
+        },
+        {
+          "title": "永康街七月完熟愛文芒果冰與風格茶器選品散步",
+          "scope": "nearby-cultural",
+          "detail": "搭車 8 分鐘至永康街品嚐鮮甜堆疊的芒果雪花冰，順遊冷氣沁涼的台灣陶藝與茶葉選物店。"
+        }
+      ],
+      "insiderTip": "金普頓大安館內未設游泳池，七月正午高溫時建議安排步行 6 分鐘的忠泰美術館或故宮等室內藝術行程，將巷弄散步留給涼爽日落後。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "全年高溫高峰且颱風機會較高（26°C–35°C），以七夕浪漫空中晚宴、鄰近忠泰美術館冷氣建築展與大安秘境酒吧最迷人。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月交織著七夕情人節的微醺浪漫與夏末熱浪：步行 6 分鐘即可躲進日本建築師青木淳操刀的忠泰美術館欣賞冷氣建築特展，入夜後則由 12 樓 The Tavernist 七夕限定菜單與仁愛路、大安區隱藏版調酒吧接棒點亮夏夜。",
+      "oneTimeEvents": [
+        {
+          "title": "大稻埕夏日節七夕壓軸音樂煙火",
+          "startDate": "2027-08-08",
+          "endDate": "2027-08-14",
+          "note": "淡水河畔慶祝七夕的年度盛大壓軸煙火夜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12 樓 The Tavernist 七夕燭光套餐與 101 夜色微醺",
+          "scope": "on-property",
+          "detail": "於高空摩登空間細品七夕限定多道式分享饗宴與氣泡酒搭餐，再步出露台凝望台北 101 璀璨夜色。"
+        },
+        {
+          "title": "忠泰美術館當代建築設計特展（步行 6 分鐘）",
+          "scope": "nearby-cultural",
+          "detail": "正午躲進市民大道旁由青木淳設計的純粹美術館，欣賞國際大師建築與城市藝術策展。"
+        },
+        {
+          "title": "大安區秘境威士忌吧與預約制台味餐酒館地圖",
+          "scope": "concierge-access",
+          "detail": "委請飯店在地達人代訂周邊一位難求的大安米其林星級小館與仁愛路隱密 Speakeasy 酒吧。"
+        }
+      ],
+      "insiderTip": "若遇八月颱風來襲取消戶外行程，金普頓溫馨的 1 樓客廳是最有安全感的避風港——暢玩桌遊、微醺 Social Hour，並直接點用 The Tavernist 客房餐飲。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "暑氣漸收（24°C–31°C），12 樓露台中秋炭烤賞月、黃昏單車騎行與大安巷弄手工蛋黃酥尋香讓早秋格外迷人。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "九月為台北帶來清爽早秋晚風，中秋節（2027 年 9 月 15 日）前後大安巷弄名店飄散剛出爐蛋黃酥奶油香氣，12 樓 The Tavernist 空中露台更能仰望明月與台北 101 同框；9 月 28 日清晨則可走訪大龍峒台北孔廟觀禮古韻釋奠大典。",
+      "oneTimeEvents": [
+        {
+          "title": "中秋賞月、文旦柚香與手工蛋黃酥季",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "台灣最具特色的中秋氛圍，12 樓露台無遮蔽月色極適合浪漫微醺。"
+        },
+        {
+          "title": "台北孔廟 9 月 28 日清晨釋奠大典",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "清晨 06:00 登場的明制八佾舞與鐘磬雅樂祭孔大典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12 樓 The Tavernist 中秋炭烤料理與柚香特調望月夜",
+          "scope": "on-property",
+          "detail": "以摩登風格致敬台灣中秋烤肉文化，於空中花園大啖炭火直烤肉品、文旦柚子調酒並靜賞滿月東升。"
+        },
+        {
+          "title": "早秋黃昏 Lekker 單車環遊大安與松菸生態池",
+          "scope": "on-property",
+          "detail": "趁九月晚風轉涼跨上飯店單車，沿仁愛路綠廊一路騎至松山文創園區水池畔吹風小憩。"
+        },
+        {
+          "title": "大安職人烘焙坊中秋限定酥皮蛋黃酥尋味地圖",
+          "scope": "nearby-cultural",
+          "detail": "跟著飯店達人手繪清單深入大安巷弄，品嚐外皮酥脆、紅豆鹹蛋黃飽滿的台灣中秋夢幻點心。"
+        }
+      ],
+      "insiderTip": "台灣中秋最搶手的不只廣式月餅——入住前可請金普頓團隊協助打聽陳耀訓或大安巷弄職人名店的限定「蛋黃酥」出爐時段。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽（21°C–27°C），台北時裝週、Art Taipei 與亞洲最大台灣同志遊行匯聚創意旅人，金普頓大安成為最潮設計基地。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是金普頓大安最具生命力的黃金月份：24°C 乾爽秋陽讓東區獨立服飾巷弄化身台北時裝週伸展台，Art Taipei 帶動全城藝文熱潮，而 10 月 30 日台灣同志遊行週末更聚集來自世界各地的設計人與忠實金普頓旅伴，讓傍晚客廳 Social Hour 充滿歡騰彩虹能量。",
+      "oneTimeEvents": [
+        {
+          "title": "台北時裝週與 Art Taipei 國際藝術博覽會",
+          "startDate": "2027-10-14",
+          "endDate": "2027-10-25",
+          "note": "松菸秀場與世貿一館藝博會距此僅 10 分鐘捷運或單車車程。"
+        },
+        {
+          "title": "台灣同志大遊行（亞洲最大彩虹慶典）",
+          "startDate": "2027-10-30",
+          "endDate": "2027-10-30",
+          "note": "金普頓大安向來是同志遊行最受愛戴的精品設計據點，館內洋溢限定彩虹派對氛圍。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "同志遊行週末彩虹 Social Hour 與 The Tavernist 空中早午餐",
+          "scope": "on-property",
+          "detail": "以限定彩虹特調與豐盛早午餐揭開亞洲最歡樂的十月週末，再順忠孝東路直奔市政府廣場參與遊行。"
+        },
+        {
+          "title": "東區台灣設計師獨立工作室與快閃概念店散步",
+          "scope": "nearby-cultural",
+          "detail": "步行 5 分鐘深入大安綠蔭巷弄，造訪台北時裝週期間開放的台灣設計師品牌店與藝廊空間。"
+        },
+        {
+          "title": "台北溫泉季北投檜木私湯半日微旅行",
+          "scope": "concierge-access",
+          "detail": "由達人預約北投靜謐白磺私人湯屋，在微涼秋風中舒緩十月奔波展會後的雙腿。"
+        }
+      ],
+      "insiderTip": "每年十月底台灣同志遊行週末金普頓大安幾乎一房難求，若想入住陽台房或大安套房務必提前兩至三個月完成預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "深秋舒爽微涼（18°C–24°C），金馬影展首映、白晝之夜與大安區極致手沖咖啡散步勾勒出台北最迷人的文藝秋色。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月為大安區捎來最適合穿上風衣與針織衫的清爽秋意：街角獨立烘豆咖啡館敞開落地窗，台北金馬影展於板南線沿線戲院星光熠熠，白晝之夜點亮通宵街頭策展；12 樓 The Tavernist 亦換上濃郁秋令爐烤與噶瑪蘭威士忌煙燻調酒。",
+      "oneTimeEvents": [
+        {
+          "title": "台北金馬影展暨頒獎典禮",
+          "startDate": "2027-11-04",
+          "endDate": "2027-11-21",
+          "note": "信義與西門町主映戲院皆位於板南線同一條捷運線上，看片往返無比便利。"
+        },
+        {
+          "title": "台北白晝之夜（Nuit Blanche Taipei）",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "越夜越精彩的跨夜當代藝術裝置、深夜書店與街頭劇場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12 樓 The Tavernist 深秋爐烤饗宴與噶瑪蘭威士忌煙燻特調",
+          "scope": "on-property",
+          "detail": "窩進絲絨雅座品嚐秋旬烤禽、焦糖根莖蔬果與運用宜蘭噶瑪蘭單一麥芽威士忌創作的桶陳調酒。"
+        },
+        {
+          "title": "金馬影展深夜放映與大安宵夜紅燒牛肉麵巡禮",
+          "scope": "nearby-cultural",
+          "detail": "搭板南線欣賞影展佳片，深夜返抵大安巷弄來一碗熱氣騰騰的紅燒牛肉麵或麻醬抄手暖胃收尾。"
+        },
+        {
+          "title": "陽明山銀白芒草健行與金山海景咖啡專車一日遊",
+          "scope": "concierge-access",
+          "detail": "預約專車上午漫遊陽明山漫坡秋芒，午後順山道下抵北海岸金山喝一杯面向太平洋的手沖咖啡。"
+        }
+      ],
+      "insiderTip": "十一月是台北巷弄精品咖啡最迷人的散步季節——向櫃檯索取員工私藏的「步行 7 分鐘大安五家自家烘焙咖啡名單」，每家都各具性格。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "歲末清涼溫馨（15°C–21°C），既享有大安靜巷遠離跨年交管封路的從容，又能在 12 樓 The Tavernist 露台直視台北 101 跨年煙火。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月的金普頓大安堪稱跨年內行首選：一方面隱身東區燈海旁的安靜巷內，完全避開信義核心動彈不得的交通封鎖；另一方面 12 樓 The Tavernist 露天花園正對東方，能端著香檳毫無遮蔽地欣賞台北 101 午夜煙火燦爛升空。",
+      "oneTimeEvents": [
+        {
+          "title": "台北馬拉松與東區耶誕星光大道",
+          "startDate": "2027-12-19",
+          "endDate": "2027-12-19",
+          "note": "世界金標籤馬拉松賽道奔馳於距飯店僅數步之遙的仁愛路林蔭大道。"
+        },
+        {
+          "title": "12 樓 The Tavernist 空中露台台北 101 跨年煙火派對",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "私密不擁擠的高空露天舉杯盛會，正對台北 101 迎接新年倒數。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "12 樓 The Tavernist 空中露台台北 101 跨年煙火微醺之夜",
+          "scope": "on-property",
+          "detail": "伴隨歲末限定節慶佳餚與暢飲香檳，在植栽露台清晰直擊台北 101 跨年煙火綻放夜空。"
+        },
+        {
+          "title": "如恩客廳節慶香料熱紅酒 Social Hour 溫馨夜",
+          "scope": "on-property",
+          "detail": "結束微涼十二月東區選品採購後回到溫潤燈火客廳，與旅伴圍坐共飲肉桂橙香熱紅酒。"
+        },
+        {
+          "title": "仁愛路馬拉松晨間加油與信義耶誕市集漫遊",
+          "scope": "nearby-cultural",
+          "detail": "12 月 19 日早晨步行 5 分鐘至仁愛路為國際跑者加油，傍晚沿東區一路散步至信義耶誕燈海。"
+        }
+      ],
+      "insiderTip": "因為金普頓大安位於 12 月 31 日信義區交通管制外圍，跨年當晚計程車仍能順暢接送至巷口，上樓照樣在 12 樓露台直擊台北 101 煙火，省去跨年散場塞車之苦。"
+    }
+  }
+}

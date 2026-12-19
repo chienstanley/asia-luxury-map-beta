@@ -1,0 +1,562 @@
+{
+  "hotelId": 125,
+  "hotelName": "The Plaza Hotel Seoul",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Standing directly opposite Joseon-era Deoksugung Palace and circular Seoul Plaza at City Hall, The Plaza Hotel Seoul (Autograph Collection) blends Italian architect Guido Ciompi's sleek boutique minimalism with unbeatable royal-park panoramas, revered Cantonese dining at Tao Yuen, refined Italian Tuscany, Oyster Bae, and direct underground passage to City Hall Subway (Lines 1 & 2). April–May and September–October spotlight Deoksugung's cherry blossoms and Korea's #1 golden ginkgo avenue literally across the street, while winter overlooks Seoul Plaza's glowing open-air ice rink.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry sub-zero winter (-6 to 2°C, low rain)—sparkling blue skies ideal for snow-dusted Joseon palaces, steaming Korean saunas, and Seoul's famed winter strawberry buffets.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "January brings cheerful laughter and glowing floodlights across Seoul Plaza's circular ice rink right beneath the hotel's windows. Back at The Plaza Hotel Seoul, gaze straight down from sleek high-floor windows onto skaters gliding across Seoul Plaza's illuminated winter ice rink before warming up over double-boiled winter soups and abalone at legendary Tao Yuen.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Winter Strawberry Season & Snow-Dusted Royal Palaces",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Crisp blue-sky snow days turn Gyeongbokgung and Changdeokgung Secret Garden surreal while Seoul's grand hotels unveil peak Nonsan strawberry buffets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seoul Plaza Ice-Rink Window Views & Tao Yuen Winter Cantonese",
+          "scope": "on-property",
+          "detail": "Gaze straight down from sleek high-floor windows onto skaters gliding across Seoul Plaza's illuminated winter ice rink before warming up over double-boiled winter soups and abalone at legendary Tao Yuen."
+        },
+        {
+          "title": "Seoul Plaza Open-Air Ice Rink Literally Steps Outside",
+          "scope": "concierge-access",
+          "detail": "Walk 1 minute across the plaza to rent skates for a joyful winter spin beneath City Hall's dramatic wave-glass architecture and glowing January stars."
+        },
+        {
+          "title": "Seoul Plaza Outdoor Winter Ice Rink & City Hall Glass Wave",
+          "scope": "nearby-cultural",
+          "detail": "January brings cheerful laughter and glowing floodlights across Seoul Plaza's circular ice rink right beneath the hotel's windows."
+        }
+      ],
+      "insiderTip": "Always request a 'Seoul Plaza / Palace View' room (facing north/west) rather than the rear office side—watching skaters on Seoul Plaza's winter rink and Deoksugung's roofs is priceless."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) opens all five royal palaces free with traditional folk games, while indoor galleries and speakeasies glow warmly.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February's Seollal holiday (Feb 6–9) animates Daehanmun Gate right across the street with colorful royal banner guards and free palace admission. Back at The Plaza Hotel Seoul, watch Seollal royal guard processions unfold directly across the avenue at Deoksugung Palace (Feb 6–9) while sipping fragrant Korean jujube tea and seasonal strawberry pastries in The Lounge.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal (Korean Lunar New Year) Royal Palace Celebrations",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Gyeongbokgung, Deoksugung, and Changdeokgung offer free admission, hanbok traditions, and royal guard ceremonies over Korea's 4-day Seollal holiday."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Deoksugung Seollal Palace Views & The Lounge Winter Tea",
+          "scope": "on-property",
+          "detail": "Watch Seollal royal guard processions unfold directly across the avenue at Deoksugung Palace (Feb 6–9) while sipping fragrant Korean jujube tea and seasonal strawberry pastries in The Lounge."
+        },
+        {
+          "title": "Deoksugung Palace & National Museum of Modern Art (MMCA Deoksugung)",
+          "scope": "concierge-access",
+          "detail": "Cross directly into Deoksugung Palace during Seollal (Feb 6–9) to explore both royal wooden halls and MMCA Deoksugung's renowned modern-art exhibitions inside historic Seokjojeon."
+        },
+        {
+          "title": "Deoksugung Palace Seollal Heritage & Royal Guard Change",
+          "scope": "nearby-cultural",
+          "detail": "February's Seollal holiday (Feb 6–9) animates Daehanmun Gate right across the street with colorful royal banner guards and free palace admission."
+        }
+      ],
+      "insiderTip": "Take advantage of Deoksugung Palace's unique late hours (open until 9:00 PM Tue–Sun)—walk across the street at 7:30 PM in February for illuminated pavilions with almost no crowds."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring awakening (2–11°C, low rain): golden forsythia and early plum blossoms open along Namsan and Changdeokgung before April's peak crowds—keep an eye on spring fine-dust days.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March's crisp skies invite slow walks through Jeongdong's 19th-century brick legations, historic theaters, and free contemporary exhibitions at Seoul Museum of Art. Back at The Plaza Hotel Seoul, revive winter-weary senses at The Belle Spa's serene European-botanical treatment rooms before tasting fresh March Korean spring greens and coastal seafood at Seven Square.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Fashion Week (DDP) & Early Palace Plum Blossoms",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-25",
+          "note": "Runway energy sweeps Zaha Hadid's DDP while white apricot and crimson plum trees bloom across Changdeokgung and Bongeunsa Temple."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Belle Spa Holistic Reset & Seven Square Spring Tasting",
+          "scope": "on-property",
+          "detail": "Revive winter-weary senses at The Belle Spa's serene European-botanical treatment rooms before tasting fresh March Korean spring greens and coastal seafood at Seven Square."
+        },
+        {
+          "title": "Jeongdong Historic Legation Quarter & Chungdong First Methodist Church",
+          "scope": "concierge-access",
+          "detail": "Stroll 4 minutes behind Deoksugung along quiet tree-lined Jeongdong-gil—home to 19th-century red-brick diplomatic legations, historic churches, and Seoul Museum of Art (SeMA)."
+        },
+        {
+          "title": "Jeongdong Historic Diplomacy Trail & SeMA Exhibitions",
+          "scope": "nearby-cultural",
+          "detail": "March's crisp skies invite slow walks through Jeongdong's 19th-century brick legations, historic theaters, and free contemporary exhibitions at Seoul Museum of Art."
+        }
+      ],
+      "insiderTip": "Ask concierge about the hidden free 'Jeongdong Observatory' on the 13th floor of Seoul City Hall Seosomun Annex (3 minutes away)—it offers Seoul's best bird's-eye photo of Deoksugung."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Seoul's most enchanting spring pinnacle (8–18°C): cherry blossoms blanket Yeouido, Seokchon Lake, Namsan, and Gyeongbokgung, followed by rare nighttime Royal Culture Festival palace openings.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "April drapes Deoksugung's royal gardens in fluttering cherry and apricot petals—uniquely open until 9:00 PM year-round for enchanting evening palace strolls. Back at The Plaza Hotel Seoul, wake directly opposite Deoksugung's blooming pink courtyard trees in crisp April light before pairing crisp Champagne with fresh Tongyeong oysters and tapas at chic Oyster Bae.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Cherry Blossoms (Yeouido, Namsan, Seokchon) & Royal Culture Festival",
+          "startDate": "2027-04-03",
+          "endDate": "2027-05-02",
+          "note": "Peak Seoul cherry petals sweep across Yeouido, Namsan Park, and Seokchon Lake in early April, followed by late-April Spring Royal Culture Festival palace concerts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Deoksugung Cherry-Blossom Front-Row Suites & Oyster Bae",
+          "scope": "on-property",
+          "detail": "Wake directly opposite Deoksugung's blooming pink courtyard trees in crisp April light before pairing crisp Champagne with fresh Tongyeong oysters and tapas at chic Oyster Bae."
+        },
+        {
+          "title": "Deoksugung, Gyeongbokgung & Cheonggyecheon Cherry Walk",
+          "scope": "concierge-access",
+          "detail": "Walk effortlessly north through Seoul's royal heart—linking Deoksugung's cherry courtyards, Cheonggyecheon Stream (4 minutes), and Gyeongbokgung Palace (12 minutes) on foot."
+        },
+        {
+          "title": "Deoksugung Spring Cherry Blossoms & Night Openings",
+          "scope": "nearby-cultural",
+          "detail": "April drapes Deoksugung's royal gardens in fluttering cherry and apricot petals—uniquely open until 9:00 PM year-round for enchanting evening palace strolls."
+        }
+      ],
+      "insiderTip": "Book a Plaza Suite or Premier Suite facing west for April cherry-blossom week, and stroll across to Deoksugung at 8:00 PM to see cherry petals glowing under warm palace spotlights."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunlit 13–23°C perfection—arguably Seoul's best all-around weather: UNESCO-listed Yeon Deung Hoe Lotus Lantern Parade (May 8–9), Buddha's Birthday (May 13), and breezy Han River twilight.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "May pairs Jongno's 100,000-lantern UNESCO parade (May 8–9) with breezy spring walks down to Korea's iconic Sungnyemun (Namdaemun) Gate. Back at The Plaza Hotel Seoul, celebrate May's ideal 22°C evenings with contemporary northern Italian pastas and rare Barolo vintages at Tuscany after strolling back from Jongno's glowing UNESCO Lotus Lantern Parade (May 8).",
+      "oneTimeEvents": [
+        {
+          "title": "Yeon Deung Hoe (UNESCO Lotus Lantern Parade) & Buddha's Birthday",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Over 100,000 illuminated lotus and dragon lanterns parade down Jongno on Saturday May 8, with Jogyesa and Bongeunsa glowing nightly through Buddha's Birthday (May 13)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Balmy City-Hall Twilight & Tuscany Italian Spring Menu",
+          "scope": "on-property",
+          "detail": "Celebrate May's ideal 22°C evenings with contemporary northern Italian pastas and rare Barolo vintages at Tuscany after strolling back from Jongno's glowing UNESCO Lotus Lantern Parade (May 8)."
+        },
+        {
+          "title": "Jongno Yeon Deung Hoe Lantern Parade & Namdaemun Heritage",
+          "scope": "concierge-access",
+          "detail": "Walk 10 minutes north for May 8's dazzling 100,000-lantern UNESCO parade, or stroll 8 minutes south past Korea's #1 National Treasure Sungnyemun Gate into historic Namdaemun Market."
+        },
+        {
+          "title": "Yeon Deung Hoe Lantern Season & Sungnyemun National Treasure",
+          "scope": "nearby-cultural",
+          "detail": "May pairs Jongno's 100,000-lantern UNESCO parade (May 8–9) with breezy spring walks down to Korea's iconic Sungnyemun (Namdaemun) Gate."
+        }
+      ],
+      "insiderTip": "Reserve Tao Yuen for lunch on a May weekday—its master Cantonese chefs serve refined seasonal dim sum overlooking City Hall with far easier booking than weekend dinners."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, bright early summer (18–27°C): Seoul's legendary luxury hotel Apple-Mango Bingsu season ignites and golden twilight lingers past 8 PM before late-June Jangma monsoon arrives.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June turns nearby Cheonggyecheon Stream into Seoul's favorite evening breeze corridor linking historic City Hall directly to Euljiro's cult indie bars. Back at The Plaza Hotel Seoul, beat warming June midday temperatures with artisanal summer bingsu at The Lounge and peaceful swims in the 18th-floor sky-lit indoor pool overlooking central Seoul's skyline.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Luxury Apple-Mango Bingsu Season & Moonlight Palace Tours",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-25",
+          "note": "Iconic Jeju apple-mango shaved-ice season peaks at Seoul's grand hotels alongside late-spring Changdeokgung Moonlight Tours."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Lounge Seasonal Bingsu & Indoor Skylight Pool Retreat",
+          "scope": "on-property",
+          "detail": "Beat warming June midday temperatures with artisanal summer bingsu at The Lounge and peaceful swims in the 18th-floor sky-lit indoor pool overlooking central Seoul's skyline."
+        },
+        {
+          "title": "Cheonggyecheon Twilight Walk & Euljiro Indie Wine Bars",
+          "scope": "concierge-access",
+          "detail": "Step 4 minutes north down to cool Cheonggyecheon Stream and follow its illuminated banks east into Euljiro's cult hidden wine bars and vintage vinyl cafés."
+        },
+        {
+          "title": "Cheonggyecheon Summer Stream & Euljiro Creative Revival",
+          "scope": "nearby-cultural",
+          "detail": "June turns nearby Cheonggyecheon Stream into Seoul's favorite evening breeze corridor linking historic City Hall directly to Euljiro's cult indie bars."
+        }
+      ],
+      "insiderTip": "Swim at the 18th-floor sky-lit indoor pool around sunset in June—panoramic downtown windows make it one of central Seoul's most photogenic hidden pools."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Seoul's wettest Jangma monsoon month (22–30°C, heavy rain & humidity)—focus on Michelin fine dining, world-class museums (NMK, Leeum, MMCA), luxury saunas, and Sambok Samgyetang.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July's monsoon rains highlight City Hall's seamless indoor cultural cluster—SeMA, MMCA Deoksugung, and Seoul Metropolitan Library right across the plaza. Back at The Plaza Hotel Seoul, conquer July's Jangma monsoon completely dry—stepping downstairs straight into Seoul City Hall's vast underground station (Lines 1 & 2) and celebrating rainy afternoons over Tao Yuen's acclaimed dim sum.",
+      "oneTimeEvents": [
+        {
+          "title": "Korean Sambok (Chobok/Jungbok) Samgyetang Wellness Tradition",
+          "startDate": "2027-07-15",
+          "endDate": "2027-07-25",
+          "note": "Centuries-old Korean summer stamina ritual celebrating bubbling ginseng-chicken soup (Samgyetang) and chilled Pyongyang Naengmyeon during monsoon heat."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zero-Rain Underground City Hall Hub & Tao Yuen Dim Sum",
+          "scope": "on-property",
+          "detail": "Conquer July's Jangma monsoon completely dry—stepping downstairs straight into Seoul City Hall's vast underground station (Lines 1 & 2) and celebrating rainy afternoons over Tao Yuen's acclaimed dim sum."
+        },
+        {
+          "title": "City Hall Subway (Lines 1 & 2) Rain-Free Underground Corridor",
+          "scope": "concierge-access",
+          "detail": "Step straight into City Hall Station underground during July downpours—reaching Seoul Station, Gangnam, Hongdae, and DDP completely dry without touching surface traffic."
+        },
+        {
+          "title": "Seoul Museum of Art (SeMA) & City Hall Underground Culture",
+          "scope": "nearby-cultural",
+          "detail": "July's monsoon rains highlight City Hall's seamless indoor cultural cluster—SeMA, MMCA Deoksugung, and Seoul Metropolitan Library right across the plaza."
+        }
+      ],
+      "insiderTip": "Use the hotel's direct underground connection to City Hall Subway Station (Lines 1 & 2) during July's heavy Jangma rains—you reach Seoul Station, Hongdae, and Gangnam 100% dry."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering peak summer (23–32°C) with lively Hangang River night markets, outdoor resort pools, and chilled patbingsu refuges—pack light and plan indoor museum middays.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "August hosts lively open-air evening concerts and reading lawns across Seoul Plaza alongside August 15 Liberation Day cultural festivities. Back at The Plaza Hotel Seoul, escape August's 32°C humidity inside the hushed Club Lounge overlooking the emerald lawn of Seoul Plaza, watching illuminated Deoksugung roofs shimmer after sunset.",
+      "oneTimeEvents": [
+        {
+          "title": "Hangang Summer Festival & Liberation Day Palace Illumination",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-15",
+          "note": "Evening riverfront jazz concerts, moonlight yachting, and Liberation Day (Aug 15) cultural celebrations across central Seoul."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Club Lounge Cool Refuge & Summer Evening Palace Glow",
+          "scope": "on-property",
+          "detail": "Escape August's 32°C humidity inside the hushed Club Lounge overlooking the emerald lawn of Seoul Plaza, watching illuminated Deoksugung roofs shimmer after sunset."
+        },
+        {
+          "title": "Gwanghwamun Books, SeMA Art & Cool Myeongdong Summer Eats",
+          "scope": "concierge-access",
+          "detail": "Alternate air-conditioned afternoons at Seoul Museum of Art (SeMA) and Kyobo Books with icy summer bowls of Myeongdong Kyoja Kongguksu and Pyeongyang Naengmyeon nearby."
+        },
+        {
+          "title": "Seoul Plaza Summer Lawn Concerts & Liberation Day",
+          "scope": "nearby-cultural",
+          "detail": "August hosts lively open-air evening concerts and reading lawns across Seoul Plaza alongside August 15 Liberation Day cultural festivities."
+        }
+      ],
+      "insiderTip": "Visit Seoul Plaza's open-air 'Seoul Outdoor Library' reading lawn on balmy August evenings right outside the lobby—beanbags, jazz, and illuminated City Hall create pure local charm."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Seoul's global cultural zenith (17–26°C): Frieze Seoul 2027 makes its landmark debut at Zaha Hadid's DDP (Sep 8–12) alongside Kiaf at COEX, followed immediately by Chuseok (Sep 14–16).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September puts both Frieze Seoul 2027 (DDP) and Kiaf (COEX) on City Hall's direct Line 2 subway, followed by moonlit Chuseok evenings (Sep 14–16) at Deoksugung. Back at The Plaza Hotel Seoul, base yourself on the exact subway line running direct to BOTH Frieze Seoul 2027 at DDP and Kiaf at COEX (Sep 8–12), then watch Chuseok's Harvest Moon (Sep 14–16) glow above Deoksugung.",
+      "oneTimeEvents": [
+        {
+          "title": "Frieze Seoul 2027 (New Venue: DDP!) & Kiaf Seoul (COEX)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Asia's premier contemporary art week expands citywide as Frieze Seoul debuts at Zaha Hadid's Dongdaemun Design Plaza while Kiaf anchors COEX."
+        },
+        {
+          "title": "Chuseok (Korean Harvest Thanksgiving) Palace Celebrations",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Three-day Harvest Moon holiday with free Joseon palace entry, serene traffic-free boulevards, and glowing moonlit traditional performances."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Frieze Seoul 2027 Direct Line-2 Base & Chuseok Palace Moon",
+          "scope": "on-property",
+          "detail": "Base yourself on the exact subway line running direct to BOTH Frieze Seoul 2027 at DDP and Kiaf at COEX (Sep 8–12), then watch Chuseok's Harvest Moon (Sep 14–16) glow above Deoksugung."
+        },
+        {
+          "title": "Direct Line-2 Express to Frieze Seoul (DDP) & Kiaf (COEX)",
+          "scope": "concierge-access",
+          "detail": "Ride Line 2 straight from City Hall Station downstairs with zero transfers—4 stops east to Frieze Seoul 2027's new DDP home (Sep 8–12) and straight south to Kiaf at COEX!"
+        },
+        {
+          "title": "Frieze Seoul 2027 (DDP) & Kiaf (COEX) Direct Access + Chuseok",
+          "scope": "nearby-cultural",
+          "detail": "September puts both Frieze Seoul 2027 (DDP) and Kiaf (COEX) on City Hall's direct Line 2 subway, followed by moonlit Chuseok evenings (Sep 14–16) at Deoksugung."
+        }
+      ],
+      "insiderTip": "During Frieze Seoul 2027 (Sep 8–12), hop Line 2 downstairs straight to DDP (4 stops east) for Frieze AND direct to Samseong/COEX for Kiaf—zero taxis, zero art-week gridlock."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook autumn perfection (10–20°C, sapphire skies): golden ginkgo alleys and scarlet Namsan/Changdeokgung maples peak alongside the thunderous Seoul International Fireworks Festival.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October crowns Jeongdong-gil immediately across the street as South Korea's undisputed #1 urban golden-ginkgo avenue. Back at The Plaza Hotel Seoul, step 2 minutes across the street straight onto Seoul's most legendary golden ginkgo boulevard (Deoksugung Stone Wall Road), celebrating dusk over white-truffle specials at Tuscany.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul International Fireworks Festival & Peak Palace Autumn Foliage",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-31",
+          "note": "Million-spectator fireworks over Yeouido Hangang Park open October, building to peak golden ginkgo and fiery crimson maple foliage late month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Korea's #1 Golden Ginkgo Front-Row Address & Autumn Truffles",
+          "scope": "on-property",
+          "detail": "Step 2 minutes across the street straight onto Seoul's most legendary golden ginkgo boulevard (Deoksugung Stone Wall Road), celebrating dusk over white-truffle specials at Tuscany."
+        },
+        {
+          "title": "Deoksugung Stone Wall Road (Jeongdong-gil) Peak Golden Ginkgos",
+          "scope": "concierge-access",
+          "detail": "Cross the street at dawn in October into Korea's most photographed autumn walk—blazing yellow ginkgos arching over earthen palace walls all the way to SeMA."
+        },
+        {
+          "title": "Deoksugung Stone Wall Road (Jeongdong-gil) Autumn Legend",
+          "scope": "nearby-cultural",
+          "detail": "October crowns Jeongdong-gil immediately across the street as South Korea's undisputed #1 urban golden-ginkgo avenue."
+        }
+      ],
+      "insiderTip": "Set an alarm for 7:00 AM on a late-October morning to walk Deoksugung Stone Wall Road right across the street before commuters and photo crowds fill Korea's #1 ginkgo alley."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp late autumn (3–12°C, low rain): peak early-November golden ginkgo carpets at Deoksugung and Changdeokgung Secret Garden transition smoothly into Seoul's dazzling winter light season.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early November's glowing fallen ginkgos meet mid-November's dazzling debut of Shinsegae and Lotte's giant Christmas LED facades minutes away. Back at The Plaza Hotel Seoul, capture early November's electric-gold fallen ginkgo carpets right outside the hotel before warming up inside the 18th-floor panoramic sauna overlooking Namsan.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Secret Garden Foliage & Early Seoul Christmas Media Facades",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Early November crowns Changdeokgung Secret Garden and Namsan in deep crimson, before Shinsegae and Lotte unveil blockbuster holiday LED facades mid-month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Peak Late-Autumn Ginkgo Carpets & Crisp Skyline Sauna",
+          "scope": "on-property",
+          "detail": "Capture early November's electric-gold fallen ginkgo carpets right outside the hotel before warming up inside the 18th-floor panoramic sauna overlooking Namsan."
+        },
+        {
+          "title": "Shinsegae Holiday Facade & Jeongdong Observatory Coffee",
+          "scope": "concierge-access",
+          "detail": "Catch mid-November's sparkling Christmas light facades 8 minutes south at Shinsegae, and sip coffee at the hidden 13F Jeongdong Observatory overlooking Deoksugung's autumn roofs."
+        },
+        {
+          "title": "Jeongdong Observatory Foliage & Myeongdong Holiday Previews",
+          "scope": "nearby-cultural",
+          "detail": "Early November's glowing fallen ginkgos meet mid-November's dazzling debut of Shinsegae and Lotte's giant Christmas LED facades minutes away."
+        }
+      ],
+      "insiderTip": "Book a table at Oyster Bae in November for fresh seasonal Tongyeong oysters harvested in cold southern waters paired with crisp grower Champagne."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Glittering, festive sub-zero winter (-4 to 4°C, dry): Seoul Lantern Festival on Cheonggyecheon, Shinsegae's viral Christmas facade, outdoor ice rinks, and Bosingak New Year's bell-ringing.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "art-design"
+      ],
+      "seasonalHighlights": "December fills the plaza right beneath The Plaza's windows with Seoul's official giant Christmas tree, glowing skates, and nearby Cheonggyecheon winter lanterns. Back at The Plaza Hotel Seoul, gaze directly down onto Seoul Plaza's towering illuminated Christmas tree and joyful winter ice rink throughout December—with Shinsegae's holiday lights and Bosingak's Dec 31 bell minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Lantern Festival (Gwanghwamun/Cheonggyecheon) & Bosingak Countdown",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "Monumental hanji-paper light sculptures illuminate Gwanghwamun Square and Cheonggyecheon Stream, culminating in the historic Dec 31 Bosingak midnight bell ceremony."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seoul Plaza Giant Christmas Tree, Skating & Dec 31 Bell Glow",
+          "scope": "on-property",
+          "detail": "Gaze directly down onto Seoul Plaza's towering illuminated Christmas tree and joyful winter ice rink throughout December—with Shinsegae's holiday lights and Bosingak's Dec 31 bell minutes away."
+        },
+        {
+          "title": "Seoul Plaza Christmas Tree, Cheonggyecheon Lanterns & Bosingak",
+          "scope": "concierge-access",
+          "detail": "Celebrate December entirely on foot—Seoul Plaza's giant Christmas tree right outside, Cheonggyecheon's Seoul Lantern Festival 4 minutes north, and Bosingak's Dec 31 midnight bell 8 minutes away."
+        },
+        {
+          "title": "Seoul Plaza Christmas Tree, Cheonggyecheon Lanterns & Bosingak",
+          "scope": "nearby-cultural",
+          "detail": "December fills the plaza right beneath The Plaza's windows with Seoul's official giant Christmas tree, glowing skates, and nearby Cheonggyecheon winter lanterns."
+        }
+      ],
+      "insiderTip": "Request a Plaza View high floor 4 months early for December—you look straight down onto Seoul's official giant Christmas tree and illuminated skating rink every evening."
+    }
+  }
+}

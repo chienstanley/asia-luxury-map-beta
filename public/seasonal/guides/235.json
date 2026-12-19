@@ -1,0 +1,456 @@
+{
+  "hotelId": 235,
+  "hotelName": "Sansui Niseko",
+  "city": "Niseko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "Positioned ski-in/ski-out at the base of Niseko Tokyu Grand Hirafu, Sansui Niseko blends understated Japanese luxury with Michelin-pedigree omakase at Sushi Shin by Miyakawa, bespoke cocktails at Toshiro's Bar, and mineral-rich communal and private onsen. Deep January-February powder and cool, dry Hokkaido summers define its peak seasons, while muddy spring thaw and pre-snow November are best skipped.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero temperatures (-10 to -2C, high snowfall) deliver Niseko's driest waist-deep powder, night skiing, and steaming mineral onsen.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Relentless Siberian storms refresh Grand Hirafu's runs daily alongside illuminated night skiing (through March 22), while winter Hokkaido hairy crab, fatty tuna, and local sake peak at Sushi Shin by Miyakawa.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Omakase at Sushi Shin by Miyakawa",
+          "scope": "on-property",
+          "detail": "Savor three-Michelin-star pedigree Hokkaido sushi and umami-rich seasonal tsumami at the intimate counter."
+        },
+        {
+          "title": "Grand Hirafu Powder & Night Skiing",
+          "scope": "on-property",
+          "detail": "Step straight onto the ski-in/ski-out slopes for deep morning Japow and floodlit evening laps through falling snow."
+        },
+        {
+          "title": "Craft Cocktails at Toshiro's Bar",
+          "scope": "on-property",
+          "detail": "Unwind apres-ski with master bartender Akinori Toshiro's seasonal Japanese-inspired cocktails and rare whiskies."
+        }
+      ],
+      "insiderTip": "Book January stays, Sushi Shin by Miyakawa, and private 45-minute Sansui Private Onsen slots months ahead; consider Grand Hirafu's group Fast Pass to bypass peak lift queues."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, snow-laden days (-10 to -1C, high snowfall) combine deep winter powder with vibrant Upper Hirafu dining and Lunar New Year festivities.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Consistent dry powder keeps tree runs bottomless while Lunar New Year brings festive energy to Hirafu and the Sapporo Snow Festival (Feb 4-11) and Otaru Snow Light Path shine nearby.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sansui Private Onsen Soak",
+          "scope": "on-property",
+          "detail": "Reserve a secluded 45-minute mineral-rich sulfur, calcium, and magnesium hot-spring session for up to four guests."
+        },
+        {
+          "title": "Guided Backcountry Gate Tour",
+          "scope": "concierge-access",
+          "detail": "Venture beyond Grand Hirafu's boundary gates with a private mountain guide for untouched February powder bowls."
+        },
+        {
+          "title": "Eastern-Western Recovery at Sansui Spa",
+          "scope": "on-property",
+          "detail": "Restore ski-fatigued legs with a deep-tissue aromatherapy massage before dinner at SANSUI DINING."
+        }
+      ],
+      "insiderTip": "Never self-drive in February's whiteout conditions—pre-book private resort transfers from New Chitose Airport and enjoy Niseko Takahashi Dairy Farm soft serve at THE MARKET."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier ski days (-6 to 3C, moderate snowfall) offer clear Mount Yotei panoramas, spring corduroy, and thinner Hirafu crowds.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Bright bluebird mornings reveal unobstructed views of Mount Yotei while night skiing continues through March 22 and Hirafu's restaurant scene becomes far easier to book.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Spring Skiing on Grand Hirafu",
+          "scope": "on-property",
+          "detail": "Carve wide groomed runs under sunny March skies with dramatically shorter gondola queues."
+        },
+        {
+          "title": "All-Day Hokkaido Tasting at SANSUI DINING",
+          "scope": "on-property",
+          "detail": "Pair locally sourced winter-to-spring Hokkaido plates with curated wines in a relaxed contemporary room."
+        },
+        {
+          "title": "Private Niseko Distillery & Sake Brewery Visit",
+          "scope": "concierge-access",
+          "detail": "Take a short afternoon drive to sample small-batch Hokkaido craft gin, whisky, and freshly pressed sake."
+        }
+      ],
+      "insiderTip": "Early-to-mid March delivers the best blend of morning powder, sunny afternoon vistas, and easier reservations at Sushi Shin by Miyakawa."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow and slushy slopes (-1 to 9C, moderate rain) coincide with spring lift reductions and seasonal closures across Hirafu village.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Grand Hirafu keeps limited spring skiing open through May 5, 2027, though lower-village snow turns slushy and many Hirafu restaurants close for the spring break.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tranquil Communal Onsen & Spa Retreat",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded mineral baths (open 6 AM-noon and 3 PM-midnight) during Hirafu's quietest spring weeks."
+        },
+        {
+          "title": "Upper-Mountain Spring Corn Skiing",
+          "scope": "on-property",
+          "detail": "Catch soft morning spring laps on Grand Hirafu's remaining high-elevation runs before midday slush."
+        }
+      ],
+      "insiderTip": "Note that day-use guests are permitted in the communal onsen from April through November; visit early morning (6-9 AM) or late evening for resident-only serenity."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings late cherry blossoms in the valley after Grand Hirafu lifts close on May 5.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Grand Hirafu's ski season concludes May 5, 2027, right as Hokkaido's late cherry blossoms bloom around Kutchan and Makkari against snowcapped Mount Yotei.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Yotei Sakura & Foothills Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Tour blooming cherry groves in Kutchan and Makkari framed by lingering mountain snowpack."
+        },
+        {
+          "title": "Spring Hokkaido Asparagus at SANSUI DINING",
+          "scope": "on-property",
+          "detail": "Taste sweet early-season Niseko green asparagus and local dairy without peak-season crowds."
+        }
+      ],
+      "insiderTip": "Rent a car in May to explore Otaru, Yoichi, and Lake Toya, as many Hirafu village restaurants remain on reduced off-season schedules."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry days (9 to 20C, low rain) avoid mainland Japan's monsoon, opening rafting, cycling, and crisp onsen mornings.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Hokkaido escapes Honshu's rainy season, turning Niseko's birch forests emerald green with peak asparagus harvests, blooming lupines, and spring snowmelt rafting on the Shiribetsu River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiribetsu River Spring Rafting",
+          "scope": "concierge-access",
+          "detail": "Navigate clear, snowmelt-fed rapids through lush birch valleys with a private local river guide."
+        },
+        {
+          "title": "Locally Roasted Coffee & Artisan Crafts at THE MARKET",
+          "scope": "on-property",
+          "detail": "Browse handcrafted Hokkaido souvenirs and sip locally roasted coffee before heading out into dry 18C sunshine."
+        },
+        {
+          "title": "Morning Mineral Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in crisp 10C June morning air surrounded by quiet green-season mountain stillness."
+        }
+      ],
+      "insiderTip": "June delivers exceptional luxury value in Hirafu—winter suite rates drop dramatically while the weather is dry and invigorating."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) offer a cool alpine refuge with peak Shakotan sea urchin and outdoor adventures.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July unlocks Shakotan Peninsula's legendary summer sea urchin (uni) harvest, Grand Hirafu's summer gondola sightseeing, and Hanazono's evening Mountain Lights illumination minutes away.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Uni Omakase at Sushi Shin by Miyakawa",
+          "scope": "on-property",
+          "detail": "Indulge in sweet, creamy Hokkaido summer sea urchin and peak line-caught white fish."
+        },
+        {
+          "title": "Private Shakotan Peninsula Coastal Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 70 minutes northwest for cobalt-blue sea cliffs and coastal fishing-village uni lunches."
+        },
+        {
+          "title": "Guided E-Bike Tour Around Mount Yotei",
+          "scope": "concierge-access",
+          "detail": "Cycle past blooming potato fields, artisanal bakeries, and volcanic spring-water parks in 22C mountain air."
+        }
+      ],
+      "insiderTip": "Pack a light fleece for cool 14C evenings and insect repellent for forest hikes around Shinsen-numa marsh."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Refreshing mountain warmth (15 to 25C, moderate rain) makes Sansui Niseko an ideal summer escape for hiking, golf, and Yubari melons.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak summer sweet corn, Yubari melons, and Niseko tomatoes star on Hirafu menus, while Lake Toya's nightly fireworks and clear starry skies reward outdoor explorers.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Hike to Shinsen-numa Marsh",
+          "scope": "concierge-access",
+          "detail": "Walk wooden boardwalks through serene subalpine wetlands framed by volcanic ridges."
+        },
+        {
+          "title": "Championship Golf at Hanazono or Niseko Village",
+          "scope": "nearby-cultural",
+          "detail": "Play 18 holes across lush birch-lined fairways in crisp alpine air far from mainland humidity."
+        },
+        {
+          "title": "Summer Botanical Cocktails at Toshiro's Bar",
+          "scope": "on-property",
+          "detail": "Unwind after dusk with Hokkaido melon and herb-infused cocktails crafted to order."
+        }
+      ],
+      "insiderTip": "Book early if visiting during Japan's Obon holiday week (mid-August), when domestic families flock to Hokkaido's cool mountains."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) bring Hokkaido's autumn harvest, Yoichi winery tours, and serene pre-foliage trails.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Freshly dug Niseko potatoes, pumpkins, autumn salmon roe (ikura), and Yoichi grape harvests arrive on menus as summer crowds depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yoichi Wine Country & Nikka Whisky Tour",
+          "scope": "concierge-access",
+          "detail": "Journey 60 minutes north to sample boutique Hokkaido Pinot Noir wineries and Nikka's historic distillery."
+        },
+        {
+          "title": "Autumn Harvest Dinner at SANSUI DINING",
+          "scope": "on-property",
+          "detail": "Celebrate September's harvest with roasted Hokkaido squash, autumn seafood, and local wines."
+        },
+        {
+          "title": "Private Onsen & Spa Recovery",
+          "scope": "on-property",
+          "detail": "Enjoy crisp 12C mornings in steaming mineral waters followed by a restorative Sansui Spa massage."
+        }
+      ],
+      "insiderTip": "September is a standout month for food-and-wine travelers seeking effortless reservations and tranquil Hirafu streets."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, invigorating days (3 to 14C, moderate rain) showcase brilliant golden birch and crimson maple foliage across Mount Annupuri.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Peak koyo foliage sweeps down from Shinsen-numa Marsh and Mount Annupuri in early-to-mid October, with early snow dusting Mount Yotei's summit.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Niseko Panorama Line Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Wind over the mountain pass past fiery crimson rowan trees, golden birches, and steaming volcanic vents."
+        },
+        {
+          "title": "Autumn Omakase at Sushi Shin by Miyakawa",
+          "scope": "on-property",
+          "detail": "Taste rich autumn Pacific saury, fresh ikura, and Hokkaido scallops paired with warm sake."
+        },
+        {
+          "title": "Crisp Evening Soak in the Mineral Onsen",
+          "scope": "on-property",
+          "detail": "Sink into steaming thermal waters as brisk 5C autumn air settles over Hirafu."
+        }
+      ],
+      "insiderTip": "Target October 5-20 for peak foliage; note that the Niseko Panorama Line closes for winter in late October once early snow arrives."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn leaves gone and ski lifts closed until November 28.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "A quiet pre-winter transition before Grand Hirafu opens its ski lifts in late November (Nov 28), leaving the hotel peaceful for pure spa and onsen rest.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restorative Sansui Spa & Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Unwind in steaming mineral baths and spa suites while early winter flurries dust the slopes."
+        },
+        {
+          "title": "Fireside Cocktails at Toshiro's Bar",
+          "scope": "on-property",
+          "detail": "Enjoy unhurried conversations and rare Japanese whiskies before winter crowds arrive."
+        }
+      ],
+      "insiderTip": "Skip November unless arriving for the final weekend's lift opening; winter snow tires become mandatory on all Hokkaido rental cars this month."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) launch full ski-in/ski-out winter operations, night skiing (Dec 12), and holiday dining.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Grand Hirafu's night skiing begins December 12 alongside deepening December powder storms, festive menus at SANSUI DINING, and Hirafu's New Year's Eve torchlight parade.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Season Powder Skiing & Ski Valet",
+          "scope": "on-property",
+          "detail": "Glide straight onto fresh December snowpack with seamless ski-in/ski-out convenience."
+        },
+        {
+          "title": "Festive Omakase at Sushi Shin by Miyakawa",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with peak Hokkaido winter seafood and vintage champagnes."
+        },
+        {
+          "title": "New Year's Eve Torchlight Descent & Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Watch skiers carry glowing torches down Grand Hirafu's slopes followed by midnight fireworks."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-15) offers quieter slopes and lower rates, while Christmas through New Year's requires booking 6-9 months in advance."
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "hotelId": 104,
+  "hotelName": "庭園之宿 石亭 (Sekitei)",
+  "city": "廿日市",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "榮獲米其林二星鑰肯定、坐落於宮濱溫泉山坡上並正面俯瞰神聖宮島與瀨戶內海，庭園之宿 石亭僅設 12 間雅致客室，將溫潤的單純放射能（氡氣）溫泉、別具巧思的隱密建築沙龍（如書房文庫 Supabunko、雙雙亭與地下圖書露台），與房內享用的瀨戶內懷石料理完美融合。其海濱庭園節奏於春日賞櫻與深秋火紅楓葉季步入巔峰，冬日則以肥美廣島牡蠣與澄澈海景著稱。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的瀨戶內海冬日（1至10°C，降雨偏低）正值廣島牡蠣巔峰產季，適合乘渡輪前往嚴島神社靜謐初詣，年後房價亦格外親民。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "冬季是宮島牡蠣最肥美滑嫩的黃金產季，與瀨戶內虎魚及星鰻（穴子）一同成為石亭房內懷石（「花」、「風」、「月」三款套餐）的主角；晴朗冬空更將對岸宮島彌山勾勒得分外清晰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "房內冬季牡蠣與瀨戶內懷石饗宴",
+          "scope": "on-property",
+          "detail": "於私密榻榻米套房內，細品當令肥美廣島牡蠣、在地虎魚與精選廣島地酒。"
+        },
+        {
+          "title": "氡氣溫泉與地下圖書露台微醺時光",
+          "scope": "on-property",
+          "detail": "浸泡於露天氡氣溫泉後，退守俯瞰庭園的隱密書房酒吧悠閒小酌。"
+        },
+        {
+          "title": "嚴島神社冬日初詣渡輪之旅",
+          "scope": "nearby-cultural",
+          "detail": "自宮島口搭乘 10 分鐘渡輪，於清冽晨間空氣中參拜海上朱紅大鳥居。"
+        }
+      ],
+      "insiderTip": "請提前致電預約往返宮島口站或大野浦站的免費專車接駁；推薦指定本館客房（如「連舞」、「芭蕉」或「夕凪」），飽覽宮島全景。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的海岸氣候（2至11°C，降雨偏低）適逢熱鬧的宮島牡蠣祭，館內沙龍清幽且正值冬季瀨戶內海味巔峰。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "一年一度的「宮島牡蠣祭」於二月中旬在對岸盛大登場，歡慶廣島頂級冬日收成；回到石亭，溫暖的榻榻米地暖與蒸氣氡氣溫泉讓冬夜無比愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮島牡蠣祭渡海美食巡禮",
+          "scope": "nearby-cultural",
+          "detail": "二月中旬搭船登上宮島，品嚐炭火現烤肥美牡蠣與各式在地祭典美味。"
+        },
+        {
+          "title": "雙雙亭與凡凡洞沙龍漫遊",
+          "scope": "on-property",
+          "detail": "於靜謐冬日午後，悠然穿梭於石亭的私密茶室沙龍、藝術空間與庭園涼亭之間。"
+        }
+      ],
+      "insiderTip": "預訂時建議升級「風」或「月」懷石套餐，完整品嚐石亭最具代表性的瀨戶內虎魚與星鰻料理。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和春氣（5至15°C，降雨適中）迎來庭園初綻花色、平靜瀨戶內海景致，以及三月下旬宮島早櫻盛開。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "三月下旬宮島五重塔周邊與石亭依山而建的庭園迎來第一波粉櫻綻放，餐桌亦同步端出春櫻鯛與鮮嫩竹筍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮島晨曦賞櫻與滿潮海上鳥居散步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘清晨頭班渡輪，趕在一日遊人潮前捕捉盛開櫻花映襯嚴島神社的絕美畫面。"
+        },
+        {
+          "title": "面庭私人湯屋與品茗儀式",
+          "scope": "on-property",
+          "detail": "於別館套房（如「遊仙」或「大觀」）悠然泡湯，細賞初露春意的庭園景致。"
+        }
+      ],
+      "insiderTip": "出發前請向禮賓部確認每日宮島潮汐表，巧妙安排行程一次飽覽滿潮「海上漂浮」與乾潮步行至鳥居下的雙重奇景。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人春光（10至20°C，降雨適中）帶來宮島 1,900 株櫻花滿開盛景，以及石亭庭園露台的靜謐春日午後。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初宮島山坡古剎與廣島和平紀念公園河岸步入櫻花滿開，而僅設 12 間客室的石亭始終保有遠離塵囂的靜謐優雅。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "彌山纜車與春日瀨戶內全景",
+          "scope": "nearby-cultural",
+          "detail": "於清朗春空下登上宮島神聖彌山頂峰，俯瞰星羅棋布的瀨戶內海群島。"
+        },
+        {
+          "title": "春季懷石與西條地酒佐餐",
+          "scope": "on-property",
+          "detail": "以旅館精選的廣島西條精品清酒，細膩襯托春季瀨戶內海味。"
+        }
+      ],
+      "insiderTip": "四月住宿請提前 6 至 12 個月預訂（透過官方電郵或電話最早可於一年前預訂），以搶下三間坐擁海景的本館客房。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的海岸氣候（15至24°C，降雨適中）在黃金週人潮散去後，為石亭層疊庭園披上耀眼新綠。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "五月新綠環抱露天氡氣風呂與庭園涼亭「四阿（Azumaya）」，最適合在書房文庫 Supabunko 度過緩慢閱讀的午後。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "四阿（Azumaya）庭園涼亭午後小憩",
+          "scope": "on-property",
+          "detail": "置身開放式庭園涼亭，靜聽鳥鳴與五月楓葉隨風沙沙作響。"
+        },
+        {
+          "title": "岩國錦帶橋五連木橋一日遊",
+          "scope": "nearby-cultural",
+          "detail": "向西驅車 25 分鐘，於溫和暖陽下漫步日本最具代表性的五連拱木橋。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週宮島渡輪排隊潮；五月中下旬平日格外寧靜。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）常使宮島隱身薄霧，最適合館內沙龍休憩與私人湯屋泡湯。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨水潤澤石亭青苔飛石與錦鯉池塘，為不受打擾的氡氣泡湯與文藝閱讀午後勾勒出深邃詩意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日氡氣溫泉與館內芳療護理",
+          "scope": "on-property",
+          "detail": "預約館內水療療程後，於有簷露天浴池靜聽雨聲、舒展身心。"
+        },
+        {
+          "title": "提早入住與深度沙龍靜享",
+          "scope": "on-property",
+          "detail": "申請下午 1:00 提早入住，盡情沉浸於書房文庫與雙雙亭的雨日閱讀時光。"
+        }
+      ],
+      "insiderTip": "六月較平緩的住房率，讓極具特色的獨棟「四阿」客室（如「安庵」或「壺中庵」）容易預訂許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的海岸氣候（23至31°C，降雨偏高）使日間探索宮島略顯悶熱，但古老的管絃祭水上樂舞為盛夏增添奇幻色彩。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "嚴島神社依農曆於七月或八月舉行千年「管絃祭」燈火船隊雅樂盛典；石亭則端出冰鎮瀨戶內星鰻與清涼夏季高湯料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛夏沁涼星鰻與瀨戶內懷石",
+          "scope": "on-property",
+          "detail": "於涼爽套房內細品鮮嫩夏季星鰻，佐以冰鎮廣島清酒。"
+        },
+        {
+          "title": "地下圖書露台夏夜微風小酌",
+          "scope": "on-property",
+          "detail": "待日落海風為山坡帶來涼意後，於隱密露台酒吧享用冰涼睡前酒。"
+        }
+      ],
+      "insiderTip": "七月建議於清晨 7:30 即登島宮島，完美避開日間酷暑與觀光團人潮。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷暑高溫（25至32°C，降雨偏高）、盂蘭盆節人潮與颱風風險影響日間舒適度，較適合靜謐的館內外旅館休憩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "8 月 6 日向東 40 分鐘的廣島舉行和平紀念典禮與夜間放水燈儀式，而石亭林蔭環繞的山坡始終保有寧靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深夜星空露天氡氣風呂",
+          "scope": "on-property",
+          "detail": "待入夜海風吹散庭園暑氣後，於瀨戶內星空下靜泡溫泉。"
+        },
+        {
+          "title": "廣島和平紀念資料館室內參訪",
+          "scope": "nearby-cultural",
+          "detail": "搭乘 JR 向東 40 分鐘，於午間最酷熱時段在冷氣展館內深度省思歷史。"
+        }
+      ],
+      "insiderTip": "八月出發前 48 小時請留意颱風預報，強風期間瀨戶內海渡輪可能暫停航行。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "餘暑未消且適逢颱風降雨高峰（20至28°C，降雨偏高），氣候較不穩定，但宮島海面上的中秋月色極具詩意。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "在過境陣雨空檔間，九月呈現澄澈的中秋明月映照瀨戶內海，廚房亦開始過渡至初秋野菇與栗子風味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋旬味懷石晚宴",
+          "scope": "on-property",
+          "detail": "在靜謐的九月獨享初秋野菇與瀨戶內海時令鮮魚。"
+        },
+        {
+          "title": "月夜沙龍與熟成地酒品鑑",
+          "scope": "on-property",
+          "detail": "於面庭沙龍品飲熟成廣島清酒，靜賞秋月昇空。"
+        }
+      ],
+      "insiderTip": "九月颱風預報期間，請為宮島渡輪與山陽新幹線銜接預留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的晴朗瀨戶內秋日（14至23°C，降雨適中）最適合宮島健行、蒸氣溫泉泡湯與秋季頂級懷石。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "舒爽的 21°C 暖陽照亮宮島海岸，石亭廚房則以秋季松茸、肥美瀨戶內秋魚與早季牡蠣演繹豐收饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深秋松茸與瀨戶內懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密套房內細品香氣四溢的松茸高湯與在地現流海味。"
+        },
+        {
+          "title": "宮島大聖院與山林古道漫步",
+          "scope": "nearby-cultural",
+          "detail": "在清朗十月陽光下探索宮島歷史最悠久、充滿禪意的山腰古剎。"
+        }
+      ],
+      "insiderTip": "十月是內行旅人公認的黃金窗口，既能享受絕佳庭園氣候與宮島風光，又能避開十一月賞楓人潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的秋日（8至17°C，降雨偏低）將宮島著名的紅葉谷公園與石亭自家日本庭園點燃成一片火紅楓海。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬是宮島的視覺巔峰：紅葉谷公園內逾 700 株日本楓樹化作燃燒般的赤紅，與石亭自家如畫的秋楓庭園遙相呼應。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮島紅葉谷公園晨曦賞楓散步",
+          "scope": "nearby-cultural",
+          "detail": "搭乘最早班渡輪登島，趕在午間人潮前漫步 700 株火紅楓樹下。"
+        },
+        {
+          "title": "紅葉景觀露天氡氣溫泉泡湯",
+          "scope": "on-property",
+          "detail": "沉浸於溫熱礦物泉水中，被庭園內耀眼的紅金楓葉溫柔包圍。"
+        }
+      ],
+      "insiderTip": "楓葉季是石亭 12 間客室最快售罄的檔期，請務必提前 6 至 12 個月透過官方電郵或電話預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽晴朗的初冬（3至12°C，降雨偏低）帶來澄澈瀨戶內海景致、肥美初冬牡蠣與跨年人潮前的靜謐溫泉奢華。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月初庭園背風角落仍保留一抹壓軸晚楓，隨後步入寧靜冬日，迎來廣島牡蠣巔峰與冬至柚子暖意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬至溫泉與廣島牡蠣懷石",
+          "scope": "on-property",
+          "detail": "先於蒸氣露天氡氣溫泉暖身，再享用私密溫馨的冬日瀨戶內晚宴。"
+        },
+        {
+          "title": "歲末假期前宮島清幽漫步",
+          "scope": "nearby-cultural",
+          "detail": "在清朗少人的十二月暖陽下，從容細賞嚴島神社與靜謐島嶼小徑。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬既能大啖肥美冬日牡蠣，又能享有跨年週前平緩的住房與房價。"
+    }
+  }
+}

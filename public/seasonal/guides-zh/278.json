@@ -1,0 +1,417 @@
+{
+  "hotelId": 278,
+  "hotelName": "直島旅館 ろ霞 (Naoshima Ryokan Roka)",
+  "city": "直島",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "隱身於距本村家計畫（Art House Project）約5分鐘步程的靜謐山坡，這座三度榮獲米其林一星鑰肯定的旅館，將11間附設私人露天風呂的現代套房、新銳藝術家策展、餐廳「圓（Restaurant En）」壽司懷石料理與咖啡酒吧「Moya」壁爐夜話相融；溫和春花與清爽秋日最適合騎行探訪直島安藤忠雄美術館群，亦可避開夏季酷暑與梅雨渡輪變數。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的瀨戶內海冬日，帶來較從容的地中美術館參觀體驗與冬旬瀨戶內海鮮。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "晴朗冬空讓瀨戶內海島嶼輪廓分明，餐廳「圓」呈獻冬季鰤魚、真鯛與香川牡蠣，咖啡酒吧 Moya 火爐亦自黃昏點亮至23:00。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "餐廳「圓」冬季壽司懷石料理",
+          "scope": "on-property",
+          "detail": "於住客專屬的靜謐用餐空間中，品味新鮮上岸的瀨戶內冬魚與島內栽種蔬果。"
+        },
+        {
+          "title": "清幽造訪地中美術館與倍樂生之家",
+          "scope": "nearby-cultural",
+          "detail": "於冬日靜謐氛圍中，欣賞莫內《睡蓮》與詹姆斯·特瑞爾（James Turrell）光影裝置。"
+        },
+        {
+          "title": "咖啡酒吧 Moya 火爐小酌",
+          "scope": "on-property",
+          "detail": "21:00至23:00於暖爐旁與藝術旅人交流，搭配香川清酒與植物系調酒。"
+        }
+      ],
+      "insiderTip": "直島主要美術館（地中美術館、李禹煥美術館與家計畫）多逢週一休館，建議避開週日至週一住宿；辦理入住時段為15:00至18:00，並以成人旅客（12歲以上）為主要接待對象。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C寒冷乾燥的海岸冬日渡輪排隊較少，思創之庭（Shisou no Niwa）與當期藝術展亦具看頭。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "冬季牡蠣與瀨戶內柑橘於餐廳「圓」展現旬味，住客亦可於清幽氛圍中欣賞特邀藝術家展與思創之庭景致。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "俯瞰聚落山坡的私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "於套房恆溫熱氣戶外浴池中，欣賞冬日光線灑落旅館修復後的山坡果園。"
+        },
+        {
+          "title": "本村家計畫步行導覽",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘走進本村，在較少旺季人潮的冬日探訪南寺與角屋等作品。"
+        }
+      ],
+      "insiderTip": "即使在淡季，二月確認行程後仍建議盡早於線上預約地中美術館與南寺指定時段門票。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "5～14°C溫和晴朗的春日，適合騎乘電動單車往返直島與鄰近豐島。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "cherry-blossom",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "溫和海風讓騎行於宮浦、本村與倍樂生之手間格外順暢，三月下旬沿岸道路亦可見早開櫻花。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "豐島美術館渡輪一日遊",
+          "scope": "concierge-access",
+          "detail": "搭乘晨間高速船前往鄰近豐島，體驗西澤立衛水滴狀建築空間。"
+        },
+        {
+          "title": "餐廳「圓」春季瀨戶內海鮮套餐",
+          "scope": "on-property",
+          "detail": "品味甘甜春旬櫻鯛、竹筍與島內時蔬。"
+        }
+      ],
+      "insiderTip": "本村與美術館區之間有起伏山坡，三月週末建議提前透過旅館預約電動輔助單車。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～19°C溫和春日讓直島海岸神社與藝術場域染上櫻花。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬櫻花點綴草間彌生海濱南瓜與本村歷史木造街巷，旅館亦推出春季特邀藝術家展。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "草間彌生黃南瓜清晨單車騎行",
+          "scope": "nearby-cultural",
+          "detail": "上午7:00騎行前往南側碼頭，趁日間人潮前捕捉海岸南瓜作品。"
+        },
+        {
+          "title": "特邀藝術家展與思創之庭散步",
+          "scope": "on-property",
+          "detail": "於館內藝廊與中庭欣賞日本新銳藝術家當代創作。"
+        }
+      ],
+      "insiderTip": "四月住宿建議提前5至6個月預訂，自高松或宇野搭渡輪抵達宮浦港後可利用旅館免費接駁。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～24°C溫暖晴朗且低濕度的春日，是跳島搭船與戶外藝術體驗的亮眼月份。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "平穩閃耀的碧藍海面適合串遊直島、豐島與犬島，溫和夜晚亦適合於咖啡酒吧 Moya 戶外火爐旁小憩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "犬島精煉所美術館跳島行程",
+          "scope": "concierge-access",
+          "detail": "搭乘晨間渡輪往東，走訪三分一博志運用1909年銅精煉廠遺跡打造的太陽能美術館。"
+        },
+        {
+          "title": "餐廳「圓」初夏壽司懷石",
+          "scope": "on-property",
+          "detail": "細品新鮮瀨戶內章魚、星鰻與明亮島嶼柑橘。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週渡輪高峰，改選五月中旬至下旬以享約22°C晴空與從容看展節奏。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與濕滑騎行山坡，戶外雕塑與島際渡輪較受限。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "梅雨雲霧流轉於瀨戶內海，雨勢則讓旅館階梯式山坡庭園更顯青翠。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "地中美術館與山谷藝廊雨日室內看展",
+          "scope": "nearby-cultural",
+          "detail": "利用旅館接駁或島內巴士，感受雨天光線下安藤忠雄清水混凝土空間的靜謐。"
+        },
+        {
+          "title": "從容套房泡湯與咖啡酒吧 Moya 午後",
+          "scope": "on-property",
+          "detail": "於有頂私人露天浴池中聆聽雨落山坡林木。"
+        }
+      ],
+      "insiderTip": "六月適合慢步調看展，戶外藝術作品區內多有撐傘規範，建議備妥輕便雨衣。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午美術館間騎行較吃力，建議安排清晨出門。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "溫暖海況適合清晨於黃南瓜旁御手洗海灘戲水，晚間則可於餐廳「圓」享用冰涼瀨戶內海鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清晨美術館巡禮與正午套房避暑",
+          "scope": "nearby-cultural",
+          "detail": "上午10:00前走訪戶外作品，下午1:00至4:00高溫時回到冷氣套房休息。"
+        },
+        {
+          "title": "夏季瀨戶內壽司與冰涼香川清酒",
+          "scope": "on-property",
+          "detail": "於晚間以清爽瀨戶內生魚片與冰鎮純米酒消暑。"
+        }
+      ],
+      "insiderTip": "七月正午12:00至16:00建議多利用島內冷氣接駁巴士取代單車騎行。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～32°C暑氣與颱風渡輪停航風險較高，但夏夜星空格外清朗。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "盂蘭盆節假期增添島上夏夜氣息，晚間咖啡酒吧 Moya 火爐旁微風漸涼，香川水蜜桃與無花果亦處於產季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暮色走訪直島錢湯「I♥湯」",
+          "scope": "nearby-cultural",
+          "detail": "日落後於宮浦體驗大竹伸朗打造的奇幻公共藝術錢湯。"
+        },
+        {
+          "title": "咖啡酒吧 Moya 晚間調酒",
+          "scope": "on-property",
+          "detail": "待海風吹涼中庭後，於戶外火爐旁享用瀨戶內柑橘調酒。"
+        }
+      ],
+      "insiderTip": "八月下旬若遇瀨戶內海颱風可能暫停高速船班，往返高松或宇野的渡輪銜接請保留彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "21～28°C溫暖海日偶有颱風陣雨，隨晚間轉涼與秋季藝術展登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "暑假人潮漸退，香川秋無花果、橄欖牛與初秋瀨戶內魚鮮陸續登上餐廳「圓」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "餐廳「圓」初秋壽司懷石料理",
+          "scope": "on-property",
+          "detail": "於靜謐空間品味新鮮上岸的初秋沿岸魚鮮與島內香草。"
+        },
+        {
+          "title": "清幽平日騎行前往倍樂生之家美術館",
+          "scope": "nearby-cultural",
+          "detail": "於九月濕度緩和後，從容欣賞海岸戶外雕塑。"
+        }
+      ],
+      "insiderTip": "九月下旬銀週過後，訂房較為從容且騎行氣溫宜人。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "14～22°C清爽晴朗的秋日，適合跳島騎行、美術館巡禮與旅館秋季藝術展。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月秋光讓直島清水混凝土光影層次分明，旅館同步推出秋季特邀藝術家展，瀨戶內秋旬海鮮亦進入美味期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "直島全日電動單車建築巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於約20°C秋陽下，串聯地中美術館、李禹煥美術館與本村家計畫。"
+        },
+        {
+          "title": "秋季壽司懷石與香川清酒佐餐",
+          "scope": "on-property",
+          "detail": "於餐廳「圓」品味瀨戶內秋旬美饌後，再至 Moya 火爐旁小憩。"
+        }
+      ],
+      "insiderTip": "十月住宿建議提前4至6個月預訂，若希望擁有獨立用餐區與寬敞庭園露台可考慮「ろ霞套房（Roka Suite）」。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～17°C涼爽晴朗的天候，帶來清澈瀨戶內海景致、柔和秋色與溫暖戶外泡湯。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月乾爽晴空讓內海夕陽倒影格外迷人，冬季牡蠣與橄欖和牛亦登上餐廳「圓」菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清爽夕陽私人露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "當暮色降臨，於熱氣浴池中眺望染上秋色的山坡果園。"
+        },
+        {
+          "title": "豐島與直島雙島藝術行程",
+          "scope": "concierge-access",
+          "detail": "於平穩晴朗的十一月渡輪航程中，從容探索兩座藝術島嶼。"
+        }
+      ],
+      "insiderTip": "亦可順道安排前往高松栗林公園（搭渡輪約50分鐘）欣賞十一月秋楓點燈。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "4～12°C微寒乾燥的冬日，帶來清幽展廳、火爐夜話與冬旬瀨戶內海鮮。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "冬日渡輪人潮較少，咖啡酒吧 Moya 火爐上方星空清朗，餐廳「圓」亦以冬旬海鮮為年末畫下句點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歲末壽司懷石晚宴",
+          "scope": "on-property",
+          "detail": "搭配在地清酒，品味當令瀨戶內冬魚與海產。"
+        },
+        {
+          "title": "李禹煥美術館冬日靜心參觀",
+          "scope": "nearby-cultural",
+          "detail": "於較少遊客的冬日光線中，感受石材、鋼構與空間對話。"
+        }
+      ],
+      "insiderTip": "十二月下旬直島各美術館多有年末休館日，規劃假期行程前請先確認展館開放日期。"
+    }
+  }
+}

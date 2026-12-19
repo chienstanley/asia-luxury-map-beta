@@ -1,0 +1,554 @@
+{
+  "hotelId": 36,
+  "hotelName": "京都新門前酒店 (The Shinmonzen)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "由建築大師安藤忠雄操刀、僅設九間風格各異套房並俯瞰祇園垂柳搖曳的白川運河，京都新門前酒店將博物館級當代藝術藏品、深邃檜木浴缸與名廚 Jean-Georges 美饌融為一體。其極致私密的府邸尺度於春櫻秋楓時節最為耀眼，唯未設泳池或大型水療，更適合專注藝術、美食與古都文化沉浸的藏家旅人。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的冬日（1–9°C）在 1 月 3 日後為祇園歷史悠久的新橋與白川巷弄帶來難得的白天寧靜。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "新年初詣過後，祇園木造町家街區重歸靜謐典雅。每間套房的深邃檜木浴缸成為俯瞰靜謐白川運河的私人暖湯庇護，Jean-Georges at The Shinmonzen 則獻上法日交融的冬季品嚐菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春特展，往南搭計程車約 10 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "俯瞰白川運河的私人檜木暖浴",
+          "scope": "on-property",
+          "detail": "浸潤於滿室幽香的檜木浴缸中，感受清冽冬風輕拂私人陽台。"
+        },
+        {
+          "title": "Jean-Georges at The Shinmonzen 冬季品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品嚐揉合京都冬季旬味與醇美佳釀的招牌法美當代料理。"
+        },
+        {
+          "title": "清晨漫步巽橋與花見小路",
+          "scope": "nearby-cultural",
+          "detail": "清晨 7:00 步出大門，獨享空無一人的祇園燈籠古巷。"
+        }
+      ],
+      "insiderTip": "全館僅九間套房且每間獨一無二，抵達前可請訂房團隊依您偏好的藝術家風格（如 Damien Hirst 或 Louise Bourgeois 藏品）協助配房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷氣候（1–10°C）最適合安排祇園私密茶屋宴席、漫步新門前通古董街與清靜賞藝。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日鄰近八坂神社的節分祭，以及門外新門前通林立的古董藝廊，構築出極富底蘊的冬日節奏。館內策展級當代藝術收藏更值得於靜謐午後細細品賞。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，車程約 10 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新門前通古董與藝術藝廊巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步出大廳即可細逛京都首屈一指的江戶陶磁、漆器與書畫古董名街。"
+        },
+        {
+          "title": "套房內專屬按摩與檜木浴",
+          "scope": "on-property",
+          "detail": "於微寒冬日午後在房內享受客製化身體療程與芳香浴鹽泡澡。"
+        },
+        {
+          "title": "八坂神社節分祭",
+          "scope": "nearby-cultural",
+          "detail": "2 月 3 日往東南步行 8 分鐘，欣賞祇園藝伎與舞伎奉納傳統舞踊。"
+        }
+      ],
+      "insiderTip": "京都新門前酒店不設泳池與健身房，建議將時間傾注於祇園散策、古董尋寶與禮賓部安排的頂級餐飲體驗。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和的 4–14°C 春日搭配適中降雨，喚醒套房陽台正下方白川運河畔的經典枝垂櫻。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬，祇園享譽國際的白川運河櫻樹就在酒店私人陽台外燦爛盛開，成就京都最上鏡的櫻花水岸。Jean-Georges 餐廳亦換上京都春筍與鮮嫩春草等季節美饌。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "京都市中心沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人陽台獨攬白川運河櫻景",
+          "scope": "on-property",
+          "detail": "無須步入街頭人潮，直接於陽台品飲晨間咖啡或暮色香檳俯瞰滿開櫻枝。"
+        },
+        {
+          "title": "Jean-Georges 水岸露台春季午宴",
+          "scope": "on-property",
+          "detail": "於運河畔露天座席用餐，任粉嫩櫻瓣隨風輕拂身側。"
+        },
+        {
+          "title": "祇園私人茶屋（Ochaya）夜宴",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排步程數分鐘內的私密晚宴，近距離欣賞藝伎或舞伎演藝。"
+        }
+      ],
+      "insiderTip": "全館僅九間套房，白川運河櫻景更是京都稀世珍寶，三月下旬至四月上旬務必提前 8 至 12 個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人的 9–19°C 氣候讓滿開櫻花就在陽台之外綻放，並可輕鬆步行觀賞祇園「都踊」。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月上旬滿開粉櫻籠罩白川運河與巽橋，祇園甲部歌舞練場亦於步行 7 分鐘處上演年度「都踊」舞踊公演。您的私人陽台宛如凌駕於京都最夢幻春景之上的專屬包廂。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年特展，往南約 10 分鐘車程。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展，往東北約 10 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園「都踊」春季舞踊公演",
+          "scope": "nearby-cultural",
+          "detail": "步行 7 分鐘至祇園甲部歌舞練場，親賞京都四月最具代表性的藝伎舞台盛事。"
+        },
+        {
+          "title": "白川與鴨川清晨賞櫻漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 步出大門，拍攝垂柳與落櫻輕漂於靜謐水面的絕美畫面。"
+        },
+        {
+          "title": "Jean-Georges 春季品嚐菜單",
+          "scope": "on-property",
+          "detail": "以生氣勃勃的法日春季佳餚搭配姊妹莊園 Villa La Coste 佳釀歡慶花季。"
+        }
+      ],
+      "insiderTip": "建議預訂高樓層套房（如頂樓套房或三樓套房），可於白川通白天賞櫻人潮之上保有更佳隱私。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，14–24°C 的晴暖日子帶來運河畔翠綠垂柳與鴨川露天納涼床。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "翠綠柳絲輕拂白川運河水面，往西步行 3 分鐘即達剛開幕的鴨川納涼床。溫和的五月夜晚最適合在私人陽台啜飲姊妹莊園 Château La Coste 的普羅旺斯粉紅酒。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鴨川納涼床川床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "往西步行 3 分鐘進入先斗町，於河面之上的露天木台享用夏季京懷石。"
+        },
+        {
+          "title": "Jean-Georges 運河畔露台朝食",
+          "scope": "on-property",
+          "detail": "於 20°C 晴朗晨光中，在水岸旁享用現烤烘焙與日式元素早午餐。"
+        },
+        {
+          "title": "館內當代藝術藏品私人導覽",
+          "scope": "on-property",
+          "detail": "於安藤忠雄建築空間內，深度鑑賞村上隆、杉本博司與 Louise Bourgeois 等大師真跡。"
+        }
+      ],
+      "insiderTip": "五月中下旬（5 月 6 日之後）是入住京都新門前酒店的隱藏黃金期：運河氣候絕佳、川床開幕且祇園巷弄較為從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（19–27°C）為祇園石板路披上浪漫雨霧，同時大幅減少白天人潮。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "梅雨季讓白川運河石岸與垂柳泛起濕潤光澤，祇園亦難得清靜。鄰近祇園懷石板前陸續端出夏季鱧魚，雨天午後則最適合翻閱藝術畫冊並沉浸於檜木暖浴。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展，車程約 10 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨訪建仁寺",
+          "scope": "nearby-cultural",
+          "detail": "往南步行 7 分鐘，細賞雙龍圖天井與雨水浸潤的深邃青苔禪庭。"
+        },
+        {
+          "title": "午後佳釀與藝術沉浸時光",
+          "scope": "on-property",
+          "detail": "品飲姊妹莊園 Villa La Coste 的自然動力葡萄酒，靜賞細雨輕敲運河。"
+        },
+        {
+          "title": "祇園米其林懷石名店私密訂席",
+          "scope": "concierge-access",
+          "detail": "善用六月較清幽的檔期，輕鬆預約鄰近一位難求的祇園星級板前。"
+        }
+      ],
+      "insiderTip": "六月是美食藏家的聰明之選：祇園最難預訂的頂尖懷石名店，在此時遠比春秋兩季容易入手。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24–31°C）加上祇園祭洶湧街頭人潮，白天觀光格外耗費體力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "京都新門前酒店位處祇園祭核心地帶，距離八坂神社神輿渡御（7 月 17 日、24 日）與四條通宵山燈火（7 月 14–16 日）僅數分鐘步程。退回安藤忠雄清涼的清水模與木質空間，瞬間重拾寧靜。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園祭宵山夜遊",
+          "scope": "nearby-cultural",
+          "detail": "7 月 14–16 日日落後往西步行 10 分鐘，感受滿街花車與傳統樂聲。"
+        },
+        {
+          "title": "Jean-Georges 清涼夏季品嚐饗宴",
+          "scope": "on-property",
+          "detail": "於冷氣舒爽的室內享用鮮甜夏季海鮮、冷湯與冰鎮普羅旺斯粉紅酒。"
+        },
+        {
+          "title": "先斗町夏夜河畔小酌",
+          "scope": "nearby-cultural",
+          "detail": "入夜後跨過鴨川步行 3 分鐘，於微風徐徐的河畔品味雞尾酒。"
+        }
+      ],
+      "insiderTip": "7 月 14–17 日四條通與祇園周邊實施交通管制，建議安排步行可達的餐廳並向禮賓部確認祭典時程。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最炎熱的月份（25–33°C），悶熱濕氣與偶發颱風陣雨令白天觀光格外吃力。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「大文字五山送火」點亮夜空，往西步行 3 分鐘至鴨川橋樑即可輕鬆仰望。日落後漫步燈火搖曳的祇園古巷，是八月最迷人的探索時段。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三條大橋觀賞五山送火",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日往西步行 3 分鐘，直擊大文字篝火在東山連峰燃起。"
+        },
+        {
+          "title": "貴船溪谷川床料理",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排私人專車北上，於冰涼山溪上方消暑用餐。"
+        },
+        {
+          "title": "深夜調酒與白川晚風",
+          "scope": "on-property",
+          "detail": "待夜色降溫後，於私密酒吧或套房陽台悠然小酌。"
+        }
+      ],
+      "insiderTip": "由於酒店不設泳池，正午酷熱時段建議安排冷氣開放的美術館巡禮，或北上貴船避暑一日遊。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫由暖漸涼（20–28°C），月初雖有颱風降雨風險，但九月下旬可把握最後納涼床與清幽祇園。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月是鴨川納涼床的最後月份（至 9 月 30 日止），距離酒店僅數分鐘步程且晚風較盛夏舒爽許多。初秋無花果、丹波栗與松茸亦陸續現身祇園各大餐廳。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末鴨川納涼床晚宴",
+          "scope": "nearby-cultural",
+          "detail": "往西步行 3 分鐘，趁九月下旬微涼秋風品嚐露天河畔懷石。"
+        },
+        {
+          "title": "Jean-Georges 初秋菜單搶先品賞",
+          "scope": "on-property",
+          "detail": "於運河畔私密空間細味初秋京都食材與法式醬汁的迷人對話。"
+        },
+        {
+          "title": "新門前通古董與藝廊悠閒散策",
+          "scope": "nearby-cultural",
+          "detail": "以從容的平季步調細逛門外古董名店與當代藝廊。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、九間套房較易預訂，且祇園夜色格外清幽。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 14–22°C 氣候搭配適中降雨，造就祇園漫步、秋季美饌與時代祭的理想條件。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "清朗的十月秋夜為祇園木造茶屋與白川運河披上浪漫光暈。10 月 22 日京都迎來時代祭，香氣馥郁的當令松茸與秋季新酒則主導鄰近懷石板前。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季武士甲冑與藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園百年茶屋私人藝伎晚宴",
+          "scope": "concierge-access",
+          "detail": "於鄰近歷史茶屋品嚐秋季京懷石，沉浸於傳統藝伎款待美學。"
+        },
+        {
+          "title": "時代祭歷史大遊行",
+          "scope": "nearby-cultural",
+          "detail": "10 月 22 日往西北步行 10 分鐘，觀賞 2,000 名身著歷代考究服飾的隊伍。"
+        },
+        {
+          "title": "Jean-Georges 秋季品嚐晚宴",
+          "scope": "on-property",
+          "detail": "於燈火映照的白川運河畔，品嚐炭烤秋根蔬果、松茸與日本和牛。"
+        }
+      ],
+      "insiderTip": "十月套房與禮賓部代訂的祇園懷石席次務必提前 4 至 6 個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 8–17°C 日子與東山極盛緋紅楓海，使十一月成為京都最令人嚮往的季節。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月中下旬將鄰近的知恩院、高台寺與南禪寺染成熾熱緋紅。自熱鬧的夜楓點燈歸來，退回滿室當代藝術的靜謐安藤忠雄套房與熱氣氤氳的檜木浴缸，療癒感無與倫比。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨探訪南禪寺與永觀堂紅葉",
+          "scope": "nearby-cultural",
+          "detail": "開門時分往東搭乘 10 分鐘計程車，搶先欣賞京都最具代表性的緋紅楓庭。"
+        },
+        {
+          "title": "夜楓巡禮後的檜木暖浴",
+          "scope": "on-property",
+          "detail": "結束微寒的秋夜漫步後，於俯瞰白川運河的深邃檜木浴缸徹底回暖。"
+        },
+        {
+          "title": "祇園秋季京懷石與清酒搭餐",
+          "scope": "concierge-access",
+          "detail": "於鄰近私密板前細品當令極盛松茸與秋鯛珍饈。"
+        }
+      ],
+      "insiderTip": "全館僅九間套房，十一月中旬往往提前 9 至 12 個月售罄，建議提早鎖定並預約機場或車站專車接駁。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冽的 3–11°C 氣候，結合十二月初殘楓、祇園「事始」傳統與歲末前靜謐古巷。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "festivals"
+      ],
+      "seasonalHighlights": "12 月 13 日祇園迎來象徵新年籌備啟程的「事始（Kotohajime）」，藝伎與舞伎身著盛裝穿梭門外新橋與花見小路互道問候。12 月 31 日往東步行 10 分鐘即可於知恩院聆聽 108 響除夜之鐘。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "祇園「事始」晨間散策",
+          "scope": "nearby-cultural",
+          "detail": "12 月 13 日步出大門，親睹藝伎與舞伎身著正裝和服向師匠拜早年的珍貴傳統。"
+        },
+        {
+          "title": "Jean-Georges 歲末節慶品嚐晚宴",
+          "scope": "on-property",
+          "detail": "於運河畔以黑松露、松葉蟹與年份香檳歡慶佳節。"
+        },
+        {
+          "title": "知恩院除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日往東步行 10 分鐘，親睹 17 名僧侶齊力撞響日本最大梵鐘。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 10–22 日）是隱藏版奢華甜蜜期，不僅能親歷祇園事始盛事，人潮亦少且套房較易預訂。"
+    }
+  }
+}

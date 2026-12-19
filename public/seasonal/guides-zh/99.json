@@ -1,0 +1,424 @@
+{
+  "hotelId": 99,
+  "hotelName": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
+  "city": "八幡平",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    7,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    6,
+    11
+  ],
+  "annualOverview": "榮獲 2026 世界滑雪大獎「日本最佳滑雪酒店」殊榮，這座位於岩手東北高原、僅設 38 間客房的超奢華滑進滑出（Ski-in/Ski-out）聖殿，集結檜木與岩石天然溫泉浴場、每日免費下午茶與餐前酒時光，以及「白露（Shiratsuyu）」主餐廳。其山岳節奏於一至二月「阿斯匹靈粉雪」滑雪季、八月涼爽高原避暑與十月火紅八幡平紅葉步入巔峰。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下乾爽粉雪氣候（-10至-2°C，降雪豐沛）呈現安比高原傳奇的極輕「阿斯匹靈粉雪」滑進滑出體驗、蒸氣露天風呂與洲際尊榮禮遇。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "一月是東北粉雪季核心，安比 21 條壓雪與樹林雪道排隊人潮遠少於二世古。每位住客皆享有每日免費下午茶與「畚（Mocco）」酒吧餐前酒時光，隨後於「白露」享用岩手風土晚宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "滑進滑出頭班極致粉雪暢滑",
+          "scope": "on-property",
+          "detail": "直接自酒店滑雪管家中心滑上未經觸碰、輕如羽毛的東北粉雪雪道。"
+        },
+        {
+          "title": "檜木與岩石天然露天風呂雪後泡湯",
+          "scope": "on-property",
+          "detail": "沉浸於深厚雪牆環繞的蒸氣露天溫泉，徹底融化滑雪後的疲憊。"
+        },
+        {
+          "title": "免費餐前酒時光與「白露」岩手晚宴",
+          "scope": "on-property",
+          "detail": "先以免費香檳與精緻小點慶賀滑雪日，再細品岩手前澤牛與三陸海岸鮮美海味。"
+        }
+      ],
+      "insiderTip": "冬季高峰期間度假村內所有餐廳極易客滿，「白露」與周邊安比餐廳晚宴請務必提前數月預訂。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "深厚乾爽的高山積雪（-10至-1°C，降雪豐沛）維持巔峰野雪樹林雪況與前森山樹冰景致，搭配爐邊奢華氛圍格外迷人。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二月迎來安比全年最厚積雪與霧冰山毛櫸林雪鞋健行黃金期，歸來後正適合體驗 Lavila Spa 療程與「畚（Mocco）」酒吧威士忌品飲。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雪貓（Cat-Ski）或樹林野雪粉雪導覽",
+          "scope": "concierge-access",
+          "detail": "在安比專業山岳嚮導帶領下，深入人煙稀少的純淨白樺林野雪秘境。"
+        },
+        {
+          "title": "Lavila Spa 滑雪後修復療程",
+          "scope": "on-property",
+          "detail": "泡入天然溫泉前，以客製化草本芳療徹底舒緩滑雪疲憊肌群。"
+        }
+      ],
+      "insiderTip": "建議自東京搭乘東北新幹線至盛岡站（約 2 小時 10 分鐘），再轉乘 50 分鐘度假村接駁巴士或私人專車，切勿在二月大雪中自駕。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "陽光普照的春季滑雪天氣（-6至4°C，降雪適中）帶來悠長晴空與鬆軟春雪，一路延續至三月底雪季尾聲。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 4,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "晴朗的三月藍天自山頂纜車站展現岩手山壯麗全景，春季滑雪住宿方案則持續至 2027 年 3 月 28 日，CP 值極佳。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晴空春季長距離雪道暢滑",
+          "scope": "on-property",
+          "detail": "在清朗東北藍天下，幾乎免排隊暢滑 5 公里長的寬闊暖陽雪道。"
+        },
+        {
+          "title": "雪道景觀免費下午茶",
+          "scope": "on-property",
+          "detail": "一邊欣賞滑雪者滑下前森山坡，一邊悠閒享用免費三層架甜點與茗茶。"
+        }
+      ],
+      "insiderTip": "推薦預訂附設私人檜木溫泉浴池的「尊榮套房（Premier Suite）」，享受從容的春滑清晨。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪泥濘與纜車減班（-1至10°C，降雨適中）標誌安比由雪季轉入綠季的寧靜過渡期，惟山下盛岡月底迎來櫻花。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "滑雪纜車於四月初至中旬陸續結束營運，部分季節餐廳休館至夏季；四月中旬著名的「八幡平盾形火山線（Aspite Line）」重新通車，展現高達 8 公尺的壯觀雪之迴廊。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "八幡平盾形火山線雪之迴廊自駕",
+          "scope": "nearby-cultural",
+          "detail": "四月中旬公路開通後驅車 30 分鐘，穿越高聳壯觀的純白雪牆公路。"
+        },
+        {
+          "title": "靜謐溫泉與美食靜養假期",
+          "scope": "on-property",
+          "detail": "在近乎獨享的 38 間客房空間裡，悠閒體驗每日免費下午茶與餐前酒。"
+        }
+      ],
+      "insiderTip": "四月適逢安比轉入綠季，預訂前請先向禮賓部確認確切的纜車與餐廳營業日程。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽多風的高原氣候（5至17°C，降雨適中）帶來初露新綠與八幡平「龍之眼」融雪奇景，但多數夏季設施至七月方開放。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "五月下旬八幡平鏡沼融雪形成如夢似幻的藍綠色「八幡平龍之眼（Dragon Eye）」自然奇觀，安比山毛櫸林亦抽出嫩綠新芽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "八幡平「龍之眼」融雪健行奇觀",
+          "scope": "nearby-cultural",
+          "detail": "五月下旬前往 40 分鐘車程外的鏡沼，親睹短暫現身的藍綠色火山口融雪奇景。"
+        },
+        {
+          "title": "「白露」春季東北山菜懷石",
+          "scope": "on-property",
+          "detail": "品嚐鮮採東北野生山菜與三陸沿岸鮮美海味。"
+        }
+      ],
+      "insiderTip": "五月高海拔步道仍殘留積雪與泥濘，請務必備妥保暖衣物與防水登山靴。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨雲霧與清涼山霧（10至21°C，降雨偏高）常籠罩群峰，最適合靜謐高爾夫、室內溫泉與從容餐飲。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "安比高原高爾夫俱樂部 36 洞蔥鬱球道於清靜的六月空氣中開放，細雨森林亦令館內天然溫泉更添靜謐韻味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "安比高原高爾夫俱樂部高原揮桿",
+          "scope": "nearby-cultural",
+          "detail": "趁六月雨歇空檔，在薄霧白樺林環繞下暢打人煙稀少的 18 洞。"
+        },
+        {
+          "title": "雨日溫泉與免費下午茶時光",
+          "scope": "on-property",
+          "detail": "於館內從容享用每日甜點、香檳餐前酒與礦物溫泉泡湯。"
+        }
+      ],
+      "insiderTip": "六月低住房率帶來全年最親民房價，升等至寬敞套房的機會亦最高。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清涼舒爽的高原空氣（15至25°C，降雨偏高）使安比成為遠離東京酷暑的綠季勝地，山頂纜車與雲海觀景同步展開。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "夏季綠季盛大展開，可搭乘晨間纜車登上前森山頂欣賞壯闊雲海、暢打涼爽高山高爾夫，並在日本最大次生山毛櫸林中享受森林浴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "前森山晨曦雲海纜車觀景",
+          "scope": "nearby-cultural",
+          "detail": "清晨搭纜車登上 1,304 公尺山頂，手捧咖啡俯瞰翻湧的高山雲海。"
+        },
+        {
+          "title": "安比山毛櫸林專人導覽漫步",
+          "scope": "concierge-access",
+          "detail": "在舒爽 22°C 高原空氣中，漫步於參天山毛櫸樹蔭下的清涼步道。"
+        }
+      ],
+      "insiderTip": "搭乘清晨雲海纜車前，請於前一晚向禮賓部確認翌晨的雲海出現機率預報。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清涼微風的高山氣候（16至26°C，降雨適中）使安比高原成為躲避平地熱浪的絕佳避暑勝地，並可順遊盛岡三颯舞祭與觀星。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "當東京酷熱難耐，安比高原依然涼爽宜人，適合高原高爾夫、夜間觀星纜車與暮色泡湯；鄰近盛岡亦於 8 月 1 至 4 日舉行金氏世界紀錄「盛岡三颯舞祭」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛岡三颯舞祭太鼓遊行之旅",
+          "scope": "nearby-cultural",
+          "detail": "8 月 1 至 4 日向南 50 分鐘前往盛岡，親身感受數千名太鼓手齊鳴的震撼遊行。"
+        },
+        {
+          "title": "前森山夜間觀星纜車體驗",
+          "scope": "nearby-cultural",
+          "detail": "入夜後搭纜車登頂，仰望零光害的璀璨夏日銀河。"
+        }
+      ],
+      "insiderTip": "東北夏日祭典與涼爽避暑氣候吸引眾多日本資深旅人，八月住宿請務必提前 3 個月預訂。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "轉涼清朗的氣溫（11至21°C，降雨偏高）為八幡平高海拔群峰染上第一抹秋色，惟過境颱風偶爾帶來豐沛雨勢。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬八幡平高山濕原迎來日本本州最早的紅葉，館內「白露」亦同步推出岩手珍貴的秋季松茸料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋八幡平濕原木棧道散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步木棧道，欣賞高山草海與花楸樹率先轉為金紅交織。"
+        },
+        {
+          "title": "「白露」岩手松茸與三陸秋收晚宴",
+          "scope": "on-property",
+          "detail": "以岩手精釀清酒與佳釀佐配東北巔峰秋收山海珍饈。"
+        }
+      ],
+      "insiderTip": "鎖定九月下旬造訪，搶先在十月週末塞車前捕捉八幡平第一波早秋紅葉。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清冽晴朗的秋日（5至15°C，降雨適中）將安比山毛櫸林與八幡平盾形火山線點燃成全日本最壯麗的紅金楓海。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "整個十月金黃山毛櫸林環抱度假村，絕美的八幡平盾形火山線滿山火紅與琥珀交織——與熱氣騰騰的露天風呂堪稱絕配。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "八幡平盾形火山線賞楓兜風",
+          "scope": "nearby-cultural",
+          "detail": "驅車 30 分鐘馳騁日本首屈一指的山岳紅葉公路，俯瞰燃燒般的山谷。"
+        },
+        {
+          "title": "紅葉纜車與天然溫泉雙重饗宴",
+          "scope": "on-property",
+          "detail": "先搭纜車滑過金紅交織的白樺山坡，再浸入蒸氣天然溫泉徹底放鬆。"
+        }
+      ],
+      "insiderTip": "十月住宿請提前 4 個月預訂，並建議於盛岡站租車以便深入探索八幡平各大秋季山嶺公路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "寒冷蕭瑟的初冬（-1至8°C，降雨適中）適逢八幡平盾形火山線與高爾夫球場冬季封閉，而雪場須待十二月才開季。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八幡平盾形火山線於十一月初冬季封路、高爾夫亦歇業，安比高原步入降雪前的寂靜空窗，僅適合純粹館內泡湯與美食靜養。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "入冬前靜謐溫泉與水療靜養",
+          "scope": "on-property",
+          "detail": "在近乎無人的靜謐氛圍中，獨享每日免費下午茶、餐前酒與礦物泡湯。"
+        },
+        {
+          "title": "盛岡城跡公園壓軸紅葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "向南 50 分鐘前往海拔較低的盛岡市區，捕捉最後一抹火紅楓色。"
+        }
+      ],
+      "insiderTip": "除非專程為淡季超值房價與純粹館內泡湯而來，否則建議待十二月雪季開幕後再訪。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "寒峭多雪的初冬（-7至1°C，降雪豐沛）歡慶安比雪場 45 週年開季（2026年12月5日）與聖誕粉雪，惟月初積雪厚度視氣候而定。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "安比雪山度假村於 2026 年 12 月歡慶 45 週年（12 月 5 日開季，並於 12 月 15 日舉行 45 週年特別慶典），12 月 19 日起全面推出完整冬季纜車與餐飲方案。",
+      "oneTimeEvents": [
+        {
+          "title": "安比高原 45 週年慶典活動",
+          "startDate": "2027-12-15",
+          "endDate": "2027-12-15",
+          "note": "於安比雪山度假村雪道盛大舉辦的 45 週年全園區慶祝活動。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "早季首滑與 45 週年紀念滑雪",
+          "scope": "on-property",
+          "detail": "直接自雪具管家中心滑出，搶先在十二月新雪上刻劃第一道雪痕。"
+        },
+        {
+          "title": "「白露」節慶冬日岩手晚宴",
+          "scope": "on-property",
+          "detail": "以岩手頂級和牛、三陸海鮮與香檳歡慶聖誕與歲末佳節。"
+        }
+      ],
+      "insiderTip": "建議鎖定 12 月 19 日以後入住，享有更豐厚的雪道積雪與全面開放的冬季餐廳陣容。"
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "hotelId": 5,
+  "hotelName": "Four Seasons Hotel Tokyo at Otemachi",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Occupying the top six floors of Otemachi One overlooking the Imperial Palace Gardens, Forbes Five-Star Four Seasons Hotel Tokyo at Otemachi pairs Michelin-starred French dining at est, Italian terrazza dining at PIGNETO, and award-winning cocktails at VIRTÙ with a 39th-floor spa pool. Its sky-high urban rhythm peaks during spring cherry blossoms and golden autumn foliage, while crisp winter skies deliver razor-sharp Mt. Fuji views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver crystal-clear Mt. Fuji views from the 39th-floor pool and suites with calm post-holiday occupancy.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry winter air frames snow-capped Mt. Fuji directly across the Imperial Palace Gardens from west-facing suites and THE SPA's 20-meter pool. Chef Guillaume Bracaval's Michelin-starred est highlights peak winter Japanese seafood and root vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Michelin-Starred Winter Tasting at est",
+          "scope": "on-property",
+          "detail": "Experience French technique applied to 95% locally sourced winter Japanese ingredients overlooking the palace."
+        },
+        {
+          "title": "39th-Floor Heated Pool & Vitalizing Steam",
+          "scope": "on-property",
+          "detail": "Swim above the winter skyline and unwind in the ofuro-inspired vitality pool."
+        },
+        {
+          "title": "Yamanashi Vermouth & Cocktails at VIRTÙ",
+          "scope": "on-property",
+          "detail": "Sample VIRTÙ's exclusive locally crafted vermouths and Paris-meets-Tokyo cocktails at Asia's #26 bar."
+        }
+      ],
+      "insiderTip": "Request an Imperial Palace Garden View room on the 37th or 38th floor in winter for unobstructed sunrise-to-sunset Mt. Fuji sightlines."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) maintain peak Mt. Fuji visibility and uncrowded access to est, VIRTÙ, and nearby Imperial Palace plum blossoms.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early plum blossoms perfume the Imperial Palace East Gardens just steps across the moat. THE LOUNGE serves seasonal strawberry afternoon tea curated by Pastry Chef Michele Abbatemarco.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Seasonal Afternoon Tea at THE LOUNGE",
+          "scope": "on-property",
+          "detail": "Enjoy winter strawberry pastries and Japanese teas framed by 39th-floor panoramic palace views."
+        },
+        {
+          "title": "Imperial Palace East Gardens Plum Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes from the tower to stroll among fragrant blooming ume trees in quiet winter sun."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure last-minute dinner tables at est and quiet morning laps in the 39th-floor pool."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) reopen comfortable outdoor seating on PIGNETO's 40-seat terrazza alongside late-March cherry blossoms along Chidorigafuchi Moat.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Late March ignites Chidorigafuchi Moat (a 12-minute walk west) with overhanging cherry trees, while VIRTÙ pours its signature Sakura Sazerac and THE LOUNGE unveils spring sakura afternoon tea.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Chidorigafuchi Sakura Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk west along the Imperial Palace moat at 7:00 AM to enjoy cherry blossoms before crowds arrive."
+        },
+        {
+          "title": "Sakura Sazerac & Skyline Dusk at VIRTÙ",
+          "scope": "on-property",
+          "detail": "Sip spring-inspired Japanese-French cocktails in the Art Deco 39th-floor bar."
+        }
+      ],
+      "insiderTip": "Book late-March and early-April rooms 6 months ahead, as Imperial Palace Garden View suites sell out first for sakura season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura around the Imperial Palace and prime al fresco dining on PIGNETO's and est's sky terraces.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Mild April weather brings peak open-air dining on PIGNETO's 40-seat terrazza and est's 10-seat outdoor terrace overlooking the blossoming Imperial Palace grounds.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Al Fresco Italian Lunch on PIGNETO Terrazza",
+          "scope": "on-property",
+          "detail": "Dine outdoors 39 floors above the palace gardens on artisanal pizzas and Tuscan-Sicilian classics."
+        },
+        {
+          "title": "Hasegawa Eiga Sake Experience",
+          "scope": "on-property",
+          "detail": "Join a curated 70-minute tasting of rare Japanese sakes paired with seasonal spring bites."
+        }
+      ],
+      "insiderTip": "Request an outdoor terrace table at PIGNETO when reserving April lunch, as the 40 terrazza seats fill rapidly on sunny days."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) highlights lush emerald greenery across the Imperial Palace Gardens once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Vibrant fresh greenery (shinryoku) carpets the palace grounds directly below the hotel, making morning runs along the 5 km palace loop and terrace aperitifs effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Imperial Palace 5 km Morning Run",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside Otemachi One to join Tokyo's premier moatside running route in fresh May air."
+        },
+        {
+          "title": "Private Tsukiji Outer Market Guided Tour",
+          "scope": "concierge-access",
+          "detail": "Explore Tokyo's culinary heart with a hotel specialist to taste seasonal spring seafood."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm spa hours and comfortable outdoor dining."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) limit terrace dining, though direct underground access to Otemachi Station keeps transit completely dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct basement connections link Otemachi One to five subway lines without stepping into the rain, while misty June clouds drift dramatically past the 39th-floor spa pool.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Ideal rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "THE SPA Yakusugi Forest Ritual",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June storms for bespoke treatments inspired by Japanese botanicals."
+        },
+        {
+          "title": "Whisky Experience Tasting",
+          "scope": "on-property",
+          "detail": "Spend a rainy afternoon discovering rare Japanese whiskies with VIRTÙ's spirits specialists."
+        }
+      ],
+      "insiderTip": "Use Otemachi Station's direct underground C4/C5 connection to reach Ginza, Marunouchi, and Tokyo Station completely umbrella-free."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking grueling, favoring sky-high indoor luxury, spa afternoons, and evening cocktails at VIRTÙ.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Chilled seasonal cocktails like the Yuzu Nagi at VIRTÙ and light summer seafood courses at est provide refined shelter from Tokyo's humid July afternoons.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Showmanship at VIRTÙ",
+          "scope": "on-property",
+          "detail": "Escape street-level humidity with world-class cocktails and panoramic night views (no reservations required)."
+        },
+        {
+          "title": "Summer Lunch at est",
+          "scope": "on-property",
+          "detail": "Enjoy Chef Bracaval's bright summer Japanese-French menu in the cool, sunlit 39th-floor dining room."
+        }
+      ],
+      "insiderTip": "Arrive at VIRTÙ right at 5:00 PM opening on weekends to secure prime window seats without waiting."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 39th-floor spa and dining into a cool urban oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Corporate travel slows during mid-August Obon, leaving Otemachi's wide boulevards and THE SPA's 20-meter pool unusually calm and unhurried.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum in Roppongi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Skyline Pool & Vitality Mist Circuit",
+          "scope": "on-property",
+          "detail": "Spend peak afternoon heat alternating between the 39th-floor pool, mist chair, and relaxation lounge."
+        },
+        {
+          "title": "In-Room Breakfast & Slow Morning",
+          "scope": "on-property",
+          "detail": "Wake to Japanese or Western breakfast delivered overlooking the sunlit Imperial Palace Gardens."
+        }
+      ],
+      "insiderTip": "Rely on the underground Otemachi walkways or hotel taxis during midday August heat."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit outdoor terrazza reliability, though Tokyo's autumn museum season opens nearby.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat eases in late September, est introduces early-autumn mushrooms and chestnuts while THE LOUNGE shifts to autumn harvest afternoon teas.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at PIGNETO",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Italian antipasti and handmade pastas in the lively 39th-floor show kitchen."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces on rainy September afternoons 15 minutes away."
+        }
+      ],
+      "insiderTip": "Keep outdoor terrazza reservations flexible in September, as PIGNETO's indoor dining room shares the same panoramic views."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 39th-floor terrazza dining, palace walks, and autumn gastronomy at est extraordinary.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp 20°C sunshine restores clear western horizons toward Mt. Fuji, while est's autumn Caviar Course and Japanese alpine wine pairings reach peak seasonal richness.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunset Aperitivo on PIGNETO Terrazza",
+          "scope": "on-property",
+          "detail": "Watch crisp autumn twilight settle over the Imperial Palace with Italian wines and antipasti."
+        },
+        {
+          "title": "Autumn Caviar & Terroir Course at est",
+          "scope": "on-property",
+          "detail": "Indulge in a nine-course Michelin-starred celebration of peak autumn Japanese ingredients."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travel in Otemachi and Marunouchi."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues, crimson maples in the Imperial Palace Gardens, and crystal-clear Mt. Fuji views.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "From 39 floors up, the entire Imperial Palace forest glows in patches of gold and crimson, while Marunouchi Illumination switches on its champagne-gold lights just 5 minutes south.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Imperial Palace & Marunouchi Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly outside through golden ginkgo trees and early champagne-gold holiday lights."
+        },
+        {
+          "title": "Autumn Afternoon Tea at THE LOUNGE",
+          "scope": "on-property",
+          "detail": "Savor chestnut and autumn-fruit pastries overlooking the colorful palace canopy."
+        }
+      ],
+      "insiderTip": "Request a west-facing suite in November to watch sunsets silhouette snow-dusted Mt. Fuji above the autumn palace trees."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver razor-sharp Mt. Fuji clarity, glittering holiday menus, and VIRTÙ's glamorous New Year's Eve Countdown Party.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Clear winter skies reveal snow-covered Mt. Fuji daily, while VIRTÙ hosts its signature New Year's Eve Countdown Party on December 31 with free-flow Krug Champagne, caviar, and bluefin tuna canapés.",
+      "oneTimeEvents": [
+        {
+          "title": "VIRTÙ New Year's Eve Countdown Party",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "On-property 39th-floor Art Deco countdown featuring free-flow Krug Champagne and caviar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Holiday Tasting at est",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Michelin-starred French-Japanese gastronomy."
+        },
+        {
+          "title": "Morning Swim with Clear Mt. Fuji Views",
+          "scope": "on-property",
+          "detail": "Swim in the sunlit 39th-floor pool beneath cloudless winter skies."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full holiday illuminations and crisp Mt. Fuji views before December 23–31 peak rates."
+    }
+  }
+}

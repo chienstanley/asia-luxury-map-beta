@@ -1,0 +1,48 @@
+{
+  "version": "20261219c",
+  "total": 598,
+  "indexFile": "japan-index.json",
+  "indexBytes": 680157,
+  "regions": {
+    "japan-hakone": {
+      "file": "details/japan-hakone.json",
+      "count": 9,
+      "bytes": 18396
+    },
+    "japan-hokkaido": {
+      "file": "details/japan-hokkaido.json",
+      "count": 27,
+      "bytes": 50645
+    },
+    "japan-kyoto": {
+      "file": "details/japan-kyoto.json",
+      "count": 113,
+      "bytes": 243054
+    },
+    "japan-kyushu": {
+      "file": "details/japan-kyushu.json",
+      "count": 29,
+      "bytes": 55118
+    },
+    "japan-okinawa": {
+      "file": "details/japan-okinawa.json",
+      "count": 9,
+      "bytes": 16774
+    },
+    "japan-osaka": {
+      "file": "details/japan-osaka.json",
+      "count": 76,
+      "bytes": 156472
+    },
+    "japan-other": {
+      "file": "details/japan-other.json",
+      "count": 94,
+      "bytes": 176240
+    },
+    "japan-tokyo": {
+      "file": "details/japan-tokyo.json",
+      "count": 241,
+      "bytes": 515254
+    }
+  }
+}

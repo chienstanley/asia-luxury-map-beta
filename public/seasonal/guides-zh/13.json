@@ -1,0 +1,480 @@
+{
+  "hotelId": 13,
+  "hotelName": "東京文華東方酒店 (Mandarin Oriental, Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐擁日本橋三井塔樓（Nihonbashi Mitsui Tower）30至38樓、俯瞰歷史商區，榮獲富比士五星殊榮的東京文華東方酒店（Mandarin Oriental, Tokyo），集結 Signature、Sense、8席 Tapas Molecular Bar、38樓 The Pizza Bar 與 Sushi Shin by Miyakawa，以及37樓水療中心；高空視野在日本橋櫻花盛開的春櫻與金秋時最盛，乾燥冬日則可眺望富士山。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來38樓文華酒廊與 K'shiki 清晰富士山視野，假期後餐飲亦較從容。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓朝西套房與37樓水療活力池可清晰眺望白雪覆頂的富士山，樓下歷史福德神社亦迎來新年參拜人潮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "8 席 Tapas Molecular Bar 分子料理晚宴",
+          "scope": "on-property",
+          "detail": "於每日兩場晚間時段中，體驗現場分子料理（限12歲以上）。"
+        },
+        {
+          "title": "37 樓水療中心活力池與乾式桑拿",
+          "scope": "on-property",
+          "detail": "俯瞰冬日東京天際線，於落地窗活力池與桑拿中放鬆（本館未設游泳池）。"
+        },
+        {
+          "title": "日本橋歷史街區與三越百貨散步",
+          "scope": "nearby-cultural",
+          "detail": "下樓即可走訪福德神社與歷史悠久的日本橋三越本店。"
+        }
+      ],
+      "insiderTip": "本館未設游泳池，37樓水療中心以高空活力池、桑拿與護理療程為主。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度，38樓 The Pizza Bar 與 Sushi Shin by Miyakawa 訂位亦較從容。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "文華酒廊於俯瞰東京晴空塔的景致中推出冬日草莓下午茶，Sushi Shin by Miyakawa 亦呈獻冬日北海道海鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "38 樓 The Pizza Bar 8 席披薩割烹",
+          "scope": "on-property",
+          "detail": "透過禮賓部預約，體驗柴火披薩板前套餐。"
+        },
+        {
+          "title": "Sense 週末點心早午餐",
+          "scope": "on-property",
+          "detail": "於37樓面向東京晴空塔的空間中，品味手工粵式點心與茶飲。"
+        }
+      ],
+      "insiderTip": "The Pizza Bar on 38th 與 Tapas Molecular Bar 席位有限，建議提前60天左右請禮賓部協助預約。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓塔樓下方日本橋櫻花祭於三月中旬登場，江戶櫻通亦見粉紅燈火。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月中旬起三井塔樓下方江戶櫻通與 COREDO 室町周邊舉行日本橋櫻花祭，暮色時分歷史建築立面染上粉紅燈光。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約15分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "江戶櫻通晚間點燈賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "步出三井塔樓即可欣賞櫻花與粉紅燈飾映照歷史街景。"
+        },
+        {
+          "title": "Signature 春季法式品嚐晚宴",
+          "scope": "on-property",
+          "detail": "於高出日本橋37層樓的空間中，品味當代法式春旬菜色。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，若想眺望皇居與富士山可留意朝西客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來日本橋櫻花盛景，步行可至東京站與銀座，美食店舖亦推出春旬甜點。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬江戶櫻通與隅田川畔櫻花盛開，一樓文華東方美食店亦推出春季櫻花糕點與雲朵造型蛋糕（Kumo）。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "美食店 (The Gourmet Shop) 雲朵蛋糕 (Kumo Cake)",
+          "scope": "on-property",
+          "detail": "趁每日限量售罄前前往一樓咖啡廳選購。"
+        },
+        {
+          "title": "三井紀念美術館春季特展",
+          "scope": "nearby-cultural",
+          "detail": "步行至相鄰1929年三井本館，欣賞茶道文物與國寶館藏。"
+        }
+      ],
+      "insiderTip": "地下通道直通三越前站（銀座線與半藏門線），前往東京各地相當便利。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後適合走訪日本橋百年工藝店舖與河畔橋樑，晚間亦有現場爵士。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月氣候溫和，適合步行走訪日本橋300年歷史和紙、刀具與柴魚店舖，晚間則可於37樓文華酒吧聆聽現場爵士樂。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約15分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋職人手工藝與柴魚散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘內即可走訪榛原（Haibara）和紙、木屋刀具與寧本（Ninben）等江戶老舖。"
+        },
+        {
+          "title": "文華酒吧 (Mandarin Bar) 晚間現場爵士",
+          "scope": "on-property",
+          "detail": "週一至週六於37樓伴隨現場爵士演出品嚐日式植物系調酒。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的餐飲與水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度常讓38樓窗景多雲霧，但地下通道直通三越前站與室町商場讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下連通通道連接日本橋三井塔樓、三越前站、COREDO 室町與日本橋三越，六月下雨免撐傘。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "文華東方水療中心時光儀式 (Time Ritual)",
+          "scope": "on-property",
+          "detail": "六月雨天於高空水療套房中體驗全身護理與活力池。"
+        },
+        {
+          "title": "室內金魚藝術展與三越百貨行程",
+          "scope": "nearby-cultural",
+          "detail": "於日本橋室內展館與百貨美食街避開六月陣雨。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，38樓 The Pizza Bar 板前席位預約相對較彈性。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但有日本橋夏季風鈴傳統與38樓冷氣餐飲。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "七月至八月日本橋常有夏季風鈴與金魚燈籠等傳統布置，增添夏意，38樓 K'shiki 亦提供涼爽視野。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日本橋夏季風鈴散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪福德神社林蔭風鈴步道，聆聽玻璃風鈴清脆聲響。"
+        },
+        {
+          "title": "K'shiki 38 樓夏季義式午餐",
+          "scope": "on-property",
+          "detail": "於38樓享用手工義大利麵與東京市景。"
+        }
+      ],
+      "insiderTip": "七月正午可利用三越前站地下通道前往銀座與東京站，減少戶外日曬。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，九間冷氣餐飲空間與37樓水療則提供避暑去處。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間日本橋金融辦公區較為安靜，37樓水療中心與文華酒廊氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sushi Shin by Miyakawa 夏季割烹",
+          "scope": "on-property",
+          "detail": "於38樓搭配冰涼清酒，品味當令江戶前壽司。"
+        },
+        {
+          "title": "文華酒廊下午茶",
+          "scope": "on-property",
+          "detail": "午後高溫時於室內享用季節果物糕點與逾20款茶飲。"
+        }
+      ],
+      "insiderTip": "若偏好較寬敞的轉角休憩空間與景觀浴缸，可留意文華尊榮客房（Mandarin Grand Room）。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但 Sense 中秋月餅與初秋菜色增添看頭。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Sense 於中秋時節推出粵菜與月餅，Signature 亦逐步加入初秋菇蕈與栗子。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約15分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sense 初秋粵式晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰點燈的東京晴空塔，搭配中國茶品味當令粵菜。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約15分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月若計畫自鄰近東京站搭乘新幹線，請留意颱風交通公告。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓富士山能見度回升，走訪歷史日本橋與銀座亦十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C秋陽照亮日本橋歷史石橋與職人街區，Signature 與 Tapas Molecular Bar 亦推出秋季套餐。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Signature 秋季法式美饌",
+          "scope": "on-property",
+          "detail": "於37樓搭配酒窖佳釀，享用當代法式秋旬套餐。"
+        },
+        {
+          "title": "日本橋河川遊船與橋樑散步",
+          "scope": "nearby-cultural",
+          "detail": "距此約5分鐘步程至日本橋碼頭搭船，於十月陽光下巡遊市內運河。"
+        }
+      ],
+      "insiderTip": "十月為東京旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合銀杏秋色、清晰富士山視野與日本橋及丸之內初冬燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾爽十一月空氣讓38樓可清晰眺望白雪富士山，日本橋與相鄰丸之內亦陸續點亮冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "文華酒廊秋季下午茶",
+          "scope": "on-property",
+          "detail": "於38樓欣賞秋日暮色，享用栗子與秋果糕點。"
+        },
+        {
+          "title": "日本橋至丸之內紅葉與燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘，串聯金黃銀杏與冬日燈飾。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞夕陽勾勒的富士山輪廓，可留意朝西客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來清晰富士山視野、Tapas Molecular Bar 節慶套餐與日本橋冬日燈飾。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店於 Signature、Sense 與 Tapas Molecular Bar（12月18日至1月3日節慶場次）推出假期菜單，美食店亦供應節慶蛋糕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tapas Molecular Bar 節慶分子料理",
+          "scope": "on-property",
+          "detail": "以節慶分子料理套餐歡慶聖誕與跨年夜。"
+        },
+        {
+          "title": "K'shiki 晴空冬晨早餐",
+          "scope": "on-property",
+          "detail": "於38樓享用早餐，遠眺白雪覆頂的富士山。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶燈飾與清晰視野，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

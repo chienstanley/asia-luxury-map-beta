@@ -1,0 +1,480 @@
+{
+  "hotelId": 12,
+  "hotelName": "東京艾迪遜酒店 (The Tokyo EDITION)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "由隈研吾與伊恩·施拉格（Ian Schrager）操刀並坐落於虎之門東京世界之門（Tokyo World Gate）31至36樓，東京艾迪遜酒店（The Tokyo EDITION, Toranomon）將約500株植栽的高空大廳酒吧、湯姆·艾肯斯（Tom Aikens）主理的 The Jade Room + Garden Terrace，以及亞洲50大酒吧之一 Gold Bar at EDITION 相融；正面東京鐵塔的露台在春秋兩季最盛，乾燥冬日則可享清晰市景。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來31樓大廳酒吧近距離東京鐵塔視野與 Gold Bar 夜色，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓鐵塔景觀客房與 The Blue Room 正面凝望點燈的東京鐵塔，一樓 Gold Bar at EDITION 則以「Two Faces」酒單營造摩登夜色（多逢週日、週一公休）。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Gold Bar at EDITION 創意調酒",
+          "scope": "on-property",
+          "detail": "於一樓時髦空間中，體驗調酒與現場 DJ 氛圍。"
+        },
+        {
+          "title": "31 樓室內泳池與艾迪遜水療中心",
+          "scope": "on-property",
+          "detail": "於天窗自然光下暢遊，並體驗 Le Labo 香氛護理。"
+        },
+        {
+          "title": "愛宕神社冬日參拜登階",
+          "scope": "nearby-cultural",
+          "detail": "步行約6分鐘，走過石階前往東京天然地勢較高的神社。"
+        }
+      ],
+      "insiderTip": "若想自窗邊近距離欣賞東京鐵塔，可優先留意尊榮東京鐵塔景觀客房（Premier Tokyo Tower View）。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容的 The Jade Room 用餐、大廳酒吧冬日草莓下午茶與芝公園早梅散步。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "31樓植栽大廳酒吧於二月推出冬日草莓下午茶，米其林星級主廚湯姆·艾肯斯主理的 The Jade Room 亦呈獻冬旬日本食材料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Jade Room 冬日品嚐晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰港區夜景，品味融合日本食材的當代法式料理。"
+        },
+        {
+          "title": "大廳酒吧植栽下午茶",
+          "scope": "on-property",
+          "detail": "於約500株綠植與隈研吾木質空間中，享用季節茶飲與糕點。"
+        }
+      ],
+      "insiderTip": "二月 The Blue Room 與 The Jade Room 靠窗席位預約相對較彈性。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓31樓花園露台於黃昏恢復舒適氛圍，鄰近增上寺、芝公園與麻布台亦於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬鄰近增上寺、芝公園與步行約5分鐘外的麻布台之丘櫻花綻放，31樓花園露台亦適合黃昏小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "花園露台暮色調酒",
+          "scope": "on-property",
+          "detail": "於31樓綠意露台正面迎向東京鐵塔，舉杯迎接春暮。"
+        },
+        {
+          "title": "增上寺與芝公園賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約12分鐘，欣賞櫻花、古寺與東京鐵塔景致。"
+        }
+      ],
+      "insiderTip": "若希望擁有面向東京鐵塔的寬敞私人景觀陽台，可留意露台套房（Terrace Suite）。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來 The Jade Room + Garden Terrace 戶外用餐時光與港區櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫和四月晚間讓花園露台成為高空用餐與小酌熱門去處，步行約5分鐘外麻布台之丘亦展現春意。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Jade Room + Garden Terrace 戶外晚宴",
+          "scope": "on-property",
+          "detail": "於31樓露台燈火與東京鐵塔相伴下，品味當令料理。"
+        },
+        {
+          "title": "麻布台之丘與數位藝術散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約5分鐘，走訪都市綠意園區與數位藝術展館。"
+        }
+      ],
+      "insiderTip": "四月週末花園露台座位熱門，建議提前數週預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後適合31樓露台休憩與六本木看展，晚間 Gold Bar 氛圍亦佳。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "大廳綠植與芝公園、麻布台五月新綠相映，溫和夜晚亦適合於 Gold Bar 享受 DJ 音樂。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此步行約12分鐘外的六本木新城森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Blue Room 晨光早餐",
+          "scope": "on-property",
+          "detail": "於寶藍絲絨卡座中，俯瞰東京鐵塔與東京灣享用早餐。"
+        },
+        {
+          "title": "六本木藝文與藝廊午後",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約12分鐘至森美術館與三得利美術館。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的露台與水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度常讓戶外花園露台暫停開放，但地下通道直通神谷町站讓雨天無須撐傘。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "地下通道連接東京世界之門與神谷町站（日比谷線），六月下雨免撐傘，31樓植栽大廳外則見雨霧。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "艾迪遜水療中心招牌黑茶護理",
+          "scope": "on-property",
+          "detail": "六月雨天於室內體驗 Le Labo 黑茶香氛按摩與舒緩療程。"
+        },
+        {
+          "title": "31 樓大廳酒吧雨日調酒",
+          "scope": "on-property",
+          "detail": "於約500株綠植與白色沙發間，欣賞雨霧中的東京鐵塔。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，萬豪旅享家會員升等尊榮東京鐵塔景觀客房的機會相對較佳。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但日落後露台海風與 Gold Bar 深夜調酒具夏夜魅力。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "日落後31樓花園露台吹拂海灣晚風，一樓 Gold Bar 亦營業至深夜（多逢週二至週六）。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gold Bar 深夜調酒與 DJ",
+          "scope": "on-property",
+          "detail": "於一樓時髦酒吧中，搭配調酒與音樂度過夏夜。"
+        },
+        {
+          "title": "麻布台之丘數位藝術正午避暑",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘即可抵達，於午後高溫時段在室內展館消暑。"
+        }
+      ],
+      "insiderTip": "七月正午可利用直通神谷町站地下通道前往銀座與六本木。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，但31樓採光泳池與大廳酒廊提供室內避暑。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間虎之門商辦區較為安靜，31樓泳池與大廳酒吧氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "31 樓天窗泳池與按摩池",
+          "scope": "on-property",
+          "detail": "於自然光灑落的泳池中暢遊，舒緩夏日暑氣。"
+        },
+        {
+          "title": "The Blue Room 夏季晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰東京鐵塔夏日燈飾，享用季節料理。"
+        }
+      ],
+      "insiderTip": "東京鐵塔於夏季多採用清冷銀白燈色，秋冬則轉為暖橘色調，可留意季節變化。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，花園露台天候較多變，但鄰近美術館秋季特展陸續揭幕。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬暑氣漸退，The Jade Room 逐步加入初秋日本食材，國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Jade Room 初秋晚宴",
+          "scope": "on-property",
+          "detail": "於31樓室內餐室中，品味湯姆·艾肯斯初秋套餐。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約10分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月花園露台用餐可保留室內 The Jade Room 席位作備案，同樣可欣賞東京鐵塔。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓31樓花園露台夜色與走訪麻布台之丘及六本木十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月東京鐵塔轉回暖橘秋冬燈色，在約18°C清爽秋氣的半露天花園露台眺望格外迷人。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "花園露台夕陽與晚宴",
+          "scope": "on-property",
+          "detail": "於約18°C秋氣中，在暖橘東京鐵塔映襯下享用戶外餐飲。"
+        },
+        {
+          "title": "Gold Bar 秋季調酒品鑑",
+          "scope": "on-property",
+          "detail": "於虎之門人氣夜場酒吧品嚐日式植物系秋特調。"
+        }
+      ],
+      "insiderTip": "十月為東京設計與休閒旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合芝公園與愛宕神社紅楓、清晰天際線與初冬燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月愛宕神社與芝公園染上紅楓，六本木新城櫸坂通與麻布台之丘亦於十一月中旬至下旬陸續點亮冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "愛宕神社與芝公園秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步於東京鐵塔周邊紅楓與金黃銀杏間。"
+        },
+        {
+          "title": "大廳酒吧秋季下午茶",
+          "scope": "on-property",
+          "detail": "於隈研吾木質與植栽大廳中，享用季節糕點。"
+        }
+      ],
+      "insiderTip": "十一月可留意高樓層尊榮東京鐵塔景觀客房，欣賞秋日夕照與夜景。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來清晰東京鐵塔視野、The Jade Room 節慶菜單、Gold Bar 假期夜色與麻布台聖誕市集。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "31樓大廳酒吧與 Gold Bar 推出節慶與跨年活動，步行約5分鐘外的麻布台之丘亦設有聖誕市集。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Jade Room 節慶品嚐套餐",
+          "scope": "on-property",
+          "detail": "搭配香檳，享用湯姆·艾肯斯節慶套餐歡慶佳節。"
+        },
+        {
+          "title": "麻布台與六本木冬日燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約5分鐘，逛逛聖誕市集與燈飾大道。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具節慶氛圍與清晰天際線，房價亦較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

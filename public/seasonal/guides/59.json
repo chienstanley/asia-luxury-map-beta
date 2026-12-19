@@ -1,0 +1,457 @@
+{
+  "hotelId": 59,
+  "hotelName": "Higashiyama Niseko Village, a Ritz-Carlton Reserve",
+  "city": "Niseko",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "Tucked at the base of Mount Niseko Annupuri with unobstructed views of Mount Yotei, Japan's first Ritz-Carlton Reserve pairs ski-in/ski-out powder access and mineral-rich rotenburo onsen with intimate farm-to-table dining at Yukibana and omakase at Sushi Nagi. Deep winter powder and cool, emerald-green Hokkaido summers define its dual peak seasons, while muddy spring thaw and pre-snow November are best avoided.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Sub-zero temperatures (-10 to -2C, high snowfall) deliver Niseko's driest, deepest Japow powder and atmospheric snow-framed onsen soaking.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Relentless Siberian powder storms drop waist-deep snow across Niseko Village's tree runs, while peak Hokkaido winter hairy crab, sea urchin, and Shiraoi wagyu anchor evening menus at Yukibana and Sushi Nagi.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "First-Tracks Backcountry & Tree Skiing",
+          "scope": "concierge-access",
+          "detail": "Step straight out of the ski valet with a private mountain guide for untracked January powder in Niseko Village's birch glades."
+        },
+        {
+          "title": "Snow-Framed Mineral Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Sink into steaming alkaline thermal waters outdoors as fresh snowflakes drift down over Mount Yotei."
+        },
+        {
+          "title": "Intimate Winter Omakase at Sushi Nagi",
+          "scope": "on-property",
+          "detail": "Reserve one of the few counter seats for peak-season Hokkaido shellfish, fatty tuna, and local Niseko sake."
+        }
+      ],
+      "insiderTip": "Book January stays, private ski guides, and Sushi Nagi (closed Wednesdays and Sundays) at least 6 months ahead; never self-drive in Niseko's whiteout conditions—use private resort transfers."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, snowy days (-10 to -1C, high snowfall) combine deep winter powder with slightly clearer skies for Mount Yotei views.",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Consistent powder refreshes the slopes daily while Lunar New Year celebrations bring festive energy and the nearby Sapporo Snow Festival (Feb 4-11) and Otaru Snow Light Path animate central Hokkaido.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Snowshoeing Through Birch Forests",
+          "scope": "concierge-access",
+          "detail": "Explore silent, snow-laden backcountry trails with a Higashiyama naturalists' guide before warming up with hot cocoa."
+        },
+        {
+          "title": "Apres-Ski Alpine Cocktails at Ume Lounge",
+          "scope": "on-property",
+          "detail": "Unwind beside the roaring fireplace with bespoke Hokkaido botanical cocktails and rare Japanese whiskies."
+        },
+        {
+          "title": "Thermal Recovery at Spa Chasi",
+          "scope": "on-property",
+          "detail": "Soothe ski-weary muscles with a deep-tissue massage using local birch and mugwort oils."
+        }
+      ],
+      "insiderTip": "Request a Yotei Reserve Room on a higher floor so you can watch Mount Yotei emerge from winter clouds during crisp February mornings."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Milder, sunnier ski days (-6 to 3C, moderate snowfall) offer bluebird views of Mount Yotei and softer spring snow with thinner lift lines.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Longer daylight hours and frequent bluebird mornings make March the best winter month for photographing Mount Yotei, with lighter snowfalls still refreshing upper-mountain bowls.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Bluebird Spring Skiing Across Niseko United",
+          "scope": "on-property",
+          "detail": "Carve wide-open groomed runs under bright March sunshine with minimal lift queues."
+        },
+        {
+          "title": "Private Niseko Sake & Whisky Distillery Tour",
+          "scope": "concierge-access",
+          "detail": "Take a short afternoon drive to Niseko Distillery (craft gin and whisky) and Niseko Shuzo sake brewery."
+        },
+        {
+          "title": "Farm-to-Table Lunch at Yukibana",
+          "scope": "on-property",
+          "detail": "Dine on Hokkaido dairy, winter root vegetables, and grilled seafood against sunlit views of Mount Yotei."
+        }
+      ],
+      "insiderTip": "Early-to-mid March delivers the best balance of powder mornings and sunny afternoons before lower-elevation snow turns slushy."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Melting snow and muddy trails (-1 to 9C, moderate rain) coincide with Niseko Village ski lift closures in early April and quiet village dining.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Niseko Village ski lifts typically close in early April as the valley enters snowmelt season, leaving the reserve exceptionally peaceful for pure onsen and spa seclusion.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Uninterrupted Onsen & Spa Chasi Retreat",
+          "scope": "on-property",
+          "detail": "Enjoy near-private access to the mineral-rich indoor and outdoor thermal baths during the quietest weeks of spring."
+        },
+        {
+          "title": "Spring Kaiseki & Seafood at Yukibana",
+          "scope": "on-property",
+          "detail": "Sample early spring Hokkaido asparagus and coastal shellfish without peak-season dining crowds."
+        }
+      ],
+      "insiderTip": "Expect most Niseko Village lifts and many Hirafu seasonal restaurants to be closed; rent a car if you plan to explore coastal Otaru or Lake Toya."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings late cherry blossoms in the valley, though high mountain trails remain snowbound.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Hokkaido's late cherry blossoms bloom in early-to-mid May around Kutchan and Makkari, while Niseko Village Golf Course opens for the green season as valley snow recedes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Spring Sakura Drive Around Mount Yotei",
+          "scope": "concierge-access",
+          "detail": "Tour blooming cherry trees framed against the still-snowcapped cone of Mount Yotei in early May."
+        },
+        {
+          "title": "Early-Season Round at Niseko Village Golf Course",
+          "scope": "nearby-cultural",
+          "detail": "Tee off on the scenic Arnold Palmer-designed course right beside the hotel as fairways awaken."
+        }
+      ],
+      "insiderTip": "Many mountain hiking trails stay muddy or snow-covered until June; focus on scenic drives, golf, and onsen soaking."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry days (9 to 20C, low rain) avoid mainland Japan's rainy season, ushering in green-season golf, rafting, and fresh asparagus.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Unlike Honshu, Hokkaido largely escapes the tsuyu monsoon; June brings crisp air, blooming lupines, peak Niseko green asparagus, and spring snowmelt rafting on the Shiribetsu River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiribetsu River Spring Rafting",
+          "scope": "concierge-access",
+          "detail": "Navigate clear, snowmelt-fed rapids winding through lush birch forests with a private river guide."
+        },
+        {
+          "title": "Higashiyama Farm-to-Table Market Tour",
+          "scope": "concierge-access",
+          "detail": "Visit local Niseko dairy farms and asparagus growers before enjoying their harvest at Yukibana."
+        },
+        {
+          "title": "Evening Fireplace Drinks at Ume Lounge",
+          "scope": "on-property",
+          "detail": "Savor chilled Hokkaido craft gin tonics as cool June twilight settles over Mount Yotei."
+        }
+      ],
+      "insiderTip": "June is Hokkaido's best-kept secret for escaping Tokyo and Kyoto's monsoon humidity at fraction-of-winter luxury rates."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) offer a cool alpine refuge from mainland heat, with peak summer produce and outdoor adventures.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July unlocks Mount Yotei's alpine wildflowers, Shakotan Peninsula's legendary summer sea urchin (uni) harvest, and long, luminous evenings at Niseko Village's Pure outdoor adventure park.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Shakotan Peninsula Uni & Coastal Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 75 minutes northwest for peak-season summer sea urchin and cobalt-blue cliffside views."
+        },
+        {
+          "title": "Summer Omakase at Sushi Nagi",
+          "scope": "on-property",
+          "detail": "Taste sweet, creamy Hokkaido summer uni and local line-caught white fish at the hinoki counter."
+        },
+        {
+          "title": "Guided E-Bike Ride Through Niseko Farmlands",
+          "scope": "concierge-access",
+          "detail": "Cycle past potato blossoms, artisanal bakeries, and panoramic Mount Yotei vistas in 22C sunshine."
+        }
+      ],
+      "insiderTip": "Pack a light fleece for evenings and bring insect repellent if hiking forest trails around Shinsen-numa marsh."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant, refreshing mountain warmth (15 to 25C, moderate rain) makes Higashiyama a premier summer retreat for hiking, golf, and Hokkaido melons.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak summer sweet corn, Yubari melons, and Niseko tomatoes headline Yukibana, while Lake Toya's nightly summer fireworks (45 minutes south) and clear starry skies reward outdoor explorers.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Hike to Shinsen-numa Marsh & Mount Annupuri",
+          "scope": "concierge-access",
+          "detail": "Walk elevated wooden boardwalks to a serene subalpine marsh framed by volcanic ridges."
+        },
+        {
+          "title": "Championship Golf at Niseko Village",
+          "scope": "nearby-cultural",
+          "detail": "Play 18 holes across lush mountain fairways in crisp alpine air without mainland summer humidity."
+        },
+        {
+          "title": "Lake Toya Sunset & Fireworks Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private afternoon drive to volcanic Lake Toya for lakeside dining and nightly summer fireworks."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter golf tee times; early and late August offer effortless tranquility."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) bring early autumn harvests, clear mountain air, and serene pre-foliage trails.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Hokkaido's autumn harvest begins with freshly dug potatoes, pumpkins, salmon roe (ikura), and Yoichi orchard grapes and apples, while the first hints of gold touch high-elevation ridges.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yoichi Wine & Nikka Whisky Private Tour",
+          "scope": "concierge-access",
+          "detail": "Journey 60 minutes north to sample boutique Hokkaido Pinot Noir wineries and the historic Nikka Yoichi Distillery."
+        },
+        {
+          "title": "Autumn Harvest Tasting at Yukibana",
+          "scope": "on-property",
+          "detail": "Celebrate Hokkaido's bountiful September harvest with roasted squash, autumn salmon, and local cheeses."
+        },
+        {
+          "title": "Morning Mineral Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy crisp 12C mornings in the steaming outdoor rotenburo surrounded by quiet birch woods."
+        }
+      ],
+      "insiderTip": "September is ideal for food-and-wine travelers who want Yoichi winery access and peaceful golf without summer family crowds."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Brisk, invigorating days (3 to 14C, moderate rain) showcase brilliant golden birch and crimson maple foliage across Niseko's volcanic slopes.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Peak koyo autumn foliage sweeps down from Mount Annupuri and Shinsen-numa Marsh (early-to-mid October) into the valley, with the first dusting of snow often crowning Mount Yotei's summit.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Niseko Panorama Line Foliage Drive",
+          "scope": "concierge-access",
+          "detail": "Wind over the mountain pass past glowing yellow birches, red rowan trees, and steaming volcanic vents."
+        },
+        {
+          "title": "Autumn Foliage Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in hot mineral waters framed by falling golden leaves as crisp autumn air settles."
+        },
+        {
+          "title": "Seasonal Sake & Sushi Pairing at Sushi Nagi",
+          "scope": "on-property",
+          "detail": "Taste rich autumn Pacific saury, fresh ikura, and aged Hokkaido sakes at the intimate counter."
+        }
+      ],
+      "insiderTip": "Target October 5-20 for peak foliage; note that the Niseko Panorama Line closes for winter in late October once early snow arrives."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn leaves gone and ski lifts still closed until late November or early December.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "Golf courses and mountain passes are closed for winter, and snowpack is still building on the slopes, making November a quiet transitional month best suited for pure spa and onsen rest.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Restorative Spa Chasi & Onsen Sanctuary",
+          "scope": "on-property",
+          "detail": "Spend quiet pre-winter days alternating between heated mineral baths, dry saunas, and bespoke massages."
+        },
+        {
+          "title": "Fireside Whisky & Comfort Dining at Ume Lounge",
+          "scope": "on-property",
+          "detail": "Watch early winter flurries sweep across the valley from beside the lounge fireplace."
+        }
+      ],
+      "insiderTip": "Skip November if you want skiing or hiking; winter snow tires become mandatory on all Hokkaido rental cars this month."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) launch Niseko's ski season, peaking in late December with holiday energy and deepening powder.",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Niseko Village ski lifts open in early December, building to full terrain by Christmas, while festive alpine dinners, Champagne toasts at Ume Lounge, and New Year's Eve celebrations fill the reserve.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Season Powder Skiing & Ski Valet Service",
+          "scope": "on-property",
+          "detail": "Enjoy freshly warmed boots and direct slope access as December storms build Niseko's legendary base."
+        },
+        {
+          "title": "Festive Hokkaido Tasting Dinner at Yukibana",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and New Year's Eve with Hokkaido crab, wagyu, and vintage champagnes."
+        },
+        {
+          "title": "Snowy Evening Soak in the Outdoor Onsen",
+          "scope": "on-property",
+          "detail": "Unwind beneath winter stars as fresh snow blankets the surrounding birch trees."
+        }
+      ],
+      "insiderTip": "Early December (Dec 1-15) offers quieter slopes and lower rates, while Christmas through New Year's requires booking 6-9 months ahead."
+    }
+  }
+}

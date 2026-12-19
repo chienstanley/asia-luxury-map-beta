@@ -1,0 +1,472 @@
+{
+  "hotelId": 282,
+  "hotelName": "TAYUTA",
+  "city": "Kami-Amakusa",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "Set on tranquil Hioi Island inside Unzen-Amakusa National Park, TAYUTA is an ultra-intimate all-suite maritime sanctuary where every suite features a private natural mineral hot spring overlooking the Amakusa islands and marina. Paired with 'Amakusa Conviviality' gastronomy at Restaurant U—celebrating spiny lobster, sea urchin, and black abalone on hand-thrown Amakusa porcelain—it shines during mild spring and autumn sea breezes.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mild coastal winter days (4–12°C) with low rainfall bring calm seas, private onsen warmth, and peak Amakusa winter seafood.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Amakusa's mild marine climate stays notably warmer than inland Kumamoto. At Restaurant U, the 'Amakusa Winter Gourmet' season showcases sweet kuruma-ebi tiger prawns, winter oysters, black abalone, and Amakusa Daio heritage chicken served on local Amakusa porcelain.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Amakusa Winter Gourmet Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Savor freshly landed Amakusa seafood, local citrus, and wagyu plated on hand-thrown island ceramics."
+        },
+        {
+          "title": "Private Natural Onsen & Sauna Overlooking the Marina",
+          "scope": "on-property",
+          "detail": "Soak in silky sulfur-sodium-chloride spring water in complete privacy watching winter light across the calm bay."
+        },
+        {
+          "title": "Wild Bottlenose Dolphin Watching Cruise",
+          "scope": "nearby-cultural",
+          "detail": "Amakusa's resident pod of 200 wild dolphins swims year-round, with calm winter mornings offering crisp visibility."
+        }
+      ],
+      "insiderTip": "Book the secluded 119-sqm AMAKUSA Suite for its private infinity pool, sauna, and open-air onsen, or the HARBOR SAUNA Suite for direct marina views."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Mild, mostly dry coastal weather (5–13°C) pairs Amakusa's quietest month with private kiln visits and peak winter citrus.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Amakusa's famed dekopon and ponkan citrus reach peak sweetness in February. Quiet winter afternoons invite guided visits to nearby Amakusa porcelain kilns—where Japan's finest white porcelain stone is quarried—and unhurried private onsen soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Guided Amakusa Porcelain Kiln & Artisan Visit",
+          "scope": "concierge-access",
+          "detail": "Visit local ceramicists who craft TAYUTA's custom tableware from Amakusa's prized porcelain stone."
+        },
+        {
+          "title": "Slow-Living Suite Retreat & Private Onsen",
+          "scope": "on-property",
+          "detail": "Spend quiet winter afternoons reading in the lounge and soaking in 24-hour natural mineral water."
+        },
+        {
+          "title": "Scenic Drive Across the Five Bridges of Amakusa",
+          "scope": "nearby-cultural",
+          "detail": "Explore the island-hopping coastal bridges in crisp, crowd-free winter sunshine."
+        }
+      ],
+      "insiderTip": "Because Amakusa's islands are spread out, rent a car from Kumamoto Airport or Kumamoto Station for effortless coastal exploration."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild 8–17°C coastal days with moderate rain launch Amakusa's prized spring murasaki-uni sea urchin season and coastal blossoms.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "March opens Amakusa's celebrated murasaki-uni (purple sea urchin) harvest—sweet, creamy, and pulled straight from nearby waters for Restaurant U. Late March also brings cherry blossoms framing the emerald archipelago.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Sea Urchin (Murasaki-Uni) Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Amakusa purple sea urchin paired with local spring vegetables and Kumamoto sake."
+        },
+        {
+          "title": "AMAKUSA Suite Terrace & Open-Air Onsen",
+          "scope": "on-property",
+          "detail": "Lounge on your sunlit oceanfront daybed as warm spring sea breezes return."
+        },
+        {
+          "title": "Sakitsu Village UNESCO Hidden Christian Heritage Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive south in mild spring weather to see the Gothic wooden church standing right beside the fishing bay."
+        }
+      ],
+      "insiderTip": "Reserve spring stays 3 to 4 months ahead to catch Amakusa's coveted murasaki-uni sea urchin season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant 12–21°C coastal weather delivers shimmering archipelago views, peak spring sea urchin, and calm island roads.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Early April pairs coastal cherry blossoms with calm, sunlit seas ideal for island cruising and dolphin watching. Restaurant U's 'Amakusa Conviviality' menu celebrates peak spring sea urchin, sea bream, and island herbs.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Amakusa Archipelago Island-Hopping & Dolphin Cruise",
+          "scope": "nearby-cultural",
+          "detail": "Glide across calm emerald waters in 20°C sunshine to encounter wild bottlenose dolphins."
+        },
+        {
+          "title": "Sunset Aperitifs from the SUNSET Suite Terrace",
+          "scope": "on-property",
+          "detail": "Watch golden spring sunsets melt into the Ariake Sea from your private deck."
+        },
+        {
+          "title": "Spring Gastronomy at Restaurant U",
+          "scope": "on-property",
+          "detail": "Enjoy freshly landed shellfish and Amakusa wagyu on bespoke island ceramics."
+        }
+      ],
+      "insiderTip": "Avoid April 29–May 5 (Golden Week), when the Five Bridges of Amakusa experience heavy holiday traffic."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny 16–25°C days after Golden Week (May 5) deliver prime poolside lounging, sea kayaking, and vibrant coastal skies.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May brings the year's finest weather for lounging by the AMAKUSA Suite's private pool and exploring Unzen-Amakusa National Park's pine-studded islets under crystal-blue skies.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Pool & Daybed Lounging in the AMAKUSA Suite",
+          "scope": "on-property",
+          "detail": "Spend unhurried 24°C afternoons alternating between your private pool, sauna, and natural hot spring."
+        },
+        {
+          "title": "Sea Kayaking Among the Matsushima Islets",
+          "scope": "nearby-cultural",
+          "detail": "Paddle calm, clear coastal waters right inside Unzen-Amakusa National Park."
+        },
+        {
+          "title": "Early-Summer Seafood Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Celebrate May's bounty of black abalone, local chicken, and island vegetables."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for ideal private-pool temperatures and tranquil island roads."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Humid 20–27°C weather with heavy Kyushu tsuyu rain limits boating and sunsets, though summer aka-uni (red sea urchin) season opens.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "While heavy June rain shrouds the islands in mist, gastronomy lovers know June marks the opening of Amakusa's ultra-prized aka-uni (red sea urchin) season—sweeter and rarer than spring uni—served fresh at Restaurant U.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rare Summer Aka-Uni (Red Sea Urchin) Tasting at Restaurant U",
+          "scope": "on-property",
+          "detail": "Taste Amakusa's rarest summer delicacy pulled straight from coastal waters."
+        },
+        {
+          "title": "Rain-Watched Private Onsen & Sauna",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain on the marina while soaking in silky natural mineral water."
+        },
+        {
+          "title": "Slow Lounge Reading & Tea Afternoon",
+          "scope": "on-property",
+          "detail": "Unwind indoors admiring local woodcraft and Amakusa porcelain."
+        }
+      ],
+      "insiderTip": "June is a quiet, insider-only culinary window if your priority is tasting rare aka-uni rather than sunny boat excursions."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid weather (24–31°C) with early-month monsoon rain makes midday touring muggy, though private pools and aka-uni shine.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak aka-uni (red sea urchin) and black abalone anchor July dining at Restaurant U. Once early-month rain clears, shimmering summer seas invite sunset dips in the AMAKUSA Suite's private pool.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak-Summer Aka-Uni & Black Abalone Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in Amakusa's richest summer shellfish harvest at Restaurant U."
+        },
+        {
+          "title": "Twilight Private Pool & Marina Breezes",
+          "scope": "on-property",
+          "detail": "Cool down at dusk overlooking the glowing archipelago."
+        },
+        {
+          "title": "Morning Dolphin Watching Before Midday Heat",
+          "scope": "nearby-cultural",
+          "detail": "Head out on the first morning boat to see wild dolphins in calm summer seas."
+        }
+      ],
+      "insiderTip": "Schedule all coastal sightseeing before 10:00 AM and retreat to your air-conditioned suite and private pool during peak afternoon sun."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot 25–32°C island days with sea breezes suit poolside resort stays and late-August spiny lobster opening, though typhoon risk persists.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Late August marks the celebrated opening of Amakusa's ise-ebi (spiny lobster) fishing season (typically August 21), launching one of Kyushu's greatest coastal culinary feasts right at Restaurant U.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Week Amakusa Spiny Lobster (Ise-Ebi) Feast",
+          "scope": "on-property",
+          "detail": "Be among the first to savor sweet, ultra-fresh Amakusa spiny lobster in late August."
+        },
+        {
+          "title": "Private Pool & Starlit Onsen Retreat",
+          "scope": "on-property",
+          "detail": "Spend sun-drenched days by your pool and starry nights in silky mineral water."
+        },
+        {
+          "title": "Late-Afternoon Coastal Drive to Myokenura Cliffs",
+          "scope": "nearby-cultural",
+          "detail": "Catch dramatic golden-hour views over the East China Sea."
+        }
+      ],
+      "insiderTip": "Monitor Kyushu typhoon forecasts in August—high winds can temporarily cancel dolphin cruises and coastal ferries."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 21–28°C coastal days carry early-month typhoon risk, but late September pairs spiny lobster season with calm seas.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "September is prime Amakusa Spiny Lobster (Ise-Ebi) Festival season across the islands, with Restaurant U serving lobster sashimi, charcoal-grilled tails, and rich bisques as summer humidity finally breaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Amakusa Spiny Lobster Gourmet Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Book TAYUTA's dedicated Spiny Lobster plan for multi-course island gastronomy."
+        },
+        {
+          "title": "Sunset Soak Overlooking the Calm Archipelago",
+          "scope": "on-property",
+          "detail": "Enjoy breezy late-September evenings from your private open-air bath."
+        },
+        {
+          "title": "Quiet Visit to Amakusa Christian Museum & Churches",
+          "scope": "nearby-cultural",
+          "detail": "Explore Amakusa's profound 16th-century Hidden Christian history without summer crowds."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, peak spiny lobster, and peaceful marina mornings."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny 15–23°C coastal weather with low rainfall delivers razor-sharp island sunsets and peak spiny lobster gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Dry, clear October skies turn every sunset over the Amakusa islands into liquid gold. Restaurant U's spiny lobster season hits full stride alongside sweet autumn island vegetables and Kumamoto wines.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak Spiny Lobster (Ise-Ebi) Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Savor sweet, firm Amakusa spiny lobster plated on hand-thrown island porcelain."
+        },
+        {
+          "title": "Golden-Hour Terrace & Private Onsen",
+          "scope": "on-property",
+          "detail": "Watch crystal-clear October sunsets paint the archipelago crimson from your private bath."
+        },
+        {
+          "title": "Amakusa Porcelain Kiln & Pottery Trail",
+          "scope": "concierge-access",
+          "detail": "Drive scenic coastal roads in 20°C sunshine visiting local ceramic masters."
+        }
+      ],
+      "insiderTip": "Book October weekends 4 to 6 months ahead—the combination of clear sunsets and spiny lobster season is TAYUTA's most coveted window."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, crisp 10–19°C coastal days bring crystal-clear stargazing, peak spiny lobster, and serene private onsen soaking.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Crisp, low-humidity November nights reveal brilliant constellations over Hioi Island while Amakusa's Spiny Lobster season continues through late autumn. Mild coastal temperatures make open-air soaking and coastal drives effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Stargazing Open-Air Onsen & Sauna",
+          "scope": "on-property",
+          "detail": "Soak in silky mineral water under crystal-clear November night skies."
+        },
+        {
+          "title": "Late-Autumn Spiny Lobster & Amakusa Wagyu Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate autumn's maritime bounty at Restaurant U."
+        },
+        {
+          "title": "Scenic Ferry Hop Across to Shimabara & Unzen",
+          "scope": "nearby-cultural",
+          "detail": "Combine Amakusa's coastal calm with a 30-minute ferry ride to see Unzen's autumn foliage."
+        }
+      ],
+      "insiderTip": "Pair a 2-night stay at TAYUTA with Ryotei Hansuiro in Unzen via the short Oniike–Kuchinotsu ferry for a seamless sea-and-mountain Kyushu itinerary."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mild 6–14°C coastal weather pairs festive Hidden Christian church illuminations with winter seafood and steaming private onsen.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "In December, Amakusa's historic Hidden Christian churches—including Sakitsu Church and Oe Cathedral—glow with festive Christmas illuminations, while Restaurant U transitions to winter oysters, tiger prawns, and celebratory holiday courses.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Amakusa Historic Church Christmas Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Drive south at dusk to see UNESCO-listed Sakitsu Church glowing peacefully beside the fishing bay."
+        },
+        {
+          "title": "Winter Gourmet Dinner at Restaurant U",
+          "scope": "on-property",
+          "detail": "Warm up with sweet Amakusa winter shellfish, wagyu, and fine wines."
+        },
+        {
+          "title": "Private Onsen & Marina Sunrise",
+          "scope": "on-property",
+          "detail": "Enjoy peaceful winter mornings soaking in natural hot-spring water overlooking calm waters."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) offers serene coastal quiet and festive church illuminations without peak-season crowds."
+    }
+  }
+}

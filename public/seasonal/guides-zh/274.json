@@ -1,0 +1,413 @@
+{
+  "hotelId": 274,
+  "hotelName": "出雲絕壁酒店 (Izumo Hotel The Cliff)",
+  "city": "出雲",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2,
+    6
+  ],
+  "annualOverview": "直接構築於風之丘（Windy Farm）高出日本海約10公尺的海岸峭壁中，這座三度榮獲米其林一星鑰肯定的旅宿，設有八間面海洞穴套房（附私人露台按摩浴池與可預約海景桑拿）及一棟獨立別墅，並由 GARB CLIFF TERRACE 呈獻夕陽餐飲；清澈春秋夕照與十一月出雲大社神在月構成其具代表性的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "1～8°C日本海冬日多風且雲量較多，強勁海風會影響戶外露台按摩浴池使用。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "冬日海浪拍打峭壁洞穴下方，GARB CLIFF TERRACE 呈獻松葉蟹與島根和牛冬旬菜色，出雲大社亦迎來新年參拜人潮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海景私人芬蘭浴桑拿體驗",
+          "scope": "on-property",
+          "detail": "於可預約的住客專屬海景桑拿中，隔著全景玻璃欣賞日本海冬日浪濤。"
+        },
+        {
+          "title": "出雲大社新年參拜",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約20分鐘，於日本具代表性的大注連繩下進行新年參拜。"
+        }
+      ],
+      "insiderTip": "八間洞穴客房僅設室內淋浴與露台按摩浴池，若冬日希望擁有室內泡澡浴缸與私人木火桑拿，可考慮獨立別墅。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "1～9°C寒冷多風的海岸冬日天色多陰，但島根冬鮮與清幽神社具特色。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "日本海松葉蟹、喉黑魚與宍道湖蜆貝皆處於冬季美味期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "GARB CLIFF TERRACE 冬季島根晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰冬浪，品味當令島根海鮮、和牛與在地葡萄酒。"
+        },
+        {
+          "title": "足立美術館冬日庭園行程",
+          "scope": "concierge-access",
+          "detail": "往東安排一日遊，於冬日天色下欣賞知名日本庭園。"
+        }
+      ],
+      "insiderTip": "二月於島根自駕建議留意天候與胎況，私人桑拿時段可於辦理入住時提早預約。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "4～13°C漸暖晴朗的海岸春日，海況漸趨平穩，夕照亦逐步重現。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "冬風漸歇，日本海地平線重現夕陽景致，松葉蟹季亦於三月二十日告一段落。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夕陽露台按摩浴池與海風",
+          "scope": "on-property",
+          "detail": "當三月暮色染亮海平線，於私人峭壁按摩浴池中放鬆。"
+        },
+        {
+          "title": "石見銀山世界遺產行程",
+          "scope": "concierge-access",
+          "detail": "往西南車程約35分鐘，走訪江戶礦山小鎮與林間石徑。"
+        }
+      ],
+      "insiderTip": "若想讓開胃酒搭配三月夕陽，晚餐時段可考慮選擇17:30或18:00左右場次。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～19°C溫和晴朗的海岸春日，帶來日本海夕照與出雲大社及松江城櫻花。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "四月上旬出雲大社周邊、斐伊川約800株櫻花堤防與松江城皆見櫻花綻放，溫和晚風亦適合露台按摩浴池。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "出雲大社與稻佐之濱夕陽散步",
+          "scope": "nearby-cultural",
+          "detail": "將古社晨間賞櫻與辯天島夕陽剪影串聯。"
+        },
+        {
+          "title": "私人海景桑拿與露台泡湯",
+          "scope": "on-property",
+          "detail": "於芬蘭浴桑拿與平穩四月海景露台按摩浴池間交替舒緩。"
+        },
+        {
+          "title": "GARB CLIFF TERRACE 春季島根晚宴",
+          "scope": "on-property",
+          "detail": "於夕陽沉入海面時，享用春旬真鯛、島根牛與海岸時蔬。"
+        }
+      ],
+      "insiderTip": "八間洞穴套房各自面向略有不同的海岸角度，四月週末建議提前3至4個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～23°C溫暖晴朗的海岸春日，擁有清澈地平線，適合露台按摩浴池與峭壁用餐。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "乾爽明亮的五月晴空讓峭壁下方日本海呈現碧藍色彩，五月十四日至十六日亦有出雲大社春季大祭與清爽海風。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "出雲大社春季大祭（五月十四日至十六日）",
+          "scope": "nearby-cultural",
+          "detail": "見證傳統勅使參向、神樂舞踊與流鏑馬神事。"
+        },
+        {
+          "title": "晨間海灘散步與露台籃式早餐",
+          "scope": "on-property",
+          "detail": "下坡約10公尺至沙灘散步後，於溫暖五月陽光下享用露台早餐。"
+        }
+      ],
+      "insiderTip": "五月黃金週後約22°C海況平穩，露台用餐氛圍從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "18～25°C梅雨帶來陣雨與陰霾天色，較易遮蔽旅宿具代表性的夕照。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "松江寺院周邊繡球花綻放，日本海霧氣與浪聲則讓洞穴套房化為私密桑拿空間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日峭壁桑拿與洞穴靜休",
+          "scope": "on-property",
+          "detail": "於開鑿於峭壁的空間中，聆聽雨聲與浪聲並享受全景桑拿。"
+        },
+        {
+          "title": "島根縣立古代出雲歷史博物館參訪",
+          "scope": "nearby-cultural",
+          "detail": "於室內欣賞358把銅劍與出雲大社巨木柱遺構。"
+        }
+      ],
+      "insiderTip": "若以日本海夕陽為主要期待，六月梅雨季降雨機率較高，建議另擇月份。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～29°C溫暖潮濕的海岸夏日在月中旬梅雨緩和後，可於峭壁下方沙灘戲水。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "溫暖海況適合在風之丘下方海灘晨泳，夏季岩牡蠣與七月下旬海面夕陽亦具夏意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "峭壁下方晨間海泳",
+          "scope": "on-property",
+          "detail": "趁正午高溫前，步行下坡至靜謐沙灘海灣戲水。"
+        },
+        {
+          "title": "GARB CLIFF TERRACE 夕陽燒烤或套餐晚宴",
+          "scope": "on-property",
+          "detail": "搭配冰涼島根白酒與現烤海鮮，欣賞七月海面夕陽。"
+        }
+      ],
+      "insiderTip": "建議鎖定七月下旬梅雨結束後，較易遇見明亮藍天與海景。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "24～31°C溫暖晴朗的海灘夏日，伴隨海面夕照、星空與日本海微風。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "晴朗八月地平線常見濃烈紅霞，露台按摩浴池晚間可仰望星空，出雲夏葡萄與海產亦處於產季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "暮色峭壁按摩浴池與觀星",
+          "scope": "on-property",
+          "detail": "於清爽晚間海風中，在無光害海平線下放鬆。"
+        },
+        {
+          "title": "日御碕燈塔與神社海岸兜風",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約35分鐘，造訪聳立於海崖上的日本較高石造燈塔。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節車流較多，八月下旬若遇颱風則需留意海浪與行程彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～27°C溫暖海日偶有颱風陣雨，隨暑假人潮退去與島根葡萄、蕎麥登場而漸趨安靜。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "島根酒莊葡萄採收與新收穫出雲蕎麥陸續登場，海岸亦較八月清幽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "GARB CLIFF TERRACE 初秋夕陽晚宴",
+          "scope": "on-property",
+          "detail": "以島根秋收食材與在地葡萄酒搭配九月夕照。"
+        },
+        {
+          "title": "出雲傳統割子蕎麥麵 (Warigo Soba) 品嚐",
+          "scope": "nearby-cultural",
+          "detail": "於出雲大社周邊品嚐三層漆碗盛裝的在地蕎麥麵。"
+        }
+      ],
+      "insiderTip": "九月下旬氛圍安靜，露台按摩浴池晚間水溫仍舒適。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～22°C清爽晴朗的秋日，帶來琥珀色日本海夕照、桑拿氣候與秋旬料理。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月秋氣讓風之丘夕照格外鮮明，十月週末松江城護城河亦有水燈籠點燈，晚間亦可品嚐秋旬美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋日夕陽桑拿與露台按摩浴池儀式",
+          "scope": "on-property",
+          "detail": "於芬蘭浴桑拿暖身後，感受約16°C清爽海風與溫熱按摩浴池的對比。"
+        },
+        {
+          "title": "松江城與水燈籠晚間行程",
+          "scope": "concierge-access",
+          "detail": "十月週末往東車程約50分鐘，欣賞手工紙燈籠點亮護城河。"
+        }
+      ],
+      "insiderTip": "十月兼具舒適的戶外露台氣候與出雲秋季食材。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "9～16°C涼爽清爽的秋日迎來出雲具代表性的「神在月」，並銜接松葉蟹開季。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "農曆十月（多在十一月中旬）「神在月」期間，八百萬神明齊聚出雲大社，稻佐之濱並舉行神迎祭神事，同時恰逢十一月六日松葉蟹開季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "出雲大社神在月神事行程",
+          "scope": "nearby-cultural",
+          "detail": "於深具信仰底蘊的時節，感受參拜氛圍與古老神事儀式。"
+        },
+        {
+          "title": "GARB CLIFF TERRACE 開季島根蟹與秋旬晚宴",
+          "scope": "on-property",
+          "detail": "以新鮮日本海雪蟹與島根和牛歡慶十一月美食高峰。"
+        }
+      ],
+      "insiderTip": "神在月期間出雲周邊旅宿需求熱絡，建議提前5至6個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "4～11°C微寒多風的初冬帶來冬日海浪景致、冬蟹旬味與木火桑拿暖意。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 11,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "松葉蟹、喉黑魚與歲末套餐點亮 GARB CLIFF TERRACE，洞穴下方冬浪亦拍打峭壁。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歲末海景桑拿與冬旬盛宴",
+          "scope": "on-property",
+          "detail": "於全景桑拿暖身後，以島根冬鮮歡慶佳節。"
+        },
+        {
+          "title": "歲末清幽造訪出雲大社",
+          "scope": "nearby-cultural",
+          "detail": "於元旦人潮前，漫步於靜謐的松林參道。"
+        }
+      ],
+      "insiderTip": "十二月若希望擁有室內泡澡浴缸與不受海風干擾的木火桑拿，可考慮獨立別墅。"
+    }
+  }
+}

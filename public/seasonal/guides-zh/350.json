@@ -1,0 +1,486 @@
+{
+  "hotelId": 350,
+  "hotelName": "華泰瑞苑 (Gloria Manor)",
+  "city": "屏東",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "隱身墾丁國家森林遊樂區之中、由 1969 年昔日蔣公南部行館蛻變為 Design Hotels 設計名宿，華泰瑞苑以溫潤石材現代主義建築直面大尖山與大灣海景。冬日北台灣陰雨濕冷時，恆春半島依然享有 20°C–26°C 暖陽（惟 11 至 2 月需留意強勁落山風）；十月社頂與滿州迎來數萬隻灰面鵟鷹過境的亞洲級生態奇觀，春季則為珊瑚礁浮潛與野生梅花鹿尋蹤的黃金旺季。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "避寒暖陽天堂（19°C–25°C、低降雨），在北部濕冷之際獨享晴朗藍天，並適逢海口港極具張力的屏東落山風藝術季。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "當台北陷入 13°C 陰雨，墾丁正迎來耀眼的 25°C 冬陽。強勁的半島限定季風「落山風」不僅把恆春夜空吹洗得清澈見底、成為館內草坪觀星絕佳月份，更在 25 分鐘車程外的海口港催生台灣最具設計感的「落山風藝術季」。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "車城海口港「屏東落山風藝術季」海岸風動地景巡禮",
+          "scope": "nearby-cultural",
+          "detail": "欣賞國內外藝術家專為恆春強勁冬風打造的大型風動裝置與看海美術館特展，感受與風共舞的南國美學。"
+        },
+        {
+          "title": "社頂自然公園高位珊瑚礁峽谷與野生台灣梅花鹿尋蹤",
+          "scope": "concierge-access",
+          "detail": "深入距飯店僅數分鐘的石灰岩裂谷與冬日草原，由生態解說員帶領巧遇復育有成的野生台灣梅花鹿群。"
+        },
+        {
+          "title": "昔日蔣公行館建築導覽與沐餐廳南國風土晚宴",
+          "scope": "on-property",
+          "detail": "探訪 1969 年現代主義水磨石與光影迴廊，入夜於沐餐廳細品恆春紅洋蔥塔、現流鬼頭刀與屏東可可入菜的風土佳餚。"
+        }
+      ],
+      "insiderTip": "冬日落山風會令西向海灘風勢偏大，建議預訂「海景客房」或面大尖山套房，善用華泰瑞苑背山環抱的天然地形享受避風草坪與恆溫泳池。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "全台最溫暖晴朗的農曆年避寒地（19°C–26°C、低降雨），恆春百年古城充滿走春年味，無光害草坪冬夜星空璀璨。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "二月是全台最令人羨慕的暖陽走春去處：下旬落山風勢漸緩，恆春四座百年清代磚城門內洋溢濃厚南國廟會與文創咖啡香氣；入夜回到國家森林高地的華泰瑞苑，零光害大草坪上獵戶座與冬日星河清晰如洗。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆春節暖陽假期與恆春古城走春廟會",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-11",
+          "note": "全台春節最晴暖地區；務必提前預約高鐵左營站接駁與沐餐廳春節晚宴席次。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大尖山麓無光害草坪冬夜觀星導覽",
+          "scope": "on-property",
+          "detail": "晚宴後仰臥山丘綠坪，隨飯店生態老師辨識清澈冬夜的獵戶座與天狼星，遠離墾丁大街喧囂。"
+        },
+        {
+          "title": "恆春古城四門漫遊與國寶級月琴民謠文化走讀",
+          "scope": "nearby-cultural",
+          "detail": "漫步台灣保存最完整的清代四座古城門街區，穿行特色浪人咖啡館、老餅舖並聆聽恆春思想起月琴彈唱。"
+        },
+        {
+          "title": "龍磐公園太平洋斷崖日出與崩崖草原健行",
+          "scope": "nearby-cultural",
+          "detail": "清晨驅車前往東岸隆起珊瑚礁斷崖，迎接太平洋壯闊浪花與萬丈晨光。"
+        }
+      ],
+      "insiderTip": "預約飯店每日定班的高鐵左營站專車接駁（車程約 2 小時），途中可順道在枋山海景咖啡停歇並選購屏東鮮果。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "落山風完全退場、晴暖平靜（21°C–28°C、低降雨），萬里桐珊瑚海轉為玻璃海並迎來甘甜恆春洋蔥採收季。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月正式開啟墾丁全年最迷人的黃金窗口：冬日強風散去，海水轉為平靜清澈，萬里桐與後壁湖浮潛能見度極佳；歷經整個冬天落山風淬鍊的「恆春洋蔥」正值最清甜爽脆的採收季，成為沐餐廳春季料理的靈魂亮點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "萬里桐潮間帶私密浮潛與綠蠵龜共游",
+          "scope": "concierge-access",
+          "detail": "深入西岸靜謐的珊瑚保護淺灣，在三月平靜海況中近距離觀察悠游的海龜、小丑魚與繽紛軸孔珊瑚。"
+        },
+        {
+          "title": "大尖山晨霧池畔瑜珈與溫水長泳",
+          "scope": "on-property",
+          "detail": "在清爽 22°C 的早晨面向巍峨大尖山舒展筋骨，感受森林鳥鳴與現代石材泳池的寧靜共振。"
+        },
+        {
+          "title": "出門即達墾丁國家森林遊樂區百年銀葉板根與仙洞探秘",
+          "scope": "nearby-cultural",
+          "detail": "步出飯店大門即進入四百年熱帶季風雨林，穿行鐘乳石仙洞與一線天高位珊瑚礁峽谷。"
+        }
+      ],
+      "insiderTip": "三月搶在四月清明連假與音樂祭人潮前造訪最為舒心，預訂「花園客房」或「海悅客房」即可從露台直通翠綠大草坪。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "熱情而不炙熱的熱帶海島巔峰（23°C–30°C、低降雨），迎來「台灣祭」音樂能量與一年一度震撼的墾丁珊瑚產卵生態奇景。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月的墾丁充滿生命張力：水溫回升至 27°C，約莫農曆三月媽祖生前後，墾丁海域上演一年一度如海底粉紅雪暴般的「珊瑚集體大產卵」生態奇觀；月初大灣海灘舉辦熱血「台灣祭」獨立音樂節，而高居森林中的華泰瑞苑依然保持從容靜謐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "後壁湖珊瑚礁潛水與漁港現流生魚片午宴",
+          "scope": "concierge-access",
+          "detail": "把握季風前最清澈的海底能見度探索珊瑚礁魚群，上岸後於後壁湖漁市品嚐鮮甜現撈鬼頭刀與海膽。"
+        },
+        {
+          "title": "大尖山草坪暮色野餐籃與夕陽氣泡酒",
+          "scope": "on-property",
+          "detail": "提著沐餐廳精製的酸種麵包、在地乳酪與冰涼氣泡酒，在廣闊山坡草地上送走金橘熱帶落日。"
+        },
+        {
+          "title": "關山夕照與恆春老字號燻茶鴨肉飯尋味",
+          "scope": "nearby-cultural",
+          "detail": "登上曾獲 CNN 推薦的關山珊瑚礁岩台飽覽台灣海峽落日，下山後深入恆春鎮品嚐香氣撲鼻的在地鴨肉飯。"
+        }
+      ],
+      "insiderTip": "若追求純粹清幽，建議避開清明連假（台灣祭檔期）；四月中下旬擁有完全相同的完美晴海，道路與潛點卻清靜許多。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏颱風前最後黃金暖晴月（25°C–31°C、中等降雨），迎來屏東枋山在欉紅愛文芒果與東港黑鮪魚雙重老饕盛季。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月堪稱屏東的頂級味覺嘉年華：恆春半島以北的枋山海風果園開始採收全台最濃郁多汁的在欉紅愛文芒果，東港漁港同步拉開「黑鮪魚文化觀光季」序幕，搭配清晨清透的白沙灣與小巴里島戲水，令人大呼過癮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "枋山海風愛文芒果園與東港黑鮪魚旬味食旅",
+          "scope": "concierge-access",
+          "detail": "沿屏鵝公路北探海風吹拂的枋山果農現摘芒果，並細品五月油脂最豐腴的東港黑鮪魚上腹刺身。"
+        },
+        {
+          "title": "白沙灣貝殼沙灘與小巴里島珊瑚礁岩秘境晨泳",
+          "scope": "nearby-cultural",
+          "detail": "趁正午烈日來臨前探訪《少年 Pi 的奇幻漂流》取景沙灘，以及水色如翡翠般的天然礁岩淺灣。"
+        },
+        {
+          "title": "墾丁熱帶季風林夜間生態與陸蟹觀察導覽",
+          "scope": "on-property",
+          "detail": "入夜走入飯店周邊雨林步道，尋找發光螢光蕈、夜行性昆蟲與出沒林間的熱帶陸蟹。"
+        }
+      ],
+      "insiderTip": "五月自左營高鐵南下墾丁途中，務必在枋山海濱果農直營棚停下來買一箱剛下樹的在欉紅愛文芒果，果香濃郁程度遠勝都市商超。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "蔚藍海島盛夏氣息漸濃（26°C–32°C、高降雨），上午玻璃海揚帆絕佳，滿月之夜更可目睹墾丁海岸陸蟹降海釋幼奇景。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "六月展現墾丁最飽和的熱帶藍綠色彩：在短暫午後熱帶驟雨之間，天空藍得耀眼，大尖山翠綠如絨；生態上自六月滿月起至八月，香蕉灣與砂島海岸上演感人的「護蟹過馬路」陸蟹抱卵降海釋幼奇景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "南灣晨間雙體帆船出海與私密海灣浮潛",
+          "scope": "concierge-access",
+          "detail": "趁上午晴空乘帆船破浪南航，下錨於僅能從海路抵達的清澈珊瑚礁灣暢遊。"
+        },
+        {
+          "title": "香蕉灣滿月夜護蟹降海釋幼生態見學",
+          "scope": "concierge-access",
+          "detail": "在國家公園志工帶領下於農曆滿月前後近距離見證數千隻抱卵陸蟹穿越海岸林奔向海浪釋幼的壯觀生命力。"
+        },
+        {
+          "title": "屏東熱帶可可莊園 Bean-to-Bar 巧克力品鑑",
+          "scope": "nearby-cultural",
+          "detail": "探訪躍上世界舞台的屏東可可產區，品嚐融合海鹽、烏龍茶與熱帶水果的台灣單一產區黑巧克力。"
+        }
+      ],
+      "insiderTip": "六月國境之南紫外線極強，戲水浮潛務必排在上午 10:30 前，正午躲回飯店石材迴廊享受冰飲與午休，下午 16:30 後再出門追夕陽。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "盛夏酷熱、暑假海灘人潮高峰與颱風風險（26°C–32°C、高降雨），突顯華泰瑞苑身處國家森林的極致清幽優勢。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "七月是墾丁最熱鬧的仲夏，南灣與墾丁大街湧現大量戲水旅人，太平洋側佳樂水迎來帶勁的夏日南浪；然而隱居森林高地的華泰瑞苑完全與塵囂隔絕，讓人得以在涼爽樹蔭泳池與細緻海味晚宴之間從容度夏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "佳樂水太平洋夏日晨間衝浪與海濱移動咖啡車",
+          "scope": "concierge-access",
+          "detail": "前往氣氛自在的東岸衝浪勝地體驗溫暖夏日浪花，與在地衝浪職人共度海風早晨。"
+        },
+        {
+          "title": "屏東國立海洋生物博物館海底珊瑚隧道避暑行",
+          "scope": "nearby-cultural",
+          "detail": "趁正午高溫或驟雨時走入亞洲規模最大的海底隧道、巨藻生態缸與小白鯨展館。"
+        },
+        {
+          "title": "泳池暮色微醺調酒與沐餐廳盛夏現流海鮮菜單",
+          "scope": "on-property",
+          "detail": "在遠離墾丁大街吵雜的森林露台品飲鳳梨羅勒特調，細嚐後壁湖直送的冷前菜與炙烤鮮魚。"
+        }
+      ],
+      "insiderTip": "七月週末常一房難求，建議鎖定平日入住，預算充裕的話直上昔日行館主臥改造的「瑞苑套房」，獨享 270 度大尖山與海灣絕景。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "年度颱風與西南豪雨風險最高（26°C–32°C、高降雨），卻能在農曆中元夜見證震撼人心的恆春百年「搶孤」民俗盛會。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "八月是巴士海峽颱風最活躍的月份，天氣須高度保持彈性；然而農曆七月十五中元夜，恆春東門外舉行傳承百年的「恆春中元豎孤棚搶孤大賽」——參賽隊伍疊羅漢攀爬塗滿牛油的 13 公尺巨柱搶奪順風旗，場面熱血澎湃，是台灣最難得一見的活態民俗奇觀。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "恆春東門百年「中元豎孤棚搶孤」民俗盛典觀禮",
+          "scope": "nearby-cultural",
+          "detail": "於農曆七月十五晚間親臨現場，在鑼鼓聲與燈火中見證壯觀的塗油孤柱攀登競技與在地信仰文化。"
+        },
+        {
+          "title": "雨日設計旅宿靜修：檸檬尤加利芳療與觀雲午茶",
+          "scope": "on-property",
+          "detail": "在溫潤米白石材空間裡靜看季風雨幕橫掃大尖山，享受飯店專屬芳療與慢調午茶。"
+        },
+        {
+          "title": "滿州港口茶園海岸品茗行",
+          "scope": "concierge-access",
+          "detail": "拜訪台灣最南端面海低海拔茶區「港口茶」，品嚐受太平洋鹽霧滋養、帶有獨特微鹹清韻的在地茶湯。"
+        }
+      ],
+      "insiderTip": "八月巴士海峽颱風路徑常首當其衝影響墾丁，務必預訂可彈性取消房型，並預留 24 小時改住高雄市的備案彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "開學後沙灘回歸清幽（25°C–31°C、中等降雨），九月中旬起數萬隻赤腹鷹率先拉開墾丁秋季猛禽過境奇觀序幕。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "九月帶來墾丁最令國際賞鳥迷屏息的生態序曲：開學後暑期人潮驟減，九月中旬起成千上萬的「赤腹鷹」群集社頂與華泰瑞苑上方山谷，清晨乘著上升氣流盤旋形成壯麗「鷹河」跨海飛往菲律賓，海灘與山林皆重回靜謐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "社頂凌霄亭清晨赤腹鷹「鷹海出海」賞鷹盛景",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 至 8:30 駐足距飯店 5 分鐘的高地涼亭，仰望數萬隻赤腹鷹盤旋成銀亮鷹柱越過巴士海峽。"
+        },
+        {
+          "title": "九月人潮退去後獨享後壁湖與小巴里島溫暖澄海",
+          "scope": "concierge-access",
+          "detail": "海水依然維持舒適的 28°C，卻徹底告別暑假擁擠，浮潛與包船品質大幅躍升。"
+        },
+        {
+          "title": "中秋大尖山星月夜與屏東可可月餅茶席",
+          "scope": "on-property",
+          "detail": "在九月清朗草坪月色下細品在地職人可可月餅與滿州港口茶。"
+        }
+      ],
+      "insiderTip": "九月與十月造訪務必自備望遠鏡——甚至不必離開華泰瑞苑的早餐露台，就能親眼看見盤旋掠過大尖山頭的猛禽鷹群。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋陽乾爽燦爛（23°C–29°C、低降雨），迎來亞洲重量級「國慶鳥」灰面鵟鷹過境滿州與社頂奇觀，且海況清透宜人。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "beach-weather",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月是華泰瑞苑全年最具代表性的自然巔峰！雙十國慶前後，多達五萬隻被譽為「國慶鳥」的灰面鵟鷹過境恆春半島——黃昏於滿州里德橋如秋葉般漫天「落鷹」入谷棲息，翌日清晨於社頂再度「起鷹」盤旋南飛；搭配 28°C 乾爽晴空與溫暖玻璃海，堪稱完美。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "滿州里德橋黃昏「落鷹」與社頂黎明「起鷹」猛禽大遷徙",
+          "scope": "concierge-access",
+          "detail": "下午 16:30 守候數萬隻灰面鵟鷹漫天盤降滿州溪谷夜棲，隔日清晨再赴社頂見證壯闊起飛出海的雙重震撼。"
+        },
+        {
+          "title": "四重溪百年溫泉鄉微涼秋夜泡湯行",
+          "scope": "concierge-access",
+          "detail": "白天在 28°C 暖陽下玩水，傍晚驅車 35 分鐘深入日治時期四大名湯之一的四重溪享受美人碳酸氫鈉泉。"
+        },
+        {
+          "title": "大尖山十月金色斜陽散步與洛神野柑開胃調酒",
+          "scope": "on-property",
+          "detail": "於毫無暑濕的秋日黃昏欣賞光影灑滿石材建築外牆，品飲以恆春洛神花調製的季節特調。"
+        }
+      ],
+      "insiderTip": "10 月 10 至 25 日為灰面鵟鷹過境最高峰，請飯店生態禮賓安排 15:45 前抵達滿州里德橋的專車，才能搶佔最佳開闊視野。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "乾爽舒適的 21°C–27°C 南國暖秋（低降雨），海風輕柔、遊人稀少，並迎來璀璨的四重溪溫泉季夜間光藝盛典。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月是墾丁最被低估的奢華蜜月期：颱風威脅徹底結束、落山風尚未達冬季最烈，白日 27°C 仍可舒適下海或騎行鵝鑾鼻海岸線；傍晚則可順遊剛點燈開幕的四重溪溫泉季浪漫光藝術公園，享受雙重度假節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鵝鑾鼻百年白燈塔、砂島貝殼砂保護區與國境最南點單車行",
+          "scope": "nearby-cultural",
+          "detail": "在清透無雲的十一月晴空下漫遊 1883 年建成的百年珊瑚礁燈塔與全台最純淨的貝殼砂秘境。"
+        },
+        {
+          "title": "四重溪溫泉季光影藝術公園夜遊與美人湯浸浴",
+          "scope": "concierge-access",
+          "detail": "造訪十一月華麗點燈的百年溫泉公園，感受南台灣獨有的秋夜浪漫泡湯與光雕造景。"
+        },
+        {
+          "title": "沐餐廳秋收紅羽土鴨晚宴與高清望遠鏡觀星",
+          "scope": "on-property",
+          "detail": "品味屏東在地秋季禽肉與小農蔬果料理，餐後透過高倍望遠鏡於澄淨秋夜觀察木星與土星環。"
+        }
+      ],
+      "insiderTip": "十一月是墾丁CP 值最高的黃金乾季——享有與旺季無異的晴空暖海，房價卻比暑假與春節溫和許多。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "全台最晴暖的歲末避寒秘境（19°C–25°C、低降雨），結合海口港落山風藝術季開幕與元旦龍磐公園台灣第一道曙光。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月讓華泰瑞苑成為北台灣旅人夢寐以求的暖冬救贖：正午 25°C 暖陽依舊適合在池畔閱讀，海口港年度「落山風藝術季」於月中盛大揭幕；跨年夜於森林星空下舉杯後，隔晨更可直奔龍磐公園迎接台灣本島最具儀式感的新年第一道曙光。",
+      "oneTimeEvents": [
+        {
+          "title": "大尖山星空跨年晚宴與龍磐公園 2027 元旦第一道曙光",
+          "startDate": "2026-12-31",
+          "endDate": "2027-01-01",
+          "note": "在無光害山坡迎接新年後，拂曉驅車赴龍磐公園太平洋斷崖迎接 2027 台灣本島第一道晨曦。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "海口港落山風藝術季全新開幕展搶先看",
+          "scope": "nearby-cultural",
+          "detail": "率先走逛十二月新登場的巨型海岸風動藝術與看海美術館年度特展，感受屏東冬季最前衛的策展能量。"
+        },
+        {
+          "title": "阿朗壹古道排灣族嚮導申請制原始海岸健行",
+          "scope": "concierge-access",
+          "detail": "趁十二月 23°C 涼爽氣候走訪台灣最後一段無公路的鵝卵石古道，由排灣族解說員帶路細讀海岸生態與歷史。"
+        },
+        {
+          "title": "沐餐廳歲末佳節晚宴與大尖山午夜觀星",
+          "scope": "on-property",
+          "detail": "在溫暖乾燥的南國冬夜享用屏東風土佳餚與精選佳釀，遠離都市煙火的擁擠喧囂。"
+        }
+      ],
+      "insiderTip": "十二月雖正午穿短袖依然舒適，但入夜落山風起與元旦清晨在龍磐追曙光時風勢強勁，務必備妥防風外套與毛帽。"
+    }
+  }
+}

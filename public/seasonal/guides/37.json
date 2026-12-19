@@ -1,0 +1,554 @@
+{
+  "hotelId": 37,
+  "hotelName": "Hoshinoya Kyoto",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Accessible only by a 15-minute private wooden boat ride up the forested Oi River in Arashiyama, Hoshinoya Kyoto reimagines a century-old riverside retreat into 25 serene pavilions framed by dramatic gorge foliage. Its cultural rituals—from morning temple chanting and incense appreciation to the Floating Tearoom—shine brightest during spring cherry blossoms and autumn maples, though heavy summer rain or typhoons can occasionally disrupt riverboat transfers.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp winter days (0–9°C) with low rainfall bring hushed snow-dusted gorge views and cozy heated kotatsu lounging after January 3.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "The Oi River gorge turns quiet and atmospheric in winter, with occasional snow dusting the bamboo and cedar slopes. Guests gather on the Floating Tearoom's heated kotatsu deck under warm blankets, while the dining room serves winter Kyoto kaiseki featuring steaming dashi, root vegetables, and wild boar or crab.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 35 minutes by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Temple Chanting & Stretching at Daihikaku Senko-ji",
+          "scope": "on-property",
+          "detail": "Hike uphill in crisp winter air with a resident guide for quiet sutra chanting overlooking the misty gorge."
+        },
+        {
+          "title": "Heated Kotatsu Matcha at the Floating Tearoom",
+          "scope": "on-property",
+          "detail": "Warm up beneath quilted kotatsu tables perched directly over the emerald winter river."
+        },
+        {
+          "title": "Dawn Walk Through Arashiyama Bamboo Grove",
+          "scope": "nearby-cultural",
+          "detail": "Take the early boat to Togetsukyo Bridge for rare off-season solitude among towering stalks."
+        }
+      ],
+      "insiderTip": "Pack warm layers for the open-air wooden boat transfer in winter, and request a Tsukihashi or Yama-no-ha pavilion for elevated views down the river gorge."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (0–10°C) offers Arashiyama's quietest month alongside unhurried indoor incense ceremonies and winter kaiseki.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals (February 3) unfold at nearby Tenryu-ji Temple, followed by early plum blossoms opening in Arashiyama's temple gardens late in the month. Brisk afternoons invite traditional Monko (incense listening) sessions and serene reading in the Library Lounge.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum, 35 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Traditional Monko Incense Appreciation",
+          "scope": "on-property",
+          "detail": "Spend a brisk winter afternoon learning classical Heian-era incense burning inside your tatami pavilion."
+        },
+        {
+          "title": "Private In-Room Herbal Bath & Stretching",
+          "scope": "on-property",
+          "detail": "Soak in aromatic yuzu and hinoki baths overlooking the silent river gorge."
+        },
+        {
+          "title": "Quiet Morning at Tenryu-ji Zen Garden",
+          "scope": "nearby-cultural",
+          "detail": "Explore the UNESCO World Heritage Sogenchi pond garden with a fraction of spring crowds."
+        }
+      ],
+      "insiderTip": "Because Hoshinoya Kyoto has no onsen or swimming pool, lean into its cultural workshops, riverside reading lounge, and unhurried in-room dining."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain awaken wild mountain cherry trees along the Oi River slopes and launch spring boat excursions.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Late March brings the first pink blossoms to Arashiyama's riverbanks and the resort's private Oku-no-niwa garden. Spring bamboo shoots (takenoko), sea bream, and wild mountain vegetables debut in the dining room, while traditional wooden boat cruises resume along the sunlit gorge.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Sakura Morning Boat Cruise on the Oi River",
+          "scope": "on-property",
+          "detail": "Glide beneath early-blooming hillside cherry trees while sipping warm matcha aboard the hotel's traditional wooden boat."
+        },
+        {
+          "title": "Spring Kaiseki Dinner in the Dining Room",
+          "scope": "on-property",
+          "detail": "Savor Kyoto's first-harvest bamboo shoots and seasonal river fish paired with artisanal sake."
+        },
+        {
+          "title": "Morning Walk to Okochi Sanso Villa",
+          "scope": "nearby-cultural",
+          "detail": "Stroll hilltop gardens above the bamboo grove as spring foliage and early sakura emerge."
+        }
+      ],
+      "insiderTip": "Lock in late-March and early-April pavilions 6 to 9 months ahead, as Hoshinoya's 25 riverside rooms sell out rapidly for sakura season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather turns the Arashiyama gorge into a pink cherry-blossom amphitheater, though Togetsukyo Bridge gets packed midday.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April drapes the steep slopes of Mount Arashiyama in wild yamazakura cherry blossoms, visible directly from every pavilion window and the Floating Tearoom. While Togetsukyo Bridge bustles with day-trippers, Hoshinoya's boat-only seclusion keeps the resort remarkably tranquil.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition of Muromachi-to-Momoyama masterpieces."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Hanami Tea & Wagashi at the Floating Tearoom",
+          "scope": "on-property",
+          "detail": "Watch cherry petals drift across the emerald river from a private cedar deck away from public crowds."
+        },
+        {
+          "title": "Early-Morning Visit to Tenryu-ji & Bamboo Grove",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at 7:00 AM via the first hotel boat before day-trippers flood central Arashiyama."
+        },
+        {
+          "title": "Evening Gagaku Court Music & Sake",
+          "scope": "on-property",
+          "detail": "Listen to traditional Heian-era melodies echoing across the darkened water."
+        }
+      ],
+      "insiderTip": "Plan to stay on-property between 11:00 AM and 4:00 PM during peak April weeks when Arashiyama's main streets are gridlocked."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days after Golden Week (May 5) showcase luminous emerald maples and the historic Mifune Matsuri boat festival.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh-green maple canopies (shinryoku) reflect vividly in the Oi River. On the third Sunday of May, the Mifune Matsuri recreates Heian-period imperial boating parties right on the river outside the resort, complete with dragon-prowed vessels, court musicians, and fan-floating rituals.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mifune Matsuri Imperial Boat Festival",
+          "scope": "nearby-cultural",
+          "detail": "Watch ornate Heian-era court boats glide past Togetsukyo Bridge on the third Sunday of May."
+        },
+        {
+          "title": "Open-Air Breakfast on the Floating Tearoom",
+          "scope": "on-property",
+          "detail": "Enjoy a warming morning hotpot breakfast surrounded by fresh emerald foliage and birdsong."
+        },
+        {
+          "title": "Hozugawa River Boat Descent",
+          "scope": "concierge-access",
+          "detail": "Ride traditional wooden riverboats down the scenic canyon rapids ending right near the resort."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (April 29–May 5); mid-to-late May offers prime emerald-gorge scenery and the colorful Mifune Matsuri."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain thins Arashiyama crowds and turns mossy temple gardens misty and serene.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rainy season cloaks the Oi River gorge in drifting mist and deepens the green of the resort's moss-lined Oku-no-niwa garden. Sweetfish (ayu) and pike conger (hamo) arrive on summer kaiseki menus, though heavy downpours can occasionally pause boat service in favor of car transfers.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Reading & Matcha in the Library Lounge",
+          "scope": "on-property",
+          "detail": "Listen to rain on cedar eaves while sampling seasonal wagashi and artisanal teas."
+        },
+        {
+          "title": "Quiet Visit to Gio-ji Moss Temple",
+          "scope": "nearby-cultural",
+          "detail": "Explore Arashiyama's famed moss sanctuary when June rain makes the forest floor glow."
+        },
+        {
+          "title": "Private Calligraphy or Incense Workshop",
+          "scope": "on-property",
+          "detail": "Engage in contemplative indoor arts while mountain mist drifts down the gorge."
+        }
+      ],
+      "insiderTip": "Check river conditions with the front desk during heavy rain—if the Oi River rises too high, staff seamlessly switch transfers to private cars."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid weather (23–31°C) with heavy summer rain makes daytime temple walks taxing, though evening ukai cormorant fishing shines.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "From July through September, traditional torchlit ukai (cormorant fishing) unfolds on the Oi River at dusk right below the resort. Inside, chilled summer kaiseki highlights sweetfish and hamo pike conger, while downtown celebrates Gion Matsuri.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Ukai Cormorant Fishing Boat Viewing",
+          "scope": "concierge-access",
+          "detail": "Watch master fishermen guide cormorants by firelight on the Oi River after sunset."
+        },
+        {
+          "title": "Chilled Summer Kaiseki & Sake",
+          "scope": "on-property",
+          "detail": "Cool down indoors with delicate summer river fish and crisp chilled Kyoto sake."
+        },
+        {
+          "title": "Early-Morning Bamboo Grove Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll shaded bamboo paths at 6:30 AM before midday heat and humidity peak."
+        }
+      ],
+      "insiderTip": "Pack insect repellent for evening riverboat rides and Floating Tearoom lounging, as mosquitoes are active along the forested water in July and August."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (24–32°C), thick humidity, and typhoon rain risks make daytime sightseeing strenuous, though Obon lantern floating is iconic.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, Arashiyama's Toro Nagashi sends thousands of glowing paper lanterns drifting down the river beneath Togetsukyo Bridge alongside the Gozan Okuribi mountain bonfires. Evening cormorant fishing and shaded gorge breezes offer the best summer moments.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Arashiyama Toro Nagashi Lantern Floating",
+          "scope": "nearby-cultural",
+          "detail": "Witness thousands of candlelit Obon lanterns illuminate the Katsura River on the evening of August 16."
+        },
+        {
+          "title": "Evening Ukai Cormorant Fishing Cruise",
+          "scope": "concierge-access",
+          "detail": "Escape daytime heat on a twilight wooden boat watching centuries-old firelit fishing."
+        },
+        {
+          "title": "Midday Tatami Pavilion Retreat & Shaved Ice",
+          "scope": "on-property",
+          "detail": "Wait out 32°C afternoons indoors with artisanal Uji matcha kakigori overlooking the shaded gorge."
+        }
+      ],
+      "insiderTip": "Because typhoons can temporarily halt riverboat access in August and September, keep dinner plans flexible on stormy evenings."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 19–27°C days carry early-month typhoon rain risk, but late September brings moon-viewing rituals and calm riverbanks.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-autumn moon-viewing (Kangetsusai) illuminates nearby Daikaku-ji Temple's Osawa Pond with dragon-prowed boats and court music. Cormorant fishing wraps up late in the month, while early autumn matsutake mushrooms and chestnuts arrive in the dining room.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kangetsusai Harvest Moon Viewing at Daikaku-ji",
+          "scope": "nearby-cultural",
+          "detail": "Experience serene moon-viewing boat rides and tea ceremonies 15 minutes from Togetsukyo Bridge."
+        },
+        {
+          "title": "Moonlit Evening on the Floating Tearoom",
+          "scope": "on-property",
+          "detail": "Sip autumn hiyaoroshi sake while watching moonlight silver the quiet Oi River."
+        },
+        {
+          "title": "Early Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor Kyoto's first matsutake mushrooms, figs, and seasonal river delicacies."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, thinner Arashiyama crowds, and crisp evening river air."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 13–21°C weather with moderate rain delivers prime gorge hiking, matsutake gastronomy, and early maple color.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "Cooler nights begin tinting the upper ridges of Mount Arashiyama in late October. Peak matsutake mushrooms and Tamba chestnuts headline Hoshinoya's autumn kaiseki, while crisp morning air makes temple hikes to Daihikaku Senko-ji and Saga-Toriimoto effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake Kaiseki in the Dining Room",
+          "scope": "on-property",
+          "detail": "Indulge in fragrant Kyoto matsutake broth and seasonal autumn delicacies beside the quiet gorge."
+        },
+        {
+          "title": "Morning Walk Through Saga-Toriimoto Preserved Street",
+          "scope": "nearby-cultural",
+          "detail": "Stroll thatched-roof Meiji-era lanes and quiet temples like Adashino Nenbutsu-ji in crisp 18°C sunshine."
+        },
+        {
+          "title": "Private Morning Boat & Tea Ritual",
+          "scope": "on-property",
+          "detail": "Watch early autumn mist lift off the Oi River aboard the resort's traditional wooden boat."
+        }
+      ],
+      "insiderTip": "Book dinner reservations at Hoshinoya's dining room when you reserve your room, as Arashiyama has very few late-night dining options."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 7–16°C days ignite the entire Oi River canyon in scarlet and gold, making November Hoshinoya Kyoto's crowning season.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Mid-to-late November transforms the steep slopes surrounding Hoshinoya Kyoto into a breathtaking tapestry of crimson maples, golden ginkgos, and deep green pines. On the second Sunday of November, the Arashiyama Momiji Festival brings traditional Noh and dance performances onto riverboats.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn Maple Viewing from the Floating Tearoom",
+          "scope": "on-property",
+          "detail": "Admire peak mid-November scarlet canyon walls mirrored in the emerald river without outside crowds."
+        },
+        {
+          "title": "Arashiyama Momiji Autumn River Festival",
+          "scope": "nearby-cultural",
+          "detail": "Watch costumed dancers and musicians perform on floating stages beneath Togetsukyo Bridge on the second Sunday of November."
+        },
+        {
+          "title": "Dawn Visit to Jojakko-ji & Nison-in Temples",
+          "scope": "nearby-cultural",
+          "detail": "Explore Arashiyama's premier crimson-maple hillsides early in the morning before tour buses arrive."
+        }
+      ],
+      "insiderTip": "Reserve mid-November pavilions 9 to 12 months in advance; this is one of the most sought-after autumn foliage stays in Japan."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 2–10°C weather transitions from lingering early-December maples to serene winter kotatsu warmth and New Year traditions.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Late-turning maples linger along the gorge in early December before winter frost settles over the bamboo slopes. The Floating Tearoom brings out its heated kotatsu tables, and on December 31 guests enjoy toshikoshi soba before nearby temple bells ring 108 times.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kotatsu Tea & Sake Over the Winter River",
+          "scope": "on-property",
+          "detail": "Stay toasty under heated blankets while watching crisp December mist drift across the gorge."
+        },
+        {
+          "title": "Winter Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor steaming winter hotpots, snow crab, and Kyoto root vegetables in the intimate dining room."
+        },
+        {
+          "title": "Joya no Kane Bell Ringing at Tenryu-ji",
+          "scope": "nearby-cultural",
+          "detail": "Bundle up on December 31 to hear historic temple bells echo across Arashiyama."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) is a quiet luxury sweet spot with low Arashiyama crowds and cozy winter kotatsu atmosphere."
+    }
+  }
+}

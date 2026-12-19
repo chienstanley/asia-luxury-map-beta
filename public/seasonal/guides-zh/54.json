@@ -1,0 +1,514 @@
+{
+  "hotelId": 54,
+  "hotelName": "大阪洲際飯店 (InterContinental Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "矗立於梅田 Grand Front Osaka 之上的大阪洲際飯店，坐擁直通 JR 大阪站的絕佳交通優勢，並匯聚米其林一星法式餐廳 Pierre、靜謐日式大浴場與屢獲殊榮的 MEGURI Spa & Wellness。關西春日櫻花與秋日紅葉勾勒出其黃金季節，而濕熱盛夏則最適合於 20 樓高空聖殿中悠然避暑。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）於新年過後帶來靜謐奢華氛圍、澄澈天際線景致與溫潤日式風呂泡湯體驗。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "NOKA Roast & Grill 供應歲末新年自助饗宴（含冬季螃蟹與鮮蝦）至 1 月 3 日，緊接著迎來大阪十日戎（1月9日至11日）與 Pierre 冬季松露菜單巔峰。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於梅田以南 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日式大浴場與桑拿暖身泡湯",
+          "scope": "on-property",
+          "detail": "在清冽的一月午後，沉浸於館內傳統日式風呂、乾蒸桑拿與 20 公尺室內溫水泳池徹底暖身。"
+        },
+        {
+          "title": "Pierre 米其林一星冬日品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於 20 樓高空細品柴原主廚的精緻法日融合冬季套餐，佐以年份香檳。"
+        },
+        {
+          "title": "十日戎神社商運祈福專車之旅",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排私人專車前往今宮戎神社，親身感受大阪熱血沸騰的商業祈福祭典。"
+        }
+      ],
+      "insiderTip": "冬季推薦預訂洲際行政俱樂部客房或寓所套房，於 28 樓行政酒廊靜享傍晚開胃小點與香檳。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）遊客稀少，享譽關西的草莓甜點自助餐與早梅陸續登場。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "NOKA Roast & Grill 的週末草莓甜點自助餐與 3-60 的 TWG Tea 草莓下午茶吸引關西老饕齊聚，大阪城與京都北野天滿宮的早梅亦陸續綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女性創作者：開拓百年的藝術之路",
+          "startDate": "2027-01-09",
+          "endDate": "2027-03-22",
+          "note": "於梅田以南 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "3-60 酒廊 TWG Tea 草莓下午茶",
+          "scope": "on-property",
+          "detail": "於陽光灑落的 20 樓酒廊，細品日本頂級冬草莓與酒店獨家 TWG Tea 特調茗茶。"
+        },
+        {
+          "title": "MEGURI Spa & Wellness 五行深層療癒",
+          "scope": "on-property",
+          "detail": "體驗榮獲 2026 世界奢華水療大獎的招牌身體與頭部深度舒壓療程。"
+        },
+        {
+          "title": "京都賞梅古社一日遊",
+          "scope": "concierge-access",
+          "detail": "步行 5 分鐘即達 JR 大阪站，搭乘 30 分鐘快速列車直抵梅花盛開的京都梅林。"
+        }
+      ],
+      "insiderTip": "NOKA Roast & Grill 的週末草莓甜點自助餐常於數週前售罄，請務必於訂房時一併預約。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）將大阪大相撲春場所、早櫻綻放與重量級藝術特展開幕完美結合。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "為期 15 天的大相撲春場所於三月中下旬點燃全城熱情，三月底大川河畔與 Grand Green Osaka 的早櫻亦悄然吐蕊。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向南 10 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大相撲春場所尊榮專車觀賽",
+          "scope": "concierge-access",
+          "detail": "透過禮賓部預訂 Edion Arena 桝席包廂與專車接送，從容觀賞大阪年度三月相撲盛事。"
+        },
+        {
+          "title": "大阪中之島美術館透納特展搶先鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "搶先欣賞泰特不列顛美術館館藏的透納（J.M.W. Turner）大師鉅作與當代藝術裝置對話。"
+        },
+        {
+          "title": "adee 週五現場爵士與工藝琴酒之夜",
+          "scope": "on-property",
+          "detail": "俯瞰梅田璀璨夜景，啜飲季節水果調酒與世界各地珍稀工藝琴酒。"
+        }
+      ],
+      "insiderTip": "建議指定 25 至 32 樓面西高樓層大床房，飽覽大阪灣與 Grand Green Osaka 的迷人春日日落。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "暖和宜人的春日氣溫（11至20°C，降雨適中）一次囊括大阪、京都與奈良的極致櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初毛馬櫻之宮公園與大阪城櫻花滿開，緊接著四月中旬迎來大阪造幣局八重櫻大道限定開放。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向南 10 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨京都鐵道賞櫻一日遊",
+          "scope": "concierge-access",
+          "detail": "經由 Grand Front Osaka 直通天橋步入 JR 大阪站，搶在觀光團抵達前漫步京都哲學之道。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "向東搭計程車 10 分鐘，漫步於逾 130 種珍稀重瓣櫻花交織的粉色長廊。"
+        },
+        {
+          "title": "STRESSED 春季職人櫻花甜點",
+          "scope": "on-property",
+          "detail": "於一樓甜點坊選購充滿巧思的櫻花主題法式甜點與手工伴手禮巧克力。"
+        }
+      ],
+      "insiderTip": "四月住宿請提前 4 至 6 個月預訂；春假期間攜家帶眷出遊，強烈推薦寬敞的 1 至 3 房寓所套房（Residence Suites）。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的日子（16至25°C，降雨適中）在黃金週人潮散去後展現蔥鬱公園與從容用餐步調。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月中旬中之島玫瑰園繽紛盛開，初夏新茶與瀨戶內海海味則成為 Pierre 與 NOKA Roast & Grill 的主角。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "英國泰特不列顛美術館透納巨作特展，於向南 10 分鐘車程的大阪中之島美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "NOKA Roast & Grill 開放式廚房春季午宴",
+          "scope": "on-property",
+          "detail": "俯瞰明媚五月的大阪北區景致，享用爐烤季節肉品與新鮮關西沙拉。"
+        },
+        {
+          "title": "梅田藍天大廈與絹谷幸二天空美術館",
+          "scope": "nearby-cultural",
+          "detail": "穿越 Grand Green Osaka 向西步行 8 分鐘，欣賞露天日落全景與鮮明 3D 濕壁畫。"
+        },
+        {
+          "title": "神戶灘五鄉清酒藏私人品鑑",
+          "scope": "concierge-access",
+          "detail": "向西搭乘 30 分鐘專車，於歷史悠久的家族酒藏品嚐春季新榨清酒。"
+        }
+      ],
+      "insiderTip": "避開五月初黃金週高峰，五月中下旬不僅能輕鬆預訂 Pierre，亦享有最舒適的 22°C 散步氣溫。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季陣雨與高濕度（20至28°C，降雨偏高）影響戶外散步，最適合善用梅田有頂連通道與館內水療。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨季庭園繡球花盛放，住吉大社於 6 月 14 日舉辦御田植神事；Grand Front Osaka 的有頂商場連通道則讓賓客全程保持乾爽。",
+      "oneTimeEvents": [
+        {
+          "title": "泰特美術館透納特展——崇高繪畫與當代藝術的對話",
+          "startDate": "2027-03-13",
+          "endDate": "2027-06-27",
+          "note": "泰特不列顛美術館透納特展於大阪中之島美術館的最終展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "MEGURI Spa 與日式風呂雨日療癒假期",
+          "scope": "on-property",
+          "detail": "於雨聲相伴的午後，悠閒交替體驗植物芳療、乾蒸桑拿與靜謐日式風呂。"
+        },
+        {
+          "title": "Grand Front Osaka 與阪急地下美食街乾爽漫步",
+          "scope": "nearby-cultural",
+          "detail": "利用直通有頂連通道暢遊梅田精品店與傳奇百貨地下美食街，全程免淋雨。"
+        },
+        {
+          "title": "3-60 酒廊雨日抹茶柑橘下午茶",
+          "scope": "on-property",
+          "detail": "一邊欣賞六月壯觀雨雲掠過天際線，一邊細品季節抹茶與柑橘甜點。"
+        }
+      ],
+      "insiderTip": "善用 Grand Front Osaka 北館直通 JR 大阪站的有頂行人天橋，雨天移動完全無須撐傘。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱難耐的高溫與濕氣（24至32°C，降雨偏高）考驗日間觀光，但盛大的天神祭為七月注入魅力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）以百艘燈火船隊與煙火點亮大川，自 JR 大阪站搭車 30 分鐘亦可直抵京都祇園祭。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭河岸專屬觀賞席位",
+          "scope": "concierge-access",
+          "detail": "由禮賓部預訂河岸專屬觀賞席，從容欣賞 7 月 25 日船渡御與奉納煙火。"
+        },
+        {
+          "title": "京都祇園祭山鉾巡行專程之旅",
+          "scope": "concierge-access",
+          "detail": "清晨自梅田出發欣賞 7 月 17 日京都盛大山鉾遊行，午後返回酒店沁涼休憩。"
+        },
+        {
+          "title": "adee 盛夏鮮果冰鎮調酒之夜",
+          "scope": "on-property",
+          "detail": "日落後伴隨週末現場音樂演奏，品飲季節水蜜桃與哈密瓜特調消暑。"
+        }
+      ],
+      "insiderTip": "建議將室內泳池暢遊與日式大浴場泡湯安排於午後 1 至 4 點大阪最酷熱時段。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏酷暑（25至34°C，降雨適中）與颱風風險使高空星級餐飲與夜間煙火成為最大亮點。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月初浪速淀川煙火大會就在面北客房窗外點亮夜空，盂蘭盆節亦帶來歡樂盆舞與沁涼夏季甜點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "浪速淀川煙火大會高空鑑賞",
+          "scope": "on-property",
+          "detail": "於高樓層面北或面西客房及 20 樓餐廳，輕鬆飽覽大阪最大規模夏季煙火。"
+        },
+        {
+          "title": "Pierre 盛夏法日品鑑晚宴",
+          "scope": "on-property",
+          "detail": "細品以冰鎮澄清湯與瀨戶內海鮮魚演繹的輕盈明亮夏季星級套餐。"
+        },
+        {
+          "title": "MEGURI Spa & Wellness 午間舒壓恢復",
+          "scope": "on-property",
+          "detail": "避開酷熱街頭，享受沁涼芳療身體護理與靜謐休憩酒廊時光。"
+        }
+      ],
+      "insiderTip": "若計畫於八月初浪速淀川煙火大會期間入住，請務必提前數月指定面北或面西客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）漸緩，迎來宜人秋夜與秋季栗子、無花果菜單。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭狂飆巨型木造山車，STRESSED 與 3-60 亦同步推出秋季栗子、葡萄與菇蕈甜點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "岸和田地車祭專人導覽之旅",
+          "scope": "concierge-access",
+          "detail": "安排私人專車南下，近距離見證岸和田木造山車高速過彎的震撼場面。"
+        },
+        {
+          "title": "NOKA Roast & Grill 秋收自助饗宴",
+          "scope": "on-property",
+          "detail": "品嚐初秋爐烤肉品、季節野菇與細緻的蒙布朗栗子甜點。"
+        },
+        {
+          "title": "Pierre 私人包廂初秋品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於私密包廂內享用初秋品鑑套餐，搭配侍酒師精選勃根地佳釀。"
+        }
+      ],
+      "insiderTip": "建議鎖定九月最後一週，此時颱風機率大幅降低且銀週人潮已散去。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合關西一日遊與秋季法式星級美饌。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "秋季野味、野菇與松露成為 Pierre 的主角；自梅田亦可輕鬆前往京都時代祭（10月22日）與中之島秋季玫瑰園。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Pierre 秋季野味與松露星級套餐",
+          "scope": "on-property",
+          "detail": "品嚐展現關西野菇與醇厚紅酒魅力的米其林一星法式秋季經典料理。"
+        },
+        {
+          "title": "京都時代祭歷史遊行一日遊",
+          "scope": "concierge-access",
+          "detail": "自鄰近大阪站搭乘 JR 快速列車，親睹 10 月 22 日京都盛大的平安時代古裝遊行。"
+        },
+        {
+          "title": "adee Lounge & Bar 20 樓日落調酒",
+          "scope": "on-property",
+          "detail": "於 20 樓全景酒吧欣賞清朗十月夕陽將大阪灣染成一片琥珀金。"
+        }
+      ],
+      "insiderTip": "十月為梅田觀光與商務雙重旺季，Pierre 請務必提前至少 3 週預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）帶來極致楓紅與璀璨的梅田冬季點燈。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "箕面公園、大阪城與京都古寺迎來楓紅巔峰，樓下 Grand Front Osaka 的 Grand Wish Christmas 與御堂筋彩燈（11月3日至12月31日）亦點亮秋夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "箕面瀑布與勝尾寺私人賞楓之旅",
+          "scope": "concierge-access",
+          "detail": "向北搭乘 30 分鐘專車，漫步火紅楓葉環繞的溪谷步道。"
+        },
+        {
+          "title": "賞楓歸來日式大浴場暖身泡湯",
+          "scope": "on-property",
+          "detail": "結束京都或箕面一整天的清涼健行後，在熱氣蒸騰的日式風呂與桑拿中徹底舒緩雙腿。"
+        },
+        {
+          "title": "Grand Front Osaka 與梅田彩燈散步",
+          "scope": "nearby-cultural",
+          "detail": "步出樓下大廳即能欣賞 Grand Wish Christmas 巨型聖誕樹與璀璨梅田街景。"
+        }
+      ],
+      "insiderTip": "十一月住宿請提前 4 至 6 個月預訂；以梅田直達 JR 為據點暢遊京都紅葉，遠比入住京都核心區更從容優雅。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）閃耀著 Pierre 聖誕套餐、梅田聖誕市集與 adee 跨年倒數派對。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Pierre 推出聖誕限定套餐（12月19日至25日），adee 供應節慶特調 Carol（12月14日至25日）並舉辦跨年倒數派對（12月31日），梅田藍天大廈聖誕市集亦在鄰近閃耀。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Pierre 聖誕節慶品鑑套餐",
+          "scope": "on-property",
+          "detail": "俯瞰閃耀梅田夜景，以柴原主廚的節慶法式菜單歡慶佳節。"
+        },
+        {
+          "title": "梅田藍天大廈德式聖誕市集漫步",
+          "scope": "nearby-cultural",
+          "detail": "向西步行 8 分鐘品嚐德式熱紅酒、逛節慶攤位並欣賞高聳聖誕樹。"
+        },
+        {
+          "title": "adee 20 樓跨年倒數派對",
+          "scope": "on-property",
+          "detail": "於大阪 20 樓高空伴隨現場演出、香檳與天際線夜景迎接新年。"
+        }
+      ],
+      "insiderTip": "十二月初即可搶先預購 STRESSED 限量聖誕蛋糕，adee 的 12 月 31 日跨年倒數派對席位則請於十一月中旬前預訂。"
+    }
+  }
+}

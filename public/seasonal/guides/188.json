@@ -1,0 +1,556 @@
+{
+  "hotelId": 188,
+  "hotelName": "Manami Resort",
+  "city": "Sipalay City",
+  "country": "Philippines",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    6,
+    10
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Carved into five serene coastal hectares overlooking Campomanes Bay and the Sulu Sea, One-MICHELIN-Key Manami Resort is Negros Occidental's first ultra-luxury sanctuary. Its 16 bespoke villas and suites showcase soulful Negrense craftsmanship—woven solihiya rattan, volcanic stone, and private horizon plunge pools—paired with heirloom Sugarlandia-and-seafood gastronomy at Lingaw Restaurant, nature-wrapped healing inside Linong Spa's cave-rock gardens, private boat excursions to Danjugan Island Marine Reserve, untouched Sipalay coral walls & WWII wrecks, and Bacolod's jubilant October MassKara Festival.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp dry Amihan trade winds (24–30°C) make Campomanes Bay mirror-calm for Sulu Sea diving, Danjugan Island kayaking, and crowd-free Negros serenity.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January unveils Sipalay—long whispered among Philippine divers as the 'Jewel of the Sugar Island'—in crystal-clear perfection. Campomanes Bay shimmers calm and glassy right below Manami's volcanic-stone villas, with 20m+ reef visibility along untouched coral walls and WWII wreck sites.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Sulu Sea Reef Visibility & Danjugan Marine Reserve Window",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Calm dry seas open smooth speedboat runs to Danjugan Island's five sheltered lagoons, sea eagles, and giant fruit-bat caves."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sun-drenched dry days (24–31°C) and silky Sulu Sea horizons pair effortless reef diving with Negros Occidental's famed heirloom cane-sugar and seafood heritage.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "February delivers virtually rain-free days across southern Negros. Kayak past Sipalay's sculpted limestone islets at sunrise, dive the dramatic SS Panay WWII wreck or vibrant Julian's Wall, then savor Lingaw Restaurant's celebrated Negrense culinary heritage as golden sunset ignites Campomanes Bay.",
+      "oneTimeEvents": [
+        {
+          "title": "Sipalay Limestone Islets & SS Panay Wreck Peak Dive Season",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "Flat dry-season waters yield ideal conditions for both beginner house-reef snorkeling and dramatic coral-encrusted wreck dives."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sipalay's driest, glassiest month (25–32°C)—the Sulu Sea turns luminous aquamarine with extraordinary coral visibility and blazing starlit skies.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "March brings peak glass-water tranquility to Campomanes Bay and nearby Sugar Beach. Dive deep coral drop-offs swarming with sea turtles, reef sharks, and macro critters before retreating into Linong Spa's cool natural rock-cave treatment sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "Sulu Sea Glass-Water & Zero-Light-Pollution Stargazing Peak",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "Cloudless dry-season evenings above Sipalay's quiet headland reveal brilliant Milky Way arcs over Campomanes Bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Blazing tropical sunshine, bath-warm 29°C waters, and vibrant Negros summer harvest flavors shine—while Manami's 16-villa scale stays utterly peaceful.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April sparkles with electric cyan seas and warm dry breezes across Campomanes Bay. While larger Philippine beaches pack out for April's peak domestic summer holidays, Manami's intimate 16-villa hillside estate remains whisper-quiet—celebrating organic muscovado sugar, fresh Sulu blue marlin, and sunlit cove swims.",
+      "oneTimeEvents": [
+        {
+          "title": "Panaad sa Negros Cultural Showcase (Bacolod Gateway)",
+          "startDate": "2027-04-12",
+          "endDate": "2027-04-18",
+          "note": "If routing via Bacolod-Silay Airport, catch Negros Occidental's beloved 'Mother of All Festivals' celebrating all 32 towns' crafts and cuisine."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Calm, sunlit mornings and hushed post-holiday beaches make May a treasured secret for Danjugan Island snorkeling and intimate gourmet escapes.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "May extends Sipalay's dry-season clarity across bright, calm mornings while crowds drop to near zero. Explore Tinagong Dagat's ('Hidden Sea') enchanting mangrove-and-islet labyrinth by kayak before watching towering rose-amber twilight clouds build over the Sulu Sea.",
+      "oneTimeEvents": [
+        {
+          "title": "Tinagong Dagat ('Hidden Sea') Quiet Kayak & Mango Harvest",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-25",
+          "note": "Serene low-crowd exploration of Sipalay's picturesque tidal lagoon studded with emerald limestone islets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early Habagat showers turn Manami's five-hectare coastal hillside velvety green while sheltered Campomanes Bay stays peaceful for morning swims and cave-spa rituals.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June brings lush tropical vitality to southern Negros: passing afternoon showers cool the limestone headland, bright mornings still invite sheltered bay kayaking and house-reef swims, and Linong Spa's cave-garden Hilot rituals feel magical amid soft rain.",
+      "oneTimeEvents": [
+        {
+          "title": "Campomanes Bay Sheltered-Cove Green Season Awakening",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Deep horseshoe bay geography keeps inner waters noticeably calmer than exposed western beaches during early monsoon."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Active southwest swells limit outer Sulu Sea boat crossings, shifting the stay toward restorative cave-spa retreats, slow Negrense dining, and misty bay contemplation.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July wraps Sipalay's dramatic coastline in atmospheric monsoon clouds and rhythmic Sulu Sea surf. While outer Danjugan Island crossings hinge on daily wind windows, Manami's sheltered private-plunge villas, volcanic-stone spa grottoes, and Lingaw's slow-cooked Negrense comfort dishes turn rainy days into pure sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "Monsoon Slow-Food Negrense Culinary & Cave-Spa Retreat",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "Intimate cooking sessions spotlighting Negros organic muscovado, slow-braised kansi beef soup, and freshly caught bay seafood."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak southwest monsoon rainfall makes August Sipalay's quietest hideaway month—tailored for digital-detox wellness, private plunge pools, and reading above storm-lit seas.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "August brings peak wet-season drama across Negros Occidental's western shore. Treat Manami as an ultra-private tropical sanctuary—soaking in your cliffside pool between rain bands, indulging in warm organic cacao and Hilot bodywork at Linong Spa, and savoring Lingaw's seasonal farm-to-coast menus.",
+      "oneTimeEvents": [
+        {
+          "title": "Silay Heritage Ancestral Mansions & Slow-Wellness Season",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "Pair a tranquil Sipalay spa stay with Silay City's 30+ preserved 19th-century sugar-baron ancestral mansions near Bacolod Airport."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Late-monsoon rains gradually slacken toward late September as Sipalay's coastal cliffs gleam neon-green and early holiday spirit warms Negros.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "September maintains emerald tranquility across Manami's five coastal hectares while storm intervals lengthen after mid-month. Calm morning breaks invite gentle paddleboarding in Campomanes Bay and private herbal wellness immersions before Bacolod gears up for October's MassKara fever.",
+      "oneTimeEvents": [
+        {
+          "title": "Late-September Calm Bay Windows & Negros Cacao Harvest",
+          "startDate": "2027-09-10",
+          "endDate": "2027-09-30",
+          "note": "Single-estate Negros cacao and organic heirloom coffee harvests enrich Lingaw's morning breakfasts and afternoon chocolate rituals."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Clearing skies meet Negros Occidental's world-famous celebration: Bacolod's kaleidoscopic MassKara Festival ('Festival of Smiles'), pairing electric street revelry with serene Sipalay beach decompression.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October creates an unforgettable twin-contrast Negros journey: fly into Bacolod-Silay to experience the exuberant MassKara Festival—featuring neon-feathered smiling masks, hypnotic Latin-Filipino drum parades, and legendary chicken inasal—then journey south to Manami Resort as Campomanes Bay calms into sunlit shoulder serenity.",
+      "oneTimeEvents": [
+        {
+          "title": "MassKara Festival in Bacolod ('City of Smiles' Gateway)",
+          "startDate": "2027-10-16",
+          "endDate": "2027-10-24",
+          "note": "One of the Philippines' most joyous festivals: dazzling jeweled smiling masks, Electric MassKara night parades, and Negrense culinary feasts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry Amihan winds sweep across Campomanes Bay (25–31°C), restoring crystal-clear reef diving, Danjugan Island marine safaris, and blazing Sulu Sea sunsets.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November launches Sipalay's pristine dry season while surrounding hills still glow lush emerald after October rains. Speedboats cruise smoothly across glass-flat seas to Danjugan Island's coral gardens and five hidden lagoons, followed by sunset cocktails and fresh Sulu seafood at Hunas Sunset Deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Negros Day (Cinco de Noviembre) & Dry-Season Reef Opening",
+          "startDate": "2027-11-05",
+          "endDate": "2027-11-30",
+          "note": "Honors Negros' historic 1898 bloodless revolution alongside the opening of Sipalay's prime glass-water dive season."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest dry breezes (24–30°C), crystalline Sulu Sea visibility, and intimate 16-villa coastal holiday serenity far from Boracay or El Nido crowds.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December reveals Manami Resort's greatest gift: unhurried, deeply soulful Filipino holiday magic without a trace of overtourism. Swim untouched coral reefs by morning, toast blazing Sulu Sea sunsets over heirloom Negrense Noche Buena feasts, and ring in the New Year beneath crystal-clear constellations.",
+      "oneTimeEvents": [
+        {
+          "title": "Intimate 16-Villa Coastal Christmas & New Year's Eve at Lingaw",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "Artisanal capiz lanterns, Negrense holiday heirloom dishes, organic cacao sikwate mornings, and lantern-lit Campomanes Bay celebrations."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Speedboat to Danjugan Island Marine Reserve",
+          "scope": "concierge-access",
+          "detail": "Snorkel thriving coral reefs, kayak five hidden turquoise lagoons, and spot white-bellied sea eagles across Negros' award-winning marine sanctuary."
+        },
+        {
+          "title": "Linong Spa Cave-Rock Garden Hilot & Herbal Immersion",
+          "scope": "on-property",
+          "detail": "Unwind inside a tranquil spa sanctuary sculpted among natural coastal boulders with warm virgin coconut oil and native Negrense botanicals."
+        },
+        {
+          "title": "Heirloom Negrense Gastronomy at Lingaw & Sunset at Hunas",
+          "scope": "on-property",
+          "detail": "Savor elevated Sugarlandia recipes—organic muscovado glazes, sour batwan-broth kansi, and fresh Sulu seafood—overlooking Campomanes Bay."
+        }
+      ],
+      "insiderTip": "Book a Private Pool Villa overlooking Campomanes Bay (only 16 total keys on the estate!) and arrange Manami's scenic private charter flight or coastal SUV transfer from Bacolod-Silay Airport, stopping at Silay's 19th-century ancestral mansions along the way."
+    }
+  }
+}

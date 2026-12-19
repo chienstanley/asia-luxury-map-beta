@@ -1,0 +1,554 @@
+{
+  "hotelId": 28,
+  "hotelName": "京都安縵 (Aman Kyoto)",
+  "city": "京都",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "隱身於左大文字山麓 80 英畝青苔密布的秘密森林庭園之中，京都安縵由建築大師 Kerry Hill 操刀設計，以天然露天風呂與四季森之美饌構築出遺世獨立的奢華秘境。春秋楓櫻時節最為迷人，唯獨地處洛北鷹峯一帶，前往京都市中心仍需仰賴計程車接駁。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽乾爽的冬日（0–8°C）偶有瑞雪輕覆，加上人潮稀少，為森林露天風呂營造出絕佳意境。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "白雪經常輕灑於鷹峯的石板小徑與雪松亭閣之上，將整座森林庭園化作一幅水墨長卷。The Living Pavilion by Aman 推出「森之冬宴」菜單，匯集松葉蟹、京丹波鹿肉與水尾柚子等旬味；鄰近的金閣寺亦在難得的冬日靜謐中熠熠生輝。",
+      "oneTimeEvents": [
+        {
+          "title": "新春特展：羊年賀歲文物展",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "京都國立博物館新春主題特展，搭乘計程車約 30 分鐘可達。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "森林天然露天風呂",
+          "scope": "on-property",
+          "detail": "浸潤於熱氣氤氳的天然礦泉中，被玄武岩與冬日清冽的杉木林氣息溫柔環抱。"
+        },
+        {
+          "title": "The Living Pavilion「森之冬宴」",
+          "scope": "on-property",
+          "detail": "品嚐八道式森林主題饗宴，盡享松葉蟹、黑松露與稻草燻烤京丹波鹿肉。"
+        },
+        {
+          "title": "晨訪金閣寺",
+          "scope": "nearby-cultural",
+          "detail": "距離酒店僅五分鐘車程，冬日清晨最有機會邂逅白雪覆頂的「雪金閣」絕景。"
+        }
+      ],
+      "insiderTip": "建議將此處安排為兩晚冬日靜修，並搭配京都市中心酒店；鷹峯深山的靜謐氛圍更適合放空療癒，而非緊湊的市區觀光。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清幽的氣候（0–9°C）搭配京都全年最低的遊客量，最適合慢節奏泡湯與走訪清靜的洛北古剎。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日節分祭典與月底北野天滿宮綻放的梅花，悄悄預告春天的腳步。度假村內的鷹庵（Taka-an）以私密吧檯呈現冬季京懷石，嚴選當令根莖時蔬與肥美鯛魚，與蒸氣裊裊的露天礦泉相得益彰。",
+      "oneTimeEvents": [
+        {
+          "title": "日本女兒節雛人形特展",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷史雛人形特展，車程約 30 分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "安縵水療檜木與宇治綠茶療程",
+          "scope": "on-property",
+          "detail": "在微寒午後以京都山茶花油、雪松與宇治抹茶精華進行全身療癒，驅散冬日寒意。"
+        },
+        {
+          "title": "鷹峯秘境古寺導覽漫步",
+          "scope": "nearby-cultural",
+          "detail": "沿著幽靜山徑步行 20 分鐘探訪光悅寺與常照寺，徹底遠離觀光團喧囂。"
+        },
+        {
+          "title": "北野天滿宮梅花祭",
+          "scope": "nearby-cultural",
+          "detail": "2 月 25 日於度假村南側 10 分鐘車程處，欣賞藝伎與舞伎於梅林間奉茶的露天茶席。"
+        }
+      ],
+      "insiderTip": "京都安縵並未設置傳統泳池或健身房，建議將重心放在森林步道健行、私人瑜珈與露天風呂體驗。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微涼漸暖的春日（3–13°C）伴隨適中降雨，迎來早櫻初綻與春季山野旬味。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "嫣紅山茶花瓣飄落於青苔絨毯之上，三月下旬鄰近的常照寺與平野神社枝垂櫻率先甦醒。鷹庵的京懷石亦換上春季新裝，以鮮嫩京都竹筍與山野菜揭開春日序幕。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館歷代名品茶道具與箱書特展。"
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto 沉浸式聲響藝術展",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "於京都市中心登場的沉浸式聲響與視覺藝術裝置展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "自然導覽員私密森林漫步",
+          "scope": "on-property",
+          "detail": "深入歷經三代孕育的青苔庭園，欣賞山茶花、蕨類與初春嫩芽沿著石階甦醒。"
+        },
+        {
+          "title": "洛北世界遺產古寺專車巡禮",
+          "scope": "concierge-access",
+          "detail": "從京都安縵出發，輕鬆串聯金閣寺、龍安寺、仁和寺與上賀茂神社等洛北名剎。"
+        },
+        {
+          "title": "鷹庵春季京懷石",
+          "scope": "on-property",
+          "detail": "於靜謐的檜木空間中，細細品嚐京都初採竹筍與春鯛等季節珍饈。"
+        }
+      ],
+      "insiderTip": "建議預訂「楢（Nara）」或「楓（Kaede）」亭閣，可享有更高挑的樹冠視野，並遠離主要迎賓動線，隱私度最高。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "溫和宜人的 8–18°C 氣候迎來洛北櫻花滿開，而隱世森林園區依然保有難得的清幽。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "當京都市區湧入賞櫻人潮，京都安縵仍是一片靜謐林間聖地，距離四月中旬晚開的仁和寺「御室櫻」與常照寺名櫻僅數分鐘車程。庭園亭閣的下午茶則以春季莓果與宇治抹茶點亮味蕾。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館開館 130 週年紀念特展，展出室町至桃山時代鉅作。"
+        },
+        {
+          "title": "森本啟太個展：Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "京都市京瓷美術館當代繪畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "仁和寺御室櫻賞櫻",
+          "scope": "nearby-cultural",
+          "detail": "四月中旬造訪酒店西側 10 分鐘車程處，漫步於京都著名的低矮晚開櫻林。"
+        },
+        {
+          "title": "宇治百年茶園私人參訪",
+          "scope": "concierge-access",
+          "detail": "趁五月採茶季休園前造訪第六代宇治茶園，探索傳承四百年的覆下栽培工藝。"
+        },
+        {
+          "title": "森林野餐與和菓子茶道體驗",
+          "scope": "on-property",
+          "detail": "於初綻新綠的楓樹下、青苔石階露台上，細品手作春季和菓子與現刷抹茶。"
+        }
+      ],
+      "insiderTip": "四月賞櫻旺季務必提前至少 6 個月訂房並預約私人包車，花季期間計程車前往鷹峯往往需候車 20 分鐘以上。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "黃金週（5 月 5 日）過後迎來 13–23°C 舒爽晴日，新綠青楓與翠苔交織出絕美森景。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "五月的「新綠」將京都安縵 80 英畝森林化作一座翡翠殿堂。鄰近的上賀茂神社於 5 月 15 日迎來京都三大祭之一「葵祭」的最高潮，身著平安時代華服的儀仗隊伍莊嚴行進。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第一期）",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "京都國立博物館 130 週年年度重磅特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "上賀茂神社「葵祭」儀仗觀禮",
+          "scope": "nearby-cultural",
+          "detail": "5 月 15 日前往酒店東側 10 分鐘車程處，親睹平安朝廷隊伍抵達終點的莊嚴儀式。"
+        },
+        {
+          "title": "森林浴與晨間冥想",
+          "scope": "on-property",
+          "detail": "在導覽員帶領下漫步私人林地，深吸濕潤雪松與青楓交織的清新芬多精。"
+        },
+        {
+          "title": "鷹庵初夏京懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密板前席次品嚐初夏香魚與山野香草等京都時令美饌。"
+        }
+      ],
+      "insiderTip": "五月正值宇治採茶高峰，酒店的私人宇治茶園參訪行程會暫停開放，建議改安排於四月或六月。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫暖潮濕的梅雨季（18–26°C）大幅減少觀光人潮，更讓度假村引以為傲的青苔庭園綻放最深邃的翠綠。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "梅雨季堪稱京都安縵的「青苔之季」：綿綿細雨浸潤 80 英畝林地，令覆苔巨石閃耀電光般的翠綠，山澗流水潺潺。黃昏時分洛北溪畔偶見螢火蟲飛舞，餐廳亦迎來京都夏季代表「鱧魚」料理。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館江戶至明治時期名作特展，最適合雨天造訪。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨中森林露天風呂",
+          "scope": "on-property",
+          "detail": "在設有屋簷遮蔽的戶外礦泉中，聆聽雨滴輕敲杉葉的療癒天籟。"
+        },
+        {
+          "title": "雨訪龍安寺枯山水",
+          "scope": "nearby-cultural",
+          "detail": "僅 10 分鐘車程，被雨水浸濕的白砂與青苔土牆讓禪意更加深邃，且幾乎不見人潮。"
+        },
+        {
+          "title": "森林庭園夏季下午茶",
+          "scope": "on-property",
+          "detail": "於玻璃帷幕環繞的 The Living Pavilion 品嚐冰鎮宇治抹茶與和菓子，靜賞山嵐飄過林間。"
+        }
+      ],
+      "insiderTip": "建議攜帶好穿脫的防水鞋以利漫步濕潤的青苔石徑，傍晚外出散步前記得做好防蚊準備。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "炎熱潮濕的盛夏（23–30°C）伴隨豪雨與市中心祇園祭人潮，白天外出觀光相當耗費體力。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "儘管鷹峯在濃密樹蔭庇護下較市中心略微涼爽，濕度與蟬鳴仍相當強烈。市中心正值祇園祭最高潮（7 月 14–17 日與 21–24 日），而 The Living Pavilion 則提供綠蔭掩映的清涼避暑美饌。",
+      "oneTimeEvents": [
+        {
+          "title": "大狩野派：日本繪畫大師展（第二期）",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "京都國立博物館冷氣開放的藝術避暑去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "林蔭森之夏宴",
+          "scope": "on-property",
+          "detail": "遠離市中心酷暑，於 The Living Pavilion 享用鱧魚與山野菜構成的清涼夏季套餐。"
+        },
+        {
+          "title": "下鴨神社御手洗祭",
+          "scope": "nearby-cultural",
+          "detail": "七月下旬手持燭火赤腳涉過冰涼御手洗池泉水，體驗京都傳統消暑淨身儀式。"
+        },
+        {
+          "title": "祇園祭宵山夜遊專車",
+          "scope": "concierge-access",
+          "detail": "請酒店安排傍晚專車前往市中心，待烈日退去後欣賞燈火輝煌的山鉾花車。"
+        }
+      ],
+      "insiderTip": "度假村四周環繞原始森林，七、八月蚊蟲較多，黃昏時分務必隨手關妥亭閣拉門。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "全年最酷熱的月份（24–32°C），悶熱濕氣與偶發颱風陣雨令戶外行程備感吃力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "8 月 16 日「五山送火」夜裡，左大文字的熊熊篝火正燃起於京都安縵身後的山坡之上。驅車向北前往貴船溪谷，則可體驗架設於冰涼山澗之上的川床料理，徹底揮別盆地暑氣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "貴船溪谷川床料理",
+          "scope": "concierge-access",
+          "detail": "從鷹峯搭乘私人專車北上僅 25 分鐘，於清涼山溪上方的竹榻品嚐夏季京懷石。"
+        },
+        {
+          "title": "五山送火觀禮",
+          "scope": "nearby-cultural",
+          "detail": "8 月 16 日於禮賓團隊安排的洛北絕佳視角，靜賞盂蘭盆節送別先祖的莊嚴山火。"
+        },
+        {
+          "title": "安縵水療沁涼草本療程",
+          "scope": "on-property",
+          "detail": "在正午 32°C 高溫時段躲進靜謐水療中心，享受冰石按摩與綠茶冷敷療癒。"
+        }
+      ],
+      "insiderTip": "建議所有寺廟參訪皆安排於清晨 7:00 出發，正午前返回樹蔭環繞的森林亭閣避暑。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（19–27°C），月初雖有颱風風險，但九月下旬迎來清幽舒爽的平季黃金期。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月中旬京都安縵率先推出「秋收」午晚宴與下午茶，以煙燻、發酵與炭烤手法詮釋京都秋味。隨著月底濕氣消散，洛西古剎亦陸續迎來典雅的中秋觀月盛會。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "The Living Pavilion「秋收」饗宴",
+          "scope": "on-property",
+          "detail": "搶先品嚐九月中旬登場的秋收菜單，細味丹波栗、無花果與炭烤野味。"
+        },
+        {
+          "title": "宇治百年茶園私人參訪",
+          "scope": "concierge-access",
+          "detail": "趁九月下旬秋高氣爽，私訪第六代宇治茶莊並品飲頂級玉露與抹茶。"
+        },
+        {
+          "title": "光悅寺秋初靜遊",
+          "scope": "nearby-cultural",
+          "detail": "自酒店步行 20 分鐘，趕在賞楓人潮湧入前細賞歷史茶室與竹籬庭園。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，不僅颱風機率大減、遊客稀少，更能搶先品嚐秋收限定美饌。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 13–21°C 晴日搭配適中降雨，最適合林間健行、秋收美饌與初紅山楓。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "festivals"
+      ],
+      "seasonalHighlights": "鷹峯微涼的秋夜讓高處楓葉於十月下旬率先染紅。鷹庵端出香氣馥郁的京都松茸與秋瓜佳餚，10 月 22 日京都則同時迎來時代祭與震撼人心的鞍馬火祭。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季重磅特展，展出珍貴武士甲冑與藝術品。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "鞍馬火祭專車探訪",
+          "scope": "concierge-access",
+          "detail": "善用京都安縵洛北地利，縮短前往鞍馬村觀賞 10 月 22 日巨型松明火炬遊行的車程。"
+        },
+        {
+          "title": "森林庭園秋季下午茶",
+          "scope": "on-property",
+          "detail": "在初轉金紅的楓樹下，佐以香檳與 20 款精選茗茶細品栗子與柿子甜點。"
+        },
+        {
+          "title": "秋葉與橡果森林手作漫步",
+          "scope": "on-property",
+          "detail": "於 18°C 和煦秋陽下漫步私人林徑，沿山澗拾取初落秋葉。"
+        }
+      ],
+      "insiderTip": "十月正值松茸季，鷹庵板前席次極少，務必在訂房同時預留座位。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽晴朗的 7–16°C 日子將京都安縵的楓林庭園點燃成全日本最令人夢寐以求的紅葉絕景。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月中下旬是京都安縵的巔峰時刻：數百株日本楓在翡翠青苔之上燃起緋紅與琥珀光彩，成為遠離市區人潮的私人賞楓秘境。鄰近的光悅寺與源光庵亦以經典圓窗、方窗紅葉借景聞名。",
+      "oneTimeEvents": [
+        {
+          "title": "薩摩武士領主：島津氏八百年歷史特展",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "京都國立博物館秋季特別展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "楓林秘境清晨私密漫步",
+          "scope": "on-property",
+          "detail": "在無任何外來遊客的晨光中，獨享十一月中旬緋紅楓葉倒映於青苔溪澗的絕美畫面。"
+        },
+        {
+          "title": "源光庵與光悅寺紅葉散策",
+          "scope": "nearby-cultural",
+          "detail": "自度假村步行探訪鷹峯兩大賞楓名剎，透過「悟道之窗」與「迷惘之窗」凝望秋色。"
+        },
+        {
+          "title": "夜楓露天風呂",
+          "scope": "on-property",
+          "detail": "在微寒的十一月暮色中浸入熱湯，仰望燈光映照下的緋紅樹冠。"
+        }
+      ],
+      "insiderTip": "十一月中旬房價與搶手度皆達全年最高峰，請務必提前 6 至 9 個月預訂，並留出完整午後待在園區獨享私人紅葉。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾爽清冷的 2–10°C 氣候，先以十二月初的落葉紅毯收尾，隨即進入歲末前最靜謐的冬日泡湯時光。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月首週，飄落的楓葉將青苔鋪成深紅地毯，隨後冬霜降臨。The Living Pavilion 的「森之冬宴」端出松葉蟹與京丹波鹿肉，並在 12 月 31 日以跨年蕎麥麵與除夜之鐘為歲末畫下靜謐句點。",
+      "oneTimeEvents": [
+        {
+          "title": "茶道具與箱書的層疊歷史",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "京都國立博物館冬季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Living Pavilion「森之冬宴」",
+          "scope": "on-property",
+          "detail": "於壁爐暖火旁品嚐松葉蟹、黑松露與如冬雪般的黑森林甜點。"
+        },
+        {
+          "title": "露天風呂與檜木桑拿循環",
+          "scope": "on-property",
+          "detail": "在近乎無聲的冬日森林中，感受冰涼空氣與溫熱泉水的極致反差。"
+        },
+        {
+          "title": "洛北古寺除夜之鐘",
+          "scope": "nearby-cultural",
+          "detail": "12 月 31 日夜裡造訪鄰近古剎，在 108 聲莊嚴鐘響中迎接新年。"
+        }
+      ],
+      "insiderTip": "十二月中旬（12 月 8–22 日）既享有冬日泡湯的極致靜謐，房價亦較十一月旺季與跨年週親民許多。"
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "hotelId": 277,
+  "hotelName": "Bettei Otozure",
+  "city": "Nagato",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Set beside the serene Otozure River in Yamaguchi's 600-year-old Nagato Yumoto Onsen, this 18-suite luxury ryokan pairs spacious modern villas—each with a private open-air alkaline hot-spring bath—with water-basin corridors, a library bar, and Yamaguchi kaiseki starring winter Shimonoseki torafugu blowfish and Senzaki squid. Winter's glowing Utaakari lantern festival, spring riverside cherry blossoms, and autumn foliage define its finest seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, occasionally snow-dusted winter days (1 to 8C, moderate precipitation) deliver peak Yamaguchi torafugu blowfish kaiseki and the magical Utaakari lantern festival.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Peak winter Shimonoseki torafugu (tiger blowfish) sashimi and hot pot headline Bettei Otozure's private dining rooms, while the enchanting Otozuregawa Utaakari bamboo-lantern illumination launches along the river in mid-January.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Otozuregawa Utaakari Bamboo Lantern Night Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beside the steaming Otozure River glowing with thousands of hand-carved bamboo lanterns honoring local poet Misuzu Kaneko."
+        },
+        {
+          "title": "Winter Shimonoseki Torafugu Kaiseki Feast",
+          "scope": "on-property",
+          "detail": "Savor translucent blowfish sashimi, crispy karaage, and rich fugu hot pot paired with Yamaguchi's famed Dassai or Toyo Bijin sakes."
+        },
+        {
+          "title": "Private Open-Air Alkaline Onsen Soak",
+          "scope": "on-property",
+          "detail": "Sink into Nagato Yumoto's silky, skin-softening 600-year-old thermal water right on your suite's terrace."
+        }
+      ],
+      "insiderTip": "Book a suite with a private hinoki or stone rotenburo well ahead for January-February fugu season, and enjoy complimentary access to sister property Otani Sanso's expansive baths."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cold, atmospheric winter weather (1 to 9C, moderate precipitation) sustains peak torafugu season and nightly Utaakari riverside lantern displays.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Otozuregawa Utaakari illuminates the riverbanks nightly through early March, paired with peak winter fugu, Senzaki coastal seafood, and quiet snow-dusted mountain stillness.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Motonosumi Shrine 123 Torii Gates Coastal Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 30 minutes north to see a crimson tunnel of 123 torii gates winding down dramatic cliffs toward the Sea of Japan."
+        },
+        {
+          "title": "Evening Yamaguchi Sake & Whisky at Bar Otozure",
+          "scope": "on-property",
+          "detail": "Unwind after lantern walks with rare Yamaguchi junmai daiginjo pours in the tranquil modern lounge."
+        }
+      ],
+      "insiderTip": "Take the Shinkansen to Shin-Yamaguchi Station and pre-book a private transfer (about 60 minutes) rather than driving in February mountain flurries."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, brightening spring days (4 to 13C, moderate rain) offer the closing nights of Utaakari and late-March riverside cherry blossoms.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "cherry-blossom",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Early cherry blossoms begin opening along the Otozure River's stepping stones in late March as winter fugu transitions into spring Sea of Japan sea bream and bamboo shoots.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Historic Onto Public Bathhouse & River Promenade Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk Nagato Yumoto's award-winning renovated riverside boardwalk and admire the timber Onto bathhouse."
+        },
+        {
+          "title": "Spring-Transition Yamaguchi Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste early-spring coastal fish, Choshu Kurokashiwa chicken, and local mountain vegetables."
+        }
+      ],
+      "insiderTip": "Mid-to-late March offers calmer availability and milder temperatures for strolling between the ryokan and Nagato Yumoto's craft cafes."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, pleasant spring days (9 to 19C, moderate rain) dress the Otozure River and nearby Hagi Castle Town in peak cherry blossoms.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Weeping and Somei-Yoshino cherry trees arch over the Otozure River right outside in early April, mirrored by blooming samurai-garden sakura in nearby Hagi.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll Along the Otozure River",
+          "scope": "nearby-cultural",
+          "detail": "Cross stone river stepping-stones beneath falling pink petals in serene morning light."
+        },
+        {
+          "title": "Hagi Samurai District & Hagi-yaki Pottery Day Trip",
+          "scope": "concierge-access",
+          "detail": "Drive 35 minutes east to explore white-walled Edo samurai lanes and master Hagi-ware ceramic kilns."
+        }
+      ],
+      "insiderTip": "Book early April 4-5 months ahead; request an upper-floor suite for sweeping views of blooming riverfront trees."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (14 to 24C, moderate rain) showcase emerald valley hills, Tsunoshima Bridge's turquoise waters, and fresh Senzaki squid.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crystal-clear turquoise waters shine beneath nearby Tsunoshima Bridge while translucent Senzaki live squid (kensaki-ika) begins its celebrated warm-season peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tsunoshima Bridge & Cobalt Coast Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Drive 45 minutes west to cross one of Japan's most photographed ocean bridges spanning emerald waters."
+        },
+        {
+          "title": "Senzaki Live Squid & Early-Summer Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste sweet, translucent freshly landed Senzaki squid paired with crisp Yamaguchi sake."
+        }
+      ],
+      "insiderTip": "Avoid early May's Golden Week highway traffic toward Tsunoshima; mid-to-late May is effortlessly peaceful."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (19 to 26C, high rain), though wild river fireflies glow on dry June evenings.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Genji fireflies dance above the clear Otozure River on calm, dry nights in early-to-mid June, while rain-washed water basins turn Bettei Otozure into a hushed indoor sanctuary.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Otozure River Firefly Evening Walk",
+          "scope": "nearby-cultural",
+          "detail": "Step outside after dinner on clear June nights to watch wild fireflies drift over the riverbanks."
+        },
+        {
+          "title": "Rainy-Day Private Onsen & Library Retreat",
+          "scope": "on-property",
+          "detail": "Listen to monsoon rain over the tranquil water courtyard between alkaline thermal soaks."
+        }
+      ],
+      "insiderTip": "June delivers the ryokan's calmest availability—ideal for slow, self-contained onsen stays."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes thermal soaking warm, balanced by peak Senzaki squid and cool limestone caves.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak summer Senzaki live squid, sea urchin, and chilled Yamaguchi summer oranges (natsumikan) refresh diners while Akiyoshido—Japan's largest limestone cave, 35 minutes south—stays a cool 17C year-round.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Akiyoshido Underground Limestone Cave Excursion",
+          "scope": "concierge-access",
+          "detail": "Escape July heat inside a monumental 17C subterranean cavern 35 minutes south of Nagato."
+        },
+        {
+          "title": "Summer Senzaki Squid & Chilled Sake Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy crisp summer Sea of Japan sashimi in cool, private dining elegance."
+        }
+      ],
+      "insiderTip": "Save your private open-air bath sessions for early morning or late evening when valley breezes cool down."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (24 to 32C, moderate rain) and typhoon potential favor shaded riverside kawadoko decks after dusk and cool morning drives.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Nagato Yumoto's riverside kawadoko wooden decks invite evening yukata lounging above the cool rushing water, paired with summer Senzaki seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Yukata Walk Along Otozure River Kawadoko",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the lantern-lit riverfront after sunset for local craft beer and cooling valley breezes."
+        },
+        {
+          "title": "Late-Night Alkaline Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind beneath summer stars in your suite's silky, skin-softening thermal bath."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter roads; keep flexible plans in late August in case typhoons pass near western Honshu."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into crisp evenings and early-autumn Yamaguchi harvests.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Early-autumn mushrooms, chestnuts, and newly harvested Yamaguchi rice debut alongside tranquil post-summer soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Yamaguchi Harvest Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested local rice, coastal fish, and Choshu Kurokashiwa chicken."
+        },
+        {
+          "title": "Hagi Pottery Kiln & Tea Culture Visit",
+          "scope": "concierge-access",
+          "detail": "Spend a quiet autumn afternoon visiting historic Hagi-yaki potters 35 minutes east."
+        }
+      ],
+      "insiderTip": "Late September offers a peaceful bridge between summer crowds and October's autumn foliage season."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny autumn days (14 to 22C, moderate rain) make October ideal for Motonosumi coastal drives, Akiyoshidai karst walks, and autumn kaiseki.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Silver pampas grass shimmers across the Akiyoshidai karst plateau while early autumn torafugu blowfish and matsutake mushrooms return to Bettei Otozure's dining rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Akiyoshidai Karst Plateau Autumn Grasses Drive",
+          "scope": "concierge-access",
+          "detail": "Explore Japan's largest limestone plateau glowing with golden autumn pampas grass under clear blue skies."
+        },
+        {
+          "title": "Autumn Matsutake & Early-Season Fugu Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate Yamaguchi's rich autumn larder with aromatic mushrooms and prized local sakes."
+        }
+      ],
+      "insiderTip": "October delivers the year's finest combination of comfortable daytime sightseeing weather and crisp evening soaking."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, sunny weather (8 to 17C, low rain) delivers blazing crimson maples at nearby Taineiji Temple alongside rising torafugu blowfish season.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Taineiji Temple (10 minutes up the valley) blazes with fiery red maples reflected in its pond in mid-to-late November, paired with crisp soaking air and rich torafugu menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Taineiji Temple Peak Autumn Foliage Walk",
+          "scope": "nearby-cultural",
+          "detail": "Visit the historic mountain temple minutes away as scarlet maples frame its wooden bridges and stone lanterns."
+        },
+        {
+          "title": "Post-Walk Private Alkaline Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Warm up in Nagato Yumoto's silky thermal waters as brisk 10C autumn dusk settles over the valley."
+        }
+      ],
+      "insiderTip": "Book mid-to-late November 4-5 months ahead to catch Taineiji's peak maples and full-swing Yamaguchi fugu courses."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, crisp early-winter days (3 to 11C, moderate rain) bring peak Shimonoseki torafugu banquets and steaming riverfront hot springs.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Winter torafugu blowfish hits full richness in December alongside festive year-end kaiseki and tranquil winter soaking before Utaakari launches in January.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Year-End Torafugu & Yamaguchi Sake Banquet",
+          "scope": "on-property",
+          "detail": "Celebrate the holidays with Shimonoseki blowfish, local wagyu, and rare Yamaguchi daiginjo pours."
+        },
+        {
+          "title": "Winter Solstice Thermal Bath & Spa Ritual",
+          "scope": "on-property",
+          "detail": "Unwind in your private open-air bath and Bar Otozure's serene architectural sanctuary."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, as all 18 suites fill rapidly with domestic holiday travelers."
+    }
+  }
+}

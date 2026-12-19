@@ -1,0 +1,452 @@
+{
+  "hotelId": 252,
+  "hotelName": "Beniya Mukayu",
+  "city": "Kaga",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Founded in 1928 on the forested hillside of Yamashiro Onsen in Kaga, this 16-room Relais & Châteaux ryokan run by the third-generation Nakamichi family equips every suite with a private open-air bath fed by 1,300-year-old alkaline spring water. Owner-hosted tea ceremonies, Kaga kaiseki at Kaiseki Horin on Kutani porcelain, and medicinal herbal therapies at Spa Entei shine brightest during winter Kano crab season, spring sakura, and autumn foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, snow-dusted winter days (1 to 7C, high precipitation/snow) pair steaming forest-view private rotenburo with peak Kano snow crab kaiseki.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Snow blankets the red-pine forest outside each private bath while Kaiseki Horin serves peak Hashitate Port Kano snow crab, winter yellowtail, and Kaga vegetables on artisanal Kutani ware.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kano Snow Crab Kaiseki at Kaiseki Horin",
+          "scope": "on-property",
+          "detail": "Savor locally tagged Ishikawa snow crab prepared sashimi, charcoal-grilled, and in dashi hot pot on Kutani porcelain."
+        },
+        {
+          "title": "Welcome Tea Ceremony with Owner Kazunari Nakamichi",
+          "scope": "on-property",
+          "detail": "Experience private matcha hospitality and seasonal philosophy in the sunlit library overlooking snowy pines."
+        },
+        {
+          "title": "Yakushiyama Medicinal Herbal Ball Therapy at Spa Entei",
+          "scope": "on-property",
+          "detail": "Warm winter-chilled joints with steamed medicinal herb balls and Yamashiro spring-water treatments."
+        }
+      ],
+      "insiderTip": "Beniya Mukayu welcomes guests aged 7 and older; reserve the complimentary shuttle from Kagaonsen Station (2:20-6:00 PM) at least 3 days ahead."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cold, snowy Hokuriku winter weather (1 to 8C, high precipitation/snow) sustains peak Kano crab feasts and atmospheric forest onsen soaking.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Deep winter snow turns Yamashiro Onsen's historic Kosoyu bathhouse and Beniya Mukayu's moss gardens into a serene retreat, while Kano crab and sweet winter shrimp peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Kutani Porcelain & Yamanaka Lacquerware Tour",
+          "scope": "concierge-access",
+          "detail": "Arrange a tailor-made workshop (for 2+ night stays, booked 7 days ahead) with master Kaga porcelain painters and lacquer artisans."
+        },
+        {
+          "title": "Snow-Framed Private Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Sink into silky calcium-sodium-sulfate spring water in your suite as snowflakes drift through the pines."
+        },
+        {
+          "title": "Yamashiro Onsen Historic Town & Kosoyu Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes to admire Meiji-era stained glass at Kosoyu bathhouse and Rosanjin's former residence Iroha Sohan."
+        }
+      ],
+      "insiderTip": "Book a 2-night minimum stay if you want to join Beniya Mukayu's exclusive tailor-made Kutani porcelain or Yamanaka-nuri artisan studio visits."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, brightening spring days (4 to 12C, moderate rain) offer the final weeks of Kano crab season through March 20 with quieter forest grounds.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Kano snow crab season concludes March 20 while early spring Kaga bamboo shoots, firefly squid, and budding camellias signal the arrival of Hokuriku spring.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Final-Season Kano Crab & Early Spring Kaiseki",
+          "scope": "on-property",
+          "detail": "Enjoy one last winter crab banquet alongside delicate early-spring Kaga mountain vegetables."
+        },
+        {
+          "title": "Morning Yoga & Forest Meditation",
+          "scope": "on-property",
+          "detail": "Start crisp March mornings with guided stretching in the library overlooking awakening woodland."
+        },
+        {
+          "title": "Suda Seika Kiln & Kutani Gallery Visit",
+          "scope": "nearby-cultural",
+          "detail": "Visit the celebrated local porcelain workshop in Yamashiro Onsen to collect hand-painted vessels."
+        }
+      ],
+      "insiderTip": "Mid-March offers a sweet spot for catching the final days of Kano crab without mid-winter snow delays on the Hokuriku Shinkansen."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, pleasant spring days (9 to 18C, moderate rain) dress Kaga's temples, Kakusenkei Gorge, and Kanazawa's Kenrokuen in cherry blossoms.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom across Yamashiro's Yakuoin Temple, Daishoji's canals, and nearby Kanazawa (20 minutes by Hokuriku Shinkansen from Kagaonsen) in early-to-mid April.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Kaga Kaiseki at Kaiseki Horin",
+          "scope": "on-property",
+          "detail": "Celebrate Japan's 24 micro-seasons with tender Kaga bamboo shoots, sea bream, and wild spring herbs."
+        },
+        {
+          "title": "Natadera Temple Moss & Cherry Blossom Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 15-minute drive to wander ancient rock caves, moss gardens, and blooming sakura at this 717 AD temple."
+        },
+        {
+          "title": "Kanazawa Kenrokuen Sakura Day Trip",
+          "scope": "concierge-access",
+          "detail": "Hop on the Hokuriku Shinkansen from Kagaonsen Station (20 minutes) for peak cherry blossoms in Japan's famed landscape garden."
+        }
+      ],
+      "insiderTip": "Request a Japanese-Western Suite or Special Suite facing the red-pine forest for serene spring blossom and woodland views from your private bath."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, fresh days (14 to 23C, moderate rain) showcase glowing emerald moss and Kakusenkei Gorge's riverside kawadoko tea decks.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh emerald foliage transforms Kakusenkei Gorge (15 minutes away in Yamanaka Onsen) where riverside kawadoko platforms serve matcha and sweets above rushing rapids.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kakusenkei Gorge Walk & Kawadoko Tea Deck",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath the sculptural Ayatori Bridge and pause on crimson riverside decks for Kaga bocha tea."
+        },
+        {
+          "title": "Seasonal Herbal Renewal at Spa Entei",
+          "scope": "on-property",
+          "detail": "Rebalance with Chinese-medicine-inspired Ho, Sha, Ryu, Cho treatments using warm spring water."
+        },
+        {
+          "title": "Private Ikebana & Tea Afternoon",
+          "scope": "on-property",
+          "detail": "Immerse in seasonal Japanese flower arranging and unhurried reading in the architectural library."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (early May) for peak domestic pricing; mid-to-late May delivers lush green serenity and effortless spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (18 to 26C, high rain), though rain-slicked moss gardens look poetic indoors.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Yamashiro Shobuyu Festival (June 4-5) floats fragrant iris leaves in the town's hot springs for good health, while rain deepens the emerald moss of Beniya Mukayu's garden.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Yamashiro Shobuyu Iris Bath Festival (June 4-5)",
+          "scope": "nearby-cultural",
+          "detail": "Experience the centuries-old tradition of soaking in fragrant sweet-flag iris hot-spring water."
+        },
+        {
+          "title": "Rainy-Day Spa Entei & Library Immersion",
+          "scope": "on-property",
+          "detail": "Listen to steady monsoon rain on pine needles between medicinal herbal treatments and private soaking."
+        }
+      ],
+      "insiderTip": "June is ideal for quiet, self-contained wellness retreats at softer rates, with Kanazawa's Hyakumangoku Festival (early June) 20 minutes away by train."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes daytime sightseeing muggy, shifting focus to shaded forest baths and chilled kaiseki.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer Kaga vegetables (Kaga futokyuri cucumber and Kintoki sweet potato), river sweetfish (ayu), and chilled abalone star at Kaiseki Horin.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Kaga Vegetable & Ayu Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor crisp heirloom Kaga vegetables, grilled river sweetfish, and chilled Ishikawa sake."
+        },
+        {
+          "title": "Early-Morning Forest Onsen Soak",
+          "scope": "on-property",
+          "detail": "Enjoy the shaded open-air bath at 6:30 AM before midday humidity builds."
+        }
+      ],
+      "insiderTip": "Keep sliding screen doors closed after dusk in July to keep forest insects out of your illuminated suite."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer heat (24 to 32C, moderate rain) makes hot-spring soaking warm, though evening yukata strolls and chilled spa rituals soothe.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Yamashiro Onsen hosts nostalgic summer night fairs around Kosoyu, while Kaiseki Horin serves refreshing chilled courses on translucent glass and Kutani plates.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Cooling Herbal Body Ritual at Spa Entei",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with a refreshing botanical facial and reflexology session."
+        },
+        {
+          "title": "Evening Yukata Stroll to Kosoyu Bathhouse",
+          "scope": "nearby-cultural",
+          "detail": "Walk down to Yamashiro's lantern-lit historic square after sunset for chilled local craft beer or soft serve."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter dining and Shinkansen travel; save outdoor temple walks for before 9 AM."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into crisp evenings and early autumn Kaga harvest menus.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Kaga's famous ruby-red pears, chestnuts, newly harvested Ishikawa rice, and early autumn mushrooms debut at Kaiseki Horin alongside tranquil post-summer soaking.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Harvest Kaiseki at Kaiseki Horin",
+          "scope": "on-property",
+          "detail": "Taste freshly harvested Kaga rice, autumn chestnuts, and Sea of Japan nodoguro."
+        },
+        {
+          "title": "Yamanaka Lacquerware Artisan Workshop",
+          "scope": "concierge-access",
+          "detail": "Visit master woodturners in nearby Yamanaka Onsen to watch wafer-thin lacquered bowls take shape."
+        }
+      ],
+      "insiderTip": "Late September offers a peaceful window of mild soaking temperatures and autumn harvest gastronomy before foliage crowds arrive."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable days (13 to 21C, moderate rain) are ideal for Kaga craft studio visits, Natadera Temple walks, and matsutake kaiseki.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Fragrant matsutake mushrooms, Ishikawa sweet shrimp, and autumn game highlight Kaiseki Horin while early crimson hues touch the mountain slopes around Natadera.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Matsutake & Nodoguro Kaiseki",
+          "scope": "on-property",
+          "detail": "Indulge in aromatic autumn mushrooms steamed in earthenware and charcoal-seared blackthroat seaperch."
+        },
+        {
+          "title": "Kaga Sake Brewery & Kutani Kiln Private Tour",
+          "scope": "concierge-access",
+          "detail": "Explore historic Kaga sake cellars and porcelain galleries in crisp 18C autumn sunshine."
+        },
+        {
+          "title": "Sunset Private Open-Air Bathing",
+          "scope": "on-property",
+          "detail": "Soak in silky Yamashiro spring water as crisp October twilight settles over the pine forest."
+        }
+      ],
+      "insiderTip": "October is prime for combining Beniya Mukayu with Kanazawa's museums—book Spa Entei treatments at least 2 weeks ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, crisp days (8 to 16C, moderate rain) unite blazing crimson foliage at Natadera Temple with the opening of Kano snow crab season on November 6.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Ishikawa's coveted Kano snow crab and brief-season kobako-gani (female snow crab) open November 6, overlapping with peak crimson autumn foliage at Natadera Temple and Kakusenkei Gorge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Kano Crab & Kobako-Gani Kaiseki",
+          "scope": "on-property",
+          "detail": "Celebrate the arrival of fresh Hashitate Port snow crab served across an exquisite multi-course dinner."
+        },
+        {
+          "title": "Peak Crimson Foliage at Natadera Temple & Kakusenkei",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at fiery red maples framing ancient rock caves and gorge bridges in mid-November."
+        },
+        {
+          "title": "Owner's Autumn Tea Ceremony in the Library",
+          "scope": "on-property",
+          "detail": "Enjoy warm matcha and seasonal wagashi overlooking Beniya Mukayu's autumn-tinted garden."
+        }
+      ],
+      "insiderTip": "Book November stays on or after November 7 at least 4-6 months ahead—the overlap of peak foliage and opening Kano crab is Kaga's most sought-after season."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, atmospheric early-winter days (3 to 10C, high precipitation/snow) pair steaming forest baths with peak Kano crab and final-weeks kobako-gani.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "First snows dust the red-pine forest while December offers the final weeks of rare kobako-gani female snow crab alongside winter yellowtail and year-end wellness rituals.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Kano Crab & Kobako-Gani Feast",
+          "scope": "on-property",
+          "detail": "Savor peak-season male and female Ishikawa snow crab before the female harvest closes at year's end."
+        },
+        {
+          "title": "Warming Yakushiyama Herbal Spa Ritual",
+          "scope": "on-property",
+          "detail": "Reset body and mind for the New Year with steamed medicinal herb balls and hot-spring therapies."
+        },
+        {
+          "title": "Snow-Dusted Private Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Step into steaming 1,300-year-old alkaline spring water beneath crisp December night skies."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months in advance, and confirm your Hokuriku Shinkansen seats to Kagaonsen Station early."
+    }
+  }
+}

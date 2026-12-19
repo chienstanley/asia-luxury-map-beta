@@ -1,0 +1,444 @@
+{
+  "hotelId": 288,
+  "hotelName": "One Suite THE GRAND (One Suite The Grand)",
+  "city": "今歸仁",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "榮獲米其林一星鑰肯定並座落於古宇利島最高山丘，僅接待13歲以上賓客的 One Suite THE GRAND 將開闊東海景致套房、La BOMBANCE Kouri Island 創意日式沖繩料理，與標誌性無邊際泳池及全年溫熱 AQUA AREA 泳池相結合；海島節奏在乾爽晴朗的春秋兩季最盛，冬季則以今歸仁城早開櫻花為亮點，夏季則需留意颱風風險。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～19°C溫和亞熱帶冬日結合鄰近今歸仁城早開櫻花與溫熱 AQUA AREA 泳池，但山頂主無邊際泳池未加溫。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "山頂主無邊際泳池於冬季未加溫，別館 AQUA AREA 戶外泳池則維持溫熱並備有桑拿與水療；一月下旬車程約20分鐘外的世界遺產今歸仁城跡與八重岳皆綻放深粉紅寒緋櫻。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "距飯店車程約20分鐘西側的今歸仁城石垣旁有夜間點燈寒緋櫻。"
+        },
+        {
+          "title": "本部八重岳櫻花祭 (Motobu Yaedake Cherry Blossom Festival)",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "距飯店車程約25分鐘的八重岳山坡有7,000株早開深粉紅櫻花。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "溫熱 AQUA AREA 泳池與桑拿巡禮",
+          "scope": "on-property",
+          "detail": "於冬季加溫的別館戶外泳池暢遊，並於俯瞰古宇利綠意的私人水療桑拿暖身。"
+        },
+        {
+          "title": "La BOMBANCE Kouri Island 主廚吧台晚宴",
+          "scope": "on-property",
+          "detail": "近賞主廚烹調九道式日式沖繩冬旬料理，搭配侍酒師精選酒款與清酒。"
+        },
+        {
+          "title": "今歸仁城點燈冬櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "跨越古宇利大橋車程約20分鐘，於冬櫻花影間漫步歷史石垣城跡。"
+        }
+      ],
+      "insiderTip": "飯店提供每日一班往返那霸機場的免費接駁巴士（需至少提前三天預約），亦可租用小客車以利通行古宇利島狹窄山丘道路。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～20°C溫和清幽的天候結合座頭鯨賞鯨季、今歸仁城櫻花與靜謐山頂水療。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二月初可見今歸仁城點燈冬櫻與本部港近海洄游座頭鯨；回到古宇利島，黃昏時分於山頂酒廊提供延長時段的免費氣泡酒與啤酒。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "世界遺產今歸仁城跡夜間點燈冬櫻最後一週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "夕陽氣泡酒歡樂時光",
+          "scope": "on-property",
+          "detail": "於山頂酒廊伴隨免費氣泡酒，俯瞰暮色染亮東海。"
+        },
+        {
+          "title": "本部賞鯨包船行程",
+          "scope": "concierge-access",
+          "detail": "自車程約25分鐘外的本部港搭船出海，尋找座頭鯨。"
+        }
+      ],
+      "insiderTip": "主無邊際泳池於冬季較涼時，建議挑選附設私人露台按摩浴池的尊榮海景客房，享受溫暖戶外泡湯。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C漸暖春陽讓山頂無邊際泳池重拾舒適戲水溫度，古宇利大橋下亦見碧藍海色。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "柔和春陽溫暖蒂努濱心形岩與千古之濱等天然海灣，La BOMBANCE Kouri Island 亦推出鮮明春旬沖繩海產與島蔬料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "山頂無邊際泳池黃金時刻",
+          "scope": "on-property",
+          "detail": "把握日落後約30分鐘的光影變化，欣賞海天與泳池水面交融的景致。"
+        },
+        {
+          "title": "古宇利島海岸散步（蒂努濱與時鐘海灘）",
+          "scope": "nearby-cultural",
+          "detail": "趁暑期人潮前，探索島上石灰岩海灣與具神話色彩的海濱。"
+        }
+      ],
+      "insiderTip": "若偏好較安靜的夜間環境，預訂時可避開正下方為無邊際泳池甲板的房型。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日帶來古宇利島周邊清澈珊瑚礁與自在的泳池時光，且避開五月梅雨。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "平穩春海讓古宇利大橋下方水域呈現亮眼翡翠色，La BOMBANCE Kouri Island 亦於海景餐廳推出以海產為主題的「UMI」午間套餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "La BOMBANCE「UMI」海味午間套餐",
+          "scope": "on-property",
+          "detail": "在海景陪伴下享用八道式午餐，結合沖繩食材與細緻日式烹調。"
+        },
+        {
+          "title": "古宇利大橋兜風與珊瑚礁浮潛",
+          "scope": "nearby-cultural",
+          "detail": "於全長約2公里的跨海大橋旁清澈春水中游泳與浮潛。"
+        }
+      ],
+      "insiderTip": "La BOMBANCE 主廚吧台席位建議至少提前兩天預約，尤其若計畫搭配精選葡萄酒與清酒佐餐。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "短暫熱帶陣雨滋養古宇利島甘蔗田與海岸綠意，約25°C海溫與有頂 AQUA AREA 設施讓行程具彈性。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨天午後水療與按摩靜休",
+          "scope": "on-property",
+          "detail": "遇五月陣雨時，於靜謐山頂水療中心安排身體護理。"
+        },
+        {
+          "title": "海洋博公園與沖繩美麗海水族館",
+          "scope": "nearby-cultural",
+          "detail": "往西車程約25分鐘，於雲量較多的午後造訪黑潮之海大水槽。"
+        }
+      ],
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週古宇利大橋車流高峰，改選五月中旬平日以享成人專屬靜謐。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫晴朗天候在六月下旬梅雨結束後迎來碧藍海水與北部芒果季。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散後，明亮夏陽照耀古宇利周邊珊瑚礁，香甜沖繩北部芒果與鳳梨亦登上餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "梅雨後無邊際泳池與日光浴甲板",
+          "scope": "on-property",
+          "detail": "於六月下旬明亮陽光下俯瞰北部海岸線，人潮較七月從容。"
+        },
+        {
+          "title": "古宇利海洋塔與島之驛站",
+          "scope": "nearby-cultural",
+          "detail": "往山下約1公里處品嚐新鮮古宇利鳳梨並眺望跨海大橋。"
+        }
+      ],
+      "insiderTip": "六月下旬兼具夏季海色與較七月平穩的住房率。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午島上走動較吃力。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "盛夏陽光讓古宇利周邊珊瑚礁呈現地中海般的綠松石色，僅接待13歲以上賓客的山頂環境仍較家庭型大型度假村安靜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨泳與海景早餐",
+          "scope": "on-property",
+          "detail": "日出後趁正午高溫前於無邊際泳池暢遊。"
+        },
+        {
+          "title": "La BOMBANCE 晚間阿古豬涮涮鍋",
+          "scope": "on-property",
+          "detail": "於涼爽室內享用沖繩豬肉涮涮鍋與冰涼在地清酒。"
+        }
+      ],
+      "insiderTip": "古宇利島上深夜商店較少，跨越古宇利大橋前可先備妥喜愛的點心或飲品。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季與悶熱濕度（27～32°C、高降雨）帶來古宇利大橋強風封閉、提前退房與那霸航班延誤風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "晴朗夏夜於少光害的古宇利山頂可欣賞銀河，惟颱風逼近時需留意強風可能使古宇利大橋暫時封閉。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "星光山頂露台觀星",
+          "scope": "on-property",
+          "detail": "於私人陽台自東海上方仰望夏日星空。"
+        },
+        {
+          "title": "海景全景套房室內避暑",
+          "scope": "on-property",
+          "detail": "正午高溫時於冷氣落地窗套房內舒適休憩。"
+        }
+      ],
+      "insiderTip": "八月請密切關注颱風預報，強風有時會使古宇利大橋封閉並發布提前離島建議。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖泳水與較少人潮，惟沖繩北部九月仍處颱風高發期。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢間歇時可見風暴後絢麗晚霞與從容的 La BOMBANCE 餐飲體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨後夕陽歡樂時光",
+          "scope": "on-property",
+          "detail": "欣賞風暴後漸開的九月天空將東海染成金紅。"
+        },
+        {
+          "title": "AQUA AREA 桑拿與身心重整",
+          "scope": "on-property",
+          "detail": "於微風吹拂的午後安排水療護理、健身與靜心閱讀。"
+        }
+      ],
+      "insiderTip": "九月造訪沖繩北部建議預訂可彈性調整的機票並留意五日颱風預報。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、宜人泳池水溫與漸減的颱風風險，讓十月成為古宇利島度假的亮眼月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "柔和秋陽、約26°C海溫與平穩微風，讓山頂無邊際泳池日與 La BOMBANCE 秋季菜色皆十分迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日無邊際泳池與夕陽儀式",
+          "scope": "on-property",
+          "detail": "於溫暖秋氣中游泳後，直接銜接黃金時段氣泡酒。"
+        },
+        {
+          "title": "山原與備瀨福木並木行程",
+          "scope": "nearby-cultural",
+          "detail": "往西車程約25分鐘，於溫和26°C陽光下騎行穿過林蔭福木隧道。"
+        }
+      ],
+      "insiderTip": "未加溫的山頂無邊際泳池在十月水溫最為舒適，且少了盛夏人潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的秋日帶來清晰海景、成人專屬寧靜與主廚客座美食企劃。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "低濕度微風讓山頂休憩與海岸散步十分自在，La BOMBANCE 八席吧台亦不定期舉辦客座主廚美食企劃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海景全景套房夕陽泡湯",
+          "scope": "on-property",
+          "detail": "於十一月清澈天色下，透過落地窗景致放鬆。"
+        },
+        {
+          "title": "La BOMBANCE 秋季會席與清酒佐餐",
+          "scope": "on-property",
+          "detail": "將秋季日式旬味與沖繩海產搭配精選清酒。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具乾爽天色與清幽住房率，適合紀念日或靜謐假期。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C溫和清冽的冬日提供客座美食企劃與溫熱 AQUA AREA 泳池，但主無邊際泳池較涼。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2026年12月12日至13日 La BOMBANCE 推出限量席次的「One Plate of Okinawa」合作晚宴，結合在地食材、沖繩陶器與今歸仁酒造葡萄酒；溫熱 AQUA AREA 泳池亦維持舒適。",
+      "oneTimeEvents": [
+        {
+          "title": "One Plate of Okinawa 合作晚宴 (One Plate of Okinawa Collaboration Dinner)",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-13",
+          "note": "於 La BOMBANCE 舉辦的八席限定合作晚宴，搭配今歸仁酒造葡萄酒。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "溫熱 AQUA AREA 泳池與冬日水療",
+          "scope": "on-property",
+          "detail": "於加溫池水中暢遊並於桑拿放鬆，迎接清冽十二月午後。"
+        },
+        {
+          "title": "La BOMBANCE 節慶冬日晚宴",
+          "scope": "on-property",
+          "detail": "搭配精選酒款，以日式沖繩冬日套餐歡慶佳節。"
+        }
+      ],
+      "insiderTip": "建議鎖定十二月上旬至中旬，可享較平穩的假期前房價與氛圍。"
+    }
+  }
+}

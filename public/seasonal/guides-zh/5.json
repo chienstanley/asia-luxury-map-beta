@@ -1,0 +1,487 @@
+{
+  "hotelId": 5,
+  "hotelName": "東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "雄踞於 Otemachi One 頂層六樓、俯瞰皇居御苑，榮獲富比士五星肯定的東京大手町四季酒店匯聚米其林星級法式餐廳 est、露天露台義式餐廳 PIGNETO、屢獲殊榮的高空酒吧 VIRTÙ 與 39 樓雲端水療泳池。其高空都會節奏於春日賞櫻與金黃秋日紅葉步入巔峰，而清冽冬空則呈現銳利澄澈的富士山景致。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（2至10°C，降雨偏低）於 39 樓泳池與套房呈現水晶般清晰的富士山景致，年後住房亦格外寧靜。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾爽冬日空氣於面西套房與 THE SPA 的 20 公尺泳池直接展現皇居御苑彼端的雪冠富士山；主廚 Guillaume Bracaval 坐鎮的米其林星級餐廳 est 則主打日本冬季極品海鮮與根莖時蔬。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "est 米其林星級冬日法日品鑑",
+          "scope": "on-property",
+          "detail": "俯瞰皇居景致，體驗以法式技法演繹 95% 日本在地冬季食材的極致饗宴。"
+        },
+        {
+          "title": "39 樓高空恆溫泳池與活力蒸氣浴",
+          "scope": "on-property",
+          "detail": "於冬日天際線之上暢遊，並在日式風呂靈感的活力水療池徹底放鬆。"
+        },
+        {
+          "title": "VIRTÙ 山梨苦艾酒與巴黎東京微醺調酒",
+          "scope": "on-property",
+          "detail": "於亞洲排名第 26 的高空酒吧，品飲獨家在地釀製苦艾酒與法日融合雞尾酒。"
+        }
+      ],
+      "insiderTip": "冬季推薦指定 37 或 38 樓的「皇居御苑景觀客房（Imperial Palace Garden View）」，從日出到日落皆享有毫無遮蔽的富士山視角。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴空（3至11°C，降雨偏低）維持巔峰富士山能見度，並能清幽造訪 est、VIRTÙ 與鄰近皇居早梅。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "護城河對岸的皇居東御苑迎來早梅飄香，館內 THE LOUNGE 則推出由甜點主廚 Michele Abbatemarco 匠心策劃的冬季草莓下午茶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE LOUNGE 39 樓季節草莓下午茶",
+          "scope": "on-property",
+          "detail": "佐著 39 樓全景皇居視野，細品日本冬季草莓甜點與精選日本茗茶。"
+        },
+        {
+          "title": "皇居東御苑早春賞梅漫步",
+          "scope": "nearby-cultural",
+          "detail": "自大廈步行 5 分鐘，在靜謐冬陽下漫步於芬芳盛開的梅林之間。"
+        }
+      ],
+      "insiderTip": "二月是全年最容易於臨近日期訂到 est 晚餐席次，以及在 39 樓泳池享受清幽晨泳的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來 PIGNETO 40 席露天露台重啟，以及三月下旬千鳥淵護城河櫻花盛放。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月下旬向西步行 12 分鐘的千鳥淵護城河點燃垂櫻花海，館內 VIRTÙ 端出招牌櫻花薩澤拉克調酒（Sakura Sazerac），THE LOUNGE 亦推出春季櫻花下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "英國 V&A 博物館聯手策劃的大型特展，於車程 15 分鐘的國立新美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "千鳥淵晨曦賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點沿皇居護城河向西漫步，搶在人潮抵達前獨享滿開粉櫻。"
+        },
+        {
+          "title": "VIRTÙ 櫻花調酒與天際線暮色",
+          "scope": "on-property",
+          "detail": "於 39 樓裝飾藝術風格酒吧啜飲春季法日融合雞尾酒。"
+        }
+      ],
+      "insiderTip": "皇居御苑景觀套房於賞櫻季最快售罄，三月下旬至四月初住宿請務必提前 6 個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）呈現皇居周邊櫻花滿開，以及 PIGNETO 與 est 高空露台最迷人的露天餐飲氣候。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "溫和四月天氣讓 PIGNETO 40 席戶外露台與 est 10 席空中露台迎來最佳露天用餐季，俯瞰花開滿園的皇居御苑。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館致敬傳奇舞台與銀幕天后。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PIGNETO 空中露台露天義式午宴",
+          "scope": "on-property",
+          "detail": "於皇居御苑上方 39 樓露天享用手工窯烤披薩與托斯卡尼、西西里經典料理。"
+        },
+        {
+          "title": "長谷川榮雅清酒品鑑體驗",
+          "scope": "on-property",
+          "detail": "參與 70 分鐘專屬策展品飲，以珍稀日本清酒佐配春季精緻小點。"
+        }
+      ],
+      "insiderTip": "四月晴朗週末 PIGNETO 40 席露天露台極易客滿，預訂午餐時請務必主動指定戶外露台席位。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週過後展現皇居御苑耀眼新綠與愜意露台開胃酒時光。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "璀璨的五月新綠鋪滿酒店腳下的皇居林苑，無論是 5 公里護城河晨跑或高空露台微醺皆格外舒心。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "森美術館 2027 年度重磅當代藝術特展，位於車程 15 分鐘的六本木之丘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "皇居護城河 5 公里晨間慢跑",
+          "scope": "nearby-cultural",
+          "detail": "步出 Otemachi One 即可在清新五月空氣中體驗東京最經典的護城河跑步路線。"
+        },
+        {
+          "title": "築地場外市場私人美食導覽",
+          "scope": "concierge-access",
+          "detail": "由酒店專家引領深入東京美食心臟，品嚐春季當令鮮美海味。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日水療空間清幽且戶外用餐氣溫最為舒適。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）影響露台用餐，但地下直通大手町站讓跨區移動全程乾爽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Otemachi One 地下連通道直通五條地鐵路線，免撐傘即可暢行東京；六月薄霧亦如詩般飄過 39 樓水療泳池窗外。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉辦的絕佳雨日藝文去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "THE SPA 屋久杉森林療癒儀式",
+          "scope": "on-property",
+          "detail": "於六月豪雨午後退守館內，體驗以日本珍貴植物為靈感的客製芳療。"
+        },
+        {
+          "title": "VIRTÙ 珍稀日本威士忌品鑑體驗",
+          "scope": "on-property",
+          "detail": "由 VIRTÙ 烈酒專家引領，於雨日午後深度探索珍稀日本單一麥芽威士忌。"
+        }
+      ],
+      "insiderTip": "善用大手町站 C4／C5 地下直通連通道，前往銀座、丸之內與東京站皆可全程免撐傘。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間步行吃力，最適合高空室內奢華、水療午後與 VIRTÙ 夜色調酒。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "VIRTÙ 的冰鎮季節調酒（如 Yuzu Nagi）與 est 的輕盈夏季海鮮套餐，為東京悶熱的七月午後提供優雅的避暑庇護。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館享受冷氣開放的當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "VIRTÙ 39 樓世界級調酒之夜",
+          "scope": "on-property",
+          "detail": "遠離街頭暑氣，免預約即可欣賞世界級調酒工藝與璀璨高空夜景。"
+        },
+        {
+          "title": "est 盛夏高空星級午宴",
+          "scope": "on-property",
+          "detail": "於陽光灑落卻沁涼舒適的 39 樓餐廳，細品主廚 Bracaval 明亮清爽的夏季法日菜單。"
+        }
+      ],
+      "insiderTip": "週末建議準時於下午 5:00 開門時抵達 VIRTÙ，無須候位即可搶佔最佳靠窗景觀席。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，39 樓水療與星級美饌成為絕佳的清涼都會綠洲。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節商務人潮暫歇，大手町寬闊大道與 THE SPA 的 20 公尺高空泳池皆顯得格外寧靜從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於六本木森美術館展出的年度大型當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "天際線泳池與活力水霧椅循環",
+          "scope": "on-property",
+          "detail": "於午後最酷熱時段，悠然交替體驗 39 樓高空泳池、水霧椅與靜謐休憩酒廊。"
+        },
+        {
+          "title": "房內朝食與皇居景觀慢活清晨",
+          "scope": "on-property",
+          "detail": "俯瞰陽光灑落的皇居御苑，於房內從容享用和式或西式早餐。"
+        }
+      ],
+      "insiderTip": "八月正午酷暑期間，善用大手町地下連通道或直接搭乘酒店計程車出入。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）影響戶外露台穩定度，但鄰近的東京秋季美術館特展已陸續開幕。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "隨著九月下旬暑氣漸褪，est 陸續推出初秋野菇與栗子料理，THE LOUNGE 亦換上秋收主題下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PIGNETO 初秋義式開放廚房晚宴",
+          "scope": "on-property",
+          "detail": "於充滿活力的 39 樓開放式廚房空間，細品季節義式前菜與手工義大利麵。"
+        },
+        {
+          "title": "列支敦士登皇室珍藏藝術特展",
+          "scope": "nearby-cultural",
+          "detail": "於九月雨日午後驅車 15 分鐘，細賞歐洲古典繪畫大師鉅作。"
+        }
+      ],
+      "insiderTip": "九月戶外露台訂位請保持彈性，PIGNETO 室內餐廳同樣坐擁毫無遮蔽的高空全景。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）讓 39 樓露天露台用餐、皇居散步與 est 秋季星級美饌成為極致享受。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "舒爽的 20°C 暖陽重現西方澄澈富士山視野，est 的秋季魚子醬套餐與日本高山葡萄酒餐酒搭配亦達味覺巔峰。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PIGNETO 空中露台日落開胃酒",
+          "scope": "on-property",
+          "detail": "以義大利佳釀與開胃小點，靜賞清冽秋日暮色緩緩籠罩皇居。"
+        },
+        {
+          "title": "est 秋季魚子醬與風土九道式星級套餐",
+          "scope": "on-property",
+          "detail": "透過米其林星級九道式品鑑菜單，極致禮讚日本深秋豐收食材。"
+        }
+      ],
+      "insiderTip": "十月是大手町與丸之內奢華旅遊最旺季，請務必提前 3 至 4 個月預訂住宿。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯金黃銀杏大道、皇居御苑火紅楓葉與水晶般澄澈的富士山景致。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "從 39 樓俯瞰，整片皇居林海綻放金黃與赤紅交織的絕美秋色，向南步行 5 分鐘的丸之內亦於十一月中旬點亮香檳金彩燈。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "皇居與丸之內秋日銀杏彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出大廈即可漫步於金黃銀杏樹下與初冬香檳金節慶燈海。"
+        },
+        {
+          "title": "THE LOUNGE 秋日栗子與鮮果下午茶",
+          "scope": "on-property",
+          "detail": "俯瞰繽紛的皇居秋色樹冠，細品栗子與秋季水果法式甜點。"
+        }
+      ],
+      "insiderTip": "十一月推薦指定面西套房，於暮色中欣賞初雪覆頂的富士山剪影矗立於秋色皇居林海之上。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來銳利富士山清晰度、璀璨節慶菜單與 VIRTÙ 華麗跨年倒數派對。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "澄澈冬空幾乎每日展現白雪富士山，VIRTÙ 更於 12 月 31 日盛大舉辦招牌跨年倒數派對，無限暢飲庫克香檳（Krug）並佐以魚子醬與黑鮪魚精緻小點。",
+      "oneTimeEvents": [
+        {
+          "title": "VIRTÙ 跨年倒數派對（New Year's Eve Countdown Party）",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "於 39 樓裝飾藝術風格酒吧舉行的跨年盛會，提供庫克香檳無限暢飲與魚子醬佳餚。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "est 節慶聖誕與歲末星級晚宴",
+          "scope": "on-property",
+          "detail": "以米其林星級法日融合美饌優雅歡度聖誕與跨年佳節。"
+        },
+        {
+          "title": "39 樓晴空泳池雪冠富士山晨泳",
+          "scope": "on-property",
+          "detail": "於萬里無雲的冬日陽光下暢遊，遠眺清晰的銀白富士山。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬即可享有完整節慶燈海與清晰富士山視野，且能避開 12 月 23 日至 31 日的年末高峰價位。"
+    }
+  }
+}

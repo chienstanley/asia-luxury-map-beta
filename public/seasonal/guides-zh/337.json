@@ -1,0 +1,480 @@
+{
+  "hotelId": 337,
+  "hotelName": "馥府 東京 銀座 (FUFU Tokyo Ginza)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "於2025年11月開幕並直通銀座一丁目站，馥府 東京 銀座（FUFU Tokyo Ginza）在東京市中心呈現日式旅館靜謐感，設有34間木質與障子風格套房——每間皆配引流自熱海的私人天然溫泉浴池，另設頂樓酒廊 YUSORA（配獨立熱海溫泉足湯）、12樓 GINZA GAYU 與地下一樓 SUSHI GINGA；都市溫泉節奏在春秋兩季最盛，冬日則適合私人溫泉泡湯。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日讓套房私人熱海溫泉與 YUSORA 頂樓溫泉足湯格外暖心，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "承襲江戶時期德川家康將熱海溫泉引入江戶的歷史淵源，每間套房浴池與 YUSORA 頂樓足湯在清冽一月空氣中熱氣氤氳，12樓 GINZA GAYU 亦呈獻冬日懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "YUSORA 頂樓酒廊足湯與飲品暢飲",
+          "scope": "on-property",
+          "detail": "16:00至20:00於私密臥榻上以天然熱海溫泉泡腳，並享免費飲品。"
+        },
+        {
+          "title": "12樓 GINZA GAYU 冬季懷石料理",
+          "scope": "on-property",
+          "detail": "於靜謐空間中，以手工器皿品味當令日式料理。"
+        },
+        {
+          "title": "地下一樓 SUSHI GINGA 冬季板前",
+          "scope": "on-property",
+          "detail": "於 B1F 壽司割烹中，品味冬日豐洲海鮮江戶前壽司。"
+        }
+      ],
+      "insiderTip": "可利用地下通道直通銀座一丁目站6號出口（有樂町線），冬日抵達較免受寒風吹拂。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容的34間套房體驗、熱海溫泉泡湯與銀座藝廊散步。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "二月微寒空氣中，推開套房雪見障子感受冬氣，同時浸泡於熱海天然泉水中格外舒緩。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "套房私人熱海溫泉與障子泡湯",
+          "scope": "on-property",
+          "detail": "走訪銀座冬日精品後，於房內享受礦物熱海泉湯。"
+        },
+        {
+          "title": "Artizon 美術館美術館與京橋藝廊散步",
+          "scope": "nearby-cultural",
+          "detail": "往北步行約4分鐘至京橋，欣賞現代藝術館藏與古董藝廊。"
+        }
+      ],
+      "insiderTip": "若偏好在房內私密享用 GINZA GAYU 季節套餐，可留意對應房型的房內用餐方案。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓鄰近八重洲櫻通與銀座林蔭大道於三月下旬迎來櫻花，頂樓足湯亦感清爽。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬步行約5分鐘外的八重洲櫻通與日比谷公園櫻花綻放，GINZA GAYU 亦加入春筍、山菜與真鯛。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約15分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "八重洲櫻通與銀座春日散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘賞櫻後，再回頂樓體驗溫泉足湯。"
+        },
+        {
+          "title": "12樓 GINZA GAYU 春季懷石",
+          "scope": "on-property",
+          "detail": "於12樓品味多感官日式春旬套餐。"
+        }
+      ],
+      "insiderTip": "全館僅設34間套房，三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日讓 YUSORA 頂樓花園足湯與週末中央通行人徒步區十分自在。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "溫和四月微風下，於 YUSORA 樹蔭頂樓臥榻享受免費晚間飲品與熱海溫泉足湯，是銀座頗具特色的體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "YUSORA 頂樓黃金時刻足湯",
+          "scope": "on-property",
+          "detail": "16:00至20:00於銀座天空下，搭配免費飲品與音樂放鬆。"
+        },
+        {
+          "title": "歌舞伎座與築地晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "往東步行約10分鐘，體驗單幕歌舞伎或築地市場海鮮。"
+        }
+      ],
+      "insiderTip": "B1F SUSHI GINGA 席位有限，建議於訂房時一併洽詢預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後展現頂樓花園綠意，銀座散步亦舒適。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "五月新綠點綴頂樓花園與中庭，在銀座一丁目營造靜謐的日式旅館氛圍。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約15分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "YUSORA 晨間咖啡與足湯",
+          "scope": "on-property",
+          "detail": "7:00起於頂樓綠意中展開溫和五月早晨。"
+        },
+        {
+          "title": "銀座旗艦店與工藝藝廊散步",
+          "scope": "nearby-cultural",
+          "detail": "步行即可造訪 GINZA SIX、伊東屋與資生堂藝廊。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的餐飲與旅館步調。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響頂樓花園，但地鐵直通與房內熱海溫泉讓雨天依然愜意。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "地下直通銀座一丁目站讓雨天無須撐傘，並可回到檜木與柚子香氣的套房享受熱海溫泉。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雨日房內熱海溫泉靜休",
+          "scope": "on-property",
+          "detail": "透過雪見障子聽六月雨聲，於天然泉湯中放鬆。"
+        },
+        {
+          "title": "銀座百貨地下美食街與藝廊室內行程",
+          "scope": "nearby-cultural",
+          "detail": "於冷氣商場與藝廊中避開六月陣雨。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，約100平方公尺以上寬敞套房選擇相對較彈性。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合 SUSHI GINGA 室內壽司與日落後頂樓微風。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "GINZA GAYU 呈獻香魚與夏蔬夏季懷石，YUSORA 亦開放至23:00，適合日落後前往。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SUSHI GINGA 夏季割烹",
+          "scope": "on-property",
+          "detail": "於 B1F 壽司吧台搭配冰涼清酒，品味夏日魚鮮。"
+        },
+        {
+          "title": "YUSORA 深夜頂樓微風",
+          "scope": "on-property",
+          "detail": "日落後（開放至23:00）於銀座暑氣緩和時前往頂樓。"
+        }
+      ],
+      "insiderTip": "七月正午可利用直通銀座一丁目站往返市區，減少戶外日曬。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，34間套房則提供涼爽安靜的旅館空間。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "步行約10分鐘外的歌舞伎座八月推出納涼歌舞伎，木質香氛套房則提供涼爽休憩。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "從容房內早餐與私人溫泉",
+          "scope": "on-property",
+          "detail": "於涼爽室內享用日式早餐後泡湯，避開正午高溫。"
+        },
+        {
+          "title": "歌舞伎座單幕納涼歌舞伎",
+          "scope": "nearby-cultural",
+          "detail": "午後高溫時於冷氣劇場欣賞傳統歌舞伎。"
+        }
+      ],
+      "insiderTip": "八月銀座散步建議安排於9:00前或18:00後。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，頂樓天候較多變，但初秋懷石與鄰近特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬暑氣漸退，GINZA GAYU 加入初秋菇蕈與栗子，銀座精品亦推出秋冬新品。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約15分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "GINZA GAYU 初秋懷石料理",
+          "scope": "on-property",
+          "detail": "於12樓品味初秋日式收穫菜色。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約15分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月頂樓足湯視天候而定，房內私人熱海溫泉則不受天候影響。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓 YUSORA 頂樓足湯、秋季銀座活動與松茸懷石皆十分迷人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "約20°C秋夜讓 YUSORA 熱海溫泉足湯與免費飲品格外宜人，GINZA GAYU 亦呈獻松茸與當令海鮮。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "GINZA GAYU 秋季松茸懷石",
+          "scope": "on-property",
+          "detail": "於12樓搭配精選清酒，品味當令秋旬日式料理。"
+        },
+        {
+          "title": "秋之銀座茶會與中央通散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘即可體驗戶外茶席與週末行人徒步區氛圍。"
+        }
+      ],
+      "insiderTip": "全館僅設34間套房，十月住宿建議提前4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合丸之內與日比谷公園銀杏、頂樓足湯與銀座初冬燈飾。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月清爽空氣讓 YUSORA 頂樓足湯與套房泉湯更顯舒暢，丸之內與銀座亦陸續點亮金黃銀杏與冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "YUSORA 清爽秋夜頂樓足湯",
+          "scope": "on-property",
+          "detail": "於十一月乾爽夜空下，以熱海泉水泡腳並享用免費晚間飲品。"
+        },
+        {
+          "title": "丸之內與日比谷公園紅葉燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往西步行約10分鐘，欣賞金黃銀杏與香檳金燈飾。"
+        }
+      ],
+      "insiderTip": "若計畫串聯箱根或熱海馥府系列旅宿，可洽詢禮賓部協助行李轉送安排。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日結合銀座節慶櫥窗、私人熱海溫泉與歲末懷石。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "距此約2分鐘步程的中央通精品旗艦店點亮節慶燈飾，館內則提供木質香氛套房、冬至柚子暖意與歲末懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "銀座節慶櫥窗散步與私人溫泉",
+          "scope": "on-property",
+          "detail": "欣賞銀座節慶燈火後，回套房享受熱海天然泉湯。"
+        },
+        {
+          "title": "GINZA GAYU 或 SUSHI GINGA 歲末懷石",
+          "scope": "on-property",
+          "detail": "於銀座靜謐空間中，搭配清酒品味冬日海鮮歡慶十二月。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具銀座節慶氛圍且房價較十二月二十三日至三十一日高峰平穩。"
+    }
+  }
+}

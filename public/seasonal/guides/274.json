@@ -1,0 +1,413 @@
+{
+  "hotelId": 274,
+  "hotelName": "Izumo Hotel The Cliff",
+  "city": "Izumo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2,
+    6
+  ],
+  "annualOverview": "Carved directly into the coastal bluffs of Windy Farm 10 meters above the Sea of Japan, this three-time One MICHELIN Key retreat pairs eight oceanfront CAVE suites (with private terrace Jacuzzis and a reservable ocean-view sauna) and one detached villa with sunset dining at GARB CLIFF TERRACE. Clear spring and autumn sunsets, plus November's sacred Kamiarizuki ('Month of the Gods') at Izumo Taisha, define its finest seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, blustery Sea of Japan winter weather (1 to 8C, high rain/snow) brings overcast skies and strong coastal winds that limit outdoor terrace Jacuzzi use.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dramatic winter swells crash below the cliffside caves while Matsuba snow crab and Shimane wagyu anchor winter courses at GARB CLIFF TERRACE and New Year pilgrims visit Izumo Taisha.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Ocean-View Private Löyly Sauna Session",
+          "scope": "on-property",
+          "detail": "Watch dramatic winter Sea of Japan storms roll past panoramic glass from the warmth of the reservable guests-only sauna."
+        },
+        {
+          "title": "Izumo Taisha Grand Shrine Hatsumode Visit",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes north to pay New Year respects beneath Japan's largest sacred shimenawa straw rope."
+        }
+      ],
+      "insiderTip": "Note that the eight CAVE rooms have indoor showers only (with outdoor Jacuzzis on the terrace), so book the detached Villa in winter if you want an indoor soaking tub and private wood-fired sauna."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, windy coastal winter (1 to 9C, high rain/snow) keeps skies frequently gray, though Shimane winter seafood and quiet shrines reward hardy travelers.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak winter Sea of Japan Matsuba crab, blackthroat seaperch (nodoguro), and Lake Shinji shijimi clams highlight Shimane's winter table.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Shimane Dinner at GARB CLIFF TERRACE",
+          "scope": "on-property",
+          "detail": "Savor seasonal Shimane seafood, wagyu, and local wines overlooking crashing winter surf."
+        },
+        {
+          "title": "Adachi Museum of Art Winter Garden Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a scenic day trip east to see Japan's top-ranked landscape garden framed by winter skies."
+        }
+      ],
+      "insiderTip": "Winter tires are recommended if renting a car in Shimane in February; pre-book your private sauna slot upon check-in."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, brightening coastal days (4 to 13C, moderate rain) bring calmer seas, emerging sunsets, and serene pre-spring shrine visits.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Winter winds subside as clear sunsets begin returning to the Sea of Japan horizon and Matsuba crab concludes its season on March 20.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sunset Terrace Jacuzzi & Sea Breeze",
+          "scope": "on-property",
+          "detail": "Soak in your private cliffside Jacuzzi as mild March evenings reveal golden horizon light."
+        },
+        {
+          "title": "Iwami Ginzan Silver Mine Heritage Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 35 minutes southwest to wander the UNESCO-listed Edo-era mining town and forested stone paths."
+        }
+      ],
+      "insiderTip": "Choose a 5:30 PM or 6:00 PM dinner seating at GARB CLIFF TERRACE to align your aperitif with March sunsets."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, sunny coastal days (9 to 19C, moderate rain) deliver glowing Sea of Japan sunsets alongside cherry blossoms at Izumo Taisha and Matsue Castle.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Cherry blossoms bloom around Izumo Taisha's sacred grounds, Hii River's 800-tree sakura tunnel, and Matsue Castle in early April while mild evenings make terrace Jacuzzis irresistible.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Izumo Taisha & Inasa Beach Sunset Walk",
+          "scope": "nearby-cultural",
+          "detail": "Combine morning cherry blossoms at Japan's oldest shrine with sunset silhouettes at sacred Bentenjima rock."
+        },
+        {
+          "title": "Private Ocean-View Sauna & Terrace Soak",
+          "scope": "on-property",
+          "detail": "Alternate aromatic löyly sauna rounds with breezy cliffside Jacuzzi lounging overlooking calm April surf."
+        },
+        {
+          "title": "Spring Shimane Dinner at GARB CLIFF TERRACE",
+          "scope": "on-property",
+          "detail": "Dine on locally caught spring sea bream, Shimane beef, and fresh coastal produce as the sun dips into the sea."
+        }
+      ],
+      "insiderTip": "Book April stays 3-4 months ahead; each of the eight CAVE suites faces a slightly different angle of the coastline for unique sunset framing."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny coastal days (14 to 23C, low rain) offer the year's most reliable clear horizons for terrace Jacuzzis and cliffside dining.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Dry, radiant May skies turn the Sea of Japan turquoise right below the cliffs, paired with the Izumo Taisha Grand Spring Festival (May 14-16) and lush coastal breezes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Izumo Taisha Grand Spring Festival (May 14-16)",
+          "scope": "nearby-cultural",
+          "detail": "Witness traditional imperial messengers, kagura sacred dances, and yabusame horseback archery at the grand shrine."
+        },
+        {
+          "title": "Morning Beach Walk & Basket Breakfast on the Terrace",
+          "scope": "on-property",
+          "detail": "Step down 10 meters to the sandy shore at dawn before enjoying breakfast in warm May sunshine."
+        }
+      ],
+      "insiderTip": "Mid-to-late May after Golden Week delivers idyllic 22C weather, calm seas, and effortless sunset terrace seating."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent coastal downpours and gray skies (18 to 25C, high rain) that obscure the hotel's signature sunsets.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rainy-season hydrangeas bloom around Matsue's temples while misty Sea of Japan swells turn the CAVE suites into a moody, private sauna retreat.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Cliffside Sauna & Cave Hideaway",
+          "scope": "on-property",
+          "detail": "Listen to rain and surf echo inside your carved-cliff sanctuary between panoramic sauna sessions."
+        },
+        {
+          "title": "Shimane Museum of Ancient Izumo Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore 358 bronze swords and monumental Izumo Taisha pillar relics completely indoors."
+        }
+      ],
+      "insiderTip": "Skip June if fiery Sea of Japan sunsets are your main reason for staying; rain showers frequently roll in off the coast."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid coastal days (23 to 29C, high rain) open the sandy beach 10 meters below the cliffs for swimming once monsoon rains clear mid-month.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Warm coastal waters invite morning swims right below Windy Farm while summer rock oysters and fiery late-July sunsets return over the Sea of Japan.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Swim & Coastal Relaxation Below the Cliffs",
+          "scope": "on-property",
+          "detail": "Step straight down to the quiet sandy cove before midday heat peaks."
+        },
+        {
+          "title": "Sunset Terrace BBQ or Course Dinner at GARB CLIFF TERRACE",
+          "scope": "on-property",
+          "detail": "Watch vivid July sunsets melt into the ocean over chilled Shimane white wine and grilled seafood."
+        }
+      ],
+      "insiderTip": "Target the second half of July after the tsuyu rainy season officially clears for bright blue coastal skies."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot, sunny beach weather (24 to 31C, moderate rain) shines with glowing coastal sunsets, starry skies, and breezes off the Sea of Japan.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Clear August horizons deliver dramatic crimson sunsets and brilliant stargazing from the terrace Jacuzzis, paired with Izumo summer grapes and coastal seafood.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Cliffside Jacuzzi & Stargazing",
+          "scope": "on-property",
+          "detail": "Cool off in breezy evening sea air while watching constellations emerge above the dark horizon."
+        },
+        {
+          "title": "Hinomisaki Lighthouse & Shrine Coastal Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 35 minutes north to Japan's tallest stone lighthouse perched above dramatic sea cliffs."
+        }
+      ],
+      "insiderTip": "Book August stays early for Obon week, and keep flexible travel plans in case late-August typhoons stir up heavy surf."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm coastal days with occasional typhoon showers (20 to 27C, high rain) ease into serene early-autumn sunsets and Shimane grape harvests.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Shimane Winery's grape harvest and freshly harvested Izumo buckwheat (soba) begin as summer beach crowds depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Sunset Dinner at GARB CLIFF TERRACE",
+          "scope": "on-property",
+          "detail": "Pair Shimane's autumn harvest produce and local wines with glowing September sunsets."
+        },
+        {
+          "title": "Traditional Warigo Soba Tasting in Izumo",
+          "scope": "nearby-cultural",
+          "detail": "Sample Izumo's famous three-tiered dark buckwheat noodles near Izumo Taisha."
+        }
+      ],
+      "insiderTip": "Late September offers tranquil cliffside seclusion and warm enough water for comfortable terrace Jacuzzi evenings."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, clear autumn days (14 to 22C, moderate rain) deliver spectacular amber Sea of Japan sunsets, ideal sauna weather, and autumn gastronomy.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Crisp October air sharpens coastal sunsets over Windy Farm while Matsue's Suitouro Lantern Festival illuminates Matsue Castle's moats on autumn weekends.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Sunset Sauna & Terrace Jacuzzi Ritual",
+          "scope": "on-property",
+          "detail": "Enjoy the year's finest thermal contrast—hot aromatic sauna followed by crisp 16C sea air and warm Jacuzzi bubbles."
+        },
+        {
+          "title": "Matsue Castle & Suitouro Lantern Evening Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 50 minutes east on October weekends to see handmade paper lanterns glowing along samurai castle moats."
+        }
+      ],
+      "insiderTip": "October is arguably the best month for combining comfortable outdoor terrace living with Izumo's autumn culinary harvest."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, crisp days (9 to 16C, moderate rain) host Izumo's most sacred annual event—Kamiarizuki ('Month of the Gods')—plus opening Matsuba crab season.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "During the 10th lunar month (mid-November), Shinto lore holds that all eight million deities gather at Izumo Taisha, welcomed by the mystical Kami-mukae torchlit ceremony on Inasa Beach, coinciding with Matsuba crab opening (Nov 6).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kamiarizuki Sacred Deities Festival at Izumo Taisha",
+          "scope": "nearby-cultural",
+          "detail": "Experience Japan's most spiritually charged week as pilgrims gather for ancient welcoming and assembly rituals."
+        },
+        {
+          "title": "Opening-Season Shimane Crab & Autumn Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate November's culinary peak with fresh Sea of Japan snow crab and Shimane wagyu at GARB CLIFF TERRACE."
+        }
+      ],
+      "insiderTip": "Book November's Kamiarizuki week 5-6 months in advance—pilgrims from across Japan fill Izumo's boutique properties."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, breezy early-winter days (4 to 11C, high rain) bring moody ocean storms, peak winter crab, and cozy wood-fired sauna warmth.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 11,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Peak winter Matsuba crab, nodoguro, and festive year-end courses highlight GARB CLIFF TERRACE as dramatic winter waves roll in below the caves.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Year-End Ocean-View Sauna & Winter Feast",
+          "scope": "on-property",
+          "detail": "Warm up in the panoramic löyly sauna before celebrating the holidays with Shimane winter delicacies."
+        },
+        {
+          "title": "Quiet Year-End Visit to Izumo Taisha",
+          "scope": "nearby-cultural",
+          "detail": "Walk the hushed pine approach to the grand shrine before New Year's Day crowds arrive."
+        }
+      ],
+      "insiderTip": "Book the detached Villa in December if you want a private indoor bathtub and wood-fired sauna shielded from wintry Sea of Japan gusts."
+    }
+  }
+}

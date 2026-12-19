@@ -1,0 +1,471 @@
+{
+  "hotelId": 265,
+  "hotelName": "Kifune Ugenta",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    12
+  ],
+  "avoidMonths": [],
+  "annualOverview": "Set directly beside the crystal-clear mountain rapids of Kibune steps from Kifune Shrine, Kifune Ugenta is an ultra-intimate two-suite maisonette ryokan and famed culinary destination. Unlike central Kyoto, it thrives in midsummer—when cool mountain breezes and over-the-water kawadoko dining draw guests out of the city heat—and transforms into a snowy, hearth-warmed hotpot sanctuary in winter.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold mountain air (-2–6°C) with frequent snowfalls creates magical lantern-lit snowscapes at Kifune Shrine and cozy hotpot nights.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Kibune's northern mountain valley receives far more snow than central Kyoto; on snowy weekends in January and February, Kifune Shrine illuminates its iconic red lantern staircase in a rare 'Sekisetsu' snow-day event. Inside, guests gather around fireplaces for signature Kifune-nabe (wild boar or soft-shell turtle hotpot).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Signature Kifune-Nabe Winter Hotpot Dinner",
+          "scope": "on-property",
+          "detail": "Warm up with Ugenta's famous mountain wild-boar (botan-nabe) or soft-shell turtle hotpot beside the rushing winter stream."
+        },
+        {
+          "title": "Second-Floor Hinoki Open-Air Bath in the Snow",
+          "scope": "on-property",
+          "detail": "Soak in your maisonette suite's private cypress bath listening to icy rapids and falling snow."
+        },
+        {
+          "title": "Snowy Lantern Staircase Walk at Kifune Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Step minutes up the lane to see snow-draped vermilion lanterns glowing against dark cedar forest."
+        }
+      ],
+      "insiderTip": "Use the ryokan's complimentary shuttle from Eizan Railway's Kibuneguchi Station, as narrow mountain roads can be icy in winter."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly mountain weather (-2–7°C) offers Kyoto's quietest forest refuge, prime snow-viewing odds, and fireside Kifune-nabe dining.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 7,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Snowy February days continue Kifune Shrine's coveted snow-day lantern illuminations. With just two spacious maisonette suites—each featuring a fireplace or irori hearth, study, and open-air cypress bath—winter feels deeply private and restorative.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Fireside Relaxation & Irori Hearth Evening",
+          "scope": "on-property",
+          "detail": "Unwind with warm Kyoto sake beside your suite's hearth while mountain mist drifts through the cedars."
+        },
+        {
+          "title": "Kifune-Nabe Wild Boar & Mountain Vegetable Feast",
+          "scope": "on-property",
+          "detail": "Indulge in rich miso-simmered winter hotpot included with overnight stays."
+        },
+        {
+          "title": "Quiet Morning Water-Fortune Ritual at Kifune Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Float paper mizu-uranai fortunes on sacred mountain spring water without daytime crowds."
+        }
+      ],
+      "insiderTip": "With only two suites (one Japanese-style, one Western-style), specify your room preference early when booking."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp mountain days (1–11°C) with moderate rain transition from winter hotpot season toward early spring mountain buds.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 11,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Snowmelt swells the Kibune River's crystal-clear rapids as early spring mountain vegetables begin appearing in Ugenta's kitchen. Quiet cedar trails between Kibune and Kurama-dera Temple reopen for brisk morning hikes.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Cedar Forest Hike from Kifune to Kurama-dera",
+          "scope": "nearby-cultural",
+          "detail": "Climb the ancient root-laced mountain trail linking Kifune Shrine and Kurama Temple in crisp spring air."
+        },
+        {
+          "title": "Late-Winter Kifune-Nabe & Spring Mountain Kaiseki",
+          "scope": "on-property",
+          "detail": "Catch the final weeks of warming hotpot cuisine before summer kawadoko preparations begin."
+        },
+        {
+          "title": "Open-Air Hinoki Bath Overlooking Swollen Rapids",
+          "scope": "on-property",
+          "detail": "Listen to spring snowmelt rushing past from your second-floor cypress tub."
+        }
+      ],
+      "insiderTip": "Pack a warm jacket even in late March—Kibune sits in a shaded mountain gorge that stays 5°C cooler than central Kyoto."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, pleasant mountain weather (6–16°C) brings late-blooming mountain cherry blossoms and serene relief from central Kyoto's peak sakura crowds.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Because of Kibune's elevation, wild mountain cherry trees bloom a week or two later than downtown Kyoto, extending hanami into mid-April. Staying overnight offers a peaceful woodland escape from packed city streets.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Late-Blooming Mountain Sakura Walk to Kurama",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy uncrowded mountain blossoms along the scenic Eizan Railway and cedar temple trails."
+        },
+        {
+          "title": "Spring Kaiseki Featuring Wild Mountain Herbs",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged sansai mountain vegetables and bamboo shoots beside the river."
+        },
+        {
+          "title": "Private Open-Air Cypress Soak",
+          "scope": "on-property",
+          "detail": "Unwind in your second-floor hinoki bath surrounded by emerging spring greenery."
+        }
+      ],
+      "insiderTip": "Note that riverside kawadoko platforms do not open until May 1; April dinners are served inside the serene river-view dining rooms."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny mountain days (11–21°C) launch Kibune's celebrated kawadoko over-the-river dining season amid luminous fresh-green maples.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "On May 1, Kifune Ugenta opens its iconic kawadoko—tatami dining platforms built inches above the rushing emerald Kibune River. Fresh-green maple canopies (shinryoku) arch overhead, making May one of the most photogenic and comfortable months for riverside kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Kawadoko Over-the-River Kaiseki",
+          "scope": "on-property",
+          "detail": "Dine on seasonal sweetfish (ayu) and Kyoto delicacies suspended directly over rushing mountain rapids."
+        },
+        {
+          "title": "Morning Walk Through Emerald Maple Gorge",
+          "scope": "nearby-cultural",
+          "detail": "Stroll up to Kifune Shrine's Okumiya inner sanctuary beneath glowing fresh-green leaves."
+        },
+        {
+          "title": "Open-Air Hinoki Bath in Mountain Breezes",
+          "scope": "on-property",
+          "detail": "Soak above the canopy listening to birdsong and flowing water."
+        }
+      ],
+      "insiderTip": "Bring a light sweater for May evening kawadoko dinners—air directly over the icy mountain stream drops quickly after sunset."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cooler mountain temperatures (16–24°C) bring fireflies and lush moss, though tsuyu rain frequently shifts kawadoko dining indoors.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "On June 1, Kifune Shrine celebrates its annual Kibune Matsuri with traditional kagura dances and portable shrines. Humid June evenings bring fireflies flickering above the river, though heavy tsuyu rain temporarily moves kawadoko meals into indoor river-view rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kibune Matsuri Festival at Kifune Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Witness sacred shrine ceremonies and traditional kagura music on June 1 steps from the ryokan."
+        },
+        {
+          "title": "Early-Summer Ayu & Hamo Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor charcoal-grilled sweetfish and pike conger on the kawadoko platform (or indoors during rain)."
+        },
+        {
+          "title": "Dusk Firefly Spotting Along the Kibune River",
+          "scope": "nearby-cultural",
+          "detail": "Stroll the quiet mountain lane after sunset to spot fireflies glowing near the water."
+        }
+      ],
+      "insiderTip": "Keep expectations flexible in June: if the river rises or rain falls, Ugenta seamlessly moves kawadoko seating indoors for safety."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "While central Kyoto swelters, Kibune's shaded mountain gorge stays 5–10°C cooler (20–27°C), making July peak kawadoko season.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "July is Kifune Ugenta's signature summer showcase: escaping Kyoto's 31°C basin heat to dine on tatami platforms inches above icy mountain rapids feels like natural air conditioning. Kifune Shrine illuminates bamboo Tanabata wish-trees every evening throughout July.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Peak-Summer Kawadoko Riverside Kaiseki",
+          "scope": "on-property",
+          "detail": "Cool down in natural mountain mist over chilled somen, sweetfish, and hamo directly above the rapids."
+        },
+        {
+          "title": "Tanabata Bamboo Lantern Illumination at Kifune Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk minutes uphill after dinner to see glowing paper wishes swaying in the cool mountain breeze."
+        },
+        {
+          "title": "Dawn Cedar Forest Walk Before Day-Trippers Arrive",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy Kibune's narrow gorge completely free of lunch crowds and traffic."
+        }
+      ],
+      "insiderTip": "Book July overnight suites 6 months ahead—staying overnight lets you enjoy empty morning lanes before midday kawadoko crowds jam the single-lane road."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Kyoto's premier summer heat escape (21–28°C in the gorge) pairs icy riverside kawadoko dining with tranquil cedar-shaded evenings.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "While downtown Kyoto hits 33°C+, Kibune's mountain stream drops riverside temperatures by up to 10°C. Tanabata illuminations continue through mid-August at Kifune Shrine, and overnight guests enjoy hushed starlit nights after day-trippers depart.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Kawadoko Dining Over Icy Rapids",
+          "scope": "on-property",
+          "detail": "Experience Kyoto's most famous summer culinary tradition in crisp, naturally cooled mountain air."
+        },
+        {
+          "title": "Second-Floor Hinoki Bath Beneath the Stars",
+          "scope": "on-property",
+          "detail": "Listen to rushing water and cicadas fade into quiet mountain night."
+        },
+        {
+          "title": "Shaded Morning Hike to Kurama-dera",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath dense ancient cedars in cool morning air."
+        }
+      ],
+      "insiderTip": "Note that daytime traffic on the narrow road into Kibune can be congested in August; arrive via the Eizan Railway and use Ugenta's free shuttle from Kibuneguchi Station."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant 16–24°C mountain days offer the final weeks of kawadoko dining through September 30, with occasional typhoon rain risk.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September is the closing month of Kifune Ugenta's riverside kawadoko season (ending September 30), offering crisper, less crowded evenings than midsummer. Early autumn matsutake mushrooms begin appearing alongside late-season sweetfish.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Closing-Season Kawadoko Kaiseki",
+          "scope": "on-property",
+          "detail": "Catch the final weeks of over-the-river dining with fewer daytime crowds."
+        },
+        {
+          "title": "Autumn-Transition Mountain Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll quietly to Kifune Shrine's Okumiya sanctuary as mountain humidity breaks."
+        },
+        {
+          "title": "Fireside Evening in Your Maisonette Suite",
+          "scope": "on-property",
+          "detail": "Enjoy cool late-September nights with Kyoto sake and private cypress soaking."
+        }
+      ],
+      "insiderTip": "Bring a light wrap for late-September kawadoko evenings, and watch typhoon forecasts for potential indoor seating shifts."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 10–18°C mountain weather brings the fiery Kurama Fire Festival nearby and the return of Kifune-nabe hotpots.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "With kawadoko platforms dismantled for autumn, Ugenta transitions to its beloved Kifune-nabe hotpot season (wild boar, soft-shell turtle, and autumn vegetables). On October 22, neighboring Kurama village hosts Kyoto's dramatic Kurama Fire Festival.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kurama Fire Festival Excursion",
+          "scope": "nearby-cultural",
+          "detail": "On October 22, witness giant pine torches paraded through neighboring Kurama village just one stop away."
+        },
+        {
+          "title": "Autumn Kifune-Nabe Hotpot Dinner",
+          "scope": "on-property",
+          "detail": "Warm up on crisp 12°C evenings with Ugenta's signature mountain hotpot."
+        },
+        {
+          "title": "Early-Foliage Cedar Hike",
+          "scope": "nearby-cultural",
+          "detail": "Walk the mountain ridge between Kibune and Kurama as upper maples begin to turn."
+        }
+      ],
+      "insiderTip": "Expect extreme rail crowds on the Eizan Line on October 22 for the Kurama Fire Festival; plan transfers carefully with the ryokan."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, dry 4–13°C mountain days ignite the Kibune gorge and Eizan Railway Maple Tunnel in blazing crimson foliage.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "Kibune's higher elevation turns crimson earlier than central Kyoto, peaking from early-to-mid November. The Kibune Momiji Toro (Autumn Lantern Festival) illuminates the riverbanks and Kifune Shrine's red steps every evening, while the Eizan Railway glides through a glowing Maple Tunnel.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kibune Momiji Toro Autumn Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll right outside the ryokan after dark to see illuminated scarlet maples overhanging the rushing river."
+        },
+        {
+          "title": "Eizan Railway Illuminated Maple Tunnel Ride",
+          "scope": "nearby-cultural",
+          "detail": "Ride the scenic train through a glowing corridor of crimson leaves between Ichihara and Ninose."
+        },
+        {
+          "title": "Open-Air Hinoki Soak & Kifune-Nabe Feast",
+          "scope": "on-property",
+          "detail": "Warm up in your cypress bath and gather around a steaming hotpot after chilly foliage walks."
+        }
+      ],
+      "insiderTip": "Book mid-November suites 8 to 10 months ahead—with only two rooms, Kifune Ugenta is one of the rarest autumn-foliage stays in Kyoto."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, crisp mountain weather (0–8°C) brings serene post-foliage quiet, early snow dustings, and hearth-warmed hotpot dinners.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Once autumn lantern crowds depart, Kibune returns to deep woodland hush. Early winter snow occasionally dusts the cedar roofs, making Kifune Ugenta's private fireplace, open-air cypress bath, and steaming Kifune-nabe hotpots feel like a secret mountain sanctuary.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Kifune-Nabe & Sake by the Hearth",
+          "scope": "on-property",
+          "detail": "Savor rich wild-boar or soft-shell turtle hotpot beside the quiet winter stream."
+        },
+        {
+          "title": "Steaming Open-Air Hinoki Bath in Frosty Air",
+          "scope": "on-property",
+          "detail": "Contrast crisp December mountain air with piping-hot cypress soaking on your second floor."
+        },
+        {
+          "title": "Peaceful Year-End Visit to Kifune Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Climb the vermilion lantern steps in near-solitude to offer year-end prayers."
+        }
+      ],
+      "insiderTip": "Mid-December (December 5–22) is a hidden luxury sweet spot to secure one of the two suites without peak summer or November competition."
+    }
+  }
+}

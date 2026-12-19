@@ -1,0 +1,580 @@
+{
+  "hotelId": 122,
+  "hotelName": "首爾君悅酒店 (Grand Hyatt Seoul)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "盤踞於南山半山腰18英畝私家山坡園林之中、居高臨下俯瞰漢江與江南天際線，首爾君悅酒店自1978年以來始終是韓國外交官與文化名流的首爾地標。酒店擁有全韓最具標誌性的四季節奏：冬季（12月至2月）化身璀璨的南山戶外溜冰場、春秋兩季大廳門外即是素月路櫻花與楓紅隧道、盛夏坐擁首爾罕見的山坡度假大泳池，並匯集322 Sowol-ro美食廊道（Kauri檜木壽司、Tenkai炭火串燒、Teppan鐵板燒、Steak House牛排館）與Paris Bar，距離漢南洞三星美術館Leeum與頂級畫廊群僅數分鐘步程。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷凜冬（-6至2°C）：首爾君悅最具傳奇色彩的南山戶外溜冰場在千盞星燈與雪景映襯下閃耀動人，冬季氛圍滿分。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月的乾爽嚴寒為南山帶來澄澈藍天與偶見初雪，令首爾君悅戶外溜冰場成為全韓最具代表性的冬日秘境——在萬盞燈飾與漢江夜景環抱下起舞滑冰。隨後步入322 Sowol-ro美食廊道，在Tenkai品嚐炭火熱串，或在Kauri的兩百年檜木吧檯前享用當季肥美寒鰤魚。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾君悅戶外溜冰場冬季高峰期",
+          "startDate": "2027-01-01",
+          "endDate": "2027-02-28",
+          "note": "夜間在點亮星燈的南山松林與江南夜景下暢滑，傍晚場次與私人求婚包場極為搶手。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "南山戶外溜冰場黃昏滑冰與熱紅酒",
+          "scope": "on-property",
+          "detail": "趁漢江暮色降臨時在首爾最具代表性的戶外冰場滑行，隨後於冰場木屋品嚐熱香料可可與暖心小食。"
+        },
+        {
+          "title": "322 Sowol-ro美食巡禮：Kauri檜木壽司與Tenkai串燒",
+          "scope": "on-property",
+          "detail": "先於Kauri百年檜木吧檯細味冬季Omakase，再轉場至相鄰的Tenkai享備長炭串燒配溫清酒。"
+        },
+        {
+          "title": "漢南洞Leeum三星美術館冬日觀展",
+          "scope": "nearby-cultural",
+          "detail": "沿山坡步行10分鐘造訪由三大建築大師聯手設計的美術館，在暖氣展廳細賞韓國國寶青瓷與當代藝術。"
+        }
+      ],
+      "insiderTip": "一月建議預訂下午5點黃昏溜冰場次，能同時收穫漢江日落餘暉與數千盞南山園林燈飾點亮的魔幻瞬間。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晚冬晴冷（-3至5°C）：戶外溜冰場迎來壓軸月，恰逢韓國農曆新年（2月6至9日）與靜謐愜意的漢南洞藝廊漫遊季。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "二月不僅是首爾君悅戶外溜冰場的壓軸月份，更迎來韓國農曆新年連假（2月6至9日），五大宮殿免費開放且處處洋溢傳統年糕湯香氣。酒店大廳酒廊The Gallery以挑高落地窗框住南山冬景，推出正值盛產期的論山草莓英式下午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆新年（Seollal）與南山溜冰場壓軸月",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-28",
+          "note": "2月6至9日新年連假五大宮免費入園並舉辦傳統民俗體驗；酒店戶外溜冰場將於二月底閉幕。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Gallery高空景觀草莓下午茶",
+          "scope": "on-property",
+          "detail": "坐擁落地全景窗位品嚐鮮採韓國草莓甜點與手作司康，入夜後伴隨現場爵士樂俯瞰江南燈海。"
+        },
+        {
+          "title": "Club Olympus熱療三溫暖與恆溫室內泳池",
+          "scope": "on-property",
+          "detail": "在二月微寒的南山散步後，於礦物熱湯池、尤加利蒸汽室與日光室內泳池間徹底暖身放鬆。"
+        },
+        {
+          "title": "南山谷韓屋村新年民俗體驗",
+          "scope": "nearby-cultural",
+          "detail": "於2月6至9日前往南山北麓五座修復朝鮮士大夫韓屋，近距離觀賞擲柶戲、揮毫書法與歲時祭禮。"
+        }
+      ],
+      "insiderTip": "農曆新年週建議升等漢江景觀嘉賓軒房型，即便假期期間嘉賓軒酒廊依然寧靜從容，傍晚還可一邊小酌香檳一邊飽覽南向江景。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初春甦醒（2至11°C）：南山山坡率先綻放金黃迎春花，避開四月賞櫻人潮，同時首爾時裝週為城中設計街區注入熱度。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月比櫻花季提早數週為南山城墎與素月路染上大片金黃迎春花與早梅。隨著首爾時裝週於東大門設計廣場揭幕，酒店山腳下的漢南洞選品店與設計師咖啡館匯聚時尚買手，The Terrace自助餐廳亦同步推出春季山野菜美饌。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾時裝週與南山迎春花海",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-31",
+          "note": "DDP時裝秀期間，酒店門外南山南向步道已鋪滿明黃色迎春花，人潮較四月輕盈許多。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "素月路南山南麓迎春花步道晨行",
+          "scope": "nearby-cultural",
+          "detail": "由酒店車道直接步入南山環山林道，欣賞鮮黃迎春花與紫紅杜鵑沿古老城牆競相綻放。"
+        },
+        {
+          "title": "Teppan春季海鮮與韓牛鐵板饗宴",
+          "scope": "on-property",
+          "detail": "坐於落地景觀窗前，欣賞主廚現煎韓國1++頂級韓牛與春季小章魚，佐以漸暖的春日暮色。"
+        },
+        {
+          "title": "漢南洞獨立香氛與設計選物散策",
+          "scope": "concierge-access",
+          "detail": "請禮賓部規劃下山散策路線，串聯梨泰院路54街一帶的Nonfiction、Granhand香氛店與韓國陶藝工作室。"
+        }
+      ],
+      "insiderTip": "三月偶有春季沙塵與細懸浮微粒，早餐時先查詢AirKorea指數，若數值偏高可順道下山造訪漢南洞室內現代卡音樂圖書館與Leeum美術館。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "春季巔峰（8至18°C）：酒店門外的素月路化作全首爾最浪漫的櫻花隧道，從南山半山俯瞰整片粉櫻與江景堪稱絕美。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月將酒店大門外的素月路化作綿延不斷的粉白王櫻花隧道，一路盤旋通往N首爾塔。住客可在觀光團抵達前的清晨獨享無人南山櫻花林道，隨後回到The Terrace沐浴春光用早午餐，或於Paris Bar俯瞰花海夜色。",
+      "oneTimeEvents": [
+        {
+          "title": "素月路與南山櫻花盛開高峰",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-14",
+          "note": "因南山海拔略高於汝矣島，素月路與南山環山步道櫻花往往比江畔晚謝3至4天，賞花期更從容。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清晨素月路櫻花拱廊漫步登南山",
+          "scope": "nearby-cultural",
+          "detail": "清晨6:30從酒店大廳出發，獨享素月路與南山圖書館階梯上空綿密綻放的櫻花隧道，避開午後人潮。"
+        },
+        {
+          "title": "Steak House熟成韓牛與春筍炭烤晚宴",
+          "scope": "on-property",
+          "detail": "結束整日賞櫻行程後，在溫潤木質氛圍中大啖Pira木炭烤爐精炙的熟成韓牛肋眼與春季時蔬。"
+        },
+        {
+          "title": "禮賓專車串聯昌慶宮與汝矣島賞櫻",
+          "scope": "concierge-access",
+          "detail": "由酒店安排清早專車造訪昌慶宮，欣賞垂櫻映襯朝鮮古殿的典雅景致，再返山享受靜謐午後。"
+        }
+      ],
+      "insiderTip": "四月前兩週強烈建議指定「南山景觀房」而非漢江側——直接俯瞰素月路滿山粉白櫻花雲海與首爾塔的視野，在櫻花季甚至比江景更震撼。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "翠綠暖春（14至24°C）：酒店著名的南山戶外度假泳池在濃蔭花園中開季，並與聯合國教科文組織燃燈會大遊行（5月8至9日）完美銜接。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月為南山18英畝園林披上鮮嫩新綠，首爾君悅備受矚目的戶外度假大泳池與池畔炭烤露台同步揭幕。山下首爾古都於5月8日迎來聯合國無形文化遺產「燃燈會」蓮花燈大遊行、5月13日迎佛誕日，從酒店搭車12分鐘即可直達鍾路燈海現場。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾燃燈會（UNESCO無形文化遺產蓮花燈大遊行）",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-09",
+          "note": "5月8日週六晚間逾十萬盞手工蓮花燈照亮鍾路大道，5月9日週日曹溪寺前舉辦傳統文化街頭慶典。"
+        },
+        {
+          "title": "釋迦誕辰日古剎萬燈祈福夜",
+          "startDate": "2027-05-13",
+          "endDate": "2027-05-13",
+          "note": "曹溪寺與奉恩寺懸掛層疊彩色祈願燈海，夜間參拜氣氛莊嚴夢幻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "開季戶外池畔炭烤與瀑布花園酒廊",
+          "scope": "on-property",
+          "detail": "白天在俯瞰漢江的30米山坡戶外泳池享受日光，傍晚伴隨南山微風享用池畔現烤海鮮與精調雞尾酒。"
+        },
+        {
+          "title": "燃燈會大遊行禮賓動線安排",
+          "scope": "concierge-access",
+          "detail": "請禮賓部於5月8日下午6點交通管制前安排專車送抵東大門或鐘閣觀賞點，遊行結束後返酒店Paris Bar微醺收尾。"
+        },
+        {
+          "title": "南山城墎植物步道與白凡廣場野餐",
+          "scope": "nearby-cultural",
+          "detail": "沿著洋槐花飄香的古漢陽城墎步道漫步至白凡廣場，感受首爾五月最宜人的戶外氣息。"
+        }
+      ],
+      "insiderTip": "首爾君悅五月週末的戶外泳池一位難求，務必提前兩週預訂池畔BBQ晚餐席次，並於早上7點開池時即搶佔俯瞰漢江的躺椅。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "初夏晴暖（19至28°C）：六月下旬梅雨季來臨前，正是暢享戶外山坡泳池與奢華濟州蘋果芒果冰的最佳時機。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月上中旬為首爾君悅的山坡泳池甲板帶來猶如海島度假村般的明媚陽光，令人忘卻山下繁華都會。大廳酒廊The Gallery則端出韓國夏日必吃儀式——以頂級濟州蘋果芒果堆疊而成的奢華刨冰，配搭高空江景更顯消暑。",
+      "oneTimeEvents": [
+        {
+          "title": "濟州蘋果芒果刨冰與盛夏池畔燒烤季",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "在六月底梅雨增強前，各大奢華酒店推出頂級蘋果芒果冰與星光池畔燒烤盛宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Gallery招牌芒果刨冰與爵士之夜",
+          "scope": "on-property",
+          "detail": "品嚐綿密牛奶雪花冰佐香甜濟州蘋果芒果與百香果雪酪，伴隨延續至晚間8點的盛夏餘暉與爵士演出。"
+        },
+        {
+          "title": "南山松林戶外泳池私密躺椅午後",
+          "scope": "on-property",
+          "detail": "在南山青松環繞的戶外泳池預留專屬躺椅，於暢泳之間由池畔吧送上冰鎮粉紅酒。"
+        },
+        {
+          "title": "解放村（HBC）天台咖啡與新興市場散策",
+          "scope": "nearby-cultural",
+          "detail": "沿素月路向西步行12分鐘探訪解放村獨立黑膠酒吧與改造老市場，於天台靜賞首爾塔日落。"
+        }
+      ],
+      "insiderTip": "建議安排六月前三週入住，即可在韓國梅雨季（通常於六月底報到）前充分享受陽光充沛的戶外泳池午後。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，高濕多雨）：陣雨頻繁限制戶外登山，行程宜轉往322 Sowol-ro室內美食廊道、水療與漢南洞美術館。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月正值韓國潮濕的梅雨季，雲霧繚繞的南山山嵐直接映入酒店宏偉的大廳落地窗。與其在雨中奔波，不如將首爾君悅化作自給自足的山腰避世居所——預約The Spa人蔘草本療程、品嚐韓國三伏天滋補料理，並輕鬆串聯漢南洞室內藝廊。",
+      "oneTimeEvents": [
+        {
+          "title": "初伏與中伏（韓國三伏天進補食俗）",
+          "startDate": "2027-07-15",
+          "endDate": "2027-07-25",
+          "note": "韓國傳統於盛夏最悶熱的三伏日以熱騰騰的人蔘雞湯與炭烤鰻魚「以熱治熱」，補充元氣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Spa草本煥活療程與三溫暖水療",
+          "scope": "on-property",
+          "detail": "避開窗外梅雨，於私密花園景觀水療套房享受韓國紅蔘體膜與草本蒸汽療癒。"
+        },
+        {
+          "title": "322 Sowol-ro雨日微醺美食接力",
+          "scope": "on-property",
+          "detail": "全程無需撐傘，從Paris Bar冰鎮香檳一路品嚐至Kauri日式料理與Steak House熟成炭烤牛排。"
+        },
+        {
+          "title": "漢南洞室內頂級畫廊與美術館巡禮",
+          "scope": "nearby-cultural",
+          "detail": "搭酒店專車5分鐘下山，一站式參觀Pace、Thaddaeus Ropac國際畫廊與Leeum美術館，雨天依舊精彩。"
+        }
+      ],
+      "insiderTip": "七月往往能訂到首爾君悅全年最划算的套房房價；遇大雨時推薦先預約午後室內水療，入夜再至Kauri板前從容享用壽司晚宴。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "熾熱盛夏（23至31°C）：南山微風讓酒店戶外度假泳池日夜熱鬧非凡，山下漢江公園則上演盛夏慶典。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月首爾市區酷熱難耐，使坐落半山腰的首爾君悅戶外大泳池成為全城最搶手的避暑勝地，伴隨南山涼風與夜間池畔燒烤格外迷人。山下漢江畔則舉辦漢江夏季慶典與8月15日光復節活動，月光夜市與遊艇巡江熱力十足。",
+      "oneTimeEvents": [
+        {
+          "title": "漢江夏季慶典與光復節（8月15日）",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "盤浦漢江公園夜間月光夜市、漢江遊艇巡航與8月15日光復節慶祝音樂會輪番登場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "南山星光池畔燒烤與夜泳",
+          "scope": "on-property",
+          "detail": "避開八月正午烈日，於傍晚跳入戶外泳池暢泳，再在星燈花園露台品嚐現烤排骨、海鮮與精釀啤酒。"
+        },
+        {
+          "title": "禮賓安排盤浦漢江日落私人遊艇",
+          "scope": "concierge-access",
+          "detail": "下山10分鐘直抵盤浦碼頭登上私人遊艇，於涼爽江風中近距離仰望盤浦大橋彩虹噴泉。"
+        },
+        {
+          "title": "JJ Mahoney's與Paris Bar夏夜微醺",
+          "scope": "on-property",
+          "detail": "免於在盛夏濕氣中奔波，直接於酒店傳奇酒吧與國際名流共賞現場音樂與特調佳釀。"
+        }
+      ],
+      "insiderTip": "八月建議將戶外觀光挪至下午5:30以後，正午高溫時段留給酒店泳池與瀑布林蔭花園，入夜再下山欣賞盤浦大橋月光彩虹噴泉。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "藝文初秋（17至26°C）：2027首爾弗里茲藝博會（9月8至12日）讓毗鄰的漢南洞化作最炙手可熱的畫廊之夜核心，緊接著迎來中秋節（9月14至16日）。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月是首爾最具國際魅力的藝文巔峰月，2027年首爾弗里茲藝博會（Frieze Seoul，9月8至12日）首度移師東大門設計廣場（DDP）並與COEX的Kiaf雙展聯動，而酒店山腳下的漢南洞正是藝博週最火熱的「漢南畫廊之夜」派對核心！緊接著9月14至16日中秋連假，首爾沉浸在明月與松餅香氣之中。",
+      "oneTimeEvents": [
+        {
+          "title": "2027首爾弗里茲藝博會（DDP）與漢南洞畫廊之夜",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "2027年Frieze首度遷至扎哈·哈迪德設計的DDP（距酒店15分鐘車程），同時酒店山腳的漢南洞Pace、Thaddaeus Ropac、Leeum舉辦星光VIP開幕夜。"
+        },
+        {
+          "title": "韓國中秋節（Chuseok）滿月連假",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "9月15日中秋圓月期間首爾街道清靜、五大宮免費入園，酒店亦推出精緻松餅與秋收茶點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "漢南洞藝博週VIP畫廊之夜巡禮",
+          "scope": "nearby-cultural",
+          "detail": "從酒店步行下山即可直擊Pace、Lehmann Maupin、Thaddaeus Ropac與Foundry Seoul的藝博週香檳開幕夜。"
+        },
+        {
+          "title": "DDP弗里茲藝博會專車與Paris Bar藏家夜聚",
+          "scope": "concierge-access",
+          "detail": "穿過南山隧道15分鐘直達DDP參觀Frieze VIP預展，夜返酒店Paris Bar與來自全球的畫廊主及藏家交流。"
+        },
+        {
+          "title": "The Terrace中秋賞月松茸晚宴",
+          "scope": "on-property",
+          "detail": "在中秋微涼的九月夜色中，俯瞰漢江月色品嚐韓國當季自然松茸、栗子與秋蟹佳餚。"
+        }
+      ],
+      "insiderTip": "9月8至12日Frieze藝博週務必提前至少四個月預訂——因步行即達漢南洞國際畫廊聚落且15分鐘直抵DDP，首爾君悅是全球藝術藏家的頭號據點。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "金秋巔峰（10至20°C，晴朗少雨）：酒店門外的南山化作漫山楓紅與金黃銀杏海洋，月初更有汝矣島首爾世界煙火節點亮漢江夜空。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是南山最耀眼的輝煌季節：湛藍秋空點燃酒店四周漫山火紅丹楓與璀璨金黃銀杏。十月初漢江西側夜空率先上演「首爾世界煙火節」——入住高樓層漢江景觀房甚至能在房內遠眺綻放煙火，隨後十月下旬素月路楓葉全紅宛如油畫。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾世界煙火節（漢江夜空）",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-02",
+          "note": "逾十萬發煙火照亮汝矣島漢江夜空，酒店高樓層偏西漢江套房可於高處遠眺全景，免受江畔人潮擁擠。"
+        },
+        {
+          "title": "南山與素月路楓紅銀杏巔峰期",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-05",
+          "note": "酒店門外的南山南向環道與城墎石階被火紅楓葉與奶油黃銀杏完全包圍。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "南山環山林道丹楓晨間健行",
+          "scope": "nearby-cultural",
+          "detail": "由酒店園林入口直接接上7.5公里南山環山步道，在楓葉掩映的傳統八角亭遠眺首爾天際線。"
+        },
+        {
+          "title": "Steak House十月自然松茸與熟成韓牛饗宴",
+          "scope": "on-property",
+          "detail": "細味韓國十月最珍貴的野生自然松茸配搭炭烤韓牛菲力，窗外即是秋意正濃的南山林景。"
+        },
+        {
+          "title": "禮賓搶訂昌德宮秘苑賞楓導覽",
+          "scope": "concierge-access",
+          "detail": "請禮賓部提早搶訂昌德宮秘苑限量外語導覽，欣賞百年紅楓倒映於芙蓉池的朝鮮王室絕景。"
+        }
+      ],
+      "insiderTip": "若於10月2日煙火節當晚入住，務必提前要求15樓以上西翼漢江景觀房，在房內舉杯香檳即能居高遠眺汝矣島煙火，完美避開散場百萬人潮。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽深秋（3至12°C）：十一月上旬依然鋪滿金黃銀杏落葉毯，中下旬南山花園開始籌備冬季燈飾與溜冰場。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上旬的乾爽晴日為南山石階與梨泰院巷弄鋪上厚實金黃銀杏落葉毯，人潮較十月明顯舒緩。進入中下旬，酒店大廳率先點亮高聳冬日聖誕樹與暖香下午茶，園林裡亦開始為十二月戶外溜冰場進行最後籌備。",
+      "oneTimeEvents": [
+        {
+          "title": "深秋銀杏落葉季與韓國越冬泡菜文化（Kimjang）",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-18",
+          "note": "十一月前十日為南山與德壽宮石牆路金黃銀杏最終高潮，亦值韓國無形文化遺產越冬醃泡菜時節。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "素月路與德壽宮石牆路深秋銀杏散步",
+          "scope": "nearby-cultural",
+          "detail": "趕在初霜前於清靜的早晨沿素月路與古石階捕捉落英繽紛的金黃銀杏大道。"
+        },
+        {
+          "title": "Tenkai秋日炭火串燒與限定清酒",
+          "scope": "on-property",
+          "detail": "走進322 Sowol-ro溫暖的Tenkai吧檯，細味秋季限定炭烤銀杏果、雞生蠔串燒與秋釀清酒。"
+        },
+        {
+          "title": "漢南洞職人咖啡與黑膠唱片午後",
+          "scope": "nearby-cultural",
+          "detail": "趁十一月清涼微風走訪山腳下的Anthracite烘焙咖啡館與現代卡黑膠唱片空間，享受慢步調首爾。"
+        }
+      ],
+      "insiderTip": "十一月前十天不僅能享受到整個秋季最親民的房價，同時南山較晚轉色的金黃銀杏仍處於最燦爛的狀態，CP 值極高。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "魔幻聖誕冬日（-4至4°C）：首爾君悅享譽全韓的南山戶外溜冰場伴隨星海燈飾盛大開幕，穩居首爾歲末節慶頭號地標。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月是首爾君悅最具童話魔力的代表月份：山坡戶外溜冰場於十二月初在萬盞星芒燈海中正式揭幕，成為首爾情侶與家庭歲末必訪聖地。大廳內薑餅屋造景、The Gallery現場爵士聖誕夜，以及跨年夜俯瞰江南與樂天世界塔煙火的高空視野，無可取代。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾君悅南山戶外溜冰場盛大開幕",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "全韓最具代表性的戶外冰場每晚點亮南山星燈，搭配節慶音樂、熱紅酒木屋與限定冰上演出。"
+        },
+        {
+          "title": "首爾燈節與跨年漢江天際線倒數",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "光化門與清溪川點亮巨型冬日花燈，跨年夜可於酒店高處遠眺樂天世界塔跨年煙火秀。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "聖誕夜星光滑冰與節慶盛宴",
+          "scope": "on-property",
+          "detail": "在十二月微雪與星燈松林下翩然滑冰，隨後步入The Terrace或Steak House大啖龍蝦與炭烤韓牛聖誕大餐。"
+        },
+        {
+          "title": "The Gallery與Paris Bar跨年香檳倒數",
+          "scope": "on-property",
+          "detail": "面朝東南漢江方向舉杯陳年香檳，從半山腰遠眺樂天世界塔午夜跨年燈光煙火秀。"
+        },
+        {
+          "title": "明洞新世界百貨聖誕光雕與光化門燈節",
+          "scope": "concierge-access",
+          "detail": "穿過南山隧道10分鐘即可親臨明洞新世界百貨人氣聖誕外牆光雕與光化門冬日市集。"
+        }
+      ],
+      "insiderTip": "12月24至25日及12月31日通常提前數月客滿，建議直接預訂含溜冰場禮遇的住宿專案，免排隊即鎖定黃金夜間滑冰場次。"
+    }
+  }
+}

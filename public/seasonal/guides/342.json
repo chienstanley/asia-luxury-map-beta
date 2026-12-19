@@ -1,0 +1,445 @@
+{
+  "hotelId": 342,
+  "hotelName": "Tsuruko",
+  "city": "Kanazawa",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Tucked in central Kanazawa's Takaokamachi within walking distance of Omicho Market and Kenrokuen Garden, this One MICHELIN Key, adults-only gastronomic ryokan features just four suites—each with its own private open-air hot-spring bath and dedicated in-suite dining room. Welcome matcha ceremonies by a certified Omotesenke tea master and renowned Tsuruko kappo cuisine shine brightest during winter Kano snow crab season, spring cherry blossoms, and November's maple-and-yukitsuri foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, snow-dusted winter days (1 to 7C, high precipitation/snow) showcase Kenrokuen's iconic yukitsuri snow ropes alongside peak Kano snow crab kaiseki.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Snow settles across Kenrokuen Garden's conical yukitsuri pine ropes while Tsuruko's private dining rooms serve peak Ishikawa Kano snow crab, winter yellowtail (kan-buri), and sweet shrimp paired with Hokuriku sakes.",
+      "oneTimeEvents": [
+        {
+          "title": "From Today to Tomorrow: On the Stewardship of a Work",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "Final exhibition at 21st Century Museum of Contemporary Art before renovation closure, 15 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Omotesenke Tea Ceremony Welcome in the Traditional Tea Room",
+          "scope": "on-property",
+          "detail": "Begin your stay with freshly whisked matcha prepared by a certified Omotesenke tea master in tranquil winter stillness."
+        },
+        {
+          "title": "In-Suite Winter Kano Crab Kappo Dinner",
+          "scope": "on-property",
+          "detail": "Watch chefs finish peak-season Ishikawa snow crab and cold-water seafood right before you in your suite's private dining room."
+        },
+        {
+          "title": "Snowy Morning Walk Through Kenrokuen Garden",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 15 minutes east at dawn to see snow-laden yukitsuri ropes reflecting in Kasumigaike Pond."
+        }
+      ],
+      "insiderTip": "Tsuruko is strictly adults-only with just four suites—book Suite KOJU (95 sqm) if you want both a private open-air hot-spring bath and a private sauna."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, snowy Hokuriku winter weather (1 to 8C, high precipitation/snow) sustains peak Kano snow crab and winter illuminations with thinner crowds.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kenrokuen Garden hosts its luminous Winter Light-Up evenings on select February weekends while Kano snow crab, Kanazawa sweet shrimp, and local winter oysters peak.",
+      "oneTimeEvents": [
+        {
+          "title": "From Today to Tomorrow: On the Stewardship of a Work",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "Final exhibition at 21st Century Museum of Contemporary Art before May 2027 renovation."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Open-Air Hot-Spring Soak Amid Winter Flurries",
+          "scope": "on-property",
+          "detail": "Unwind in your suite's steaming mineral rotenburo after brisk walks through snowy samurai lanes."
+        },
+        {
+          "title": "Kenrokuen Garden Winter Illumination & Higashi Chaya Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Admire lit snow ropes before wandering lantern-lit wooden geisha teahouses in Higashi Chaya."
+        }
+      ],
+      "insiderTip": "Pack waterproof, non-slip boots in February—Kanazawa's wet snow and rain can make stone walkways around Nagamachi Samurai District slick."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, brightening spring days (4 to 12C, moderate rain) offer the final weeks of Kano crab through March 20 and early spring plum blossoms.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Kano snow crab season concludes March 20 while Kenrokuen's Plum Grove bursts into fragrant white and pink bloom and firefly squid (hotaru ika) arrives from Toyama Bay.",
+      "oneTimeEvents": [
+        {
+          "title": "From Today to Tomorrow: On the Stewardship of a Work",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "Final exhibition at 21st Century Museum of Contemporary Art before May 2027 renovation."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Final-Season Kano Crab & Early Spring Kappo Dinner",
+          "scope": "on-property",
+          "detail": "Catch the brief culinary overlap of late-winter Ishikawa snow crab and delicate spring firefly squid."
+        },
+        {
+          "title": "D.T. Suzuki Museum & Kenrokuen Plum Grove Walk",
+          "scope": "nearby-cultural",
+          "detail": "Contemplate Zen architecture beside the Water Mirror Garden before admiring 200 blooming plum trees."
+        }
+      ],
+      "insiderTip": "Book before March 20 if Kano snow crab is your priority; mid-to-late March delivers calmer availability ahead of April's cherry blossoms."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Mild, pleasant spring days (9 to 18C, moderate rain) blanket Kenrokuen Garden, Kanazawa Castle, and the Asano River in iconic cherry blossoms.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Over 400 cherry trees bloom across Kenrokuen Garden (with complimentary evening yozakura entry during peak week) and along the Asano River near Kazuemachi Chaya in early April, alongside the closing weeks of the 21st Century Museum's pre-renovation exhibition.",
+      "oneTimeEvents": [
+        {
+          "title": "From Today to Tomorrow: On the Stewardship of a Work",
+          "startDate": "2026-10-31",
+          "endDate": "2027-04-18",
+          "note": "Closing weeks at 21st Century Museum of Contemporary Art before its 11-month renovation."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Hanami Walk at Kenrokuen & Kanazawa Castle",
+          "scope": "nearby-cultural",
+          "detail": "Walk from Tsuruko at sunrise to enjoy Japan's most celebrated landscape garden framed by pink sakura without daytime crowds."
+        },
+        {
+          "title": "Spring Kaga Vegetable & Sea Bream In-Suite Dinner",
+          "scope": "on-property",
+          "detail": "Savor tender Kanazawa bamboo shoots, spring sea bream, and Hokuriku sake pairings finished tableside."
+        }
+      ],
+      "insiderTip": "Reserve April stays 5-6 months ahead—with only four suites, Tsuruko sells out early for cherry blossom season."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, fresh days (14 to 23C, moderate rain) showcase glowing emerald gardens and serene tea districts once Golden Week clears.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Radiant emerald moss and blooming irises enliven Kenrokuen Garden while Omicho Market brims with fresh spring-summer Sea of Japan shellfish and heirloom Kaga vegetables.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Omicho Market Walk & Chef-Crafted Breakfast",
+          "scope": "on-property",
+          "detail": "Explore Kanazawa's historic seafood market minutes away before enjoying Tsuruko's meticulous Japanese breakfast."
+        },
+        {
+          "title": "National Crafts Museum (NCM) & Kaga Yuzen Studio Visit",
+          "scope": "concierge-access",
+          "detail": "Explore lacquerware, ceramics, and hand-painted silk kimono craft in Kanazawa's cultural park."
+        }
+      ],
+      "insiderTip": "Note that the 21st Century Museum of Contemporary Art closes for major renovation from May 6, 2027 through March 2028—focus on the National Crafts Museum and D.T. Suzuki Museum instead."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (18 to 26C, high rain), though the grand Hyakumangoku Festival energizes early June.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "The Kanazawa Hyakumangoku Festival (first weekend of June) stages a grand samurai procession and Kaga Yuzen lantern-floating along the Asano River, followed by quiet monsoon weeks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kanazawa Hyakumangoku Samurai Parade & Lantern Floating",
+          "scope": "nearby-cultural",
+          "detail": "Witness feudal-era processions and glowing silk lanterns drifting down the Asano River in early June."
+        },
+        {
+          "title": "Rainy-Day Private Open-Air Onsen & Kappo Retreat",
+          "scope": "on-property",
+          "detail": "Listen to steady rain on sukiya eaves while soaking in your suite's covered hot-spring bath."
+        }
+      ],
+      "insiderTip": "If visiting in June, target the first weekend for Hyakumangoku; later in the month offers hushed availability for a purely gastronomic stay."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes midday garden walking muggy, shifting focus to Noto rock oysters and indoor craft galleries.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Plump summer Noto rock oysters (iwagaki), heirloom Kaga futokyuri cucumbers, and chilled Hokuriku junmai sakes refresh diners in Tsuruko's private dining rooms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Noto Rock Oyster & Kaga Vegetable Dinner",
+          "scope": "on-property",
+          "detail": "Cool down in your private dining room with chilled Sea of Japan shellfish and heirloom summer produce."
+        },
+        {
+          "title": "Gold-Leaf & Lacquerware Indoor Artisan Tour",
+          "scope": "concierge-access",
+          "detail": "Escape midday humidity inside Kanazawa's historic Higashi Chaya gold-leaf and urushi studios."
+        }
+      ],
+      "insiderTip": "Save Kenrokuen Garden walks for 7:00 AM early-morning entry in July to beat both peak heat and humidity."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering summer heat (24 to 32C, moderate rain) makes daytime sightseeing tough, favoring chilled kaiseki and twilight chaya-district strolls.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kenrokuen hosts brief mid-August summer night illuminations while Kazuemachi Chaya's lantern-lit riverside teahouses come alive after dusk.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Stroll Along Kazuemachi & Higashi Chaya",
+          "scope": "nearby-cultural",
+          "detail": "Wander historic wooden geisha alleys after sunset as warm lantern light reflects in the Asano River."
+        },
+        {
+          "title": "Late-Evening Private Onsen & Chilled Sake",
+          "scope": "on-property",
+          "detail": "Unwind in your suite's open-air bath once evening breezes cool central Kanazawa."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter Shinkansen travel and serene museum visits."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into pleasant evenings and early autumn nodoguro season.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Kanazawa's prized blackthroat seaperch (nodoguro—'the king of white fish') builds rich autumn fat alongside newly harvested Ishikawa rice and sweet autumn pears.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Nodoguro & New-Harvest Rice Dinner",
+          "scope": "on-property",
+          "detail": "Savor charcoal-seared blackthroat seaperch and freshly harvested Ishikawa rice in your suite."
+        },
+        {
+          "title": "Nagamachi Samurai District & Nomura Clan House Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll mud-walled samurai lanes 10 minutes south as late-September humidity breaks."
+        }
+      ],
+      "insiderTip": "Late September offers tranquil four-suite availability and ideal 22C walking weather before autumn foliage crowds build."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable autumn days (13 to 21C, moderate rain) make October ideal for craft studios, tea culture, and peak nodoguro gastronomy.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Peak autumn nodoguro, Kanazawa sweet shrimp, and wild mushrooms headline Tsuruko's kitchen while crisp skies make exploring Kanazawa's three geisha districts effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Nodoguro & Hokuriku Sake Pairing",
+          "scope": "on-property",
+          "detail": "Let Tsuruko's sommelier match rich autumn white fish and mushrooms with rare Ishikawa junmai daiginjo."
+        },
+        {
+          "title": "Private Geisha Ozashiki Cultural Evening",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a traditional music and dance experience in Higashi Chaya or Nishi Chaya."
+        }
+      ],
+      "insiderTip": "October is a dream month for culinary-and-craft travelers seeking mild weather without November's peak foliage surcharges."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, crisp days (8 to 16C, moderate rain) unite Kenrokuen's yukitsuri rope installation and crimson maples with opening Kano snow crab on November 6.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Kenrokuen's artisans tie iconic yukitsuri snow ropes starting November 1 as maples blaze crimson, overlapping with the November 6 opening of Ishikawa's Kano snow crab and brief-season kobako-gani (female snow crab).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Opening-Season Kano Crab & Kobako-Gani Kappo Feast",
+          "scope": "on-property",
+          "detail": "Celebrate Kanazawa's premier culinary season with sweet male crab and rich female crab roe finished before your eyes."
+        },
+        {
+          "title": "Kenrokuen Autumn Foliage & Yukitsuri Light-Up",
+          "scope": "nearby-cultural",
+          "detail": "Admire illuminated scarlet maples and conical pine ropes reflected in glassy garden ponds."
+        }
+      ],
+      "insiderTip": "Book November stays on or after November 7 at least 5-6 months ahead—the overlap of autumn maples and kobako-gani crab is Kanazawa's hottest ticket."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, atmospheric early-winter days (3 to 10C, high precipitation/snow) pair steaming private onsen with peak Kano crab and final-weeks kobako-gani.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "First winter snows dust Kenrokuen's yukitsuri ropes while December offers the final weeks of rare kobako-gani female snow crab alongside surging winter yellowtail.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Year-End Kano Crab & Kobako-Gani Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in Ishikawa's finest winter seafood before the female snow crab harvest closes at year's end."
+        },
+        {
+          "title": "Winter Solstice Tea Ceremony & Private Onsen Soak",
+          "scope": "on-property",
+          "detail": "Warm up in your suite's open-air bath after an unhurried Omotesenke matcha ritual."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, and confirm your Hokuriku Shinkansen seats to Kanazawa Station early."
+    }
+  }
+}

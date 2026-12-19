@@ -1,0 +1,417 @@
+{
+  "hotelId": 338,
+  "hotelName": "Hacienda Vison Hotel",
+  "city": "多氣",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於三重縣廣闊 VISON 美食與養生園區內靜謐林丘，這座僅設六間客房的莊園酒店（由康蘭設計 Conran Shop 創意指導），將訂製設計套房與免費使用的本草湯（Honzo-yu）藥草浴池及 VISON 桑拿相結合；秋冬至春季的伊勢龍蝦與松阪牛旬味，搭配鄰近伊勢神宮，構成其亮眼時段。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "1～9°C清爽晴朗的冬日，結合熱氣本草湯藥草浴、松阪牛與伊勢龍蝦旬味及伊勢神宮新年參拜。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "往東約25分鐘車程外的伊勢神宮迎來新年參拜人潮，VISON 市集、美熊野牛排 Mendi 與海女小屋中川亦呈獻冬旬三重海陸美饌，本草湯則依七十二候更換藥草湯浴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "免費本草湯藥草浴與 VISON 桑拿",
+          "scope": "on-property",
+          "detail": "搭乘園區接駁車，於俯瞰多氣靜謐丘陵的七十二候藥草浴池中暖身。"
+        },
+        {
+          "title": "Mendi 美熊野牛排晚宴或 IZURUN 巴斯克料理",
+          "scope": "on-property",
+          "detail": "於 VISON 餐飲空間中，品味三重冬旬牛肉或聖賽巴斯蒂安靈感品嚐套餐。"
+        },
+        {
+          "title": "伊勢神宮晨間參拜",
+          "scope": "concierge-access",
+          "detail": "往東車程約25分鐘，於古老杉木林間走訪神道聖地。"
+        }
+      ],
+      "insiderTip": "本草湯與 VISON 桑拿位於 VISON 園區內而非莊園建築本體內，可多加利用隨叫隨到的園區內部接駁車往返。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "1～10°C寒冷乾燥的冬日讓美食小巷較為清幽，冬日草莓、牡蠣與康蘭設計空間皆具看頭。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "VISON 甜點村（含辻口博啟 Confiture H）迎來三重冬日草莓旬味，聖賽巴斯蒂安街小食與冬日藥草浴亦感溫潤。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "甜點村與傳統發酵食材散步",
+          "scope": "on-property",
+          "detail": "漫步於木造街巷，品嚐法式糕點與三重老字號醬油、味醂、味噌等發酵風味。"
+        },
+        {
+          "title": "康蘭設計套房美學靜休",
+          "scope": "on-property",
+          "detail": "於二十世紀中葉現代風格家具、策展藝術品與林景陽台間放鬆。"
+        }
+      ],
+      "insiderTip": "全館僅設六間主題套房（含泰倫斯·康蘭靈感房型與 102 號寵物友善房），訂房時可挑選偏好的設計風格。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "5～14°C溫和晴朗的春日，適合漫步於 VISON 戶外市集與香草庭園。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "溫和春陽讓 VISON 有機農園與香草園甦醒，晚間亦可品味伊勢龍蝦與春旬三重海鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nounier 法式吐司與時令自助早餐",
+          "scope": "on-property",
+          "detail": "俯瞰山谷，以鹹味法式吐司與三重有機農場沙拉展開春晨。"
+        },
+        {
+          "title": "聖賽巴斯蒂安街 Tapas 與美酒巡禮",
+          "scope": "on-property",
+          "detail": "於姊妹市餐飲街品味巴斯克小食、雪莉酒與三重精釀啤酒。"
+        }
+      ],
+      "insiderTip": "訂房時建議一併預約偏好的 Nounier 早餐時段（多設7:30、8:30或9:30場次）與晚餐餐廳。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～20°C溫和春日讓伊勢宮川與多氣山丘染上櫻花，並迎來伊勢龍蝦季最後一個月。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "四月上旬往東約20分鐘車程外的伊勢宮川堤防有逾千株櫻花綻放，並可把握四月三十日伊勢龍蝦季結束前的最後幾週。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "宮川堤防賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "往東約20分鐘車程，漫步於綿延約1公里的櫻花花徑下。"
+        },
+        {
+          "title": "海女小屋中川桌邊炭烤海鮮晚宴",
+          "scope": "on-property",
+          "detail": "於 VISON 內享用新鮮上岸的伊勢志摩龍蝦與貝類炭烤。"
+        }
+      ],
+      "insiderTip": "若想兼顧賞櫻與五月一日禁漁前的伊勢龍蝦，四月住宿建議提前3至4個月預訂。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～24°C溫暖晴朗的天候在黃金週後展現多氣翠綠山丘、三重首批伊勢茶與野生鮑魚季。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "VISON 各茶席推出三重知名「伊勢茶」首批新茶，伊勢志摩野生夏季鮑魚亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "首批伊勢茶品茗與 Atelier VISON 參訪",
+          "scope": "on-property",
+          "detail": "品嚐新採三重綠茶，並於 Atelier VISON 欣賞日本陶瓷與木作。"
+        },
+        {
+          "title": "松阪歷史商人街與城跡行程",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約20分鐘，走訪江戶武士巷弄與石垣城跡。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週市集人潮，改選五月中旬至下旬以享較從容的園區氛圍。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與高濕度，戶外園區散步較受限。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "多氣林間坡地繡球花綻放，本草湯藥草浴與 VISON 桑拿則提供溫暖的室內避雨去處。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日本草湯藥草浴與 I'm SPA 靜休",
+          "scope": "on-property",
+          "detail": "搭乘飯店接駁車於藥草浴池、桑拿與水療間從容移動。"
+        },
+        {
+          "title": "康蘭套房與房內餐飲午後",
+          "scope": "on-property",
+          "detail": "於約70平方公尺莊園套房中，享受雨天設計空間與慢步調。"
+        }
+      ],
+      "insiderTip": "六月下雨時可多加利用莊園專屬內部接駁車，免去在廣闊園區步行淋雨。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行於園區大道較吃力，適合室內用餐與晚間藥草浴。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "夏季伊勢志摩鮑魚、手工義式冰淇淋與日落後林間微風增添夏意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Marche VISON 晨間物產散步",
+          "scope": "on-property",
+          "detail": "趁正午高溫前，選購三重水蜜桃、哈密瓜與新鮮沿岸海鮮。"
+        },
+        {
+          "title": "BAR LAGRIMA 晚間調酒",
+          "scope": "on-property",
+          "detail": "日落後以植物系調酒與西班牙葡萄酒消暑。"
+        }
+      ],
+      "insiderTip": "本草湯可把握6:00開湯時段或晚間20:00後前往，山間氣溫較為涼爽。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～32°C暑氣與颱風潛勢，適合以冷氣餐飲、套房休憩與暮色微風為主。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "夏日水蜜桃、甜玉米與松阪牛點亮晚間餐桌，VISON 亦不定期舉辦夏季晚間市集。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "正午康蘭套房休憩與晚間 IZURUN 晚宴",
+          "scope": "on-property",
+          "detail": "正午於寬敞套房內休息，入夜後享用巴斯克結合三重風味的精緻晚餐。"
+        },
+        {
+          "title": "暮色本草湯藥草浴",
+          "scope": "on-property",
+          "detail": "當山谷微風吹涼戶外池畔，於多氣星空下放鬆。"
+        }
+      ],
+      "insiderTip": "建議避開八月中旬盂蘭盆節人潮高峰，餐飲與道路交通會較為從容。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "20～27°C溫暖天候偶有陣雨，隨晚間轉涼與三重秋收登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "暑假人潮漸退，新收穫三重米、秋栗與無花果陸續登上 Marche VISON 與甜點村。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "甜點村秋栗與糕點品嚐",
+          "scope": "on-property",
+          "detail": "品味新登場的秋季蒙布朗與三重果物塔。"
+        },
+        {
+          "title": "清幽平日藥草浴與桑拿巡禮",
+          "scope": "on-property",
+          "detail": "於九月濕度緩和後，從容體驗藥草浴池與桑拿。"
+        }
+      ],
+      "insiderTip": "九月下旬套房訂房較為從容，約22°C氣溫亦適合漫步整個 VISON 園區。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "14～22°C清爽舒適的秋日，迎來十月一日伊勢龍蝦開季與伊勢神宮神嘗祭。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "十月一日起 VISON 各餐廳迎來伊勢龍蝦開季，十月中旬伊勢神宮亦舉行神嘗祭，山丘微風亦感清爽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季伊勢龍蝦與松阪牛盛宴",
+          "scope": "on-property",
+          "detail": "於 Mendi、海女小屋中川與 Marche VISON 品味三重秋旬海陸美饌。"
+        },
+        {
+          "title": "伊勢神宮神嘗祭秋收祭典",
+          "scope": "concierge-access",
+          "detail": "往東車程約25分鐘，於十月中旬見證神道重要年度稻作感謝祭典。"
+        }
+      ],
+      "insiderTip": "十月適合結合六間康蘭設計套房與伊勢志摩海鮮盛期，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～17°C涼爽晴朗的天候，帶來多氣林丘與伊勢神宮五十鈴川紅葉。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十一月中旬至下旬 VISON 林間園區與伊勢神宮染上秋色，本草湯泡湯空氣清爽，松阪牛亦處於美味期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "本草湯藥草浴紅葉景致泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣藥草泉水中，眺望染上秋色的多氣山丘。"
+        },
+        {
+          "title": "伊勢神宮與托福橫丁賞楓散步",
+          "scope": "concierge-access",
+          "detail": "欣賞五十鈴川紅葉倒影後，品嚐現做赤福餅。"
+        }
+      ],
+      "insiderTip": "十一月若想俯瞰染上秋色的林冠，可留意二樓轉角陽台套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "3～12°C微寒乾燥的初冬，結合 VISON 節慶餐飲與溫暖藥草浴。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "冬至時節本草湯推出柚子藥草浴，並搭配伊勢龍蝦與巴斯克及日式節慶晚宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "本草湯冬至柚子藥草浴",
+          "scope": "on-property",
+          "detail": "於清冽十二月夜晚，在清香柑橘藥草泉水中暖身。"
+        },
+        {
+          "title": "美熊野牛排 Mendi 節慶晚宴",
+          "scope": "on-property",
+          "detail": "搭配西班牙或法國佳釀，以優質三重牛肉歡慶聖誕與年末。"
+        }
+      ],
+      "insiderTip": "十二月下旬莊園六間套房常吸引結合 VISON 與伊勢神宮新年參拜的旅人，建議提早預約。"
+    }
+  }
+}

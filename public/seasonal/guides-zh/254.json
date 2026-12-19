@@ -1,0 +1,447 @@
+{
+  "hotelId": 254,
+  "hotelName": "石岩之家旅館 (Shishi-Iwa House Karuizawa)",
+  "city": "輕井澤",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    5,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    4,
+    9,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "annualOverview": "隱身於輕井澤靜謐北側松林間，這座30間客房建築秘境集結普立茲克建築獎得主坂茂（SSH No. 01 與 No. 02）及西澤立衛（SSH No. 03）三棟作品，並由主打產地餐桌日法料理的餐廳 Shola 坐鎮；涼爽高原夏日、明媚五月新綠與雲場池十月紅葉構成其最迷人的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "嚴寒結冰的高原冬日（-8～2°C、低降雨／降雪）讓輕井澤不少鎮上咖啡館進入冬休，較適合純粹的室內建築靜休。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "清冽晴朗的冬晨為木構閣樓外的覆雪落葉松勾勒輪廓，輕井澤王子大飯店滑雪場亦已開放，Shola 則以暖心冬季根菜料理溫暖餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shola 冬季日法品嚐套餐",
+          "scope": "on-property",
+          "detail": "於坂茂高挑木桁架天花板下，品味主廚岡本雅志以長野冬旬食材打造的暖心菜色。"
+        },
+        {
+          "title": "葡萄酒與威士忌酒吧珍稀佳釀夜話",
+          "scope": "on-property",
+          "detail": "於私密藏書酒吧與雪茄室中，細品陳年日本單一麥芽威士忌與吉姆·蕭（Jim Shaw）藝術作品。"
+        },
+        {
+          "title": "SSH No. 03 私人浴屋與茶室",
+          "scope": "on-property",
+          "detail": "入住西澤立衛炭化木建築的住客可尊享靜謐數寄屋造風格浴屋與茶室。"
+        }
+      ],
+      "insiderTip": "若想使用專屬浴屋與茶室可選擇 SSH No. 03，冬季建議搭乘北陸新幹線（自東京約1小時）而非自駕行駛結冰高原道路。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "-8～3°C零下山間晨氣讓輕井澤維持冬日靜謐，空氣乾燥且觀光人潮稀少。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 3,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "湛藍冬空下可見白雪覆頂的淺間山，輕井澤冰壺公園亦有冰上活動，數分鐘車程外的星野溫泉蜻蛉之湯則提供熱氣露天風呂。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "三座普立茲克建築深度沉浸",
+          "scope": "on-property",
+          "detail": "於二月靜謐氛圍中，細細感受坂茂格柵木作與西澤立衛武士宅邸靈感亭閣之美。"
+        },
+        {
+          "title": "體能恢復與生物養生療程",
+          "scope": "on-property",
+          "detail": "搭配無電子干擾的低科技客房，享受策展式恢復護理與深層心靈沉澱。"
+        },
+        {
+          "title": "星野溫泉蜻蛉之湯露天泡湯",
+          "scope": "nearby-cultural",
+          "detail": "往中輕井澤車程約5分鐘，於雪石環抱的熱氣檜木浴池中暖身。"
+        }
+      ],
+      "insiderTip": "二月請先確認鎮上餐廳冬休日期，餐飲可優先安排於 Shola 與星野春榆露台用餐。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "-4～8°C處於冬雪與春花交替的過渡期，落葉松林尚未吐綠。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "林間積雪漸漸消融，各美術館為春季開館做準備，Shola 亦開始迎來首批長野山菜芽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shola 早春品嚐菜單",
+          "scope": "on-property",
+          "detail": "在明亮高原光線下，品味信州肉品與當季首批山野草。"
+        },
+        {
+          "title": "千住博美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "步行或騎行數分鐘，於西澤立衛波浪狀玻璃建築中欣賞瀑布畫作。"
+        }
+      ],
+      "insiderTip": "三月高原仍可能出現突發陣雪，請備妥保暖衣物，若租車請確認配備雪胎。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "1～14°C清爽漸暖的春日，於四月最後一週迎來輕井澤較晚開的高原櫻花。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "輕井澤高海拔櫻花約較東京晚近一個月於四月下旬綻放，藝廊、烘焙坊與高爾夫球場亦陸續迎來溫暖季節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "騎乘免費單車穿梭甦醒林徑",
+          "scope": "on-property",
+          "detail": "借用館內單車，沿著青苔小徑經過歷史別墅與四月下旬櫻花。"
+        },
+        {
+          "title": "石之教堂與輕井澤高原教會散步",
+          "scope": "nearby-cultural",
+          "detail": "往中輕井澤車程約5分鐘，走訪肯德里克·班斯·凱洛格（Kendrick Bangs Kellogg）石與玻璃建築。"
+        },
+        {
+          "title": "森林露台特色楓葉茶時光",
+          "scope": "on-property",
+          "detail": "當溫和春午後到來，於戶外享用抹茶卡布奇諾與特製楓葉茶。"
+        }
+      ],
+      "insiderTip": "若想捕捉輕井澤晚開櫻花並避開黃金週車潮，可鎖定四月最後一週。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠，空氣格外清新。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "鮮嫩的落葉松與楓葉新綠讓三棟建築四周煥然一新，Duca Farm 春季時蔬與長野賞鳥步道皆充滿生機。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Duca Farm 參訪與 Shola 晚餐方案",
+          "scope": "on-property",
+          "detail": "走訪合作農場 Duca Farm 認識當季春蔬後，於晚間由岡本主廚呈獻入菜美饌。"
+        },
+        {
+          "title": "野鳥之森 Picchio 導覽散步",
+          "scope": "nearby-cultural",
+          "detail": "於中輕井澤林木保護區中尋找春季候鳥與飛鼠蹤跡。"
+        },
+        {
+          "title": "SSH 日本阿爾卑斯山脈一日健行",
+          "scope": "concierge-access",
+          "detail": "參加量身策劃的長野歷史山徑深度健行體驗。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週車潮，改選五月中旬至下旬，可享明亮新綠、安靜林徑與較易預約的 Shola 席位。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "12～22°C梅雨帶來山間霧氣與陣雨，限制戶外騎行與淺間山視野。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "厚重山霧流轉於 SSH No. 01 至 No. 03 松林間，讓無電子干擾的客房與圖書室化為沉靜的雨天避風港。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨霧林間閱讀與品茶儀式",
+          "scope": "on-property",
+          "detail": "在坂茂木構酒廊中聆聽雨落杉木屋頂，搭配和菓子靜心放空。"
+        },
+        {
+          "title": "輕井澤現當代美術館巡禮",
+          "scope": "nearby-cultural",
+          "detail": "雨天可室內造訪千住博美術館與輕井澤新美術館。"
+        }
+      ],
+      "insiderTip": "六月具備較平穩的綠季房價，適合以建築、閱讀與餐飲為主的靜心行程。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "16～25°C涼爽宜人的高原氣溫，在月中旬雨勢緩和後成為逃離東京酷暑的理想避暑地。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "位處海拔約1,000公尺，氣溫較東京涼爽約8至10°C，適合林蔭單車、白絲瀑布水氣與長野夏季莓果及番茄旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間騎行前往白絲瀑布",
+          "scope": "concierge-access",
+          "detail": "沿著林蔭山路騎行，感受弧形瀑布升騰的清涼山泉水氣。"
+        },
+        {
+          "title": "Shola 夏季收穫晚宴",
+          "scope": "on-property",
+          "detail": "品嚐爽脆高原夏蔬、長野水蜜桃與肉品，並搭配長野葡萄酒。"
+        },
+        {
+          "title": "森林露台黃昏小酌",
+          "scope": "on-property",
+          "detail": "於約18°C清爽暮色中，以梅子莫希托等植物系調酒放鬆。"
+        }
+      ],
+      "insiderTip": "七、八月建議提前4至6個月預訂，晚間氣溫約16°C，請備妥輕薄針織外套。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "17～26°C清爽微風的高原夏日，搭配教堂燭光之夜與林蔭涼意，是經典避暑時節。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月期間輕井澤高原教會舉行夏日燭光之夜，數千盞燈火點亮林間；長野白桃、甜玉米與高原高爾夫亦處於盛期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "輕井澤高原教會夏日燭光之夜",
+          "scope": "nearby-cultural",
+          "detail": "距飯店約5分鐘車程，於約2,000盞燭光映照的森林中漫步。"
+        },
+        {
+          "title": "長野高原威士忌酒廠行程",
+          "scope": "concierge-access",
+          "detail": "透過館內策劃的烈酒體驗，探索長野高原威士忌工藝。"
+        },
+        {
+          "title": "林蔭散步與下午茶",
+          "scope": "on-property",
+          "detail": "於西澤立衛或坂茂通風亭閣中，享用抹茶與當令長野果物點心。"
+        }
+      ],
+      "insiderTip": "八月中旬盂蘭盆節期間主要道路車流較多，可多加利用飯店單車前往中輕井澤。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "13～22°C溫和清爽的天候帶來暑後清幽林徑與長野葡萄收穫，惟偶有初秋陣雨。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "暑假人潮散去後，香印麝香葡萄、蘋果與野菇登上 Shola 餐桌，晨間空氣亦轉為秋涼。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "東御與千曲川谷葡萄酒品鑑",
+          "scope": "concierge-access",
+          "detail": "葡萄採收季往西驅車約40分鐘，品嚐在地黑皮諾與夏多內佳釀。"
+        },
+        {
+          "title": "Shola 初秋菇蕈菜單",
+          "scope": "on-property",
+          "detail": "細品現採長野林間菇蕈，搭配舊世界與在地酒款。"
+        }
+      ],
+      "insiderTip": "九月下旬銀週過後，適合安排安靜的美術館參訪與露台時光。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "6～16°C清爽晴朗的秋日讓輕井澤楓葉與金黃落葉松絢爛盛開，是日本具代表性的秋景之一。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中旬至下旬，雲場池映照火紅楓葉，玻璃帷幕四周飄落金黃落葉松針葉，信州松茸亦進入盛期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雲場池紅葉倒影晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "趁團體人潮抵達前於上午7:00造訪，捕捉火紅楓葉倒映水面的畫面。"
+        },
+        {
+          "title": "Shola 秋季松茸與野味晚宴",
+          "scope": "on-property",
+          "detail": "以野菇、栗子與細膩日法醬汁禮讚長野深秋旬味。"
+        },
+        {
+          "title": "三笠通落葉松大道單車騎行",
+          "scope": "on-property",
+          "detail": "騎乘館內單車穿越金黃日本落葉松隧道。"
+        }
+      ],
+      "insiderTip": "十月中旬至下旬建議提前5至6個月預訂，可優先挑選 SSH No. 01 或 No. 02 高樓層客房，與秋色樹冠齊平。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "0～10°C清冽晴朗的天候可在十一月初捕捉晚開金黃落葉松，隨後轉為安靜初冬。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "十一月初雲場池與春榆露台仍留有金黃秋色餘韻，隨後迎來清晰淺間山視野與溫暖威士忌夜話。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "十一月初金黃落葉松林間散步",
+          "scope": "nearby-cultural",
+          "detail": "於乾爽清冽的高原空氣中，走過鋪滿琥珀色針葉的小徑。"
+        },
+        {
+          "title": "酒吧壁爐旁日本威士忌品鑑",
+          "scope": "on-property",
+          "detail": "於微涼十一月夜晚，搭配長野與埼玉單一麥芽威士忌暖身。"
+        }
+      ],
+      "insiderTip": "若想欣賞秋色建議鎖定十一月一日至十日；十一月中旬後夜間氣溫常降至冰點以下。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-5～5°C寒冷乾燥且具節慶氣息的冬日，伴隨輕井澤高原教會聖誕燭光之夜與私密節慶晚宴。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月期間輕井澤高原教會舉行聖誕燭光之夜，春榆露台亦有節慶燈飾，Shola 亦推出冬季節慶品嚐菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "輕井澤高原教會聖誕燭光之夜",
+          "scope": "nearby-cultural",
+          "detail": "距飯店約5分鐘車程，於覆雪松林間漫步於數千盞溫暖冬夜燭光下。"
+        },
+        {
+          "title": "Shola 節慶品嚐套餐",
+          "scope": "on-property",
+          "detail": "以長野冬旬食材與陳年香檳歡慶聖誕或跨年夜。"
+        }
+      ],
+      "insiderTip": "聖誕週與跨年夜檔期建議及早預約，晚間前往高原教會請穿著全套冬裝保暖。"
+    }
+  }
+}

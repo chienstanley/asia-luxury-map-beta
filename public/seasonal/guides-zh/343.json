@@ -1,0 +1,443 @@
+{
+  "hotelId": 343,
+  "hotelName": "紫翠豪華精選酒店 奈良 (SHISUI, a Luxury Collection Hotel, Nara)",
+  "city": "奈良",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "由隈研吾操刀並坐落於奈良公園西側、距依水園、奈良國立博物館與東大寺皆步行可達，這座43間客房酒店將1922年舊奈良縣知事官邸修復為餐廳「翠葉（Restaurant Suiyou）」，並設壽司吧「正倉（Sushi & Bar Shousou）」與翠水療中心；春日賞櫻、三月修二會火把儀式與十一月古寺紅楓構成其亮眼時段。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "0～9°C清爽晴朗的冬日帶來若草山燒山煙火與博物館特展，惟2027年1月18日有1日年度保養休館。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "一月第四個週六若草山燒山於冬夜煙火中點亮若草山坡，步行約6分鐘外的奈良國立博物館亦推出冬日春日若宮御祭相關特展。",
+      "oneTimeEvents": [
+        {
+          "title": "春日若宮御祭：藝術與信仰 (Kasuga Wakamiya Onmatsuri: Art and Devotion)",
+          "startDate": "2026-12-12",
+          "endDate": "2027-01-17",
+          "note": "於步行約6分鐘外的奈良國立博物館舉行的祭典文物特展。"
+        },
+        {
+          "title": "新修復文化財產 (Newly Conserved Cultural Properties)",
+          "startDate": "2026-12-22",
+          "endDate": "2027-01-17",
+          "note": "於步行約6分鐘外的奈良國立博物館舉行的修復佛教文物主題展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "若草山燒山與煙火",
+          "scope": "nearby-cultural",
+          "detail": "一月第四個週六步入奈良公園，見證古儀式火光蔓延若草山坡。"
+        },
+        {
+          "title": "翠葉絲綢之路靈感冬日晚宴",
+          "scope": "on-property",
+          "detail": "於1922年舊官邸修復空間中，品味呼應古代絲綢之路風味的奈良傳承料理。"
+        },
+        {
+          "title": "私人天然溫泉泡湯與翠水療儀式",
+          "scope": "on-property",
+          "detail": "於溫泉客房或套房私人露天浴池暖身，或預約翠水療中心私人湯池與植物按摩。"
+        }
+      ],
+      "insiderTip": "2027年1月18日排定1日年度保養休館；若希望全天候享有房內私人溫泉可選擇溫泉客房或套房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "0～10°C寒冷乾燥的冬日讓奈良公園維持清幽，並有節分萬燈籠與冬日燈飾。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "二月三日春日大社節分萬燈籠點亮3,000座燈籠，二月中旬則有串聯東大寺、興福寺與春日大社的冬日燈飾。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "春日大社節分萬燈籠之夜（二月三日）",
+          "scope": "nearby-cultural",
+          "detail": "走進古老森林小徑，欣賞3,000盞燈火於冬暮亮起。"
+        },
+        {
+          "title": "正倉現代板前割烹",
+          "scope": "on-property",
+          "detail": "於酒店私密現代壽司吧中，品味冬旬握壽司與珍稀奈良清酒。"
+        }
+      ],
+      "insiderTip": "可先於歷史館舍享用免費晚間「Garden Delight」香檳與點心後，再前往觀賞冬日燈飾。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "3～14°C溫和漸暖的春日迎來東大寺擁有1,270年歷史的修二會火把儀式與早開櫻花。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "三月一日至十四日距酒店步行約15分鐘的東大寺二月堂每晚揮舞松明火把，三月下旬亦可見早開櫻花。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "東大寺修二會松明火把儀式（三月一日至十四日）",
+          "scope": "nearby-cultural",
+          "detail": "自酒店步行前往，見證火花自二月堂舞台傾瀉而下的傳統法會。"
+        },
+        {
+          "title": "私人庭園茶道與歷史散步",
+          "scope": "on-property",
+          "detail": "於俯瞰相鄰吉城園的空間體驗茶道文化。"
+        }
+      ],
+      "insiderTip": "三月十二日火把規模較大，若想避開較多人潮可考慮三月一日至十一日前往，回房後亦可享受私人溫泉暖身。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "9～20°C宜人春日讓奈良公園約1,700株櫻花與相鄰依水園染上粉紅春色。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月上旬自由漫步的鹿群穿梭於酒店旁約1,700株櫻花樹下，往南約一小時車程外的吉野山則於四月中旬前依海拔陸續綻放約30,000株山櫻。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良公園與東大寺清晨賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "趁一日遊人潮抵達前於6:30步出酒店，捕捉落櫻與鹿群同框的晨景。"
+        },
+        {
+          "title": "吉野山專車賞櫻行程",
+          "scope": "concierge-access",
+          "detail": "安排專車於清晨往南出發，欣賞日本具代表性的滿山櫻花景致。"
+        }
+      ],
+      "insiderTip": "四月住宿建議提前5至6個月預訂；本館採無現金支付（僅收信用卡），有限的館內停車位亦需提前預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～24°C溫暖晴朗的春日展現春日大社紫藤花架與相鄰依水園翠綠苔原。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月初春日大社萬葉植物園綻放約20種紫藤花，五月下旬奈良公園亦迎來新生小鹿。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "依水園與吉城園晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘即可造訪，於溫和五月陽光下欣賞借景池泉與翠綠苔庭。"
+        },
+        {
+          "title": "翠葉春季奈良品嚐晚宴",
+          "scope": "on-property",
+          "detail": "於歷史建築雅緻空間中，品味大和傳統蔬菜、春筍與大和牛。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週假期高峰，改選五月中旬至下旬以享翠綠景致與較易預約的正倉席位。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～27°C梅雨帶來陣雨與高濕度，但雨中苔原與室內博物館別具靜謐感。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "矢田寺繡球花綻放，雨勢則讓隈研吾木構亭閣四周苔原綠意更顯深邃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良國立博物館佛教雕刻展館",
+          "scope": "nearby-cultural",
+          "detail": "步行約6分鐘即可於室內欣賞日本重要古代佛教造像收藏。"
+        },
+        {
+          "title": "雨日私人溫泉與翠水療靜休",
+          "scope": "on-property",
+          "detail": "於梅雨落入庭園時，體驗在地植物按摩與熱氣泉湯。"
+        }
+      ],
+      "insiderTip": "六月寺院人潮較少且房價較平穩，適合美術館與水療取向的假期。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午寺院散步較吃力，適合清晨出門與冰涼壽司吧台。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "清晨唐招提寺與藥師寺可見夏日蓮花，翠葉則以冰涼奈良素麵與夏蔬帶來清爽滋味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "唐招提寺清晨賞蓮",
+          "scope": "concierge-access",
+          "detail": "趁正午暑氣升起前於開門時造訪八世紀古寺，欣賞粉紅蓮花。"
+        },
+        {
+          "title": "正倉夏季割烹套餐",
+          "scope": "on-property",
+          "detail": "於涼爽冷氣吧台中，搭配冰涼奈良純米酒品味當令握壽司。"
+        }
+      ],
+      "insiderTip": "七月走訪東大寺與春日大社建議安排於上午10:00前，下午1:00至4:00高溫時段可於翠水療中心與套房休息。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～33°C暑氣讓日間走動較吃力，但奈良燈花會為夏夜增添燈火魅力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月五日至十四日奈良燈花會於酒店旁奈良公園每晚點亮20,000盞手點燭火，八月十四日至十五日則有春日大社中元萬燈籠與大文字火。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良燈花會 20,000 盞燭光夜遊（八月五日至十四日）",
+          "scope": "nearby-cultural",
+          "detail": "日落後步出酒店，於奈良公園燭光海間漫步。"
+        },
+        {
+          "title": "晚間 Garden Delight 香檳與夕照",
+          "scope": "on-property",
+          "detail": "以冰涼香檳迎接夏夜暮色後，再步入點燈的公園。"
+        }
+      ],
+      "insiderTip": "若於八月造訪，可鎖定八月五日至十五日，就近體驗奈良燈花會與春日大社夏夜燈火。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "20～28°C溫暖天候偶有颱風陣雨，隨晚間轉涼與采女祭登場而漸趨舒適。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "采女祭於中秋時節以管弦船遊行點亮距此約10分鐘車程外的猿澤池，初秋菇蕈與奈良柿子亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "猿澤池賞月散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約10分鐘，欣賞秋月倒映於興福寺五重塔旁池面。"
+        },
+        {
+          "title": "翠葉初秋奈良收穫晚宴",
+          "scope": "on-property",
+          "detail": "品嚐新收穫奈良柿子、栗子與絲綢之路香料入菜的秋旬料理。"
+        }
+      ],
+      "insiderTip": "九月下旬銀週過後，房價較為平穩，晚間泡湯氣溫亦更舒適。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "13～22°C清爽舒適的秋日，於步行可達的博物館迎來年度正倉院展。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十月下旬步行約6分鐘外的奈良國立博物館舉行僅展期逾兩週的年度正倉院展，呈獻八世紀絲綢之路皇室珍寶。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "年度正倉院展",
+          "scope": "nearby-cultural",
+          "detail": "步行約6分鐘前往奈良國立博物館，欣賞每年僅短暫公開的八世紀絲綢之路文物。"
+        },
+        {
+          "title": "翠葉秋季松茸與大和牛晚宴",
+          "scope": "on-property",
+          "detail": "於1922年歷史館舍中，搭配珍稀奈良清酒品味在地菇蕈。"
+        }
+      ],
+      "insiderTip": "正倉院展指定時段門票常迅速售罄，建議透過禮賓部盡早協助預約。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "7～17°C涼爽晴朗的天候，讓奈良公園、依水園與東大寺迎來火紅楓葉與金黃銀杏盛期。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月期間火紅楓葉與高聳金黃銀杏覆蓋東大寺、春日大社與相鄰依水園，並與正倉院展尾聲相銜接。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良公園與依水園清晨賞楓散步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分步出酒店，欣賞鹿群佇立於金黃銀杏落葉與丹楓之間。"
+        },
+        {
+          "title": "賞楓後私人露天溫泉泡湯",
+          "scope": "on-property",
+          "detail": "於熱氣天然泉水中，欣賞清爽秋日庭園景致。"
+        }
+      ],
+      "insiderTip": "十一月住宿建議提前5至6個月預訂，優越地段讓旅人得以從容欣賞奈良秋楓。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～11°C微寒乾燥的冬日可在十二月初捕捉晚楓，並迎來春日若宮御祭與冬日展演。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "十二月十五日至十八日春日若宮御祭舉行延續880年的深夜松明行列與雅樂舞踊，奈良國立博物館亦推出相關祭典文物特展。",
+      "oneTimeEvents": [
+        {
+          "title": "春日若宮御祭：藝術與信仰 (Kasuga Wakamiya Onmatsuri: Art and Devotion)",
+          "startDate": "2026-12-12",
+          "endDate": "2027-01-17",
+          "note": "於步行約6分鐘外的奈良國立博物館舉行的祭典文物特展。"
+        },
+        {
+          "title": "新修復文化財產 (Newly Conserved Cultural Properties)",
+          "startDate": "2026-12-22",
+          "endDate": "2027-01-17",
+          "note": "於步行約6分鐘外的奈良國立博物館舉行的修復佛教文物主題展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "春日若宮御祭古式行列（十二月十五日至十八日）",
+          "scope": "nearby-cultural",
+          "detail": "於步行可達處，見證平安時代裝束行列與神聖夜間神社舞踊。"
+        },
+        {
+          "title": "翠葉節慶晚宴與翠水療",
+          "scope": "on-property",
+          "detail": "以精緻奈良料理與溫暖泉湯歡慶冬至與假期。"
+        }
+      ],
+      "insiderTip": "十二月一日至七日相鄰依水園常仍見紅楓尾聲，且人潮較十一月少。"
+    }
+  }
+}

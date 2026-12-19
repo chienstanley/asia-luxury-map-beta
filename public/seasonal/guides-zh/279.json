@@ -1,0 +1,417 @@
+{
+  "hotelId": 279,
+  "hotelName": "瀨戶內蒼凪退避酒店 (Setouchi Retreat Aonagi by Onko Chishin)",
+  "city": "松山",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "由安藤忠雄將松山上方俯瞰瀨戶內海的私人山坡美術館改建而成，這座僅接待成人且設七間套房的秘境，將清水混凝土極簡美學與餐廳 MINAGI 瀨戶內懷石料理、室內洞穴溫水池相結合；其標誌性的30公尺臨崖無邊際泳池「THE BLUE」僅於7月1日至9月13日開放下水，春秋兩季則適合欣賞海島景致與道後溫泉文化。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的瀨戶內海冬日，帶來清晰島嶼視野與愛媛柑橘旬味，但戶外無邊際泳池於冬季關閉。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "愛媛紅瑪丹娜（Beni Madonna）與甘平柑橘及冷水瀨戶內魚鮮於 MINAGI 進入美味期，室內洞穴溫水池（THE CAVE）與套房按摩浴池則全年開放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE CAVE 室內洞穴溫水池與桑拿時光",
+          "scope": "on-property",
+          "detail": "於安藤忠雄靜謐加溫室內混凝土泳池中暢遊，並搭配溫泉水與乾式桑拿。"
+        },
+        {
+          "title": "MINAGI 冬季瀨戶內懷石料理",
+          "scope": "on-property",
+          "detail": "搭配愛媛清酒，品味新鮮上岸的愛媛真鯛、冬日貝類與旬味。"
+        },
+        {
+          "title": "道後溫泉本館歷史浴場參訪",
+          "scope": "nearby-cultural",
+          "detail": "往松山車程約35分鐘，走訪日本歷史悠久的木造溫泉浴場。"
+        }
+      ],
+      "insiderTip": "戶外無邊際泳池「THE BLUE」於9月14日至6月30日關閉下水，冬季若想在房內享私人溫泉景致可考慮蒼凪套房或半露天溫泉套房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～11°C寒冷乾燥的海岸冬日人潮較少，愛媛柑橘處於產季，戶外泳池仍未開放。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "晴朗冬空下，自蒼凪套房8公尺寬玻璃窗可眺望瀨戶內海夕照，並搭配當季愛媛柑橘與冬日真鯛。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "安藤忠雄建築與館藏藝術鑑賞",
+          "scope": "on-property",
+          "detail": "於七間套房的靜謐氛圍中，感受清水混凝土、冬日陽光與當代藝術品的對話。"
+        },
+        {
+          "title": "全天然瀨戶內植物水療護理",
+          "scope": "on-property",
+          "detail": "於山坡水療空間，以在地蒸餾愛媛柑橘精油進行舒緩按摩。"
+        }
+      ],
+      "insiderTip": "二月是爭取約169平方公尺樓中樓旗艦「蒼凪套房」較為輕鬆的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "5～15°C溫和晴朗的春日，於三月下旬迎來松山城櫻花，但 THE BLUE 無邊際泳池仍未開放下水。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬松山城約200株櫻花陸續綻放，MINAGI 亦迎來春旬瀨戶內真鯛與竹筍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "松山城與空中纜車賞櫻行程",
+          "scope": "nearby-cultural",
+          "detail": "搭乘纜車登上現存十二天守之一，欣賞初綻櫻花與市景。"
+        },
+        {
+          "title": "MINAGI 春季瀨戶內懷石料理",
+          "scope": "on-property",
+          "detail": "品味甘甜春旬愛媛真鯛、沿岸貝類與山野草。"
+        }
+      ],
+      "insiderTip": "即便 THE BLUE 無邊際泳池未開放下水，仍可走上池畔甲板欣賞水面映照海景的建築構圖。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "limited",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～20°C溫和春日帶來松山城與道後公園滿開櫻花，並可使用室內洞穴溫水池。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬松山城與道後公園櫻花盛開，山坡微風溫和，海面亦常見絢麗夕照。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "松山城與道後公園清晨賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "欣賞江戶城垣與粉紅櫻花交織的春日景致。"
+        },
+        {
+          "title": "水盤露台黃昏小酌",
+          "scope": "on-property",
+          "detail": "以愛媛手工琴酒與在地柑橘，伴隨落日於瀨戶內海島嶼後方沉落。"
+        }
+      ],
+      "insiderTip": "四月住宿建議提前4至5個月預訂，並請留意 THE BLUE 戶外泳池於7月1日才開放下水。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "limited",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～24°C溫暖晴朗且低濕度的春日，帶來明亮海景與相鄰高爾夫球場綠意，惟戶外泳池尚未開放下水。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "五月愛媛山坡柑橘花香四溢，混凝土露台下方則見清澈碧藍海面。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "相鄰艾麗爾高爾夫俱樂部揮桿",
+          "scope": "nearby-cultural",
+          "detail": "於約22°C陽光下，在俯瞰瀨戶內海的18洞球場暢打。"
+        },
+        {
+          "title": "MINAGI 初夏瀨戶內懷石料理",
+          "scope": "on-property",
+          "detail": "品味新鮮瀨戶內章魚、真鯛與清爽白酒。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週人潮，改選五月中旬至下旬以享七間套房私密性與宜人觀光氣溫。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "limited",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與海霧，戶外無邊際泳池至7月1日才開放下水。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "梅雨雲霧讓安藤忠雄清水混凝土空間更添沉靜，THE CAVE 室內洞穴溫水池與水療則提供雨天療癒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE CAVE 室內泳池與水療雨日靜休",
+          "scope": "on-property",
+          "detail": "於加溫泉水與植物按摩中，欣賞雨絲掠過山坡。"
+        },
+        {
+          "title": "坂本美術館與萬翠莊文化參訪",
+          "scope": "nearby-cultural",
+          "detail": "於松山室內走訪1922年法式文藝復興風格洋館萬翠莊。"
+        }
+      ],
+      "insiderTip": "若以泳游 THE BLUE 無邊際泳池為主要期待，建議安排7月1日以後造訪。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "23～31°C夏日晴朗時，7月1日起開放的30公尺臨崖無邊際泳池「THE BLUE」呈現海天一線的游泳體驗。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "THE BLUE 戶外無邊際泳池於7月1日至9月13日（6:00至日落）開放下水，彷彿直接游向瀨戶內海地平線，並搭配冰涼夏季瀨戶內懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE BLUE 無邊際泳池晨泳與夕陽暢遊",
+          "scope": "on-property",
+          "detail": "於安藤忠雄30公尺懸臂泳池中，感受海天相連的空間魅力。"
+        },
+        {
+          "title": "MINAGI 夏季瀨戶內懷石料理",
+          "scope": "on-property",
+          "detail": "泳池畔休憩後，以冰涼愛媛海產、夏蔬與香檳消暑。"
+        }
+      ],
+      "insiderTip": "全館僅設七間套房，夏季泳池季相當熱門，建議提前5至6個月預訂。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "24～32°C溫暖晴朗的海岸夏日，適合無邊際泳池休憩、海面夕照與松山夏季祭典。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "beach-weather",
+        "festivals"
+      ],
+      "seasonalHighlights": "THE BLUE 戶外泳池持續開放，八月中旬松山祭亦有無窮野球拳舞蹈遊行與瀨戶內海夕照。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "THE BLUE 泳池畔全日悠閒時光",
+          "scope": "on-property",
+          "detail": "僅與其餘六間套房共享池畔，搭配冰涼愛媛柑橘飲品放鬆。"
+        },
+        {
+          "title": "道後溫泉與商店街晚間散步",
+          "scope": "nearby-cultural",
+          "detail": "日落後穿著浴衣走訪松山歷史溫泉街區。"
+        }
+      ],
+      "insiderTip": "八月下旬若遇颱風可能暫時關閉戶外泳池甲板以維安全，建議保留行程彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C溫暖海日可把握9月13日前的 THE BLUE 泳池最後兩週，隨後轉向秋意。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "THE BLUE 無邊際泳池於9月13日結束當季開放，MINAGI 則開始迎來初秋愛媛栗子、無花果與瀨戶內魚鮮。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "無邊際泳池季末暢遊（9月13日前）",
+          "scope": "on-property",
+          "detail": "於夏季泳池季結束前，把握較八月從容的池畔時光。"
+        },
+        {
+          "title": "MINAGI 初秋瀨戶內收穫晚宴",
+          "scope": "on-property",
+          "detail": "品味新收穫愛媛果物與沿岸海鮮。"
+        }
+      ],
+      "insiderTip": "若希望下水體驗 THE BLUE 請於9月13日前入住，9月中旬後則較適合室內洞穴溫水池與泡湯。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "limited",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "14～22°C清爽晴朗的秋日，迎來熱血的道後秋祭（10月5日至7日）與清澈海島夕照。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "10月5日至7日松山秋祭於道後溫泉站前上演神轎衝撞（鉢合），展現四國傳統祭典張力，晚間則可享秋旬美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "道後秋祭神轎衝撞觀賞（10月7日）",
+          "scope": "nearby-cultural",
+          "detail": "於道後見證傳統神轎碰撞儀式。"
+        },
+        {
+          "title": "MINAGI 秋季瀨戶內懷石與餐酒搭配",
+          "scope": "on-property",
+          "detail": "於十月暮色中，以愛媛秋旬食材搭配精選酒款。"
+        }
+      ],
+      "insiderTip": "十月 THE BLUE 戶外泳池已關閉，若想在房內享受秋涼泡湯可考慮半露天溫泉套房。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "limited",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "9～17°C涼爽晴朗的天候，帶來清澈瀨戶內海景、松山周邊紅葉與溫潤泉湯。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "11月中旬至下旬松山城與石手寺染上紅楓，早期愛媛蜜柑與豐富瀨戶內海產亦進入產季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "石手寺與松山城紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪四國靈場第51番札所石手寺與山頂松山城，欣賞火紅楓葉。"
+        },
+        {
+          "title": "THE CAVE 洞穴溫水池與套房泡湯",
+          "scope": "on-property",
+          "detail": "於清爽秋日散步後，在安藤忠雄室內溫水池與套房浴池中放鬆。"
+        }
+      ],
+      "insiderTip": "十一月自蒼凪套房眺望瀨戶內海夕照時，空氣通透度頗佳。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "4～12°C微寒乾燥的冬日，結合清水混凝土靜謐、紅瑪丹娜柑橘旬味與歲末懷石。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "冬日愛媛柑橘、冷水瀨戶內真鯛與 MINAGI 歲末懷石料理，陪伴清幽的十二月假期。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "MINAGI 歲末瀨戶內懷石料理",
+          "scope": "on-property",
+          "detail": "於七間套房的私密氛圍中，以愛媛冬鮮歡慶聖誕與跨年。"
+        },
+        {
+          "title": "THE CAVE 冬日暮色泡湯與桑拿",
+          "scope": "on-property",
+          "detail": "當冬暮將混凝土中庭染成靛藍時，於加溫泉水中舒緩。"
+        }
+      ],
+      "insiderTip": "全館僅設七間套房，十二月下旬與跨年檔期建議提前6個月以上預訂。"
+    }
+  }
+}

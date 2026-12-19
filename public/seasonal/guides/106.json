@@ -1,0 +1,417 @@
+{
+  "hotelId": 106,
+  "hotelName": "Azumi Setoda",
+  "city": "Setoda",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A MICHELIN-Key 22-room contemporary ryokan restored from the 1876 Horiuchi merchant estate on Ikuchijima Island along the Shimanami Kaido, Azumi Setoda pairs cedar-fenced hinoki-bath suites and community bathhouse yubune across the street with hyper-local Setouchi dining. Its sunlit citrus-island rhythm peaks in spring and autumn for Shimanami Kaido cycling, while winter celebrates Japan's premier Setoda lemon harvest.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny Seto Inland Sea winter days (2 to 10°C, low rain) celebrate peak Setoda yellow lemon harvest, steaming lemon-scented yubune baths, and tranquil island pacing.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Ikuchijima produces more than half of Japan's domestic lemons, and January marks peak yellow lemon harvest. Guests soak in yubune's steaming lemon-infused community baths across the street before warming Setouchi dinners featuring Hiroshima oysters and citrus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "yubune Lemon-Scented Bath & Sauna",
+          "scope": "on-property",
+          "detail": "Cross the quiet Shiomachi lane in your yukata to soak in the hotel's stylish community sento and sauna."
+        },
+        {
+          "title": "Winter Setouchi Harvest Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Seto Inland Sea seafood, local oysters, and bright Setoda citrus in the restored 1876 dining room."
+        },
+        {
+          "title": "Kosanji Temple & Hill of Hope Winter Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to explore the dazzling white-marble sculpture garden under crisp blue winter skies."
+        }
+      ],
+      "insiderTip": "Take the 30-minute high-speed ferry from Mihara Port (near JR Mihara Shinkansen Station) directly into Setoda Port, just a 1-minute walk from Azumi Setoda."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, dry coastal weather (3 to 11°C, low rain) delivers peak Setoda citrus season (dekopon and lemons), uncrowded Shimanami Kaido bridges, and serene hinoki-bath mornings.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Sweet winter Setoda citrus—including dekopon, hassaku, and fragrant yellow lemons—lines Shiomachi Shopping Street right outside the ryokan's cedar gates.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shiomachi Shopping Street Citrus & Craft Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll directly outside to sample fresh-squeezed citrus, handmade lemon cakes, and artisan roast coffee."
+        },
+        {
+          "title": "Hirayama Ikuo Museum of Art Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes to admire Silk Road paintings by the celebrated Nihonga master born in Setoda."
+        }
+      ],
+      "insiderTip": "Book a two-story 70-sqm Suzumi or Niwa room for extra privacy, heated floors, and a deep fragrant hinoki cypress tub."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sunny spring temperatures (6 to 15°C, moderate rain) launch prime Shimanami Kaido cycling season alongside blooming coastal sakura at Kosanji Temple.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Late March brings blooming cherry trees to Kosanji Temple's ornate pavilions and gentle spring sea breezes ideal for cycling across Tatara Ohashi Bridge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Shimanami Kaido Spring E-Bike Ride",
+          "scope": "concierge-access",
+          "detail": "Pedal across the soaring Tatara Suspension Bridge to neighboring Omishima Island in crisp 15°C sun."
+        },
+        {
+          "title": "Kosanji Temple Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to see vibrant spring blossoms framing colorful temple gates and marble sculptures."
+        }
+      ],
+      "insiderTip": "Reserve half-board dinner when booking and check in before 7:30 PM, as Setoda's local village restaurants close early."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant, sun-drenched spring days (11 to 20°C, moderate rain) deliver peak cherry blossoms across Setoda and Onomichi's Senkoji Park alongside ideal island cycling.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April brings peak sakura along Ikuchijima's coastline and across the strait in Onomichi's hillside Senkoji Park (reachable by a scenic 40-minute ferry from Setoda Port).",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Seto Inland Sea Boat Charter",
+          "scope": "concierge-access",
+          "detail": "Cruise past citrus-terraced islands and hidden coves on a private boat departing Setoda Port."
+        },
+        {
+          "title": "Spring Setouchi Breakfast in the Courtyard",
+          "scope": "on-property",
+          "detail": "Start sunny April mornings with freshly grilled local fish, island rice, and bright citrus."
+        }
+      ],
+      "insiderTip": "Book April stays 4 months ahead—Shimanami Kaido's spring cycling season fills Azumi Setoda's 22 rooms quickly."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy island weather (16 to 24°C, moderate rain) fills Ikuchijima with the intoxicating scent of blooming white lemon blossoms once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "In May, Ikuchijima's hillside citrus orchards burst into fragrant white lemon blossoms, perfuming the entire coastal cycling route around the island.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Lemon-Blossom Orchard Cycling Loop",
+          "scope": "concierge-access",
+          "detail": "Cycle the coastal road around Sunset Beach as fragrant white citrus blossoms scent the sea breeze."
+        },
+        {
+          "title": "Evening Aperitivo & yubune Sauna",
+          "scope": "on-property",
+          "detail": "Unwind after an active cycling day with complimentary stocked minibar drinks and a steamy sento soak."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week) when Shimanami Kaido cycling paths and ferries are packed; mid-to-late May weekdays are heavenly."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season showers and rising humidity (19 to 26°C, high rain) limit cycling, though the Seto Inland Sea's drier microclimate and tranquil yubune baths keep stays restful.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Raindrops glisten across Shiro Miura's restored cedar eaves and quiet courtyard gardens, making June ideal for slow reading, hinoki bathing, and indoor museum visits.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Spa & Hinoki Bath Ritual",
+          "scope": "on-property",
+          "detail": "Book an in-room body treatment followed by a long soak in your private cypress tub."
+        },
+        {
+          "title": "SOIL Setoda Coffee & Cultural Lounge",
+          "scope": "nearby-cultural",
+          "detail": "Walk 1 minute to the waterside sister hub for specialty coffee and Setouchi craft goods."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers the year's best availability for two-story family or group suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense coastal heat and humidity (23 to 31°C, high rain) make midday cycling grueling, favoring early-morning paddles, shaded courtyard lounging, and Setoda Sunset Beach.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Setoda Sunset Beach (10 minutes west) opens for calm Inland Sea swimming and evening sunsets, while Azumi Setoda's kitchen highlights chilled summer octopus (tako) and crisp citrus drinks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Cycling Before Midday Heat",
+          "scope": "concierge-access",
+          "detail": "Pedal the quiet coastal road at 7:00 AM before intense summer UV builds."
+        },
+        {
+          "title": "Setoda Sunset Beach Evening Swim",
+          "scope": "nearby-cultural",
+          "detail": "Cool down in gentle Seto Inland Sea waters as the sun dips behind neighboring islands."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary stocked in-room minibar—packed with chilled Setoda lemon sodas and craft beer—after humid outings."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering temperatures (25 to 32°C, high rain), Obon crowds, and typhoon risk limit daytime cycling, though breezy evening waterfront strolls and summer fireworks add island charm.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Warm summer evenings bring local island festivals and starry skies over Setoda Port, while Azumi's shaded timber verandas stay cool and peaceful.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Setouchi Seafood & Citrus Dinner",
+          "scope": "on-property",
+          "detail": "Savor chilled summer sashimi, Setoda octopus, and crisp Hiroshima white wines."
+        },
+        {
+          "title": "Twilight Kayak or Sunset Beach Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Head to the western shore at dusk when sea breezes cool the island."
+        }
+      ],
+      "insiderTip": "Monitor ferry advisories from Mihara and Onomichi ports 48 hours ahead during August typhoon watches."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (20 to 28°C, high rain) create unpredictable cycling weather, though green Setoda lemons begin arriving late in the month.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Late September brings the fragrant harvest of early green Setoda lemons, adding zesty aroma to Azumi Setoda's cocktails, dinners, and yubune baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Green-Lemon Harvest Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly picked early-season green Setoda lemons paired with autumn Inland Sea fish."
+        },
+        {
+          "title": "Quiet Weekday yubune & Reading Stay",
+          "scope": "on-property",
+          "detail": "Unwind in hushed post-summer tranquility inside the 1876 merchant estate."
+        }
+      ],
+      "insiderTip": "Keep ferry and Shimanami Kaido cycling plans flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny Setouchi autumn days (14 to 23°C, moderate rain) deliver Japan's single best month for cycling the Shimanami Kaido and exploring Setoda's citrus orchards.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Clear, low-humidity 21°C sunshine turns the Seto Inland Sea sparkling blue, making cycling across the suspension bridges and dining on early-autumn seafood and green lemons unforgettable.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Day Shimanami Kaido Bridge Cycling",
+          "scope": "concierge-access",
+          "detail": "Ride across Ikuchijima, Omishima, and Hakatajima in crisp, cloudless October sunshine."
+        },
+        {
+          "title": "Post-Ride yubune Bath & Autumn Feast",
+          "scope": "on-property",
+          "detail": "Soothe cycling legs in the community bathhouse before a celebratory Setouchi harvest dinner."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead—autumn is peak season for Shimanami Kaido cycling and Setouchi luxury travel."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (9 to 18°C, low rain) combine fiery crimson maples at Kosanji Temple with crisp cycling weather and ripening citrus groves.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Kosanji Temple's hillside pavilions blaze with crimson Japanese maples in mid-to-late November just 5 minutes away, while hillside orchards glow with ripening golden mikan and lemons.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kosanji Temple Autumn Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath glowing red maples framing ornate pagodas and white marble sculptures."
+        },
+        {
+          "title": "Onomichi Temple-Walk Ferry Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Take the 40-minute ferry from Setoda Port to explore Onomichi's hillside temples and cat-lined alleys."
+        }
+      ],
+      "insiderTip": "Pair a 2-night stay at Azumi Setoda in November with a 2-night voyage aboard guntû sailing from nearby Onomichi."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry, sunny early-winter days (4 to 13°C, low rain) bring peak winter citrus and oyster season, steaming yubune baths, and serene pre-holiday island charm.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Winter solstice brings yuzu and Setoda lemon bath traditions at yubune across the street, while the dining room celebrates peak winter Hiroshima oysters and Setouchi fish.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Solstice Citrus Bath at yubune",
+          "scope": "on-property",
+          "detail": "Warm up in fragrant citrus-infused bathwater under crisp December skies."
+        },
+        {
+          "title": "Year-End Setouchi Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate winter in the glowing 1876 dining room with local oysters, citrus, and Hiroshima sake."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers peaceful island ambiance and calmer rates before New Year's week sells out."
+    }
+  }
+}

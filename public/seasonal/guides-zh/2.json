@@ -1,0 +1,480 @@
+{
+  "hotelId": 2,
+  "hotelName": "東京皇宮酒店 (Palace Hotel Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "雄踞於丸之內 1-1-1 號無可取代的黃金門牌、正面俯瞰皇居護城河與東御苑，榮獲富比士五星肯定的東京皇宮酒店將都心罕見的私人陽台套房，與 evian SPA TOKYO 及以艾倫・杜卡斯（Alain Ducasse）坐鎮的 Esterre、日本料理「和田倉（Wadakura）」為首的十間餐飲美饌完美融合。其都會庭園節奏於春日賞櫻與金黃秋日銀杏季步入巔峰，乾爽冬空則呈現清朗護城河暖陽，盛夏則較為酷熱。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（2至10°C，降雨偏低）帶來澄澈的皇居護城河視野、和田倉冬季螃蟹與河豚懷石巔峰，以及平緩的年後人潮。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "1 月 2 日咫尺之外的皇居舉行傳統「新年一般參賀」；館內「和田倉」供應備受推崇的冬季自選螃蟹懷石（至 2 月 28 日）與季節河豚料理，門外的丸之內仲通亦閃耀著香檳金冬日燈海。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「和田倉（Wadakura）」冬日螃蟹與河豚懷石",
+          "scope": "on-property",
+          "detail": "須提前 3 天預約，俯瞰枯山水庭園細品松葉蟹、帝王蟹與毛蟹等冬季限定懷石。"
+        },
+        {
+          "title": "evian SPA TOKYO 皇居景觀溫水泳池與桑拿",
+          "scope": "on-property",
+          "detail": "清冽冬日散步歸來後，於陽光灑落、俯瞰皇居護城河的 20 公尺室內泳池暢遊暖身。"
+        },
+        {
+          "title": "Royal Bar 經典手鑿冰球馬丁尼之夜",
+          "scope": "on-property",
+          "detail": "於 1961 年初代酒店傳承至今的桃花心木吧台，啜飲職人手鑿冰球調製的經典馬丁尼。"
+        }
+      ],
+      "insiderTip": "推薦預訂面向皇居御苑的「豪華陽台客房（Deluxe Balcony）」，在乾爽晴朗的冬日清晨俯瞰護城河暖陽。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷晴朗的日子（3至11°C，降雨偏低）享有清幽奢華氛圍、皇居東御苑芬芳早梅，以及冬季美食巔峰。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "護城河對岸的皇居東御苑迎來早梅飄香，館內 The Palace Lounge 推出人氣季節「草莓精選（Strawberry Selections）」下午茶，「和田倉」冬季螃蟹懷石亦於 2 月 28 日進入尾聲。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "皇居東御苑早春賞梅散步",
+          "scope": "nearby-cultural",
+          "detail": "跨過護城河僅需 3 分鐘，在靜謐冬陽下漫步於盛開的紅白梅林之間。"
+        },
+        {
+          "title": "Esterre by Alain Ducasse 冬日法式午宴",
+          "scope": "on-property",
+          "detail": "品嚐以日本冬季風土食材演繹的米其林星級當代法式料理（週一、二公休）。"
+        }
+      ],
+      "insiderTip": "二月房價為全年最平緩的時段之一，亦最容易預約到僅 6 席的「巽（Tatsumi）」天婦羅板前與「鮨 かねさか（Sushi Kanesaka）」。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來三月下旬緊鄰酒店的千鳥淵護城河櫻花盛放。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "三月下旬皇居千鳥淵護城河畔的染井吉野櫻競相綻放，將酒店周邊步道化為東京首屈一指的賞櫻長廊。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "英國維多利亞與亞伯特博物館（V&A）聯手策劃的大型特展，於車程 15 分鐘的國立新美術館展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "千鳥淵晨曦賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點向西北步行 10 分鐘，趕在人潮聚集前捕捉垂櫻映照護城河的絕景。"
+        },
+        {
+          "title": "Grand Kitchen 護城河畔露台朝食",
+          "scope": "on-property",
+          "detail": "於春陽溫暖丸之內水岸步道的清晨，臨水露天享用豐盛早餐。"
+        }
+      ],
+      "insiderTip": "3 月 25 日至 4 月 10 日賞櫻黃金期請務必提前 6 個月訂房，並推薦選擇行政樓層客房享有 19 樓行政酒廊的護城河與天際線視野。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至19°C，降雨適中）呈現櫻花花吹雪飄過皇居護城河的夢幻畫面，亦是陽台用餐的絕佳季節。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初迎來櫻花滿開與漫天粉紅「花吹雪」，皇居乾通亦展開短暫的春季一般公開；Esterre 與和田倉則以春筍與櫻鯛演繹春日旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館盛大展出，致敬傳奇舞台與銀幕天后。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人陽台花見香檳時光",
+          "scope": "on-property",
+          "detail": "於丸之內極為罕見的私人陽台俯瞰花開皇居，優雅舉杯慶賀春光。"
+        },
+        {
+          "title": "三菱一號館美術館與丸之內藝文散步",
+          "scope": "nearby-cultural",
+          "detail": "向南步行 5 分鐘漫步於綠蔭紅磚中庭大道，細賞藝術特展與精品櫥窗。"
+        }
+      ],
+      "insiderTip": "四月訂房確認後，請立即透過禮賓部預訂「鮨 かねさか」與 Esterre by Alain Ducasse 的珍貴席位。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週人潮散去後，展現皇居御苑耀眼的新綠生機。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "璀璨的五月新綠覆蓋皇居林苑，溫和夜晚更讓六樓 Lounge Bar Privé 露天露台的微醺調酒令人難忘。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "森美術館 2027 年度重磅當代藝術特展，位於車程 15 分鐘的六本木之丘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lounge Bar Privé 六樓露台開胃酒",
+          "scope": "on-property",
+          "detail": "俯瞰夜燈映照的皇居樹海與丸之內街景，於露天露台細品季節特調。"
+        },
+        {
+          "title": "皇居護城河 5 公里晨間慢跑",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店正門即可加入東京最具代表性的護城河畔慢跑路線。"
+        }
+      ],
+      "insiderTip": "避開 4 月 29 日至 5 月 5 日黃金週；五月中下旬平日氣候宜人且各餐廳氛圍格外從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季豪雨與攀升濕度（19至26°C，降雨偏高）影響陽台休憩，但地下直通大手町站讓日常通勤全程乾爽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "六月細雨中，皇居東御苑的繡球花與花菖蒲悄然綻放；酒店地下連通道直通大手町站與丸之內商場，免撐傘即可輕鬆移動。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉辦的絕佳雨日文化避雨去處。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "evian SPA TOKYO 煥活水療儀式",
+          "scope": "on-property",
+          "detail": "於六月大雨午後退守館內，體驗阿爾卑斯山靈感水療與臉部護理。"
+        },
+        {
+          "title": "中國飯店「琥珀宮（Amber Palace）」粵式點心午宴",
+          "scope": "on-property",
+          "detail": "於雅致靜謐的餐廳內細品北京烤鴨與手工港式點心，徹底忘卻窗外雨勢。"
+        }
+      ],
+      "insiderTip": "善用酒店 B1F 直通地下連通道，梅雨豪雨期間前往大手町站與東京站皆可全程保持乾爽。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間觀光吃力，最適合館內美饌、美術館與 The Palace Lounge 夜色爵士。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "「和田倉」推出以清流香魚與海鰻（鱧魚）為主的沁涼夏季懷石，七月下旬東京各地夏季煙火季亦正式揭幕。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館享受冷氣開放的當代藝術沉浸體驗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Palace Lounge 每晚現場爵士樂",
+          "scope": "on-property",
+          "detail": "入夜後於氣派大廳酒廊聆賞現場爵士演奏，啜飲客製冰涼調酒消暑。"
+        },
+        {
+          "title": "「巽（Tatsumi）」六席盛夏天婦羅板前",
+          "scope": "on-property",
+          "detail": "於私密板前現嚐輕盈酥脆的夏季海味與時蔬天婦羅。"
+        }
+      ],
+      "insiderTip": "請留意 Esterre by Alain Ducasse 夏季雖放寬男士西裝外套規定，但仍須穿著有領襯衫。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間戶外步行艱辛，酒店本身則化為沁涼自給自足的都會避暑聖殿。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節商務客減少，丸之內林蔭大道格外清幽；館內 Sweets & Deli 亦推出沁涼夏季鮮果帕菲與職人甜點。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於六本木森美術館展出的年度大型當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "19 樓行政酒廊全日高空避暑",
+          "scope": "on-property",
+          "detail": "於午後最酷熱時段留守行政酒廊，享用冰鎮香檳、下午茶與遼闊天際線。"
+        },
+        {
+          "title": "「濠（GO）」鐵板燒和牛晚宴",
+          "scope": "on-property",
+          "detail": "於和田倉專屬鐵板沙龍，細品現場炙烤的頂級日本和牛與冰鎮白酒。"
+        }
+      ],
+      "insiderTip": "皇居御苑散步請務必安排於上午 8:00 前，正午時段則善用計程車或丸之內地下連通道移動。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑未消且適逢颱風降雨高峰（21至28°C，降雨偏高），氣候較不穩定，但秋季美術館特展與秋收菜單已陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月揭開東京各大美術館秋季重磅特展序幕，館內和田倉與 Sweets & Deli 亦搶先推出初秋松茸與香甜栗子佳餚。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "歐洲古典藝術大師特展，於車程 15 分鐘的國立新美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Palace Lounge 招牌栗子蒙布朗與茗茶",
+          "scope": "on-property",
+          "detail": "品嚐酒店享譽東京的傳奇季節限定「Marron Chantilly」栗子鮮奶油蛋糕。"
+        },
+        {
+          "title": "列支敦士登皇室珍藏藝術特展",
+          "scope": "nearby-cultural",
+          "detail": "於九月雨日造訪國立新美術館，細賞歐洲古典繪畫巨作。"
+        }
+      ],
+      "insiderTip": "九月請密切留意颱風預報，鄰近東京站出發的成田特快與新幹線班次於強風豪雨期間可能彈性調整。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）最適合私人陽台用餐、護城河畔漫步與秋季頂級美饌。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "舒爽的 20°C 暖陽重返丸之內，徒步前往銀座與日本橋格外愜意；和田倉迎來松茸巔峰，Esterre 亦端出濃郁秋季法式菜單。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "護城河畔陽台晨曦早餐",
+          "scope": "on-property",
+          "detail": "在清朗十月陽光下，於私人陽台享用客房直送的精緻和式或西式朝食。"
+        },
+        {
+          "title": "Esterre by Alain Ducasse 秋季品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於丸之內優雅氛圍中，細品秋季野菇、野味與法國年份佳釀。"
+        }
+      ],
+      "insiderTip": "十月是東京商務與奢華旅遊最繁忙的月份之一，請務必提前 3 至 4 個月完成訂房。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯丸之內金黃銀杏大道與皇居御苑火紅楓葉。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "緊鄰酒店的行幸通化為耀眼金黃銀杏大道，丸之內彩燈亦於十一月中旬點亮香檳金冬日燈海，皇居乾通則迎來短暫的秋季紅葉一般公開。",
+      "oneTimeEvents": [
+        {
+          "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "丸之內金黃銀杏與香檳金彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店正門即可欣賞金黃銀杏葉在香檳金節慶燈火下閃耀動人。"
+        },
+        {
+          "title": "「鮨 かねさか（Sushi Kanesaka）」深秋板前無菜單",
+          "scope": "on-property",
+          "detail": "細品米其林星級名廚金坂真次團隊操刀的秋季頂級江戶前握壽司。"
+        }
+      ],
+      "insiderTip": "推薦指定高樓層面向皇居的行政套房，將整片皇居林苑轉金染紅的壯闊秋色盡收眼底。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來璀璨丸之內彩燈、節慶美饌與和田倉冬季螃蟹懷石，惟年末人潮較多。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店盛大舉辦「A Tokyo Christmas」節慶季，於 Esterre 與 Grand Kitchen 推出聖誕套餐、Sweets & Deli 呈現限定樹幹蛋糕，和田倉亦自 12 月 1 日起供應冬季自選螃蟹懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Esterre by Alain Ducasse 節慶聖誕晚宴",
+          "scope": "on-property",
+          "detail": "以聖誕與歲末限定法式品鑑套餐優雅歡慶佳節。"
+        },
+        {
+          "title": "丸之內仲通聖誕市集與彩燈漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行 3 分鐘即達香檳金燈火大道，品飲熱紅酒並欣賞精品聖誕櫥窗。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬即可享有完整節慶燈海且房價相對平緩，能避開 12 月 23 日至 31 日的年末高峰價位。"
+    }
+  }
+}

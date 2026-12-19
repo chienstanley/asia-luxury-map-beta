@@ -1,0 +1,356 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ── Hardened Global Primitives ──────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidPropertyId(propId) {
+      return propId is string && propId.size() >= 1 && propId.size() <= 8 && propId.matches('^[0-9]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function parentUserExists(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId));
+    }
+
+    function parentUserExistsAfter(userId) {
+      return existsAfter(/databases/$(database)/documents/users/$(userId));
+    }
+
+    // ── Validation Blueprints (Anti-Update-Gap) ─────────────
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'photoURL', 'pinStyle', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'photoURL', 'pinStyle', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.displayName is string
+        && data.displayName.size() <= 120
+        && data.photoURL is string
+        && data.photoURL.size() <= 500
+        && data.pinStyle is string
+        && data.pinStyle.size() <= 16
+        && (data.pinStyle == 'pushpin' || data.pinStyle == 'seal')
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStayRecord(data, userId, propertyId) {
+      return data.keys().hasAll(['uid', 'propertyId', 'rating', 'stayDate', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'propertyId', 'rating', 'stayDate', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.propertyId is int
+        && data.propertyId >= 1
+        && data.propertyId <= 999999
+        && string(data.propertyId) == propertyId
+        && data.rating is int
+        && data.rating >= 0
+        && data.rating <= 5
+        && data.stayDate is string
+        && data.stayDate.size() == 7
+        && data.stayDate.matches('^[0-9]{4}-[0-9]{2}$')
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidShortlistItem(data, userId, propertyId) {
+      return data.keys().hasAll(['uid', 'propertyId', 'createdAt'])
+        && data.keys().hasOnly(['uid', 'propertyId', 'createdAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.propertyId is int
+        && data.propertyId >= 1
+        && data.propertyId <= 999999
+        && string(data.propertyId) == propertyId
+        && data.createdAt is timestamp;
+    }
+
+    function isValidBaseHotelRecord(data, userId, propertyId) {
+      return data.keys().hasAll(['uid', 'propertyId', 'active', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'propertyId', 'active', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.propertyId is int
+        && data.propertyId >= 1
+        && data.propertyId <= 9999
+        && string(data.propertyId) == propertyId
+        && data.active is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidBookingStatusRecord(data, userId, propertyId) {
+      return data.keys().hasAll(['uid', 'propertyId', 'status', 'bookingDate', 'mealPeriod', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'propertyId', 'status', 'bookingDate', 'mealPeriod', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.propertyId is int
+        && data.propertyId >= 10001
+        && data.propertyId <= 999999
+        && string(data.propertyId) == propertyId
+        && data.status is string
+        && data.status.size() <= 16
+        && (data.status == 'saved' || data.status == 'requested' || data.status == 'booked')
+        && data.bookingDate is string
+        && data.bookingDate.size() <= 10
+        && data.bookingDate.matches('^(|[0-9]{4}-[0-9]{2}-[0-9]{2})$')
+        && data.mealPeriod is string
+        && data.mealPeriod.size() <= 16
+        && (data.mealPeriod == '' || data.mealPeriod == 'breakfast' || data.mealPeriod == 'lunch' || data.mealPeriod == 'afternoon' || data.mealPeriod == 'dinner')
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // ── /users/{userId} — Private Traveler Profile ──────────
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isSignedIn()
+        && isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && isOwner(userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isSignedIn()
+        && isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && isOwner(userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action: Update map pin style preference
+          incoming().diff(existing()).affectedKeys().hasOnly(['pinStyle', 'updatedAt'])
+          ||
+          // Action: Refresh Google profile metadata
+          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'updatedAt'])
+          ||
+          // Action: Refresh profile and preference together
+          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'pinStyle', 'updatedAt'])
+        );
+
+      allow delete: if isSignedIn() && isValidId(userId) && isOwner(userId);
+
+      // ── /users/{userId}/stays/{propertyId} ────────────────
+      match /stays/{propertyId} {
+        allow get: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && (resource == null || existing().uid == request.auth.uid)
+          && parentUserExists(userId);
+
+        allow list: if isSignedIn()
+          && isValidId(userId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+
+        allow create: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidStayRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && (parentUserExists(userId) || parentUserExistsAfter(userId));
+
+        allow update: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidStayRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().uid == existing().uid
+          && incoming().propertyId == existing().propertyId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            // Action: Update optional star rating
+            incoming().diff(existing()).affectedKeys().hasOnly(['rating', 'updatedAt'])
+            ||
+            // Action: Update rating and stay month
+            incoming().diff(existing()).affectedKeys().hasOnly(['rating', 'stayDate', 'updatedAt'])
+          )
+          && parentUserExists(userId);
+
+        allow delete: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+      }
+
+      // ── /users/{userId}/shortlist/{propertyId} ────────────
+      match /shortlist/{propertyId} {
+        allow get: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && (resource == null || existing().uid == request.auth.uid)
+          && parentUserExists(userId);
+
+        allow list: if isSignedIn()
+          && isValidId(userId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+
+        allow create: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidShortlistItem(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().createdAt == request.time
+          && (parentUserExists(userId) || parentUserExistsAfter(userId));
+
+        allow update: if false;
+
+        allow delete: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+      }
+
+      // ── /users/{userId}/baseHotels/{propertyId} ───────────
+      match /baseHotels/{propertyId} {
+        allow get: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && (resource == null || existing().uid == request.auth.uid)
+          && parentUserExists(userId);
+
+        allow list: if isSignedIn()
+          && isValidId(userId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+
+        allow create: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidBaseHotelRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && (parentUserExists(userId) || parentUserExistsAfter(userId));
+
+        allow update: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidBaseHotelRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().uid == existing().uid
+          && incoming().propertyId == existing().propertyId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            // Action: Toggle active base hotel anchor
+            incoming().diff(existing()).affectedKeys().hasOnly(['active', 'updatedAt'])
+          )
+          && parentUserExists(userId);
+
+        allow delete: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+      }
+
+      // ── /users/{userId}/bookings/{propertyId} ─────────────
+      match /bookings/{propertyId} {
+        allow get: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && (resource == null || existing().uid == request.auth.uid)
+          && parentUserExists(userId);
+
+        allow list: if isSignedIn()
+          && isValidId(userId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+
+        allow create: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidBookingStatusRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && (parentUserExists(userId) || parentUserExistsAfter(userId));
+
+        allow update: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isValidBookingStatusRecord(incoming(), userId, propertyId)
+          && isOwner(userId)
+          && incoming().uid == existing().uid
+          && incoming().propertyId == existing().propertyId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            // Action: Update reservation status only
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+            ||
+            // Action: Update optional target date and/or meal period
+            incoming().diff(existing()).affectedKeys().hasOnly(['bookingDate', 'mealPeriod', 'updatedAt'])
+            ||
+            // Action: Update reservation status alongside target date/meal
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'bookingDate', 'mealPeriod', 'updatedAt'])
+          )
+          && parentUserExists(userId);
+
+        allow delete: if isSignedIn()
+          && isValidId(userId)
+          && isValidPropertyId(propertyId)
+          && isOwner(userId)
+          && existing().uid == request.auth.uid
+          && parentUserExists(userId);
+      }
+    }
+  }
+}

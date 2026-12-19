@@ -1,0 +1,417 @@
+{
+  "hotelId": 242,
+  "hotelName": "Bettei Senjuan",
+  "city": "Minakami",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A Relais & Châteaux 18-room mountain ryokan set in a lush valley facing Mount Tanigawa in Minakami, Bettei Senjuan pairs a private open-air onsen bath in every room with a binchotan-charcoal sauna, garden reading room, and refined kaiseki by Chef Mitsuhiro Tomioka. Its snowy mountain rhythm shines in crisp winter and fiery autumn foliage, while humid summer rains bring leeches and dense valley mist.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy, crisp mountain snow (-5 to 3°C, high snow) delivers quintessential snow-viewing open-air onsen soaking, powder skiing near Mount Tanigawa, and rich winter kaiseki.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Deep snow blankets the garden and Mount Tanigawa's steep peaks while steaming thermal water fills every room's private open-air bath. Chef Mitsuhiro Tomioka serves winter kaiseki featuring mountain game, river fish, and warm broths, followed by evening sake/whisky in the lounge and late-night room snacks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Viewing Private Open-Air Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soak in hot natural spring water right inside your suite while fresh snow falls across the mountain view."
+        },
+        {
+          "title": "Binchotan Sauna & Cold-Plunge Circuit",
+          "scope": "on-property",
+          "detail": "Experience the renovated dry sauna lined with heat-retaining binchotan charcoal followed by a cold plunge."
+        },
+        {
+          "title": "Mount Tanigawa Winter Ropeway & Snow Sports",
+          "scope": "nearby-cultural",
+          "detail": "Head minutes up the valley for crisp alpine views and winter skiing or snowboarding."
+        }
+      ],
+      "insiderTip": "Take the Joetsu Shinkansen from Tokyo to Jomo-Kogen Station and use the ryokan's complimentary shuttle (advance reservation required) rather than driving snowy mountain roads in winter."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Deep midwinter snow (-5 to 4°C, high snow) creates a hushed, dramatic alpine cocoon ideal for private-room kaiseki, binchotan sauna sessions, and uncrowded soaking.",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 4,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "February brings Minakami's heaviest snowfalls, turning the curved glass corridor and garden into a tranquil white landscape. Guests enjoy private-room dining, seasonal textile motifs, and steaming late-night onsen baths.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Dining Room Winter Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor Chef Tomioka's multi-course winter menu in an intimate private dining room overlooking the snowy garden."
+        },
+        {
+          "title": "Garden Reading Room Coffee & Snow View",
+          "scope": "on-property",
+          "detail": "Relax in the tree-framed reading room with freshly brewed coffee looking out at snow-draped peaks."
+        }
+      ],
+      "insiderTip": "Book a Special Room (SP) or Japanese-style Room with Terrace (B) overlooking the Tanigawa River and mountain ridge."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Lingering snow and early spring thaw (-1 to 9°C, moderate rain) offer crisp Mount Tanigawa views and calm crowds, though melting snow limits garden trails.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Snow remains along the mountain slopes and garden edges in March while early spring sansai (wild mountain vegetables) begin enriching the kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Clear-Sky Lobby View of Mount Tanigawa",
+          "scope": "on-property",
+          "detail": "Admire snow-streaked mountain peaks from the tranquil lobby and curved glass gallery."
+        },
+        {
+          "title": "Private Onsen & Kudzu/Mochi Welcome",
+          "scope": "on-property",
+          "detail": "Unwind with seasonal kudzu starch soup, local sweets, and long hot spring soaks."
+        }
+      ],
+      "insiderTip": "Note that the public bath rotates men's and women's hours before and after dinner—check the schedule upon arrival."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring air (4 to 15°C, moderate rain) brings late-blooming mountain cherry blossoms and fresh garden shoots, though higher peaks retain patches of snow.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Cherry trees bloom in lower Minakami and along the river valley in mid-to-late April while the garden awakens with fresh shoots and seasonal spring kaiseki.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Sansai Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged spring mountain vegetables and local fish crafted with delicate seasoning."
+        },
+        {
+          "title": "Garden Terrace Afternoon Refreshments",
+          "scope": "on-property",
+          "detail": "Enjoy drinks and seasonal fruits on the Garden Terrace (1:00–4:00 PM) as spring sun warms the valley."
+        }
+      ],
+      "insiderTip": "Pack light layers—even in April, mountain evenings in Tanigawa cool rapidly after sunset."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lush emerald greenery and pleasant temperatures (9 to 21°C, moderate rain) open the riverside meditation deck and garden hammocks once Golden Week clears.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Snow-free May lets guests use the stream-side yoga/meditation spot, garden hammocks, and walking trails surrounded by vibrant green maples and mountain air.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Stream-Side Meditation & Garden Stroll",
+          "scope": "on-property",
+          "detail": "Stretch beside the clear mountain stream and relax in the snow-free garden during mild May afternoons."
+        },
+        {
+          "title": "Mount Tanigawa Ropeway Spring Panorama",
+          "scope": "nearby-cultural",
+          "detail": "Take a short ride up the valley for crisp spring views over Gunma's mountain ridges."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer tranquil ryokan pacing."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (14 to 24°C, high rain) obscure mountain views and dampen garden paths, favoring indoor soaking and reading.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Raindrops shimmer across the curved glass corridor and deep-green courtyard maples, creating a quiet indoor rhythm for private-bath soaking and reading.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Suite Bath & Reading Room",
+          "scope": "on-property",
+          "detail": "Spend rainy June afternoons soaking privately and reading in the quiet woodland library."
+        },
+        {
+          "title": "Seasonal Kaiseki & Curated Sake",
+          "scope": "on-property",
+          "detail": "Enjoy delicate summer-transition dishes and local Gunma sake in your private dining space."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy makes securing last-minute weekend suites much easier."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Humid valley afternoons and summer rain (18 to 28°C, high rain) bring forest insects and garden leeches in damp grass, though river rafting is popular nearby.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Summer kaiseki features local river fish (ayu) and summer vegetables, while Minakami's Tone River draws outdoor adventurers for rafting and canyoning.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tone River Summer Rafting Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Cool off on Minakami's famed river rapids before returning to your private bath."
+        },
+        {
+          "title": "Summer Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Savor chilled seasonal courses and crisp local drinks in cool indoor comfort."
+        }
+      ],
+      "insiderTip": "Watch for mountain leeches on damp summer grass and footwear—stick to paved paths or stay indoors at dusk."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, humid days (19 to 29°C, high rain), summer insects, and holiday traffic limit outdoor comfort, though shaded suites and evening baths stay relaxing.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Evening mountain breezes cool the valley after sunset, making late-night open-air soaking and lounge drinks refreshing after warm days.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Open-Air Bath & Lounge Drinks",
+          "scope": "on-property",
+          "detail": "Unwind after dusk when mountain air cools the valley and cicadas quiet down."
+        },
+        {
+          "title": "Private Room Summer Breakfast",
+          "scope": "on-property",
+          "detail": "Enjoy a leisurely morning meal in cool comfort before midday sun peaks."
+        }
+      ],
+      "insiderTip": "Book August Obon dates well ahead and keep veranda doors closed at dusk to keep insects out."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak typhoon season brings heavy rain risk (15 to 24°C, high rain), though early autumn mushrooms and cooler nights begin arriving late in the month.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Late September brings cooler mountain nights and the first autumn mushrooms and chestnuts onto Chef Tomioka's evolving kaiseki menu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Taste the transition toward wild mushrooms and autumn harvest delicacies."
+        },
+        {
+          "title": "Quiet Weekday Onsen & Spa Stay",
+          "scope": "on-property",
+          "detail": "Enjoy uncrowded bathing and peaceful valley views between passing rain bands."
+        }
+      ],
+      "insiderTip": "Monitor typhoon advisories 48 hours ahead and keep Joetsu Shinkansen connections flexible."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (9 to 18°C, moderate rain) ignite Mount Tanigawa, Ichinokurasawa, and the valley in vivid crimson-and-gold foliage.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is Minakami's prime foliage window: fiery red and gold mountain leaves sweep down Mount Tanigawa's steep slopes while kaiseki celebrates peak autumn mushrooms and game.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Tanigawa Autumn Foliage Ropeway",
+          "scope": "nearby-cultural",
+          "detail": "Ride above vibrant red-and-gold mountain slopes in crisp October air."
+        },
+        {
+          "title": "Autumn Foliage Kaiseki & Sake Pairing",
+          "scope": "on-property",
+          "detail": "Savor peak autumn delicacies in a private room overlooking the colorful valley."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead and travel midweek to avoid weekend mountain traffic."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, crisp autumn days (3 to 13°C, low rain) paint the ryokan's own maple courtyard and surrounding valley in blazing crimson and gold alongside steaming baths.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 13,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The ryokan's garden maples glow vivid red while snow often dusts Mount Tanigawa's high summit—creating the classic 'red leaves and snow-capped peaks' autumn-to-winter contrast.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Courtyard Maple & Snow-Peak Viewing",
+          "scope": "on-property",
+          "detail": "Admire blazing autumn maples in the garden framed by early snow on Mount Tanigawa."
+        },
+        {
+          "title": "Binchotan Sauna & Evening Onsen Soak",
+          "scope": "on-property",
+          "detail": "Warm up in the charcoal sauna and open-air bath as crisp November night air settles in."
+        }
+      ],
+      "insiderTip": "Book mid-to-late November stays 4 to 6 months ahead for peak courtyard maple color."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, snowy early-winter days (-2 to 6°C, low rain) bring festive winter kaiseki, steaming private open-air baths, and early ski conditions before New Year's week.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fresh December snow dusts the valley and surrounding ski areas while Chef Tomioka serves winter kaiseki, warm sake, and late-night snacks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Winter Snow Onsen & Kaiseki",
+          "scope": "on-property",
+          "detail": "Soak in steaming spring water as early winter snow falls across the mountain valley."
+        },
+        {
+          "title": "Festive Year-End Dining & Lounge Drinks",
+          "scope": "on-property",
+          "detail": "Celebrate December with seasonal winter courses and Japanese whisky in the lounge."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers peaceful winter ambiance and calmer rates before December 28–January 3 holiday pricing."
+    }
+  }
+}

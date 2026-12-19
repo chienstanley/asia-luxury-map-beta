@@ -1,0 +1,464 @@
+{
+  "hotelId": 77,
+  "hotelName": "沖繩海麗客蘭尼度假村 (Halekulani Okinawa)",
+  "city": "恩納",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐落於沖繩海岸國定公園內恩納村約1.7公里海岸線旁，富比士五星殊榮的沖繩海麗客蘭尼度假村（Halekulani Okinawa）集結五座泳池、四間特色餐廳與海麗客蘭尼水療中心（SpaHalekulani）天然溫泉。度假節奏在溫暖清爽的春秋兩季最為迷人，冬季則以日本最早綻放的櫻花與座頭鯨賞鯨行程為亮點，惟戶外泳池與海灘於冬季暫停開放。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和的亞熱帶冬日（14～19°C、適度降雨）帶來日本最早櫻花與賞鯨體驗，但所有戶外泳池與海灘皆關閉。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "四座戶外泳池與飯店海灘於冬季維持關閉，焦點轉向全年開放的海麗客蘭尼水療中心室內泳池與天然溫泉浴池；沖繩北部綻放深粉紅寒緋櫻，座頭鯨亦洄游至鄰近慶良間海域。",
+      "oneTimeEvents": [
+        {
+          "title": "本部八重岳櫻花祭 (Motobu Yaedake Cherry Blossom Festival)",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-31",
+          "note": "距飯店車程約45分鐘北上的八重岳有7,000株早開深粉紅櫻花盛放。"
+        },
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "距飯店車程約30分鐘南下的體驗王國村（Murasaki Mura）點亮3,000盞中華與琉球燈籠。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "海麗客蘭尼水療中心室內泳池與天然溫泉",
+          "scope": "on-property",
+          "detail": "於全年溫熱的室內泳池暢遊並浸泡天然溫泉浴池（晚間7:00後限16歲以上成人）。"
+        },
+        {
+          "title": "SHIROUX 創意沖繩義式晚宴",
+          "scope": "on-property",
+          "detail": "品味主廚坂本健將京都細膩美學與沖繩食材相融的冬季品嚐套餐。"
+        },
+        {
+          "title": "沖繩北部賞鯨包船行程",
+          "scope": "concierge-access",
+          "detail": "自鄰近本部或北谷搭船出海，尋找躍出水面的座頭鯨。"
+        }
+      ],
+      "insiderTip": "由於戶外泳池與海灘至春天才開放，建議挑選附設溫熱私人泳池與天然溫泉的懸崖別墅（Cliff Villa）。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽微風的天候（14～20°C、適度降雨）恰逢賞鯨旺季與今歸仁城櫻花，但戶外泳池與海灘仍關閉。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "二月二十八日前戶外泳池與飯店海灘維持關閉，世界遺產今歸仁城跡則有夜間點燈冬櫻綻放，近海座頭鯨目擊率亦處於高峰。",
+      "oneTimeEvents": [
+        {
+          "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-07",
+          "note": "距飯店車程約50分鐘北上的今歸仁城石垣旁有夜間點燈寒緋櫻。"
+        },
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "於讀谷傳統琉球村落建築間進行晚間燈籠散步。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "AOMI 日式懷石與沖繩風味晚宴",
+          "scope": "on-property",
+          "detail": "以日本各地冬旬海味搭配新鮮沖繩食材與泡盛佐餐。"
+        },
+        {
+          "title": "今歸仁城賞櫻與沖繩美麗海水族館行程",
+          "scope": "nearby-cultural",
+          "detail": "將盛開城跡櫻花與清晨人潮較少的沖繩美麗海水族館行程串聯。"
+        }
+      ],
+      "insiderTip": "冬季建議優先選擇落日翼（Sunset Wing）客房，可享無遮蔽東海夕照並就近前往夕陽酒吧 Spectra。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "氣溫漸暖（16～21°C、適度降雨），標誌性的蘭花池（Orchid Pool）於三月一日重新開放，但海灘與其餘戶外泳池至四月才開放。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "馬賽克磁磚蘭花池於三月一日重啟（9:00～17:00），靜謐池、兒童池、海景露台池與海灘則至四月一日才開放；近海仍有季末座頭鯨停留。",
+      "oneTimeEvents": [
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "鄰近讀谷3,000盞燈籠晚間祭典最後一個月。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "重啟蘭花池畔悠閒時光",
+          "scope": "on-property",
+          "detail": "在較少暑期人潮的氛圍中，於俯瞰東海的溫熱蘭花池畔放鬆。"
+        },
+        {
+          "title": "KINGDOM 牛排與葡萄酒晚宴",
+          "scope": "on-property",
+          "detail": "以沖繩與日本精選牛排搭配世界各地珍釀。"
+        }
+      ],
+      "insiderTip": "若希望兼顧溫和春陽、蘭花池體驗並避開四月海灘開放後的房價調漲，可考慮三月下旬入住。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～24°C溫暖晴日迎來四月一日海灘、池畔小屋與五座泳池全面開放，是五月梅雨前的理想時節。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "四月一日正式開放天然珊瑚礁海灘、池畔小屋、靜謐池、兒童池與落日翼海景露台池；清澈春水適合自沙灘下水浮潛欣賞小丑魚與蝶魚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海景露台池夕陽池畔小屋",
+          "scope": "on-property",
+          "detail": "預約落日翼池畔小屋，看著金黃暮色融入東海。"
+        },
+        {
+          "title": "飯店前珊瑚礁浮潛",
+          "scope": "on-property",
+          "detail": "自新開放的度假村海灘直接下水，近距離觀察熱帶珊瑚魚群。"
+        }
+      ],
+      "insiderTip": "四月起池畔小屋建議至少提前兩週預約，尤其是僅限成人使用的靜謐池池畔小屋。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "22～27°C溫暖海灘天氣在五月初表現亮眼，惟沖繩梅雨約自月中旬起報到，海岸綠意盎然且海溫宜人。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "沖繩梅雨通常較日本本州提早約一個月於五月中旬展開，呈現陣雨與晴空交錯的天氣；House Without A Key 晚間則有現場沖繩音樂演出。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "House Without A Key 現場音樂晚宴",
+          "scope": "on-property",
+          "detail": "在現場島嶼音樂陪伴下，享用全天候熱帶與沖繩經典美饌。"
+        },
+        {
+          "title": "萬座毛海岸行程",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約15分鐘，走訪俯瞰碧藍海面的珊瑚石灰岩海岬斷崖。"
+        }
+      ],
+      "insiderTip": "若想在五月中旬梅雨陣雨前擁有較乾燥的海灘天氣，建議安排五月初（避開五月一日至五日黃金週高峰）。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～30°C高溫潮濕天候在六月中旬至下旬梅雨結束後迎來明亮夏陽，且人潮較七月高峰平穩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "beach-weather",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月二十日前後梅雨退散，天空轉為湛藍並延長夏季泳池開放時段（8:00～19:00），沖繩香甜夏芒果與鳳梨亦進入盛產季。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "成人專屬靜謐池午後時光",
+          "scope": "on-property",
+          "detail": "在俯瞰平靜六月海面的泳池畔池畔吧享用熱帶調酒。"
+        },
+        {
+          "title": "讀谷燒窯場村落 (Yachimun no Sato)",
+          "scope": "nearby-cultural",
+          "detail": "往南車程約30分鐘，走訪傳統登窯與陶藝工坊。"
+        }
+      ],
+      "insiderTip": "建議鎖定六月最後一週入住，可享梅雨後晴空且房價較七、八月更具彈性。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "27～32°C強烈熱帶暑氣、暑假家庭人潮與初期颱風風險，使七月熱鬧但天候變數較大。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "漫長夏日帶來約28°C溫暖海溫與豐富水上活動，但紫外線強烈且偶有颱風外圍雲系，需保留行程彈性。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晨間立式划槳 (SUP)",
+          "scope": "on-property",
+          "detail": "趁正午熱帶高溫前，於平靜晨間潟湖划行。"
+        },
+        {
+          "title": "夕陽酒吧 Spectra 手工調酒",
+          "scope": "on-property",
+          "detail": "於傍晚海風中以沖繩植物系調酒送走海平線夕陽。"
+        }
+      ],
+      "insiderTip": "七月暑假期間餐廳訂房熱門，確認客房後請盡快預約 SHIROUX 與 AOMI 晚餐。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "颱風旺季、悶熱濕度（27～32°C、高降雨）與盂蘭盆節人潮，帶來較高的航班延誤與泳池暫停風險。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "沖繩熱鬧的太鼓祭典季於八月下旬舊盂蘭盆節後迎來高潮，雖伴隨夏日高溫與颱風風險，島嶼夜色仍洋溢節慶活力。",
+      "oneTimeEvents": [
+        {
+          "title": "全島太鼓祭 (All-Okinawa Eisa Festival)",
+          "startDate": "2027-08-27",
+          "endDate": "2027-08-29",
+          "note": "於距飯店車程約40分鐘南下的沖繩市舉行，是沖繩代表性太鼓與舞蹈祭典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "全島太鼓祭行程",
+          "scope": "nearby-cultural",
+          "detail": "八月二十七日至二十九日感受震撼的島嶼太鼓鼓聲與傳統舞蹈。"
+        },
+        {
+          "title": "蘭花池晨泳",
+          "scope": "on-property",
+          "detail": "把握8:00開池時段，避開午後家庭人潮與烈日。"
+        }
+      ],
+      "insiderTip": "八月建議備妥完整旅遊不便險，颱風有時會使那霸機場航班暫停24至48小時。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "26～31°C溫暖海溫與較少人潮，惟颱風頻率高，可能使海灘與戶外泳池因天候臨時關閉。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨勢間歇時可見迷人晚夏夕照與溫暖海泳，泳池氛圍亦較八月清幽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海麗客蘭尼水療中心特色沖繩療程",
+          "scope": "on-property",
+          "detail": "熱帶陣雨時於室內運用在地月桃與海鹽進行舒緩護理。"
+        },
+        {
+          "title": "落日翼尊榮海景房休憩",
+          "scope": "on-property",
+          "detail": "在安靜的九月傍晚欣賞開闊陽台海景與落日翼貴賓廳禮遇。"
+        }
+      ],
+      "insiderTip": "若遇天候不佳需留在館內，可考慮預訂附設貴賓廳禮遇的房型，享早餐、下午茶與晚間飲品。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～28°C溫和晴日、宜人海溫與漸減的颱風風險，讓十月成為海灘度假的出色月份。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五座泳池、池畔小屋與海灘至十月三十一日皆全面開放，秋陽柔和不炙熱；那霸市中心十月中旬亦舉行傳統大拔河祭典。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日海灘與珊瑚礁浮潛",
+          "scope": "on-property",
+          "detail": "在約26°C海水中舒適暢遊，少了盛夏酷熱與高峰人潮。"
+        },
+        {
+          "title": "SHIROUX 秋季品嚐套餐",
+          "scope": "on-property",
+          "detail": "於招牌餐廳將秋季日式旬味與沖繩海產相結合。"
+        }
+      ],
+      "insiderTip": "十月是體驗海景露台池、兒童池與池畔小屋的最後一個完整月份，十一月起將逐步進入季節性調整。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "20～25°C乾爽舒適的氣溫帶來清幽海濱放鬆，蘭花池、靜謐池與海灘至十一月三十日皆維持開放。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 25,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "海灘、蘭花池與靜謐池開放至十一月三十日（兒童池與海景露台池則於十一月一日關閉），微風吹拂下海岸散步與戶外用餐皆十分自在。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "靜謐池與海灘最後一月悠閒時光",
+          "scope": "on-property",
+          "detail": "十二月一日冬季關閉前，於成人專屬靜謐池享受柔和秋陽。"
+        },
+        {
+          "title": "首里城復興祭行程",
+          "scope": "nearby-cultural",
+          "detail": "十一月初前往那霸見證傳統琉球王室儀仗巡遊。"
+        }
+      ],
+      "insiderTip": "十一月中旬兼具較平穩房價、乾爽晴空與海灘開放優勢。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～21°C溫和清冽的冬日提供節慶餐飲與室內溫泉泡湯，但所有戶外泳池與海灘已關閉。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 21,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "seasonal-closure"
+      ],
+      "seasonalHighlights": "所有戶外泳池與海灘於十二月一日關閉進入冬休；度假村於海濱庭園點亮節慶燈飾，鄰近讀谷亦展開琉球燈籠祭。",
+      "oneTimeEvents": [
+        {
+          "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "note": "距飯店車程約30分鐘南下的讀谷體驗王國村點亮3,000盞手工燈籠。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "KINGDOM 或 SHIROUX 節慶晚宴",
+          "scope": "on-property",
+          "detail": "以季節品嚐套餐與精選酒款歡慶冬日假期。"
+        },
+        {
+          "title": "海麗客蘭尼水療中心溫泉與室內泳池",
+          "scope": "on-property",
+          "detail": "於清幽十二月夜晚在天然溫泉浴池與溫熱室內泳池放鬆。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬氛圍安靜且餐飲較易預約，適合避開跨年假期人潮。"
+    }
+  }
+}

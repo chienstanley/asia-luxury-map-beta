@@ -1,0 +1,459 @@
+{
+  "hotelId": 109,
+  "hotelName": "Fuji Speedway Hotel",
+  "city": "Fuji",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "A motorsport-meets-luxury Unbound Collection by Hyatt sanctuary perched directly beside Fuji Speedway's final corner in Oyama, Fuji Speedway Hotel pairs 120 circuit- or Mt. Fuji-facing rooms and private-garage villas with the on-site Fuji Motorsports Museum, Omika Wellness & Spa's natural onsen, TROFEO Italian, Robata OYAMA, and BAR 4563. Dry winter and late autumn deliver razor-sharp Mt. Fuji views, while major 2027 international races electrify spring and autumn weekends.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (-3 to 7°C, low rain) deliver the year's clearest snow-capped Mt. Fuji views from the natural onsen and balconies alongside the final month of the Fuji F1 50th Anniversary Exhibition.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "The Fuji Motorsports Museum inside the hotel concludes its special 'Fuji F1 50th Anniversary Exhibition' on January 31, 2027. Dry winter skies reveal an unobstructed, snow-blanketed Mt. Fuji directly from Mt. Fuji View balconies and Omika Wellness & Spa's outdoor onsen.",
+      "oneTimeEvents": [
+        {
+          "title": "Fuji F1 50th Anniversary Exhibition",
+          "startDate": "2026-10-01",
+          "endDate": "2027-01-31",
+          "note": "On-property exhibition inside Fuji Motorsports Museum celebrating 50 years of Formula 1 at Fuji."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Fuji Motorsports Museum & F1 50th Anniversary",
+          "scope": "on-property",
+          "detail": "Explore 40+ historic race cars on the 1st and 2nd floors with complimentary staying-guest admission."
+        },
+        {
+          "title": "Omika Wellness & Spa Mt. Fuji View Onsen",
+          "scope": "on-property",
+          "detail": "Soak in natural Fuji-Oyama hot spring water facing a crystal-clear, snow-crowned Mt. Fuji."
+        },
+        {
+          "title": "Late-Night Craft Cocktails at BAR 4563",
+          "scope": "on-property",
+          "detail": "Sip motorsport-themed cocktails surrounded by vintage car models and glowing circuit memorabilia."
+        }
+      ],
+      "insiderTip": "Choose a Mt. Fuji View room in winter for guaranteed iconic vistas, or a Circuit View room if you want to watch winter track-day sports cars roar past."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (-2 to 8°C, low rain) maintain peak Mt. Fuji clarity, uncrowded onsen soaking, and thrilling indoor racing-simulator sessions without race-weekend crowds.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Crystal-clear February mornings frame Mt. Fuji at its snowiest, while Robata OYAMA serves charcoal-grilled Shizuoka winter seafood and Fuji-foothill Wagyu.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Full-Motion Racing Simulator Session",
+          "scope": "on-property",
+          "detail": "Test your lap times around virtual Fuji Speedway inside Omika Wellness & Spa's professional simulator."
+        },
+        {
+          "title": "Charcoal-Grilled Dinner at Robata OYAMA",
+          "scope": "on-property",
+          "detail": "Watch chefs grill winter Suruga Bay fish and local vegetables over glowing binchotan."
+        }
+      ],
+      "insiderTip": "Book a Villa with a private show-garage if driving a sports car—you can park your vehicle behind glass right beside your living room."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp mornings and mild afternoons (1 to 12°C, moderate rain) maintain strong Mt. Fuji visibility and launch spring track-day season and monthly Cars & Coffee Fuji meets.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Spring sunshine warms the circuit for weekend track days and Cars & Coffee Fuji gatherings, while TROFEO Lounge debuts seasonal spring afternoon tea overlooking the foothills.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "TROFEO Italian Spring Lunch & Wine",
+          "scope": "on-property",
+          "detail": "Savor Shizuoka-sourced Italian dishes in the sunlit 3rd-floor dining room."
+        },
+        {
+          "title": "Gotemba Premium Outlets Excursion",
+          "scope": "nearby-cultural",
+          "detail": "Drive 15 minutes south to browse Japan's largest luxury outlet center framed by snow-capped Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Reserve a Toyota GR performance test-drive experience through the concierge to take a sports car onto nearby mountain roads."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring days (6 to 17°C, moderate rain) feature the spectacular Mt Fuji Fireworks vs Speedway drift-and-fireworks festival on April 3, 2027 alongside blooming foothills sakura.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "On Saturday, April 3, 2027, Fuji Speedway hosts 'Mt Fuji Fireworks vs Speedway,' pairing Formula Drift Japan with four of Japan's top fireworks masters right outside the hotel.",
+      "oneTimeEvents": [
+        {
+          "title": "Mt Fuji Fireworks vs Speedway 2027",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-03",
+          "note": "Formula Drift Japan and massive fireworks show on the adjacent Fuji Speedway home straight."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mt Fuji Fireworks vs Speedway Evening",
+          "scope": "nearby-cultural",
+          "detail": "Watch professional drifting and 60 cm fireworks light up the circuit sky on April 3, 2027."
+        },
+        {
+          "title": "Oyama & Gotemba Sakura Drive",
+          "scope": "nearby-cultural",
+          "detail": "Cruise scenic foothill roads lined with blooming spring cherry trees framing Mt. Fuji."
+        }
+      ],
+      "insiderTip": "Book April 3, 2027 rooms immediately if attending the fireworks-and-drift festival, as Circuit View balconies sell out months ahead."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Warm, pleasant spring days (11 to 21°C, moderate rain) host the electric SUPER GT Golden Week Special on May 3–4, 2027, followed by tranquil green-season weekdays.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fuji Speedway roars to life on May 3–4, 2027 for Round 2 of the SUPER GT Series (Fuji GT 3 Hours Race GW Special), while mid-to-late May returns to calm, verdant foothill serenity.",
+      "oneTimeEvents": [
+        {
+          "title": "2027 SUPER GT Round 2: Fuji GT 3 Hours Race",
+          "startDate": "2027-05-03",
+          "endDate": "2027-05-04",
+          "note": "Japan's premier grand-touring championship race right outside the hotel during Golden Week."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SUPER GT Balcony & Grandstand Viewing",
+          "scope": "on-property",
+          "detail": "Watch GT500 and GT300 race cars battle through the final corner on May 3–4, 2027."
+        },
+        {
+          "title": "Omika Wellness & Spa Indoor Pool & Onsen",
+          "scope": "on-property",
+          "detail": "Swim in the 20-meter indoor pool and soak in natural thermal water surrounded by lush May greenery."
+        }
+      ],
+      "insiderTip": "Avoid May 3–4 unless you are attending SUPER GT (expect race-engine noise and peak rates); target mid-May for peaceful luxury."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy rainy-season clouds and high humidity (15 to 23°C, high rain) frequently obscure Mt. Fuji completely, though the annual Fuji 24 Hours endurance race energizes early June.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "The Super Taikyu Fuji 24 Hours endurance race brings round-the-clock engine sound and campsite fireworks in early June, while TROFEO Lounge launches its popular summer Peach Afternoon Tea mid-month.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Peach Afternoon Tea at TROFEO Lounge",
+          "scope": "on-property",
+          "detail": "Wait out June rainstorms over seasonal peach pastries and specialty teas."
+        },
+        {
+          "title": "Rainy-Day Motorsports Museum & Spa",
+          "scope": "on-property",
+          "detail": "Spend a misty afternoon indoors admiring historic race cars before a long onsen soak."
+        }
+      ],
+      "insiderTip": "June's calmer non-race weekdays offer strong World of Hyatt Globalist upgrade odds to spacious Circuit or Fuji View Suites."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Summer humidity and cloud cover (19 to 27°C, high rain) yield low Mt. Fuji visibility, though Super Formula racing and cool foothill evenings offer niche appeal.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Super Formula open-wheel racing visits Fuji Speedway in mid-July, while BAR 4563 serves refreshing summer herb cocktails and TROFEO highlights Shizuoka summer produce.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Herb Cocktails at BAR 4563",
+          "scope": "on-property",
+          "detail": "Cool down in the evening with bespoke botanical drinks inspired by the 4,563-meter circuit."
+        },
+        {
+          "title": "Dawn Mt. Fuji Watch from Your Balcony",
+          "scope": "on-property",
+          "detail": "Wake at 5:30 AM for your best summer chance of spotting a cloudless summit before afternoon haze builds."
+        }
+      ],
+      "insiderTip": "Use the hotel's complimentary shuttle from Gotemba Station or rent a car to explore nearby Hakone and Lake Yamanaka."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, humid afternoons (20 to 28°C, high rain), peak summer family crowds, and heavy cloud cover obscure Mt. Fuji most days.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Families pair the Fuji Motorsports Museum and racing simulator with shaded pool laps and evening Robata OYAMA dinners while staying slightly cooler than Tokyo.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Family Racing Simulator & Museum Tour",
+          "scope": "on-property",
+          "detail": "Enjoy air-conditioned motorsport immersion during peak midday August heat."
+        },
+        {
+          "title": "Evening Onsen & Chilled Shizuoka Sake",
+          "scope": "on-property",
+          "detail": "Unwind after dark as foothill breezes cool the open-air bath."
+        }
+      ],
+      "insiderTip": "Keep sliding balcony doors closed at dusk in summer to keep foothill insects outside your room."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Peak typhoon rainfall risk (16 to 24°C, high rain) is offset for motorsport fans by the world-class FIA WEC 6 Hours of Fuji endurance race on September 20–26, 2027.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The FIA World Endurance Championship (WEC) 6 Hours of Fuji brings Ferrari, Porsche, Toyota, and Le Mans hypercars to Fuji Speedway on September 20–26, 2027, alongside the launch of TROFEO's Autumn Afternoon Tea.",
+      "oneTimeEvents": [
+        {
+          "title": "FIA WEC 6 Hours of Fuji 2027",
+          "startDate": "2027-09-20",
+          "endDate": "2027-09-26",
+          "note": "World Endurance Championship hypercar race held directly beside the hotel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "FIA WEC 6 Hours of Fuji Race Weekend",
+          "scope": "on-property",
+          "detail": "Experience international endurance racing from your Circuit View balcony or paddock pass on Sept 20–26."
+        },
+        {
+          "title": "Autumn Afternoon Tea & Fuji Atlantic Salmon Dinner",
+          "scope": "on-property",
+          "detail": "Sample TROFEO Italian and Robata OYAMA's seasonal autumn menus."
+        }
+      ],
+      "insiderTip": "Book September 20–26, 2027 rooms the moment they release—WEC race teams and VIPs fill the entire hotel."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp autumn air (10 to 19°C, moderate rain) sharply improves Mt. Fuji visibility and hosts fan-favorite Super Formula and GT-R R's Meeting car festivals.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mt. Fuji receives its first snow dusting in October, while Fuji Speedway hosts Super Formula autumn rounds and iconic JDM gatherings like R's Meeting.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Fuji Foothills Scenic Drive",
+          "scope": "nearby-cultural",
+          "detail": "Drive 20 minutes to Lake Yamanaka or Hakone's Sengokuhara pampas grass fields in crisp sun."
+        },
+        {
+          "title": "Fuji Atlantic Salmon & Autumn Robata Dinner",
+          "scope": "on-property",
+          "detail": "Indulge in locally raised Fuji spring-water salmon and autumn mushrooms at Robata OYAMA."
+        }
+      ],
+      "insiderTip": "October is the ideal shoulder month for combining crisp onsen views with lively weekend car culture."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, crisp autumn days (4 to 14°C, low rain) combine razor-sharp, snow-capped Mt. Fuji views with the 2027 SUPER GT Round 7 autumn race on November 6–7.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "In 2027, SUPER GT's second Fuji round moves to crisp autumn on November 6–7, pairing roaring GT500 action with blazing foothill maples and crystal-clear views of snow-capped Mt. Fuji.",
+      "oneTimeEvents": [
+        {
+          "title": "2027 SUPER GT Round 7: Fuji GT 300 km Race",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "Autumn SUPER GT championship round held directly beside Fuji Speedway Hotel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "SUPER GT Round 7 Autumn Race Weekend",
+          "scope": "on-property",
+          "detail": "Watch GT500 cars race beneath a snow-capped Mt. Fuji backdrop on November 6–7, 2027."
+        },
+        {
+          "title": "Crisp Dawn Onsen Facing Snow-Crowned Mt. Fuji",
+          "scope": "on-property",
+          "detail": "Soak in natural thermal water at sunrise under cloudless November skies."
+        }
+      ],
+      "insiderTip": "Book November 6–7, 2027 early for SUPER GT, or target mid-to-late November weekdays for serene foliage and clear Mt. Fuji panoramas."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, dry winter skies (-1 to 9°C, low rain) deliver extraordinary Mt. Fuji clarity, the Fuji F1 50th Anniversary Exhibition, and festive Italian dining at TROFEO.",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Fuji F1 50th Anniversary Exhibition runs all month inside the Fuji Motorsports Museum, while dry winter skies deliver daily unobstructed views of snow-draped Mt. Fuji.",
+      "oneTimeEvents": [
+        {
+          "title": "Fuji F1 50th Anniversary Exhibition",
+          "startDate": "2026-10-01",
+          "endDate": "2027-01-31",
+          "note": "On-property museum exhibition celebrating 50 years of Formula 1 at Fuji Speedway."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Clear-Sky Sunrise Balcony Coffee & Onsen",
+          "scope": "on-property",
+          "detail": "Watch pink alpenglow illuminate snow-covered Mt. Fuji directly from your private terrace."
+        },
+        {
+          "title": "Festive Winter Dinner at TROFEO Italian",
+          "scope": "on-property",
+          "detail": "Celebrate December with Shizuoka winter seafood, handmade pasta, and fine Italian wines."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers guaranteed winter Mt. Fuji clarity and calmer rates before New Year's week sells out."
+    }
+  }
+}

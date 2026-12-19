@@ -1,0 +1,585 @@
+{
+  "hotelId": 177,
+  "hotelName": "Grand Hyatt Taipei",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Taiwan's grandest international flagship directly beside Taipei 101 and connected via elevated skybridges to Taipei World Trade Center, Grand Hyatt Taipei pairs stately marble-fountain heritage with eight destination restaurants—led by Yun Jin's regional Chinese mastery, Bel Air's legendary fountain-side Beef Wellington, Ziga Zaga's live-band Italian nights, and Café's iconic buffet—plus a lush tropical heated outdoor pool gazing up at 101. Unbeatable for TWTC's Book Fair, Computex, Art Taipei, and New Year's Eve fireworks, the hotel shines brightest in crisp spring and autumn when Four Four South Village and Elephant Mountain beckon steps from its porte-cochère.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, invigorating winter air (13°C–19°C) spotlights Yun Jin's regional Chinese winter claypots, romantic Bel Air fireplace-and-fountain dinners, and heated outdoor swims beneath 101.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January lends Grand Hyatt Taipei's grand marble atrium a poised winter hush as cool northern breezes sweep Songshou Park outside. Guests warm up inside Yun Jin over spicy Sichuan and comforting Jiangsu winter specialties, or dip into the resort-style 5F heated outdoor pool framed by palms and Taipei 101's mist-wrapped spire.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Regional Chinese Winter Specialties at Yun Jin",
+          "scope": "on-property",
+          "detail": "Dine inside the atmospheric wood-and-stone dining room on slow-simmered Taiwanese sesame-oil chicken soup, Chongqing chili-crisp delicacies, and artisanal wood-fired Peking duck."
+        },
+        {
+          "title": "Romantic Fountain-Side Beef Wellington at Bel Air – Bar & Grill",
+          "scope": "on-property",
+          "detail": "Reserve one of Bel Air's legendary tables beside the indoor marble fountain—Taipei's most storied proposal setting—for puff-pastry Beef Wellington and tableside flambéed desserts."
+        },
+        {
+          "title": "Four Four South Village Winter Market & Taipei 101 Observatory",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 5 minutes across Xinyi Road to browse weekend indie crafts in the 1948 military dependents' village, then ascend Taipei 101 on a crisp winter afternoon."
+        }
+      ],
+      "insiderTip": "Book a Grand Club room or suite for access to the expansive 22F Grand Club Lounge—its evening champagne-and-canapé hour facing Songshou Park and Taipei 101 is among Taipei's most generous."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Mild late-winter temperatures (14°C–20°C) align with Lunar New Year lion dances in the grand atrium and zero-commute skybridge access to the Taipei International Book Exhibition.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February puts Grand Hyatt Taipei at the literal center of Taipei's cultural calendar: Lunar New Year dragon-and-lion blessings thunder beneath the soaring lobby chandelier, while an elevated covered walkway links the hotel directly into Taipei World Trade Center Hall 1 for the Taipei International Book Exhibition (Feb 16–21, 2027).",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year Atrium Festivities & Taipei Lantern Festival",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-23",
+          "note": "Grand Hyatt's New Year Eve reunion banquets at Yun Jin and Café are beloved Taipei traditions booked months ahead."
+        },
+        {
+          "title": "Taipei International Book Exhibition (Direct Skybridge Access)",
+          "startDate": "2027-02-16",
+          "endDate": "2027-02-21",
+          "note": "Walk 2 minutes indoors from the hotel straight into TWTC Hall 1's international book pavilions and author talks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Direct Skybridge Immersion at Taipei International Book Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Step straight across the covered pedestrian bridge into TWTC Hall 1 to explore Taiwanese independent presses, international design books, and drop heavy book bags back in your room between author talks."
+        },
+        {
+          "title": "Festive Afternoon Tea Beneath the Lobby Piano at Cha Lounge",
+          "scope": "on-property",
+          "detail": "Listen to live grand-piano recitals in the sunlit lobby lounge over Lunar New Year fruit pastries, scones, and fragrant Alishan high-mountain oolong."
+        },
+        {
+          "title": "Pingxi Sky Lantern Private Dusk Excursion",
+          "scope": "concierge-access",
+          "detail": "Have the Les Clefs d'Or concierge arrange a private round-trip sedan to Pingxi's lantern nights (Feb 20 & 27, 2027) with a quiet local tea house stop before the release."
+        }
+      ],
+      "insiderTip": "For Taipei International Book Exhibition week, request a high-floor 101-View room on the east wing—you stay insulated from TWTC street traffic while waking up eyeball-to-eyeball with Taipei 101."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Pleasant spring sunshine (16°C–23°C) invites lush poolside mornings at the 5F tropical heated pool, cherry-blossom drives to Yangmingshan, and Elephant Mountain sunsets.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "March bathes Grand Hyatt's fifth-floor resort-style pool garden in gentle spring light, making it feel miles removed from Xinyi's skyscrapers right outside. Nearby Sun Yat-sen Memorial Hall's landscaped park blooms with spring blossoms, and Taipei's mountain trails—from Xiangshan to Yangmingshan's calla lily terraces—offer crisp visibility.",
+      "oneTimeEvents": [
+        {
+          "title": "Yangmingshan Zhuzihu White Calla Lily Season",
+          "startDate": "2027-03-14",
+          "endDate": "2027-03-31",
+          "note": "Lush volcanic valleys filled with snow-white calla lilies open across Zhuzihu, 45 minutes north."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Laps & Hydrotherapy at 5F Oasis Pool & Club Olympus",
+          "scope": "on-property",
+          "detail": "Swim beneath tropical palms with Taipei 101 rising straight above the pool deck, then unwind inside Club Olympus's hot-and-cold vitality baths, sauna, and steam rooms."
+        },
+        {
+          "title": "Elephant Mountain (Xiangshan) Sunset Trail & Yongchunpi Wetland Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes down Xinyi Road to ascend Elephant Mountain's boulder viewpoints for golden hour before dinner back in Xinyi."
+        },
+        {
+          "title": "Private Yangmingshan Cherry Blossom & Calla Lily Half-Day Tour",
+          "scope": "concierge-access",
+          "detail": "Depart at 08:00 with a concierge-arranged driver to catch mist-clearing views of Zhuzihu calla lily terraces and late-blooming sakura along Pingjing Street."
+        }
+      ],
+      "insiderTip": "Grand Hyatt's 5F outdoor pool is genuinely resort-sized and heated year-round—unlike smaller rooftop plunge pools in Taipei, it's ideal for proper 25-meter morning laps in March."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, radiant spring weather (19°C–26°C) brings peak outdoor poolside leisure, twilight urban firefly trails behind Xinyi, and Japanese spring kaiseki at Irodori.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "April delivers Taipei's sweetest outdoor balance: sunny 25°C afternoons beside Grand Hyatt's tropical pool followed by balmy evenings wandering Xinyi's tree-lined boulevards or chasing native fireflies along Hushan Creek. Inside, Irodori celebrates spring bonito and bamboo shoots while Ziga Zaga pulses with live jazz and Italian wood-fired pizzas.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei Spring Firefly Viewing Season (Hushan Creek & Daan Forest Park)",
+          "startDate": "2027-04-10",
+          "endDate": "2027-04-30",
+          "note": "Best glow occurs 18:45–20:15 along Xinyi's quiet Hushan Creek eco-walk, 10 minutes east by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Live Band Evening & Wood-Fired Lobster Pizza at Ziga Zaga",
+          "scope": "on-property",
+          "detail": "Pair house-made spring pasta and signature seafood pizza with Italian reds while Ziga Zaga's live band energizes Taipei's classic supper-club lounge."
+        },
+        {
+          "title": "Spring Seafood & Robatayaki Feast at Irodori Japanese Restaurant",
+          "scope": "on-property",
+          "detail": "Indulge in fresh sashimi, charcoal-grilled seasonal fish, and spring bamboo delicacies across Irodori's renowned Japanese culinary stations."
+        },
+        {
+          "title": "Hushan Creek Dusk Firefly Walk & Maokong Spring Oolong Tasting",
+          "scope": "nearby-cultural",
+          "detail": "Spend a late afternoon tasting April's first-flush Tieguanyin tea in Maokong, then descend to Hushan Creek at dusk to witness wild fireflies flickering over mountain ferns."
+        }
+      ],
+      "insiderTip": "Ziga Zaga's live band performs Tuesday through Saturday evenings—reserve a mezzanine lounge booth by Wednesday if you want dinner plus prime stage sightlines on an April weekend."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, humid late-spring days (22°C–29°C) with Plum Rain showers favor indoor luxury at Oasis Spa, Taipei Dangdai art-fair visits, and Café's legendary global buffet.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "May brings intermittent Plum Rain downpours and an international influx of collectors for Taipei Dangdai Art & Ideas. Grand Hyatt Taipei's self-contained world—eight restaurants, Oasis Spa's serene botanical suites, and covered skybridges into Taipei 101's luxury mall—lets guests navigate rainy afternoons in effortless dry comfort.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei Dangdai Art & Ideas",
+          "startDate": "2027-05-07",
+          "endDate": "2027-05-09",
+          "note": "International blue-chip gallery fair at Nangang Exhibition Center, 20 minutes by private sedan or easy MRT connection."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Plum Rain Botanical Ritual at Oasis Spa",
+          "scope": "on-property",
+          "detail": "Retreat into Oasis Spa's quiet suites for a traditional meridian acupressure massage or aromatic body wrap while warm May rain patters across the pool garden."
+        },
+        {
+          "title": "Taipei's Iconic Culinary Theater at Café",
+          "scope": "on-property",
+          "detail": "Sample ten open kitchens—from roasted prime rib and Taiwanese beef noodle soup to Indian tandoori and patisserie—inside Taipei's most celebrated grand buffet."
+        },
+        {
+          "title": "Taipei 101 Mall & Songshan Cultural Park Rain-Proof Art Loop",
+          "scope": "nearby-cultural",
+          "detail": "Use the covered walkway straight into Taipei 101's flagship boutiques before taking a 5-minute cab to Songshan Cultural Park's design galleries."
+        }
+      ],
+      "insiderTip": "Café is wildly popular with Taipei locals even on weekday lunches—have the concierge secure your dinner or afternoon-tea seating at least two weeks in advance."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Hot, humid summer heat (25°C–33°C, heavy storms) coincides with Computex business surges at TWTC and festive Dragon Boat Championships.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Early June sees Grand Hyatt Taipei buzzing with global semiconductor executives and keynote speakers attending Computex right next door, followed swiftly by Dragon Boat Festival (June 7–9, 2027) and Yun Jin's artisan bamboo-leaf zongzi. Between tropical afternoon downpours, the lush 5F pool garden feels like a resort hideaway in the heart of Xinyi.",
+      "oneTimeEvents": [
+        {
+          "title": "Computex Taipei (Adjacent TWTC & Nangang)",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-04",
+          "note": "Grand Hyatt Taipei is the traditional headquarters for global tech executives; expect peak rates and lively lobby networking."
+        },
+        {
+          "title": "Taipei International Dragon Boat Festival",
+          "startDate": "2027-06-07",
+          "endDate": "2027-06-09",
+          "note": "Drums, races, and egg-balancing folk traditions at Dajia Riverside Park."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Yun Jin Artisan Dragon Boat Zongzi & Oolong Pairing",
+          "scope": "on-property",
+          "detail": "Savor Grand Hyatt's sought-after holiday rice dumplings—including northern braised pork, sweet red-bean, and truffle-mushroom styles—paired with cold-brewed Taiwanese oolong."
+        },
+        {
+          "title": "Resort-Style Tropical Pool Dip & Poolside Smoothies",
+          "scope": "on-property",
+          "detail": "Cool off beneath swaying palms in the expansive 5F outdoor pool, with chilled towels and fresh watermelon juice steps from your lounger."
+        },
+        {
+          "title": "Dajia Riverside Dragon Boat Races & Taipei 101 Observation Escape",
+          "scope": "nearby-cultural",
+          "detail": "Cheer morning Dragon Boat heats along the Keelung River before retreating into Taipei 101's air-conditioned 89F observatory and Din Tai Fung flagship downstairs."
+        }
+      ],
+      "insiderTip": "Skip the 90-minute lunchtime line at Din Tai Fung inside Taipei 101 next door by walking over right at 10:55 AM before opening or ordering via the concierge for weekday mid-afternoon seating."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Blazing subtropical summer (26°C–35°C) and frequent afternoon thunderstorms favor early morning swims, cool fine-dining lunches, and Wednesday Dadaocheng river fireworks.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "July unleashes full subtropical warmth across Taipei, making Grand Hyatt's grand air-conditioned spaces, shaded 5F garden pool, and direct MRT Red Line access (Taipei 101/World Trade Center Station) invaluable. Every Wednesday evening, Dadaocheng Wharf celebrates summer with fireworks over the Tamsui River while Taiwan's prized Irwin mangoes hit peak sweetness.",
+      "oneTimeEvents": [
+        {
+          "title": "Dadaocheng Summer Festival Weekly Fireworks",
+          "startDate": "2027-07-07",
+          "endDate": "2027-07-28",
+          "note": "Wednesday-night riverside fireworks and craft-food market at Dadaocheng Wharf, 20 minutes west."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Summer Irwin Mango Afternoon Tea at Cha Lounge",
+          "scope": "on-property",
+          "detail": "Beat the 35°C glare beneath the grand atrium with seasonal tarts, mille-feuille, and sorbets showcasing juicy July Pingtung and Tainan Irwin mangoes."
+        },
+        {
+          "title": "Chilled Champagne & Raw Bar Dinner at Bel Air – Bar & Grill",
+          "scope": "on-property",
+          "detail": "Dine beside Bel Air's cooling marble fountain on freshly shucked oysters, chilled seafood towers, and perfectly charred Australian wagyu steaks."
+        },
+        {
+          "title": "Direct Red Line Excursion to Tamsui Sunset & Dadaocheng Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Board the MRT Red Line right outside Taipei 101 for an effortless air-conditioned ride toward Shuanglian (Dadaocheng Wharf) or historic Tamsui's riverside sunset."
+        }
+      ],
+      "insiderTip": "July's Taipei 101/World Trade Center MRT station (Red Line) is just 3 minutes from Grand Hyatt's south entrance—use it to reach Yongkang Street mango shaved ice (Dongmen Station) in 6 minutes flat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Peak summer heat (26°C–35°C) and typhoon vigilance spotlight indoor romantic Qixi dining at Bel Air, Club Olympus thermal baths, and cool museum days.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "August combines Taiwan's peak summer temperatures with Qixi (Chinese Valentine's Day) romance—when couples flock to Bel Air's famed fountain-side tables—and the atmospheric lanterns of Ghost Month. With typhoon risk highest this month, Grand Hyatt's breadth of dining, spa, and covered skybridge shopping makes staying indoors effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "Dadaocheng Qixi Valentine's Fireworks Finale",
+          "startDate": "2027-08-08",
+          "endDate": "2027-08-14",
+          "note": "Grand finale musical pyrotechnics celebrating Qixi along the Tamsui River."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Qixi Valentine's Tasting Menu by Bel Air's Legendary Fountain",
+          "scope": "on-property",
+          "detail": "Book Bel Air's most coveted fountain-edge table for a candlelit multi-course Qixi menu featuring caviar, dry-aged steak, and vintage champagne."
+        },
+        {
+          "title": "Club Olympus Thermal Circuit & Evening Pool Swim",
+          "scope": "on-property",
+          "detail": "Alternate warm vitality pools and cool plunge baths inside Club Olympus before stepping outside for an illuminated night swim beneath Taipei 101."
+        },
+        {
+          "title": "Private Air-Conditioned National Palace Museum & Tea House Circuit",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car and scholarly guide for morning imperial treasures at the National Palace Museum, followed by cool afternoon tea in Yongkang Street."
+        }
+      ],
+      "insiderTip": "Travelling with a dog? Grand Hyatt Taipei is one of Taiwan's most welcoming five-star pet-friendly hotels (with dedicated pet-friendly rooms and welcome amenities)—just reserve the specific pet package in advance."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Softening late-summer warmth (24°C–31°C) welcomes Mid-Autumn Festival mooncake artistry, Songshou Park evening strolls, and the Sept 28 Confucius Birthday ceremony.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September eases Taipei out of peak summer glare into golden early-autumn evenings. Grand Hyatt's Baguette Gift Shop showcases Taipei's most coveted hotel mooncake boxes ahead of Mid-Autumn Festival (September 15, 2027), while Songshou Park right across the street fills with gentle dusk breezes and families admiring the harvest moon.",
+      "oneTimeEvents": [
+        {
+          "title": "Mid-Autumn Festival Mooncake & Moon-Viewing Season",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Grand Hyatt's classic Cantonese lotus-seed and custard mooncake boxes are prized local gifts—pre-order early."
+        },
+        {
+          "title": "Taipei Confucius Temple Dawn Shidian Ceremony",
+          "startDate": "2027-09-28",
+          "endDate": "2027-09-28",
+          "note": "06:00 ceremonial eight-row feather dance and ancient bell orchestra marking Confucius's Birthday."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Baguette Gift Shop Artisanal Mooncake & Oolong Gift Curation",
+          "scope": "on-property",
+          "detail": "Sample freshly baked Cantonese mooncakes, flaky Taiwanese pineapple cakes, and artisanal pastries from Grand Hyatt's beloved lobby bakery."
+        },
+        {
+          "title": "Early-Morning Shidian Ritual at Taipei Confucius Temple",
+          "scope": "concierge-access",
+          "detail": "Arrange a 05:30 hotel car north to Dalongdong to witness the September 28 dawn rites and historic Baoan Temple's sculpted eaves next door."
+        },
+        {
+          "title": "Songshou Park Dusk Walk & Linjiang Night Market Street Food",
+          "scope": "nearby-cultural",
+          "detail": "Cross the street into leafy Songshou Park at sunset before wandering 10 minutes west to Linjiang Street Night Market for sesame-oil pork liver soup and sweet potato balls."
+        }
+      ],
+      "insiderTip": "Order Grand Hyatt's signature pineapple cakes and Mid-Autumn mooncakes at Baguette Gift Shop by mid-week—popular boxes routinely sell out before the holiday weekend."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, clear autumn days (21°C–27°C) make Grand Hyatt the unrivaled headquarters for Art Taipei right across the skybridge, autumn crab at Yun Jin, and Taipei Fashion Week.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October is Grand Hyatt Taipei's signature cultural peak: Art Taipei—Taiwan's premier contemporary art fair—takes over Taipei World Trade Center Hall 1 literally connected to the hotel by a two-minute covered skybridge. Outside, crisp autumn skies frame Taipei Fashion Week at Songshan Cultural Park and Taiwan Pride's jubilant October 30 march through Xinyi.",
+      "oneTimeEvents": [
+        {
+          "title": "Art Taipei International Art Fair (Connected via Skybridge)",
+          "startDate": "2027-10-22",
+          "endDate": "2027-10-25",
+          "note": "Zero-commute indoor walk from Grand Hyatt straight into Asia's longest-running international art fair."
+        },
+        {
+          "title": "Taiwan Pride Parade & Taipei Fashion Week",
+          "startDate": "2027-10-14",
+          "endDate": "2027-10-30",
+          "note": "Runways across Songshan Cultural Park followed by Asia's largest Pride parade stepping off near City Hall on Oct 30."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Art Taipei Collector Preview via Direct Hotel Skybridge",
+          "scope": "nearby-cultural",
+          "detail": "Slip seamlessly between TWTC Hall 1's 100+ international galleries and your Grand Hyatt suite, hosting collectors over champagne back at Cheers or Grand Club."
+        },
+        {
+          "title": "Autumn Crab & Aged Shaoxing Tasting at Yun Jin",
+          "scope": "on-property",
+          "detail": "Celebrate crab season with steamed roe-laden autumn crab, crab-roe tofu claypots, and warming ginger tea in Yun Jin's refined dining room."
+        },
+        {
+          "title": "Beitou Hot Spring Festival & Thermal Valley Autumn Escape",
+          "scope": "concierge-access",
+          "detail": "Ride the Red Line MRT directly from Taipei 101 Station to Xinbeitou (no transfers!) for sulfur-steam walks, the wooden Beitou Library, and festival performances."
+        }
+      ],
+      "insiderTip": "Art Taipei collectors book Grand Hyatt's suites months early because of the indoor bridge to TWTC Hall 1—reserve early if traveling during the fourth week of October."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, velvety late-autumn weather (18°C–24°C) spotlights Golden Horse Film Festival glamour, Piedmont white truffles at Bel Air, and Yangmingshan silvergrass excursions.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "November brings crisp jacket weather and high-culture energy across Xinyi: filmmakers and stars gather nearby for the Golden Horse Film Festival, Nuit Blanche illuminates the city all night, and Bel Air's kitchen shaves aromatic autumn truffles over handmade pasta and dry-aged prime cuts. Up in the hills, Yangmingshan glows silver with blooming autumn miscanthus.",
+      "oneTimeEvents": [
+        {
+          "title": "Taipei Golden Horse Film Festival & Awards",
+          "startDate": "2027-11-04",
+          "endDate": "2027-11-21",
+          "note": "World-class Chinese-language cinema screenings 5 minutes away at Xinyi VieShow Cinemas."
+        },
+        {
+          "title": "Nuit Blanche Taipei",
+          "startDate": "2027-11-06",
+          "endDate": "2027-11-07",
+          "note": "All-night citywide contemporary art, projection mapping, and live street performances."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "White Truffle & Vintage Wine Dinner at Bel Air – Bar & Grill",
+          "scope": "on-property",
+          "detail": "Indulge in seasonal Italian white truffles shaved tableside over risotto and prime steak beside Bel Air's softly lit marble fountain."
+        },
+        {
+          "title": "Golden Horse Film Screenings & Evening Stroll Along Xiangti Avenue",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes past Songshou Park to VieShow Xinyi for evening festival premieres, then cap the night with live music back at Ziga Zaga."
+        },
+        {
+          "title": "Yangmingshan Silvergrass Trail & Pinglin Autumn Tea Valley",
+          "scope": "concierge-access",
+          "detail": "Book a private concierge sedan east into Pinglin's emerald misty tea valleys for freshly harvested winter Baozhong oolong and riverside serenity."
+        }
+      ],
+      "insiderTip": "November's clear morning skies deliver the year's crispest visibility from the 5F heated pool—swim at 08:00 when Taipei 101 gleams against cloudless cobalt blue."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, festive holiday air (15°C–21°C) unveils Grand Hyatt's soaring 10-meter lobby Christmas tree and Taiwan's closest hotel vantage point to Taipei 101's NYE fireworks.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December transforms Grand Hyatt Taipei's marble lobby into Taipei's most photographed holiday wonderland, centered around its towering 10-meter Christmas tree adorned with thousands of golden lights and live carolers. On December 31, the hotel stands virtually beneath Taipei 101's soaring silhouette—putting 101-facing suites and countdown galas at ground zero for midnight pyrotechnics.",
+      "oneTimeEvents": [
+        {
+          "title": "Grand Hyatt Taipei Giant Christmas Tree & Festive Choral Nights",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-26",
+          "note": "Beloved Taipei tradition featuring a three-story illuminated lobby tree, gingerbread house, and weekend choir performances."
+        },
+        {
+          "title": "Taipei 101 New Year's Eve Fireworks (Literally Next Door)",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "Unmatched proximity to Taipei 101; 101-facing suites require minimum-night packages booked 5–6 months ahead."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Countdown Gala & Front-Row Taipei 101 Fireworks Experience",
+          "scope": "on-property",
+          "detail": "Watch Taipei 101's dramatic midnight pyrotechnics erupt right outside your 101-View suite window or celebrate at Ziga Zaga's high-energy New Year's Eve countdown band party."
+        },
+        {
+          "title": "Holiday Choirs & Festive Roasts Beneath the 10-Meter Lobby Tree",
+          "scope": "on-property",
+          "detail": "Gather in the grand atrium for mulled wine, artisanal gingerbread from Baguette, and festive roast turkey and lobster spreads at Café and Bel Air."
+        },
+        {
+          "title": "Taipei Marathon Start & Xinyi Holiday Illumination Walk",
+          "scope": "nearby-cultural",
+          "detail": "Cheer runners at the December 19 Taipei Marathon start steps away at City Hall Plaza, then tour Xinyi's sparkling Christmas light tunnels after dark."
+        }
+      ],
+      "insiderTip": "For December 31, book a 'Taipei 101 View' room rather than standard city view—and ask for floors 14–21, high enough to clear neighboring roofs yet angled perfectly to see 101's full fireworks cascade."
+    }
+  }
+}

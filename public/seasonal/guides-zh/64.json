@@ -1,0 +1,472 @@
+{
+  "hotelId": 64,
+  "hotelName": "西村屋本館 (Nishimuraya Honkan)",
+  "city": "城崎",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "創立逾 165 年、坐落於楊柳垂岸的城崎溫泉鄉（兵庫縣豐岡市），這座榮獲米其林二星鑰的羅萊夏朵（Relais & Châteaux）名門溫泉旅館，以 29 間靜謐榻榻米數寄屋造客房環抱古典日本庭園，並擁有三座天然溫泉大浴場與料理長高橋悅信操刀的房內懷石料理。冬季松葉蟹季（十一月至三月）與春季河畔賞櫻為其無可取代的巔峰季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "清冽且常伴飄雪的冬日（0至7°C，雨雪豐沛）完美體現城崎熱氣氤氳的溫泉風情與松葉蟹料理巔峰。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 7,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "白雪輕灑於垂柳依依的大谿川石橋，日本海頂級松葉蟹（11月7日至3月31日）甜度正達巔峰，於房內以刺身、炭烤、水煮與鮮美螃蟹鍋多吃呈現。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "頂級松葉蟹全席房內懷石料理",
+          "scope": "on-property",
+          "detail": "品嚐附有產地標籤的津居山港活松葉蟹多吃饗宴，並以吸飽蟹膏精華的雜炊劃下完美句點。"
+        },
+        {
+          "title": "吉之湯竹林庭園露天風呂",
+          "scope": "on-property",
+          "detail": "於檜木室內浴池與夜間點燈的竹林庭園露天風呂舒展身心（開放至凌晨 12:30）。"
+        },
+        {
+          "title": "浴衣外湯巡禮漫步",
+          "scope": "nearby-cultural",
+          "detail": "換上西村屋量身挑選的浴衣與羽織，憑免費外湯通行證漫步雪中溫泉街巡遊各座古湯。"
+        }
+      ],
+      "insiderTip": "請留意西村屋本館僅接待 10 歲以上貴賓；頂級松葉蟹與但馬牛全席方案請務必提前數月預訂，且房內浴缸為加熱自來水，三座館內公共浴場方為純正天然溫泉。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "寒峭多雪的日本海冬季氣候（0至8°C，雨雪豐沛）帶來極致松葉蟹饗宴與雪燈交織的外湯巡禮。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "隆冬降雪將西村屋中央庭園化為水墨名畫，步出雪夜熱氣蒸騰的運河散步歸來，正適合以松葉蟹與但馬牛懷石料理暖胃。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "招月庭森林私人湯屋水療體驗",
+          "scope": "concierge-access",
+          "detail": "搭乘免費接駁車前往姊妹館招月庭，獨享 70 分鐘森林露天貸切風呂與岩盤桑拿。"
+        },
+        {
+          "title": "清酒室兵庫職人地酒品鑑",
+          "scope": "on-property",
+          "detail": "品飲精選兵庫在地純米清酒，完美襯托細緻冬蟹與但馬和牛的油脂香氣。"
+        },
+        {
+          "title": "鴻之湯晨間森林露天外湯",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點步行前往城崎最古老、背倚山林的公共外湯（2026年底全新翻修）享受頭湯。"
+        }
+      ],
+      "insiderTip": "規劃外湯巡禮前請先確認各浴場每週公休日（里之湯目前持續重建休館，其餘六座外湯採每週輪休制）。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "微涼漸暖的早春日子（3至12°C，降雨適中）為松葉蟹季最後數週，積雪消退且冬季人潮漸稀。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "松葉蟹季於三月三十一日畫下句點，三月是品嚐冬蟹的最後良機，同時河畔柳樹抽出新芽，日本海初春螢烏賊亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末松葉蟹與但馬牛懷石料理",
+          "scope": "on-property",
+          "detail": "於房內一道道細品當季最後一波鮮甜松葉蟹與入口即化的頂級但馬牛。"
+        },
+        {
+          "title": "城崎纜車與溫泉寺登高參拜",
+          "scope": "nearby-cultural",
+          "detail": "搭乘纜車登上大師山頂遠眺日本海全景，並參拜守護城崎千年的古剎溫泉寺。"
+        },
+        {
+          "title": "別館平田館數寄屋建築鑑賞",
+          "scope": "on-property",
+          "detail": "細賞 1960 年由數寄屋建築大師平田雅哉打造的平田館美學，並於靜謐的尚之湯泡湯。"
+        }
+      ],
+      "insiderTip": "三月中旬至下旬既能享受頂級松葉蟹饗宴，又可避開隆冬鐵路大雪延誤與二月高峰房價。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和宜人的春日（8至18°C，降雨適中）為木屋町通披上浪漫櫻花，並迎來歷史悠久的城崎溫泉祭。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月初數百株櫻花沿木屋町通與柳蔭運河盛放，隨後城崎溫泉祭（4月23日至24日）隆重登場，感念八世紀開湯祖師道智上人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "木屋町通夜櫻浴衣散步",
+          "scope": "nearby-cultural",
+          "detail": "腳踩傳統木屐漫步於運河上空點燈綻放的櫻花隧道，感受極致和風春夜。"
+        },
+        {
+          "title": "春季螢烏賊與竹筍懷石饗宴",
+          "scope": "on-property",
+          "detail": "品嚐高橋料理長以鮮嫩但馬竹筍、日本海比目魚與但馬牛演繹的春日懷石。"
+        },
+        {
+          "title": "城崎溫泉祭古裝遊行（4月23日至24日）",
+          "scope": "nearby-cultural",
+          "detail": "觀賞僧侶與地方居民身著古裝，共同慶賀城崎靈泉開湯千餘年的傳統盛典。"
+        }
+      ],
+      "insiderTip": "四月初賞櫻季請提早數月預訂庭園景觀套房，或已翻新附設露天泡浴的「蓬萊」、「觀月」、「本陣」等頂級客室。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖清新的氣候（13至23°C，降雨適中）展現搖曳翠綠柳絲、黃金週後的清幽外湯與靜謐庭園景致。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "嫩綠垂柳輕拂城崎石橋，鄰近玄武洞公園的壯觀柱狀玄武岩洞與豐岡東方白鸛保護區在五月暖陽下生氣盎然。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "玄武洞公園玄武岩洞與白鸛之鄉之旅",
+          "scope": "concierge-access",
+          "detail": "短程專車造訪鬼斧神工的六角形火山岩洞，並近距離觀察日本珍稀東方白鸛。"
+        },
+        {
+          "title": "福之湯露天岩石風呂",
+          "scope": "on-property",
+          "detail": "在蔥鬱庭園樹蔭下，浸泡於西村屋靜謐雅致的岩石露天風呂。"
+        },
+        {
+          "title": "城崎麥稈細工傳統工藝體驗",
+          "scope": "nearby-cultural",
+          "detail": "沿著運河拜訪在地職人，親手學習傳承 300 年的彩色大麥稈鑲嵌藝術。"
+        }
+      ],
+      "insiderTip": "避開五月初黃金週高峰，五月中下旬不僅外湯巡禮格外清幽，房價也遠比螃蟹季親民。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季帶來頻繁陣雨與攀升濕度（17至26°C，降雨偏高），較不利於穿著浴衣在各外湯間漫步。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨潤石橋與盛開繡球花賦予城崎一抹幽靜的文學氣息，西村屋本館的私密庭園與館內清幽浴場成為絕佳避雨聖殿。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨中賞庭與迎賓抹茶時光",
+          "scope": "on-property",
+          "detail": "坐於榻榻米廊台靜聽梅雨輕打青苔與石燈籠，細賞 165 年歷史的中央庭園。"
+        },
+        {
+          "title": "城崎文藝館室內文化巡禮",
+          "scope": "nearby-cultural",
+          "detail": "躲進室內探索城崎深厚的文學底蘊，包含志賀直哉名作《在城崎》的創作背景。"
+        },
+        {
+          "title": "初夏鮑魚與但馬牛懷石晚宴",
+          "scope": "on-property",
+          "detail": "於房內細品日本海活鮑、溪流香魚與備長炭炙烤但馬牛。"
+        }
+      ],
+      "insiderTip": "微雨時不妨向館方借用傳統和傘，步行僅 2 分鐘即可抵達鄰近的曼陀羅湯。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "炎熱潮濕的盛夏氣候（22至30°C，降雨偏高）使泡湯略感溫熱，但七月下旬起的夏夜煙火為小鎮注入熱鬧活力。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "城崎溫泉夏日物語「夢花火」自七月下旬至八月每逢平日夜晚於柳岸運河上空綻放，並伴隨懷舊夜市與頂級但馬牛饗宴。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "身著浴衣欣賞運河「夢花火」煙火",
+          "scope": "nearby-cultural",
+          "detail": "七月下旬平日晚間九點漫步街頭，仰望絢爛煙火直接在古老木橋上空綻放。"
+        },
+        {
+          "title": "盛夏鮑魚、香魚與但馬牛懷石",
+          "scope": "on-property",
+          "detail": "於清涼榻榻米客室內品嚐冰鎮日本海刺身、鹽烤香魚與豐腴但馬和牛。"
+        },
+        {
+          "title": "竹野濱海岸晨間戲水之旅",
+          "scope": "concierge-access",
+          "detail": "向北搭車 15 分鐘，投入山陰海岸聯合國教科文組織世界地質公園的湛藍清澈海水。"
+        }
+      ],
+      "insiderTip": "七月建議將外湯巡禮安排在清晨七點或晚間九點半過後，避開日間高溫與濕氣。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱盛夏氣溫（23至32°C，降雨適中）使泡湯較為燥熱，但熱鬧的夏日煙火與盂蘭盆節水燈儀式別具風情。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "平日晚間「夢花火」持續照亮小鎮至八月下旬，並伴隨八月初的故鄉祭以及大谿川畔浪漫的放水燈儀式。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夜間「夢花火」與懷舊緣日夜市",
+          "scope": "nearby-cultural",
+          "detail": "沿著垂柳運河感受懷舊日本祭典攤位、清涼刨冰與夜空煙火。"
+        },
+        {
+          "title": "吉之湯深夜靜謐泡湯",
+          "scope": "on-property",
+          "detail": "待晚間十一點夜風為竹林庭園帶來涼意後，獨享不受打擾的舒心泡湯。"
+        },
+        {
+          "title": "三寶西村屋（Sanpou）職人炭火午餐",
+          "scope": "nearby-cultural",
+          "detail": "走訪西村屋位於主街的摩登姊妹餐廳，品嚐爐火直烤但馬珍饈與在地精釀啤酒。"
+        }
+      ],
+      "insiderTip": "請留意西村屋本館不接待 10 歲以下兒童；攜帶幼童的家庭旅客建議改訂姊妹館「西村屋招月庭」。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "微暖且偶有颱風陣雨的天氣（19至27°C，降雨偏高）漸轉為舒爽秋夜，迎來初秋紅楚蟹開捕。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "香住紅楚蟹於九月率先解禁，伴隨新收成的但馬白鸛米、日本栗子與暑期過後清幽許多的外湯浴場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋紅楚蟹與松茸懷石料理",
+          "scope": "on-property",
+          "detail": "搶先品嚐甘甜的秋季紅楚蟹、香氣馥郁的秋蕈與新收但馬米。"
+        },
+        {
+          "title": "平日清幽外湯巡禮",
+          "scope": "nearby-cultural",
+          "detail": "避開人潮從容走訪城崎六座開放外湯，包含坐擁瀑布庭園露天風呂的御所之湯。"
+        },
+        {
+          "title": "出石城下町皿蕎麥麵一日遊",
+          "scope": "concierge-access",
+          "detail": "向南驅車 35 分鐘探訪「但馬小京都」，漫步武家老街並挑戰傳統出石皿蕎麥麵。"
+        }
+      ],
+      "insiderTip": "九月下旬氣候轉涼、泡湯愜意，且能在冬季松葉蟹旺季加價前以靜謐步調品味秋收料理。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "秋高氣爽的宜人氣候（12至21°C，降雨適中）最適合穿浴衣散步、欣賞城崎地車祭與品嚐松茸懷石。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 21,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "震撼人心的城崎秋祭地車祭（10月14日至15日）以木造神轎衝撞與太鼓聲響徹古街，松茸與秋栗亦正值味覺巔峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "城崎秋祭地車祭（10月14日至15日）",
+          "scope": "nearby-cultural",
+          "detail": "親眼見證傳承數百年的熱血儀式，看木造山車在城崎古老街道上激烈交鋒。"
+        },
+        {
+          "title": "秋季松茸與但馬牛懷石晚宴",
+          "scope": "on-property",
+          "detail": "於房內細品香氣四溢的松茸土瓶蒸、秋栗與油花細密的但馬和牛。"
+        },
+        {
+          "title": "城崎纜車與初秋山稜全景",
+          "scope": "nearby-cultural",
+          "detail": "登上大師山頂露台，在清朗十月秋空下遠眺圓山川出海口壯闊景致。"
+        }
+      ],
+      "insiderTip": "若欲參與 10 月 14 至 15 日的地車祭請務必提早預訂，各地祭典愛好者會迅速訂滿城崎頂級溫泉旅館。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽清朗的秋日（7至16°C，降雨適中）完美交會溫泉寺火紅楓葉與十一月七日盛大解禁的松葉蟹季。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "松葉蟹季於十一月七日正式解禁，並於月底舉辦城崎螃蟹感謝祭，同時火紅楓葉映照西村屋青苔庭園與溫泉寺山坡。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季首波松葉蟹懷石饗宴",
+          "scope": "on-property",
+          "detail": "於套房內歡慶日本海活松葉蟹解禁，盡享刺身、炭烤與高湯涮煮的極致鮮甜。"
+        },
+        {
+          "title": "溫泉寺與西村屋庭園紅葉鑑賞",
+          "scope": "nearby-cultural",
+          "detail": "欣賞火紅楓樹點亮溫泉寺後方山林與本館古典青苔庭園的絕美秋色。"
+        },
+        {
+          "title": "晚宴後曼陀羅湯與福之湯泡湯",
+          "scope": "on-property",
+          "detail": "在 8°C 的清冽秋夜星光下，步入熱氣騰騰的露天溫泉徹底舒展。"
+        }
+      ],
+      "insiderTip": "十一月七日以後的住宿請至少提前 4 至 6 個月預訂——紅葉與松葉蟹開季重疊的數週是城崎最搶手的黃金檔期。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "寒峭洋溢節慶氣息的初冬（2至10°C，雨雪豐沛）結合熱氣蒸騰的溫泉、巔峰松葉蟹與初雪景致。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "十二月中下旬常迎來初雪輕覆城崎瓦簷，勾勒出最經典的冬日溫泉畫卷，並伴隨極品松葉蟹宴與傳統跨年除夕準備。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "冬日松葉蟹與但馬牛懷石饗宴",
+          "scope": "on-property",
+          "detail": "在溫暖障子門燈影相伴下，品嚐高橋料理長最具代表性的冬季房內晚宴。"
+        },
+        {
+          "title": "吉之湯冬夜露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "隨著十二月寒夜降臨小鎮，沉浸於點燈竹林庭園的溫熱泉水中。"
+        },
+        {
+          "title": "特急城崎號冬日山林景觀列車",
+          "scope": "concierge-access",
+          "detail": "自京都搭乘 2.5 小時直達列車穿越雲霧杉林抵達城崎溫泉站，再轉乘免費旅館接駁車輕鬆抵達。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年住宿須提前 6 個月以上預訂；建議於下午 4 點前辦理入住，以便在傍晚 6 點螃蟹晚宴前先巡禮兩座外湯。"
+    }
+  }
+}

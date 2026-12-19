@@ -1,0 +1,480 @@
+{
+  "hotelId": 12,
+  "hotelName": "The Tokyo EDITION",
+  "city": "Tokyo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "A lush Kengo Kuma and Ian Schrager collaboration occupying floors 31–36 of Tokyo World Gate in Toranomon, The Tokyo EDITION, Toranomon pairs a 500-plant sky-high Lobby Bar with Tom Aikens' The Jade Room + Garden Terrace and Asia's 50 Best-ranked Gold Bar at EDITION. Its iconic Tokyo Tower-facing terrace peaks in crisp spring and autumn, while dry winter skies deliver razor-sharp city views.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver dazzling close-up Tokyo Tower views from the 31st-floor Lobby Bar and cozy evenings at Gold Bar with low post-holiday crowds.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Dry winter air frames illuminated Tokyo Tower dramatically close from Tower View rooms and The Blue Room. Downstairs, Gold Bar at EDITION pours its storytelling 'Two Faces' cocktail menu in moody golden-age glamour.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Craft Cocktails at Gold Bar at EDITION",
+          "scope": "on-property",
+          "detail": "Experience Asia's 50 Best Bars mixology and live DJs in the sleek ground-floor hideaway (closed Sun–Mon)."
+        },
+        {
+          "title": "31st-Floor Indoor Pool & EDITION Spa",
+          "scope": "on-property",
+          "detail": "Swim beneath sunlit glass skylights and unwind with Le Labo-scented winter spa treatments."
+        },
+        {
+          "title": "Atago Shrine Winter Hatsumode Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 6 minutes to climb the historic 'Stairs of Success' to Tokyo's highest natural hilltop shrine."
+        }
+      ],
+      "insiderTip": "Book a Premier Tokyo Tower View room—the iconic red-and-white tower feels close enough to touch from the window."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to The Jade Room, seasonal Lobby Bar afternoon tea, and nearby Shiba Park's blooming plum trees.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The plant-filled 31st-floor Lobby Bar serves seasonal winter strawberry afternoon tea, while Michelin-starred Chef Tom Aikens' The Jade Room highlights peak winter Japanese produce.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Winter Tasting Dinner at The Jade Room",
+          "scope": "on-property",
+          "detail": "Savor Tom Aikens' contemporary Japanese-accented cuisine overlooking the glittering Minato-ku skyline."
+        },
+        {
+          "title": "Botanical Jungle Afternoon Tea at Lobby Bar",
+          "scope": "on-property",
+          "detail": "Sip seasonal teas surrounded by 500 lush plants and Kengo Kuma's warm timber cladding."
+        }
+      ],
+      "insiderTip": "February is the easiest month to secure prime Tokyo Tower-facing window tables at The Blue Room and The Jade Room."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) reopen breezy evenings on the 31st-floor Garden Terrace alongside late-March cherry blossoms at Shiba Park and Azabudai.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Late March brings blooming sakura to nearby Zojoji Temple, Shiba Park, and Azabudai Hills (5 minutes away), while the 31st-floor Garden Terrace warms up for sunset cocktails facing Tokyo Tower.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Garden Terrace Sunset Cocktails",
+          "scope": "on-property",
+          "detail": "Toast spring dusk outdoors among greenery 31 floors above Toranomon with unobstructed Tokyo Tower views."
+        },
+        {
+          "title": "Zojoji Temple & Shiba Park Sakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes south to photograph cherry blossoms framing historic temple roofs and Tokyo Tower."
+        }
+      ],
+      "insiderTip": "Book a Terrace Suite if you want a massive private landscaped balcony facing Tokyo Tower during spring blossom season."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak open-air dining on The Jade Room + Garden Terrace and vibrant sakura across Minato-ku.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mild April evenings make the sky-high Garden Terrace one of Tokyo's most glamorous open-air dining and cocktail venues, just steps from Azabudai Hills' blooming gardens.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Al Fresco Dinner at The Jade Room + Garden Terrace",
+          "scope": "on-property",
+          "detail": "Dine outdoors on seasonal Japanese-European plates beneath soft terrace lighting and Tokyo Tower."
+        },
+        {
+          "title": "Azabudai Hills & teamLab Borderless Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes south to explore Tokyo's lush garden-city complex and digital art museum."
+        }
+      ],
+      "insiderTip": "Reserve Garden Terrace tables weeks ahead for April weekends, as Tokyo's stylish crowd flocks here at sunset."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes 31st-floor terrace lounging and walking to Roppongi's museums effortless once Golden Week clears.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Lush greenery inside the Lobby Bar mirrors fresh May foliage across Shiba Park and Azabudai Hills, while balmy evenings elevate Gold Bar's late-night DJ sets.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi Hills, 10 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunlit Breakfast at The Blue Room",
+          "scope": "on-property",
+          "detail": "Start mild May mornings in sapphire-velvet banquettes overlooking Tokyo Tower and Tokyo Bay."
+        },
+        {
+          "title": "Roppongi Art & Gallery Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Walk 12 minutes west to Mori Art Museum and Suntory Museum of Art."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer calm Garden Terrace seating and easy spa bookings."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) frequently close the outdoor Garden Terrace, though direct underground Kamiyacho Station access keeps commuting dry.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Direct basement links connect Tokyo World Gate to Kamiyacho Station (Hibiya Line) without an umbrella, while misty rain clouds drift past the 31st-floor jungle lobby.",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "EDITION Spa Signature Black Tea Ritual",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June storms for restorative treatments scented with custom Le Labo black tea."
+        },
+        {
+          "title": "Rainy-Day Cocktails in the 31F Lobby Bar",
+          "scope": "on-property",
+          "detail": "Watch mist swirl around Tokyo Tower from plush white sofas surrounded by 500 indoor plants."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers strong Marriott Bonvoy upgrade odds to Premier Tokyo Tower View rooms."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, favoring air-conditioned dining, indoor pool laps, and late-night Gold Bar sessions.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "After sunset, the 31st-floor Garden Terrace catches welcome bay breezes, while Gold Bar at EDITION stays cool and glamorous until 1:00 AM.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Late-Night Mixology & DJs at Gold Bar",
+          "scope": "on-property",
+          "detail": "Escape summer humidity in Tokyo's sleekest ground-floor cocktail lounge (Tue–Sat)."
+        },
+        {
+          "title": "teamLab Borderless Midday Escape",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to spend peak afternoon heat immersed in air-conditioned digital art."
+        }
+      ],
+      "insiderTip": "Use the direct underground Kamiyacho Station walkway to reach Ginza and Roppongi in air-conditioned comfort."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though the 31st-floor lobby and spa remain a cool, stylish oasis.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "With Toranomon's business towers quiet during mid-August Obon, the 31st-floor indoor pool and Lobby Bar feel relaxed and unhurried.",
+      "oneTimeEvents": [
+        {
+          "title": "New Rules of Play: Art, Children, and Society",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "Major contemporary art exhibition at Mori Art Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Skylight Pool & Cold-Towel Recovery",
+          "scope": "on-property",
+          "detail": "Cool down in the tranquil 31st-floor lap pool and whirlpool during peak afternoon heat."
+        },
+        {
+          "title": "Summer Dinner at The Blue Room",
+          "scope": "on-property",
+          "detail": "Enjoy fresh seasonal international plates overlooking Tokyo Tower's summer white-light illumination."
+        }
+      ],
+      "insiderTip": "Notice Tokyo Tower's seasonal lighting—in summer it switches to cool silver-white LEDs before returning to warm orange in autumn."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit Garden Terrace reliability, though autumn museum exhibitions open nearby.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As summer heat eases in late September, The Jade Room transitions to rich autumn Japanese ingredients and The National Art Center opens its European masterpieces showcase 10 minutes away.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European old masters showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Dinner at The Jade Room",
+          "scope": "on-property",
+          "detail": "Savor Tom Aikens' refined autumn courses in the emerald-toned 31st-floor dining room."
+        },
+        {
+          "title": "Princely Collections Liechtenstein Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Explore European masterpieces 10 minutes away on rainy September afternoons."
+        }
+      ],
+      "insiderTip": "Keep Garden Terrace dining plans flexible in September, as indoor Jade Room tables offer equally dramatic Tokyo Tower views."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 31st-floor Garden Terrace evenings and walking to Azabudai Hills and Roppongi effortless.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Tokyo Tower switches back to its iconic warm orange autumn-winter lighting in October, creating an unforgettable backdrop from the crisp, open-air Garden Terrace.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "Major European art exhibition at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Open-Air Garden Terrace Sunset & Dinner",
+          "scope": "on-property",
+          "detail": "Dine outdoors in crisp 18°C air as Tokyo Tower glows warm orange directly ahead."
+        },
+        {
+          "title": "Gold Bar Autumn Cocktail Flight",
+          "scope": "on-property",
+          "detail": "Sample seasonal Japanese-botanical cocktails in Toranomon's premier nightlife lounge."
+        }
+      ],
+      "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for design-focused luxury travelers in Tokyo."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden foliage in Shiba Park and Atago Shrine with crisp skyline clarity and early holiday lights.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fiery maples at Atago Shrine and Shiba Park glow just minutes away, while Roppongi Hills' Keyakizaka and Azabudai Hills switch on their winter illuminations in mid-to-late November.",
+      "oneTimeEvents": [
+        {
+          "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "European masterpieces showcase at The National Art Center, Tokyo."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Atago Shrine & Shiba Park Autumn Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll through crimson maples and golden ginkgos surrounding Tokyo Tower."
+        },
+        {
+          "title": "Autumn Afternoon Tea at Lobby Bar",
+          "scope": "on-property",
+          "detail": "Unwind in Kengo Kuma's warm timber-and-greenery lobby with seasonal pastries."
+        }
+      ],
+      "insiderTip": "Request a high-floor Premier Tokyo Tower View room in November for crisp autumn sunsets and glittering city lights."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver sparkling Tokyo Tower views, festive menus at The Jade Room, and high-energy holiday nights at Gold Bar.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "The 31st-floor Lobby Bar and Gold Bar host glamorous holiday celebrations and New Year's Eve DJ countdowns, while Azabudai Hills' Christmas Market glows 5 minutes away.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Festive Tasting Menu at The Jade Room",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Tom Aikens' holiday courses and Champagne."
+        },
+        {
+          "title": "Azabudai & Roppongi Winter Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes south to stroll Tokyo's newest Christmas market and glowing avenues."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers full festive energy and crisp skyline views before December 23–31 peak holiday rates."
+    }
+  }
+}

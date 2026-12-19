@@ -1,0 +1,437 @@
+{
+  "hotelId": 97,
+  "hotelName": "JW Marriott Hotel Nara",
+  "city": "Nara",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "Nara's first international luxury hotel blends warm timber craftsmanship and deer-motif artistry with Japanese dining at Azekura, Silk Road Dining, the Flying Stag lobby lounge, an indoor pool, and Spa by JW. Its ancient-capital rhythm peaks during March's Omizutori fire rituals, April cherry blossoms, and November's Shosoin Exhibition and maple foliage, while summer brings oppressive inland basin heat.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, cold winter days (0 to 9°C, low rain) feature Nara's dramatic Wakakusa Yamayaki mountain burning and Silk Road Dining's New Year menu with calm post-holiday rates.",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Silk Road Dining serves its Year-End & New Year Exclusive Course through January 4, 2027. On the fourth Saturday of January, Mount Wakakusa erupts in flames and fireworks for the centuries-old Wakakusa Yamayaki festival, visible across Nara's winter sky.",
+      "oneTimeEvents": [
+        {
+          "title": "Year-End & New Year Exclusive Course at Silk Road Dining",
+          "startDate": "2026-12-27",
+          "endDate": "2027-01-04",
+          "note": "On-property celebratory lunch and dinner courses blending Eastern and Western seasonal flavors."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Wakakusa Yamayaki Mountain Burning & Fireworks",
+          "scope": "nearby-cultural",
+          "detail": "Witness 33 hectares of Mount Wakakusa set ablaze following a winter fireworks display on the fourth Saturday of January."
+        },
+        {
+          "title": "Kaiseki, Sushi & Teppanyaki at Azekura",
+          "scope": "on-property",
+          "detail": "Warm up with winter Nara-sourced kaiseki and Yamato beef seared live at the intimate teppan counter."
+        },
+        {
+          "title": "Spa by JW & 4th-Floor Heated Indoor Pool",
+          "scope": "on-property",
+          "detail": "Unwind in the heated lap pool, jacuzzi, and dry sauna after brisk winter temple walks."
+        }
+      ],
+      "insiderTip": "Book an Executive Room for 2nd-floor Executive Lounge access with generous evening hors d'oeuvres and complimentary Nara sake."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry days (1 to 10°C, low rain) deliver uncrowded UNESCO temple visits, Kasuga Taisha's glowing Setsubun lantern festival, and peak Nara Kotoka strawberry afternoon teas.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "On February 3, Kasuga Taisha illuminates all 3,000 of its bronze and stone lanterns for Setsubun Mantoro. Inside Flying Stag, winter afternoon tea celebrates Nara's prized, ultra-sweet Kotoka strawberries.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kasuga Taisha Setsubun Mantoro Lantern Festival",
+          "scope": "nearby-cultural",
+          "detail": "Walk beneath 3,000 flickering vermilion and stone lanterns at dusk on February 3."
+        },
+        {
+          "title": "Nara Kotoka Strawberry Afternoon Tea at Flying Stag",
+          "scope": "on-property",
+          "detail": "Savor locally harvested winter Kotoka strawberries and artisanal teas beneath Nara-inspired lobby art."
+        }
+      ],
+      "insiderTip": "Take the hotel's complimentary shuttle bus to JR Nara and Kintetsu-Nara stations to save a 15-minute walk in chilly winter air."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild early-spring temperatures (4 to 14°C, moderate rain) feature Todai-ji's 1,250-year-old Omizutori fire festival and late-March cherry blossoms across Nara Park.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "art-design"
+      ],
+      "seasonalHighlights": "Every evening from March 1 to 14, monks swing giant flaming pine torches along the wooden balcony of Todai-ji's Nigatsu-do Hall for Omizutori—heralding spring's arrival in Nara—followed by late-March sakura.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Todai-ji Nigatsu-do Omizutori Fire Ritual",
+          "scope": "nearby-cultural",
+          "detail": "Watch blazing 8-meter pine torches shower sparks over the hillside temple every night from March 1–14."
+        },
+        {
+          "title": "Private Morning Deer & Todai-ji Walk",
+          "scope": "concierge-access",
+          "detail": "Visit the Great Buddha Hall right at opening before day-tripper buses arrive from Kyoto and Osaka."
+        }
+      ],
+      "insiderTip": "For Omizutori, attend between March 2 and 11 (or March 13) to avoid the massive March 12 crush, and wear wool or cotton layers."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (9 to 20°C, moderate rain) pair 1,700 blooming cherry trees in Nara Park with iconic day trips to Mount Yoshino's 30,000 mountainside sakura.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nara Park's weeping cherry trees frame roaming deer and ancient pagodas in early April, while Mount Yoshino (an hour south by Kintetsu train) blankets entire mountain ridges in pink blossoms.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Mount Yoshino Cherry Blossom Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a private car or Kintetsu express to Japan's most celebrated mountainside sakura pilgrimage."
+        },
+        {
+          "title": "Spring Yamato Kaiseki at Azekura",
+          "scope": "on-property",
+          "detail": "Celebrate spring bamboo shoots, sea bream, and traditional Nara vegetables paired with local sake."
+        }
+      ],
+      "insiderTip": "Book April stays 4 to 6 months ahead—Nara is a serene, high-value alternative to Kyoto's sold-out sakura hotels, just 35 minutes away by Kintetsu Limited Express."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (14 to 24°C, moderate rain) showcase Kasuga Taisha's blooming wisteria and fresh emerald temple forests once Golden Week crowds clear.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kasuga Taisha's Manyo Botanical Garden blooms with 20 varieties of fragrant purple wisteria in early-to-mid May, while Nara's historic Naramachi merchant quarter stays breezy and walkable.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kasuga Taisha Manyo Botanical Garden Wisteria",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath cascading purple and white wisteria trellises in fresh May sunshine."
+        },
+        {
+          "title": "JW Garden Herb & Cocktail Workshop",
+          "scope": "on-property",
+          "detail": "Sample signature botanical cocktails crafted with herbs grown on property at Flying Stag."
+        }
+      ],
+      "insiderTip": "Avoid Apr 29–May 5 (Golden Week); mid-to-late May weekdays offer tranquil temple grounds and easy Marriott Bonvoy suite upgrades."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Heavy tsuyu rainy-season downpours and rising humidity (18 to 27°C, high rain) dampen outdoor temple walking, though mossy gardens and hydrangeas glow in the mist.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "Hasedera Temple and Yatadera (Nara's 'Hydrangea Temple') burst into 10,000 rain-kissed blue and purple blossoms, while Nara National Museum provides a dry cultural refuge.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spa by JW Rainy-Day Holistic Ritual",
+          "scope": "on-property",
+          "detail": "Retreat indoors during June downpours for aromatherapy massages, dry sauna, and lap swimming."
+        },
+        {
+          "title": "Nara National Museum Buddhist Sculpture Hall",
+          "scope": "nearby-cultural",
+          "detail": "Explore Japan's finest collection of ancient Buddhist statues completely sheltered from rain."
+        }
+      ],
+      "insiderTip": "June's calmer occupancy offers the year's best value on Griffin Suites and Executive Rooms."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Oppressive inland basin heat and humidity (23 to 32°C, high rain) make midday sightseeing exhausting, favoring early-morning temple visits and air-conditioned dining.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Silk Road Dining introduces refreshing Southeast Asian-inspired summer menus featuring chilled spicy capellini and tropical fruits, while lotus blossoms bloom at Toshodai-ji Temple.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Lotus Viewing at Toshodai-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Visit the 8th-century UNESCO temple 10 minutes west at opening to see pink lotus blossoms before heat peaks."
+        },
+        {
+          "title": "Summer Asian Promotion Lunch at Silk Road Dining",
+          "scope": "on-property",
+          "detail": "Cool down in the open-kitchen dining room with bright, citrus-accented summer dishes."
+        }
+      ],
+      "insiderTip": "Schedule all Nara Park and Naramachi walks before 9:30 AM in July, returning to the indoor pool during peak afternoon heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering basin temperatures (24 to 33°C, high rain) and typhoon risk make daytime exploring grueling, though Nara's magical Tokae candle festival illuminates August nights.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "For ten evenings in early-to-mid August, Nara Tokae illuminates Nara Park with 20,000 flickering hand-lit candles, followed by Kasuga Taisha's Chugen Mantoro (3,000 lit lanterns) on August 14–15.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nara Tokae Candlelight Festival Evening",
+          "scope": "nearby-cultural",
+          "detail": "Stroll after sunset through Nara Park as 20,000 glowing candles illuminate historic pagodas and deer."
+        },
+        {
+          "title": "Executive Lounge & Indoor Pool Midday Escape",
+          "scope": "on-property",
+          "detail": "Stay cool indoors enjoying chilled drinks and pool laps until evening temperatures ease."
+        }
+      ],
+      "insiderTip": "Book early for August 14–15 (Obon and Chugen Mantoro), and use taxis rather than walking during humid summer afternoons."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Lingering warmth and peak typhoon rainfall (19 to 28°C, high rain) create unpredictable weather, though harvest-moon ceremonies at Sarusawa Pond add poetic autumn charm.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late September brings Uneme Matsuri (harvest moon dragon-boat procession on Sarusawa Pond), while Azekura begins introducing early-autumn mushrooms and Nara persimmons.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Kaiseki at Azekura",
+          "scope": "on-property",
+          "detail": "Taste the seasonal transition toward matsutake mushrooms, chestnuts, and Nara's famed persimmons."
+        },
+        {
+          "title": "Naramachi Craft & Sake Brewery Walk",
+          "scope": "nearby-cultural",
+          "detail": "Duck into historic wooden machiya townhouses for local Harushika sake tastings between showers."
+        }
+      ],
+      "insiderTip": "Keep Kintetsu rail plans to Kyoto or Osaka flexible during September typhoon advisories."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, sunny autumn days (13 to 22°C, moderate rain) make exploring Nara's ancient temples effortless and launch the world-renowned annual Shosoin Exhibition.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "In late October, Nara National Museum opens its coveted 17-day annual Shosoin Exhibition, displaying 8th-century Silk Road imperial treasures from Todai-ji's repository—perfectly echoing Silk Road Dining's theme.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Annual Shosoin Imperial Treasures Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Reserve timed tickets to see priceless 8th-century Silk Road artifacts displayed only once a year."
+        },
+        {
+          "title": "Signature JW Nara Burger & Autumn Dinner",
+          "scope": "on-property",
+          "detail": "Sample Nara persimmon-glazed dishes and seasonal Silk Road creations at Silk Road Dining."
+        }
+      ],
+      "insiderTip": "Book timed-entry tickets for the Shosoin Exhibition weeks in advance through the concierge—walk-up tickets sell out daily."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, crisp autumn days (7 to 17°C, low rain) paint Nara Park, Todai-ji, and Isuien Garden in blazing crimson maples and golden ginkgos alongside the Shosoin Exhibition finale.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Fiery red maples and golden ginkgo leaves carpet Nara Park and tranquil Isuien Garden throughout November, offering Kyoto-caliber autumn foliage with noticeably more breathing room.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Isuien & Yoshikien Garden Maple Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll two serene Meiji-era landscape gardens glowing with crimson maples framing Todai-ji's roof."
+        },
+        {
+          "title": "Peak Autumn Teppanyaki at Azekura",
+          "scope": "on-property",
+          "detail": "Indulge in marbled Yamato beef and autumn mushrooms paired with rare Nara sake."
+        }
+      ],
+      "insiderTip": "Book November stays 4 to 6 months ahead, and walk Nara Park at 7:30 AM for golden morning light and quiet deer encounters."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry early-winter days (2 to 11°C, low rain) bring Kasuga Wakamiya On-Matsuri (Dec 15–18), Silk Road Dining's Christmas Course, and Samarkand holiday cocktails at Flying Stag.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Kasuga Taisha holds its 880-year-old Wakamiya On-Matsuri festival (Dec 15–18) with torchlit classical dances. Inside, Silk Road Dining serves its 2026 Christmas Course (Dec 20–26) and Flying Stag pours Samarkand-inspired Christmas cocktails.",
+      "oneTimeEvents": [
+        {
+          "title": "2026 Christmas Course at Silk Road Dining",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-26",
+          "note": "On-property festive lunch and dinner courses celebrating holiday flavors."
+        },
+        {
+          "title": "Year-End & New Year Exclusive Course at Silk Road Dining",
+          "startDate": "2026-12-27",
+          "endDate": "2027-01-04",
+          "note": "On-property celebratory year-end dining experience at Silk Road Dining."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kasuga Wakamiya On-Matsuri Festival",
+          "scope": "nearby-cultural",
+          "detail": "Witness historic Heian-era processions and sacred dances at Kasuga Taisha on December 17."
+        },
+        {
+          "title": "Samarkand Christmas Cocktails at Flying Stag",
+          "scope": "on-property",
+          "detail": "Sip spiced, Nara-botanical holiday cocktails beside the glowing lobby fireplace."
+        }
+      ],
+      "insiderTip": "Early-to-mid December offers crisp skies, historic On-Matsuri rituals, and calmer rates before New Year's week."
+    }
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "hotelId": 123,
+  "hotelName": "首爾江南安達仕酒店 (Andaz Seoul Gangnam)",
+  "city": "首爾",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "坐擁狎鷗亭核心地段、地下直接連通地鐵3號線狎鷗亭站與現代百貨狎鷗亭總店，首爾江南安達仕酒店（Andaz Seoul Gangnam）是江南潮流精品區最具活力與設計感的奢華生活據點。由荷蘭名師Piet Boon以韓國傳統「褓袱（Bojagi）」拼布美學為靈感操刀，館內匯聚Jogakbo Kitchen三大開放式餐飲空間（海鮮炭烤、Meat & Co.牛排館、Bites & Wine）、配備7米巨型LED光影天幕的The Summer House室內恆溫泳池與熱療水療，步行即可串聯新沙洞林蔭道、島山公園、狎鷗亭羅德奧與清潭洞頂級畫廊街。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷一月（-6至2°C）：地下通道直通現代百貨狎鷗亭總店與地鐵3號線免吹寒風，回館泡進7米巨幕LED泳池與熱療桑拿極致享受。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "一月完美展現首爾江南安達仕的摩登便利：從大廳地下通道零寒風直入江南貴婦最愛的現代百貨狎鷗亭總店，或搭地鐵3號線15分鐘跨江直抵景福宮賞雪。回到酒店，在擁有7米巨型LED數位天幕的The Summer House恆溫泳池與熱按摩池徹底暖身，並於Bites & Wine品嚐冬季論山草莓午茶。",
+      "oneTimeEvents": [
+        {
+          "title": "Bites & Wine冬日草莓季與狎鷗亭精品冬促",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "室內直連現代百貨狎鷗亭總店暢逛名品，館內同步推出論山草莓甜點與酒單。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Summer House 7米LED天幕恆溫泳池與三溫暖",
+          "scope": "on-property",
+          "detail": "浸泡於溫暖泳池與按摩池欣賞7米巨幕流轉的首爾光影，隨後於乾濕桑拿排寒舒壓。"
+        },
+        {
+          "title": "Meat & Co. 400°C炭火熟成韓牛晚宴",
+          "scope": "on-property",
+          "detail": "於Piet Boon以韓國傳統拼布為靈感的設計餐飲空間，大啖高溫炭烤頂級韓牛與煙燻時蔬。"
+        },
+        {
+          "title": "地下通道免穿大衣直抵現代百貨狎鷗亭總店",
+          "scope": "nearby-cultural",
+          "detail": "免踏入零下街頭即可逛遍江南名媛雲集的旗艦名品專櫃與頂級美食街。"
+        }
+      ],
+      "insiderTip": "首爾江南安達仕全館客房皆每日免費提供裝滿韓國人氣零食與無酒精飲品的迷你吧，冬日逛街歸來隨時享用超貼心。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴冷晚冬（-3至5°C）：地下直搭3號線15分鐘即達景福宮農曆新年免費慶典（2月6至9日），同時享受清靜的狎鷗亭與林蔭道。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月充分體現首爾江南安達仕串聯南北首爾的黃金交通線：2月6至9日農曆新年期間，由酒店地下直搭地鐵3號線僅15分鐘即抵景福宮與安國站（北村韓屋村）參與免費王宮新年慶典，傍晚悠然返回清靜的狎鷗亭享用炭烤牛排與精選餐酒。",
+      "oneTimeEvents": [
+        {
+          "title": "農曆新年（Seollal）3號線直達北村與景福宮慶典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "酒店地下3號線免轉車直抵安國站（北村・昌德宮）與景福宮，輕鬆暢遊新年免費古宮活動。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "地鐵3號線免轉乘直達景福宮與北村新年巡禮",
+          "scope": "nearby-cultural",
+          "detail": "由酒店地下出發15分鐘直抵古宮欣賞守門將交接、傳統民俗與北村韓屋茶室。"
+        },
+        {
+          "title": "2樓Bites & Wine二月論山草莓時尚下午茶",
+          "scope": "on-property",
+          "detail": "於色彩鮮明的現代空間品嚐正值最甜盛產期的論山草莓塔與氣泡特調。"
+        },
+        {
+          "title": "安達仕B1人氣美食藝文廊（藍瓶咖啡與名店）",
+          "scope": "on-property",
+          "detail": "免踏出大樓即可品嚐藍瓶咖啡（Blue Bottle）、職人麵包與人氣韓食餐酒館。"
+        }
+      ],
+      "insiderTip": "農曆新年若遇街邊小店公休，酒店正下方B1商場的藍瓶咖啡、人氣烘焙與餐廳多數照常營業，非常方便。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "時尚初春（2至11°C）：首爾時裝週讓步行可達的島山公園、林蔭道與狎鷗亭羅德奧湧現設計師快閃店與潮流能量。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月將首爾江南安達仕推向韓國時尚美妝潮流最前線：往西步行10分鐘直抵新沙洞林蔭道（Tamburins、Nonfiction等旗艦香氛與韓潮名店），往東12分鐘則是島山公園Haus Dosan與各大精品快閃店，隨首爾時裝週散發迷人春日活力。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾時裝週與島山・林蔭道旗艦快閃月",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-28",
+          "note": "從酒店步行即可輕鬆逛遍狎鷗亭羅德奧、島山公園與林蔭道最前衛的潮流與美妝快閃店。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "步行時尚雙核心：新沙林蔭道至島山公園散策",
+          "scope": "nearby-cultural",
+          "detail": "步行串聯林蔭道香氛設計名店與島山公園Haus Dosan前衛展廳及人氣早午餐。"
+        },
+        {
+          "title": "Jogakbo Seafood Grill春季海鮮炭烤與自然酒",
+          "scope": "on-property",
+          "detail": "在充滿戲劇張力的2樓開放式廚房享用炭烤春鯛、鮮蛤與清爽自然酒。"
+        },
+        {
+          "title": "The Summer House水療春季草本煥膚療程",
+          "scope": "on-property",
+          "detail": "於靜謐地下芳療空間體驗客製化韓國草本保濕護理，揮別冬日乾燥。"
+        }
+      ],
+      "insiderTip": "入住推薦選擇高樓層寬敞大床房，Piet Boon設計的溫潤採光空間與開闊更衣區讓林蔭道與狎鷗亭血拚後的整理無比舒心。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "時髦賞櫻盛春（8至18°C）：跨過東湖大橋5分鐘即達首爾林夢幻櫻花大道與鹿園，步行更可抵蠶院漢江公園與島山公園花海。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月為首爾江南安達仕開啟最時髦的賞櫻路線：跨過東湖大橋5分鐘即抵網紅必拍的「首爾林櫻花人行天橋」與木蘭林道，步行亦可靜賞島山公園春櫻與蠶院漢江公園河畔花徑，傍晚回到2樓Bites & Wine享受微醺開胃酒。",
+      "oneTimeEvents": [
+        {
+          "title": "首爾林櫻花橋與蠶院漢江公園櫻花高峰",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "跨江北上5分鐘即抵著名的首爾林櫻花步道橋與梅花鹿草坪，並可順遊潮流聖水洞咖啡街。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "首爾林櫻花天橋晨拍與聖水洞早午餐",
+          "scope": "nearby-cultural",
+          "detail": "早上8點跨過東湖大橋獨享首爾林高空櫻花橋絕景，隨後散步至相鄰的聖水洞獨立咖啡烘焙坊。"
+        },
+        {
+          "title": "蠶院漢江公園水岸櫻花與柳綠晨跑",
+          "scope": "nearby-cultural",
+          "detail": "從酒店往北步行12分鐘直抵漢江堤岸，在繁花與垂柳間迎接春日江風。"
+        },
+        {
+          "title": "Jogakbo週末粉紅氣泡早午餐派對",
+          "scope": "on-property",
+          "detail": "在洋溢活力的2樓空間大啖海鮮塔、現切炭烤牛排與暢飲氣泡酒，體驗江南週末儀式感。"
+        }
+      ],
+      "insiderTip": "欲拍出首爾林櫻花橋無人夢幻大片，務必於早上7:30從安達仕搭車5分鐘過橋，賞花後直接轉進聖水洞品嚐職人早午餐。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "和煦暖春（14至24°C）：林蔭道與狎鷗亭羅德奧露天咖啡座全面開放，地下3號線更免轉車直達5月8至9日鍾路聯合國無形文化遺產燃燈會大遊行。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月以22°C明媚春陽點亮狎鷗亭、清潭與林蔭道，沿街風格咖啡館紛紛拉開落地門迎接和風，往北步行12分鐘即達蠶院漢江公園享受日落野餐。5月8日更可由酒店地下直搭3號線至鐘路三街站，零塞車直擊聯合國無形文化遺產燃燈會萬盞蓮花燈遊行！",
+      "oneTimeEvents": [
+        {
+          "title": "首爾燃燈會大遊行與釋迦誕辰日（3號線直達）",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "由地下狎鷗亭站搭3號線僅18分鐘直抵鐘路三街，免受交管影響觀賞5月8日萬燈遊行與曹溪寺燈海。"
+        },
+        {
+          "title": "島山公園與狎鷗亭羅德奧春日露天餐酒季",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "首爾最具時尚氣息的庭院酒館與烘焙露台於五月微風中全面開放。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "搭3號線零塞車直擊聯合國無形文化遺產燃燈會",
+          "scope": "nearby-cultural",
+          "detail": "5月8日晚間由酒店地下直抵鍾路，近距離感受十萬盞手工蓮花燈照亮古都的震撼。"
+        },
+        {
+          "title": "狎鷗亭羅德奧與島山公園自然酒露台巡禮",
+          "scope": "concierge-access",
+          "detail": "請安達仕在地達人團隊推薦步行10分鐘內最紅的自然酒小館與新派韓式餐酒露台。"
+        },
+        {
+          "title": "Bites & Wine韓國草本柑橘原創調酒之夜",
+          "scope": "on-property",
+          "detail": "於2樓熱鬧社交酒廊細味融入濟州漢拏峰橘與松針香氣的原創雞尾酒。"
+        }
+      ],
+      "insiderTip": "5月8日燃燈會大遊行當晚跨江計程車極易塞車逾一小時，直接從安達仕地下搭地鐵3號線至鐘路三街僅需18分鐘，輕鬆又準時。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "晴暖初夏（19至28°C）：六月底梅雨前，Bites & Wine推出創意濟州蘋果芒果冰，狎鷗亭夏夜餐酒露台活力十足。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "六月上中旬的晴暖午後最適合在林蔭道樹蔭下逛選物店，隨時回到安達仕2樓Bites & Wine大啖創意濟州蘋果芒果雪花冰消暑。入夜後步行至蠶院漢江公園水上咖啡或狎鷗亭羅德奧新派韓食小館，享受地道江南初夏夜。",
+      "oneTimeEvents": [
+        {
+          "title": "安達仕夏日蘋果芒果刨冰與狎鷗亭露台夜",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-28",
+          "note": "Bites & Wine推出盛夏限量蘋果芒果冰，搭配梅雨前宜人的島山與林蔭道戶外夏夜。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bites & Wine濟州蘋果芒果雪花冰午後",
+          "scope": "on-property",
+          "detail": "於充滿設計感的2樓空間細味新鮮濟州蘋果芒果雪花冰佐手工雪酪與脆餅。"
+        },
+        {
+          "title": "蠶院漢江公園水上咖啡館日落微風",
+          "scope": "nearby-cultural",
+          "detail": "往北步行12分鐘直抵漢江浮動水岸平台，欣賞金色夕陽與江面微光。"
+        },
+        {
+          "title": "禮賓代訂清潭洞明星級韓式15步驟頭皮水療",
+          "scope": "concierge-access",
+          "detail": "請安達仕禮賓預約距酒店10分鐘的清潭洞頂級明星沙龍，體驗紅遍全球的韓式頂級頭皮水療。"
+        }
+      ],
+      "insiderTip": "狎鷗亭與清潭洞是全球韓式美妝與頂級頭皮水療聖地，建議出發前至少兩週請安達仕禮賓代訂熱門的英語友善頭皮水療或造型沙龍。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "梅雨季高峰（22至29°C，濕熱多雨）：地下通道直連現代百貨狎鷗亭總店、地鐵3號線與7米LED室內泳池，雨天依舊繽紛舒心。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "即便七月豪雨傾瀉江南，首爾江南安達仕依然從容亮麗：地下連通道直抵現代百貨狎鷗亭總店與B1藍瓶咖啡美食廊，若懷念晴空，只需下樓泡進The Summer House熱按摩池，欣賞7米LED巨幕播放的明媚藍天與山海風景。",
+      "oneTimeEvents": [
+        {
+          "title": "狎鷗亭零淋濕百貨漫遊與三伏進補食俗",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "地下通道免撐傘暢逛現代百貨總店與B1商場，並享三伏天滋補料理。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Summer House巨幕LED室內泳池與草本桑拿",
+          "scope": "on-property",
+          "detail": "在7米數位晴空光影與溫暖按摩池中徹底忘卻窗外滂沱梅雨。"
+        },
+        {
+          "title": "2樓Jogakbo海陸雙重炭烤雨日盛宴",
+          "scope": "on-property",
+          "detail": "免踏出酒店大門即可大啖炭烤韓牛、冰鎮生蠔與侍酒師精選美酒。"
+        },
+        {
+          "title": "現代百貨總店與K現代美術館室內藝文日",
+          "scope": "nearby-cultural",
+          "detail": "上午室內暢逛現代百貨，午後搭車5分鐘探訪狎鷗亭K現代美術館特展。"
+        }
+      ],
+      "insiderTip": "七月雨天最舒心的打開方式：先到安達仕B1藍瓶咖啡喝杯手沖，10:30再從地下連通道直接步入現代百貨總店，全程免撐傘。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "熱烈盛夏（23至31°C）：沁涼設計居停搭配傍晚蠶院漢江公園晚風與狎鷗亭越夜越美的餐酒夜生活，盡享江南盛夏。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "八月酷暑讓狎鷗亭切換至越夜越迷人的夏夜節奏——正午高溫留給The Summer House室內泳池與現代百貨、Galleria精品館吹冷氣，晚間7點暑氣散去後，狎鷗亭羅德奧、島山公園與蠶院漢江公園隨即展開首爾最時髦的夏夜微醺生活。",
+      "oneTimeEvents": [
+        {
+          "title": "漢江夏季慶典（蠶院・盤浦）與光復節",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "酒店北側數分鐘即達漢江水岸，欣賞盤浦彩虹噴泉、夏夜爵士與8月15日光復節演出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "入夜探秘狎鷗亭與清潭洞世界級秘密酒吧",
+          "scope": "concierge-access",
+          "detail": "暑氣退去後輕鬆造訪距離酒店僅數分鐘的亞洲50最佳酒吧Alice Cheongdam與Le Chamber。"
+        },
+        {
+          "title": "The Summer House室內泳池午後消暑",
+          "scope": "on-property",
+          "detail": "躲開31°C午後烈陽，在恆溫泳池暢泳並享用每日免費補充的冰涼迷你吧飲品。"
+        },
+        {
+          "title": "盤浦大橋月光彩虹噴泉夏夜散策",
+          "scope": "nearby-cultural",
+          "detail": "晚餐後沿江往西8分鐘欣賞隨樂聲舞動的巨型彩虹噴泉，吹拂沁涼江風。"
+        }
+      ],
+      "insiderTip": "八月夜晚強烈推薦請安達仕禮賓代訂車程10分鐘、入選亞洲50最佳的「Alice Cheongdam」花店秘密酒吧，涼爽又充滿戲劇驚喜。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清潭畫廊之夜頭號設計據點（17至26°C）：9月8至12日藝博週步行即可暢遊清潭國際畫廊群（松隱、貝浩登、Gladstone），並便捷前往DDP與COEX。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月將首爾江南安達仕化為藝術與時尚圈內行藏家的夢幻據點：9月8至12日首爾藝術週期間，步行即能直擊星光雲集的「清潭畫廊之夜」（松隱美術館、貝浩登、Gladstone等），跨過東湖大橋15分鐘亦直達2027年首度遷至DDP的Frieze藝博會！緊接著9月14至16日中秋佳節，林蔭道與漢江共迎皎潔秋月。",
+      "oneTimeEvents": [
+        {
+          "title": "清潭畫廊之夜、2027弗里茲（DDP）與Kiaf（COEX）",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "步行直抵島山與清潭國際畫廊群，跨東湖大橋15分鐘即抵DDP弗里茲藝博會新場館。"
+        },
+        {
+          "title": "韓國中秋節（Chuseok）滿月連假",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "晴朗秋夜賞圓月，並搭地下3號線15分鐘免費暢遊古宮中秋慶典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "清潭與島山畫廊之夜VIP步行巡禮",
+          "scope": "nearby-cultural",
+          "detail": "沿島山大路向東步行串聯松隱美術館、貝浩登與Gladstone藝博週香檳開幕夜。"
+        },
+        {
+          "title": "跨東湖大橋15分鐘直達DDP弗里茲藝博會",
+          "scope": "concierge-access",
+          "detail": "由酒店直北跨橋15分鐘抵DDP看展，入夜返回2樓Bites & Wine與藝術圈同好舉杯暢談。"
+        },
+        {
+          "title": "3號線直達景福宮與北村中秋賞月夜遊",
+          "scope": "nearby-cultural",
+          "detail": "搭地下3號線15分鐘跨江感受中秋清朗月色下的朝鮮古宮風華。"
+        }
+      ],
+      "insiderTip": "2027年Frieze移師DDP後，安達仕正好位居DDP、清潭畫廊群與COEX三點交會黃金軸線，藝博週務必提早預訂並於傍晚5點起步行橫掃清潭開幕夜。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "金黃林蔭道巔峰十月（10至20°C，晴朗少雨）：步行10分鐘的新沙洞林蔭道與跨橋5分鐘的首爾林化作漫天金黃銀杏畫廊，美不勝收。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月是屬於「林蔭道（Garosu-gil）」的金色季節——距安達仕往西步行僅10分鐘的經典銀杏大道全數轉為燦爛金黃，配搭時尚精品櫥窗宛如歐洲秋日。跨東湖大橋5分鐘更可暢遊首爾林金黃銀杏林與紅楓，夜返Meat & Co.細品松露與韓牛饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "新沙洞林蔭道與首爾林金黃銀杏巔峰季",
+          "startDate": "2027-10-18",
+          "endDate": "2027-11-05",
+          "note": "步行10分鐘的林蔭道銀杏大道與跨橋5分鐘的首爾林高聳銀杏森林同步進入最燦爛時刻。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "新沙洞林蔭道金黃銀杏與設計選物晨步",
+          "scope": "nearby-cultural",
+          "detail": "漫步在燦爛金黃的銀杏樹蔭下，悠閒逛遍林蔭道香氛店、獨立烘焙與設計師概念店。"
+        },
+        {
+          "title": "首爾林高聳銀杏森林與梅花鹿園秋遊",
+          "scope": "nearby-cultural",
+          "detail": "跨東湖大橋5分鐘拍下壯觀銀杏林隧道與鏡池楓紅，順道喝杯聖水洞職人手沖。"
+        },
+        {
+          "title": "Meat & Co.十月自然松茸炭烤韓牛晚宴",
+          "scope": "on-property",
+          "detail": "以十月珍貴野生松茸搭配400度炭火韓牛紐約客與醇厚紅酒，盡享秋日美味。"
+        }
+      ],
+      "insiderTip": "十月下旬清晨9點從安達仕搭車5分鐘跨過東湖大橋前往首爾林「銀杏樹林」，斜射晨光穿透整片金黃樹海的景象夢幻絕倫。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽深秋（3至12°C）：十一月上旬林蔭道與島山公園依然鋪滿金黃銀杏落葉，中旬起Galleria與現代百貨隨即搶先點亮精品聖誕外牆。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月上旬的乾爽微風讓林蔭道與島山公園鋪上一層厚實金黃銀杏落葉，散步拍照格外愜意。進入中旬，鄰近的Galleria精品百貨率先點亮每年與國際一線名牌聯名的夢幻聖誕外牆裝置，Bites & Wine亦推出暖心冬日美酒點心。",
+      "oneTimeEvents": [
+        {
+          "title": "林蔭道銀杏落葉毯與Galleria高訂聖誕外牆搶先點燈",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "十一月初賞最後一波金黃銀杏，中旬狎鷗亭Galleria百貨即揭幕年度奢華品牌聯名聖誕裝置。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "島山公園與羅德奧深秋落葉人氣咖啡巡禮",
+          "scope": "nearby-cultural",
+          "detail": "沿鋪滿金黃落葉的巷弄打卡London Bagel Museum島山店、Camel Coffee與設計選物店。"
+        },
+        {
+          "title": "搶先打卡Galleria精品百貨年度高訂聖誕外牆",
+          "scope": "nearby-cultural",
+          "detail": "沿狎鷗亭路往東步行12分鐘，搶在十二月人潮前拍下全韓最時髦的名牌聯名聖誕裝置。"
+        },
+        {
+          "title": "The Summer House深秋熱療桑拿與LED泳池",
+          "scope": "on-property",
+          "detail": "結束8°C微寒散步後回到溫暖泳池與熱按摩池徹底舒壓。"
+        }
+      ],
+      "insiderTip": "距安達仕步行12分鐘的超人氣「London Bagel Museum島山店」週末常排隊逾90分鐘，推薦趁十一月平日早上8點一開門即前往，輕鬆入手熱騰騰貝果。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "高訂聖誕冬日（-4至4°C）：步行暢遊Galleria精品百貨與清潭名品街璀璨聖誕燈飾，搭配安達仕摩登聖誕香檳派對，時尚節慶感滿分。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月將狎鷗亭與清潭名品大道化作全首爾最奢華的戶外高訂聖誕伸展台：從酒店漫步即能一路欣賞Galleria百貨巨型名牌聖誕樹與Dior、LV、Chanel等旗艦店的夢幻冬日燈飾。館內Jogakbo端出歡樂豐盛的聖誕跨年香檳饗宴，地下3號線更能輕鬆直達明洞新世界光雕與光化門燈節。",
+      "oneTimeEvents": [
+        {
+          "title": "狎鷗亭・清潭名品大道高訂聖誕燈海與Galleria巨樹",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "國際頂奢品牌旗艦外牆與Galleria巨型名牌聯名聖誕樹就在酒店步行圈內華麗點燈。"
+        },
+        {
+          "title": "明洞新世界百貨聖誕光雕與首爾燈節",
+          "startDate": "2027-12-10",
+          "endDate": "2027-12-31",
+          "note": "由酒店地下直搭3號線15分鐘即達明洞與光化門冬日節慶燈海現場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "狎鷗亭與清潭高訂名品聖誕燈海夜遊",
+          "scope": "nearby-cultural",
+          "detail": "披上大衣沿狎鷗亭路漫步，一次打卡Galleria高訂聖誕樹、Dior發光雕塑旗艦店與浪漫島山咖啡街。"
+        },
+        {
+          "title": "Jogakbo聖誕氣泡早午餐與平安夜炭烤盛宴",
+          "scope": "on-property",
+          "detail": "在繽紛摩登的2樓空間大啖炭烤肋排、龍蝦、聖誕樹幹蛋糕與暢飲香檳。"
+        },
+        {
+          "title": "Bites & Wine歲末跨年香檳微醺之夜",
+          "scope": "on-property",
+          "detail": "在充滿社交活力的酒廊與江南潮人舉杯共迎新年倒數，優雅度過跨年夜。"
+        }
+      ],
+      "insiderTip": "十二月傍晚6點推薦從安達仕往東漫步，25分鐘內一口氣打卡Galleria高訂聖誕樹、Frank Gehry設計的LV之家與Dior清潭旗艦點燈，是全首爾最時髦的聖誕夜行路線。"
+    }
+  }
+}

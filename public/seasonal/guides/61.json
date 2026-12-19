@@ -1,0 +1,472 @@
+{
+  "hotelId": 61,
+  "hotelName": "InterContinental Sapporo",
+  "city": "Sapporo",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    2,
+    6,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    1,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    3,
+    4,
+    11
+  ],
+  "annualOverview": "Overlooking the tranquil ponds and forested paths of Nakajima Park, Sapporo's flagship luxury hotel pairs serene parkfront architecture with French-inspired dining at AuBlanc, contemporary Hokkaido courses at SAWAKA, and Nikka whisky rituals at Norva. Its calendar shines brightest during February's Snow Festival, cool dry summers, and October's fiery park foliage.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, snowy winter days (-7 to -1C, high snowfall) turn Nakajima Park into a serene white wonderland with quiet galleries and cozy dining.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nakajima Park's snow-blanketed trails open for complimentary cross-country skiing right outside, while Norva serves its SNOWFALL White Afternoon Tea (through Jan 14) and winter crab peaks at SAWAKA.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SNOWFALL White Afternoon Tea at Norva",
+          "scope": "on-property",
+          "detail": "Savor winter-white Hokkaido sweets and fine teas overlooking snow-draped Nakajima Park through January 14."
+        },
+        {
+          "title": "Contemporary Hokkaido Winter Course at SAWAKA",
+          "scope": "on-property",
+          "detail": "Dine on the En, Takumi, or Miyabi tasting menus showcasing peak winter Hokkaido crab and seafood."
+        },
+        {
+          "title": "Cross-Country Skiing in Nakajima Park",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside to glide along groomed winter snow trails circling Shobu Pond."
+        }
+      ],
+      "insiderTip": "Note that SAWAKA is closed Tuesdays and Wednesdays (plus Jan 7, 2027); book Club InterContinental rooms for evening cocktails and nightcaps overlooking the snow."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Deep, crisp winter (-7 to 0C, high snowfall) hosts the world-famous Sapporo Snow Festival just two subway stops away.",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Sapporo Snow Festival (Feb 4-11, 2027) transforms Odori Park and nearby Susukino with monumental snow and ice sculptures, paired with Otaru's Snow Light Path a short train ride away.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sapporo Snow Festival Odori & Susukino Evening Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north to Susukino's illuminated ice sculptures and continue to Odori Park's towering snow statues."
+        },
+        {
+          "title": "NIKKA Highball Paradise at Norva Lounge & Bar",
+          "scope": "on-property",
+          "detail": "Warm up after icy sculpture viewing with a personalized Hokkaido Nikka whisky highball experience."
+        },
+        {
+          "title": "Otaru Snow Light Path Private Day Trip",
+          "scope": "concierge-access",
+          "detail": "Take a 45-minute ride northwest to see glowing glass floats drifting along Otaru's historic canal."
+        }
+      ],
+      "insiderTip": "Book February 4-11 stays at least 6 months ahead; pack slip-on ice cleats for walking on packed-snow sidewalks between Nakajima Park and Susukino."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Slushy snowmelt and icy sidewalks (-3 to 4C, moderate rain/snow) make walking messy between winter festivals and spring bloom.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 4,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Winter crowds vanish as Sapporo thaws, leaving Sapporo Concert Hall Kitara (steps away in Nakajima Park) and the hotel's indoor dining rooms wonderfully tranquil.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Symphony at Sapporo Concert Hall Kitara",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes into Nakajima Park for world-class classical acoustics in one of Japan's finest concert halls."
+        },
+        {
+          "title": "Chef's Experience Course Dinner at AuBlanc",
+          "scope": "on-property",
+          "detail": "Enjoy refined seasonal French-Hokkaido courses and freshly baked Wenz-oven breads indoors."
+        },
+        {
+          "title": "Sapporo Teine Late-Season Day Skiing",
+          "scope": "concierge-access",
+          "detail": "Arrange a 40-minute private transfer to Teine's Olympic slopes for sunny spring skiing without leaving Sapporo."
+        }
+      ],
+      "insiderTip": "Wear waterproof boots with strong traction in March—daytime thaw and overnight refreezing create slick slush on city streets."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, gray transitional weather (3 to 12C, moderate rain) sits between snowmelt and May's cherry blossoms, with bare trees in Nakajima Park.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Snow finally clears from Nakajima Park and Hoheikan (the historic 1880 Meiji guesthouse), while early spring Hokkaido seafood and asparagus begin appearing in late April.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Historic Hoheikan & Japanese Garden Walk",
+          "scope": "nearby-cultural",
+          "detail": "Tour the ultramarine-and-white Meiji-era wooden guesthouse right inside Nakajima Park."
+        },
+        {
+          "title": "No-Time-Limit Lunch Buffet at AuBlanc",
+          "scope": "on-property",
+          "detail": "Linger over Hokkaido cheeses, roasted meats, and artisanal breads overlooking the awakening park."
+        },
+        {
+          "title": "Moerenuma Park Isamu Noguchi Architecture Visit",
+          "scope": "concierge-access",
+          "detail": "Take a 25-minute taxi northeast to admire Noguchi's monumental glass pyramid and sculptural landscapes."
+        }
+      ],
+      "insiderTip": "April offers Sapporo's lowest luxury room rates of the year—ideal if your focus is dining, whisky bars, and museums rather than outdoor blooms."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, sunny spring days (8 to 17C, low rain) bring Hokkaido's late cherry blossoms and the fragrant Sapporo Lilac Festival.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Sapporo's cherry blossoms peak in early May right outside in Nakajima Park and Maruyama Park, followed by the Sapporo Lilac Festival in mid-to-late May with over 400 blooming lilac trees and Hokkaido wine tastings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Sakura Walk in Nakajima Park",
+          "scope": "nearby-cultural",
+          "detail": "Stroll beneath weeping cherry trees reflecting in Shobu Pond steps from the hotel lobby."
+        },
+        {
+          "title": "Sapporo Lilac Festival & Wine Garden",
+          "scope": "nearby-cultural",
+          "detail": "Head to Odori Park in mid-May for blooming purple lilacs, local Hokkaido wine tastings, and outdoor jazz."
+        },
+        {
+          "title": "Spring Seasonal Course at SAWAKA",
+          "scope": "on-property",
+          "detail": "Celebrate Hokkaido's late spring with sweet green asparagus, hairy crab, and delicate seasonal sashimi."
+        }
+      ],
+      "insiderTip": "Target early May for cherry blossoms (booking ahead for Golden Week) or late May for lilacs and noticeably calmer streets."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sunny, dry, and pleasantly mild (13 to 22C, low rain), Sapporo escapes mainland Japan's rainy season and bursts with YOSAKOI Soran energy.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "The electric YOSAKOI Soran Festival (early June) and the historic Hokkaido Shrine Festival (Sapporo Matsuri, June 14-16)—whose lively festival stalls fill Nakajima Park right outside—energize the city.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hokkaido Shrine Festival & Nakajima Park Lanterns",
+          "scope": "nearby-cultural",
+          "detail": "Step directly outside on June 14-16 to experience Sapporo's century-old shrine parade and park festival."
+        },
+        {
+          "title": "YOSAKOI Soran Dance Parade Viewing",
+          "scope": "nearby-cultural",
+          "detail": "Watch thousands of costumed dancers perform high-energy folk routines along Odori Park in early June."
+        },
+        {
+          "title": "Evening Cocktails at Norva Lounge & Bar",
+          "scope": "on-property",
+          "detail": "Toast long, dry June evenings with Hokkaido botanical cocktails overlooking lush park greenery."
+        }
+      ],
+      "insiderTip": "June 14-16 brings vibrant festival energy and evening crowds right into Nakajima Park; request a high-floor room for peaceful views above the festivities."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, breezy, low-humidity days (17 to 25C, moderate rain) make Sapporo an idyllic summer refuge with Odori beer gardens and Furano lavender.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Sapporo Summer Festival (mid-July to mid-August) transforms Odori Park into Japan's largest open-air beer garden, while Furano's lavender fields and Shakotan's summer uni peak within day-trip range.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Furano & Biei Lavender Day Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange a chauffeured day trip to view blooming purple lavender hills and the Blue Pond at peak July color."
+        },
+        {
+          "title": "Odori Park Summer Beer Garden Evening",
+          "scope": "nearby-cultural",
+          "detail": "Sample chilled Sapporo Classic draft beer and Hokkaido grilled lamb under open summer skies."
+        },
+        {
+          "title": "Summer Seafood & Uni Tasting at SAWAKA",
+          "scope": "on-property",
+          "detail": "Indulge in sweet Shakotan sea urchin and chilled summer courses in serene air-conditioned elegance."
+        }
+      ],
+      "insiderTip": "Reserve a private chauffeur for Furano lavender viewing in mid-July and depart by 7:30 AM to beat midday highway traffic."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Pleasant summer warmth (19 to 26C, moderate rain) avoids Honshu's oppressive heat, shining with Susukino's festival, bon-odori, and summer melons.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "The Susukino Festival (early August) brings glowing oiran processions and mikoshi shrines 10 minutes north, while Hokkai Bon Odori dances fill Odori Park and Yubari melons peak.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Susukino Festival & Evening Gastronomy Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk north to witness vibrant summer mikoshi parades before dining at concierge-booked Susukino izakayas."
+        },
+        {
+          "title": "Sapporo Art Park Outdoor Sculpture Walk",
+          "scope": "concierge-access",
+          "detail": "Take a 25-minute taxi south to stroll forested trails dotted with 74 monumental outdoor sculptures."
+        },
+        {
+          "title": "Weekend Dinner Buffet at AuBlanc",
+          "scope": "on-property",
+          "detail": "Feast on peak Hokkaido sweet corn, melons, and freshly grilled seasonal dishes."
+        }
+      ],
+      "insiderTip": "Evenings in Sapporo cool to a comfortable 19-20C in August—perfect for walking back from Susukino along the leafy edge of Nakajima Park."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, comfortable days (14 to 22C, moderate rain) celebrate Hokkaido's bountiful harvest at the month-long Sapporo Autumn Fest.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Sapporo Autumn Fest takes over Odori Park for three weeks in September, showcasing Hokkaido's finest ramen, wines, oysters, and wagyu, while AuBlanc and SAWAKA unveil autumn menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sapporo Autumn Fest Culinary Promenade",
+          "scope": "nearby-cultural",
+          "detail": "Graze across eight city blocks of Hokkaido regional delicacies, craft beers, and Yoichi wines."
+        },
+        {
+          "title": "Yoichi Winery & Nikka Whisky Private Tour",
+          "scope": "concierge-access",
+          "detail": "Drive 60 minutes northwest during grape harvest to taste boutique Hokkaido wines and single-malt whiskies."
+        },
+        {
+          "title": "Autumn Tasting Dinner at AuBlanc",
+          "scope": "on-property",
+          "detail": "Enjoy seasonal Mediterranean-Hokkaido bistro courses paired with freshly baked Wenz-oven breads."
+        }
+      ],
+      "insiderTip": "Visit Sapporo Autumn Fest on weekday mornings (10-11:30 AM) to enjoy Hokkaido's best oysters and wines without weekend queues."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Brisk, sunny days (7 to 16C, moderate rain) transform Nakajima Park right outside the hotel into one of Sapporo's premier autumn foliage spectacles.",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nakajima Park's weeping willows, crimson maples, and golden ginkgos peak in mid-to-late October, mirrored in Shobu Pond right outside the hotel, alongside Hokkaido University's iconic Ginkgo Avenue.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Dawn Foliage Walk Around Nakajima Park",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out the lobby at sunrise to photograph fiery red maples reflecting in the calm park pond."
+        },
+        {
+          "title": "Jozankei Onsen Gorge Foliage Excursion",
+          "scope": "concierge-access",
+          "detail": "Take a 50-minute private transfer south to walk crimson-framed suspension bridges and soak in hot spring footbaths."
+        },
+        {
+          "title": "Autumn Course Dinner at SAWAKA",
+          "scope": "on-property",
+          "detail": "Celebrate peak autumn with Hokkaido matsutake, fresh salmon roe, and seasonal sake pairings."
+        }
+      ],
+      "insiderTip": "Request a park-facing room on floors 10 and above for front-row views of Nakajima Park's blazing October canopy."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, sleety pre-winter weather (1 to 8C, moderate rain/snow) sees autumn leaves fallen before full winter snowpack arrives, though illuminations begin late month.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Sapporo White Illumination and the Munich Christmas Market launch in late November at Odori Park, while Norva debuts its winter SNOWFALL White Afternoon Tea.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sapporo White Illumination & Munich Christmas Market",
+          "scope": "nearby-cultural",
+          "detail": "Browse German holiday ornaments and sip hot glühwein beneath twinkling Odori Park light displays from late November."
+        },
+        {
+          "title": "Winter White Afternoon Tea at Norva",
+          "scope": "on-property",
+          "detail": "Warm up indoors with delicate snow-themed Hokkaido pastries and rare teas."
+        },
+        {
+          "title": "Club InterContinental Evening Cocktails & Nightcap",
+          "scope": "on-property",
+          "detail": "Linger over complimentary evening drinks and Hokkaido snacks as early winter flurries sweep across the park."
+        }
+      ],
+      "insiderTip": "If visiting in November, aim for the final week to catch the opening of the Sapporo White Illumination and Munich Christmas Market."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Snowy, festive winter days (-4 to 2C, high snowfall) sparkle with Sapporo White Illumination, Christmas markets, and cozy whisky lounges.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Sapporo White Illumination and the Munich Christmas Market (through Dec 25) glow across Odori Park, while SAWAKA opens special holiday dates (Dec 23 and Dec 30) and winter crab peaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Munich Christmas Market & White Illumination Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy festive German stalls, roasted almonds, and snow-dusted light sculptures in Odori Park."
+        },
+        {
+          "title": "Festive Dinner at AuBlanc or SAWAKA",
+          "scope": "on-property",
+          "detail": "Celebrate Christmas and year-end with Hokkaido winter seafood, wagyu, and champagne."
+        },
+        {
+          "title": "New Year's Eve Nikka Whisky Toast at Norva",
+          "scope": "on-property",
+          "detail": "Ring in the New Year with rare Hokkaido whiskies and craft cocktails overlooking snowy Nakajima Park."
+        }
+      ],
+      "insiderTip": "Reserve SAWAKA's special holiday openings (Dec 23 and Dec 30) and Christmas dinners at AuBlanc by mid-November."
+    }
+  }
+}

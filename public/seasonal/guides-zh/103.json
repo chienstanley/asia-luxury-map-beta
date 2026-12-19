@@ -1,0 +1,431 @@
+{
+  "hotelId": 103,
+  "hotelName": "THE KUKUNA",
+  "city": "富士河口湖",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    10
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "獨佔河口湖北岸最夢幻的無遮蔽正對富士山視角，THE KUKUNA 跨中央館、廣場館與展望館共 65 間面富士山陽台客房，搭配壯麗的頂樓無邊際天空溫泉、創意餐廳 MOONBOW 及每日限額 5 組的鐵板燒「月光（GEKKO）」。由於乾爽隆冬與深秋能帶來最高富士山能見度，冷季溫泉之旅的體驗遠勝雲霧頻繁的盛夏。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "嚴寒乾爽的冬日（-6至5°C，降雨偏低）於頂樓無邊際溫泉與每間陽台呈現全年最高的富士山清晰度，並有週末冬季煙火助興。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "幾乎每個清晨都能看見白雪覆頂的富士山清晰倒映於過街即達的河口湖面；2027 年 1 月 23 日起週末施放的「河口湖冬季煙火」更直接在飯店湖景陽台正前方綻放。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 河口湖冬季煙火大會",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-23",
+          "note": "週末晚間 8:00 於河口湖上空施放，自 THE KUKUNA 陽台即可正面直擊。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "頂樓無邊際天空溫泉晨曦泡湯",
+          "scope": "on-property",
+          "detail": "浸泡於露天無邊際湯池，靜看朝陽將正前方的白雪富士山染成絕美「赤富士」粉紅。"
+        },
+        {
+          "title": "鐵板燒「月光（GEKKO）」私密晚宴",
+          "scope": "on-property",
+          "detail": "預約每日僅限 5 組的珍貴席次，俯瞰湖景細品現場炙烤頂級和牛與季節海鮮。"
+        },
+        {
+          "title": "房內陽台獨享冬季煙火秀",
+          "scope": "on-property",
+          "detail": "於私人露台從容欣賞週末晚間 8:00 直接在河口湖面綻放的璀璨冬日煙火。"
+        }
+      ],
+      "insiderTip": "強烈推薦預訂附設私人露天風呂的「展望館（Tenbokan）」客房，並善用河口湖站免費接駁車以免冬季結冰自駕。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬空（-5至6°C，降雨偏低）維持巔峰富士山清晰度、富士山之日壓軸煙火與清幽的頂樓天空溫泉晨間時光。",
+      "weather": {
+        "tempMinC": -5,
+        "tempMaxC": 6,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "河口湖冬季煙火每逢週六、日持續施放至 2 月 23 日（富士山之日）；泡湯歸來可於 MOONBOW 享用創意日西式半自助晚宴。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 河口湖冬季煙火大會",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-23",
+          "note": "週末湖畔煙火盛會，並於 2 月 23 日富士山之日迎來壓軸高潮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "富士山之日陽台煙火與山梨美酒",
+          "scope": "on-property",
+          "detail": "於 2 月 23 日在私人露台舉杯品飲山梨葡萄酒，欣賞三處齊發的璀璨煙火。"
+        },
+        {
+          "title": "館內指壓按摩與溫泉循環",
+          "scope": "on-property",
+          "detail": "結合舒緩指壓療程與室內大浴場、頂樓無邊際露天風呂的雙重享受。"
+        }
+      ],
+      "insiderTip": "預訂一泊二食方案請務必於晚間 7:00 前辦理入住，超過 8:00 廚房將無法供應晚餐。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽清晨與漸暖午後（-1至10°C，降雨適中）維持極佳富士山能見度，MOONBOW 與月光亦於三月揭曉春季新菜單。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "3 月 1 日起餐廳 MOONBOW 與鐵板燒「月光」全面換上春季新菜單，清朗三月晨空依然能見積雪豐厚的富士山。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "湖畔步道晨間「逆富士」散步",
+          "scope": "nearby-cultural",
+          "detail": "清晨七點直接過街至湖岸，捕捉無風湖面映照的完美「逆富士」倒影。"
+        },
+        {
+          "title": "MOONBOW 創意料理與半自助饗宴",
+          "scope": "on-property",
+          "detail": "品嚐主廚現做季節主菜，搭配現做甜點與山梨在地葡萄酒。"
+        }
+      ],
+      "insiderTip": "三月建議至少連住兩晚，大幅提高清晨醒來遇見萬里無雲富士山的機率。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "溫和氣溫（4至15°C，降雨適中）為飯店門外北岸步道帶來絕美櫻花，惟人潮巔峰與春霧需要早起搶拍。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月中旬「富士河口湖櫻花祭」就在飯店向西短程步行的北岸步道登場，粉櫻、湖水與富士山同框美不勝收。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "北岸櫻花步道晨曦散步",
+          "scope": "nearby-cultural",
+          "detail": "日出時分向西步行 10 分鐘，拍攝滿開櫻花映襯河口湖與富士山的經典畫面。"
+        },
+        {
+          "title": "忠靈塔清晨五重塔賞櫻之旅",
+          "scope": "nearby-cultural",
+          "detail": "清晨 6:30 搭計程車 15 分鐘前往新倉山淺間公園，捕捉五重塔、粉櫻與富士山同框。"
+        }
+      ],
+      "insiderTip": "四月住宿請提前 6 個月預訂，並於乘車前 30 天搶訂 JR「富士回遊」直達特急車票以免高速公路塞車。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "宜人氣溫（9至20°C，降雨適中）與粉紅富士芝櫻在黃金週過後綻放魅力，惟隨濕度上升富士山能見度略降。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "富士芝櫻祭持續至五月下旬，以粉紅花毯鋪滿本栖湖山麓；溫和湖風亦讓陽台休憩格外愜意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "富士芝櫻祭粉紅花海巡禮",
+          "scope": "nearby-cultural",
+          "detail": "向西驅車 30 分鐘，欣賞 50 萬株粉紅芝櫻映襯殘雪富士山的壯麗景致。"
+        },
+        {
+          "title": "廣場館「風之翼」景觀按摩浴缸露台",
+          "scope": "on-property",
+          "detail": "於 55 平方公尺寬敞和洋室與面湖私人按摩浴缸中徹底放鬆。"
+        }
+      ],
+      "insiderTip": "避開黃金週（4 月 29 日至 5 月 5 日）河口湖嚴重塞車；五月中下旬平日格外清幽。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨雲層與高濕度（13至22°C，降雨偏高）經常完全遮蔽富士山，惟六月下旬鄰近大石公園的薰衣草開始綻放。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "向西 10 分鐘的大石公園於六月下旬迎來河口湖香草節紫色薰衣草初綻，薄霧籠罩的湖景則營造出靜謐的泡湯氛圍。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大石公園初綻薰衣草漫步",
+          "scope": "nearby-cultural",
+          "detail": "六月下旬造訪湖畔香草庭園，欣賞芬芳紫色薰衣草陸續盛開。"
+        },
+        {
+          "title": "久保田一竹美術館雨日參訪",
+          "scope": "nearby-cultural",
+          "detail": "車程 10 分鐘即可於雨日午後細賞描繪富士山四季的手染辻花染和服藝術。"
+        }
+      ],
+      "insiderTip": "六月較低的住房率讓搶手的「展望館」私人露天風呂客房容易預訂許多。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "夏季濕氣與雲層（17至26°C，降雨偏高）導致全年最低的富士山能見度，但高原氣溫仍比東京涼爽宜人。",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "7 月 1 日富士山正式開山，大石公園薰衣草於七月上中旬步入巔峰，山梨香甜水蜜桃亦躍上早餐與甜點餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雲霧聚集前的陽台晨曦守候",
+          "scope": "on-property",
+          "detail": "清晨 5:30 早起，把握盛夏最有機會看見清晰無雪富士山的短暫時刻。"
+        },
+        {
+          "title": "河口湖觀光遊覽船湖風巡航",
+          "scope": "nearby-cultural",
+          "detail": "於 5 分鐘路程外的碼頭登船，迎著涼爽湖風暢遊河口湖。"
+        }
+      ],
+      "insiderTip": "七月請對富士山景致保持彈性心態——盛夏午後山頭多半隱身於雲層之中。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "暑期高峰人潮、午後雷陣雨與厚重雲層（18至27°C，降雨偏高）常遮蔽富士山，但 8 月 5 日湖上祭煙火就在門外盛大施放。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "河口湖年度最大盛事「湖上祭」於 8 月 5 日在湖面施放 1 萬發煙火，自 THE KUKUNA 陽台即可享有絕佳第一排視野。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "8 月 5 日湖上祭萬發煙火陽台鑑賞",
+          "scope": "on-property",
+          "detail": "免去湖岸人擠人，於房內陽台獨享萬發煙火正對眼前綻放的震撼體驗。"
+        },
+        {
+          "title": "夏夜頂樓天空溫泉泡湯",
+          "scope": "on-property",
+          "detail": "待日落高原涼氣降臨湖面後，於露天湯池徹底放鬆。"
+        }
+      ],
+      "insiderTip": "8 月 5 日湖上祭煙火夜客房一開放預訂即秒殺，請務必提早數月鎖定。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "颱風旺季與雲霧（14至23°C，降雨偏高）使能見度較不穩定，但山梨引以為傲的葡萄採收季正值巔峰。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "山梨縣頂級麝香葡萄與巨峰葡萄於九月步入盛產，於 MOONBOW 佐以在地甲州白酒格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "MOONBOW 山梨葡萄酒與創意秋味晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰湖畔暮色，以甲州白酒佐配季節創意料理。"
+        },
+        {
+          "title": "河口湖音樂盒之森美術館參訪",
+          "scope": "nearby-cultural",
+          "detail": "向西 5 分鐘車程，於陣雨空檔欣賞歐洲古董音樂盒與歐式玫瑰園。"
+        }
+      ],
+      "insiderTip": "出發前 3 天請密切留意颱風預報，往返新宿的交通行程請保留彈性。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "清朗秋氣（8至17°C，降雨適中）大幅提升富士山能見度，大石公園火紅掃帚草與早楓亦點亮湖岸。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "富士山通常於十月迎來初雪覆冠，與向西 10 分鐘大石公園滿地火紅的掃帚草（波波草）形成絕美對比。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大石公園火紅掃帚草晨曦散步",
+          "scope": "nearby-cultural",
+          "detail": "在清冽晨光中拍攝火紅掃帚草與初雪富士山同框的秋日奇景。"
+        },
+        {
+          "title": "館內私人包廂秋季晚宴",
+          "scope": "on-property",
+          "detail": "預約每日限額 5 組的私密包廂，享受不受打擾的秋季饗宴。"
+        }
+      ],
+      "insiderTip": "鎖定十月下旬造訪，搶先在十一月人潮巔峰前迎接「富士河口湖紅葉祭」開幕。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的秋日（2至12°C，降雨偏低）完美結合數分鐘路程外的點燈紅葉迴廊，以及每間客房清晰銳利的白雪富士山景致。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "整個十一月「富士河口湖紅葉祭」夜間點亮距飯店僅 5 分鐘的經典楓葉迴廊，晴朗晴空更讓頂樓無邊際溫泉呈現令人屏息的富士山全景。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "楓葉迴廊夜間點燈浪漫散步",
+          "scope": "nearby-cultural",
+          "detail": "距飯店僅 5 分鐘路程，漫步於燈火映照的火紅水岸楓葉隧道。"
+        },
+        {
+          "title": "頂樓無邊際溫泉與白雪富士山全景",
+          "scope": "on-property",
+          "detail": "浸泡於溫熱泉水中，隔著河口湖正面凝望清晰無比的雪冠富士山。"
+        }
+      ],
+      "insiderTip": "十一月住宿請務必提前 6 個月預訂，並建議選擇平日入住以避開週末湖岸嚴重塞車。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "乾冷清澈的冬空（-3至7°C，降雨偏低）帶來極致富士山清晰度與蒸氣頂樓天空溫泉，歲末前人潮亦相對平緩。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月上旬至中旬擁有與一月同樣水晶般澄澈的富士山能見度，卻免去新年車潮，搭配 MOONBOW 與「月光」的節慶冬日菜單格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "晴空日出陽台咖啡與晨間泡湯",
+          "scope": "on-property",
+          "detail": "於私人露台靜賞朝陽點亮白雪覆頂的富士山。"
+        },
+        {
+          "title": "鐵板燒「月光（GEKKO）」冬日歡慶晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰清冽冬夜湖景，品嚐現場炙烤頂級日本和牛與冬季海鮮。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬是內行旅人公認的黃金窗口——既保證極高冬日富士山清晰度，房價亦較跨年親民。"
+    }
+  }
+}

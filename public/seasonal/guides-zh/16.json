@@ -1,0 +1,480 @@
+{
+  "hotelId": 16,
+  "hotelName": "東京費爾蒙酒店 (Fairmont Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "坐擁東京海濱 BLUE FRONT SHIBAURA TOWER S 35至43樓，費爾蒙於日本首間酒店將東京灣與東京鐵塔全景、室內外無邊際泳池、費爾蒙金尊酒廊與43樓 DRIFTWOOD BAR & GRILL、隱藏黑膠酒吧 OFF RECORD 及 Vue Mer 等七間餐飲空間相融；高空露台在春秋兩季最盛，乾燥冬日則可眺望海灣與富士山。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來彩虹大橋、東京灣與東京鐵塔清晰視野，並可散步前往濱離宮恩賜庭園。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓35樓 Vue Mer 與43樓 DRIFTWOOD BAR & GRILL 可清晰眺望彩虹大橋、東京灣與東京鐵塔，往北步行約10分鐘外的濱離宮恩賜庭園亦於新年初舉行傳統放鷹示範。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "43 樓 DRIFTWOOD 晚宴與 OFF RECORD 黑膠酒吧",
+          "scope": "on-property",
+          "detail": "於 DRIFTWOOD 品味木火和牛後，前往隱藏的 43 樓黑膠酒吧聆聽黑膠與小酌。"
+        },
+        {
+          "title": "天際無邊際泳池與桑拿",
+          "scope": "on-property",
+          "detail": "俯瞰東京灣暢遊，並於熱浴桑拿中暖身。"
+        },
+        {
+          "title": "濱離宮恩賜庭園冬日散步與茶屋",
+          "scope": "nearby-cultural",
+          "detail": "往北步行約10分鐘，於松林環抱的茶屋品嚐抹茶。"
+        }
+      ],
+      "insiderTip": "若希望享有專屬酒廊辦理入住、早餐、下午茶與晚間飲品禮遇，可考慮費爾蒙金尊客房。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供清晰海灣視野、下方濱離宮油菜花與從容的週日早午餐及自製琴酒體驗。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "二月下旬濱離宮恩賜庭園可見金黃油菜花，43樓 DRIFTWOOD BAR & GRILL 亦推出週日早午餐與自製琴酒實驗室。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "費爾蒙週日早午餐與自製琴酒實驗室",
+          "scope": "on-property",
+          "detail": "於43樓俯瞰東京鐵塔，調製專屬植物琴酒並享用早午餐。"
+        },
+        {
+          "title": "水際 (Migiwa) 壽司或十辻 (Totsuji) 鐵板燒",
+          "scope": "on-property",
+          "detail": "於35至36樓體驗冬日日式餐飲。"
+        }
+      ],
+      "insiderTip": "冬季連住方案（至2027年3月31日）常搭配每晚 USD 50 等值酒店抵用金，規劃前可先留意。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓43樓露台於黃昏恢復舒適氛圍，鄰近芝公園與濱離宮亦於三月下旬迎來櫻花。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬增上寺、芝公園與濱離宮恩賜庭園（步行約10至15分鐘內）櫻花綻放，43樓露台亦適合黃昏餐前小酌。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約15分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "增上寺與芝公園賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "往西北步行約15分鐘，欣賞櫻花、古寺與東京鐵塔景致。"
+        },
+        {
+          "title": "Vue Mer 法日風格春季下午茶",
+          "scope": "on-property",
+          "detail": "於35樓俯瞰東京灣，享用春旬糕點。"
+        }
+      ],
+      "insiderTip": "若偏好欣賞點燈的東京鐵塔夜景，可留意高樓層東京鐵塔景觀客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來海濱櫻花與清爽的43樓露台及戶外泳池時光。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "溫和四月微風讓戶外休閒池、43樓露台與步行約5分鐘外日出棧橋前往淺草的隅田川賞櫻船皆十分順暢。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "日出棧橋搭乘隅田川賞櫻水上巴士",
+          "scope": "nearby-cultural",
+          "detail": "步行約5分鐘至日出棧橋，沿河畔欣賞春櫻。"
+        },
+        {
+          "title": "43 樓露台調酒與 LAB 實驗特調",
+          "scope": "on-property",
+          "detail": "自戶外露台走入 LAB，俯瞰東京灣品嚐季節調酒。"
+        }
+      ],
+      "insiderTip": "四月週末建議提前3至4個月預訂，自鄰近濱松町站搭東京單軌電車往返羽田機場約15分鐘。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的海濱春日，在黃金週後適合 Kiln & Tonic 柴火餐飲與戶外池畔放鬆。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月中旬芝浦海濱步道與濱離宮一片翠綠，晚間海風讓43樓露台保持舒適。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約15分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kiln & Tonic 柴火小酒館晚宴",
+          "scope": "on-property",
+          "detail": "於35樓享用手工柴火披薩與海濱料理。"
+        },
+        {
+          "title": "戶外休閒池與按摩浴池午後",
+          "scope": "on-property",
+          "detail": "於微風中俯瞰芝浦運河與東京灣。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的泳池與訂位時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響戶外露台與泳池，但室內無邊際泳池、水療與 OFF RECORD 具避雨氛圍。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "六月雨雲掠過東京灣窗景，43樓隱藏黑膠酒吧 OFF RECORD 與費爾蒙水療中心提供安靜的雨天空間。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "費爾蒙水療與室內無邊際泳池",
+          "scope": "on-property",
+          "detail": "六月雨天於室內海景泳池暢遊後，體驗水療護理。"
+        },
+        {
+          "title": "OFF RECORD 黑膠酒吧夜話",
+          "scope": "on-property",
+          "detail": "於43樓私密黑膠空間聆聽類比音樂與品嚐烈酒。"
+        }
+      ],
+      "insiderTip": "六月平日訂房較為從容，可留意連住優惠方案。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但 Vue Mer 水蜜桃下午茶與日落後海風具夏意。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "七月至九月中旬 Vue Mer 推出法式與日式雙版本水蜜桃下午茶及水蜜桃聖代，日落後43樓露台亦吹拂海風。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Vue Mer 夏季水蜜桃下午茶",
+          "scope": "on-property",
+          "detail": "於35樓享用日本水蜜桃糕點與海灣景致。"
+        },
+        {
+          "title": "DRIFTWOOD 日落後海風小酌",
+          "scope": "on-property",
+          "detail": "待暑氣消退後，於43樓露台放鬆。"
+        }
+      ],
+      "insiderTip": "七月正午建議自 BLUE FRONT SHIBAURA 搭乘計程車前往濱松町站。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，35至43樓則提供海灣景致與酒廊避暑。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "海灣景客房可眺望東京灣與夏日雲彩，費爾蒙金尊酒廊則提供冷氣休憩空間。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "費爾蒙金尊酒廊全日避暑",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於酒廊享用飲品、輕食與海灣全景。"
+        },
+        {
+          "title": "竹芝碼頭東京灣晚間遊船",
+          "scope": "nearby-cultural",
+          "detail": "距此約5分鐘車程搭船出海，感受海灣晚風。"
+        }
+      ],
+      "insiderTip": "八月建議預訂海灣景（Bay View）客房欣賞璀璨水岸全景與壯麗夏日夕陽雲彩；若遇颱風天行程則建議保留彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，43樓露台天候較多變，但初秋菜色與特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "九月下旬暑氣漸退，Vue Mer 逐步轉向秋收下午茶，DRIFTWOOD 與水際亦加入初秋海鮮。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約15分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "水際 (Migiwa) 初秋割烹",
+          "scope": "on-property",
+          "detail": "於35樓室內品味當令江戶前壽司。"
+        },
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約15分鐘即可參觀。"
+        }
+      ],
+      "insiderTip": "九月43樓露台視天候而定，室內 DRIFTWOOD 與 OFF RECORD 可作備案。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓43樓露台夜色、濱離宮秋波斯菊與東京灣散步十分自在。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C秋陽照亮芝浦海濱與下方濱離宮秋波斯菊，東京鐵塔亦換上暖橘秋冬燈色。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "43 樓露台夕陽與和牛燒烤",
+          "scope": "on-property",
+          "detail": "於 DRIFTWOOD BAR & GRILL 欣賞暖橘東京鐵塔暮色。"
+        },
+        {
+          "title": "濱離宮恩賜庭園秋波斯菊散步",
+          "scope": "nearby-cultural",
+          "detail": "往北步行約10分鐘，欣賞秋花與海灣景致。"
+        }
+      ],
+      "insiderTip": "十月為港區旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合芝公園與濱離宮紅楓，海灣與彩虹大橋視野亦清晰。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月增上寺與濱離宮恩賜庭園染上紅楓與金黃銀杏，35至43樓亦可清晰眺望彩虹大橋與台場。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "芝公園與濱離宮紅葉巡禮",
+          "scope": "nearby-cultural",
+          "detail": "步行約15分鐘內串聯兩座秋日庭園。"
+        },
+        {
+          "title": "十辻 (Totsuji) 鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "俯瞰清爽晚間海灣，品味秋旬日本牛肉與海鮮。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞秋日夕照與海濱燈火，可留意高樓層東京鐵塔景觀套房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來 Vue Mer「Timeless Celebration」節慶下午茶、DRIFTWOOD 節慶早午餐與海灣景致。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Vue Mer 推出「Timeless Celebration」節慶系列，含兩款聖誕主題下午茶與手工節慶糕點，館內亦安排花藝聖誕工坊，DRIFTWOOD 亦供應節慶早午餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Vue Mer Timeless Celebration 下午茶",
+          "scope": "on-property",
+          "detail": "於35樓享用聖誕法日甜點歡慶十二月。"
+        },
+        {
+          "title": "DRIFTWOOD 節慶早午餐與調酒",
+          "scope": "on-property",
+          "detail": "俯瞰東京鐵塔與彩虹大橋，享受假期氛圍。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬房價較年底跨年高峰平穩；若計畫聖誕檔期入住，建議留意 12 月 22 日前推出的節慶住宿禮遇方案。"
+    }
+  }
+}

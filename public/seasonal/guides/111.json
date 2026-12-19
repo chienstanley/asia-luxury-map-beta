@@ -1,0 +1,574 @@
+{
+  "hotelId": 111,
+  "hotelName": "Signiel Seoul",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Occupying floors 76 through 101 of Korea's tallest skyscraper—the 555-meter Lotte World Tower—Signiel Seoul is one of the highest ultra-luxury hotels on Earth. Guests glide above the clouds with 1-MICHELIN-Star modern Korean dining at BICENA (81F), French haute cuisine at STAY by Yannick Alléno (81F), Asia's highest Champagne bar Bar 81, complimentary evening Champagne in the 79F Salon de Signiel, and an 85th-floor indoor sky pool & Retreat Signiel Spa—all soaring directly above Seokchon Lake's legendary April cherry blossoms, October foliage, Lotte World Mall, and December 31 Tower countdown.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crystal-clear sub-zero skies (-6 to 2°C) yield 50 km visibility from floors 76–101, turning snow-dusted Seoul and Olympic Park into an aerial diorama while Lotte World Mall stays heated below.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "January's crisp dry air creates the clearest visibility of the entire year from Signiel Seoul's 76th–101st floor windows, revealing snow-frosted Bukhansan peaks and the gleaming curve of the Han River far below. Never step into the frost if you prefer: take the private express elevator straight into Lotte World Mall, Lotte Concert Hall, and Lotte Museum of Art, then return for complimentary evening Champagne at 79F Salon de Signiel.",
+      "oneTimeEvents": [
+        {
+          "title": "Lotte Museum of Art Winter Exhibition & Jamsil Ice Rink",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Direct indoor elevator access links Signiel to Lotte Museum of Art (7F), Lotte Concert Hall, and indoor Lotte World skating."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "85F Cloud-Level Heated Pool & Retreat Signiel Sauna",
+          "scope": "on-property",
+          "detail": "Float 85 floors above icy Seoul inside the sky-lit indoor infinity pool and panoramic Finnish sauna."
+        },
+        {
+          "title": "1-MICHELIN-Star BICENA Winter Korean Tasting (81F)",
+          "scope": "on-property",
+          "detail": "Savor refined royal Korean winter dishes—truffle abalone porridge and aged Hanwoo—served on KwangJuYo porcelain above the clouds."
+        },
+        {
+          "title": "Lotte Concert Hall Classical Gala Directly Downstairs",
+          "scope": "nearby-cultural",
+          "detail": "Ride the elevator straight down to Seoul's premier vineyard-style symphony hall for winter philharmonic concerts."
+        }
+      ],
+      "insiderTip": "Request a Han River View room (north-west facing) in January—winter sunset rays hit the river and N Seoul Tower head-on, and crystal cold air eliminates summer haze completely."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) brings auspicious Michelin Korean dining at BICENA, peak Nonsan strawberry desserts at The Lounge, and serene sky views.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February marries Korea's Seollal Lunar New Year holiday (Feb 6–9) with Signiel Seoul's theatrical cloud-level hospitality—elevated tteokguk rice-cake courses at 1-MICHELIN-Star BICENA, fragrant winter strawberry pastries by Yannick Alléno's patisserie team at 79F The Lounge, and serene Seokchon Lake sunrise walks before exploring Seoul Sky's 123F glass floor.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Lotte World Folk Museum Traditions",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Traditional Seollal folk games unfold downstairs at Lotte World Folk Museum alongside auspicious fine dining on 81F."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "79F Salon de Signiel Evening Champagne & Patisserie",
+          "scope": "on-property",
+          "detail": "Every Signiel guest enjoys complimentary afternoon snacks and evening Champagne hours overlooking twilight Seoul."
+        },
+        {
+          "title": "STAY by Yannick Alléno French Winter Haute Cuisine",
+          "scope": "on-property",
+          "detail": "Experience classic French sauces reimagined with Korean winter truffles and shellfish in a glittering gold-and-crystal 81F salon."
+        },
+        {
+          "title": "Seoul Sky 117F–123F Glass Deck Morning Ascent",
+          "scope": "concierge-access",
+          "detail": "Have concierge arrange priority tickets up to Korea's highest observation deck on a crystal-clear February morning."
+        }
+      ],
+      "insiderTip": "Don't miss the complimentary 5:00–8:00 PM Champagne hour inside 79F Salon de Signiel—arrive by 4:50 PM on Seollal weekends to snag the coveted corner window sofas."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring prelude (2–11°C): Olympic Park's sculptural hills and Songnidan-gil indie cafes stir with early plum blossoms ahead of April's Seokchon Lake cherry rush.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March brings brisk sunshine over Jamsil before April's blossom frenzy: explore neighboring Songnidan-gil's Michelin Bib Gourmand noodle spots and sunlit coffee roasteries, wander Olympic Park's Baekje earthen fortress mounds, and return to Bar 81 for rare grower Champagnes as sunset stretches later across the Han River.",
+      "oneTimeEvents": [
+        {
+          "title": "Seokchon Lake Pre-Blossom Walk & Olympic Park Spring Sculptures",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-31",
+          "note": "Early magnolias and forsythia appear along Songpa's lakeside promenade and Olympic Park's Lone Tree Hill."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Songnidan-gil Artisanal Cafe & Patisserie Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes past Seokchon Lake into Jamsil's trendiest backstreet lane lined with indie bistros and Seoul's viral dessert boutiques."
+        },
+        {
+          "title": "Bar 81 Grower Champagne Flight Above the Clouds",
+          "scope": "on-property",
+          "detail": "Sample rare vintage Champagnes from Asia's largest high-altitude Champagne list as golden March twilight illuminates Gangnam."
+        },
+        {
+          "title": "Olympic Park Soma Museum & Baekje Fortress Walk",
+          "scope": "nearby-cultural",
+          "detail": "Explore 200+ monumental outdoor sculptures and 2,000-year-old Mongchontoseong fortress ramparts ten minutes east."
+        }
+      ],
+      "insiderTip": "Ask Signiel's butler team about complimentary pressing and in-room Korean tea service upon arrival—March's shoulder rates make upgrading to a Premier River View room far more attainable."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Korea's most spectacular aerial cherry blossom view (8–18°C): 1,000+ King Cherry trees encircle Seokchon Lake directly beneath Signiel's windows during the Seokchon Lake Cherry Blossom Festival.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April unveils one of Asia's most breathtaking seasonal spectacles right beneath your bedroom window: over 1,000 mature King Cherry trees erupt in a complete 2.5 km pink ring around Seokchon Lake for the Seokchon Lake Cherry Blossom Festival. From floors 76–101 you gaze straight down onto a glowing pastel halo wrapping Lotte World's castle island, while morning guests beat the million-strong crowds by strolling the lake at 6:30 AM.",
+      "oneTimeEvents": [
+        {
+          "title": "Seokchon Lake Cherry Blossom Festival (Directly Below Signiel)",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "Over 1,000 King Cherry trees ring East and West Seokchon Lake directly at the base of Lotte World Tower, illuminated nightly with lakeside concerts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "6:30 AM Seokchon Lake Complete Cherry Blossom Loop",
+          "scope": "nearby-cultural",
+          "detail": "Step straight out of the tower at sunrise to circle both East and West lakes beneath uninterrupted pale-pink arches reflected in mirror-calm water."
+        },
+        {
+          "title": "Aerial Cherry-Halo Breakfast & High Tea at 79F The Lounge",
+          "scope": "on-property",
+          "detail": "Sip spring floral teas while peering straight down 350 meters onto the shimmering pink ring encircling Seokchon Lake."
+        },
+        {
+          "title": "BICENA Spring Korean Blossom Tasting Menu (81F)",
+          "scope": "on-property",
+          "detail": "Celebrate April with seasonal wild mountain greens, Jeju red tilefish, and delicate blossom-inspired courses at Signiel's MICHELIN-starred kitchen."
+        }
+      ],
+      "insiderTip": "For the first two weeks of April, request a south-facing 'Seokchon Lake / City View' room instead of River View—looking directly down into the illuminated pink cherry ring around Seokchon Lake is unforgettable."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Emerald spring perfection (14–24°C): Olympic Park's vast rose gardens burst into bloom alongside Jamsil's waterfront breezes and Seoul's UNESCO Yeon Deung Hoe Lantern Parade (May 8–9).",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "May wraps Jamsil in lush green parklands: neighboring Olympic Park unveils its fragrant Rose Plaza with over 20,000 blooming roses, while Seokchon Lake hosts open-air evening jazz under balmy 22°C skies. A swift ride west along Line 2 or concierge car connects effortlessly to Bongeunsa Temple's glowing Buddha's Birthday lantern canopies (May 13) and Jongno's UNESCO Lotus Lantern Parade (May 8).",
+      "oneTimeEvents": [
+        {
+          "title": "Yeon Deung Hoe (UNESCO Lotus Lantern Parade) & Bongeunsa Lanterns",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Main Jongno parade May 8; nearby Gangnam landmark Bongeunsa Temple (10 min away) glows with tens of thousands of lanterns through Buddha's Birthday on May 13."
+        },
+        {
+          "title": "Olympic Park Rose Festival",
+          "startDate": "2027-05-20",
+          "endDate": "2027-05-31",
+          "note": "Over 200 rose varieties bloom across Olympic Park's terraced gardens minutes east of Signiel."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Twilight Lantern Illumination",
+          "scope": "concierge-access",
+          "detail": "Take a 10-minute hotel car to Gangnam's 8th-century hillside temple as thousands of colorful lotus lanterns glow against modern skyscrapers."
+        },
+        {
+          "title": "Olympic Park Rose Plaza & Lone Tree Sunset",
+          "scope": "nearby-cultural",
+          "detail": "Stroll blooming rose terraces and golden green meadows at Seoul's grandest urban park."
+        },
+        {
+          "title": "STAY Spring Degustation & Bar 81 Rosé Champagne",
+          "scope": "on-property",
+          "detail": "Pair Yannick Alléno's delicate spring asparagus and lobster courses with chilled rosé Champagne 81 floors up."
+        }
+      ],
+      "insiderTip": "Combine a late-afternoon stroll through Olympic Park's Rose Plaza with dinner on Songnidan-gil, then return to Bar 81 at 9:30 PM for live DJ beats and shimmering 360-degree night vistas."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–28°C): 79F The Lounge unveils one of Seoul's most decadent Jeju apple-mango bingsu creations above sunlit river panoramas ahead of late-June rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June launches Signiel Seoul's viral summer indulgence—finely spun milk shaved ice piled high with fragrant Jeju apple-mango and Yannick Alléno-crafted mango coulis at 79F The Lounge, framed by long golden sunsets over the Han River. Outdoors before late-June rains, Jamsil Hangang Park buzzes with evening cycling and riverside breezes.",
+      "oneTimeEvents": [
+        {
+          "title": "Signiel 79F Jeju Apple-Mango Bingsu Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "One of Korea's most celebrated luxury bingsu offerings launches at 79F The Lounge overlooking the Han River and Gangnam."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "79F The Lounge Signature Apple-Mango Bingsu",
+          "scope": "on-property",
+          "detail": "Savor melt-in-the-mouth Jeju apple-mango shaved ice with Valrhona accents 320 meters above Seoul."
+        },
+        {
+          "title": "Retreat Signiel Spa Alpine Cooling Ritual (86F)",
+          "scope": "on-property",
+          "detail": "Indulge in ultra-hydrating Swiss/Korean botanical facials and aromatherapy high above June's warming streets."
+        },
+        {
+          "title": "Jamsil Hangang Park Sunset Cycling & Watersports",
+          "scope": "nearby-cultural",
+          "detail": "Watch windsurfers and paddleboarders glide along the wide eastern Han River basin five minutes north of the tower."
+        }
+      ],
+      "insiderTip": "Reserve a window table at 79F The Lounge for Signiel's Jeju apple-mango bingsu at least 3 days in advance in June—only a limited number of bowls are plated daily."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain): low clouds literally drift past 85F windows while direct indoor elevators to Lotte World Mall, Aquarium, and Concert Hall keep stays 100% dry.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July's monsoon turns Signiel Seoul into a surreal cloud-castle—on stormy days you literally sit inside billowing white mist 85 floors up while lightning flashes below. Thanks to Lotte World Tower's vast vertical city, guests enjoy MICHELIN dining, Lotte World Mall's luxury flagships, Lotte Museum of Art, and Lotte World Aquarium without ever opening an umbrella.",
+      "oneTimeEvents": [
+        {
+          "title": "Vertical-City Rain-Proof Retreat & Sambok Fine Dining",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "Zero-umbrella indoor access to Seoul's largest luxury mall complex plus restorative Korean Sambok courses at BICENA."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cloud-Mist Swim at 85F Indoor Pool & Thermal Sauna",
+          "scope": "on-property",
+          "detail": "Watch monsoon clouds drift directly against floor-to-ceiling glass while floating in warm 85th-floor waters."
+        },
+        {
+          "title": "Zero-Rain Vertical Culture: Lotte Museum, Cinema & Aquarium",
+          "scope": "nearby-cultural",
+          "detail": "Descend straight into Jamsil's mega-complex for contemporary exhibitions, Charlotte VIP cinema, and Korean designer shopping."
+        },
+        {
+          "title": "BICENA Restorative Sambok Korean Gastronomy",
+          "scope": "on-property",
+          "detail": "Beat July humidity with refined Korean summer broths, abalone, and artisan makgeolli pairings on 81F."
+        }
+      ],
+      "insiderTip": "Be aware that on heavy July cloud-ceiling days, floors 76–101 can sit completely inside white cloud fog—if crisp views matter most to you, pick spring, autumn, or clear winter instead."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot high summer (23–31°C): glacial indoor luxury 80 floors up pairs with twilight Jamsil Hangang Summer Festival and Seokchon Lake evening breezes.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "August's fierce 31°C heat highlights Signiel Seoul's effortless cool—spend scorching afternoons gliding through the 85F cloud pool, shopping Lotte World Mall's flagship boutiques, and savoring chilled Champagne in Salon de Signiel. Once dusk cools the river valley, step down for Seokchon Lake's illuminated evening strolls and Jamsil Hangang Park's summer waterfront festival.",
+      "oneTimeEvents": [
+        {
+          "title": "Hangang Summer Festival (Jamsil) & Liberation Day",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Evening outdoor concerts, water-sports showcases, and August 15 Liberation Day celebrations energize Jamsil's waterfront."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bar 81 Summer Sunset Champagne & Caviar Ritual",
+          "scope": "on-property",
+          "detail": "Toast vivid August thunderhead sunsets from Asia's highest Champagne bar in crisp air-conditioned elegance."
+        },
+        {
+          "title": "Evening Seokchon Lake Promenade & Lotte World Castle Lights",
+          "scope": "nearby-cultural",
+          "detail": "Wait until 7:30 PM to stroll the cool lakeside loop watching the illuminated Magic Island castle shimmer on the water."
+        },
+        {
+          "title": "Jamsil Baseball Stadium KBO Night Game Experience",
+          "scope": "concierge-access",
+          "detail": "Have concierge secure seats 10 minutes west at Jamsil Stadium for Korea's famously electric, song-filled summer baseball culture."
+        }
+      ],
+      "insiderTip": "Catching a summer evening KBO baseball game at Jamsil Stadium (10 minutes away via Line 2) is one of Seoul's most unforgettable August cultural highs—ask concierge to book 'Orange Zone' cheering seats."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp glamorous early autumn (17–26°C): 10 minutes from Kiaf Seoul (COEX), 25 minutes from Frieze Seoul 2027 (DDP), and unmatched cloud-level views of Chuseok's full moon (Sep 15).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September restores diamond-sharp visibility across the Han River valley just in time for Seoul Art Week (Sep 8–12)—placing Signiel Seoul 10 minutes from Kiaf at COEX and directly on Subway Line 2 to Frieze Seoul 2027 at DDP. Days later, Chuseok's harvest full moon (Sep 15) appears breathtakingly close from floors 76–101 while Olympic Park's yellow cosmos fields burst into bloom.",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf Seoul (COEX) & Frieze Seoul 2027 (DDP)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "10 minutes to Kiaf at COEX and direct Line 2 rail to Frieze's new 2027 home at Dongdaemun Design Plaza."
+        },
+        {
+          "title": "Chuseok Harvest Moon at 400 Meters & Olympic Park Cosmos",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Watch Korea's September 15 full moon rise eye-level from 81F alongside golden yellow cosmos blooming across Olympic Park."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Art-Week VIP Shuttle to COEX & Direct Line 2 to DDP",
+          "scope": "concierge-access",
+          "detail": "Cover both Kiaf and Frieze seamlessly before hosting collector nightcaps high above Seoul at Bar 81."
+        },
+        {
+          "title": "BICENA Chuseok Harvest Moon 1-MICHELIN Feast",
+          "scope": "on-property",
+          "detail": "Dine on seasonal pine mushrooms, freshly harvested Korean rice, and traditional songpyeon 81 floors up beneath the September 15 full moon."
+        },
+        {
+          "title": "Olympic Park Wildflower Hill Yellow Cosmos Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll rolling hillsides blanketed in bright golden sulfur cosmos under crisp 23°C early-autumn sun."
+        }
+      ],
+      "insiderTip": "For Chuseok full moon night (Sep 15), request an east-facing room or reserve a 7:30 PM eastern window seat at Bar 81—watching the colossal amber harvest moon climb over Namhansanseong mountains eye-level is surreal."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dazzling aerial autumn (10–20°C): blazing scarlet maples and golden ginkgos encircle Seokchon Lake directly below while Olympic Park's pink muhly grass hits peak glow.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October mirrors April's aerial miracle in fiery autumn tones: Seokchon Lake directly beneath Lotte World Tower erupts into a glowing ring of crimson Korean maples and butter-yellow ginkgos, while nearby Olympic Park blushes with feathery pink muhly grass under cobalt October skies. Indoors, STAY and BICENA showcase Korea's prized wild pine mushroom (songi) harvest.",
+      "oneTimeEvents": [
+        {
+          "title": "Seokchon Lake Autumn Foliage Festival & Olympic Park Pink Muhly",
+          "startDate": "2027-10-15",
+          "endDate": "2027-11-02",
+          "note": "Blazing maple reflections wrap Seokchon Lake directly below Signiel while Olympic Park's Wildflower Hill glows with feathery pink muhly grass."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Seokchon Lake Sunrise Maple-Reflection Walk",
+          "scope": "nearby-cultural",
+          "detail": "Circle the tranquil lakeside trail in crisp 12°C morning air as fiery maple canopies and Lotte World Tower mirror in still water."
+        },
+        {
+          "title": "Olympic Park Pink Muhly & Ginkgo Avenue Photowalk",
+          "scope": "nearby-cultural",
+          "detail": "Explore Seoul's grandest autumn color palette—feathery rose-pink muhly grass, golden ginkgo lanes, and crimson Zelkova trees."
+        },
+        {
+          "title": "BICENA Wild Korean Pine Mushroom (Songi) Tasting",
+          "scope": "on-property",
+          "detail": "Savor fragrant October pine mushrooms harvested from Gangwon forests paired with Hanwoo beef high on 81F."
+        }
+      ],
+      "insiderTip": "Visit Olympic Park's Pink Muhly field at 4:30 PM in mid-October when low golden sun backlights the feathery pink plumes, then return straight to 79F Salon de Signiel for 5:00 PM complimentary Champagne."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): lingering golden ginkgos around Seokchon Lake meet the mid-November debut of Lotte World Tower's dazzling outdoor European Christmas Market.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "November delivers a magical seasonal bridge directly at Signiel Seoul's doorstep: golden ginkgo leaves carpet Seokchon Lake and Songpa's boulevards through early November, and by mid-month Lotte World Tower's World Park Plaza unveils its colossal outdoor European Christmas Market—complete with a towering 22-meter musical fir tree, vintage carousel, and mulled-wine chalets.",
+      "oneTimeEvents": [
+        {
+          "title": "Lotte World Tower Outdoor Christmas Market Early Opening",
+          "startDate": "2027-11-14",
+          "endDate": "2027-11-30",
+          "note": "Giant 22m musical Christmas tree, vintage carousel, and European market chalets open directly at the tower plaza mid-November."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Access Stroll Through Lotte World Tower Christmas Market",
+          "scope": "nearby-cultural",
+          "detail": "Step straight downstairs on a calm November weekday evening for spiced glühwein, artisan ornaments, and vintage carousel photos before December lines surge."
+        },
+        {
+          "title": "Seokchon Lake Golden Ginkgo Carpet Morning",
+          "scope": "nearby-cultural",
+          "detail": "Enjoy crisp 9°C blue-sky walks along lakeside paths glowing in late-autumn gold."
+        },
+        {
+          "title": "STAY Autumn White-Truffle & Vintage Wine Evening",
+          "scope": "on-property",
+          "detail": "Indulge in shaved Piedmont white truffles and classic French haute cuisine high on 81F."
+        }
+      ],
+      "insiderTip": "Lotte World Tower's outdoor Christmas Market requires timed entry passes on weekends—visit Monday–Thursday evenings in late November right after its opening for relaxed strolling and sparkling photos."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Korea's undisputed New Year's Eve icon (-4 to 4°C): Lotte World Tower hosts Seoul's most spectacular countdown light show directly above the glittering Christmas Market plaza.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "December is Signiel Seoul's crowning spectacle: downstairs, Lotte World Tower's World Park Plaza glows as Seoul's grandest European Christmas Village with a 22-meter musical tree and carousel, while upstairs on floors 79–81 Yannick Alléno's STAY, BICENA, and Bar 81 stage ultra-glamorous festive galas culminating in Lotte World Tower's famous New Year's Eve countdown illumination.",
+      "oneTimeEvents": [
+        {
+          "title": "Lotte World Tower Christmas Market & Carousel Wonderland",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Snow-machine showers, nightly light shows, giant Christmas tree, and gourmet market booths directly outside the tower entrance."
+        },
+        {
+          "title": "Lotte World Tower New Year's Eve Midnight Countdown",
+          "startDate": "2027-12-31",
+          "endDate": "2027-12-31",
+          "note": "Korea's tallest skyscraper becomes a 555-meter digital countdown beacon ringing in the New Year above Seoul."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bar 81 New Year's Eve Champagne Countdown Above Seoul",
+          "scope": "on-property",
+          "detail": "Toast midnight with prestige cuvée Champagne 81 floors up as fireworks flicker across the entire Seoul basin."
+        },
+        {
+          "title": "STAY Christmas Eve Black-Truffle & Caviar Gala",
+          "scope": "on-property",
+          "detail": "Indulge in Yannick Alléno's once-a-year multi-course French festive tasting overlooking glittering winter Gangnam."
+        },
+        {
+          "title": "World Park Plaza Snow-Show & Carousel Night Walk",
+          "scope": "nearby-cultural",
+          "detail": "Bundle up for 30 minutes downstairs to sip hot mulled wine beneath artificial snowfalls and glowing chalet roofs."
+        }
+      ],
+      "insiderTip": "December 24 and 31 at Signiel Seoul sell out 4–6 months ahead—lock in a STAY or Bar 81 dining reservation the exact day you confirm your room, and check hotel guest fast-track access for the downstairs Christmas Market."
+    }
+  }
+}

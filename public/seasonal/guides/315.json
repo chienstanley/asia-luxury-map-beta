@@ -1,0 +1,580 @@
+{
+  "hotelId": 315,
+  "hotelName": "Grand InterContinental Seoul Parnas",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Reimagined with a sweeping panoramic glass facade directly integrated with Parnas Mall, Hyundai Department Store Trade Center, COEX Convention Center, and Starfield Library—Grand InterContinental Seoul Parnas is Gangnam's grandest true five-star flagship. Renowned for its serene 34th-floor Club InterContinental lounge, viral seasonal strawberry & apple-mango royal teas at the soaring Lobby Lounge & Bar, master Peking duck at Wei Lou (34F), classic kaiseki at Hakone, Grand Kitchen buffet, and Metropolitan Fitness Club—it is Seoul's premier zero-umbrella base for Kiaf Seoul at COEX, Bongeunsa Temple festivals, and December's Starfield holiday tree.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp sub-zero winter (-6 to 2°C): completely coat-free indoor access to Parnas Mall, Hyundai Department Store, COEX Starfield Library, and viral Lobby Lounge strawberry towers.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "January reveals why Grand InterContinental Seoul Parnas is Seoul's ultimate winter fortress: step directly from the grand marble lobby into Parnas Mall's luxury boutiques, Hyundai Department Store Trade Center, and COEX's soaring Starfield Library without ever feeling -6°C winds. Back inside, the sunlit Lobby Lounge & Bar debuts its famed 'Strawberry Gourmet Boutique' royal afternoon tea while 34F Wei Lou roasts whole Peking duck high above winter Gangnam.",
+      "oneTimeEvents": [
+        {
+          "title": "Parnas Strawberry Gourmet Boutique & Indoor COEX Winter Season",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Direct indoor passageways connect the hotel to Hyundai Department Store, Parnas Mall, and COEX's winter cultural exhibitions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lobby Lounge & Bar Royal Strawberry Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Indulge in multi-tiered Nonsan strawberry patisserie and sparkling tea beneath grand floral installations and live evening melodies."
+        },
+        {
+          "title": "Metropolitan Fitness Club 25m Heated Pool & Thermal Sauna",
+          "scope": "on-property",
+          "detail": "Escape winter frost inside Parnas's expansive third-floor wellness club featuring heated lap lanes, whirlpools, and dry cedar saunas."
+        },
+        {
+          "title": "Zero-Coat Indoor Circuit: Parnas Mall, Hyundai Dept. & Starfield Library",
+          "scope": "nearby-cultural",
+          "detail": "Spend an entire sub-zero afternoon exploring luxury fashion, gourmet Korean food halls, and COEX's 13-meter book wall without an overcoat."
+        }
+      ],
+      "insiderTip": "Book a 'Club InterContinental' room in winter—the 34th-floor private lounge serves bespoke chef-plated breakfast, royal afternoon tea, and generous evening cocktails overlooking crystal-clear Gangnam."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) brings auspicious 34F Peking duck banquets at Wei Lou, Hakone winter kaiseki, and peaceful walks to Bongeunsa Temple.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "During Korea's four-day Seollal Lunar New Year (Feb 6–9), Samseong-dong hushes into peaceful holiday rhythm while Grand InterContinental Seoul Parnas shines with multigenerational celebration feasts—whole roasted Peking duck and dim sum high on 34F at Wei Lou, seasonal winter kaiseki at Hakone, and effortless walking access to New Year prayers at Bongeunsa Temple.",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal Lunar New Year & Bongeunsa Temple New Year Prayers",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Walk 8 minutes past COEX to historic Bongeunsa Temple for Seollal morning rituals alongside auspicious 34F Chinese banquets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "34F Wei Lou Seollal Peking Duck & Abalone Banquet",
+          "scope": "on-property",
+          "detail": "Celebrate Lunar New Year overlooking Gangnam's skyline with tableside-carved Peking duck, double-boiled soups, and aged Shaoxing wine."
+        },
+        {
+          "title": "Hakone Traditional Japanese Winter Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor pristine winter yellowtail, snow crab, and seasonal dashi courses inside tranquil private Japanese dining rooms."
+        },
+        {
+          "title": "Seollal Morning Walk to Bongeunsa Temple & Seonjeongneung",
+          "scope": "nearby-cultural",
+          "detail": "Explore Gangnam's two historic cultural treasures in quiet holiday air minutes from the lobby."
+        }
+      ],
+      "insiderTip": "Reserve Wei Lou's private 34F window rooms at least two weeks ahead for Seollal weekend—Korean families pack the restaurant for its legendary Peking duck and panoramic Gangnam views."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp early spring (2–11°C): Bongeunsa Temple's crimson plum blossoms bloom mid-March minutes away while COEX hosts major spring design & coffee expos.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March previews spring right outside Parnas's doors: ancient red plum trees (Hongmae) burst open beside Bongeunsa Temple's wooden pavilions eight minutes north, while neighboring COEX halls host Korea's celebrated Seoul Living Design Fair and artisanal spring exhibitions. Indoors, Grand Kitchen debuts fresh Korean spring mountain herbs and coastal shellfish across its gleaming open kitchens.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Living Design Fair (COEX) & Bongeunsa Red Plum Bloom",
+          "startDate": "2027-03-10",
+          "endDate": "2027-03-28",
+          "note": "Korea's premier interior design showcase takes place directly next door at COEX alongside mid-March crimson plum blossoms at Bongeunsa."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Direct Indoor Entry to COEX Spring Design Exhibitions",
+          "scope": "nearby-cultural",
+          "detail": "Discover Korea's hottest ceramicists, furniture makers, and lifestyle brands steps from the hotel lobby."
+        },
+        {
+          "title": "Bongeunsa Temple Red Plum (Hongmae) Morning Walk",
+          "scope": "nearby-cultural",
+          "detail": "Capture vivid crimson plum blossoms framed against historic wooden shrines before April crowds arrive."
+        },
+        {
+          "title": "Grand Kitchen Live-Station Spring Seafood & Hanwoo Feast",
+          "scope": "on-property",
+          "detail": "Enjoy one of Seoul's highest-acclaimed hotel buffets showcasing spring sea bream, steamed crab, and Korean botanical greens."
+        }
+      ],
+      "insiderTip": "Don't miss the Parnas Mall 'Parnas Gourmet' basement arcade directly connected to the hotel—in March it's the easiest place in Gangnam to sample cult Seoul bakeries and specialty coffee without queueing outdoors."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak spring splendor (8–18°C): two subway stops (4 minutes) to Seokchon Lake's 1,000 cherry blossoms plus walkable Bongeunsa & Tancheon Stream blooms right beside COEX.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "April turns Samseong-dong into a stress-free luxury cherry blossom launchpad: ride Line 2 directly beneath Parnas two stops east to Seokchon Lake's iconic 1,000-tree blossom ring, wander peaceful Bongeunsa Temple's blooming hillside eight minutes away, and return for spring blossom pastries at Lobby Lounge & Bar or panoramic Club InterContinental sunset pours on 34F.",
+      "oneTimeEvents": [
+        {
+          "title": "Seokchon Lake Cherry Blossom Festival & Bongeunsa Spring Blooms",
+          "startDate": "2027-04-03",
+          "endDate": "2027-04-12",
+          "note": "Four minutes via direct Line 2 from Parnas's basement to Jamsil's world-famous cherry blossom lake, paired with serene blossoms at Bongeunsa."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "6:30 AM Zero-Traffic Line 2 Hop to Seokchon Lake Blossoms",
+          "scope": "concierge-access",
+          "detail": "Zip four minutes east to circle Seokchon Lake under empty pale-pink cherry canopies before tour buses arrive."
+        },
+        {
+          "title": "Hakone Spring Sakura-Inspired Kaiseki Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate spring with sea bream, bamboo shoots, and cherry-leaf accents crafted by Hakone's master Japanese chefs."
+        },
+        {
+          "title": "Tancheon Stream & Bongeunsa Temple Blossom Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk east from COEX along Tancheon's quiet riverside cherry trees favored by local runners and photographers."
+        }
+      ],
+      "insiderTip": "Request a high-floor 'Junior Suite' or 'Classic Panoramic' room facing north-east—you get gleaming morning sunlight over COEX, Bongeunsa's wooded hillside, and Lotte World Tower rising in the distance."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Balmy emerald spring (14–24°C): Bongeunsa Temple glows with tens of thousands of Buddha's Birthday lotus lanterns (May 8–13) just 8 minutes away on foot alongside COEX outdoor festivals.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "May bathes Samseong-dong in crisp 22°C brilliance as neighboring Bongeunsa Temple—an 8-minute walk from Parnas—illuminates tens of thousands of vibrant paper lotus lanterns leading into Buddha's Birthday (May 13). Directly outside COEX's East Plaza, Seoul's C-Festival and spring craft-beer & gourmet markets animate warm evenings before returning to 34F Club InterContinental calm.",
+      "oneTimeEvents": [
+        {
+          "title": "Bongeunsa Temple Lotus Lanterns & Buddha's Birthday",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Tens of thousands of glowing prayer lanterns canopy Bongeunsa Temple 8 minutes on foot from Parnas; Jongno hosts the UNESCO parade May 8."
+        },
+        {
+          "title": "COEX Spring Plaza Cultural & Gourmet Festival",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-16",
+          "note": "Open-air concerts, K-craft pop-ups, and artisanal food trucks enliven COEX Plaza directly next door."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple Dusk Lotus Lantern Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll north past COEX at twilight to admire glowing rainbow lantern pavilions set dramatically against Gangnam's skyscrapers."
+        },
+        {
+          "title": "34F Club InterContinental Twilight Champagne Hour",
+          "scope": "on-property",
+          "detail": "Watch emerald May dusk settle across southern Seoul while enjoying chef-prepared canapés and chilled bubbles."
+        },
+        {
+          "title": "Seonjeongneung UNESCO Royal Forest & Olympic Park Roses",
+          "scope": "concierge-access",
+          "detail": "Pair nearby Joseon pine-forest trails with Olympic Park's 20,000 blooming May roses ten minutes east."
+        }
+      ],
+      "insiderTip": "Combine Bongeunsa Temple's illuminated lanterns on May 11–13 with dinner at nearby COEX or 34F Wei Lou—walking back along Yeongdong-daero in 20°C evening air is pure joy."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm early summer (19–28°C): Lobby Lounge & Bar unveils its viral Jeju Apple-Mango Royal Bingsu alongside frosty indoor luxury ahead of late-June rains.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June launches one of Seoul's most photographed summer traditions at Grand InterContinental Seoul Parnas: the Lobby Lounge & Bar's decadent Jeju Apple-Mango Bingsu (sculpted with whole sweet mango halves, passionfruit pearls, and hand-churned mango gelato). Before late-June Jangma rains gather, sunny afternoons invite Han River breezes and cool shopping inside directly linked Hyundai Department Store.",
+      "oneTimeEvents": [
+        {
+          "title": "Parnas Jeju Apple-Mango Royal Bingsu & Early-Summer Tea",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Signature Korean luxury summer shaved-ice dessert debuts at the soaring Lobby Lounge & Bar."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Lobby Lounge & Bar Signature Jeju Apple-Mango Bingsu",
+          "scope": "on-property",
+          "detail": "Share towering milk-snow ice laden with fragrant Jeju apple-mango and tropical fruit sorbets inside Parnas's grand sunlit lobby."
+        },
+        {
+          "title": "Hakone Summer Chilled Inaniwa Udon & Sashimi Lunch",
+          "scope": "on-property",
+          "detail": "Beat rising summer warmth with silky iced udon and seasonal coastal sashimi in quiet Japanese elegance."
+        },
+        {
+          "title": "Jamsil & Ttukseom Hangang Park Sunset Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute ride to the Han River waterfront to enjoy crisp early-June sunset light over windsurfers."
+        }
+      ],
+      "insiderTip": "Parnas's Jeju Apple-Mango Bingsu is generous enough for 2–3 people—pair it with their chilled floral iced teas on a weekday afternoon around 2:30 PM to avoid weekend lobby queues."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak Jangma monsoon (22–29°C, high rain): Parnas is arguably Seoul's #1 rain-proof 5-star hotel—seamlessly connected indoors to Parnas Mall, Hyundai Dept. Store, COEX, and Line 2 Subway.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "If business or summer plans bring you to Seoul during July's Jangma monsoon, Grand InterContinental Seoul Parnas is an unmatched all-weather fortress: you can shop luxury flagships at Hyundai Department Store, browse COEX Starfield Library, visit COEX Aquarium, catch boutique cinema screenings, and board Subway Line 2 without ever seeing a single raindrop.",
+      "oneTimeEvents": [
+        {
+          "title": "Zero-Umbrella COEX Mega-Complex & Sambok Culinary Season",
+          "startDate": "2027-07-10",
+          "endDate": "2027-07-28",
+          "note": "Direct indoor passages link four major retail/cultural hubs while Wei Lou and Grand Kitchen serve restorative Sambok summer broths."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Full-Day Rain-Proof Circuit: Hyundai Dept., Parnas Mall & COEX",
+          "scope": "nearby-cultural",
+          "detail": "Stay bone-dry while exploring Korea's grandest underground retail, dining, cinema, and cultural ecosystem."
+        },
+        {
+          "title": "Wei Lou Double-Boiled Ginseng & Abalone Sambok Broth (34F)",
+          "scope": "on-property",
+          "detail": "Restore energy during July's humid heat over masterfully steamed medicinal Cantonese soups high above the storm clouds."
+        },
+        {
+          "title": "Metropolitan Fitness Club Indoor Pool & Thermal Recovery",
+          "scope": "on-property",
+          "detail": "Turn monsoon afternoons into unhurried spa-club relaxation with hot mineral baths and lap swimming."
+        }
+      ],
+      "insiderTip": "Use the hotel's basement corridor directly into Hyundai Department Store Trade Center's B1 gourmet food hall on rainy July evenings—it carries Seoul's best artisanal banchan, pastries, and wine."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Hot high summer (23–31°C): glacial indoor luxury, Club InterContinental indulgence, and indoor COEX/Aquarium entertainment make Parnas a favorite August family & luxury staycation.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "August's blistering afternoon sun highlights Parnas's effortless urban-resort scale: generous newly renovated rooms, frosty underground access to COEX Aquarium and Starfield Library, chilled Jeju mango bingsu in the lobby, and breezy 34th-floor evening cocktails once sunset cools Gangnam's boulevards.",
+      "oneTimeEvents": [
+        {
+          "title": "COEX Summer Pop-Up Festivals & Liberation Day (Aug 15)",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-20",
+          "note": "Air-conditioned indoor design, character, and gourmet fairs at COEX pair with evening Han River summer festivals."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Cool Family & Luxury Escape: COEX Aquarium & Starfield",
+          "scope": "nearby-cultural",
+          "detail": "Escape 31°C streets underground inside Korea's premier marine aquarium and giant air-conditioned library."
+        },
+        {
+          "title": "34F Club InterContinental Summer Sunset Cocktails",
+          "scope": "on-property",
+          "detail": "Watch vivid August twilight glow across Samseong-dong while sipping chilled gin fizzes and champagne."
+        },
+        {
+          "title": "Jamsil Stadium KBO Night Game or Han River Breeze",
+          "scope": "concierge-access",
+          "detail": "Zip one subway stop east to Sports Complex at dusk for Korea's joyful summer baseball atmosphere."
+        }
+      ],
+      "insiderTip": "For August family trips, ask for Parnas's spacious Junior Suite (67 sqm)—its oversized living area, direct indoor access to COEX Aquarium, and chilled welcome fruit make summer heat disappear."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Seoul's #1 Zero-Step Kiaf HQ (17–26°C): directly attached indoors to COEX (Kiaf Seoul, Sep 8–12) and direct Line 2 rail to Frieze Seoul 2027 (DDP), followed by Chuseok (Sep 14–16).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September showcases Grand InterContinental Seoul Parnas's unrivaled institutional prestige: directly connected indoors to COEX Hall A & B, it is the seamless official-caliber base for Kiaf Seoul (Sep 8–12), while Subway Line 2 right beneath the hotel delivers collectors straight to Frieze Seoul 2027's landmark debut at DDP. Days later, Chuseok (Sep 14–16) illuminates 34F Wei Lou and Bongeunsa Temple under crisp harvest moonlight.",
+      "oneTimeEvents": [
+        {
+          "title": "Kiaf Seoul (Directly Connected at COEX) & Frieze 2027 (DDP)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Walk straight indoors from Parnas into Kiaf at COEX; hop direct Line 2 underground to Frieze Seoul 2027 at Dongdaemun Design Plaza."
+        },
+        {
+          "title": "Chuseok Harvest Moon Festival",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Harvest full moon on Sep 15 pairs with calm Gangnam streets, artisanal songpyeon, and crisp evening walks to Bongeunsa."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Zero-Commute Kiaf Seoul & Express Line 2 to Frieze DDP",
+          "scope": "nearby-cultural",
+          "detail": "Glide straight indoors into COEX for Kiaf VIP hours, pause in your room between fairs, and ride direct Line 2 to DDP without traffic."
+        },
+        {
+          "title": "34F Club InterContinental Collector Debrief & Chuseok Moonrise",
+          "scope": "on-property",
+          "detail": "Host art-week conversations over vintage wines high on 34F with panoramic views stretching toward Namsan and Jamsil."
+        },
+        {
+          "title": "Cheongdam Gallery Night Private Car Transfer",
+          "scope": "concierge-access",
+          "detail": "Take a 5-minute hotel car north to SongEun, Perrotin, and Gladstone galleries during Seoul Art Week's evening openings."
+        }
+      ],
+      "insiderTip": "For Kiaf Seoul (Sep 8–12), Parnas's indoor walkway directly into COEX beats every other hotel in Korea if you're carrying catalogs or switching outfits between fair viewings and evening collector dinners."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp golden autumn (10–20°C, low rain): Gangnam Festival unfolds directly outside at COEX Plaza while Bongeunsa Temple and Seonjeongneung blaze in peak crimson and gold.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October kicks off right outside Grand InterContinental Seoul Parnas with the electric Gangnam Festival (fashion runways, gourmet pop-ups, and K-pop concerts at Yeongdong-daero & COEX), before crisp sapphire skies ignite Bongeunsa Temple and Seonjeongneung Royal Tombs—both walkable—in blazing crimson maples and towering golden ginkgos. Inside, Hakone and Wei Lou celebrate Korea's prized autumn matsutake and crab harvest.",
+      "oneTimeEvents": [
+        {
+          "title": "Gangnam Festival (COEX Plaza & Yeongdong-daero)",
+          "startDate": "2027-10-01",
+          "endDate": "2027-10-05",
+          "note": "Live outdoor K-pop concerts, international marathon, fashion showcases, and street food festivals right outside Parnas."
+        },
+        {
+          "title": "Bongeunsa Temple & Seonjeongneung Peak Autumn Foliage",
+          "startDate": "2027-10-20",
+          "endDate": "2027-11-04",
+          "note": "Two walkable historic sanctuaries erupt in scarlet maple and butter-yellow ginkgo under crystal October skies."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bongeunsa Temple & Seonjeongneung Golden Foliage Circuit",
+          "scope": "nearby-cultural",
+          "detail": "Link both historic wooded landmarks in one crisp 15°C morning walk as scarlet maples glow against ancient tiles and royal mounds."
+        },
+        {
+          "title": "Hakone Autumn Matsutake & Dobin-Mushi Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor fragrant wild autumn pine mushrooms steamed in earthen teapots alongside seasonal grilled Pacific saury and premium sake."
+        },
+        {
+          "title": "Seokchon Lake Autumn Foliage Hop via Line 2",
+          "scope": "concierge-access",
+          "detail": "Zip four minutes east to stroll Jamsil's fiery crimson lakeside loop reflected beneath Lotte World Tower."
+        }
+      ],
+      "insiderTip": "On October weekends, pair a crisp morning foliage walk through Bongeunsa Temple with Grand Kitchen's acclaimed Sunday autumn seafood brunch—book Grand Kitchen at least 10 days ahead."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp late autumn (3–12°C): golden ginkgos linger through early November before COEX Starfield Library right next door unveils Seoul's iconic giant golden Christmas tree.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "November rewards guests with peaceful late-autumn elegance: golden ginkgo leaves carpet Samseong-dong and Bongeunsa Temple in early November, while by mid-to-late month Parnas's grand lobby unveils its beloved charity 'Tree of Hope' (200 glittering signature holiday teddy bears) alongside neighboring Starfield Library's giant indoor golden Christmas tree.",
+      "oneTimeEvents": [
+        {
+          "title": "Parnas 'Tree of Hope' Unveiling & Starfield Early Holiday Tree",
+          "startDate": "2027-11-15",
+          "endDate": "2027-11-30",
+          "note": "Parnas's beloved annual charity Christmas tree adorned with bespoke bears debuts alongside COEX Starfield Library's giant golden fir."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Access Photos at Starfield Library's Giant Golden Tree",
+          "scope": "nearby-cultural",
+          "detail": "Walk indoors straight into COEX on a quiet November morning to capture Seoul's iconic 13-meter book-wall tree before December crowds arrive."
+        },
+        {
+          "title": "Wei Lou Peak-Season Steamed Hairy Crab Feast (34F)",
+          "scope": "on-property",
+          "detail": "Indulge in rich November golden crab roe, ginger tea, and roasted crispy pork belly high above autumn Gangnam."
+        },
+        {
+          "title": "Bongeunsa Late Ginkgo Carpet & Warm Sauna Afternoon",
+          "scope": "nearby-cultural",
+          "detail": "Wander yellow-carpeted temple lanes in crisp 9°C air before warming up inside Metropolitan Fitness Club's thermal baths."
+        }
+      ],
+      "insiderTip": "Stay in the second half of November to enjoy both Parnas's signature 'Tree of Hope' lobby display and COEX Starfield Library's Christmas tree at shoulder-season room rates."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Grand festive powerhouse (-4 to 4°C): directly connected indoors to COEX Starfield Library's colossal golden Christmas tree, Parnas's iconic Tree of Hope, and glittering year-end feasts.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "December transforms Grand InterContinental Seoul Parnas into Gangnam's grandest festive hub: the soaring marble lobby glows with its towering charity 'Tree of Hope' and holiday patisserie boutique, while an indoor two-minute stroll puts you beneath COEX Starfield Library's famous giant golden Christmas tree and evening book-wall projection show. Outside, Yeongdong-daero's giant 3D K-Pop Square screen counts down to midnight on New Year's Eve.",
+      "oneTimeEvents": [
+        {
+          "title": "COEX Starfield Library Giant Golden Christmas Tree & Seoul Winter Festa",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
+          "note": "Directly connected indoors to Parnas; nightly projection shows sweep across the 13-meter book wall alongside Yeongdong-daero's giant 3D holiday wave."
+        },
+        {
+          "title": "Parnas Merry-Go-Round & Couture Christmas Cake Season",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-25",
+          "note": "Grand Deli's viral sculptural Merry-Go-Round chocolate Christmas cake is among Korea's most sought-after luxury holiday collectibles."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Indoor Coat-Free Visit to Starfield Library Holiday Projection Show",
+          "scope": "nearby-cultural",
+          "detail": "Walk straight from the lobby at 7:00 PM or 8:00 PM to watch festive light animations dance across thousands of books."
+        },
+        {
+          "title": "Grand Kitchen & 34F Wei Lou Christmas Eve Gala",
+          "scope": "on-property",
+          "detail": "Feast on roasted turkey, lobster, Hanwoo prime rib, or 34th-floor Cantonese delicacies overlooking winter Gangnam."
+        },
+        {
+          "title": "Yeongdong-daero 3D Countdown & Club InterContinental Champagne Toast",
+          "scope": "on-property",
+          "detail": "Watch midnight light up COEX's colossal 3D screens before raising a glass of vintage Champagne high on 34F."
+        }
+      ],
+      "insiderTip": "Grand Deli's limited-edition 'Merry-Go-Round' sculptural chocolate Christmas cake sells out weeks before December 24—ask concierge to check pre-order slots early if celebrating Christmas in Seoul."
+    }
+  }
+}

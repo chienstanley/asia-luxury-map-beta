@@ -1,0 +1,432 @@
+{
+  "hotelId": 259,
+  "hotelName": "Wanosato",
+  "city": "Takayama",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "Set beside the clear Miyagawa River 20 minutes south of central Takayama, this intimate eight-room Relais & Châteaux ryokan centers on a 160-year-old thatched-roof gassho-zukuri farmhouse, sunken irori hearth dining, and communal cypress and riverside rotenburo onsen. Deep snowy winters, Takayama's iconic April and October float festivals, and blazing autumn gorge foliage define its finest seasons.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sub-zero snowy days (-6 to 2C, high snowfall) blanket the 160-year-old thatched roof in deep white for magical riverside snow-viewing baths and Shirakawa-go light-ups.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Heavy Hida snowstorms turn Wanosato's thatched gassho-zukuri farmhouse into a living folk-tale painting, while nearby UNESCO-listed Shirakawa-go hosts its coveted Sunday-evening Winter Light-Up events.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Irori Hearthside Hida Beef & River Char Dinner",
+          "scope": "on-property",
+          "detail": "Gather around the glowing sunken charcoal hearth for skewered iwana river fish, marbled A5 Hida beef, and Hida wild-boar hot pot."
+        },
+        {
+          "title": "Snow-Rimmed Riverside Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in steaming communal open-air thermal waters listening to the Miyagawa River flow past snowbanks."
+        },
+        {
+          "title": "Shirakawa-go Winter Snow Village Excursion",
+          "scope": "concierge-access",
+          "detail": "Drive 55 minutes northwest to wander deep snow-covered gassho-zukuri farmhouses in crisp winter air."
+        }
+      ],
+      "insiderTip": "Note that Wanosato retains the heritage communal-only onsen model (no private in-room onsen); book the complimentary shuttle from JR Takayama Station rather than driving on icy mountain roads."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, snow-laden days (-6 to 3C, high snowfall) sustain deep winter snowscapes, Shirakawa-go's final light-ups, and Takayama's winter sake-brewery open houses.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Takayama's seven historic Edo-era sake breweries open their doors for winter freshly pressed shinshu tastings (Jan-Feb), paired with steaming irori hearth suppers back at Wanosato.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Takayama Sanmachi Historic Sake Brewery Tour",
+          "scope": "nearby-cultural",
+          "detail": "Stroll snowy Edo merchant lanes tasting freshly brewed winter junmai sakes at centuries-old kura breweries."
+        },
+        {
+          "title": "Shinhotaka Ropeway Snow Corridor Panorama",
+          "scope": "concierge-access",
+          "detail": "Ascend Japan's only double-decker ropeway 60 minutes east to walk through towering snow walls facing the Northern Japan Alps."
+        },
+        {
+          "title": "Hearthside Sake & Folk Hospitality at Wanosato",
+          "scope": "on-property",
+          "detail": "Warm up beside the crackling irori fire with local Hida sake and unhurried conversation."
+        }
+      ],
+      "insiderTip": "With only 8 rooms (4 in the main thatched building and 4 riverside villas), book winter weekends 6+ months ahead."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cool, brightening days (-2 to 9C, moderate rain/snow) offer tranquil off-season riverside soaking as winter snow gradually recedes.",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Winter crowds thin out while early spring mountain sprouts (fukinoto) begin appearing around the irori hearth and Takayama's morning markets feel deeply local.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Miyagawa Morning Market & Takayama Jinya Visit",
+          "scope": "nearby-cultural",
+          "detail": "Browse local Hida pickles, miso, and crafts along the river before touring Japan's only surviving Edo government outpost."
+        },
+        {
+          "title": "Quiet Communal Hinoki & Rotenburo Soaking",
+          "scope": "on-property",
+          "detail": "Enjoy near-private sessions in the aromatic cypress indoor bath and riverside outdoor pool."
+        }
+      ],
+      "insiderTip": "March still sees late mountain snowstorms; wear waterproof boots and confirm winter tires if renting a car."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, pleasant spring days (3 to 16C, moderate rain) host the world-famous Spring Takayama Festival (April 14-15) alongside peak cherry blossoms.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The UNESCO-listed Spring Takayama Sanno Festival (April 14-15, 2027) parades 12 ornate wooden yatai floats and karakuri mechanical marionettes through old town right as cherry blossoms peak along the Miyagawa River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Spring Takayama Sanno Festival & Night Float Parade (Apr 14-15)",
+          "scope": "nearby-cultural",
+          "detail": "Witness intricately carved Edo floats and lantern-lit evening processions (standing-room only, no reserved seats)."
+        },
+        {
+          "title": "Garyu Sakura 1,100-Year-Old Weeping Cherry Tree",
+          "scope": "nearby-cultural",
+          "detail": "Visit the monumental ancient cherry tree blooming right in Ichinomiya, minutes from Wanosato, in mid-to-late April."
+        },
+        {
+          "title": "Spring Sansai & Hida Beef Irori Kaiseki",
+          "scope": "on-property",
+          "detail": "Taste freshly foraged Hida mountain vegetables and charcoal-grilled beef beside the sunken hearth."
+        }
+      ],
+      "insiderTip": "Book April 14-15 stays at least 6-9 months ahead; note that Takayama Festival floats do not roll out in heavy rain, so keep the Float Exhibition Hall as a backup."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, sunny mountain days (9 to 22C, moderate rain) showcase glowing emerald valley forests and Kamikochi alpine valley openings after Golden Week.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Fresh emerald foliage blankets the Miyagawa valley while Kamikochi—Japan's premier alpine valley, 60 minutes east—opens in full beneath snowcapped Hotaka peaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kamikochi Alpine Valley Day Excursion",
+          "scope": "concierge-access",
+          "detail": "Walk beside crystal-clear glacial rivers framed by snowy Northern Japan Alps peaks."
+        },
+        {
+          "title": "Morning Riverside Rotenburo & Birdsong",
+          "scope": "on-property",
+          "detail": "Soak in Wanosato's open-air bath as fresh May greenery reflects in the rushing river."
+        }
+      ],
+      "insiderTip": "Avoid Golden Week (early May) for peak domestic crowds; mid-to-late May offers effortless tranquility and lush mountain scenery."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu rainy season brings frequent mountain downpours and misty valley air (14 to 25C, high rain), limiting alpine visibility.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Rain deepens the emerald moss around Wanosato's thatched roof while river sweetfish (ayu) season opens in the Miyagawa River.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Day Irori Hearth & Sweetfish Kaiseki",
+          "scope": "on-property",
+          "detail": "Listen to rain on the 160-year-old thatched roof while savoring salt-grilled Miyagawa ayu and Hida beef."
+        },
+        {
+          "title": "Takayama Matsuri Yatai Kaikan (Float Exhibition Hall)",
+          "scope": "nearby-cultural",
+          "detail": "Admire rotating UNESCO-listed festival floats indoors without braving monsoon showers."
+        }
+      ],
+      "insiderTip": "June is ideal for quiet, self-contained ryokan stays at softer availability; pack waterproof footwear for old-town walks."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm valley days (19 to 29C, high rain) pair with cool alpine breezes in nearby Kamikochi and fresh summer river fish.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Once monsoon rains clear mid-month, Hida's summer tomatoes, sweet corn, and grilled Miyagawa ayu peak, while evening valley breezes cool the riverside villas.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Summer Ayu Sweetfish & Hida Vegetable Dinner",
+          "scope": "on-property",
+          "detail": "Taste freshly caught river sweetfish grilled over glowing charcoal alongside crisp summer mountain produce."
+        },
+        {
+          "title": "Hida Folk Village (Hida no Sato) Morning Visit",
+          "scope": "nearby-cultural",
+          "detail": "Explore over 30 preserved traditional farmhouses in cool morning air."
+        }
+      ],
+      "insiderTip": "Keep sliding screen doors closed at dusk in summer to prevent riverside insects from entering your wooden villa."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm summer days (20 to 30C, moderate rain) are balanced by cool riverside nights, Hida peaches, and alpine day trips.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Hida Takayama hosts summer lantern evenings along Nakabashi Bridge and Obon dances, while Wanosato's shaded riverside setting offers a peaceful retreat from midday sun.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Twilight Riverside Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Unwind in steaming mineral water as cool evening mountain air drifts down the Miyagawa valley."
+        },
+        {
+          "title": "Hida Furukawa White-Walled Canal Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Take a 30-minute ride north to walk beside carp-filled canals and traditional candle workshops."
+        }
+      ],
+      "insiderTip": "Avoid Obon week (mid-August) for quieter roads; book a detached riverside villa for maximum summer privacy."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Comfortable, crisp days (15 to 25C, high rain) welcome newly harvested Hida rice, autumn mushrooms, and quieter valley trails.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Golden rice paddies surround Ichinomiya as Hida Koshihikari new-harvest rice, chestnuts, and early wild mushrooms debut around Wanosato's irori hearth.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early-Autumn Harvest Irori Kaiseki",
+          "scope": "on-property",
+          "detail": "Savor freshly harvested Hida rice, wild mountain mushrooms, and marbled Hida beef."
+        },
+        {
+          "title": "Shirakawa-go Golden Rice-Paddy Visit",
+          "scope": "concierge-access",
+          "detail": "Photograph traditional thatched farmhouses surrounded by golden autumn rice fields before foliage crowds arrive."
+        }
+      ],
+      "insiderTip": "Late September offers a tranquil window of mild soaking weather before October's festival and foliage peak."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Crisp, sunny autumn days (8 to 19C, moderate rain) host the iconic Autumn Takayama Festival (October 9-10) and blazing mountain foliage.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "autumn-foliage",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The UNESCO-listed Autumn Takayama Hachiman Festival (October 9-10) parades 11 ornate wooden floats through old town, followed by peak crimson foliage across Kamikochi, Shinhotaka, and the Miyagawa valley.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Takayama Hachiman Festival (Oct 9-10)",
+          "scope": "nearby-cultural",
+          "detail": "Experience intricate karakuri puppet performances and glowing evening yoi-matsuri float parades."
+        },
+        {
+          "title": "Autumn Matsutake & Hida Beef Hearth Dinner",
+          "scope": "on-property",
+          "detail": "Celebrate Hida's peak gastronomic month with fragrant wild mushrooms and local sake beside the fire."
+        },
+        {
+          "title": "Kamikochi & Shinhotaka Autumn Foliage Excursion",
+          "scope": "concierge-access",
+          "detail": "Witness golden larches and crimson maples beneath the first snow-dusted Northern Alps peaks."
+        }
+      ],
+      "insiderTip": "Book October 9-10 stays 6-9 months in advance; all festival viewing is standing-room only, so arrive early for karakuri performances."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, crisp days (2 to 12C, low rain) bathe Wanosato's riverside forest and Takayama's temples in peak crimson maple foliage.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Peak lower-valley koyo foliage frames Wanosato's thatched roof and the Miyagawa River in early-to-mid November, paired with crisp 3C mornings ideal for steaming rotenburo soaks.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Foliage-Framed Riverside Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Soak in hot mineral waters while scarlet maple leaves drift onto the river boulders."
+        },
+        {
+          "title": "Higashiyama Walking Course Autumn Temple Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk Takayama's quiet hillside temple trail glowing with late-autumn maples and golden ginkgos."
+        }
+      ],
+      "insiderTip": "Target November 1-18 for peak valley foliage; note that Kamikochi closes for winter after November 15."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cold, peaceful early-winter days (-3 to 5C, high snowfall) dust the thatched roof in first snows with cozy irori hearth warmth.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "First heavy snowfalls transform Ichinomiya into a quiet winter wonderland by mid-December, pairing steaming riverside baths with warming Hida hot pots and year-end hospitality.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Snow-Dusted Irori Hearth Winter Supper",
+          "scope": "on-property",
+          "detail": "Gather around glowing charcoal for winter root vegetables, Hida beef, and warm local sake."
+        },
+        {
+          "title": "First-Snow Communal Rotenburo Soak",
+          "scope": "on-property",
+          "detail": "Watch silent December snow fall over the Miyagawa River from steaming thermal water."
+        }
+      ],
+      "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, and take the JR Hida Limited Express from Nagoya rather than driving in snowy mountain passes."
+    }
+  }
+}

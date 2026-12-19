@@ -1,0 +1,492 @@
+{
+  "hotelId": 348,
+  "hotelName": "The One Nanyuan",
+  "city": "Hsinchu",
+  "country": "Taiwan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Spanning 27 private hectares of wooded Xinpu hills in Hsinchu, The One Nanyuan is Taiwan's largest classical Jiangnan-meets-Minnan garden estate—originally designed by master architect Han Pao-teh in Taiwanese cypress joinery without a single nail, and crowned by Kengo Kuma's sculptural 'Wind Eaves' cypress pavilion. Strictly adults-oriented (guests 7+) with just 20 literati suites, it shines during April–May white tung blossoms, June's Oriental Beauty tea harvest, and October–November when Hsinchu's famed 'Jiujiangfeng' nine-descend autumn wind dries golden persimmons across neighboring Xinpu.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, breezy winter hills (11°C–18°C, low rain) invite literati fireside tea rituals, ancient plum blossoms in the timber courtyards, and warming Hakka winter fare.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 18,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "January wraps Han Pao-teh's vermilion-brick and cypress pavilions in serene winter mist as gnarled plum trees bloom beside the estate's lotus ponds. Inside the intimate 20-suite compound, overnight guests enjoy exclusive after-hours access to the classical gardens after day visitors depart at 5:00 PM, gathering for black-music vinyl sessions and Hakka aged-turnip broth banquets.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "After-Hours Lantern Walk Through Han Pao-teh's Classical Courtyards",
+          "scope": "on-property",
+          "detail": "Once day-trip guests exit at dusk, roam all 27 hectares virtually alone beneath red-brick arches, moon gates, and whispering cypress eaves lit by warm lanterns."
+        },
+        {
+          "title": "Winter Literati Table d'Hôte Featuring Hakka Aged-Radish & Mountain Herbs",
+          "scope": "on-property",
+          "detail": "Savor The One's signature culinary storytelling pairing 10-year-aged Hakka pickled turnip soup, slow-braised Hsinchu pork, and seasonal valley greens."
+        },
+        {
+          "title": "Beipu Old Street Hakka Lei-Cha (Pounded Tea) & Historic Mansions",
+          "scope": "nearby-cultural",
+          "detail": "Drive 30 minutes into Hsinchu's heritage Hakka heartland to grind toasted sesame, peanuts, and green tea leaves by hand and tour Qing-dynasty Jinguangfu Hall."
+        }
+      ],
+      "insiderTip": "Pack a warm scarf and windproof coat—Hsinchu's famous winter winds sweep directly across the valley ridges around Kengo Kuma's open-air Wind Eaves pavilion."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Cool late-winter days (12°C–19°C, moderate rain) celebrate The One Nanyuan's famed traditional Lunar New Year literati carnival and blooming estate cherry trees.",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "cherry-blossom",
+        "art-design"
+      ],
+      "seasonalHighlights": "February brings The One Nanyuan's most beloved annual cultural highlight: its nostalgic 'New Year in the Classical Garden' celebration—reviving traditional calligraphy couplets, live guqin and nanyin classical music beneath cypress corridors, and courtyard lantern feasts while mountain sakura bloom around the estate's hillside paths. Just 35 minutes south, Miaoli hosts the 2027 national Taiwan Lantern Festival.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year Classical Garden Festival at The One Nanyuan",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-11",
+          "note": "Signature traditional New Year programming with courtyard music, brush calligraphy, and festive Hakka-Taiwanese banquets."
+        },
+        {
+          "title": "2027 Taiwan Lantern Festival in Neighboring Miaoli",
+          "startDate": "2027-02-20",
+          "endDate": "2027-03-07",
+          "note": "Hosted around HSR Miaoli Station (35–40 minutes south), combining seamlessly with a quiet luxury estate stay at Nanyuan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Courtyard Nanyin & Guqin Live Music Under Blooming Cherry Trees",
+          "scope": "on-property",
+          "detail": "Listen to ancient stringed chamber music resonate across Nanyuan's wooden acoustics while pink mountain blossoms frame the curving swallowtail roofs."
+        },
+        {
+          "title": "Private Evening Excursion to the 2027 Taiwan Lantern Festival in Miaoli",
+          "scope": "concierge-access",
+          "detail": "Have your butler arrange a private car south to Houlong for Taiwan's flagship national lantern spectacles before returning to Nanyuan's hushed 20-room sanctuary."
+        },
+        {
+          "title": "Xinpu Historic Ancestral Halls (Zongci) Heritage Trail",
+          "scope": "nearby-cultural",
+          "detail": "Explore Xinpu's remarkable concentration of preserved Qing-era Hakka family shrines—the densest 'living museum of ancestral halls' in Taiwan—just 10 minutes away."
+        }
+      ],
+      "insiderTip": "Note that The One Nanyuan's 'all-inclusive cultural stay' covers afternoon tea, guided architectural walks, evening banquet, black-vinyl music salon, and breakfast—arrive promptly at 2:30 PM to catch the opening garden tour."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Mild, flower-scented spring air (14°C–22°C, moderate rain) awakens lush bamboo groves and Kengo Kuma's Wind Eaves pavilion without winter's brisk chill.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "March opens the gentle green transition across Nanyuan's 27-hectare valley: misty mornings give way to luminous spring afternoons ideal for slow architectural sketching and tea beneath Kengo Kuma's 'Wind Eaves' (Fengyan)—a sweeping 738-piece interlocking Hinoki cypress canopy inspired by traditional mortise-and-tenon joinery.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Afternoon Tea Beneath Kengo Kuma's 'Wind Eaves' Cypress Pavilion",
+          "scope": "on-property",
+          "detail": "Admire Kuma's gravity-defying interlocking Taiwanese cypress lattice up close while sipping spring-scented oolong and artisanal Hakka citrus pastries."
+        },
+        {
+          "title": "Morning Hinoki Timber Architecture & Feng Shui Guided Walk",
+          "scope": "on-property",
+          "detail": "Discover how Han Pao-teh sited Nanyuan's dragon-ridge rooflines, octagonal windows, and borrowed mountain views using classical Suzhou and Minnan garden principles."
+        },
+        {
+          "title": "Guanxi Old Street & Heritage Xian-Cao (Mesona Grass Jelly) Tasting",
+          "scope": "nearby-cultural",
+          "detail": "Stroll neighboring Guanxi's red-brick arcade (Shidianzi Old Street), visiting century-old herb shops brewing slow-simmered Hakka mesona tea and organic bookstores."
+        }
+      ],
+      "insiderTip": "Request a 'Tongxin' (Same Heart) or upper-courtyard suite with a private Hinoki-scented deep soaking tub overlooking the bamboo hillside for maximum morning bird-song serenity."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, radiant spring days (17°C–25°C, moderate rain) blanket Hsinchu's hills in snowy Hakka tung blossoms and light up Nanyuan's forest fringes with April fireflies.",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "April is pure Hakka poetry in Hsinchu: thousands of white tung blossoms ('April/May Snow') drift across the wooded ridges encircling The One Nanyuan, celebrated statewide during the Hakka Tung Blossom Festival. After twilight dinner, warm spring humidity brings twinkling wild fireflies right to the quiet valley edges of the 27-hectare estate.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hakka Tung Blossom Forest Walk & Floral Tea Ceremony",
+          "scope": "on-property",
+          "detail": "Tread petal-strewn woodland trails framing classical red-brick pavilions, followed by a seasonal spring tea ceremony celebrating Hakka botanical heritage."
+        },
+        {
+          "title": "Estate-Edge Dusk Firefly Viewing & Vinyl Music Lounge",
+          "scope": "on-property",
+          "detail": "Spot flickering wild fireflies along the unlit eastern pond trails after dinner before retreating indoors for rare vintage vinyl records and Taiwanese craft plum wine."
+        },
+        {
+          "title": "Hsinchu Twelve-Liao & Emei Lake Tung Blossom Scenic Drive",
+          "scope": "concierge-access",
+          "detail": "Follow winding tea-hill country roads blanketed in fallen white tung petals to tranquil Emei Lake—heartland of Hsinchu's prized Oriental Beauty oolong farms."
+        }
+      ],
+      "insiderTip": "Pack lightweight rain-friendly walking shoes in April; a brief afternoon spring shower actually triggers the most magical blanket of freshly fallen white tung blossoms the next morning."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Lush emerald hillsides and gentle plum rains (20°C–28°C, high rain) extend early-May tung blossoms and launch the prized summer 'small green leafhopper' Oriental Beauty tea cycle.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "May turns The One Nanyuan into a meditative classical painting of rain-darkened cypress eaves, emerald lotus leaves unfolding across the courtyards, and lingering early-month tung petals. Across neighboring Beipu and Emei, tiny green leafhoppers begin nibbling tea buds—the natural ecological miracle that creates Hsinchu's honey-sweet Oriental Beauty (Dongfang Meiren) tea.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rainy-Afternoon Literati Calligraphy & Woodblock Printing Salon",
+          "scope": "on-property",
+          "detail": "Listen to plum rain drumming on curved ceramic roof tiles while practicing traditional brush art and woodblock stamping inside Nanyuan's timber study halls."
+        },
+        {
+          "title": "Seasonal Lotus-Leaf & Bamboo-Shoot Hakka Tasting Menu",
+          "scope": "on-property",
+          "detail": "Taste tender May green bamboo shoots, steamed river fish wrapped in estate lotus leaves, and slow-fermented Hakka kumquat sauces."
+        },
+        {
+          "title": "Private Visit to an Emei Organic Oriental Beauty Tea Garden",
+          "scope": "concierge-access",
+          "detail": "Meet third-generation Hakka tea farmers during the vital pre-harvest window to understand why zero-pesticide cultivation allows tiny leafhoppers to create champagne-like honey notes."
+        }
+      ],
+      "insiderTip": "May weekdays see minimal daytime tour traffic, giving overnight guests long, hushed hours to photograph Han Pao-teh's wet-brick reflections and Kengo Kuma's pavilion in dramatic mist."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid early summer (23°C–31°C, high rain) brings peak lotus blossoms in Nanyuan's ponds and Hsinchu's famed June Oriental Beauty tea harvest.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "June brings two luminous Hakka treasures to The One Nanyuan: crimson and blush-white lotus blossoms opening every morning across the classical garden ponds, and the debut of Hsinchu's celebrated Mangzhong (Grain in Ear) Oriental Beauty oolong harvest—revered globally for its ripe muscatel and wildflower-honey aroma.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "6:30 AM Lotus-Pond Dawn Stroll Before Summer Heat Builds",
+          "scope": "on-property",
+          "detail": "Catch Nanyuan's signature water-lily and lotus ponds at their freshest morning bloom—petals close by midday heat—accompanied by cicadas and white-breasted waterhens."
+        },
+        {
+          "title": "First-Harvest Oriental Beauty (Dongfang Meiren) & Champagne-Tea Flight",
+          "scope": "on-property",
+          "detail": "Experience freshly crafted June Oriental Beauty steeped both hot and cold-brewed in crystal stemware alongside chilled Hakka herbal jelly."
+        },
+        {
+          "title": "Hsinchu City Glass Craft Museum & Japanese-Era Park Pavilion",
+          "scope": "nearby-cultural",
+          "detail": "Escape midday heat 30 minutes west inside Hsinchu's cool contemporary glass-art galleries and restored 1930s Japanese lakeside wooden teahouses."
+        }
+      ],
+      "insiderTip": "Because The One Nanyuan's magic is largely open-air courtyard strolling, schedule outdoor garden walks before 9:30 AM and after 4:30 PM in June, spending midday in air-conditioned tea salons and your soaking tub."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Steamy summer afternoons and typhoon watch (25°C–33°C, high rain) shift estate rhythms toward dawn lotus viewing, chilled tea tastings, and starry night concerts.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "July's summer intensity turns midday courtyards drowsy and sunlit, rewarding slow indoor rituals—soaking in Hinoki cypress tubs, sipping chilled Guanxi mesona grass tea, and dining on crisp summer lychees from Hsinchu's Xiangshan orchards. As dusk cools the valley, evening breezes sweep cleanly through the open timber loggias.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Evening Starlight Breeze & Taiwanese Vinyl Listening Salon",
+          "scope": "on-property",
+          "detail": "Once sunset cools the brick courtyards, sink into handcrafted wooden armchairs with chilled cold-brew Oriental Beauty and rare Taiwanese folk and classical LPs."
+        },
+        {
+          "title": "Summer Cooling Table d'Hôte: Xiangshan Lychee & Aged Mesona Broth",
+          "scope": "on-property",
+          "detail": "Beat July heat with The One's traditional Hakka cooling-soup philosophy, pairing black-chicken mesona broth with sweet summer melon and mountain bamboo."
+        },
+        {
+          "title": "Hsinchu Chenghuang Temple Historic Snack Alley (Evening Visit)",
+          "scope": "nearby-cultural",
+          "detail": "Venture out after sundown to Hsinchu's century-old City God Temple night stalls for hand-pounded pork meatballs (gongwan), rice vermicelli (mifen), and shaved taro ice."
+        }
+      ],
+      "insiderTip": "Note that The One Nanyuan has no swimming pool—it is a tranquil architectural and cultural garden sanctuary rather than a beach/pool resort, so summer guests come specifically for slow indoor-outdoor literati living."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak summer heat and typhoon-watch period (25°C–33°C, high rain) reward quiet rainy-day retreats and Hsinchu's vibrant Yimin Festival Hakka heritage traditions.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "August brings Hsinchu's most revered Hakka cultural celebration right next door: the Xinpu Fangliao Yimin Temple Festival (7th lunar month, typically late August), honoring ancestral Hakka defenders with colorful water-lantern releases, towering ceremonial offerings, and spirited folk opera—making Nanyuan the most refined base to witness living northern Hakka identity.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Xinpu Fangliao Yimin Temple Cultural Pilgrimage",
+          "scope": "nearby-cultural",
+          "detail": "Just 15 minutes from the estate, visit the spiritual mother-temple of Taiwan's Hakka community during its festive 7th-lunar-month lantern and opera traditions."
+        },
+        {
+          "title": "Hinoki Bath, Incense-Blending & Rain-Viewing Sanctuary Afternoon",
+          "scope": "on-property",
+          "detail": "Craft calming natural sandalwood-cypress incense blends indoors while summer rain showers cool the classical courtyards outside."
+        },
+        {
+          "title": "Bespoke Taiwanese Craft Liquor & Hakka Pickles Tasting",
+          "scope": "on-property",
+          "detail": "Explore small-batch Taiwanese fruit liqueurs and fermented Hakka specialties curated by The One's resident culinary historians."
+        }
+      ],
+      "insiderTip": "Keep an eye on typhoon tracks in August; because Hsinchu sits just 35 minutes from Taoyuan International Airport or 20 minutes from Hsinchu HSR, rescheduling or shortening transit is remarkably easy."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Transitioning early-autumn breezes (22°C–30°C, moderate rain) introduce crisp Mid-Autumn moon-viewing across classical moon-gates and the very first dried-persimmon racks in Xinpu.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "September brings poetic resonance to The One Nanyuan's classical architecture: Han Pao-teh's circular moon-gates and reflecting ponds were literally designed for Mid-Autumn moon-viewing. By late September, the very first golden trays of sun-and-wind-dried persimmons begin appearing in Xinpu's Hakka farm courtyards just 10 minutes down the road.",
+      "oneTimeEvents": [
+        {
+          "title": "Mid-Autumn Classical Courtyard Moon-Viewing Evening",
+          "startDate": "2027-09-15",
+          "endDate": "2027-09-15",
+          "note": "Outdoor silk-and-bamboo music, seasonal pomelo, and lantern-lit moon reflections across Nanyuan's classical ponds."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Mid-Autumn Pond-Side Moon Viewing & Live Classical Music",
+          "scope": "on-property",
+          "detail": "Watch the full harvest moon mirror inside the Nanlou courtyard pond while sipping aged Oriental Beauty tea and artisanal Hakka mooncakes."
+        },
+        {
+          "title": "Early-Season Xinpu Sun-Dried Persimmon Courtyard Visit",
+          "scope": "nearby-cultural",
+          "detail": "Beat October's crowds to historic Weiwei-Jia or Jin-Han farms in Han-Keng (12 minutes away) as farmers lay out the season's first shimmering orange trays of shibing."
+        },
+        {
+          "title": "Sunset Architectural Walk to Kengo Kuma's Wind Eaves",
+          "scope": "on-property",
+          "detail": "Experience slanting September golden-hour sun casting intricate geometric shadows through 738 interlocking Taiwanese cypress beams."
+        }
+      ],
+      "insiderTip": "Take the High-Speed Rail to Hsinchu Station (just 20 minutes from Nanyuan) rather than driving from Taipei on Mid-Autumn holiday weekends when Freeway 1 backs up heavily."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry, exhilarating autumn sunshine and Hsinchu's famed 'Jiujiangfeng' wind (19°C–27°C, low rain) turn neighboring Xinpu into Taiwan's iconic golden persimmon-drying spectacle.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "October is The One Nanyuan's signature golden season! Hsinchu's legendary dry autumn breeze—the 'Jiujiangfeng' (Nine-Descend Wind)—sweeps over Xinpu's valleys, turning nearby Hakka farmyards into breathtaking mosaics of thousands of glowing orange persimmons drying on bamboo racks. On property, crisp dry evenings make al fresco courtyard concerts and cypress pavilion teas effortless.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Xinpu Golden Persimmon-Drying Farms & Natural Persimmon-Dyeing Workshop",
+          "scope": "nearby-cultural",
+          "detail": "Just 12 minutes from Nanyuan, witness Taiwan's most photogenic autumn harvest as dry Jiujiangfeng winds cure thousands of bright orange persimmons, and try traditional persimmon-juice cloth dyeing."
+        },
+        {
+          "title": "Autumn Harvest Estate Feast Featuring Xinpu Persimmon & Hakka Pork",
+          "scope": "on-property",
+          "detail": "Savor The One's celebratory autumn tasting menu spotlighting honeyed Xinpu persimmon compotes, wood-smoked duck, and newly harvested mountain ginger."
+        },
+        {
+          "title": "Open-Air Courtyard Literary Salon & Tea Under Kengo Kuma's Wind Eaves",
+          "scope": "on-property",
+          "detail": "Hear the dry October autumn wind hum gently through Kuma's interlocking cypress canopy—the exact meteorological phenomenon for which 'Wind Eaves' was named."
+        }
+      ],
+      "insiderTip": "Visit Xinpu's persimmon-drying courtyards between 9:00 AM and 10:30 AM on a sunny October weekday—morning side-light makes the drying fruit glow like amber glass without weekend camera crowds."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, cloudless late-autumn days (16°C–24°C, low rain) combine golden-amber bald cypresses, peak dried-persimmon sweetness, and radiant courtyard light.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "November crowns Nanyuan's 27-hectare grounds in deep autumn warmth: lakeside bald cypresses and liquidambar trees shift to burnished bronze against vermilion Minnan brickwork, while Xinpu's sweet 'Bishi' (pen-shaped) persimmons reach peak honeyed chewiness and Hsinchu's dry skies stay crystal clear for strolling.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Foliage & Red-Brick Photography Walk Across the 27-Hectare Estate",
+          "scope": "on-property",
+          "detail": "Follow crisp stone lanes beneath rust-gold maples and swaying bamboo, stopping at the elevated Tongxin Pavilion for sweeping views across Hsinchu's green-and-gold valley."
+        },
+        {
+          "title": "Peak-Season 'Pen Persimmon' (Bishi) & Hakka Rice-Noodle Tasting in Xinpu",
+          "scope": "nearby-cultural",
+          "detail": "Sample late-autumn's rarest, sweetest dried persimmon variety alongside steaming bowls of handmade Xinpu flat rice noodles (bantiao) in historic Zhongzheng Road kitchens."
+        },
+        {
+          "title": "Evening Cypress Tub Soak & Aged Oolong Nightcap",
+          "scope": "on-property",
+          "detail": "Unwind in fragrant Taiwanese cypress steam after a brisk autumn afternoon before gathering in the lounge for aged Hakka acid-citrus tea (suangan cha)."
+        }
+      ],
+      "insiderTip": "November is Nanyuan's fastest-booking autumn month alongside October—secure your overnight suite 6–8 weeks ahead, as the estate has only 20 rooms and restricts overnight stays to guests aged 7 and older."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Cool, crystalline winter days (13°C–20°C, low rain) highlight crimson bald cypresses, hushed year-end contemplation, and hearty winter Hakka slow-cooked banquets.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "December transforms The One Nanyuan into Taiwan's ultimate contemplative year-end retreat: late-season bald cypresses burn deep rust against still ponds, crisp 13°C evenings invite glowing lanterns and classical music inside timber halls, and the estate's festive winter menu elevates rustic Hakka slow-simmered broths into refined fine dining.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Year-End Contemplative Tea Ritual & Winter Solstice Tangyuan",
+          "scope": "on-property",
+          "detail": "Mark December's Winter Solstice (Dongzhi) with hand-rolled Hakka savory and sweet rice dumplings steeped in fragrant ginger-osmanthus syrup."
+        },
+        {
+          "title": "Crimson Bald Cypress Walk at Neighboring Beipu & Emei",
+          "scope": "concierge-access",
+          "detail": "Pair Nanyuan's tranquil garden foliage with a short drive to Beipu's hidden Six-Pond Valley (Liutanggu) when December bald cypresses mirror fiery red on still water."
+        },
+        {
+          "title": "Intimate New Year's Eve Literary Dinner & Classical Strings",
+          "scope": "on-property",
+          "detail": "Trade urban fireworks chaos for a poetic 20-room candlelit estate dinner, aged Taiwanese tea pairings, and hushed midnight stargazing over the hills."
+        }
+      ],
+      "insiderTip": "Because Taoyuan International Airport is only 40 minutes away, Nanyuan makes an extraordinary final 1- or 2-night cultural decompression stop right before flying out of Taiwan in December."
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "hotelId": 112,
+  "hotelName": "Four Seasons Hotel Seoul",
+  "city": "Seoul",
+  "country": "South Korea",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "avoidMonths": [
+    7
+  ],
+  "annualOverview": "Commanding Gwanghwamun intersection directly beside Korea's grand Joseon royal palaces and Cheonggyecheon Stream, Four Seasons Hotel Seoul is the undisputed pinnacle of historic-core luxury—home to Asia's 50 Best speakeasy Charles H. (hidden behind a secret bronze door), MICHELIN-recognized Cantonese Yu Yuan, modern Italian Boccalino, Japanese Akira Back, and Seoul's grandest 8th-floor luxury Korean Sauna. April–May and September–October unlock palace cherry blossoms, Yeon Deung Hoe lanterns right down Jongno, and fiery autumn foliage, while sub-zero winter and July rains showcase its legendary underground speakeasy and thermal sauna.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry sub-zero winter (-6 to 2°C, low rain)—sparkling blue skies ideal for snow-dusted Joseon palaces, steaming Korean saunas, and Seoul's famed winter strawberry buffets.",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 2,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "January's freezing dry air brings crystalline skies over Gwanghwamun's 14th-century wooden gates and rare powdery snow mantling royal Dancheong eaves. Back at Four Seasons Hotel Seoul, melt away January's -6°C Gwanghwamun chill inside Seoul's finest hotel Korean sauna—three temperature pools, cedar dry saunas, and heated marble beds—before fresh Nonsan strawberry treats at Maru.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Winter Strawberry Season & Snow-Dusted Royal Palaces",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Crisp blue-sky snow days turn Gyeongbokgung and Changdeokgung Secret Garden surreal while Seoul's grand hotels unveil peak Nonsan strawberry buffets."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Grand Korean Sauna Thermal Circuit & Maru Strawberry Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Melt away January's -6°C Gwanghwamun chill inside Seoul's finest hotel Korean sauna—three temperature pools, cedar dry saunas, and heated marble beds—before fresh Nonsan strawberry treats at Maru."
+        },
+        {
+          "title": "Gyeongbokgung Royal Snow Walk & Bukchon Hanok Dawn",
+          "scope": "concierge-access",
+          "detail": "Walk 6 minutes north to catch Gyeongbokgung's tiled roofs dusted in fresh January snow before strolling Bukchon Hanok Village's quiet frozen alleys."
+        },
+        {
+          "title": "Gyeongbokgung Royal Palace Snow & Winter Guard Ceremony",
+          "scope": "nearby-cultural",
+          "detail": "January's freezing dry air brings crystalline skies over Gwanghwamun's 14th-century wooden gates and rare powdery snow mantling royal Dancheong eaves."
+        }
+      ],
+      "insiderTip": "Request a high-floor 'Palace View' room (not City/Office side) in January—waking up to fresh snow blanketing Gyeongbokgung's wooden roofs and Bugaksan peaks is unmatched in Seoul."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry late winter (-3 to 5°C): Seollal Lunar New Year (Feb 6–9) opens all five royal palaces free with traditional folk games, while indoor galleries and speakeasies glow warmly.",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 5,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "February's Seollal holiday (Feb 6–9) fills neighboring royal palaces and Bukchon's noble hanok courtyards with traditional yutnori games and bright silk hanbok. Back at Four Seasons Hotel Seoul, push open the unmarked cellar door into Charles H. for Prohibition-era cocktails named after global cities, preceded by Yu Yuan's auspicious Seollal Peking duck and abalone banquet (Feb 6–9).",
+      "oneTimeEvents": [
+        {
+          "title": "Seollal (Korean Lunar New Year) Royal Palace Celebrations",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Gyeongbokgung, Deoksugung, and Changdeokgung offer free admission, hanbok traditions, and royal guard ceremonies over Korea's 4-day Seollal holiday."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Charles H. Hidden Speakeasy & Yu Yuan Seollal Cantonese Feast",
+          "scope": "on-property",
+          "detail": "Push open the unmarked cellar door into Charles H. for Prohibition-era cocktails named after global cities, preceded by Yu Yuan's auspicious Seollal Peking duck and abalone banquet (Feb 6–9)."
+        },
+        {
+          "title": "Seollal Free Palace Entry & Seochon Traditional Tea Houses",
+          "scope": "concierge-access",
+          "detail": "Step 5 minutes west into historic Seochon Village's restored hanok tea houses and Tongin Market after witnessing Seollal royal guard ceremonies at Gwanghwamun Gate."
+        },
+        {
+          "title": "Seollal Royal Palace Traditions & Bukchon Folk Heritage",
+          "scope": "nearby-cultural",
+          "detail": "February's Seollal holiday (Feb 6–9) fills neighboring royal palaces and Bukchon's noble hanok courtyards with traditional yutnori games and bright silk hanbok."
+        }
+      ],
+      "insiderTip": "Ask your concierge to reserve Charles H. by 6:30 PM on February weekends—the hidden basement speakeasy seats quickly, and their rotating Prohibition-inspired tasting cocktails are world-class."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp spring awakening (2–11°C, low rain): golden forsythia and early plum blossoms open along Namsan and Changdeokgung before April's peak crowds—keep an eye on spring fine-dust days.",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "March awakens the historic art lane beside Gyeongbokgung with delicate crimson plum blossoms framing centuries-old stone walls and modern blue-chip galleries. Back at Four Seasons Hotel Seoul, admire Danish floral master Nicolai Bergmann's seasonal spring cherry-and-forsythia lobby installations before creative Korean-Japanese plates like tuna pizza and seasonal sashimi at Akira Back.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Fashion Week (DDP) & Early Palace Plum Blossoms",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-25",
+          "note": "Runway energy sweeps Zaha Hadid's DDP while white apricot and crimson plum trees bloom across Changdeokgung and Bongeunsa Temple."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nicolai Bergmann Spring Lobby Florals & Akira Back Modern Japanese",
+          "scope": "on-property",
+          "detail": "Admire Danish floral master Nicolai Bergmann's seasonal spring cherry-and-forsythia lobby installations before creative Korean-Japanese plates like tuna pizza and seasonal sashimi at Akira Back."
+        },
+        {
+          "title": "MMCA National Museum of Modern & Contemporary Art Walk",
+          "scope": "concierge-access",
+          "detail": "Stroll 10 minutes past Gyeongbokgung's eastern stone wall into MMCA Seoul—Korea's premier contemporary art museum housed in a minimalist Joseon-hospital compound."
+        },
+        {
+          "title": "Samcheong-dong Art Corridor & Early Palace Plum Blossoms",
+          "scope": "nearby-cultural",
+          "detail": "March awakens the historic art lane beside Gyeongbokgung with delicate crimson plum blossoms framing centuries-old stone walls and modern blue-chip galleries."
+        }
+      ],
+      "insiderTip": "Pause inside the lobby every time you return in March—Nicolai Bergmann's team refreshes the monumental floral sculptures seasonally with fresh Korean spring blossoms."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Seoul's most enchanting spring pinnacle (8–18°C): cherry blossoms blanket Yeouido, Seokchon Lake, Namsan, and Gyeongbokgung, followed by rare nighttime Royal Culture Festival palace openings.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "April blankets Gyeongbokgung's Hyangwonjeong Pavilion pond in cherry petals and concludes with Korea's grandest Spring Royal Culture Festival. Back at Four Seasons Hotel Seoul, wake in a Palace View Suite gazing straight across Gwanghwamun Square onto cherry-blossomed Gyeongbokgung pavilions and granite Bugaksan Peak before champagne cocktails at OUL.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Cherry Blossoms (Yeouido, Namsan, Seokchon) & Royal Culture Festival",
+          "startDate": "2027-04-03",
+          "endDate": "2027-05-02",
+          "note": "Peak Seoul cherry petals sweep across Yeouido, Namsan Park, and Seokchon Lake in early April, followed by late-April Spring Royal Culture Festival palace concerts."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Palace-View Corner Suites Overlooking Blooming Gyeongbokgung",
+          "scope": "on-property",
+          "detail": "Wake in a Palace View Suite gazing straight across Gwanghwamun Square onto cherry-blossomed Gyeongbokgung pavilions and granite Bugaksan Peak before champagne cocktails at OUL."
+        },
+        {
+          "title": "Gyeongbokgung, Samcheong-dong & Seokchon Cherry Circuit",
+          "scope": "concierge-access",
+          "detail": "Walk straight from the lobby into Gyeongbokgung's blooming cherry and apricot courtyards, extending through Samcheong-dong's hillside cafés and galleries."
+        },
+        {
+          "title": "Gwanghwamun Cherry Blossoms & Spring Royal Culture Festival",
+          "scope": "nearby-cultural",
+          "detail": "April blankets Gyeongbokgung's Hyangwonjeong Pavilion pond in cherry petals and concludes with Korea's grandest Spring Royal Culture Festival."
+        }
+      ],
+      "insiderTip": "Book a Gyeongbokgung Palace View room 3–4 months early for April cherry-blossom week, and walk north at 8:55 AM right before gates open to photograph empty cherry courtyards."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunlit 13–23°C perfection—arguably Seoul's best all-around weather: UNESCO-listed Yeon Deung Hoe Lotus Lantern Parade (May 8–9), Buddha's Birthday (May 13), and breezy Han River twilight.",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "May turns Jongno right beside the hotel into a river of 100,000 glowing paper lanterns celebrating Buddha's Birthday—one of East Asia's greatest living folk spectacles. Back at Four Seasons Hotel Seoul, toast May's balmy 20°C twilight with artisanal Korean makgeolli and seasonal Jeong-style bites at OUL after strolling 5 minutes back from Jongno's glowing UNESCO Lotus Lantern Parade.",
+      "oneTimeEvents": [
+        {
+          "title": "Yeon Deung Hoe (UNESCO Lotus Lantern Parade) & Buddha's Birthday",
+          "startDate": "2027-05-08",
+          "endDate": "2027-05-13",
+          "note": "Over 100,000 illuminated lotus and dragon lanterns parade down Jongno on Saturday May 8, with Jogyesa and Bongeunsa glowing nightly through Buddha's Birthday (May 13)."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "OUL Korean Spirits Bar & Yeon Deung Hoe Lantern-Walk Return",
+          "scope": "on-property",
+          "detail": "Toast May's balmy 20°C twilight with artisanal Korean makgeolli and seasonal Jeong-style bites at OUL after strolling 5 minutes back from Jongno's glowing UNESCO Lotus Lantern Parade."
+        },
+        {
+          "title": "Jogyesa Temple & Jongno Yeon Deung Hoe 5-Minute Walk",
+          "scope": "concierge-access",
+          "detail": "Walk 5 minutes directly to Jogyesa Temple's canopy of 10,000 vibrant lotus lanterns and stand front-row along Jongno for Saturday May 8's UNESCO Lantern Parade."
+        },
+        {
+          "title": "UNESCO Yeon Deung Hoe Lotus Lantern Festival (May 8–13)",
+          "scope": "nearby-cultural",
+          "detail": "May turns Jongno right beside the hotel into a river of 100,000 glowing paper lanterns celebrating Buddha's Birthday—one of East Asia's greatest living folk spectacles."
+        }
+      ],
+      "insiderTip": "On Saturday May 8, 2027 (Yeon Deung Hoe Lantern Parade), walk 5 minutes to Jongno-1-ga by 6:30 PM—Four Seasons puts you right beside the glowing 100,000-lantern finale at Jogyesa Temple."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, bright early summer (18–27°C): Seoul's legendary luxury hotel Apple-Mango Bingsu season ignites and golden twilight lingers past 8 PM before late-June Jangma monsoon arrives.",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "June breathes breezy evening life along sunken Cheonggyecheon Stream right outside Four Seasons, linking Joseon history with Euljiro's cult indie craft scene. Back at Four Seasons Hotel Seoul, kick off June's iconic Seoul summer ritual with Maru's towering Jeju apple-mango shaved-ice masterpiece before invigorating swims in the sunlit 3-lane glass-roofed lap pool.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Luxury Apple-Mango Bingsu Season & Moonlight Palace Tours",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-25",
+          "note": "Iconic Jeju apple-mango shaved-ice season peaks at Seoul's grand hotels alongside late-spring Changdeokgung Moonlight Tours."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Maru Legendary Jeju Apple-Mango Bingsu & Indoor Lap Pool",
+          "scope": "on-property",
+          "detail": "Kick off June's iconic Seoul summer ritual with Maru's towering Jeju apple-mango shaved-ice masterpiece before invigorating swims in the sunlit 3-lane glass-roofed lap pool."
+        },
+        {
+          "title": "Cheonggyecheon Twilight Walk & Euljiro Hipster Wine Bars",
+          "scope": "concierge-access",
+          "detail": "Step 1 minute down to breezy Cheonggyecheon Stream and stroll east into Euljiro ('Hipjiro')—historic printing alleys hiding Seoul's coolest natural-wine bars and craft cafés."
+        },
+        {
+          "title": "Cheonggyecheon Summer Stream & Euljiro Creative Alleys",
+          "scope": "nearby-cultural",
+          "detail": "June breathes breezy evening life along sunken Cheonggyecheon Stream right outside Four Seasons, linking Joseon history with Euljiro's cult indie craft scene."
+        }
+      ],
+      "insiderTip": "Reserve Maru's famous Jeju Apple-Mango Bingsu early on June weekends—its towering golden mango cubes and house-made mango sorbet rival Seoul's most legendary hotel desserts."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Seoul's wettest Jangma monsoon month (22–30°C, heavy rain & humidity)—focus on Michelin fine dining, world-class museums (NMK, Leeum, MMCA), luxury saunas, and Sambok Samgyetang.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "July's monsoon showers spotlight Gwanghwamun's unmatched concentration of indoor museums—MMCA, Seoul Museum of History, and National Palace Museum—plus steaming Samgyetang. Back at Four Seasons Hotel Seoul, let July's Jangma downpours drum outside while rotating effortlessly between Seoul's top hotel thermal sauna, bespoke Korean botanical facials, and Yu Yuan's handcrafted lunch dim sum.",
+      "oneTimeEvents": [
+        {
+          "title": "Korean Sambok (Chobok/Jungbok) Samgyetang Wellness Tradition",
+          "startDate": "2027-07-15",
+          "endDate": "2027-07-25",
+          "note": "Centuries-old Korean summer stamina ritual celebrating bubbling ginseng-chicken soup (Samgyetang) and chilled Pyongyang Naengmyeon during monsoon heat."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Monsoon Sanctuary: Korean Sauna, Spa & Yu Yuan Dim Sum",
+          "scope": "on-property",
+          "detail": "Let July's Jangma downpours drum outside while rotating effortlessly between Seoul's top hotel thermal sauna, bespoke Korean botanical facials, and Yu Yuan's handcrafted lunch dim sum."
+        },
+        {
+          "title": "Direct Underground Tunnel to Gwanghwamun Subway & Indoor Galleries",
+          "scope": "concierge-access",
+          "detail": "Stay 100% dry during July downpours via the adjacent Gwanghwamun Metro corridor, linking straight to Sejong Center for the Performing Arts and Kyobo flagship bookstore."
+        },
+        {
+          "title": "Museum Mile Rainy-Day Culture & Sambok Culinary Heritage",
+          "scope": "nearby-cultural",
+          "detail": "July's monsoon showers spotlight Gwanghwamun's unmatched concentration of indoor museums—MMCA, Seoul Museum of History, and National Palace Museum—plus steaming Samgyetang."
+        }
+      ],
+      "insiderTip": "Do not miss the 9th-floor Korean Sauna during July rains (complimentary for Club/Suite guests, fee for standard rooms)—its three mineral soaking pools and steam rooms rival standalone luxury spas."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering peak summer (23–32°C) with lively Hangang River night markets, outdoor resort pools, and chilled patbingsu refuges—pack light and plan indoor museum middays.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "August celebrates Korea's Liberation Day (Aug 15) across Gwanghwamun Square while Seochon's leafy traditional courtyard cafés offer calm shade from summer heat. Back at Four Seasons Hotel Seoul, escape August's 32°C midday heat inside Boccalino's sleek Milanese-inspired dining room over burrata and chilled coastal crudo, followed by late-night jazz cocktails down at Charles H.",
+      "oneTimeEvents": [
+        {
+          "title": "Hangang Summer Festival & Liberation Day Palace Illumination",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-15",
+          "note": "Evening riverfront jazz concerts, moonlight yachting, and Liberation Day (Aug 15) cultural celebrations across central Seoul."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Boccalino Cool Italian Summer & OUL Chilled Makgeolli Flights",
+          "scope": "on-property",
+          "detail": "Escape August's 32°C midday heat inside Boccalino's sleek Milanese-inspired dining room over burrata and chilled coastal crudo, followed by late-night jazz cocktails down at Charles H."
+        },
+        {
+          "title": "Ikseon-dong Hanok Alleyways & Classic Tosokchon Samgyetang",
+          "scope": "concierge-access",
+          "detail": "Duck into Ikseon-dong's shaded hanok dessert lanes 10 minutes east or pair August's Sambok tradition with Seochon's legendary ginseng-chicken houses before evening cooling."
+        },
+        {
+          "title": "Seochon Hanok Renaissance & Liberation Day Spirit",
+          "scope": "nearby-cultural",
+          "detail": "August celebrates Korea's Liberation Day (Aug 15) across Gwanghwamun Square while Seochon's leafy traditional courtyard cafés offer calm shade from summer heat."
+        }
+      ],
+      "insiderTip": "Try OUL (on the 2nd floor) on hot August nights—its flights of small-batch Korean traditional spirits paired with chilled seasonal bites offer a fresh alternative to standard hotel bars."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Seoul's global cultural zenith (17–26°C): Frieze Seoul 2027 makes its landmark debut at Zaha Hadid's DDP (Sep 8–12) alongside Kiaf at COEX, followed immediately by Chuseok (Sep 14–16).",
+      "weather": {
+        "tempMinC": 17,
+        "tempMaxC": 26,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "September elevates historic Seoul into Asia's art epicenter—with Samcheong-dong's museum-grade gallery openings mere blocks away and Chuseok full moon illuminating royal roofs. Back at Four Seasons Hotel Seoul, unwind between Frieze Seoul 2027's debut at nearby DDP (Sep 8–12) and Chuseok full moon (Sep 14–16) with curated Korean contemporary art across every Four Seasons corridor and suite.",
+      "oneTimeEvents": [
+        {
+          "title": "Frieze Seoul 2027 (New Venue: DDP!) & Kiaf Seoul (COEX)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-09-12",
+          "note": "Asia's premier contemporary art week expands citywide as Frieze Seoul debuts at Zaha Hadid's Dongdaemun Design Plaza while Kiaf anchors COEX."
+        },
+        {
+          "title": "Chuseok (Korean Harvest Thanksgiving) Palace Celebrations",
+          "startDate": "2027-09-14",
+          "endDate": "2027-09-16",
+          "note": "Three-day Harvest Moon holiday with free Joseon palace entry, serene traffic-free boulevards, and glowing moonlit traditional performances."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Frieze Art-Week Hub & Chuseok Full-Moon Palace Panoramas",
+          "scope": "on-property",
+          "detail": "Unwind between Frieze Seoul 2027's debut at nearby DDP (Sep 8–12) and Chuseok full moon (Sep 14–16) with curated Korean contemporary art across every Four Seasons corridor and suite."
+        },
+        {
+          "title": "10-Minute Car to Frieze Seoul 2027 at DDP & Samcheong Gallery Night",
+          "scope": "concierge-access",
+          "detail": "Ride 10 minutes east straight to Frieze Seoul 2027's new DDP home (Sep 8–12), then walk Samcheong-dong's late-night blue-chip galleries (Kukje, Hyundai, PKM) right around the corner."
+        },
+        {
+          "title": "Frieze Seoul 2027 (DDP) & Samcheong-dong Gallery Night + Chuseok",
+          "scope": "nearby-cultural",
+          "detail": "September elevates historic Seoul into Asia's art epicenter—with Samcheong-dong's museum-grade gallery openings mere blocks away and Chuseok full moon illuminating royal roofs."
+        }
+      ],
+      "insiderTip": "During Frieze Seoul week (Sep 8–12, 2027), stay here to enjoy a 10-minute ride to Frieze's new DDP home AND walkable 5-minute access to Samcheong-dong's legendary Gallery Night parties."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Textbook autumn perfection (10–20°C, sapphire skies): golden ginkgo alleys and scarlet Namsan/Changdeokgung maples peak alongside the thunderous Seoul International Fireworks Festival.",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "October wraps Four Seasons in Seoul's richest autumn tapestry—blazing yellow ginkgo canopies along Deoksugung Stone Wall Road and scarlet Secret Garden pavilions. Back at Four Seasons Hotel Seoul, watch golden ginkgos and crimson maples ignite Gyeongbokgung and Namsan directly from high-floor windows before celebrating October's prized steamed autumn hairy crab at Yu Yuan.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul International Fireworks Festival & Peak Palace Autumn Foliage",
+          "startDate": "2027-10-02",
+          "endDate": "2027-10-31",
+          "note": "Million-spectator fireworks over Yeouido Hangang Park open October, building to peak golden ginkgo and fiery crimson maple foliage late month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Autumn-Foliage Palace Views & Yu Yuan Hairy-Crab Season",
+          "scope": "on-property",
+          "detail": "Watch golden ginkgos and crimson maples ignite Gyeongbokgung and Namsan directly from high-floor windows before celebrating October's prized steamed autumn hairy crab at Yu Yuan."
+        },
+        {
+          "title": "Changdeokgung Secret Garden & Deoksugung Stone-Wall Ginkgos",
+          "scope": "concierge-access",
+          "detail": "Have Four Seasons concierge secure coveted October English-tour tickets for UNESCO Changdeokgung Secret Garden, paired with golden ginkgo strolls along Deoksugung's stone wall 5 minutes south."
+        },
+        {
+          "title": "Deoksugung Ginkgo Road & Changdeokgung Secret Garden Foliage",
+          "scope": "nearby-cultural",
+          "detail": "October wraps Four Seasons in Seoul's richest autumn tapestry—blazing yellow ginkgo canopies along Deoksugung Stone Wall Road and scarlet Secret Garden pavilions."
+        }
+      ],
+      "insiderTip": "Ask Four Seasons concierge 3 weeks ahead in October to snag English-guided tickets for UNESCO Changdeokgung Secret Garden—walk-ups almost always sell out during peak foliage."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp late autumn (3–12°C, low rain): peak early-November golden ginkgo carpets at Deoksugung and Changdeokgung Secret Garden transition smoothly into Seoul's dazzling winter light season.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early November's crisp visibility rewards golden fortress-wall walks above Gwanghwamun before Myeongdong's viral Christmas light facades switch on mid-month. Back at Four Seasons Hotel Seoul, return from brisk golden-ginkgo walks along Deoksugung Stone Wall Road to warm up in steaming mineral baths and seasonal chestnut mont-blanc pastries at Confections.",
+      "oneTimeEvents": [
+        {
+          "title": "Peak Secret Garden Foliage & Early Seoul Christmas Media Facades",
+          "startDate": "2027-11-01",
+          "endDate": "2027-11-30",
+          "note": "Early November crowns Changdeokgung Secret Garden and Namsan in deep crimson, before Shinsegae and Lotte unveil blockbuster holiday LED facades mid-month."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Crisp November Thermal Sauna & Confections by Four Seasons",
+          "scope": "on-property",
+          "detail": "Return from brisk golden-ginkgo walks along Deoksugung Stone Wall Road to warm up in steaming mineral baths and seasonal chestnut mont-blanc pastries at Confections."
+        },
+        {
+          "title": "Inwangsan Fortress Wall Trail & Gwangjang Market Autumn Eats",
+          "scope": "concierge-access",
+          "detail": "Hike historic Joseon fortress ramparts along nearby Inwangsan in crisp November air before warming up on sizzling mung-bean pancakes at Gwangjang Market."
+        },
+        {
+          "title": "Late-Autumn Fortress Ramparts & First Winter Illuminations",
+          "scope": "nearby-cultural",
+          "detail": "Early November's crisp visibility rewards golden fortress-wall walks above Gwanghwamun before Myeongdong's viral Christmas light facades switch on mid-month."
+        }
+      ],
+      "insiderTip": "Take a brisk 5-minute morning walk down to Deoksugung Stone Wall Road (Jeongdong-gil) during the first week of November when fallen yellow ginkgo leaves turn the path pure gold."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Glittering, festive sub-zero winter (-4 to 4°C, dry): Seoul Lantern Festival on Cheonggyecheon, Shinsegae's viral Christmas facade, outdoor ice rinks, and Bosingak New Year's bell-ringing.",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "art-design"
+      ],
+      "seasonalHighlights": "December transforms Gwanghwamun Square and Cheonggyecheon right outside the lobby into a luminous wonderland of handcrafted hanji lanterns leading to Dec 31's midnight bell. Back at Four Seasons Hotel Seoul, gaze straight out onto December's Seoul Lantern Festival illuminating Gwanghwamun Square and Cheonggyecheon Stream below before Champagne countdowns inside Charles H. and Boccalino.",
+      "oneTimeEvents": [
+        {
+          "title": "Seoul Lantern Festival (Gwanghwamun/Cheonggyecheon) & Bosingak Countdown",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
+          "note": "Monumental hanji-paper light sculptures illuminate Gwanghwamun Square and Cheonggyecheon Stream, culminating in the historic Dec 31 Bosingak midnight bell ceremony."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Gwanghwamun Lantern-Festival Front Row & Glamorous Year-End Gala",
+          "scope": "on-property",
+          "detail": "Gaze straight out onto December's Seoul Lantern Festival illuminating Gwanghwamun Square and Cheonggyecheon Stream below before Champagne countdowns inside Charles H. and Boccalino."
+        },
+        {
+          "title": "Gwanghwamun Seoul Lantern Festival & Bosingak Dec 31 Bell",
+          "scope": "concierge-access",
+          "detail": "Walk 1 minute straight into December's dazzling Gwanghwamun Square and Cheonggyecheon Lantern Festival, and hear the historic midnight Bosingak bell chime 6 minutes away on Dec 31."
+        },
+        {
+          "title": "Seoul Lantern Festival & Historic Bosingak New Year's Bell",
+          "scope": "nearby-cultural",
+          "detail": "December transforms Gwanghwamun Square and Cheonggyecheon right outside the lobby into a luminous wonderland of handcrafted hanji lanterns leading to Dec 31's midnight bell."
+        }
+      ],
+      "insiderTip": "Walk 1 minute straight onto Cheonggyecheon Stream right after dusk in December to enjoy the Seoul Lantern Festival before peak evening crowds arrive around 8:00 PM."
+    }
+  }
+}

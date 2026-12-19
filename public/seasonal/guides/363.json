@@ -1,0 +1,556 @@
+{
+  "hotelId": 363,
+  "hotelName": "Andaz Pattaya Jomtien Beach",
+  "city": "Pattaya",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "avoidMonths": [
+    9,
+    10
+  ],
+  "annualOverview": "Sprawled across 6.4 hectares of preserved rain-tree woodland facing peaceful Tawanron Beach in Na Jomtien—20 minutes south of Pattaya's bustle—Andaz Pattaya Jomtien Beach by A49 and PIA Interiors reimagines a coastal Thai family estate. Anchored by restored antique teak houses (including Ruen Thai tea house), The Village Square's three vibrant open kitchens (Wok Wok, La Cucina, Village Butcher), sunset DJs and grilled catch at beachfront Fish Club, and serene PAÑPURI Spa.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, breezy perfection (22°C–31°C, clear Gulf waters) unlocks private Koh Phai yacht days, quiet Na Jomtien sunsets, and cool coastal dinners.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "Dry, breezy perfection (22°C–31°C, clear Gulf waters) unlocks private Koh Phai yacht days, quiet Na Jomtien sunsets, and cool coastal dinners. At Andaz Pattaya Jomtien Beach, settle toes-in-the-sand beneath glowing Tawanron Beach skies for grilled eastern-Gulf rock lobster, cold spritzes, and soulful January twilight beats.",
+      "oneTimeEvents": [
+        {
+          "title": "Na Jomtien & Koh Phai Calm-Sea Sailing Peak",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "Glassy eastern Gulf waters allow private yacht charters out to uninhabited naval-protected Koh Phai and Koh Rin reefs."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sunset DJs & Charcoal-Grilled Catch at Beachfront Fish Club",
+          "scope": "on-property",
+          "detail": "Settle toes-in-the-sand beneath glowing Tawanron Beach skies for grilled eastern-Gulf rock lobster, cold spritzes, and soulful January twilight beats."
+        },
+        {
+          "title": "Ocean Marina Yacht Club (5 Min) Private Catamaran to Koh Phai",
+          "scope": "concierge-access",
+          "detail": "Board a private sailing yacht minutes up the bay to snorkel crystal-clear, uninhabited naval-protected islands."
+        },
+        {
+          "title": "Uninhabited Koh Phai Private Catamaran & Sanctuary of Truth Teak Carvings",
+          "scope": "nearby-cultural",
+          "detail": "Charter a catamaran from Ocean Marina Yacht Club (5 minutes from Na Jomtien) to coral-ringed Koh Phai, or marvel at master artisans hand-carving the towering all-teak Sanctuary of Truth without a single metal nail."
+        }
+      ],
+      "insiderTip": "Book one of the two restored Historic Heritage Houses (Manor House or Ruen Thai-style pool villas) if traveling with friends—they preserve genuine mid-century Thai teak architecture."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Warm, rain-free sunshine (23°C–32°C) brings calm sea swimming, Naklua's Lunar New Year heritage, and glowing golden Gulf sunsets.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Warm, rain-free sunshine (23°C–32°C) brings calm sea swimming, Naklua's Lunar New Year heritage, and glowing golden Gulf sunsets. At Andaz Pattaya Jomtien Beach, step inside the antique golden-teak pavilion framed by monumental rain trees for delicate Thai royal sweets and single-estate teas.",
+      "oneTimeEvents": [
+        {
+          "title": "Lunar New Year at Naklua Chinese Shrines & Makha Bucha",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "Historic Teochew fishing quarter Naklua glows with red lanterns and lion dances, followed by Feb 21 Makha Bucha vigils at Khao Chi Chan Buddha Mountain."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Ruen Thai Restored Heritage Teak House Afternoon Tea",
+          "scope": "on-property",
+          "detail": "Step inside the antique golden-teak pavilion framed by monumental rain trees for delicate Thai royal sweets and single-estate teas."
+        },
+        {
+          "title": "Naklua Old Fishing Pier Lunar New Year & Silverlake Sunset",
+          "scope": "concierge-access",
+          "detail": "Explore authentic Teochew shrines and grilled seafood in Naklua before sunset wines near Khao Chi Chan Buddha Mountain."
+        },
+        {
+          "title": "Naklua Historic Fishing Pier, Lan Pho Seafood Market & Silverlake Vineyards",
+          "scope": "nearby-cultural",
+          "detail": "Wander historic Naklua's old wooden piers and Lan Pho morning fish market where locals grill mantis shrimp and horseshoe crab, then drive 15 minutes inland to Silverlake's Tuscan-style vineyard at sunset."
+        }
+      ],
+      "insiderTip": "Andaz features three distinct swimming pools: keep mornings quiet at the adults-only Lap Pool beside the woodland while families gather at the Lagoon Pool."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Sunny, dry warmth (25°C–33°C) delivers glassy mornings for kayaking and paddleboarding alongside lively coastal music weekends and breezy evenings.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Sunny, dry warmth (25°C–33°C) delivers glassy mornings for kayaking and paddleboarding alongside lively coastal music weekends and breezy evenings. At Andaz Pattaya Jomtien Beach, swim under towering woodland canopies in dry March sun before sampling wok-fired Thai classics at Wok Wok, handmade pasta at La Cucina, or dry-aged cuts at Village Butcher.",
+      "oneTimeEvents": [
+        {
+          "title": "Pattaya Music Festival Coastal Weekends",
+          "startDate": "2027-03-05",
+          "endDate": "2027-03-27",
+          "note": "Weekend beachfront concert stages along Pattaya and Jomtien celebrate contemporary Thai indie, pop, and rock."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Three-Kitchen Village Square Culinary Trail & Lap-Pool Mornings",
+          "scope": "on-property",
+          "detail": "Swim under towering woodland canopies in dry March sun before sampling wok-fired Thai classics at Wok Wok, handmade pasta at La Cucina, or dry-aged cuts at Village Butcher."
+        },
+        {
+          "title": "Nong Nooch Tropical Botanical Garden & Ang Sila Stone Carvers",
+          "scope": "concierge-access",
+          "detail": "Tour world-renowned cycad gardens 15 minutes inland or watch traditional granite-mortar craftsmen in historic Ang Sila."
+        },
+        {
+          "title": "Nong Nooch Tropical Botanical Garden & Ang Sila Ancient Stone-Carving Village",
+          "scope": "nearby-cultural",
+          "detail": "Tour Nong Nooch's world-famous cycad and palm collections just 15 minutes from Na Jomtien, or drive north to historic Ang Sila where families still hand-chisel volcanic granite mortars—the very craft honored in Andaz Pattaya Jomtien Beach's architecture."
+        }
+      ],
+      "insiderTip": "Complimentary in-room minibar snacks and non-alcoholic drinks are replenished daily—stock up before heading out on Koh Phai boat charters."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak hot season (26°C–34°C) brings Chonburi's unique extended Wan Lai Songkran and sand-pagoda artistry, best enjoyed from serene Na Jomtien's southern sanctuaries.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Peak hot season (26°C–34°C) brings Chonburi's unique extended Wan Lai Songkran and sand-pagoda artistry, best enjoyed from serene Na Jomtien's southern sanctuaries. At Andaz Pattaya Jomtien Beach, enjoy gracious coastal Thai New Year traditions inside Andaz's 6.4-hectare shaded woodland, miles away from central Pattaya's Wan Lai road gridlock.",
+      "oneTimeEvents": [
+        {
+          "title": "Songkran & Wan Lai Pattaya / Bang Saen Giant Sand Pagoda Festival",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-19",
+          "note": "Chonburi celebrates extended Songkran through Wan Lai (Apr 18–19), paired with astonishing towering sand pagodas along Bang Saen and Naklua beaches."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rain-Tree Estate Songkran & Family Lagoon Pool Escape",
+          "scope": "on-property",
+          "detail": "Enjoy gracious coastal Thai New Year traditions inside Andaz's 6.4-hectare shaded woodland, miles away from central Pattaya's Wan Lai road gridlock."
+        },
+        {
+          "title": "Bang Saen Giant Sand Pagodas & Peaceful Bang Saray Seafood",
+          "scope": "concierge-access",
+          "detail": "Admire Chonburi's iconic April Wan Lai sand architecture before lunching over stilt wooden piers in unspoiled Bang Saray 10 minutes south."
+        },
+        {
+          "title": "Wan Lai Giant Sand Pagodas & Na Jomtien Secluded Cove Refuge",
+          "scope": "nearby-cultural",
+          "detail": "Admire Chonburi's intricate multi-story sand pagodas on April 16–18 before retreating back to Na Jomtien's tranquil southern shoreline far from central Pattaya's traffic gridlock."
+        }
+      ],
+      "insiderTip": "During April 18–19 Wan Lai Pattaya, central Pattaya roads lock down completely with water trucks—stay south in Na Jomtien and Bang Saray for effortless coastal serenity."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm early-rain season (26°C–33°C) brings brief afternoon showers, serene low-season beaches, and peak Eastern Thailand tropical-fruit orchard harvests.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Warm early-rain season (26°C–33°C) brings brief afternoon showers, serene low-season beaches, and peak Eastern Thailand tropical-fruit orchard harvests. At Andaz Pattaya Jomtien Beach, unwind inside PAÑPURI's serene sanctuary with jasmine-and-lemongrass rituals, followed by sweet May Rayong mangosteens and durian-infused treats.",
+      "oneTimeEvents": [
+        {
+          "title": "Rayong & Chonburi Eastern Fruit Harvest (Monthong Durian & Mangosteen)",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-31",
+          "note": "Neighboring Rayong and Chanthaburi orchards overflow with Thailand's finest May Monthong durian, mangosteen, and rambutan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "PAÑPURI Organic Botanical Spa & Eastern-Fruit Harvest Desserts",
+          "scope": "on-property",
+          "detail": "Unwind inside PAÑPURI's serene sanctuary with jasmine-and-lemongrass rituals, followed by sweet May Rayong mangosteens and durian-infused treats."
+        },
+        {
+          "title": "Rayong Eastern Fruit Orchards (Monthong Durian & Mangosteen)",
+          "scope": "concierge-access",
+          "detail": "Take an effortless 45-minute drive into Thailand's fruit bowl for tree-ripened May durian, rambutan, and mangosteen."
+        },
+        {
+          "title": "Eastern Thailand Orchard Durian & Mangosteen Tasting & Khao Chi Chan Dawn",
+          "scope": "nearby-cultural",
+          "detail": "Take a 45-minute drive east into Suphattra Land or boutique Rayong orchards for tree-ripened May mangosteens and Monthong durian, stopping by Khao Chi Chan's gold-inlaid cliff Buddha in crisp morning light."
+        }
+      ],
+      "insiderTip": "Reserve Fish Club's front-row sunset beanbags by 17:00—May's dramatic pre-monsoon skies produce electric orange-and-violet sunsets over Tawanron Beach."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Pleasant mid-year Gulf breaks (26°C–33°C) keep mornings bright for Sattahip reef snorkeling and uncrowded beachfront lounging just two hours from Bangkok.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Pleasant mid-year Gulf breaks (26°C–33°C) keep mornings bright for Sattahip reef snorkeling and uncrowded beachfront lounging just two hours from Bangkok. At Andaz Pattaya Jomtien Beach, take advantage of calm June mornings to glide along sheltered Na Jomtien waters before lunching under Fish Club's breezy timber eaves.",
+      "oneTimeEvents": [
+        {
+          "title": "Sattahip Naval-Protected Coral Coves Calm Season",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "Just 20 minutes south of Na Jomtien, pristine Thai Navy-managed beaches like Nang Ram and Samae San Island offer clear turquoise snorkeling."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Complimentary Beach Kayaking & Sun-Drenched Tawanron Paddleboarding",
+          "scope": "on-property",
+          "detail": "Take advantage of calm June mornings to glide along sheltered Na Jomtien waters before lunching under Fish Club's breezy timber eaves."
+        },
+        {
+          "title": "Sattahip Navy-Protected Samae San Coral Island Snorkeling",
+          "scope": "concierge-access",
+          "detail": "Head 25 minutes south to crystal-clear Navy-managed reefs and the Royal Sea Turtle Conservation Center."
+        },
+        {
+          "title": "Sattahip Navy-Protected Samae San Island Snorkeling & Sea Turtle Conservation Center",
+          "scope": "nearby-cultural",
+          "detail": "Venture 25 minutes south to Thailand's Royal Navy Sea Turtle Conservation Center and crystal-clear Samae San reefs—a pristine world completely different from central Pattaya."
+        }
+      ],
+      "insiderTip": "Don't miss Breakfast at Wok Wok & La Cucina (included in most rates)—the made-to-order eastern Thai boat noodles and freshly pressed tropical juices rival Bangkok's finest."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm breezes and passing tropical showers (26°C–32°C) reward slow luxury weekends, lakeside temple visits, and dramatic twilight skies over the Gulf.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Warm breezes and passing tropical showers (26°C–32°C) reward slow luxury weekends, lakeside temple visits, and dramatic twilight skies over the Gulf. At Andaz Pattaya Jomtien Beach, start calm July mornings beneath ancient rain trees with guided stretch flows, capping the night over charcoal-seared steaks and bold reds.",
+      "oneTimeEvents": [
+        {
+          "title": "Asalha Bucha & Khao Phansa Temple Vigils at Wat Yansangwararam",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "Serene royal-patronage monastery complex 15 minutes from Na Jomtien featuring lakeside pagodas and Buddhist relic shrines."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Woodland Wellness Yoga & Fire-Grilled Steaks at Village Butcher",
+          "scope": "on-property",
+          "detail": "Start calm July mornings beneath ancient rain trees with guided stretch flows, capping the night over charcoal-seared steaks and bold reds."
+        },
+        {
+          "title": "Wat Yansangwararam Royal Lakeside Temples & Viharn Sien",
+          "scope": "concierge-access",
+          "detail": "Discover grand lakeside pagodas and imperial Chinese bronzes just 15 minutes from Andaz's gate."
+        },
+        {
+          "title": "Wat Yansangwararam Royal Temple Complex & Viharn Sien Imperial Museum",
+          "scope": "nearby-cultural",
+          "detail": "Explore the expansive lakeside pavilions of Wat Yan and neighboring Viharn Sien's remarkable collection of Terracotta Warriors and Qing bronze art during warm July mornings."
+        }
+      ],
+      "insiderTip": "Book PAÑPURI Spa's 'Siam Serenity' oil ritual 48 hours ahead on July weekends—Bangkok's weekenders fill afternoon slots quickly."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Balanced late-summer rhythm (26°C–32°C) combines sunny mornings with cooling late showers, lush tropical estates, and unhurried Bang Saray seafood feasts.",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Balanced late-summer rhythm (26°C–32°C) combines sunny mornings with cooling late showers, lush tropical estates, and unhurried Bang Saray seafood feasts. At Andaz Pattaya Jomtien Beach, watch passing August showers refresh the lush tropical estate from La Cucina's bustling trattoria before golden post-rain sunset drinks.",
+      "oneTimeEvents": [
+        {
+          "title": "Thai Mother's Day & Coastal Sunset Wellness Escapes",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "Long-weekend Bangkok getaway; Na Jomtien's design sanctuaries offer lush rain-washed greenery and glowing evening horizons."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "La Cucina Wood-Fired Italian Feast & Shaded Lagoon-Pool Lounging",
+          "scope": "on-property",
+          "detail": "Watch passing August showers refresh the lush tropical estate from La Cucina's bustling trattoria before golden post-rain sunset drinks."
+        },
+        {
+          "title": "Chee Chan Championship Golf & Bang Saray Sunset Pier",
+          "scope": "concierge-access",
+          "detail": "Tee off beneath Khao Chi Chan's gilded cliff Buddha 15 minutes away before steamed blue crabs along Bang Saray's fishing jetty."
+        },
+        {
+          "title": "Bang Saray Quiet Fishing Village Piers & Fresh Steamed Blue Crab",
+          "scope": "nearby-cultural",
+          "detail": "Drive 10 minutes south to unspoiled Bang Saray village—lined with stilt wooden seafood restaurants jutting over calm bay waters—for midday steamed blue crab and chili-lime sea bass."
+        }
+      ],
+      "insiderTip": "Andaz welcomes dogs in designated Garden Terrace rooms—check pet-friendly availability if traveling from Bangkok with a furry companion."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Peak eastern Gulf rainfall (25°C–32°C) brings heavy afternoon squalls and choppy seas, turning private pool-villa sanctuaries into tranquil low-season retreats.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Peak eastern Gulf rainfall (25°C–32°C) brings heavy afternoon squalls and choppy seas, turning private pool-villa sanctuaries into tranquil low-season retreats. At Andaz Pattaya Jomtien Beach, embrace quiet September storms inside PAÑPURI's hydro-suites and the hushed Ruen Thai tea house, savoring uncrowded estate stillness.",
+      "oneTimeEvents": [
+        {
+          "title": "Chonburi Wettest Monsoon Peak & Pre-Vegetarian Shrine Preparations",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "Heaviest eastern Gulf downpours occur in September and early October; ideal for private pool-villa cocooning and spa days."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Monsoon PAÑPURI Thermal Sanctuary & Heritage Teak Tea Cocoon",
+          "scope": "on-property",
+          "detail": "Embrace quiet September storms inside PAÑPURI's hydro-suites and the hushed Ruen Thai tea house, savoring uncrowded estate stillness."
+        },
+        {
+          "title": "Sanctuary of Truth All-Teak Architectural Marvel",
+          "scope": "concierge-access",
+          "detail": "Stay sheltered beneath soaring hand-carved timber domes during passing September squalls."
+        },
+        {
+          "title": "Rain-Proof Indoor Craft: Sanctuary of Truth & Ang Sila Oyster Farms",
+          "scope": "nearby-cultural",
+          "detail": "Marvel at intricate mythological woodcarvings under the Sanctuary of Truth's soaring timber roof during September squalls, and sample plump Ang Sila bay oysters."
+        }
+      ],
+      "insiderTip": "September brings the lowest rates of the year on Pool Access rooms; shaded woodland verandas keep you completely dry watching tropical squalls roll through the rain trees."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Wet early October (25°C–31°C) softens rapidly after mid-month, offering Naklua's vivid Nine Emperor Gods Vegetarian Festival and rising sea clarity by Halloween.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Wet early October (25°C–31°C) softens rapidly after mid-month, offering Naklua's vivid Nine Emperor Gods Vegetarian Festival and rising sea clarity by Halloween. At Andaz Pattaya Jomtien Beach, sample bold Chonburi coastal curries and spicy seafood stir-fries at Wok Wok as late-October skies brighten toward dry season.",
+      "oneTimeEvents": [
+        {
+          "title": "Naklua Sawang Boriboon Vegetarian Festival (Nine Emperor Gods)",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "Chonburi's largest Taoist Vegetarian Festival transforms Naklua's Sawang Boriboon shrine into a vibrant white-clad procession and 200-stall plant-based street feast."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Late-October Clearing Sunsets & Wok Wok Authentic Eastern Thai Curries",
+          "scope": "on-property",
+          "detail": "Sample bold Chonburi coastal curries and spicy seafood stir-fries at Wok Wok as late-October skies brighten toward dry season."
+        },
+        {
+          "title": "Naklua Sawang Boriboon Nine Emperor Gods Vegetarian Festival",
+          "scope": "concierge-access",
+          "detail": "Explore Chonburi's grandest plant-based street feast and yellow-flagged Taoist shrine processions Oct 1–8."
+        },
+        {
+          "title": "Sawang Boriboon Nine Emperor Gods Feast & Clearing Late-October Breezes",
+          "scope": "nearby-cultural",
+          "detail": "Sample smoky wok-fried radish cake, braised tofu, and Teochew plant-based delicacies across Naklua's yellow-flagged Vegetarian Festival before late-October skies clear toward dry season."
+        }
+      ],
+      "insiderTip": "Visit nearby Bang Saray's wooden pier restaurants for lunch rather than dinner in October to catch clear daytime sea views before late-afternoon clouds build."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Dry northeast winds return in force (24°C–31°C, calm turquoise sea), framing Loy Krathong full-moon dinners and late-November's International Fireworks Festival.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Dry northeast winds return in force (24°C–31°C, calm turquoise sea), framing Loy Krathong full-moon dinners and late-November's International Fireworks Festival. At Andaz Pattaya Jomtien Beach, float eco-friendly krathongs directly into calm November 14 surf outside Fish Club before stargazing on the open beach deck.",
+      "oneTimeEvents": [
+        {
+          "title": "Loy Krathong Coastal Lanterns (Nov 13) & Pattaya International Fireworks Festival",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-27",
+          "note": "Full-moon krathongs on Nov 13 are followed by late November's dazzling two-night Pattaya International Fireworks Festival competing over the bay."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Tawanron Beach Loy Krathong Lanterns & Clearing Dry-Season Galas",
+          "scope": "on-property",
+          "detail": "Float eco-friendly krathongs directly into calm November 14 surf outside Fish Club before stargazing on the open beach deck."
+        },
+        {
+          "title": "Private Yacht Viewing for Pattaya International Fireworks Festival",
+          "scope": "concierge-access",
+          "detail": "Skip shoreline gridlock late November by watching international fireworks light up the sky from a chartered bay boat."
+        },
+        {
+          "title": "Pattaya International Fireworks Bay Cruise & Calm Na Jomtien Loy Krathong",
+          "scope": "nearby-cultural",
+          "detail": "Float handcrafted krathongs along peaceful Na Jomtien sands on November 13, and charter a sunset yacht north into Pattaya Bay late month to watch international fireworks from the open sea."
+        }
+      ],
+      "insiderTip": "Book late-November Pattaya Fireworks weekend at least 2 months ahead and ask the concierge to pre-reserve an Ocean Marina sunset boat slot."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak dry coastal glamour (22°C–30°C, cool breezy nights) crowns the year with Wonderfruit Festival minutes away, glass-calm Koh Phai sailing, and beachfront New Year galas.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "Peak dry coastal glamour (22°C–30°C, cool breezy nights) crowns the year with Wonderfruit Festival minutes away, glass-calm Koh Phai sailing, and beachfront New Year galas. At Andaz Pattaya Jomtien Beach, recover from Wonderfruit's bamboo dancefloors in PAÑPURI Spa by morning, recharge over seafood grills at Fish Club by sunset, and celebrate cool 22°C festive nights.",
+      "oneTimeEvents": [
+        {
+          "title": "Wonderfruit Festival at The Fields (Siam Country Club)",
+          "startDate": "2027-12-09",
+          "endDate": "2027-12-13",
+          "note": "Asia's premier sustainable arts, eco-architecture, music, and farm-to-feast cultural gathering unfolds just 20–25 minutes inland from Na Jomtien."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Wonderfruit Pre-Party Aperitifs at Fish Club & Year-End Beachfront Gala",
+          "scope": "on-property",
+          "detail": "Recover from Wonderfruit's bamboo dancefloors in PAÑPURI Spa by morning, recharge over seafood grills at Fish Club by sunset, and celebrate cool 22°C festive nights."
+        },
+        {
+          "title": "Wonderfruit Festival at Siam Country Club (20 Minutes Away)",
+          "scope": "concierge-access",
+          "detail": "Andaz is the premier luxury resort base for December's Wonderfruit—just 20 minutes from The Fields' bamboo stages and culinary feasts."
+        },
+        {
+          "title": "Wonderfruit Eco-Architecture & Farm-to-Feast Fields + Cool Coastal Gala",
+          "scope": "nearby-cultural",
+          "detail": "Pair daytime barefoot beach lounging in 29°C sunshine with evening Wonderfruit bamboo-pavilion concerts, Michelin guest-chef farm tables, and dawn sunrise DJ sets just 20 minutes away."
+        }
+      ],
+      "insiderTip": "For December's Wonderfruit Festival, book Andaz 4–6 months ahead and arrange a dedicated round-trip driver with the concierge so you glide back from late-night sets effortlessly."
+    }
+  }
+}

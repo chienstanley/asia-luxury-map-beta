@@ -1,0 +1,562 @@
+{
+  "hotelId": 137,
+  "hotelName": "曼谷暹羅酒店 (The Siam)",
+  "city": "曼谷",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "座落於遠離商業摩天大樓群的歷史皇家區律實（Dusit）河畔、由建築大師 Bill Bensley 傾力打造的三十八間全套房 Art Deco 藝廊宮殿——暹羅酒店，融合博物館級暹羅古董典藏、移建百年柚木古宅的 Chon Thai 餐廳、極具氛圍的 Opium Spa 與專業泰拳擂台，並配專屬柚木接駁遊艇。十一至二月最宜河岸慢食與律實騎行；三至十月則成為曼谷最迷人的隱世美學避風港。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "曼谷全年最涼爽乾爽的黃金月份——清晨昭披耶河微風宜人，夜晚最宜露天河畔餐桌與漫步。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "百年老屋、河岸倉庫與達叻諾（Talad Noi）巷弄化身大型戶外美術館，集結前衛光影裝置與設計市集。 回到曼谷暹羅酒店，置身由傳奇人物 Connie Mangskau 舊宅移建而成的百年柚木樓，於一月靜謐律實河畔細品暹羅古法料理。",
+      "oneTimeEvents": [
+        {
+          "title": "2027 曼谷設計週（Bangkok Design Week）",
+          "startDate": "2027-01-23",
+          "endDate": "2027-02-07",
+          "note": "橫跨石龍軍路、嵩越路與老城歷史街屋的全城最大設計盛事，匯聚前衛建築裝置與夜間光影展演。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "百年泰絲傳奇柚木古宅 Chon Thai 皇室河畔晚宴",
+          "scope": "on-property",
+          "detail": "置身由傳奇人物 Connie Mangskau 舊宅移建而成的百年柚木樓，於一月靜謐律實河畔細品暹羅古法料理。"
+        },
+        {
+          "title": "專屬柚木快艇南下直達曼谷設計週與拉達那哥欣古城",
+          "scope": "concierge-access",
+          "detail": "一月免塞車從私家碼頭沿河優雅南下，直抵鄭王廟、大皇宮與石龍軍路設計週展區。"
+        },
+        {
+          "title": "曼谷設計週（一月底至二月初）石龍軍路與嵩越路",
+          "scope": "nearby-cultural",
+          "detail": "百年老屋、河岸倉庫與達叻諾（Talad Noi）巷弄化身大型戶外美術館，集結前衛光影裝置與設計市集。"
+        }
+      ],
+      "insiderTip": "預算允許務必直上僅十座的庭院或河景泳池別墅，古董大門後方藏著私人泳池與日光露台。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴朗無雨、午後溫暖而夜晚舒爽，最適合高空酒吧、河船漫遊與耀華力唐人街春節慶典。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "紅燈籠點亮耀華力路迎來舞龍盛會，2 月 21 日萬佛節更能隨信眾手持燭火盤旋旋登上金山寺祈福。 回到曼谷暹羅酒店，二月黃昏斜倚標誌性黑白拼磚無邊際池畔啜飲草本調酒，靜看傳統貨船緩緩滑過金色水面。",
+      "oneTimeEvents": [
+        {
+          "title": "耀華力唐人街農曆春節盛典",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-07",
+          "note": "火紅燈海高掛耀華力路，王室成員親臨開幕並有震撼舞龍舞獅與百年老街年節美食。"
+        },
+        {
+          "title": "萬佛節金山寺與皇家古剎繞佛燭光",
+          "startDate": "2027-02-21",
+          "endDate": "2027-02-21",
+          "note": "傍晚信眾手持蓮花燭火與香枝盤旋登上金山寺及大皇宮周邊名寺，莊嚴浪漫。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Bathers Bar 黑白極簡臨河無邊際泳池夕陽特調",
+          "scope": "on-property",
+          "detail": "二月黃昏斜倚標誌性黑白拼磚無邊際池畔啜飲草本調酒，靜看傳統貨船緩緩滑過金色水面。"
+        },
+        {
+          "title": "十分鐘直抵純白大理石雲石寺晨曦與耀華力春節",
+          "scope": "concierge-access",
+          "detail": "黎明先訪律實區靜謐絕美的義大利大理石雲石寺，傍晚搭船南下感受唐人街火紅春節慶典。"
+        },
+        {
+          "title": "耀華力唐人街春節盛典（2/6）與金山寺萬佛節（2027/2/21）",
+          "scope": "nearby-cultural",
+          "detail": "紅燈籠點亮耀華力路迎來舞龍盛會，2 月 21 日萬佛節更能隨信眾手持燭火盤旋旋登上金山寺祈福。"
+        }
+      ],
+      "insiderTip": "善用飯店每日免費定班柚木快艇往返沙吞空鐵碼頭，既享律實北區靜謐又與市中心無縫銜接。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "三月中午熱浪攀升至 35°C 以上，建議清晨走訪古寺、正午品嚐皇家消暑冰香泡飯，傍晚迎河風。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "extreme-heat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "僅限三至四月短短六週，曼谷名店端出茉莉花冰水佐手工鹹點的消暑宮廷御膳與酸甜瑪永吉甜點。 回到曼谷暹羅酒店，避開正午高溫隨館方專家細賞莊園主珍藏的百年古董與攝影典藏，隨後品嚐季節限定皇家冰香泡飯。",
+      "oneTimeEvents": [
+        {
+          "title": "年度限定宮廷「冰香泡飯（Khao Chae）」與瑪永吉果季",
+          "startDate": "2027-03-15",
+          "endDate": "2027-04-30",
+          "note": "曼谷一年僅約六週的熱季御膳傳統，頂級泰菜名店同步獻上茉莉冰水泡飯與當令酸甜瑪永吉。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "三月私藏暹羅古董導覽與 Chon Thai 夏日冰香泡飯",
+          "scope": "on-property",
+          "detail": "避開正午高溫隨館方專家細賞莊園主珍藏的百年古董與攝影典藏，隨後品嚐季節限定皇家冰香泡飯。"
+        },
+        {
+          "title": "北上地利：專屬長尾船探訪曼谷諾伊運河與陶瓷島（Koh Kret）",
+          "scope": "concierge-access",
+          "detail": "位處河道北段輕鬆探訪少有觀光客的孟族手工陶藝小島與百年高腳木屋水道。"
+        },
+        {
+          "title": "皇家夏日限定「冰香泡飯（Khao Chae）」與瑪永吉果季",
+          "scope": "nearby-cultural",
+          "detail": "僅限三至四月短短六週，曼谷名店端出茉莉花冰水佐手工鹹點的消暑宮廷御膳與酸甜瑪永吉甜點。"
+        }
+      ],
+      "insiderTip": "三月務必預約免費一小時「古董與建築導覽」，每條走廊皆藏著堪比國家博物館的暹羅珍品。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "曼谷全年最炙熱的季節（可達 37°C），盛大宋干潑水慶典與清涼綠蔭河畔水療相得益彰。",
+      "weather": {
+        "tempMinC": 27,
+        "tempMaxC": 37,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "上午於拉達那哥欣古城為國寶聖像灑水浴佛，午後投入是隆路歡騰壯觀的泰式新年水戰。 回到曼谷暹羅酒店，四月泰式新年清晨參與溫馨高僧灑福，午後步入幽暗浪漫的 Opium Spa 體驗澳洲 Sodashi 植萃修復。",
+      "oneTimeEvents": [
+        {
+          "title": "宋干節泰國新年與皇家田國寶浴佛盛典",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "上午於皇家田參與莊嚴國寶佛像灑水浴佛，午後是隆路、暹羅廣場與中央世界化作全城潑水狂歡主場。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宋干節古董庭園祈福與 Opium Spa 冰鎮芳療",
+          "scope": "on-property",
+          "detail": "四月泰式新年清晨參與溫馨高僧灑福，午後步入幽暗浪漫的 Opium Spa 體驗澳洲 Sodashi 植萃修復。"
+        },
+        {
+          "title": "十五分鐘私船直抵大皇宮與皇家田宋干國寶浴佛",
+          "scope": "concierge-access",
+          "detail": "四月宋干連假搭飯店遊艇十五分鐘直達古城碼頭，完全免去陸上水戰塞車之苦。"
+        },
+        {
+          "title": "曼谷宋干節與皇家田廣場帕佛陀辛像浴佛（2027/4/13–15）",
+          "scope": "nearby-cultural",
+          "detail": "上午於拉達那哥欣古城為國寶聖像灑水浴佛，午後投入是隆路歡騰壯觀的泰式新年水戰。"
+        }
+      ],
+      "insiderTip": "三至四月記得提前預訂 Chon Thai 臨河陽台席次，迎著河風品嚐期間限定皇家冰香泡飯。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "西南季風報到，午後短促滂沱雷陣雨為城市降溫，同時讓宮殿庭園與河岸林木一片濃翠。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 35,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "於皇家田見證千年婆羅門稻作占卜古禮，5 月 20 日晚間走訪古城名寺參與莊嚴衛塞節繞佛。 回到曼谷暹羅酒店，在五月微雨晨間跟隨前拳王於紅磚鑄鐵健身房揮汗練拳，課後立刻以草本蒸氣室舒緩肌群。",
+      "oneTimeEvents": [
+        {
+          "title": "皇家春耕大典與衛塞節古寺燭光（5/20）",
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-20",
+          "note": "五月上旬皇家田舉行千年婆羅門稻作占卜盛禮，5 月 20 日晚間各大名寺點亮衛塞節繞佛燭火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "曼谷最時髦復古紅磚擂台一對一冠軍泰拳私教",
+          "scope": "on-property",
+          "detail": "在五月微雨晨間跟隨前拳王於紅磚鑄鐵健身房揮汗練拳，課後立刻以草本蒸氣室舒緩肌群。"
+        },
+        {
+          "title": "五月皇家春耕大典與律實皇宮林蔭大道散步",
+          "scope": "concierge-access",
+          "detail": "近距離觀禮皇家田古老婆羅門春耕占卜大典，順遊具歐風皇室氣息的律實綠蔭大道。"
+        },
+        {
+          "title": "皇家春耕大典（五月上旬）與衛塞節古寺燭光（2027/5/20）",
+          "scope": "nearby-cultural",
+          "detail": "於皇家田見證千年婆羅門稻作占卜古禮，5 月 20 日晚間走訪古城名寺參與莊嚴衛塞節繞佛。"
+        }
+      ],
+      "insiderTip": "即使零基礎也別錯過五月的泰拳私教課，復古紅磚擂台與冠軍出身教練讓體驗值破表。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "上午晴朗與午後陣雨交替，正是避開旺季人潮、高 CP 值享受曼谷星級餐飲與驕傲月盛事的佳期。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 34,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "art-design"
+      ],
+      "seasonalHighlights": "拉瑪一路綻放繽紛多元遊行慶典，河岸 Warehouse 30 與 River City 同步推出夏季藝術特展。 回到曼谷暹羅酒店，六月陣雨午後躲進 Art Deco 風格劇院觀賞經典電影，夜晚在爵士樂音與古董典藏間品飲煙燻威士忌。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷驕傲月慶典與拉瑪一路彩虹大遊行",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "東南亞最盛大的多元平權大遊行穿越暹羅百麗宮與拉差帕頌，串聯 BACC 藝術中心夏季特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Deco Bar 爵士微醺與 1920 年代復古私人放映廳",
+          "scope": "on-property",
+          "detail": "六月陣雨午後躲進 Art Deco 風格劇院觀賞經典電影，夜晚在爵士樂音與古董典藏間品飲煙燻威士忌。"
+        },
+        {
+          "title": "十五分鐘直達曼谷當代藝術館（MOCA）與週末文創市集",
+          "scope": "concierge-access",
+          "detail": "善用北區絕佳地理位置，六月雨季午後輕鬆沉浸於全泰國最頂尖的當代藝術殿堂。"
+        },
+        {
+          "title": "曼谷驕傲月遊行（六月）與石龍軍當代藝廊特展",
+          "scope": "nearby-cultural",
+          "detail": "拉瑪一路綻放繽紛多元遊行慶典，河岸 Warehouse 30 與 River City 同步推出夏季藝術特展。"
+        }
+      ],
+      "insiderTip": "六至九月綠季是入住這座僅三十八間全套房殿堂最甜的房價窗口，極具CP 值。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "雨季中段午後規律陣雨洗淨暑氣，雨後昭披耶河畔的魔幻晚霞與霓虹天際線格外迷人。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "拉差丹農大道為泰皇誕辰點亮金碧輝煌燈飾，月初則有莊嚴的守夏節供燭法會。 回到曼谷暹羅酒店，七月隨泰籍主廚深入觀光客稀少的律實早市採買珍奇香草，返回河畔木屋親手烹製皇室家常菜。",
+      "oneTimeEvents": [
+        {
+          "title": "阿薩哈布差節（三寶節）、守夏節（7/18–20）與泰皇華誕全城燈海（7/28）",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-28",
+          "note": "見證傳統佛教守夏供燭古禮，七月下旬拉差丹農與無線電路點亮璀璨皇家金輝燈飾。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "律實在地早市尋味與百年柚木宅泰式廚藝實作",
+          "scope": "on-property",
+          "detail": "七月隨泰籍主廚深入觀光客稀少的律實早市採買珍奇香草，返回河畔木屋親手烹製皇室家常菜。"
+        },
+        {
+          "title": "七月拉差丹農皇家大道泰皇華誕金色燈海巡遊",
+          "scope": "concierge-access",
+          "detail": "距飯店僅五分鐘車程即抵整月金光閃耀的皇家大道，感受莊嚴華麗的慶典夜景。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）守夏節（7/18–20）與泰皇華誕皇家燈海（7/28）",
+          "scope": "nearby-cultural",
+          "detail": "拉差丹農大道為泰皇誕辰點亮金碧輝煌燈飾，月初則有莊嚴的守夏節供燭法會。"
+        }
+      ],
+      "insiderTip": "七月請專屬管家於黃昏在私家碼頭安排日落特調——律實河段少有觀光吵雜船隻，靜謐如畫。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕潤綠季偶有急驟熱帶雷雨，重心轉往當代美術館、米其林餐廳與室內頂級水療最從容。",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "全城飄散致敬母愛的純白茉莉花香，雨季午後最適合慢逛湯姆生博物館與曼谷當代藝術館。 回到曼谷暹羅酒店，由飯店莊嚴安排受敬重師父進行靜謐祈福儀式或客製傳統手工竹針刺青，留下深刻靈性印記。",
+      "oneTimeEvents": [
+        {
+          "title": "泰國詩麗吉王太后誕辰暨母親節慶典",
+          "startDate": "2027-08-12",
+          "endDate": "2027-08-12",
+          "note": "全城飄散致敬母愛的潔白茉莉花香，各大頂級飯店同步推出茉莉花午茶與泰絲文化展覽。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "八月深層文化體驗：傳統法力刺青（Sak Yant）或高僧祈福",
+          "scope": "on-property",
+          "detail": "由飯店莊嚴安排受敬重師父進行靜謐祈福儀式或客製傳統手工竹針刺青，留下深刻靈性印記。"
+        },
+        {
+          "title": "邦蘭普百年老城區與帕蘇梅堡壘懷舊散步",
+          "scope": "concierge-access",
+          "detail": "八月涼爽晨間漫步緊鄰古城的邦蘭普老街，發掘百年泰式甜點與傳統音樂工藝舖。"
+        },
+        {
+          "title": "泰國母親節（2027/8/12）與雨季博物館深度漫遊",
+          "scope": "nearby-cultural",
+          "detail": "全城飄散致敬母愛的純白茉莉花香，雨季午後最適合慢逛湯姆生博物館與曼谷當代藝術館。"
+        }
+      ],
+      "insiderTip": "若有意體驗傳統 Sak Yant 祝福或刺青，八月出發前請至少提前兩週請禮賓洽詢正統師父檔期。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "曼谷全年雨量最高月份，傍晚易驟雨積水塞車，善用飯店接駁船與空鐵能完美避開路面壅塞。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "泰國文化中心迎來世界級芭蕾與交響樂團演出，全城傳奇奢華飯店同步推出限量手工月餅。 回到曼谷暹羅酒店，全館僅十座庭院與河景泳池別墅，九月雨季入住宛如獨佔一座遺世獨立的黑白電影私家豪宅。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷國際舞蹈音樂節與頂級手工月餅季",
+          "startDate": "2027-09-05",
+          "endDate": "2027-10-15",
+          "note": "世界級芭蕾舞團、歌劇院與交響樂團輪番登台泰國文化中心，同期全城五星飯店限量月餅開賣。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月雨季終極隱世：古銅大門後的十座私人泳池別墅",
+          "scope": "on-property",
+          "detail": "全館僅十座庭院與河景泳池別墅，九月雨季入住宛如獨佔一座遺世獨立的黑白電影私家豪宅。"
+        },
+        {
+          "title": "九月專車接送泰國文化中心國際舞蹈音樂節",
+          "scope": "concierge-access",
+          "detail": "雨季夜晚交由禮賓專車優雅往返曼谷年度國際藝文盛事，毫不受豪雨與塞車影響。"
+        },
+        {
+          "title": "曼谷國際舞蹈音樂節與五大飯店中秋月餅盛事",
+          "scope": "nearby-cultural",
+          "detail": "泰國文化中心迎來世界級芭蕾與交響樂團演出，全城傳奇奢華飯店同步推出限量手工月餅。"
+        }
+      ],
+      "insiderTip": "九月雨季午後強烈推薦免費包場復古 Art Deco 私人電影院，配手工爆米花與調酒看經典老片。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "十月中旬過後雨勢顯著收斂，涼爽北風初現端倪，正式揭開曼谷藝術季與秋冬慶典序幕。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "唐人街黃旗飄揚展開九日頂級素齋街頭饗宴，河岸古蹟與展館亦正式揭開年度當代藝術盛季。 回到曼谷暹羅酒店，以細膩皇家料理手法演繹不含五辛的暹羅素齋，在靜謐河畔致敬九皇爺文化傳統。",
+      "oneTimeEvents": [
+        {
+          "title": "曼谷九皇齋節（耀華力路素食盛典）與秋季藝廊展季",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-08",
+          "note": "耀華力路唐人街高掛黃旗展開為期九天的九皇齋節（2027/9/30–10/8）創意蔬食饗宴與宮廟儀式，同時全城當代藝廊亦迎來秋季新展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九皇齋節 Chon Thai 宮廷純素雅宴（9/30–10/8）",
+          "scope": "on-property",
+          "detail": "以細膩皇家料理手法演繹不含五辛的暹羅素齋，在靜謐河畔致敬九皇爺文化傳統。"
+        },
+        {
+          "title": "私船直抵拉差翁碼頭大啖耀華力九皇齋節素宴（9/30–10/8）",
+          "scope": "concierge-access",
+          "detail": "搭飯店接駁船直闖唐人街黃旗街頭品嚐九日限定素齋，餐後北返律實重享絕對靜謐。"
+        },
+        {
+          "title": "耀華力九皇齋節（2027/9/30–10/8）與秋季當代藝廊展季季",
+          "scope": "nearby-cultural",
+          "detail": "唐人街黃旗飄揚展開九日頂級素齋街頭饗宴，河岸古蹟與展館亦正式揭開年度當代藝術盛季。"
+        }
+      ],
+      "insiderTip": "9/30–10/8 九皇齋節直接搭飯店河船下至拉差翁碼頭，零塞車步行即抵耀華力素齋戰區。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽東北風徹底翻轉體感——低濕度藍天與清涼夜風完美迎接水燈節與昭披耶河年度燈光大秀。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "滿月夜十大古碼頭同步舉辦民俗演出，整個十一至十二月更有夜間燈光與無人機投影點亮鄭王廟與大橋。 回到曼谷暹羅酒店，遠離市中心擁擠碼頭，在燈火典雅的私人河岸花園折疊蓮花水燈，悠然送入滿月江流。",
+      "oneTimeEvents": [
+        {
+          "title": "滿月水燈節（11/13）與 Vijit 昭披耶河夜間光雕秀",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-30",
+          "note": "11 月 13 日滿月夜於倫披尼湖與昭披耶河畔共放蓮花水燈，整個十一月夜晚鄭王廟與河岸更有盛大無人機光雕。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "11/13 律實靜謐碼頭手作水燈與滿月河景",
+          "scope": "on-property",
+          "detail": "遠離市中心擁擠碼頭，在燈火典雅的私人河岸花園折疊蓮花水燈，悠然送入滿月江流。"
+        },
+        {
+          "title": "毗鄰拉瑪八世大橋：直擊十一月昭披耶河光影與無人機秀",
+          "scope": "concierge-access",
+          "detail": "飯店南鄰壯觀拉瑪八世斜張橋，十一月夜晚出航即刻置身 Vijit 光影大秀最美河段。"
+        },
+        {
+          "title": "11/13 水燈節、十大古碼頭河岸節與「昭披耶河光影無人機大秀」",
+          "scope": "nearby-cultural",
+          "detail": "滿月夜十大古碼頭同步舉辦民俗演出，整個十一至十二月更有夜間燈光與無人機投影點亮鄭王廟與大橋。"
+        }
+      ],
+      "insiderTip": "11 月 13 日水燈節於緊鄰拉瑪八世大橋的私家碼頭放燈，比擁擠市區碼頭優雅從容百倍。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "全年最迷人的涼季巔峰——22°C 舒爽晨風、清澈晚霞與點亮整條河流的璀璨歲末節慶燈飾。",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "涼爽十二月夜晚串聯 12/5 國慶暨父親節、河岸光雕藝術，壓軸迎來震撼全亞洲的昭披耶河跨年煙火大秀。 回到曼谷暹羅酒店，迎著乾季涼風於燈影碼頭舉杯香檳，隨後搭乘飯店專屬遊艇南下欣賞昭披耶河午夜煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "倫披尼公園週日皇家交響樂與曼谷跨年煙火大秀",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
+          "note": "十二月每週日傍晚倫披尼公園免費演奏皇家交響樂，月底壓軸迎來 ICONSIAM 與中央世界廣場震撼跨年煙火。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月 Art Deco 歲末華宴與專屬復古遊艇跨年巡航",
+          "scope": "on-property",
+          "detail": "迎著乾季涼風於燈影碼頭舉杯香檳，隨後搭乘飯店專屬遊艇南下欣賞昭披耶河午夜煙火。"
+        },
+        {
+          "title": "十二月上游陶瓷島慢遊與跨年夜南下河心賞煙火",
+          "scope": "concierge-access",
+          "detail": "涼爽十二月上午北上體驗孟族拉坯，夜晚乘私船南航迎接全亞洲最華麗的河岸跨年煙火。"
+        },
+        {
+          "title": "昭披耶河光影閉幕與 12/31 亞洲頂級河岸跨年煙火",
+          "scope": "nearby-cultural",
+          "detail": "涼爽十二月夜晚串聯 12/5 國慶暨父親節、河岸光雕藝術，壓軸迎來震撼全亞洲的昭披耶河跨年煙火大秀。"
+        }
+      ],
+      "insiderTip": "全館僅三十八間房，十二月聖誕跨年請提前半年預訂並同步卡位跨年夜私船煙火席次。"
+    }
+  }
+}

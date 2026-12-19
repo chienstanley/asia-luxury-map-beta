@@ -1,0 +1,486 @@
+{
+  "hotelId": 49,
+  "hotelName": "大阪麗思卡爾頓酒店 (The Ritz-Carlton, Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "作為大阪唯一榮獲富比士五星肯定的傳奇酒店，大阪麗思卡爾頓酒店坐落於梅田核心，將 18 世紀喬治亞貴族典雅氣韻與米其林一星法式餐廳 La Baie 及傳統日式名店「花筐（Hanagatami）」完美融合。四通八達的鐵道樞紐優勢，使其成為暢遊關西賞櫻、賞楓與冬日美食季的從容據點。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）帶來靜謐奢華氛圍、新年傳統懷石與輕鬆前往京都的便利性。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "花筐以傳統新年御節料理與雜煮早餐揭開年度序幕，緊接著迎來十日戎（1月9日至11日）；冬季松葉蟹、河豚與黑松露菜單亦成為 La Baie 與花筐的焦點。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於梅田以南 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "花筐（Hanagatami）冬日懷石饗宴",
+          "scope": "on-property",
+          "detail": "於靜謐的日式庭園風格餐廳中，細品當季螃蟹、寒鰤魚與暖心鍋物料理。"
+        },
+        {
+          "title": "大阪清酒文化水療儀式",
+          "scope": "on-property",
+          "detail": "以融入大阪在地釀造清酒的招牌水療療程，徹底驅散冬日寒意。"
+        },
+        {
+          "title": "The Bar 珍稀單一麥芽威士忌品鑑",
+          "scope": "on-property",
+          "detail": "在溫潤木質壁爐與現場爵士樂陪伴下，從逾百款麥芽威士忌中細細挑選品飲。"
+        }
+      ],
+      "insiderTip": "強烈推薦升級至 34 樓麗思卡爾頓行政酒廊樓層，每日享有五個時段的精緻餐飲禮遇，包含現烤溫熱司康與晚間清酒佐餐。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）帶來親民房價、溫馨壁爐氛圍與享譽關西的草莓自助餐。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Splendido 著名的季節限定草莓午間自助餐吸引關西老饕齊聚，大阪城與京都北野天滿宮（自大阪站搭 JR 僅 30 分鐘）的早梅亦陸續綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "La Baie 米其林一星冬日法式品鑑",
+          "scope": "on-property",
+          "detail": "在這座大阪一星法式殿堂，體驗以經典法式技法演繹日本冬季頂級貝類與松露。"
+        },
+        {
+          "title": "The Lobby Lounge 英式草莓下午茶",
+          "scope": "on-property",
+          "detail": "置身 18 世紀歐洲沙龍氛圍，伴隨現場平台鋼琴演奏細品草莓甜點與茗茶。"
+        },
+        {
+          "title": "京都賞梅古社一日遊",
+          "scope": "concierge-access",
+          "detail": "經由地下通道步行 7 分鐘即達 JR 大阪站，45 分鐘內輕鬆抵達梅花盛開的京都北野天滿宮。"
+        }
+      ],
+      "insiderTip": "規劃二月短程住宿時請先確認 La Baie 每週公休日，並至少提前兩週預訂晚宴。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）將大阪大相撲春場所與初綻櫻花完美結合。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "為期 15 天的大相撲春場所於三月中下旬點燃全城熱情，花筐與中餐廳香桃（Xiang Tao）亦陸續端出春筍、櫻鯛與鮮蛤等時令美饌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大相撲春場所尊榮專車觀賽",
+          "scope": "concierge-access",
+          "detail": "由禮賓部代訂桝席包廂並安排專車接送至 Edion Arena，從容欣賞大阪年度相撲盛事。"
+        },
+        {
+          "title": "花筐天婦羅與壽司板前饗宴",
+          "scope": "on-property",
+          "detail": "落座板前現點現嚐酥脆春季山菜與瀨戶內海新鮮海味。"
+        },
+        {
+          "title": "香桃（Xiang Tao）粵式點心與茗茶佐餐",
+          "scope": "on-property",
+          "detail": "於華麗典雅的空間中細品精緻粵式季節料理與珍稀中國名茶。"
+        }
+      ],
+      "insiderTip": "建議指定 30 至 37 樓面南或面東的高樓層客房，飽覽梅田天際線並遠眺大阪城。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "理想春光（11至20°C，降雨適中）一次串聯大阪、京都與奈良的極致櫻花滿開盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月初大川河畔與大阪城櫻花滿開，四月中旬緊接著迎來大阪造幣局八重櫻大道；The Lobby Lounge 亦推出粉嫩櫻花主題茶點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "京都與奈良私人司機秘境賞櫻之旅",
+          "scope": "concierge-access",
+          "detail": "清晨七點搭乘酒店安排的私人專車自梅田出發，避開鐵路人潮搶先造訪靜謐賞櫻古寺。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "向東搭計程車 10 分鐘，漫步於逾 300 株珍稀晚櫻交織的浪漫花海。"
+        },
+        {
+          "title": "La Baie 春季香檳與品鑑晚宴",
+          "scope": "on-property",
+          "detail": "賞櫻歸來後，以年份香檳佐配春季盧瓦爾河白蘆筍與日本白身魚。"
+        }
+      ],
+      "insiderTip": "四月住宿請務必提前 5 至 6 個月預訂；梅田直通 JR 大阪站的地下連通道，讓清晨出發前往京都格外輕鬆。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的日子（16至25°C，降雨適中）在黃金週過後展現蔥鬱庭園與從容觀光步調。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "初夏新茶與香魚躍上關西餐桌，中之島玫瑰園與萬博紀念公園亦於五月綻放繽紛花海。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花筐備長炭炭火燒烤饗宴",
+          "scope": "on-property",
+          "detail": "品嚐以備長炭精準炙烤的初夏關西旬味與頂級和牛。"
+        },
+        {
+          "title": "梅田藍天大廈與絹谷幸二天空美術館",
+          "scope": "nearby-cultural",
+          "detail": "向北步行 10 分鐘，欣賞震撼 3D 濕壁畫與俯瞰大阪灣的露天日落全景。"
+        },
+        {
+          "title": "神戶灘五鄉清酒藏私人品飲",
+          "scope": "concierge-access",
+          "detail": "向西搭車 30 分鐘，造訪禮賓部安排的歷史酒藏品嚐春季新釀清酒。"
+        }
+      ],
+      "insiderTip": "鎖定黃金週後的五月中下旬入住，行政酒廊更為靜謐，套房升等空間亦較充裕。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季帶來連綿陣雨與悶濕空氣（20至28°C，降雨偏高），最適合專注於館內星級美饌與水療。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "關西古寺繡球花盛開，住吉大社於 6 月 14 日舉辦御田植神事；梅田龐大的地下購物與餐飲路網則讓賓客全程免受淋雨之苦。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "室內溫水泳池與 ESPA 水療熱療循環",
+          "scope": "on-property",
+          "detail": "於雨日午後悠然交替體驗羅馬風格室內泳池、乾蒸桑拿與戶外按摩池。"
+        },
+        {
+          "title": "Splendido 義式午間自助饗宴",
+          "scope": "on-property",
+          "detail": "無須步入雨中，即可盡享托斯卡尼風味季節佳餚與職人手工甜點。"
+        },
+        {
+          "title": "梅田地下百貨美食街（Depachika）巡禮",
+          "scope": "nearby-cultural",
+          "detail": "經地下連通道直抵阪急梅田百貨傳奇地下美食街，尋覓季節和菓子與頂級水果。"
+        }
+      ],
+      "insiderTip": "善用酒店地下室直通 Herbis Plaza 與梅田地下街的連通道，前往大阪站與各大百貨全程免撐傘。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱與高濕度（24至32°C，降雨偏高）考驗日間觀光體力，但熱力四射的天神祭彌補一切。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）以燈火船隊與煙火點亮大川，搭火車 30 分鐘亦可直抵京都祇園祭；館內花筐則正值盛夏海鰻美味高峰。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭禮賓專屬觀賞方案",
+          "scope": "concierge-access",
+          "detail": "預訂大川河岸專屬席位，從容欣賞 7 月 25 日盛大的船渡御與奉納煙火。"
+        },
+        {
+          "title": "京都祇園祭山鉾巡行一日遊",
+          "scope": "concierge-access",
+          "detail": "清晨自梅田出發欣賞 7 月 17 日京都盛大山鉾遊行，午後返回酒店沁涼休憩。"
+        },
+        {
+          "title": "The Bar 職人馬丁尼品飲巡禮",
+          "scope": "on-property",
+          "detail": "入夜後於 The Bar 從 110 款經典與季節馬丁尼酒單中細品沁涼微醺。"
+        }
+      ],
+      "insiderTip": "家庭旅客推薦預訂附設榻榻米起居室的日式套房，並將水療療程安排於午後 1 至 4 點最酷熱時段。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "盛夏酷暑（25至34°C，降雨適中）與颱風風險使室內文化場館與夜間美饌成為行程核心。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月初浪速淀川煙火大會點亮北方夜空，部分面北客房可直接欣賞；盂蘭盆節週則洋溢盆舞氣氛與沁涼夏季懷石。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "浪速淀川煙火大會房內鑑賞",
+          "scope": "on-property",
+          "detail": "無須忍受河岸悶熱，於高樓層面北套房悠閒欣賞大阪頂級夏季煙火。"
+        },
+        {
+          "title": "花筐頂級和牛鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "欣賞主廚現場炙烤油花細密的神戶牛與宮崎牛，佐以清爽夏季時蔬。"
+        },
+        {
+          "title": "麗思兒童「夜宿探險」房內體驗",
+          "scope": "on-property",
+          "detail": "於酷熱盛夏在房內打造奢華露營帳篷與尋寶遊戲，讓小小貴賓盡情放電。"
+        }
+      ],
+      "insiderTip": "若於八月初浪速淀川煙火大會期間入住，請務必提早指定 33 樓以上面北客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）至九月下旬漸緩，秋收主題菜單陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Splendido 於九月推出備受推崇的秋季栗子、無花果與菇蕈自助餐，九月中旬岸和田地車祭點燃熱情，中秋賞月和菓子亦同步上市。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Splendido 秋收午間甜點自助餐",
+          "scope": "on-property",
+          "detail": "品嚐蒙布朗、麝香葡萄塔與松露燉飯，揭開大阪秋季美食序幕。"
+        },
+        {
+          "title": "岸和田地車祭專人導覽之旅",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排交通與觀賞指南，親身體驗大阪最震撼的木造山車祭典。"
+        },
+        {
+          "title": "中之島美術館私人藝術巡禮",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車短程前往中之島美術館與東洋陶瓷美術館，優雅避開初秋陣雨。"
+        }
+      ],
+      "insiderTip": "九月下旬為品味秋收美食的絕佳窗口，且能避開十月賞楓季帶動的房價上漲。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合關西深度出遊與秋季星級美饌。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "松茸、北海道干貝與秋栗成為 La Baie 與花筐的主角；自鄰近大阪站即可輕鬆前往京都時代祭（10月22日）與鞍馬火祭。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花筐秋季松茸懷石饗宴",
+          "scope": "on-property",
+          "detail": "以土瓶蒸與備長炭炭烤細細品味日本最珍貴的秋季松茸香氣。"
+        },
+        {
+          "title": "京都時代祭歷史遊行一日遊",
+          "scope": "concierge-access",
+          "detail": "自梅田搭乘 JR 新快速列車，輕鬆觀賞 10 月 22 日京都盛大的古裝時代遊行。"
+        },
+        {
+          "title": "Gourmet Shop 職人栗子甜點與香檳佐餐",
+          "scope": "on-property",
+          "detail": "挑選季節限定栗子甜點與侍酒師精選香檳，於套房內享受私密秋日微醺。"
+        }
+      ],
+      "insiderTip": "十月 La Baie 的秋季松露與野味菜單深受在地常客喜愛，週末午晚餐請務必提早預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）帶來極致楓紅與璀璨梅田冬季點燈。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "箕面公園、大阪城與京都古寺迎來楓紅巔峰，梅田 Grand Wish Christmas（11月初起）與御堂筋彩燈（11月3日至12月31日）亦點亮冬夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "箕面瀑布與勝尾寺私人賞楓之旅",
+          "scope": "concierge-access",
+          "detail": "於楓葉最紅之際造訪滿佈達摩不倒翁的山中名剎勝尾寺與箕面瀑布。"
+        },
+        {
+          "title": "La Baie 法式秋季野味與松露晚宴",
+          "scope": "on-property",
+          "detail": "以年份勃根地佳釀佐配米其林一星法式秋季經典料理。"
+        },
+        {
+          "title": "梅田與御堂筋彩燈夜色散步",
+          "scope": "nearby-cultural",
+          "detail": "自 Grand Front Osaka 璀璨聖誕樹一路漫步至御堂筋金黃銀杏燈海。"
+        }
+      ],
+      "insiderTip": "十一月住宿請提前 4 至 6 個月預訂；以梅田為據點白天暢遊京都紅葉、夜晚享受五星級餐飲，能完美避開京都旺季高昂房價。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "limited",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）展現華麗聖誕佈置與梅田聖誕市集，惟月初水療中心進行短暫例行維修。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "宏偉歐式大廳換上高聳聖誕樹與薑餅屋裝飾，周邊梅田藍天大廈與阪急梅田聖誕市集（至12月25日）及 OSAKA 光之文藝復興（12月11日至25日）相互輝映。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "於梅田以南 10 分鐘車程的大阪中之島美術館盛大展出。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Splendido 義式聖誕節慶晚宴",
+          "scope": "on-property",
+          "detail": "以主廚青島正幸打造的傳統義式節慶品鑑套餐歡度溫馨佳節。"
+        },
+        {
+          "title": "梅田聖誕市集與燈海漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行即可走訪梅田藍天大廈與阪急百貨充滿德式風情的聖誕攤位。"
+        },
+        {
+          "title": "The Lobby Lounge 節慶下午茶",
+          "scope": "on-property",
+          "detail": "於劈啪作響的壁爐與高聳聖誕樹旁，細品節慶甜點與香料熱茶。"
+        }
+      ],
+      "insiderTip": "請留意水療與健身中心於十二月初進行短暫年度維修（2026年12月10日重新開放），建議將水療行程安排於中下旬。"
+    }
+  }
+}

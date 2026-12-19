@@ -1,0 +1,486 @@
+{
+  "hotelId": 53,
+  "hotelName": "大阪四季酒店 (Four Seasons Hotel Osaka)",
+  "city": "大阪",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於梅田與中之島交界處的 One Dojima 摩天大廈，大阪四季酒店不僅打造全樓層現代日式旅館「玄水（GENSUI）」（28 樓）與 36 樓高空私人風呂，更匯聚名廚 Yannick Alléno 操刀的 Sushi L'Abysse 與粵菜名府「江南春（Jiang Nan Chun）」。春日櫻花與深秋紅葉映襯其絕美水岸天際線。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冽晴朗的冬日（3至10°C，降雨偏低）最適合浸泡於 36 樓高空風呂與悠閒走訪周邊美術館。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "新年初詣與十日戎（1月9日至11日）揭開年度序幕，37 樓高空餐飲樓層則以冬季極品海鮮與粵式燒味展現味蕾魅力。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "跨河步行 5 分鐘即達大阪中之島美術館，盛大展出江戶藝術珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "36 樓高空私人貸切風呂靜泡",
+          "scope": "on-property",
+          "detail": "冬日漫步歸來後，於俯瞰澄澈大阪天際線的私人日式湯屋中徹底暖身放鬆。"
+        },
+        {
+          "title": "Sushi L'Abysse Osaka 法日融合無菜單壽司",
+          "scope": "on-property",
+          "detail": "於 18 席私密板前，體驗名廚 Yannick Alléno 將法式萃取精髓與冬季江戶前壽司結合的極致美學。"
+        },
+        {
+          "title": "大阪中之島美術館跨河散步",
+          "scope": "nearby-cultural",
+          "detail": "步行跨過堂島大橋，避開人潮把握大英博物館江戶特展的最後展期。"
+        }
+      ],
+      "insiderTip": "冬季強烈推薦入住 28 樓「玄水（GENSUI）」現代旅館樓層的榻榻米客房，獨享靜謐茶房（Sabo）禮遇與免費日式朝食。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "乾冷清朗的天氣（3至10°C，降雨偏低）房價具優勢，草莓下午茶與 37 樓高空粵菜表現亮眼。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "2 月 3 日節分儀式與二月下旬大阪城早梅綻放，館內 Jardin 推出冬季草莓下午茶，一樓烘焙坊 Farine 亦端出職人季節甜點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "江南春（Jiang Nan Chun）招牌果木片皮鴨與港點",
+          "scope": "on-property",
+          "detail": "於 37 樓高空細品行政總廚黃志文（Raymond Wong）的果木烤鴨與精選茗茶。"
+        },
+        {
+          "title": "Jardin 季節限定草莓下午茶",
+          "scope": "on-property",
+          "detail": "在明亮清新的花園風格法式小酒館中，品嚐細緻冬草莓甜點與法式鹹點。"
+        },
+        {
+          "title": "Bar Bota 關西植物系職人調酒",
+          "scope": "on-property",
+          "detail": "圍坐於 37 樓氣派的圓形吧台，品飲柚子胡椒酸酒與珍稀日本威士忌。"
+        }
+      ],
+      "insiderTip": "即使在淡季二月平日，僅有 18 席的 Sushi L'Abysse Osaka 仍建議至少提前 3 至 4 週預訂。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來大阪大相撲春場所與堂島川畔初綻早櫻。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "為期 15 天的大相撲春場所於三月中下旬點燃熱情，月底中之島與大川河畔的早櫻亦陸續綻放。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "大相撲春場所禮賓尊榮觀賽",
+          "scope": "concierge-access",
+          "detail": "由禮賓部安排 Edion Arena 桝席包廂與專車接送，體驗大阪年度三月相撲盛事。"
+        },
+        {
+          "title": "北新地暮色頂級美食散步",
+          "scope": "concierge-access",
+          "detail": "向東步行 5 分鐘即達大阪最頂級的餐飲特區，造訪禮賓部代訂的春季懷石名店。"
+        },
+        {
+          "title": "Farine 春季職人烘焙點心",
+          "scope": "on-property",
+          "detail": "清晨出遊前於一樓烘焙坊選購現烤布里歐與季節限定櫻花維也納酥點。"
+        }
+      ],
+      "insiderTip": "建議指定 30 至 35 樓面河高樓層客房，向南飽覽中之島水岸交錯景致並遠眺大阪城。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "宜人春光（11至20°C，降雨適中）為 Jardin 戶外露台與鄰近大川河畔帶來極致櫻花盛景。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "四月初毛馬櫻之宮公園與中之島櫻花滿開，四月中旬迎來造幣局八重櫻大道；綻放的櫻花樹亦環繞著 Jardin 32 席戶外露台。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Jardin 戶外露台花見午宴",
+          "scope": "on-property",
+          "detail": "於盛開櫻花樹環繞下露天享用瀨戶內海香煎比目魚與冰鎮香檳。"
+        },
+        {
+          "title": "大川河畔私人賞櫻遊船",
+          "scope": "concierge-access",
+          "detail": "避開擁擠步道，乘船悠然滑行於數千株河岸垂櫻之下。"
+        },
+        {
+          "title": "大阪造幣局八重櫻大道漫步",
+          "scope": "nearby-cultural",
+          "detail": "向東搭計程車 10 分鐘，細賞逾 130 種珍稀重瓣櫻花品種。"
+        }
+      ],
+      "insiderTip": "四月客房與 Jardin 櫻花露台午宴席位請務必提前 4 至 5 個月預訂，賞櫻季露天座位極為搶手。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖晴朗的日子（16至25°C，降雨適中）在黃金週過後最適合 Jardin 花園露台與中之島賞玫瑰。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月中旬起跨河對岸的中之島玫瑰園迎來 3,700 株玫瑰盛放，初夏新茶與香魚亦陸續躍上關西餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "中之島玫瑰園晨間漫步",
+          "scope": "nearby-cultural",
+          "detail": "清晨八點跨過堂島川，在靜謐晨光中欣賞芬芳盛開的春日玫瑰。"
+        },
+        {
+          "title": "江南春「點心探索」午間饗宴",
+          "scope": "on-property",
+          "detail": "享受長達三小時的精緻粵式港點套餐，佐以珍稀中國名茶。"
+        },
+        {
+          "title": "Jardin 露台日落開胃酒",
+          "scope": "on-property",
+          "detail": "在五月溫暖暮色中，於蔥鬱戶外花園品嚐法式小點與冰鎮粉紅酒。"
+        }
+      ],
+      "insiderTip": "黃金週過後的五月中下旬不僅 36 樓高空風呂格外清幽，館內各餐廳訂位亦從容許多。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "梅雨季陣雨與濕氣（20至28°C，降雨偏高）影響戶外露台用餐，重心轉往 36 樓高空水療聖殿。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "雨季庭園繡球花盛放，住吉大社於 6 月 14 日舉辦御田植神事；館內 36 樓室內泳池、桑拿與日式風呂則提供絕佳的高空避雨秘境。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "36 樓水療、室內泳池與日式風呂療癒",
+          "scope": "on-property",
+          "detail": "於 16 公尺高空恆溫泳池與日式浴場中，靜看壯觀雨雲掠過大阪上空。"
+        },
+        {
+          "title": "中之島雨日美術館巡禮",
+          "scope": "nearby-cultural",
+          "detail": "於雨日午後悠閒探索鄰近的國立國際美術館與大阪中之島美術館。"
+        },
+        {
+          "title": "Jardin 週末「Soirée au Jardin」法式晚宴",
+          "scope": "on-property",
+          "detail": "免於淋雨即可盡享豐盛法式前菜、甜點自助吧與精緻主餐。"
+        }
+      ],
+      "insiderTip": "善用鄰近的堂島地下街（Dotica）連通道，前往 JR 大阪站與梅田各大百貨全程免撐傘。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "酷熱高濕（24至32°C，降雨偏高）使日間觀光吃力，但盛大的天神祭為七月注入無限魅力。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "天神祭（7月24日至25日）以百艘燈火船隊與奉納煙火點亮鄰近大川，經由大阪站 30 分鐘亦可直抵京都祇園祭。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天神祭船渡御與煙火專屬觀賞",
+          "scope": "concierge-access",
+          "detail": "委託禮賓部預訂河岸專屬席位，從容欣賞 7 月 25 日船隊遊行與奉納煙火。"
+        },
+        {
+          "title": "Sushi L'Abysse Osaka 盛夏無菜單壽司",
+          "scope": "on-property",
+          "detail": "於涼爽靜謐的 37 樓空間，細品法式冷湯萃取與細膩夏季鮮魚。"
+        },
+        {
+          "title": "Bar Bota 關西風味特調雞尾酒",
+          "scope": "on-property",
+          "detail": "入夜後以梅子紫蘇通寧與充滿戲劇張力的桌邊調製飲品消暑解熱。"
+        }
+      ],
+      "insiderTip": "七月推薦入住「玄水（GENSUI）」樓層的榻榻米套房，享受清涼藺草席、浴衣休憩與茶房冰鎮綠茶。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "酷暑高溫（25至34°C，降雨適中）與颱風風險使 36 樓水療、夜間煙火與高空餐飲成為首選。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月初浪速淀川煙火大會點亮北方夜空，盂蘭盆節讓堂島商辦街格外清幽，館內亦推出沁涼夏季水果菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "浪速淀川煙火大會高空鑑賞",
+          "scope": "on-property",
+          "detail": "於高樓層面北或面西套房及 37 樓餐廳，輕鬆飽覽大阪最大規模夏季煙火。"
+        },
+        {
+          "title": "The Spa 午間沁涼舒壓療程",
+          "scope": "on-property",
+          "detail": "避開午後酷暑，享受清涼臉部護理或按摩後再步入 36 樓泳池暢遊。"
+        },
+        {
+          "title": "北新地夜色酒吧與割烹巡禮",
+          "scope": "concierge-access",
+          "detail": "日落後步行過街，造訪禮賓部代訂的私密威士忌酒吧與夏季割烹板前。"
+        }
+      ],
+      "insiderTip": "八月戶外觀光請嚴格安排於上午 10 點前，並可關注 Bar Bota 官方 Instagram 掌握夏季限定客座調酒師活動。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "餘暑與颱風風險（21至29°C，降雨偏高）至九月下旬漸緩，秋收美味與涼爽露台夏夜回歸。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "九月中旬岸和田地車祭點燃大阪南部熱情，中秋賞月和菓子與初秋松茸、無花果、栗子料理亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "岸和田地車祭專人導覽之旅",
+          "scope": "concierge-access",
+          "detail": "安排私人專車與在地嚮導，親睹岸和田巨型木造山車高速過彎的震撼。"
+        },
+        {
+          "title": "江南春初秋高空粵菜晚宴",
+          "scope": "on-property",
+          "detail": "於 37 樓高空以陳年普洱茶佐配季節鮮蟹與秋蕈佳餚。"
+        },
+        {
+          "title": "Jardin 戶外露台暮色開胃酒",
+          "scope": "on-property",
+          "detail": "隨著九月下旬暑氣消退，重新享受優雅的露天法式餐酒時光。"
+        }
+      ],
+      "insiderTip": "銀週過後的九月下旬人潮較少，是輕鬆預約私人貸切風呂與 18 席 Sushi L'Abysse 的黃金窗口。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的舒適日子（15至23°C，降雨適中）最適合河畔漫步、京都一日遊與秋季高空美食。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月中旬對岸中之島玫瑰園迎來秋日盛開，37 樓各大餐廳則同步推出松茸、北海道海膽與秋季松露菜單。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Sushi L'Abysse Osaka 秋季無菜單壽司",
+          "scope": "on-property",
+          "detail": "品嚐肥美秋刀魚、秋季貝類與法式秋蕈澄清湯的絕妙融合。"
+        },
+        {
+          "title": "京都時代祭古裝遊行一日遊",
+          "scope": "concierge-access",
+          "detail": "自鄰近 JR 大阪站出發，親睹 10 月 22 日京都盛大的歷史古裝大遊行。"
+        },
+        {
+          "title": "中之島歷史建築與秋日玫瑰散步",
+          "scope": "nearby-cultural",
+          "detail": "在清朗十月陽光下漫步明治中央公會堂與秋日玫瑰花圃。"
+        }
+      ],
+      "insiderTip": "若於十月結伴同行，強烈推薦預訂江南春的私人包廂，獨享專屬主廚現演廚房的尊榮體驗。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "涼爽晴朗的秋日（9至17°C，降雨偏低）展現極致楓紅、璀璨御堂筋銀杏與清冽高空泡湯。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "箕面公園、大阪城與京都古寺迎來楓紅巔峰，御堂筋彩燈（11月3日至12月31日）與梅田節慶燈飾亦點亮微涼秋夜。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "箕面瀑布與勝尾寺私人賞楓之旅",
+          "scope": "concierge-access",
+          "detail": "向北搭乘 30 分鐘專車，飽覽火紅楓葉與滿佈達摩不倒翁的山中名剎。"
+        },
+        {
+          "title": "賞楓歸來 36 樓高空日式風呂靜泡",
+          "scope": "on-property",
+          "detail": "結束一整天古寺健行後，在靜謐的日式大浴場與乾蒸桑拿中徹底暖身舒壓。"
+        },
+        {
+          "title": "御堂筋彩燈夜色散步",
+          "scope": "nearby-cultural",
+          "detail": "自堂島向南漫步四公里長的發光金黃銀杏大道。"
+        }
+      ],
+      "insiderTip": "受關西賞楓人潮影響，十一月客房——特別是席次稀少的「玄水」旅館樓層套房——請務必提前 4 至 6 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "微寒乾爽的冬日（5至12°C，降雨偏低）因對岸中之島光之文藝復興與奢華節慶美饌而閃耀動人。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "OSAKA 光之文藝復興（12月11日至25日）就在跨河對岸點亮中之島，Jardin 則推出黑松露龍蝦節慶下午茶與奢華跨年自助饗宴。",
+      "oneTimeEvents": [
+        {
+          "title": "聚焦江戶：大英博物館日本藝術珍藏展",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "跨河步行 5 分鐘即達大阪中之島美術館，盛大展出江戶藝術珍藏。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jardin 黑松露龍蝦節慶下午茶",
+          "scope": "on-property",
+          "detail": "盡享龍蝦、日本和牛、黑松露與鵝肝等奢華鹹點，佐以無限暢飲茗茶。"
+        },
+        {
+          "title": "OSAKA 光之文藝復興水岸漫步",
+          "scope": "nearby-cultural",
+          "detail": "步行跨過堂島大橋，欣賞中央公會堂壯觀的光雕投影與燈籠廊道。"
+        },
+        {
+          "title": "Bar Bota 37 樓跨年香檳倒數派對",
+          "scope": "on-property",
+          "detail": "於大阪 37 樓高空伴隨無限暢飲香檳、特調雞尾酒與璀璨夜景迎接新年。"
+        }
+      ],
+      "insiderTip": "Bar Bota 跨年夜靠窗吧台席位與 Jardin 節慶下午茶極為搶手，請務必於十一月中旬前完成預訂。"
+    }
+  }
+}

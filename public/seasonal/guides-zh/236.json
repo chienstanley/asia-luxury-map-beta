@@ -1,0 +1,457 @@
+{
+  "hotelId": 236,
+  "hotelName": "SHIGUCHI",
+  "city": "二世古",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    7,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    4,
+    5,
+    11
+  ],
+  "annualOverview": "由設計師 Shouya Grigg 於花園靜謐林間打造的藝術旅宿，SHIGUCHI 僅設五棟精雕細琢修復的 150 年歷史古民家別墅，每棟皆陳列博物館級藝術珍藏並配備引入純淨火山源泉的石造與檜木私人湯屋。結合主廚佐藤操刀的 SOMOZA 北海道法式料理與五大元素為靈感的 SHIGUCHI SPA，在深冬大雪、涼爽夏收與金黃十月白樺林間綻放無雙魅力。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "零下暴雪氣候（-10至-2°C，降雪豐沛）以深厚粉雪溫柔包覆五棟百年古民家，與熱氣氤氳的純淨火山溫泉相映成趣。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "兩公尺厚的純白一月粉雪令周遭森林萬籟俱寂，未經稀釋的 SOMOZA 火山源泉在每棟別墅的石造檜木浴池中蒸騰，SOMOZA 餐廳亦以北海道冬季物產譜寫創意佳餚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "純淨源泉掛流私人火山溫泉",
+          "scope": "on-property",
+          "detail": "沉浸於百年檜木樑柱與無聲落雪環繞的純粹地熱溫泉中。"
+        },
+        {
+          "title": "SOMOZA 冬日北海道法式品鑑晚宴",
+          "scope": "on-property",
+          "detail": "於異地重建的 150 年古民家餐廳俯瞰雪谷，細品佐藤主廚的創意冬季套餐。"
+        },
+        {
+          "title": "花園雪場私人專車滑雪",
+          "scope": "concierge-access",
+          "detail": "搭乘短程私人專車前往二世古花園度假村，暢滑一月未經觸碰的樹林粉雪。"
+        }
+      ],
+      "insiderTip": "全館僅有五棟獨立古民家別墅（地、水、火、風、空），一月住宿務必提前 9 至 12 個月預訂，並預約私人機場接駁。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "清冽深冬氣候（-10至-1°C，降雪豐沛）將無底二世古粉雪與靜謐茶道及五大元素水療完美結合。",
+      "weather": {
+        "tempMinC": -10,
+        "tempMaxC": -1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "厚實冬雪映襯雕塑般的古民家建築，SOMOZA 極簡鋼鐵茶室上演當代茶道儀式，地下藝廊則展出古老繩文陶器與當代日本工藝。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SOMOZA 鋼鐵茶室當代茶道體驗",
+          "scope": "on-property",
+          "detail": "在白雪覆蓋的森林懷抱中，感受融合現代美學與靜心冥想的日式茶道。"
+        },
+        {
+          "title": "SHIGUCHI SPA「五大元素」客製療程",
+          "scope": "on-property",
+          "detail": "以地、水、火、風、空為靈感的專屬芳療，徹底修復滑雪後的疲憊肌群。"
+        },
+        {
+          "title": "林間野雪雪鞋健行導覽",
+          "scope": "concierge-access",
+          "detail": "由私人自然嚮導帶領，直接從莊園出發深入寂靜的冬日白樺林道。"
+        }
+      ],
+      "insiderTip": "請務必預留一個從容的午後，細細參觀 SOMOZA 地下藝廊，並翻閱每棟別墅內精選的藝術藏書、黑膠唱片與日本工藝品。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "回暖且晴朗的晚冬日子（-6至3°C，降雪適中）展現壯麗羊蹄山景、春季滑雪與較充裕的別墅訂房機會。",
+      "weather": {
+        "tempMinC": -6,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "晴朗的三月晨光照亮古民家木造緣廊與山谷景色，花園雪場則提供鬆軟春雪與極短纜車排隊時間。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花園雪場晴空晨間滑雪",
+          "scope": "concierge-access",
+          "detail": "暢滑暖陽壓雪道並遠眺火山群峰，午後回到 SHIGUCHI 的靜謐林間。"
+        },
+        {
+          "title": "古民家私人瑜珈與正念冥想",
+          "scope": "on-property",
+          "detail": "在冬春明媚日光灑落的開放式障子門空間中，體驗專人引導的身心正念練習。"
+        },
+        {
+          "title": "二世古蒸餾所與清酒廠巡禮",
+          "scope": "concierge-access",
+          "detail": "午後短程驅車品鑑小批次北海道工藝琴酒、威士忌與春季鮮榨清酒。"
+        }
+      ],
+      "insiderTip": "三月房價較一、二月巔峰期更具吸引力，且私人露天湯屋周圍依然保有深厚雪景。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "融雪與泥濘林道（-1至9°C，降雨適中）適逢花園滑雪纜車於四月十一日關閉。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 9,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "隨著花園雪季於四月初落幕，SHIGUCHI 化為極致靜謐的藝術家隱居之所，適合純粹泡湯、閱讀與品嚐初春北海道料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "全日古民家藝術與私人溫泉沉浸",
+          "scope": "on-property",
+          "detail": "在淡季極致寂靜中徹底抽離塵囂，悠然穿梭於檜木石湯與藝術藏書之間。"
+        },
+        {
+          "title": "SOMOZA 初春過渡期晚宴",
+          "scope": "on-property",
+          "detail": "搶先品嚐春季第一批野生山菜與北海道冰冷海域的鮮美海味。"
+        }
+      ],
+      "insiderTip": "建議將四月視為自給自足的藝術、水療與美食隱居假期；預訂淡季日期時請先確認 SOMOZA 的季節營業日。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）迎來山谷晚櫻綻放，但高海拔山岳步道仍被積雪覆蓋。",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "五月初至中旬俱知安與真狩一帶的北海道晚櫻在雪頂羊蹄山映襯下盛開，鮮嫩綠蘆筍亦正式登場於 SOMOZA。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "羊蹄山賞櫻與山麓景觀自駕",
+          "scope": "concierge-access",
+          "detail": "巡遊俱知安與真狩的櫻花林，欣賞粉嫩花海與火山殘雪交織的春景。"
+        },
+        {
+          "title": "SOMOZA 春季蘆筍山谷景觀午餐",
+          "scope": "on-property",
+          "detail": "隨著森林甦醒，品嚐甘甜在地蘆筍與細膩的北海道法式料理。"
+        }
+      ],
+      "insiderTip": "五月入住可享清幽淡季訂房空間，建議租車自駕順遊小樽、余市與洞爺湖。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "溫和乾爽的森林氣候（9至20°C，降雨偏低）避開本州梅雨季，迎來翠綠白樺林與露天露台餐飲。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "北海道乾爽的六月正式開放 SOMOZA 俯瞰翠綠山谷的露天露台，搭配 10°C 清冽清晨的露天泡湯與尻別川融雪泛舟。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "SOMOZA 山谷露天露台美饌",
+          "scope": "on-property",
+          "detail": "於戶外露台飽覽翠綠山谷與群峰全景，細品佐藤主廚的季節北海道法式套餐。"
+        },
+        {
+          "title": "尻別川春季融雪泛舟",
+          "scope": "concierge-access",
+          "detail": "由在地私人嚮導帶領，在清澈融雪溪流中穿梭靜謐白樺林谷。"
+        },
+        {
+          "title": "晨間林鳥鳴唱與火山溫泉靜泡",
+          "scope": "on-property",
+          "detail": "在清新的六月晨風中泡湯，聆聽蓬勃林間與山鳥的晨間交響。"
+        }
+      ],
+      "insiderTip": "六月是避開東京與京都梅雨季的私房時節，不僅房價相對從容，清晨氣溫亦極為適合泡湯。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）化為靜謐高山聖殿，兼具夏季海膽巔峰與涼爽林間夏夜。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "七月迎來積丹半島傳奇的夏季海膽解禁與高山野花盛開，數分鐘車程外的花園雪場亦點亮布魯斯・曼羅的 Mountain Lights 光影裝置。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "積丹半島海岸與海膽一日遊",
+          "scope": "concierge-access",
+          "detail": "向西北驅車 70 分鐘，飽覽鈷藍色海崖並於漁村享用鮮甜海膽午餐。"
+        },
+        {
+          "title": "SOMOZA 盛夏豐收露台饗宴",
+          "scope": "on-property",
+          "detail": "於開闊山谷露台品嚐當季北海道物產、甘甜海膽與精選自然酒。"
+        },
+        {
+          "title": "花園 Mountain Lights 夜間纜車巡禮",
+          "scope": "nearby-cultural",
+          "detail": "入夜後驅車 10 分鐘前往花園，搭纜車靜靜滑過 18 萬盞光纖交織的璀璨山坡。"
+        }
+      ],
+      "insiderTip": "夏季黃昏後請務必關閉障子門與紗門，避免山林飛蛾被明亮的古民家燈光吸引入內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）讓 SHIGUCHI 成為藝術、健行與涼爽暮色泡湯的理想夏日秘境。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄在 SOMOZA 餐桌大放異彩，涼爽的 16°C 林間夏夜更讓每棟別墅的私人火山湯屋即使在八月中旬依然宜人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "神仙沼亞高山濕原健行導覽",
+          "scope": "concierge-access",
+          "detail": "漫步木棧道穿越薄霧繚繞的高山濕原，遠眺二世古火山群峰。"
+        },
+        {
+          "title": "SHIGUCHI SPA「五大元素」盛夏煥活",
+          "scope": "on-property",
+          "detail": "山林健行歸來後，透過植物精油與靜心按摩重拾身心平衡。"
+        },
+        {
+          "title": "星空下的私人火山溫泉靜泡",
+          "scope": "on-property",
+          "detail": "當林間氣溫降至舒爽的 16°C，沉浸於純淨礦物溫泉中仰望繁星。"
+        }
+      ],
+      "insiderTip": "建議安排下午 3 點前抵達辦理入住，從容體驗茶道與森林泡湯後再赴 SOMOZA 晚宴。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "秋高氣爽的舒適日子（10至20°C，降雨適中）帶來北海道豐饒秋收、余市酒莊巡禮與靜謐別墅隱私。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "隨著涼爽泡湯氣溫回歸，北海道秋收季節以鮮甜鮭魚卵、南瓜、野生菇蕈與余市葡萄採收華麗揭幕。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "余市酒鄉與 Nikka 威士忌專車之旅",
+          "scope": "concierge-access",
+          "detail": "預約私人司機向北驅車 60 分鐘，探訪精品黑皮諾酒莊與歷史悠久的 Nikka 蒸餾所。"
+        },
+        {
+          "title": "SOMOZA 秋收品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以珍稀余市在地佳釀佐配佐藤主廚的初秋北海道料理。"
+        },
+        {
+          "title": "私人藝廊與茶室靜謐午後",
+          "scope": "on-property",
+          "detail": "在寧靜的九月午後，於 SOMOZA 藝廊細賞古老陶藝與當代日本工藝。"
+        }
+      ],
+      "insiderTip": "九月是葡萄酒與藝術旅人的夢幻月份——將余市葡萄採收季與 SHIGUCHI 最靜謐的房價完美結合。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）將 SHIGUCHI 周圍的白樺林染成耀眼的金黃與火紅紅葉。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "十月中旬紅葉將五棟古民家周圍的森林染成一片璀璨金黃，搭配 5°C 清冽夜晚的火山溫泉與秋季菇蕈菜單，宛如畫境。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "金黃白樺紅葉火山溫泉靜泡",
+          "scope": "on-property",
+          "detail": "浸泡於純淨礦物源泉中，看金黃白樺葉緩緩飄過私人石造檜木湯池。"
+        },
+        {
+          "title": "二世古全景線賞楓兜風",
+          "scope": "concierge-access",
+          "detail": "馳騁山嶺公路，飽覽火紅花楸、金黃白樺與白煙裊裊的火山噴氣孔。"
+        },
+        {
+          "title": "SOMOZA 秋蕈與野味晚宴",
+          "scope": "on-property",
+          "detail": "以北海道野生菇蕈、季節野味與醇厚紅酒頌讚深秋味蕾巔峰。"
+        }
+      ],
+      "insiderTip": "金黃白樺最盛期請提早預訂 10 月 5 日至 20 日；二世古全景線將於十月下旬冬季封路。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已盡而滑雪纜車須待十一月二十八日方才開放。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "落葉後的白樺枝幹與初冬細雪勾勒出寂寥詩意的侘寂（Wabi-sabi）氛圍，莊園正靜靜迎接冬季滑雪季到來。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "侘寂古民家與溫泉靜養避世",
+          "scope": "on-property",
+          "detail": "避開十一月濕冷雨雪，沉浸於溫潤木造空間、蒸氣火山溫泉與精選藏書之中。"
+        },
+        {
+          "title": "SOMOZA 初冬暖心品鑑",
+          "scope": "on-property",
+          "detail": "在靜謐私密氛圍中品嚐溫潤高湯、根莖時蔬與北海道冷水鮮魚。"
+        }
+      ],
+      "insiderTip": "若以滑雪或賞楓為目的建議避開十一月；十一月初起北海道自駕已強制配備冬季雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "白雪紛飛的節慶日子（-8至0°C，降雪豐沛）為古民家屋簷覆上新雪，並迎來花園滑雪場開季。",
+      "weather": {
+        "tempMinC": -8,
+        "tempMaxC": 0,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十二月新雪將五棟古民家化作水墨冬景，花園滑雪纜車每日營運，北海道鮮蟹與和牛亦成為節慶餐桌的焦點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "花園雪場早季粉雪滑雪",
+          "scope": "concierge-access",
+          "detail": "搭乘短程私人專車前往花園雪道，暢滑十二月新鮮粉雪。"
+        },
+        {
+          "title": "SOMOZA 節慶冬日品鑑晚宴",
+          "scope": "on-property",
+          "detail": "以北海道螃蟹、頂級和牛與年份香檳歡度聖誕與歲末佳節。"
+        },
+        {
+          "title": "雪夜私人源泉溫泉靜泡",
+          "scope": "on-property",
+          "detail": "置身純淨火山溫泉，靜看十二月無聲落雪層層堆積於深色火山岩上。"
+        }
+      ],
+      "insiderTip": "十二月上旬（12月1日至15日）訂房較為從容且房價親民，聖誕節至跨年期間則進入旺季高價。"
+    }
+  }
+}

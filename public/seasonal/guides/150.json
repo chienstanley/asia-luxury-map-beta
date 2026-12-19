@@ -1,0 +1,556 @@
+{
+  "hotelId": 150,
+  "hotelName": "Four Seasons Resort Bali at Sayan",
+  "city": "Ubud",
+  "country": "Indonesia",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    11,
+    12
+  ],
+  "avoidMonths": [
+    1,
+    2
+  ],
+  "annualOverview": "Entered across a dramatic wooden footbridge suspended above emerald jungle treetops leading to an iconic rooftop lotus pond, John Heah’s Four Seasons Resort Bali at Sayan floats serenely over the sacred Ayung River valley outside Ubud. Celebrated for its Sacred Nap silk-hammock meditation inside the bamboo Dharma Shanti Bale, resident wellness mentor Ibu Fera (a former Buddhist nun), and Sokasi riverside wood-fired culinary school, it shines during dry April–October while staying deeply soulful during misty green-season retreats.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak northwest monsoon rains bring dramatic cloudbursts and rough west-coast surf, though emerald rice terraces and hushed spas shine.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "January sits at the height of Bali’s wet monsoon, painting terraced valleys electric emerald while afternoon downpours swell sacred jungle rivers. Post-holiday crowds vanish rapidly after January 5, rewarding slow-paced wellness, culinary workshops, and misty temple ceremonies. Misty monsoon clouds drift straight across Four Seasons Sayan’s rooftop lotus pond while rushing Ayung River waters amplify the meditative calm of Sacred Nap silk-hammock sessions and Chakra healing rituals.",
+      "oneTimeEvents": [
+        {
+          "title": "Siwaratri Sacred Night of Contemplation",
+          "startDate": "2027-01-17",
+          "endDate": "2027-01-18",
+          "note": "Balinese Hindus observe an all-night silent meditation and purification vigil honoring Lord Shiva across mountain and river temples."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Sokasi Riverside Cooking School & Sacred River Spa Chakra Ritual",
+          "scope": "on-property",
+          "detail": "Harvest jungle ferns and spices from the resort’s organic riverside farm to cook slow-roasted Balinese duck (bebek betutu) in underground clay pits, followed by a warm volcanic-stone Chakra balancing massage."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Wet-season showers continue with lush landscapes, minimal crowds, and festive Chinese-Balinese Lunar New Year syncretism.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "February remains firmly inside Bali’s green monsoon, bringing warm mornings and theatrical afternoon rains that keep inland jungles cool and fragrant with frangipani. Low-season calm offers intimate access to artisan silver villages, private cooking schools, and sacred water purification. Misty monsoon clouds drift straight across Four Seasons Sayan’s rooftop lotus pond while rushing Ayung River waters amplify the meditative calm of Sacred Nap silk-hammock sessions and Chakra healing rituals.",
+      "oneTimeEvents": [
+        {
+          "title": "Balinese-Chinese Lunar New Year & Barong Landung Acculturation",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-09",
+          "note": "Vihara Dharmayana in Kuta and highland Ulun Danu Batur celebrate centuries-old Chinese-Balinese heritage with incense, lion dances, and gamelan."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Sokasi Riverside Cooking School & Sacred River Spa Chakra Ritual",
+          "scope": "on-property",
+          "detail": "Harvest jungle ferns and spices from the resort’s organic riverside farm to cook slow-roasted Balinese duck (bebek betutu) in underground clay pits, followed by a warm volcanic-stone Chakra balancing massage."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Rains begin tapering as Bali hosts its most extraordinary annual event: Ogoh-Ogoh eve parades and Nyepi, the 24-hour Day of Silence.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "March delivers Bali’s single most unforgettable cultural immersion: after exuberant coastal Melasti processions and theatrical torch-lit Ogoh-Ogoh effigy parades, the entire island enters Nyepi—24 hours of sacred stillness with zero flights, traffic, or exterior lights, unveiling an astonishing canopy of stars. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Melasti Sea Purification, Ogoh-Ogoh Eve & Nyepi (Day of Silence)",
+          "startDate": "2027-03-07",
+          "endDate": "2027-03-09",
+          "note": "Monumental handcrafted papier-mâché Ogoh-Ogoh demons parade through torch-lit streets on March 7; on March 8, the entire island—including Bali’s airport—closes for 24 hours of total silence and dazzling Milky Way stargazing."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Ubud Ogoh-Ogoh Torch Parade & Silent-Night Stargazing on the Lotus Pond",
+          "scope": "nearby-cultural",
+          "detail": "Witness Ubud’s masterfully carved Ogoh-Ogoh processions on Nyepi Eve before spending the sacred Day of Silence gazing at the unobstructed Milky Way from Sayan’s rooftop lotus-pond amphitheater."
+        }
+      ],
+      "insiderTip": "Staying through Nyepi (March 19) is pure magic here—arrive by noon March 18 to witness Ubud’s Ogoh-Ogoh parade, and book the Sokasi Nyepi-night set menu early."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Dry season opens with freshly washed emerald highlands, clearing turquoise skies, and uncrowded serenity before peak summer.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "April is a connoisseur’s favorite across Bali: monsoon clouds retreat, revealing crystal-clear views of Mount Agung and Mount Batukaru while rivers and waterfalls still run brimming full. Crowds remain light, rates attractive, and every outdoor ritual feels luminous. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Ubud Food Festival Preview & Dry-Season Subak Rice Harvest",
+          "startDate": "2027-04-15",
+          "endDate": "2027-04-30",
+          "note": "UNESCO-protected Subak terraced paddies glow golden-green as chefs and farmers celebrate heirloom Balinese culinary heritage."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp trade winds, low humidity, blazing blue skies, and Ubud Food Festival create near-perfect dry-season conditions.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "May hits Bali’s meteorological sweet spot: sunny skies, gentle southeast breezes, and noticeably lower humidity before July–August peak crowds. Coastal swells build cleanly for surfing while inland Ubud buzzes with culinary pop-ups and temple odalan anniversaries. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Ubud Food Festival",
+          "startDate": "2027-05-29",
+          "endDate": "2027-05-31",
+          "note": "Indonesia’s premier gastronomic gathering brings archipelago chefs, spice historians, and foraging workshops to Ubud’s lush gardens."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Cool, dry southeast trade winds and the month-long Bali Arts Festival deliver peak island weather and living cultural theater.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "June ushers in Bali’s cool, sunlit peak dry season: crisp evenings dip to 22°C in the uplands, ocean visibility turns crystal clear, and the prestigious Bali Arts Festival showcases classical gamelan orchestras, masked topeng dances, and sacred textiles across the island. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Bali Arts Festival (Pesta Kesenian Bali) & Galungan Heritage",
+          "startDate": "2027-06-13",
+          "endDate": "2027-07-11",
+          "note": "Island-wide opening parade, classical Legong and Barong dance competitions, shadow puppetry, and master woodcarving exhibitions at Taman Werdhi Budaya."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Coolest, driest breezes of the year, giant traditional kites soaring above coastal skies, and electric cultural energy across Bali.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "July offers Bali’s crispiest, coolest dry-season weather—bright azure skies, zero afternoon rain, and exhilarating trade winds that lift humming 10-meter traditional Bebean and Janggan dragon kites high above Sanur and Uluwatu cliffs. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Bali Kite Festival & Galungan-Kuningan Penjor Bamboo Arches",
+          "startDate": "2027-07-15",
+          "endDate": "2027-07-31",
+          "note": "Village teams fly 10-meter Janggan dragon kites along Sanur and Padang Galak winds while curved bamboo penjor poles line Balinese lanes during sacred ancestral festivals."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Peak dry-season perfection continues with cool mountain nights, vibrant Ubud Village Jazz Festival, and Indonesian Independence festivities.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "August is Bali at its crispest and most dazzling: daytime highs sit effortlessly below 30°C, cool nights invite fireside dining in Ubud’s jungle valleys, and clear volcanic horizons frame sunrise Mount Batur treks and open-air jazz under starry skies. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Ubud Village Jazz Festival & Indonesian Independence Day (Aug 17)",
+          "startDate": "2027-08-07",
+          "endDate": "2027-08-17",
+          "note": "Open-air international jazz resonates amid Ubud’s rice-field venues, followed by spirited panjat pinang pole-climbing and village celebrations on August 17."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak-season dry sunshine remains intact while summer crowds recede—arguably the finest luxury-value month on the island.",
+      "weather": {
+        "tempMinC": 22,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "beach-weather",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "September blends the best of both worlds: reliable dry sunshine, calm crystalline reefs along east and south coasts, and dramatically thinner traffic along Ubud’s and Uluwatu’s lanes. Village temples bloom with ceremonial umbrellas and towering fruit offerings. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Balinese Odalan Temple Anniversaries & Surf Season Finale",
+          "startDate": "2027-09-05",
+          "endDate": "2027-09-28",
+          "note": "Countless village temples celebrate colorful 210-day Pawukon anniversaries with towering fruit offerings (gebogan) and nocturnal Wayang Kulit shadow plays."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, predominantly dry days culminate in the world-renowned Ubud Writers & Readers Festival—Southeast Asia’s intellectual summit.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "art-design",
+        "festivals",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "October stays brightly sunlit for most of the month, with only occasional late-night showers hinting at November’s change of wind. Culturally, Ubud reaches an intellectual crescendo during the Ubud Writers & Readers Festival amid poetry dinners and royal-palace panels. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Ubud Writers & Readers Festival",
+          "startDate": "2027-10-21",
+          "endDate": "2027-10-25",
+          "note": "Southeast Asia’s premier literary and cultural festival gathers Booker winners, filmmakers, and Indonesian storytellers across Ubud’s palaces and jungle pavilions."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Early wet-season rhythm brings sunny mornings, cooling late-day showers, blossoming frangipani, and peaceful low-crowd serenity.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "November eases gently into Bali’s green season: mornings are typically golden and crisp for rice-terrace treks and sacred temple visits, followed by refreshing late-afternoon showers that turn the island luminous green and calm. Crisp dry mornings light up the emerald Sayan ridge below the resort’s skyward bridge, ideal for private Ayung River rafting arriving directly at the resort’s riverbank and Sokasi’s wood-fired chef’s table.",
+      "oneTimeEvents": [
+        {
+          "title": "Pemuteran Bay Festival & Early Green-Season Rice Planting",
+          "startDate": "2027-11-10",
+          "endDate": "2027-11-22",
+          "note": "Coral-reef conservation celebrations in northern Bali coincide with emerald wet-rice transplanting across Tegalalang and Jatiluwih."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Private Ayung River Rafting Arrival & Sayan Ridge Rice-Field Trek",
+          "scope": "concierge-access",
+          "detail": "Paddle Class II–III rapids through sculpted volcanic canyons directly to Four Seasons’ own riverside landing, or walk at dawn with a local farmer along Sayan’s secret subak irrigation trails."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "peak",
+      "ratingReason": "Warm tropical showers alternate with bright festive sunbeams, framing lavish candlelit jungle banquets and beachfront New Year galas.",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "December pairs warm wet-season rains—often falling overnight or in dramatic afternoon bursts—with jubilant festive energy across Bali’s finest sanctuaries. Lush green canyons, steaming jungle mists, and celebratory year-end gastronomy make it an atmospheric tropical holiday. Misty monsoon clouds drift straight across Four Seasons Sayan’s rooftop lotus pond while rushing Ayung River waters amplify the meditative calm of Sacred Nap silk-hammock sessions and Chakra healing rituals.",
+      "oneTimeEvents": [
+        {
+          "title": "Bali Festive Jungle & Beachfront Galas",
+          "startDate": "2027-12-22",
+          "endDate": "2027-12-31",
+          "note": "Gamelan-accompanied Christmas Eve feasts, temple blessing ceremonies, and island-wide beachfront New Year fireworks."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Sacred Nap Aerial Silk-Hammock Meditation with Ibu Fera",
+          "scope": "on-property",
+          "detail": "Be cocooned inside an anti-gravity silk hammock beneath the open-air bamboo Dharma Shanti Bale as former Buddhist nun Ibu Fera guides breathing, life talks, and Tibetan singing-bowl acoustics over the Ayung River."
+        },
+        {
+          "title": "Sokasi Riverside Cooking School & Sacred River Spa Chakra Ritual",
+          "scope": "on-property",
+          "detail": "Harvest jungle ferns and spices from the resort’s organic riverside farm to cook slow-roasted Balinese duck (bebek betutu) in underground clay pits, followed by a warm volcanic-stone Chakra balancing massage."
+        },
+        {
+          "title": "Tirta Empul Sacred Spring Purification & Sayan Artisan Village Visit",
+          "scope": "nearby-cultural",
+          "detail": "Join a Balinese priest for a traditional melukat water blessing at sacred springs, paired with visits to nearby Celuk goldsmiths, Mas woodcarvers, and Ubud’s Neka Art Museum."
+        }
+      ],
+      "insiderTip": "Reserve a Riverfront One-Bedroom Villa closest to the Ayung River rapids and book Ibu Fera’s Sacred Nap session plus Sokasi’s seven-course Chef’s Table at least 10 days before arrival."
+    }
+  }
+}

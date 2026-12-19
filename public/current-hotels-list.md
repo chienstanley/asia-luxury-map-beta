@@ -1,0 +1,419 @@
+# Asia Luxury Hotels & Resorts — Current List (378 Properties)
+
+- Total Properties: **378**
+- Verified Google Place IDs: **365 / 378**
+
+## Japan (180)
+
+- **#1 Aman Tokyo** (東京安縵 (Aman Tokyo)) — Tokyo | 2014 | https://www.aman.com/hotels/aman-tokyo
+- **#2 Palace Hotel Tokyo** (東京皇宮酒店 (Palace Hotel Tokyo)) — Tokyo | 2012 | https://en.palacehoteltokyo.com/
+- **#3 Park Hyatt Tokyo** (東京柏悅酒店 (Park Hyatt Tokyo)) — Tokyo | 1994 | https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph
+- **#4 Bvlgari Hotel Tokyo** (東京寶格麗酒店 (Bvlgari Hotel Tokyo)) — Tokyo | 2023 | https://www.bulgarihotels.com/en_US/tokyo
+- **#5 Four Seasons Hotel Tokyo at Otemachi** (東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)) — Tokyo | 2022 | https://www.fourseasons.com/otemachi
+- **#6 The Capitol Hotel Tokyu** (東急凱彼德大飯店 (The Capitol Hotel Tokyu)) — Tokyo | 2009 | https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html
+- **#7 Hoshinoya Tokyo** (虹夕諾雅 東京 (Hoshinoya Tokyo)) — Tokyo | 2016 | https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/
+- **#8 The Ritz-Carlton Tokyo** (東京麗思卡爾頓酒店 (The Ritz-Carlton Tokyo)) — Tokyo | 2007 | https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/
+- **#9 Andaz Tokyo Toranomon Hills** (東京虎之門之丘安達仕酒店 (Andaz Tokyo Toranomon Hills)) — Tokyo | 2014 | https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota
+- **#10 The Peninsula Tokyo** (東京半島酒店 (The Peninsula Tokyo)) — Tokyo | 2007 | https://www.peninsula.com/en/tokyo
+- **#11 JANU Tokyo** (JANU Tokyo) — Tokyo | 2024 | https://www.janu.com/janu-tokyo/
+- **#12 The Tokyo EDITION** (東京艾迪遜酒店 (The Tokyo EDITION)) — Tokyo | 2022 | https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/
+- **#13 Mandarin Oriental, Tokyo** (東京文華東方酒店 (Mandarin Oriental, Tokyo)) — Tokyo | 2004 | https://www.mandarinoriental.com/tokyo
+- **#14 The Okura Tokyo** (東京大倉飯店 (The Okura Tokyo)) — Tokyo | 2019 | https://theokuratokyo.jp/en/
+- **#15 Shangri-La Tokyo** (東京香格里拉酒店 (Shangri-La Tokyo)) — Tokyo | 2009 | https://www.shangri-la.com/tokyo
+- **#16 Fairmont Tokyo** (東京費爾蒙酒店 (Fairmont Tokyo)) — Tokyo | 2025 | https://www.fairmont.com/tokyo
+- **#17 Bellustar Tokyo, a Pan Pacific Hotel** (東京泛太平洋驪星酒店 (Bellustar Tokyo, a Pan Pacific Hotel)) — Tokyo | 2021 | https://www.bellustartokyo.jp/
+- **#18 Grand Hyatt Tokyo** (東京君悅酒店 (Grand Hyatt Tokyo)) — Tokyo | 2003 | https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh
+- **#19 1 Hotel Tokyo** (東京壹酒店 (1 Hotel Tokyo)) — Tokyo | 2026 | https://www.1hotels.com/tokyo
+- **#20 The Prince Gallery Tokyo Kioicho** (東京紀尾井町王子畫廊豪華精選酒店 (The Prince Gallery Tokyo Kioicho)) — Tokyo | 2016 | https://www.marriott.com/en-us/hotels/tyolc-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel/overview/
+- **#21 JW Marriott Hotel Tokyo** (東京JW萬豪酒店 (JW Marriott Hotel Tokyo)) — Tokyo | 2025 | https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo
+- **#22 Conrad Tokyo** (東京康萊德酒店 (Conrad Tokyo)) — Tokyo | 2005 | https://www.hilton.com/en/hotels/tyocici-conrad-tokyo
+- **#23 Hotel New Otani Tokyo Executive House Zen** (東京新大谷飯店 禪 (Hotel New Otani Tokyo Executive House Zen)) — Tokyo | 2020 | https://www.newotani.co.jp
+- **#24 The Strings by InterContinental Tokyo** (東京斯特林洲際酒店 (The Strings by InterContinental Tokyo)) — Tokyo | 2015 | https://www.intercontinental-strings.jp/en
+- **#25 Kimpton Shinjuku Tokyo** (東京新宿金普頓酒店 (Kimpton Shinjuku Tokyo)) — Tokyo | 2019 | https://www.kimptonshinjuku.com/
+- **#28 Aman Kyoto** (京都安縵 (Aman Kyoto)) — Kyoto | 2019 | https://www.aman.com/resorts/aman-kyoto
+- **#29 Hotel The Mitsui Kyoto** (京都三井豪華精選酒店 (Hotel The Mitsui Kyoto)) — Kyoto | 2019 | https://www.hotelthemitsui.com/
+- **#30 Park Hyatt Kyoto** (京都柏悅酒店 (Park Hyatt Kyoto)) — Kyoto | 2019 | https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk
+- **#31 ROKU KYOTO, LXR Hotels & Resorts** (京都 ROKU 酒店 (ROKU KYOTO, LXR Hotels & Resorts)) — Kyoto | 2020 | https://www.hilton.com/en/hotels/rokukl-roku-kyoto
+- **#32 Six Senses Kyoto** (京都六善酒店 (Six Senses Kyoto)) — Kyoto | 2023 | https://www.sixsenses.com/kyoto
+- **#33 The Ritz-Carlton Kyoto** (京都麗思卡爾頓酒店 (The Ritz-Carlton, Kyoto)) — Kyoto | 2014 | https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/
+- **#34 Four Seasons Hotel Kyoto** (京都四季酒店 (Four Seasons Hotel Kyoto)) — Kyoto | 2017 | https://www.fourseasons.com/kyoto
+- **#35 Banyan Tree Higashiyama Kyoto** (京都東山悅榕莊 (Banyan Tree Higashiyama Kyoto)) — Kyoto | 2024 | https://www.banyantree.com/japan/kyoto
+- **#36 The Shinmonzen** (京都新門前酒店 (The Shinmonzen)) — Kyoto |  | https://www.theshinmonzen.com/
+- **#37 Hoshinoya Kyoto** (虹夕諾雅 京都 (Hoshinoya Kyoto)) — Kyoto | 2012 | https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/
+- **#38 Suiran** (京都嵐山翠嵐豪華精選酒店 (Suiran, a Luxury Collection Hotel, Kyoto)) — Kyoto | 2011 | https://www.marriott.com/hotels/travel/tyolc-suiran
+- **#39 Ace Hotel Kyoto** (京都 Ace 酒店 (Ace Hotel Kyoto)) — Kyoto | 2019 | https://www.acehotel.com/kyoto
+- **#40 Garrya Nijo Castle Kyoto** (京都二條城悅柳酒店 (Garrya Nijo Castle Kyoto)) — Kyoto | 2021 | https://www.garrya.com/en/destinations/kyoto
+- **#42 Sowaka** (京都蘇和卡酒店 (Sowaka)) — Kyoto | 2020 | https://sowaka.com/
+- **#44 Imperial Hotel Kyoto** (京都帝國飯店 (Imperial Hotel, Kyoto)) — Kyoto | 2026 | https://www.imperialhotel.co.jp/kyoto/
+- **#48 Conrad Osaka** (大阪康萊德酒店 (Conrad Osaka)) — Osaka | 2017 | https://www.hilton.com/en/hotels/osakcn-conrad-osaka
+- **#49 The Ritz-Carlton, Osaka** (大阪麗思卡爾頓酒店 (The Ritz-Carlton, Osaka)) — Osaka | 2004 | https://www.ritzcarlton.com/en/hotels/osarz-the-ritz-carlton-osaka/overview/
+- **#50 W Osaka** (大阪W酒店 (W Osaka)) — Osaka | 2020 | https://www.marriott.com/en-us/hotels/osaow-w-osaka/overview/
+- **#51 Waldorf Astoria Osaka** (大阪華爾道夫酒店 (Waldorf Astoria Osaka)) — Osaka | 2025 | https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka
+- **#52 St. Regis Osaka** (大阪瑞吉酒店 (The St. Regis Osaka)) — Osaka | 2010 | https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka
+- **#53 Four Seasons Hotel Osaka** (大阪四季酒店 (Four Seasons Hotel Osaka)) — Osaka | 2024 | https://www.fourseasons.com/osaka
+- **#54 InterContinental Osaka** (大阪洲際飯店 (InterContinental Osaka)) — Osaka | 2014 | https://www.ihg.com/intercontinental/hotels/us/en/osaka/osaha/hoteldetail
+- **#55 Patina Osaka** (大阪柏典酒店 (Patina Osaka)) — Osaka | 2022 | https://patinahotels.com/osaka/
+- **#57 Grand Prince Hotel Osaka Bay** (大阪灣格蘭王子大飯店 (Grand Prince Hotel Osaka Bay)) — Osaka | 1996 | https://www.princehotels.com/osakabay/
+- **#59 Higashiyama Niseko Village** (東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)) — Niseko | 2020 | https://www.ritzcarlton.com/en/hotels/ctsrz-higashiyama-niseko-village-a-ritz-carlton-reserve/overview/
+- **#60 Park Hyatt Niseko Hanazono** (二世古花園柏悅酒店 (Park Hyatt Niseko Hanazono)) — Niseko | 2019 | https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono
+- **#61 InterContinental Sapporo** (札幌洲際酒店 (InterContinental Sapporo)) — Sapporo | 2023 | https://sapporo.intercontinental.com/
+- **#62 Hoshino Resorts RISONARE Tomamu** (星野集團 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)) — Shimukappu | 2008 | https://www.snowtomamu.jp/summer/en/
+- **#63 Zaborin** (坐忘林 (Zaborin)) — Niseko | 2015 | https://www.zaborin.com/
+- **#64 Nishimuraya Honkan** (西村屋本館 (Nishimuraya Honkan)) — Kinosaki | 1854 | https://www.nishimuraya.ne.jp/honkan/en/
+- **#65 Gora Kadan** (強羅花壇 (Gora Kadan)) — Hakone | 1928 | https://www.gorakadan.com/en/
+- **#66 ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu** (ESPACIO 箱根迎賓館麟鳳龜龍 (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)) — Hakone | 2020 | https://houoh.jp/
+- **#67 Hakone Gora Karaku** (箱根強羅佳久 (Hakone Gora Karaku)) — Hakone | 2010 | https://gora-karaku.orixhotelsandresorts.com/
+- **#68 Fufu Hakone** (馥府 箱根 (Fufu Hakone)) — Hakone | 2018 | https://www.fufuhakone.jp/
+- **#69 The Hiramatsu Hotels & Resorts Sengokuhara** (平松酒店及度假村 仙石原 (The Hiramatsu Hotels & Resorts Sengokuhara)) — Hakone | 2019 | https://global.hiramatsuhotels.com/sengokuhara/
+- **#70 Hoshinoya Fuji** (虹夕諾雅 富士 (Hoshinoya Fuji)) — Fujikawaguchiko | 2017 | https://hoshinoresorts.com/en/hotels/hoshinoyafuji/
+- **#71 Asaba** (淺羽樓 (Asaba)) — Izu | 2017 | https://www.asaba-ryokan.com/en/
+- **#72 Fufu Kawaguchiko** (馥府 河口湖 (Fufu Kawaguchiko)) — Fujikawaguchiko | 2019 | https://www.fufukawaguchiko.jp/
+- **#74 Arcana Izu** (Arcana Izu (Arcana Izu)) — Izu | 2021 | https://www.arcanaresorts.com/
+- **#77 Halekulani Okinawa** (沖繩海麗客蘭尼度假村 (Halekulani Okinawa)) — Onna | 2017 | https://www.okinawa.halekulani.com/en/
+- **#78 Rosewood Miyakojima** (宮古島瑰麗酒店 (Rosewood Miyakojima)) — Miyakojima | 2025 | https://www.rosewoodhotels.com/miyakojima
+- **#79 IRAPH SUI** (伊良部島翠豪華精選酒店 (IRAPH SUI)) — Miyakojima | 2020 | https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/
+- **#80 The Ritz-Carlton Okinawa** (沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)) — Okinawa | 2020 | https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/
+- **#81 Four Seasons Resort Okinawa** (沖繩四季酒店 (Four Seasons Resort Okinawa)) — Onna | 2027 | https://www.fourseasons.com/newopenings/
+- **#82 Jusandi** (喬珊蒂私人別墅 (Jusandi)) — Ishigaki | 2021 | https://www.jusandi.jp/en/
+- **#83 Hoshino Resorts Hoshinoya Taketomi Island** (虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)) — Taketomi | 2010 | https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/
+- **#84 ANA InterContinental Ishigaki Resort** (ANA石垣島洲際渡假酒店 (ANA InterContinental Ishigaki Resort)) — Ishigaki | 2015 | https://www.anaintercontinental-ishigaki.jp/en/
+- **#85 ANA InterContinental Manza Beach Resort** (ANA洲際萬座海灘度假酒店 (ANA InterContinental Manza Beach Resort)) — Onna | 2000 | https://www.anaintercontinental-manza.jp/en/
+- **#87 ANA InterContinental Beppu Resort & Spa** (別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)) — Beppu | 2000 | https://anaicbeppu.com/en/
+- **#88 The Ritz-Carlton Fukuoka** (福岡麗思卡爾頓酒店 (The Ritz-Carlton Fukuoka)) — Fukuoka | 2023 | https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/
+- **#89 Grand Hyatt Fukuoka** (福岡君悅酒店 (Grand Hyatt Fukuoka)) — Fukuoka | 2001 | https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh
+- **#90 ENOWA Yufu** (由布院 ENOWA (ENOWA Yufu)) — Yufuin | 2023 | https://enowa-yufuin.jp/
+- **#91 Kamenoi Besso** (龜之井別莊 (Kamenoi Besso)) — Yufuin | 1896 | https://www.kamenoi-bessou.jp/
+- **#93 Goto Retreat ray by Onko Chishin** (五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)) — Goto | 2022 | https://goto.by-onko-chishin.com/
+- **#94 Amanemu** (安縵伊沐 (Amanemu)) — Shima | 2016 | https://www.aman.com/resorts/amanemu
+- **#95 The Ritz-Carlton Nikko** (日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)) — Nikko | 2017 | https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/
+- **#96 Fufu Nikko** (馥府 日光 (Fufu Nikko)) — Nikko | 2019 | https://www.fufunikko.jp/
+- **#97 JW Marriott Hotel Nara** (奈良JW萬豪酒店 (JW Marriott Hotel Nara)) — Nara | 2020 | https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/
+- **#99 ANA InterContinental Appi Kogen Resort** (安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)) — Hachimantai | 2018 | https://www.appi.co.jp/stay/ana-intercontinental-appi-kogen-resort/
+- **#100 Conrad Nagoya** (名古屋康萊德酒店 (Conrad Nagoya)) — Nagoya | 2026 | https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/
+- **#101 Espacio Nagoya Castle** (ESPACIO 名古屋城 (Espacio Nagoya Castle)) — Nagoya | 2025 | https://www.espacionagoya.com/
+- **#102 Atami Izusan Karaku** (熱海・伊豆山 佳ら久 (Atami Izusan Karaku)) — Atami | 2015 | https://izusan-karaku.orixhotelsandresorts.com/
+- **#103 THE KUKUNA** (THE KUKUNA) — Fujikawaguchiko | 2020 | https://kukuna.jp/
+- **#104 Sekitei** (庭園之宿 石亭 (Sekitei)) — Hatsukaichi | 2015 | https://www.sekitei.to/en/
+- **#105 Benesse House** (倍樂生之家 (Benesse House)) — Naoshima | 1992 | https://benesse-artsite.jp/stay/
+- **#106 Azumi Setoda** (Azumi Setoda) — Setoda | 2020 | https://azumi.co/setoda/
+- **#107 THE HIRAMATSU Karuizawa Miyota** (THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)) — Karuizawa | 2020 | https://global.hiramatsuhotels.com/miyota/
+- **#108 The Kahala Hotel & Resort Yokohama** (橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)) — Yokohama | 2020 | https://thekahala.jp/yokohama/
+- **#109 Fuji Speedway Hotel** (富士賽道酒店 (Fuji Speedway Hotel)) — Fuji | 2021 | https://www.hyatt.com/unbound-collection/en-US/fswub-fuji-speedway-hotel
+- **#110 TIAD Autograph Collection** (TIAD 傲途格精選酒店 (TIAD Autograph Collection)) — Nagoya | 2020 | https://hotel-tiad.com/
+- **#197 InterContinental Yokohama Pier 8** (橫濱港未來8號洲際酒店 (InterContinental Yokohama Pier 8)) — Yokohama | 2020 | https://www.icyokohama-pier8.com/en/
+- **#199 Hoshinoya Karuizawa** (虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)) — Karuizawa | 2005 | https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/
+- **#200 Hoshinoya Nara Prison** (虹夕諾雅 奈良監獄 (Hoshinoya Nara Prison)) — Nara | 2026 | https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/
+- **#201 Hoshinoya Asuka** (虹夕諾雅 飛鳥 (Hoshinoya Asuka)) — Asuka | 2027 | https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/
+- **#202 Hoshinoya Okinawa** (虹夕諾雅 沖繩 (Hoshinoya Okinawa)) — Yomitan | 2020 | https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/
+- **#205 Hotel Toranomon Hills** (虎之門之丘凱悅臻選酒店 (Hotel Toranomon Hills)) — Tokyo | 2020 | https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills
+- **#206 Hyatt Centric Ginza** (東京銀座凱悅尚萃酒店 (Hyatt Centric Ginza)) — Tokyo | 2019 | https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza
+- **#219 Four Seasons Hotel Tokyo at Marunouchi** (東京丸之內四季酒店 (Four Seasons Hotel Tokyo at Marunouchi)) — Tokyo | 2002 | https://www.fourseasons.com/marunouchi
+- **#220 ONE FUKUOKA HOTEL** (ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)) — Fukuoka | 2025 | https://onefukuokahotel.jp/en/
+- **#221 Takachiho Hanare no Yado Kamigakure** (高千穗 離れ之宿 神隱 (Takachiho Hanare no Yado Kamigakure)) — Takachiho | 2024 | https://www.kamigakure.jp/
+- **#222 Ryokan Shinsen** (高千穗 旅館 神仙 (Ryokan Shinsen)) — Takachiho | 2019 | https://www.takachiho-shinsen.co.jp/
+- **#223 Takefue** (竹楓庵 (Takefue)) — Kurokawa Onsen | 2018 | https://www.takefue.com/
+- **#224 Gekkoju Kurokawa** (黑川溫泉 月光樹 (Gekkoju Kurokawa)) — Kurokawa Onsen | 2015 | https://gekkoujyu.com/
+- **#225 Angel Gran Villa Yufuin** (由布院天使格蘭別墅 (Angel Gran Villa Yufuin)) — Yufuin | 2026 | https://www.angel-hotels.com/agv-yufuin/
+- **#226 Sanso Murata** (山莊 無量塔 (Sanso Murata)) — Yufuin | 1990 | https://www.sansou-murata.com/
+- **#227 KAI Yufuin** (界 由布院 (KAI Yufuin)) — Yufuin | 2017 | https://hoshinoresorts.com/en/hotels/kai-yufuin/
+- **#228 Beppu Shinsen** (別府 神仙 (Beppu Shinsen)) — Beppu | 2027 | https://www.beppu-shinsen.jp/
+- **#231 Onyado Chikurintei** (御宿 竹林亭 (Onyado Chikurintei)) — Takeo |  | https://www.chikurintei.jp/
+- **#232 Gora Kadan Fuji** (強羅花壇 富士 (Gora Kadan Fuji)) — Oyama |  | https://www.gorakadan.com/fuji/
+- **#233 Capella Kyoto** (京都嘉佩樂酒店 (Capella Kyoto)) — Kyoto |  | https://capellahotels.com/jp/capella-kyoto
+- **#234 Kanamean Nishitomiya** (要庵西富家 (Kanamean Nishitomiya)) — Kyoto |  | https://www.kanamean.co.jp/
+- **#235 Sansui Niseko** (山翠二世古 (Sansui Niseko)) — Niseko |  | https://sansuiniseko.com/
+- **#236 SHIGUCHI** (SHIGUCHI) — Niseko |  | https://shiguchi.com/
+- **#237 MUWA NISEKO** (MUWA NISEKO) — Niseko |  | https://www.muwaniseko.com/
+- **#238 Setsu Niseko** (雪二世古 (Setsu Niseko)) — Niseko |  | https://setsuniseko.com/
+- **#239 OSTERIA SINCERITA** (OSTERIA SINCERITA) — Yamagata |  | https://osteria-sincerita.com/
+- **#240 Yamagata-za Takinami** (山形座 瀧波 (Yamagata-za Takinami)) — Yamagata |  | https://yamagata-the-takinami.com/
+- **#241 Kinugawa Keisui** (鬼怒川溪翠 (Kinugawa Keisui)) — Kinugawa Onsen |  | https://www.resorthotels109.com/kinugawa-keisui/
+- **#242 Bettei Senjuan** (別邸 仙壽庵 (Bettei Senjuan)) — Minakami |  | https://www.senjyuan.jp/
+- **#243 Auberge Tokito** (Auberge Tokito) — Tachikawa |  | https://www.aubergetokito.com/
+- **#244 K5** (K5) — Tokyo |  | https://k5-tokyo.com/
+- **#245 The Aoyama Grand Hotel** (東京青山格蘭德飯店 (The Aoyama Grand Hotel)) — Tokyo |  | https://aoyamagrand.com/
+- **#246 The Tokyo Station Hotel** (東京車站飯店 (The Tokyo Station Hotel)) — Tokyo |  | https://www.thetokyostationhotel.jp/
+- **#247 TRUNK(HOTEL) YOYOGI PARK** (TRUNK(HOTEL) YOYOGI PARK) — Tokyo |  | https://yoyogipark.trunk-hotel.com/
+- **#249 Satoyama Jujo** (里山十帖 (Satoyama Jujo)) — Minamiuonuma |  | https://en.satoyama-jujo.com/
+- **#250 Araya Totoan** (荒屋滔滔庵 (Araya Totoan)) — Kaga |  | https://www.araya-totoan.com/en/
+- **#251 Hitotsu Notojima** (一能登島 (Hitotsu Notojima)) — Nanao |  | https://hitotsu-notojima.com/
+- **#252 Beniya Mukayu** (紅屋無何有 (Beniya Mukayu)) — Kaga |  | https://mukayu.com/
+- **#253 Beniya Kofuyuden** (紅屋 古楓湯殿 (Beniya Kofuyuden)) — Awara |  | https://awara.co.jp/en/
+- **#254 Shishi-Iwa House Karuizawa** (石岩之家旅館 (Shishi-Iwa House Karuizawa)) — Karuizawa |  | https://www.shishiiwahouse.jp/
+- **#255 Shoraiso** (湯田中溫泉清風莊 (Shoraiso)) — Yamanouchi |  | https://shoraiso.com/
+- **#256 BYAKU Narai** (BYAKU Narai) — Narai |  | https://byaku.site/
+- **#257 Fufu Karuizawa Yoko no Kaze** (馥府 輕井澤陽光之風 (Fufu Karuizawa Yoko no Kaze)) — Karuizawa |  | https://www.fufukaruizawa.jp/
+- **#258 Fufu Kyu-Karuizawa Seiyo no Mori** (馥府 舊輕井澤靜養之森 (Fufu Kyu-Karuizawa Seiyo no Mori)) — Karuizawa |  | https://www.fufukyukaruizawa.jp/
+- **#259 Wanosato** (飛驒高山倭乃里 (Wanosato)) — Takayama |  | https://www.wanosato.com/en/
+- **#260 Numazu Club** (沼津俱樂部 (Numazu Club)) — Numazu |  | https://numazu-club.com/
+- **#261 Fugaku Gunjo** (富岳群青 (Fugaku Gunjo)) — Izu |  | https://fugakugunjo.jp/
+- **#262 The Tower Hotel Nagoya** (名古屋塔樓酒店 (The Tower Hotel Nagoya)) — Nagoya |  | https://thetowerhotel.jp/
+- **#263 Oyado The Earth** (御宿 The Earth (Oyado The Earth)) — Toba |  | https://www.the-earth.in/
+- **#264 THE HIRAMATSU HOTELS & RESORTS Kashikojima** (平松酒店及度假村 賢島 (THE HIRAMATSU HOTELS & RESORTS Kashikojima)) — Shima |  | https://global.hiramatsuhotels.com/kashikojima/
+- **#265 Kifune Ugenta** (貴船右源太 (Kifune Ugenta)) — Kyoto |  | https://www.ugenta.co.jp/
+- **#266 Genji Kyoto** (京都源氏酒店 (Genji Kyoto)) — Kyoto |  | https://www.genjikyoto.com/
+- **#267 The Hotel Seiryu Kyoto Kiyomizu** (京都清水青龍酒店 (The Hotel Seiryu Kyoto Kiyomizu)) — Kyoto |  | https://www.princehotels.com/seiryu-kiyomizu/
+- **#268 Dusit Thani Kyoto** (京都都喜天麗酒店 (Dusit Thani Kyoto)) — Kyoto |  | https://www.dusit.com/dusitthani-kyoto/
+- **#269 Hiiragiya** (柊家旅館 (Hiiragiya)) — Kyoto |  | https://www.hiiragiya.co.jp/en/
+- **#270 Fufu Kyoto** (馥府 京都 (Fufu Kyoto)) — Kyoto |  | https://www.fufukyoto.jp/
+- **#271 Hotel The Celestine Kyoto Gion** (京都祇園塞萊斯廷酒店 (Hotel The Celestine Kyoto Gion)) — Kyoto |  | https://www.celestinehotels.jp/kyoto-gion/
+- **#273 Fufu Nara** (馥府 奈良 (Fufu Nara)) — Nara |  | https://www.fufunara.jp/
+- **#274 Izumo Hotel The Cliff** (出雲絕壁酒店 (Izumo Hotel The Cliff)) — Izumo |  | https://hotel-the-cliff.jp/
+- **#275 SIMOSE ART GARDEN VILLA** (SIMOSE ART GARDEN VILLA) — Otake |  | https://artsimose.jp/
+- **#276 Ryokan Onomichi Nishiyama** (尾道西山旅館 (Ryokan Onomichi Nishiyama)) — Onomichi |  | https://o-nishiyama.co.jp/
+- **#277 Bettei Otozure** (別邸 音信 (Bettei Otozure)) — Nagato |  | https://otozure.jp/
+- **#278 Naoshima Ryokan Roka** (直島旅館 ろ霞 (Naoshima Ryokan Roka)) — Naoshima |  | https://roka.voyage/en/
+- **#279 Setouchi Retreat Aonagi by Onko Chishin** (瀨戶內青凪溫故知新酒店 (Setouchi Retreat Aonagi by Onko Chishin)) — Matsuyama |  | https://setouchi.by-onko-chishin.com/
+- **#281 Ryotei Hansuiro** (旅亭 半水盧 (Ryotei Hansuiro)) — Unzen |  | https://hanzuiryo-unzen.jp/
+- **#282 TAYUTA** (天草 TAYUTA (TAYUTA)) — Kami-Amakusa |  | https://amakusa-tayuta.com/
+- **#283 Yufuin Tamanoyu** (由布院 玉之湯 (Yufuin Tamanoyu)) — Yufuin |  | https://tamanoyu.co.jp/
+- **#284 sankara hotel & spa Yakushima** (屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)) — Yakushima |  | https://www.sankarahotel-spa.com/
+- **#285 Myoken Ishiharaso** (妙見石原莊 (Myoken Ishiharaso)) — Kirishima |  | https://www.m-ishiharaso.com/en/
+- **#286 THE HIRAMATSU HOTELS & RESORTS Ginoza** (平松酒店及度假村 宜野座 (THE HIRAMATSU HOTELS & RESORTS Ginoza)) — Ginoza |  | https://global.hiramatsuhotels.com/ginoza/
+- **#287 Hyakuna Garan** (百名伽藍 (Hyakuna Garan)) — Nanjo |  | https://www.hyakunagaran.com/intl/
+- **#288 One Suite The Grand** (One Suite THE GRAND (One Suite The Grand)) — Nakijin |  | https://onesuite.thegrand.jp/
+- **#289 Ochiairo** (落合樓 村上 (Ochiairo)) — Izu |  | https://www.ochiairo.co.jp/
+- **#334 GAJOEN (Myoken Onsen)** (忘之里 雅敘苑 (GAJOEN (Myoken Onsen))) — Kirishima | 1970 | https://gajoen.jp/
+- **#335 AZUMA FARM Koiwai** (AZUMA FARM Koiwai) — Shizukuishi | 2025 | https://azumafarms.com/
+- **#336 Casa CABaN HAYAMA** (Casa CABaN HAYAMA) — Hayama | 2025 | https://casacaban-hayama.com/
+- **#337 FUFU Tokyo Ginza** (馥府 東京 銀座 (FUFU Tokyo Ginza)) — Tokyo | 2025 | https://www.fufutokyo.jp/
+- **#338 Hacienda Vison Hotel** (Hacienda Vison Hotel) — Taki | 2024 | https://hacienda-vison.jp/
+- **#339 Hotel Biaclyn Hakodate** (函館白林酒店 (Hotel Biaclyn Hakodate)) — Hakodate | 2025 | https://www.biaclyn.com/
+- **#340 JIVANA Miyakojima** (JIVANA 宮古島 (JIVANA Miyakojima)) — Miyakojima | 2025 | https://www.jivana-miyako.com/
+- **#341 Tobira Onsen Myojinkan** (扉溫泉明神館 (Tobira Onsen Myojinkan)) — Matsumoto | 1931 | https://tobira-onsen-myojinkan.com/
+- **#342 Tsuruko** (鶴幸 (Tsuruko)) — Kanazawa | 2025 | https://www.tsuruko.net/
+- **#343 SHISUI, a Luxury Collection Hotel, Nara** (紫翠豪華精選酒店 奈良 (SHISUI, a Luxury Collection Hotel, Nara)) — Nara | 2023 | https://www.marriott.com/en-us/hotels/osanl-shisui-a-luxury-collection-hotel-nara/overview/
+- **#405 TOMI. Ginza** (TOMI. 銀座 (TOMI. Ginza)) — Tokyo | 2026 | https://tomihotel.com/
+- **#406 HOTEL THE MITSUI HAKONE** (箱根三井豪華精選酒店及水療中心 (HOTEL THE MITSUI HAKONE)) — Hakone | 2026 | https://www.hotelthemitsui.com/en/hakone/
+
+## Thailand (82)
+
+- **#136 Mandarin Oriental, Bangkok** (曼谷文華東方酒店 (Mandarin Oriental, Bangkok)) — Bangkok | 1876 | https://www.mandarinoriental.com/bangkok
+- **#137 The Siam** (曼谷暹羅酒店 (The Siam)) — Bangkok | 2011 | https://www.thesiamhotel.com
+- **#138 Four Seasons Hotel Bangkok at Chao Phraya River** (曼谷昭披耶河四季酒店 (Four Seasons Hotel Bangkok at Chao Phraya River)) — Bangkok | 2019 | https://www.fourseasons.com/bangkok
+- **#139 The St. Regis Bangkok** (曼谷瑞吉酒店 (The St. Regis Bangkok)) — Bangkok | 2010 | https://www.marriott.com/en-us/hotels/bkkxr-the-st-regis-bangkok/overview/
+- **#140 Amanpuri** (安縵璞瑞 (Amanpuri)) — Phuket | 1988 | https://www.aman.com/resorts/amanpuri
+- **#141 Four Seasons Resort Chiang Mai** (清邁四季酒店 (Four Seasons Resort Chiang Mai)) — Chiang Mai | 1996 | https://www.fourseasons.com/chiangmai
+- **#142 Phulay Bay** (普拉灣麗思卡爾頓隱世精品度假酒店 (Phulay Bay)) — Krabi | 2006 | https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/
+- **#143 Samujana Villas** (蘇美島薩穆嘉納別墅 (Samujana Villas)) — Koh Samui | 2015 | https://samujana.com/
+- **#144 Anantara Siam Bangkok Hotel** (曼谷暹羅安納塔拉酒店 (Anantara Siam Bangkok Hotel)) — Bangkok | 1998 | https://www.anantara.com/en/siam-bangkok
+- **#145 The Athenee Hotel** (曼谷雅典娜豪華精選酒店 (The Athenee Hotel)) — Bangkok | 2005 | https://www.marriott.com/en-us/hotels/bkklc-the-athenee-hotel-a-luxury-collection-hotel-bangkok/overview/
+- **#146 137 Pillars House** (清邁 137 柱之家 (137 Pillars House)) — Chiang Mai | 2010 | https://www.137pillars.com
+- **#147 137 Pillars Suites Bangkok** (曼谷 137 柱套房酒店 (137 Pillars Suites Bangkok)) — Bangkok | 2019 | https://www.137pillars.com/bangkok
+- **#148 Keemala** (普吉島基馬拉度假村 (Keemala)) — Phuket | 2016 | https://www.keemala.com
+- **#181 Capella Bangkok** (曼谷嘉佩樂酒店 (Capella Bangkok)) — Bangkok | 2020 | https://www.capellahotels.com/bangkok
+- **#211 Six Senses Samui** (蘇美島六善酒店 (Six Senses Samui)) — Koh Samui | 2021 | https://www.sixsenses.com/samui
+- **#212 Six Senses Yao Noi** (閣遙島六善酒店 (Six Senses Yao Noi)) — Phang Nga Bay | 2010 | https://www.sixsenses.com/yaonoi
+- **#318 Aman Nai Lert Bangkok** (曼谷奈樂特安縵 (Aman Nai Lert Bangkok)) — Bangkok | 2025 | https://www.aman.com/hotels/aman-nai-lert-bangkok
+- **#319 Anantara Golden Triangle Elephant Camp & Resort** (清萊金三角象園安納塔拉度假村 (Anantara Golden Triangle Elephant Camp & Resort)) — Chiang Rai | 2003 | https://www.anantara.com/en/golden-triangle-chiang-rai
+- **#320 Banyan Tree Krabi** (喀比悅榕莊 (Banyan Tree Krabi)) — Krabi | 2020 | https://www.banyantree.com/thailand/krabi
+- **#321 Banyan Tree Samui** (蘇美島悅榕莊 (Banyan Tree Samui)) — Koh Samui | 2010 | https://www.banyantree.com/thailand/samui
+- **#322 Dusit Thani Bangkok** (曼谷都喜天麗酒店 (Dusit Thani Bangkok)) — Bangkok | 2024 | https://www.dusit.com/dusitthani-bangkok/
+- **#323 Four Seasons Resort Koh Samui** (蘇美島四季酒店 (Four Seasons Resort Koh Samui)) — Koh Samui | 2007 | https://www.fourseasons.com/kohsamui/
+- **#324 Iniala Beach House** (伊尼亞拉海濱別墅酒店 (Iniala Beach House)) — Phang Nga | 2013 | https://www.iniala.com/iniala-beach-house
+- **#325 InterContinental Phuket Resort** (普吉島洲際度假酒店 (InterContinental Phuket Resort)) — Phuket | 2019 | https://phuket.intercontinental.com/
+- **#326 Park Hyatt Bangkok** (曼谷柏悅酒店 (Park Hyatt Bangkok)) — Bangkok | 2017 | https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok
+- **#327 Pimalai Resort & Spa** (蘭塔島碧瑪萊度假村 (Pimalai Resort & Spa)) — Koh Lanta | 2001 | https://www.pimalai.com/
+- **#328 Rachamankha** (清邁拉查曼卡酒店 (Rachamankha)) — Chiang Mai | 2004 | https://www.rachamankha.com/
+- **#329 Rosewood Bangkok** (曼谷瑰麗酒店 (Rosewood Bangkok)) — Bangkok | 2019 | https://www.rosewoodhotels.com/en/bangkok
+- **#330 Rosewood Phuket** (普吉島瑰麗酒店 (Rosewood Phuket)) — Phuket | 2017 | https://www.rosewoodhotels.com/en/phuket
+- **#331 The Sarojin** (薩羅晉酒店 (The Sarojin)) — Phang Nga | 2005 | https://www.sarojin.com/
+- **#332 The Sukhothai Bangkok** (曼谷素可泰酒店 (The Sukhothai Bangkok)) — Bangkok | 1991 | https://www.sukhothai.com/bangkok/en
+- **#333 Trisara** (普吉島特瑞薩拉度假村 (Trisara)) — Phuket | 2004 | https://trisara.com/
+- **#355 Aleenta Hua Hin - Pranburi Resort & Spa** (華欣班布里艾琳塔度假村 (Aleenta Hua Hin - Pranburi Resort & Spa)) — Hua Hin | 2003 | https://www.aleenta.com/huahin/
+- **#356 Aleenta Phuket - Phang Nga Resort & Spa** (普吉攀牙艾琳塔度假村 (Aleenta Phuket - Phang Nga Resort & Spa)) — Phuket | 2006 | https://www.aleenta.com/phuket/
+- **#357 Aleenta Retreat Chiang Mai** (清邁艾琳塔養生靜修度假村 (Aleenta Retreat Chiang Mai)) — Chiang Mai | 2023 | https://www.aleenta.com/chiang-mai/
+- **#358 Anantara Hua Hin Resort** (華欣安納塔拉度假村 (Anantara Hua Hin Resort)) — Hua Hin | 2001 | https://www.anantara.com/en/hua-hin
+- **#359 Anantara Lawana Koh Samui Resort** (蘇美島拉瓦娜安納塔拉度假村 (Anantara Lawana Koh Samui Resort)) — Koh Samui | 2008 | https://www.anantara.com/en/lawana-koh-samui
+- **#360 Anantara Rasananda Koh Phangan Villas** (帕岸島拉薩南達安納塔拉別墅度假村 (Anantara Rasananda Koh Phangan Villas)) — Koh Phangan | 2008 | https://www.anantara.com/en/rasananda-koh-phangan
+- **#361 Andara Resort & Villas** (普吉島安達拉度假村及別墅 (Andara Resort & Villas)) — Phuket | 2008 | https://www.andaraphuket.com/
+- **#362 Andaz One Bangkok** (曼谷 One Bangkok 安達仕酒店 (Andaz One Bangkok)) — Bangkok | 2025 | https://www.hyatt.com/andaz/en-US/bkkaz-andaz-one-bangkok
+- **#363 Andaz Pattaya Jomtien Beach** (芭達雅喬木提恩海灘安達仕酒店 (Andaz Pattaya Jomtien Beach)) — Pattaya | 2023 | https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach
+- **#364 Cape Fahn Hotel, Koh Samui** (蘇美島海角法恩私人島嶼酒店 (Cape Fahn Hotel, Koh Samui)) — Koh Samui | 2018 | https://www.capefahnhotel.com/
+- **#365 Chakrabongse Villas** (曼谷查克洛邦瑟別墅酒店 (Chakrabongse Villas)) — Bangkok | 2000 | https://www.chakrabongsevillas.com/
+- **#366 Chiva-Som Hua Hin** (華欣奇瓦頌養生度假村 (Chiva-Som Hua Hin)) — Hua Hin | 1995 | https://www.chivasom.com/
+- **#367 COMO Metropolitan Bangkok** (曼谷大都會 COMO 酒店 (COMO Metropolitan Bangkok)) — Bangkok | 2003 | https://www.comohotels.com/thailand/como-metropolitan-bangkok
+- **#368 COMO Point Yamu** (普吉島雅姆角 COMO 酒店 (COMO Point Yamu)) — Phuket | 2013 | https://www.comohotels.com/thailand/como-point-yamu
+- **#369 Devasom Hua Hin Resort** (華欣德瓦頌度假村 (Devasom Hua Hin Resort)) — Hua Hin | 2010 | https://www.devasom.com/huahin/
+- **#370 Devasom Khao Lak Beach Resort & Villas** (拷叻德瓦頌海灘度假村 (Devasom Khao Lak Beach Resort & Villas)) — Khao Lak | 2018 | https://www.devasom.com/khaolak/
+- **#371 Garrya Tongsai Bay Samui** (蘇美島通賽灣悅柳度假村 (Garrya Tongsai Bay Samui)) — Koh Samui | 1987 | https://www.garrya.com/en/destinations/samui
+- **#372 InterContinental Khao Yai Resort** (考艾洲際度假酒店 (InterContinental Khao Yai Resort)) — Khao Yai | 2022 | https://khaoyai.intercontinental.com/
+- **#373 Irene Pool Villa Resort, Koh Lipe** (麗貝島艾琳泳池別墅度假村 (Irene Pool Villa Resort, Koh Lipe)) — Koh Lipe | 2022 | https://www.ireneresort.com/
+- **#374 Kerem Luxury Beachfront Villas** (蘇美島凱雷姆奢華海濱別墅 (Kerem Luxury Beachfront Villas)) — Koh Samui | 2020 | https://www.keremvillas.com/
+- **#375 Kimpton Kitalay Samui** (蘇美島金普頓基塔蕾度假酒店 (Kimpton Kitalay Samui)) — Koh Samui | 2021 | https://www.kimptonkitalaysamui.com/
+- **#376 Kimpton Maa-Lai Bangkok** (曼谷玫蘭金普頓酒店 (Kimpton Maa-Lai Bangkok)) — Bangkok | 2020 | https://www.kimptonmaalaibangkok.com/
+- **#377 Maison Mystique Khao Yai** (考艾秘境美宿 (Maison Mystique Khao Yai)) — Khao Yai | 2024 | https://www.maisonmystiquehotel.com/
+- **#378 MASON Pattaya** (芭達雅美森設計泳池別墅酒店 (MASON Pattaya)) — Pattaya | 2019 | https://www.masonpattaya.com/
+- **#379 Onsen at Moncham** (蒙查溫泉旅館 (Onsen at Moncham)) — Chiang Mai | 2019 | https://www.onsenmoncham.com/
+- **#380 Oriental Residence Bangkok** (曼谷東方公寓酒店 (Oriental Residence Bangkok)) — Bangkok | 2012 | https://www.oriental-residence.com/
+- **#381 Raya Heritage** (清邁瑞雅古蹟酒店 (Raya Heritage)) — Chiang Mai | 2018 | https://www.rayaheritage.com/
+- **#382 Rayavadee** (喀比瑞亞維德度假村 (Rayavadee)) — Krabi | 1993 | https://www.rayavadee.com/
+- **#383 SALA Samui Choengmon Beach Resort** (蘇美島薩拉曾蒙海灘度假村 (SALA Samui Choengmon Beach Resort)) — Koh Samui | 2004 | https://www.salahospitality.com/samui-choengmon/
+- **#384 Sela Chiangmai** (清邁塞拉酒店 (Sela Chiangmai)) — Chiang Mai | 2024 | https://selachiangmai.com/
+- **#385 Siri Sala Private Thai Villa** (西麗薩拉私人別墅 (Siri Sala Private Thai Villa)) — Bangkok | 2021 | https://www.sirisala.com/
+- **#386 Tamarind Village** (清邁羅望鄉村酒店 (Tamarind Village)) — Chiang Mai | 2002 | https://www.tamarindvillage.com/
+- **#387 The Nai Harn Phuket** (普吉島奈涵酒店 (The Nai Harn Phuket)) — Phuket | 1986 | https://www.thenaiharn.com/
+- **#388 The Okura Prestige Bangkok** (曼谷大倉新頤酒店 (The Okura Prestige Bangkok)) — Bangkok | 2012 | https://www.okurabangkok.com/
+- **#389 The Pavilions, Phuket** (普吉島帕維林酒店 (The Pavilions, Phuket)) — Phuket | 2006 | https://www.pavilionshotels.com/phuket/
+- **#390 The Peninsula Bangkok** (曼谷半島酒店 (The Peninsula Bangkok)) — Bangkok | 1998 | https://www.peninsula.com/en/bangkok/
+- **#391 The Racha** (拉查島度假村 (The Racha)) — Phuket | 2004 | https://www.theracha.com/
+- **#392 The Retreat Koh Chang** (象島靜居飯店 (The Retreat Koh Chang)) — Koh Chang | 2024 | https://www.theretreatkohchang.com/
+- **#393 The Ritz-Carlton, Bangkok** (曼谷麗思卡爾頓酒店 (The Ritz-Carlton, Bangkok)) — Bangkok | 2024 | https://www.ritzcarlton.com/en/hotels/bkkrb-the-ritz-carlton-bangkok/overview/
+- **#394 The Slate** (普吉島斯萊特設計度假村 (The Slate)) — Phuket | 2007 | https://www.theslatephuket.com/
+- **#395 V Villas Hua Hin - MGallery** (華欣 V 別墅美憬閣精選酒店 (V Villas Hua Hin - MGallery)) — Hua Hin | 2008 | https://www.vvillashuahin.com/
+- **#396 Villa Mahabhirom** (清邁瑪哈比隆別墅酒店 (Villa Mahabhirom)) — Chiang Mai | 2016 | https://www.villamahabhirom.com/
+- **#397 Banyan Tree Phuket** (普吉島悅榕莊 (Banyan Tree Phuket)) — Phuket | 1994 | https://www.banyantree.com/thailand/phuket
+- **#398 Conrad Koh Samui** (蘇美島康萊德酒店 (Conrad Koh Samui)) — Koh Samui | 2011 | https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/
+- **#399 Four Seasons Tented Camp Golden Triangle** (清萊金三角四季帳篷營地 (Four Seasons Tented Camp Golden Triangle)) — Chiang Rai | 2006 | https://www.fourseasons.com/goldentriangle/
+- **#400 Siam Kempinski Hotel Bangkok** (曼谷暹羅凱賓斯基酒店 (Siam Kempinski Hotel Bangkok)) — Bangkok | 2010 | https://www.kempinski.com/en/siam-hotel
+- **#401 Sindhorn Kempinski Hotel Bangkok** (曼谷辛德霍恩凱賓斯基酒店 (Sindhorn Kempinski Hotel Bangkok)) — Bangkok | 2020 | https://www.kempinski.com/en/sindhorn-hotel
+- **#402 The Ritz-Carlton, Koh Samui** (蘇美島麗思卡爾頓酒店 (The Ritz-Carlton, Koh Samui)) — Koh Samui | 2017 | https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/
+- **#403 Vana Belle, a Luxury Collection Resort, Koh Samui** (蘇美島瓦納貝爾豪華精選度假酒店 (Vana Belle, a Luxury Collection Resort, Koh Samui)) — Koh Samui | 2013 | https://www.marriott.com/en-us/hotels/usmvl-vana-belle-a-luxury-collection-resort-koh-samui/overview/
+- **#404 Waldorf Astoria Bangkok** (曼谷華爾道夫酒店 (Waldorf Astoria Bangkok)) — Bangkok | 2018 | https://www.hilton.com/en/hotels/bkkwawa-waldorf-astoria-bangkok/
+
+## Singapore (23)
+
+- **#126 Raffles Hotel Singapore** (新加坡萊佛士酒店 (Raffles Hotel Singapore)) — Singapore | 1887 | https://www.raffles.com/singapore
+- **#127 Capella Singapore** (新加坡嘉佩樂酒店 (Capella Singapore)) — Singapore | 2008 | https://www.capellahotels.com/singapore
+- **#128 Four Seasons Hotel Singapore** (新加坡四季酒店 (Four Seasons Hotel Singapore)) — Singapore | 1991 | https://www.fourseasons.com/singapore
+- **#129 Mandarin Oriental, Singapore** (新加坡文華東方酒店 (Mandarin Oriental, Singapore)) — Singapore | 1987 | https://www.mandarinoriental.com/singapore
+- **#130 Marina Bay Sands** (濱海灣金沙酒店 (Marina Bay Sands)) — Singapore | 2010 | https://www.marinabaysands.com
+- **#131 The Ritz-Carlton, Millenia Singapore** (新加坡美年麗思卡爾頓酒店 (The Ritz-Carlton, Millenia Singapore)) — Singapore | 1987 | https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/overview/
+- **#132 St. Regis Singapore** (新加坡瑞吉酒店 (St. Regis Singapore)) — Singapore | 2008 | https://www.marriott.com/en-us/hotels/sinxr-the-st-regis-singapore/overview/
+- **#133 The Fullerton Hotel Singapore** (新加坡富麗敦酒店 (The Fullerton Hotel Singapore)) — Singapore | 2001 | https://www.fullertonhotels.com/fullerton-hotel-singapore
+- **#134 Artyzen Singapore** (新加坡雅辰酒店 (Artyzen Singapore)) — Singapore | 2020 | https://www.artyzen.com
+- **#135 Duxton Reserve** (新加坡達士敦傲途格精選酒店 (Duxton Reserve)) — Singapore | 2019 | https://www.marriott.com/en-us/hotels/sinad-duxton-reserve-singapore-autograph-collection/overview/
+- **#300 METT Singapore** (新加坡 METT 酒店 (METT Singapore)) — Singapore | 2025 | https://www.metthotelsandresorts.com/singapore/
+- **#301 PARKROYAL COLLECTION Pickering, Singapore** (新加坡皮克林賓樂雅臻選酒店 (PARKROYAL COLLECTION Pickering, Singapore)) — Singapore | 2013 | https://www.panpacific.com/en/hotels-and-resorts/pr-collection-pickering.html
+- **#302 Raffles Sentosa Singapore** (新加坡聖淘沙萊佛士酒店 (Raffles Sentosa Singapore)) — Singapore | 2025 | https://www.raffles.com/sentosa/
+- **#303 The Fullerton Bay Hotel Singapore** (新加坡富麗敦海灣酒店 (The Fullerton Bay Hotel Singapore)) — Singapore | 2010 | https://www.fullertonhotels.com/fullerton-bay-hotel-singapore
+- **#304 The Singapore EDITION** (新加坡艾迪遜酒店 (The Singapore EDITION)) — Singapore | 2023 | https://www.editionhotels.com/singapore/
+- **#305 COMO Metropolitan Singapore** (新加坡 COMO 大都會酒店 (COMO Metropolitan Singapore)) — Singapore | 2023 | https://www.comohotels.com/singapore/como-metropolitan-singapore
+- **#306 Conrad Singapore Marina Bay** (新加坡濱海灣康萊德酒店 (Conrad Singapore Marina Bay)) — Singapore | 1996 | https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/
+- **#307 InterContinental Singapore Robertson Quay** (新加坡羅伯遜碼頭洲際酒店 (InterContinental Singapore Robertson Quay)) — Singapore | 2017 | https://robertsonquay.intercontinental.com/
+- **#308 Mandai Rainforest Resort by Banyan Tree** (新加坡萬態雨林悅榕度假村 (Mandai Rainforest Resort by Banyan Tree)) — Singapore | 2025 | https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree
+- **#309 Mondrian Singapore Duxton** (新加坡達士敦蒙德里安酒店 (Mondrian Singapore Duxton)) — Singapore | 2023 | https://mondrianhotels.com/singapore-duxton/
+- **#310 Shangri-La Singapore** (新加坡香格里拉大酒店 (Shangri-La Singapore)) — Singapore | 1971 | https://www.shangri-la.com/singapore/shangrila/
+- **#311 The Capitol Kempinski Hotel Singapore** (新加坡首都凱賓斯基酒店 (The Capitol Kempinski Hotel Singapore)) — Singapore | 2018 | https://www.kempinski.com/en/the-capitol-singapore
+- **#312 The Laurus, a Luxury Collection Resort, Singapore** (新加坡聖淘沙名勝世界勞倫斯豪華精選度假酒店 (The Laurus, a Luxury Collection Resort, Singapore)) — Singapore | 2025 | https://www.marriott.com/en-us/hotels/sinsl-the-laurus-a-luxury-collection-resort-singapore/overview/
+
+## South Korea (19)
+
+- **#111 Signiel Seoul** (首爾喜格尼爾酒店 (Signiel Seoul)) — Seoul | 2017 | https://www.lottehotel.com/seoul-signiel/en.html
+- **#112 Four Seasons Hotel Seoul** (首爾四季酒店 (Four Seasons Hotel Seoul)) — Seoul | 2015 | https://www.fourseasons.com/seoul
+- **#113 Signiel Busan** (釜山喜格尼爾酒店 (Signiel Busan)) — Busan | 2020 | https://www.lottehotel.com/busan-signiel/en.html
+- **#114 Fairmont Ambassador Seoul** (首爾費爾蒙大使酒店 (Fairmont Ambassador Seoul)) — Seoul | 2020 | https://fairmont-seoul.com/
+- **#115 Josun Palace** (首爾朝鮮宮殿豪華精選酒店 (Josun Palace)) — Seoul | 2020 | https://www.marriott.com/en-us/hotels/sellc-josun-palace-a-luxury-collection-hotel-seoul-gangnam/overview/
+- **#116 JW Marriott Jeju Resort & Spa** (濟州JW萬豪度假酒店 (JW Marriott Jeju Resort & Spa)) — Jeju | 2020 | https://www.marriott.com/en-us/hotels/cjuju-jw-marriott-jeju-resort-and-spa/overview/
+- **#117 Art Paradiso at Paradise City** (百樂達斯城藝術天堂酒店 (Art Paradiso at Paradise City)) — Incheon | 2019 | https://www.p-city.com/
+- **#118 The Shilla Seoul** (首爾新羅酒店 (The Shilla Seoul)) — Seoul | 1975 | https://www.shillahotels.com/
+- **#120 Park Hyatt Seoul** (首爾柏悅酒店 (Park Hyatt Seoul)) — Seoul | 2005 | https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph
+- **#121 Lotte Hotel Seoul** (首爾樂天酒店 (Lotte Hotel Seoul)) — Seoul | 1963 | https://www.lottehotel.com/seoul
+- **#122 Grand Hyatt Seoul** (首爾君悅酒店 (Grand Hyatt Seoul)) — Seoul | 1978 | https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh
+- **#123 Andaz Seoul Gangnam** (首爾江南安達仕酒店 (Andaz Seoul Gangnam)) — Seoul | 2020 | https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam
+- **#124 Park Hyatt Busan** (釜山柏悅酒店 (Park Hyatt Busan)) — Busan | 2016 | https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan
+- **#125 The Plaza Hotel Seoul** (首爾廣場酒店 (The Plaza Hotel Seoul)) — Seoul | 1966 | https://www.marriott.com/en-us/hotels/selak-the-plaza-seoul-autograph-collection/overview/
+- **#313 YOUONEJAE** (柳源齋 (YOUONEJAE)) — Chungju | 2024 | https://www.youonejae.com/eng/main/_index.html
+- **#314 Conrad Seoul** (首爾康萊德酒店 (Conrad Seoul)) — Seoul | 2012 | https://www.hilton.com/en/hotels/selcici-conrad-seoul/
+- **#315 Grand InterContinental Seoul Parnas** (首爾帕納斯洲際大酒店 (Grand InterContinental Seoul Parnas)) — Seoul | 1988 | https://seoul.intercontinental.com/
+- **#316 Mondrian Seoul Itaewon** (首爾梨泰院蒙德里安酒店 (Mondrian Seoul Itaewon)) — Seoul | 2020 | https://mondrianhotels.com/seoul-itaewon/
+- **#317 Paradise Hotel Busan** (釜山百樂達斯酒店 (Paradise Hotel Busan)) — Busan | 1981 | https://www.busanparadisehotel.co.kr/front?language=EN
+
+## Indonesia (18)
+
+- **#149 Bulgari Resort Bali** (峇里島寶格麗度假村 (Bulgari Resort Bali)) — Uluwatu | 2016 | https://www.bulgarihotels.com/bali
+- **#150 Four Seasons Resort Bali at Sayan** (峇里島山妍四季度假酒店 (Four Seasons Resort Bali at Sayan)) — Ubud | 1998 | https://www.fourseasons.com/sayan
+- **#151 Four Seasons Resort Bali at Jimbaran Bay** (峇里島金巴蘭灣四季度假酒店 (Four Seasons Resort Bali at Jimbaran Bay)) — Jimbaran | 1993 | https://www.fourseasons.com/jimbaranbay
+- **#152 Capella Ubud** (烏布嘉佩樂度假村 (Capella Ubud)) — Ubud | 2019 | https://www.capellahotels.com/ubud
+- **#153 Amanjiwo** (安縵齊和 (Amanjiwo)) — Borobudur | 2000 | https://www.aman.com/resorts/amanjiwo
+- **#154 St. Regis Bali Resort** (峇里島瑞吉度假村 (St. Regis Bali Resort)) — Nusa Dua | 2000 | https://www.marriott.com/en-us/hotels/dpsxr-the-st-regis-bali-resort/overview/
+- **#155 The Apurva Kempinski Bali** (峇里島阿普爾瓦凱賓斯基酒店 (The Apurva Kempinski Bali)) — Nusa Dua | 2019 | https://www.kempinski.com/en/the-apurva-kempinski-bali
+- **#156 The Legian Bali** (峇里島勒吉安酒店 (The Legian Bali)) — Seminyak | 2010 | https://www.thelegianbali.com
+- **#157 Alila Ubud** (烏布阿麗拉酒店 (Alila Ubud)) — Ubud | 2010 | https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsau-alila-ubud
+- **#158 COMO Uma Canggu** (峇里島蒼古 COMO Uma 度假村 (COMO Uma Canggu)) — Canggu | 2019 | https://www.comohotels.com/umacanggu
+- **#159 W Bali - Seminyak** (峇里島水明漾 W 酒店 (W Bali - Seminyak)) — Seminyak | 2009 | https://www.marriott.com/hotels/travel/dpswi-w-bali
+- **#160 The Ritz-Carlton Bali** (峇里島麗思卡爾頓酒店 (The Ritz-Carlton Bali)) — Nusa Dua | 2008 | https://www.ritzcarlton.com/en/hotels/bali
+- **#193 Amanwana** (安縵瓦納 (Amanwana)) — Sumbawa | 1990 | https://www.aman.com/resorts/amanwana
+- **#194 Alila Manggis** (曼吉斯阿麗拉酒店 (Alila Manggis)) — Manggis | 2010 | https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsak-alila-manggis
+- **#195 Sofitel Bali Nusa Dua Beach Resort** (峇里島努沙杜瓦海灘索菲特度假村 (Sofitel Bali Nusa Dua Beach Resort)) — Nusa Dua | 2008 | https://all.accor.com/hotel/9078/index.en.shtml
+- **#196 The Mulia Bali** (峇里島穆麗雅度假村 (The Mulia Bali)) — Nusa Dua | 2015 | https://www.themulia.com
+- **#204 Hoshinoya Bali** (虹夕諾雅 峇里島 (Hoshinoya Bali)) — Ubud | 2024 | https://hoshinoresorts.com/en/hotels/hoshinoyabali/
+- **#215 Six Senses Uluwatu, Bali** (峇里島烏魯瓦圖六善酒店 (Six Senses Uluwatu, Bali)) — Uluwatu | 2024 | https://www.sixsenses.com/bali
+
+## Taiwan (16)
+
+- **#174 The Grand Hotel** (圓山大飯店 (The Grand Hotel)) — Taipei |  | https://www.grand-hotel.org/
+- **#176 W Taipei** (台北W飯店 (W Taipei)) — Taipei |  | https://www.marriott.com/en-us/hotels/tpewh-w-taipei/overview/
+- **#177 Grand Hyatt Taipei** (台北君悅酒店 (Grand Hyatt Taipei)) — Taipei |  | https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh
+- **#203 Hoshinoya Guguan** (虹夕諾雅 谷關 (Hoshinoya Guguan)) — Taichung | 2019 | https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/
+- **#230 Capella Taipei** (台北嘉佩樂酒店 (Capella Taipei)) — Taipei | 2025 | https://www.capellahotels.com/taipei
+- **#344 InterContinental Kaohsiung** (高雄洲際酒店 (InterContinental Kaohsiung)) — Kaohsiung | 2021 | https://ickaohsiung.com/en/
+- **#345 Kimpton Da An Taipei** (金普頓大安酒店 (Kimpton Da An Taipei)) — Taipei | 2019 | https://www.ihg.com/kimptonhotels/hotels/us/en/taipei/tpeka/hoteldetail
+- **#346 Mandarin Oriental, Taipei** (台北文華東方酒店 (Mandarin Oriental, Taipei)) — Taipei | 2014 | https://www.mandarinoriental.com/en/taipei/songshan
+- **#347 The Lalu, Sun Moon Lake** (日月潭涵碧樓 (The Lalu, Sun Moon Lake)) — Nantou | 2002 | https://www.thelalu.com.tw/en/
+- **#348 The One Nanyuan** (The One 南園人文客棧 (The One Nanyuan)) — Hsinchu | 2008 | https://nanyuan.theonestyle.com/
+- **#349 Villa 32** (三二行館 (Villa 32)) — Taipei | 2004 | https://www.villa32.com/en/
+- **#350 Gloria Manor** (華泰瑞苑 (Gloria Manor)) — Pingtung | 2012 | https://www.gloriamanor.com/en/
+- **#351 Hotel Proverbs Taipei** (賦樂旅居 (Hotel Proverbs Taipei)) — Taipei | 2015 | https://www.hotel-proverbs.com/en/
+- **#352 Regent Taipei** (台北晶華酒店 (Regent Taipei)) — Taipei | 1990 | https://www.regenttaiwan.com/
+- **#353 Shangri-La Far Eastern, Taipei** (台北遠東香格里拉 (Shangri-La Far Eastern, Taipei)) — Taipei | 1994 | https://www.shangri-la.com/taipei/fareasternplazashangrila/
+- **#354 THE AMNIS, a Luxury Collection Hotel, Kaohsiung** (高雄然一酒店 (THE AMNIS, a Luxury Collection Hotel, Kaohsiung)) — Kaohsiung | 2025 | https://www.theamnistlc.com/en
+
+## Malaysia (15)
+
+- **#167 The Datai Langkawi** (蘭卡威達泰度假村 (The Datai Langkawi)) — Langkawi | 1993 | https://www.thedatai.com/
+- **#168 Four Seasons Hotel Kuala Lumpur** (吉隆坡四季酒店 (Four Seasons Hotel Kuala Lumpur)) — Kuala Lumpur | 2021 | https://www.fourseasons.com/kualalumpur/
+- **#169 The St. Regis Kuala Lumpur** (吉隆坡瑞吉酒店 (The St. Regis Kuala Lumpur)) — Kuala Lumpur | 2016 | https://www.marriott.com/en-us/hotels/kulxr-the-st-regis-kuala-lumpur/overview/
+- **#170 W Kuala Lumpur** (吉隆坡 W 酒店 (W Kuala Lumpur)) — Kuala Lumpur | 2010 | https://www.marriott.com/hotels/travel/kulwi-w-kuala-lumpur
+- **#192 JW Marriott Kuala Lumpur** (吉隆坡 JW 萬豪酒店 (JW Marriott Kuala Lumpur)) — Kuala Lumpur | 2000 | https://www.marriott.com/en-us/hotels/kuldt-jw-marriott-hotel-kuala-lumpur/overview/
+- **#290 Four Seasons Resort Langkawi** (蘭卡威四季酒店 (Four Seasons Resort Langkawi)) — Langkawi | 2005 | https://www.fourseasons.com/langkawi/
+- **#291 Cheong Fatt Tze - The Qing Suites** (張弼士故居藍屋清套房 (Cheong Fatt Tze - The Qing Suites)) — George Town, Penang | 2025 | https://www.cheongfatttzemansion.com/the-qing-suites/
+- **#292 Else Kuala Lumpur** (吉隆坡 Else 精品酒店 (Else Kuala Lumpur)) — Kuala Lumpur | 2022 | https://www.elseretreats.com/
+- **#293 Mandarin Oriental, Desaru Coast** (迪沙魯海岸文華東方酒店 (Mandarin Oriental, Desaru Coast)) — Desaru Coast, Johor | 2026 | https://www.mandarinoriental.com/en/desaru-coast/kota-tinggi
+- **#294 Park Hyatt Kuala Lumpur** (吉隆坡柏悅酒店 (Park Hyatt Kuala Lumpur)) — Kuala Lumpur | 2025 | https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur
+- **#295 Soori Penang** (檳城 Soori 精品酒店 (Soori Penang)) — George Town, Penang | 2026 | https://sooripenang.com/
+- **#296 The RuMa Hotel and Residences** (吉隆坡如瑪酒店及服務式公寓 (The RuMa Hotel and Residences)) — Kuala Lumpur | 2018 | https://theruma.com/
+- **#297 Anantara Desaru Coast Resort & Villas** (迪沙魯海岸安納塔拉度假村 (Anantara Desaru Coast Resort & Villas)) — Desaru Coast, Johor | 2019 | https://www.anantara.com/en/desaru-coast
+- **#298 The St. Regis Langkawi** (蘭卡威瑞吉酒店 (The St. Regis Langkawi)) — Langkawi | 2016 | https://www.marriott.com/en-us/hotels/lgkxr-the-st-regis-langkawi/overview/
+- **#299 Waldorf Astoria Kuala Lumpur** (吉隆坡華爾道夫酒店 (Waldorf Astoria Kuala Lumpur)) — Kuala Lumpur | 2026 | https://www.hilton.com/en/hotels/kulwawa-waldorf-astoria-kuala-lumpur/
+
+## Vietnam (10)
+
+- **#161 Amanoi** (安縵諾怡 (Amanoi)) — Vinh Hy Bay | 2013 | https://www.aman.com/resorts/amanoi
+- **#162 Four Seasons Resort The Nam Hai, Hoi An** (會安南海四季酒店 (Four Seasons Resort The Nam Hai, Hoi An)) — Hoi An | 2006 | https://www.fourseasons.com/hoian/
+- **#163 Danang Marriott Resort & Spa** (峴港萬豪度假酒店及水療中心 (Danang Marriott Resort & Spa)) — Da Nang | 2010 | https://www.marriott.com/en-us/hotels/dadmr-danang-marriott-resort-and-spa/overview/
+- **#164 Park Hyatt Saigon** (西貢柏悅酒店 (Park Hyatt Saigon)) — Ho Chi Minh City | 2002 | https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg
+- **#165 InterContinental Grand Ho Tram** (胡川大洲際酒店 (InterContinental Grand Ho Tram)) — Ba Ria | 2020 | https://thegrandhotram.com/
+- **#166 InterContinental Saigon** (西貢洲際酒店 (InterContinental Saigon)) — Ho Chi Minh City | 2015 | https://www.icsaigon.com/
+- **#182 Capella Hanoi** (河內嘉佩樂酒店 (Capella Hanoi)) — Hanoi | 2020 | https://www.capellahotels.com/hanoi
+- **#183 Sofitel Legend Metropole Hanoi** (河內索菲特傳奇大都市酒店 (Sofitel Legend Metropole Hanoi)) — Hanoi | 1901 | https://www.sofitel-legend-metropole-hanoi.com/
+- **#213 Six Senses Con Dao** (崑崙島六善酒店 (Six Senses Con Dao)) — Con Dao | 2024 | https://www.sixsenses.com/condao
+- **#214 Six Senses Ninh Van Bay** (寧雲灣六善酒店 (Six Senses Ninh Van Bay)) — Ninh Van Bay | 2005 | https://www.sixsenses.com/ninhvanbay
+
+## Philippines (9)
+
+- **#171 Shangri-La at the Fort** (馬尼拉堡香格里拉大酒店 (Shangri-La at the Fort)) — Manila | 2013 | https://www.shangri-la.com/manila
+- **#172 The Peninsula Manila** (馬尼拉半島酒店 (The Peninsula Manila)) — Manila | 1976 | https://www.peninsula.com/manila
+- **#173 Pangulasian Island Resort** (愛妮島潘古拉西安島度假村 (Pangulasian Island Resort)) — El Nido | 2014 | https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido
+- **#184 El Nido Resorts Lagen Island** (愛妮島拉根島度假村 (El Nido Resorts Lagen Island)) — El Nido | 2010 | https://ayalalandhospitality.com/en/el-nido
+- **#185 Raffles Makati** (馬卡蒂萊佛士酒店 (Raffles Makati)) — Manila | 2014 | https://www.raffles.com/makati
+- **#186 NUSTAR Hotel Cebu** (宿霧 NUSTAR 酒店 (NUSTAR Hotel Cebu)) — Cebu City | 2020 | https://nustar.ph/
+- **#187 Hotel Okura Manila at Newport World Resorts** (馬尼拉大倉酒店 (Hotel Okura Manila at Newport World Resorts)) — Manila | 2020 | https://www.hotelokuramanila.com/
+- **#188 Manami Resort** (錫帕萊馬納米度假村 (Manami Resort)) — Sipalay City | 2020 | https://www.manamiresort.com
+- **#189 Shangri-La Mactan** (宿霧麥克坦香格里拉度假酒店 (Shangri-La Mactan)) — Cebu | 1994 | https://www.shangri-la.com/mactan
+
+## Cambodia (4)
+
+- **#178 Amansara** (安縵薩拉 (Amansara)) — Siem Reap | 2002 | https://www.aman.com/resorts/amansara
+- **#179 Raffles Hotel Le Royal** (金邊皇家萊佛士酒店 (Raffles Hotel Le Royal)) — Phnom Penh | 1929 | https://www.raffles.com/phnom-penh
+- **#190 Park Hyatt Siem Reap** (暹粒柏悅酒店 (Park Hyatt Siem Reap)) — Siem Reap | 2016 | https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap
+- **#216 Six Senses Krabey Island** (柬埔寨克拉貝島六善酒店 (Six Senses Krabey Island)) — Koh Rong | 2022 | https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/cambodia/krabey-island/
+
+## Laos (1)
+
+- **#180 Amantaka** (安縵塔迦 (Amantaka)) — Luang Prabang | 2010 | https://www.aman.com/resorts/amantaka
+
+## Bhutan (1)
+
+- **#217 Six Senses Bhutan** (不丹六善酒店 (Six Senses Bhutan)) — Paro | 2023 | https://www.sixsenses.com/bhutan
+

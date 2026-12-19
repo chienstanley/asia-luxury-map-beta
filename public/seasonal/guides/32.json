@@ -1,0 +1,554 @@
+{
+  "hotelId": 32,
+  "hotelName": "Six Senses Kyoto",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Set in historic Higashiyama across from Myoho-in Temple and steps from the Kyoto National Museum, Six Senses Kyoto blends Heian-period folklore with Japan's 24 micro-seasons (sekki) and serious holistic wellness. Its central courtyard, Watsu pool, and bathhouse shine year-round, with spring blossoms and autumn maples marking peak cultural vibrancy.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp winter days (1–9°C) with low rainfall pair quiet Higashiyama temples with deeply restorative spa and bathhouse rituals.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Following New Year's Hatsumode visits to neighboring Toyokuni Shrine (January 1–3), Sekki restaurant celebrates the Shokan and Daikan (coldest) micro-seasons with warming broths, root vegetables, and fermented Kyoto ingredients. The Kyoto National Museum sits just a 3-minute walk away.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 3 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Watsu Aquatic Bodywork & Japanese Bathhouse Circuit",
+          "scope": "on-property",
+          "detail": "Escape winter chill inside Kyoto's only dedicated Watsu pool, followed by hot mineral baths and saunas."
+        },
+        {
+          "title": "Sekki Winter Micro-Season Tasting Dinner",
+          "scope": "on-property",
+          "detail": "Experience hyper-seasonal, zero-waste Kyoto gastronomy rooted in Japan's traditional winter calendar."
+        },
+        {
+          "title": "Morning Visit to Sanjusangendo Hall",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes to admire 1,001 golden Kannon statues in hushed off-season stillness."
+        }
+      ],
+      "insiderTip": "Request a Courtyard Suite or Premier Garden Room for serene views of the central moss-and-maple sanctuary rather than street-facing rooms."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, mostly dry weather (1–10°C) makes February ideal for indoor biohacking, Alchemy Bar workshops, and uncrowded museums.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "wellness-retreat",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Risshun (the first micro-season of spring) arrives in early February alongside Setsubun rituals at neighboring temples. Quiet winter afternoons invite hands-on herbal blending at the Alchemy Bar and sustainability crafts at the Earth Lab, plus effortless access to the Kyoto National Museum.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum, 3 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Alchemy Bar Botanical & Herbal Blending Workshop",
+          "scope": "on-property",
+          "detail": "Craft bespoke bath salts and winter body scrubs using local Kyoto herbs, yuzu, and camellia oil."
+        },
+        {
+          "title": "Six Senses Biohacking & Sleep Recovery Session",
+          "scope": "on-property",
+          "detail": "Recharge from winter travel fatigue with compression boots, red-light therapy, and guided breathwork."
+        },
+        {
+          "title": "Afternoon at Kyoto National Museum",
+          "scope": "nearby-cultural",
+          "detail": "Stroll three minutes across the street to explore imperial treasures without peak-season queues."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary daily wellness schedule—including sound healing and morning yoga—which is much easier to book on short notice in February."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild, lengthening days (4–14°C) with moderate rain bring early cherry blossoms to Higashiyama and vibrant spring micro-season menus.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "As Shunbun (the spring equinox) arrives, early weeping cherry trees open across Higashiyama and along the nearby Kamo River. Sekki's kitchen shifts to spring bamboo shoots, wild herbs, and tender greens, while Nine Tails cocktail bar pours botanical spring elixirs.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Early-Morning Walk to Kiyomizu-dera",
+          "scope": "nearby-cultural",
+          "detail": "Walk 15 minutes uphill through quiet residential Higashiyama lanes as spring blossoms begin to open."
+        },
+        {
+          "title": "Earth Lab Zero-Waste Craft & Tea Session",
+          "scope": "on-property",
+          "detail": "Discover Kyoto's circular traditions through hands-on workshops using upcycled local materials."
+        },
+        {
+          "title": "Botanical Cocktails at Nine Tails",
+          "scope": "on-property",
+          "detail": "Unwind after temple walks in the speakeasy-style bar featuring house-fermented shrubs and Japanese spirits."
+        }
+      ],
+      "insiderTip": "Book spa treatments and Sekki dinner reservations at least 4 to 6 weeks ahead for late March, as spring occupancy ramps up sharply."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather delivers peak cherry blossoms across Higashiyama while the hotel's courtyard provides a calm oasis.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Early April bathes nearby Kiyomizu-dera, Chishaku-in, and the Kamo River banks in full-bloom sakura. Guests can step out for Gion's Miyako Odori spring dances and return to the tranquil central courtyard, where Heian-inspired stonework and seasonal blooms create an intimate sanctuary.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition, 3 minutes on foot."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Stroll at Chishaku-in & Toyokuni Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Explore serene neighboring temple grounds minutes from the lobby before midday tour buses arrive."
+        },
+        {
+          "title": "Spring Sekki Tasting & Biodynamic Wine Pairing",
+          "scope": "on-property",
+          "detail": "Celebrate Kyoto's spring harvest with hyper-local produce and natural wines at Sekki."
+        },
+        {
+          "title": "Private Concierge-Arranged Zen Meditation",
+          "scope": "concierge-access",
+          "detail": "Step away from peak blossom crowds for a private mindfulness session at a neighboring Higashiyama sub-temple."
+        }
+      ],
+      "insiderTip": "Six Senses Kyoto's southern Higashiyama location lets you walk to Kiyomizu-dera and Sanjusangendo while avoiding the heaviest Ninenzaka gridlock right outside your door."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days with lush green gardens shine once Golden Week crowds dissipate after May 5.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wellness-retreat",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May turns neighboring Chishaku-in's famous azalea and maple garden vibrant green. Café Sekki's fresh pastries and kombucha pair well with warm afternoon courtyard lounging, while Kamogawa River's noryo-yuka dining decks open ten minutes west.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum, 3 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Azalea Garden Stroll at Chishaku-in Temple",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes south in mid-May to see blooming satsuki azaleas framed by historic Edo-period sliding-screen paintings."
+        },
+        {
+          "title": "Sound Healing & Aerial Yoga in the Wellness Studio",
+          "scope": "on-property",
+          "detail": "Reset body and mind with guided sound baths in the serene underground spa sanctuary."
+        },
+        {
+          "title": "Riverside Dinner Along the Kamogawa",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes west at dusk to dine on open-air riverside platforms as cool evening air settles."
+        }
+      ],
+      "insiderTip": "Target mid-to-late May (after May 6) for ideal walking weather, blooming azaleas next door, and calmer spa availability."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu monsoon rain makes Six Senses Kyoto's expansive indoor spa and museum proximity shine.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Steady June rains turn the central courtyard's moss and stepping stones luminous green. With the indoor swimming pool, Watsu pool, bathhouses, and Kyoto National Museum steps away, rainy afternoons become a highlight rather than a setback.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum, 3 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Half-Day Holistic Spa & Indoor Pool Retreat",
+          "scope": "on-property",
+          "detail": "Spend rainy afternoons alternating between the heated indoor pool, sauna, cold plunge, and bespoke bodywork."
+        },
+        {
+          "title": "Rainy-Day Art Immersion at Kyoto National Museum",
+          "scope": "nearby-cultural",
+          "detail": "Dash three minutes across the street to explore Kano School masterpieces without getting soaked."
+        },
+        {
+          "title": "Herbal Tea & Fermented Bites at Café Sekki",
+          "scope": "on-property",
+          "detail": "Watch rain ripple across the central courtyard garden over house-brewed botanical infusions."
+        }
+      ],
+      "insiderTip": "June is one of the smartest months for a wellness-focused stay here: room rates dip while the indoor spa and museum access remain effortless."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Sweltering heat (24–31°C), thick humidity, and intense Gion Matsuri crowds make daytime touring draining.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "Gion Matsuri fills central Kyoto with towering floats and lantern-lit street evenings (July 14–17 and 21–24), a 15-minute walk north. At Six Senses Kyoto, cooling summer micro-season menus feature chilled Kyoto vegetables, pike conger (hamo), and refreshing house kombuchas.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum, 3 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Contrast Therapy: Sauna & Cold Plunge",
+          "scope": "on-property",
+          "detail": "Cool down from Kyoto's 31°C humidity inside the underground bathhouse and chilled plunge pool."
+        },
+        {
+          "title": "Evening Gion Matsuri Yoiyama Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Head north after sunset on July 14–16 to experience festival lanterns and traditional hayashi music."
+        },
+        {
+          "title": "Chilled Botanical Cocktails at Nine Tails",
+          "scope": "on-property",
+          "detail": "Retreat to the dimly lit bar for refreshing shiso, yuzu, and cucumber-infused summer drinks."
+        }
+      ],
+      "insiderTip": "Schedule outdoor temple visits for 7:00 AM, then spend noon to 5:00 PM rotating between the indoor pool, spa, and Kyoto National Museum."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25–33°C), stifling humidity, and occasional typhoon squalls make outdoor sightseeing exhausting.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Gozan Okuribi mountain bonfires illuminate the surrounding hills for Obon. Nearby Rokudo Chinno-ji Temple hosts the atmospheric Rokudo Mairi bell-ringing ritual (August 7–10) welcoming ancestral spirits.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Rokudo Mairi Ancestral Bell Ritual",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north in early August to ring the famous spirit-welcoming bell at Rokudo Chinno-ji Temple."
+        },
+        {
+          "title": "Watsu Floating Meditation",
+          "scope": "on-property",
+          "detail": "Escape August's oppressive heat with weightless aquatic therapy in the climate-controlled spa."
+        },
+        {
+          "title": "Kibune Kawadoko Mountain Dining Excursion",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car north to dine over cool mountain streams."
+        }
+      ],
+      "insiderTip": "Use the hotel's complimentary sleep-enhancement amenities and circadian lighting to recover from summer heat fatigue."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, gradually moderating 20–28°C days carry early-month typhoon rain risk, but late September offers calm shoulder value.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Shubun (the autumn equinox) marks Sekki's transition to early autumn harvests including sweet figs, chestnuts, and matsutake mushrooms. Thinner crowds make walking to Kiyomizu-dera and Gion far more relaxed than in October.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Equinox Menu at Sekki",
+          "scope": "on-property",
+          "detail": "Taste Kyoto's early autumn transition through hyper-seasonal vegetables, mushrooms, and fermented glazes."
+        },
+        {
+          "title": "Private Kyoto Craft Workshop via Concierge",
+          "scope": "concierge-access",
+          "detail": "Spend a rainy afternoon visiting a local Higashiyama ceramicist or incense maker."
+        },
+        {
+          "title": "Late-Afternoon Walk to Kennin-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Stroll 12 minutes north in cooler late-September air to admire Zen gardens without peak crowds."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier restaurant bookings, and softer rates before autumn foliage surges."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal walking conditions across Higashiyama and major autumn festivals.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Crisp October mornings invite walks through neighboring Toyokuni Shrine and uphill to Kiyomizu-dera, while the Kyoto National Museum opens its blockbuster autumn samurai exhibition three minutes away. Kyoto's Jidai Matsuri parade unfolds on October 22.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum, 3 minutes away."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Kyoto National Museum Autumn Special Exhibition",
+          "scope": "nearby-cultural",
+          "detail": "Walk three minutes at opening time to view centuries of Shimadzu clan armor and artworks."
+        },
+        {
+          "title": "Autumn Micro-Season Dinner at Sekki",
+          "scope": "on-property",
+          "detail": "Savor peak matsutake mushrooms, Tamba chestnuts, and roasted autumn roots paired with Japanese sake."
+        },
+        {
+          "title": "Guided Higashiyama Backstreet Morning Walk",
+          "scope": "concierge-access",
+          "detail": "Explore hidden neighborhood shrines and pottery lanes in crisp 18°C sunshine."
+        }
+      ],
+      "insiderTip": "Book Six Senses Kyoto's signature spa rituals and Sekki dinner seating well in advance for October weekends."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days and peak crimson maples at nearby Tofuku-ji and Kiyomizu-dera make November unforgettable despite peak crowds.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "Mid-to-late November turns southern Higashiyama—including Tofuku-ji Temple's famous Tsutenkyo Bridge (10 minutes south) and Kiyomizu-dera's hillside—into a sea of scarlet maples. The hotel's central courtyard maples glow crimson right outside Sekki's floor-to-ceiling windows.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum, 3 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Excursion to Tofuku-ji Temple Maples",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at Kyoto's most famous maple valley 10 minutes south at 8:00 AM before peak-season queues build."
+        },
+        {
+          "title": "Evening Bathhouse Soak After Temple Illuminations",
+          "scope": "on-property",
+          "detail": "Warm up in the hot mineral baths and steam room after crisp evenings exploring illuminated Higashiyama temples."
+        },
+        {
+          "title": "Courtyard Autumn Afternoon Tea at Café Sekki",
+          "scope": "on-property",
+          "detail": "Admire the hotel's own glowing maple trees over seasonal chestnut and persimmon sweets."
+        }
+      ],
+      "insiderTip": "Book 6 months ahead for mid-November and use the hotel's southern Higashiyama location to reach Tofuku-ji and Kiyomizu-dera at dawn before tour buses arrive."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs lingering early-December maples with quiet wellness retreats and festive Kyoto traditions.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wellness-retreat",
+        "festivals"
+      ],
+      "seasonalHighlights": "Late maples linger at Chishaku-in and Tofuku-ji in early December before winter stillness arrives. Toji (the winter solstice, around December 21) inspires traditional yuzu-infused hot baths and warming Sekki menus, culminating in December 31 temple bell-ringing.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum, 3 minutes on foot."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Solstice Yuzu Bathhouse Ritual",
+          "scope": "on-property",
+          "detail": "Celebrate Japan's Toji tradition with aromatic citrus-scented soaking and winter spa treatments."
+        },
+        {
+          "title": "Festive Micro-Season Dinner at Sekki",
+          "scope": "on-property",
+          "detail": "Savor winter Kyoto seafood, root vegetables, and celebratory biodynamic champagnes."
+        },
+        {
+          "title": "Joya no Kane New Year's Eve Bell Ringing",
+          "scope": "nearby-cultural",
+          "detail": "Walk to nearby Higashiyama temples on December 31 to hear 108 resonant bell strikes welcoming the New Year."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) offers a serene, lower-crowd window to enjoy the full wellness program before New Year's holiday rates spike."
+    }
+  }
+}

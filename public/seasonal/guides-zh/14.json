@@ -1,0 +1,500 @@
+{
+  "hotelId": 14,
+  "hotelName": "東京大倉飯店 (The Okura Tokyo)",
+  "city": "東京",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "橫跨洋溢檜木香氣的 Heritage Wing 與41層樓 Prestige Tower，榮獲富比士五星殊榮的東京大倉飯店（The Okura Tokyo）將谷口吉生重現的現代主義大廳與館內大倉集古館（Okura Museum of Art），與山里（Yamazato）、Nouvelle Epoque、山茶花（Sazanka）與蘭酒吧（Orchid Bar）相結合；綠意庭園在春櫻與秋楓時最盛，乾燥冬日則可享清晰天際線與新年文化活動。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日帶來41樓清晰天際線、新年傳統藝文活動與大倉集古館特展，假期後人潮亦較平穩。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "art-design",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "乾燥冬日空氣讓41樓視野清晰，一月初館內舉行箏曲、獅子舞、書初與新年遊戲室等傳統活動，大倉集古館亦於2027年1月1日至3月22日推出「New Year's Traditions」特展，山里則呈獻冬日懷石與茶室茶道。",
+      "oneTimeEvents": [
+        {
+          "title": "New Year's Traditions: Performing Arts and Art of Year-End and New Year's Celebrations",
+          "startDate": "2027-01-01",
+          "endDate": "2027-03-22",
+          "note": "於館內大倉集古館（Okura Shukokan）舉行的歲末年初傳統藝文特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "蘭酒吧三點式硬搖調酒",
+          "scope": "on-property",
+          "detail": "於大倉歷史主酒吧中，品嚐招牌調酒或單杯香檳。"
+        },
+        {
+          "title": "大倉集古館冬日特展",
+          "scope": "on-property",
+          "detail": "走過中庭即可造訪日本歷史悠久的私立美術館，欣賞國寶與傳統文物。"
+        },
+        {
+          "title": "山茶花 41 樓鐵板燒",
+          "scope": "on-property",
+          "detail": "於清爽冬日天際線與東京鐵塔景致相伴下，欣賞主廚現煎和牛。"
+        }
+      ],
+      "insiderTip": "若偏好低樓層住宅感靜謐氛圍，可留意 Heritage Wing 客房，每間皆配有私人蒸氣桑拿並可便捷前往 Heritage Garden。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容住宿、大倉集古館新年特展、27樓泳池與 Nouvelle Epoque 法日料理。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nouvelle Epoque 主廚餐桌呈獻結合日本風土的晚冬法式料理，Orchid 餐廳亦供應浸泡24小時的經典法式吐司早餐，大倉集古館則持續展出新年傳統特展。",
+      "oneTimeEvents": [
+        {
+          "title": "New Year's Traditions: Performing Arts and Art of Year-End and New Year's Celebrations",
+          "startDate": "2027-01-01",
+          "endDate": "2027-03-22",
+          "note": "於館內大倉集古館舉行的歲末年初傳統藝文特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Orchid 招牌法式吐司早餐",
+          "scope": "on-property",
+          "detail": "於明亮木質空間中，享用大倉知名法式吐司。"
+        },
+        {
+          "title": "Okura Fitness & Spa 25 公尺泳池與護理",
+          "scope": "on-property",
+          "detail": "於27樓暢遊後，體驗日法融合水療療程。"
+        }
+      ],
+      "insiderTip": "二月山里壽司與割烹吧台席位預約相對較彈性。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓鄰近方舟之丘櫻坂與館內庭園於三月下旬迎來櫻花，41樓 Starlight 亦適合暮色小酌。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬步行約3分鐘外的方舟之丘櫻坂與 Heritage Garden 櫻花綻放，山里亦加入春筍與春旬真鯛。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約10分鐘車程的國立新美術館舉行的維多利亞與艾伯特博物館特展。"
+        },
+        {
+          "title": "New Year's Traditions: Performing Arts and Art of Year-End and New Year's Celebrations",
+          "startDate": "2027-01-01",
+          "endDate": "2027-03-22",
+          "note": "於館內大倉集古館舉行的特展最後幾週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "方舟之丘櫻坂與大倉庭園散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約3分鐘即可抵達，漫步於虎之門與六本木間的櫻花林蔭下。"
+        },
+        {
+          "title": "Starlight 41 樓暮色調酒",
+          "scope": "on-property",
+          "detail": "於 Prestige Tower 頂樓酒廊，俯瞰春意天際線享用調酒。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，若想享有37樓俱樂部酒廊禮遇可留意 Prestige Tower 俱樂部客房。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來港區櫻花盛景，並可於山里茶室與庭園景觀中享用春旬料理。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬庭園與鄰近芝公園櫻花盛開，山里專用茶室亦推出春旬抹茶體驗。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山里春季懷石與茶道體驗",
+          "scope": "on-property",
+          "detail": "俯瞰石水庭園，品味當令日式料理與茶道。"
+        },
+        {
+          "title": "麻布台之丘與數位藝術散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約7分鐘，走訪春日綠意園區與數位藝術展館。"
+        }
+      ],
+      "insiderTip": "四月 Nouvelle Epoque 與山茶花座位熱門，建議提前數週預約。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後展現庭園新綠與 Orchid 戶外露台舒適氛圍。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月新綠環繞 Orchid 戶外露台與 Heritage Wing 水盤，適合戶外午餐與六本木看展。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "距此約10分鐘車程外的六本木森美術館2027年度重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Orchid 露台戶外午餐",
+          "scope": "on-property",
+          "detail": "於約22°C五月陽光下，伴隨綠意享用戶外餐點。"
+        },
+        {
+          "title": "桃花林 (Toh-Ka-Lin) 經典粵菜",
+          "scope": "on-property",
+          "detail": "品味招牌北京烤鴨與季節點心。"
+        }
+      ],
+      "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的大廳與水療時段。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響庭園散步，但館內大倉集古館與七間餐飲空間讓雨天行程豐富。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "雨滴落入 Heritage Wing 石水盤與竹林，館內大倉集古館與餐飲空間則免去外出淋雨。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的雨日藝文行程亮點。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "大倉集古館與大廳建築導覽",
+          "scope": "on-property",
+          "detail": "欣賞谷口吉生設計的大倉燈籠與漆器工藝，並參觀館內特展。"
+        },
+        {
+          "title": "27 樓水療與乾式桑拿雨日靜休",
+          "scope": "on-property",
+          "detail": "六月雨天於室內泳池與水療中心放鬆。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，適合在 Heritage Wing 享受安靜的平季氛圍。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣餐飲、室內美術館與蘭酒吧晚間小酌。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "山里呈獻香魚與星鰻等冰涼夏旬懷石，桃花林亦推出夏季冷麵與清涼菜色。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於森美術館舉行的冷氣當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山里清涼夏季懷石",
+          "scope": "on-property",
+          "detail": "於沉靜日式空間中，搭配冰涼清酒品味夏旬河鮮與高湯。"
+        },
+        {
+          "title": "蘭酒吧晚間調酒",
+          "scope": "on-property",
+          "detail": "於深色木質酒吧中品嚐濃縮咖啡馬丁尼或冰鎮日本威士忌。"
+        }
+      ],
+      "insiderTip": "七月正午虎之門山坡較熱，可自 Heritage 或 Prestige 門廳搭乘計程車。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，但八月中旬盂蘭盆節期間周邊使館與商辦區較為安靜。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊人潮較少，25公尺室內泳池與37樓俱樂部酒廊氛圍從容。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "白桌布房內餐飲靜休",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於房內享用經典客房餐飲。"
+        },
+        {
+          "title": "27 樓室內泳池與熱浴設施",
+          "scope": "on-property",
+          "detail": "於室內泳池暢遊，眺望夏日東京天際線。"
+        }
+      ],
+      "insiderTip": "若偏好較寬敞的雙面採光與起居空間，可留意 Prestige Tower 轉角客房。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，天候較多變，但初秋菜色與鄰近特展陸續登場。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "山里與 Nouvelle Epoque 逐步加入初秋菇蕈、栗子與沿岸魚鮮，距此約10分鐘車程外的國立新美術館亦推出歐洲名畫展。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約10分鐘車程的國立新美術館舉行的歐洲古典名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約10分鐘即可參觀。"
+        },
+        {
+          "title": "Nouvelle Epoque 初秋法式晚宴",
+          "scope": "on-property",
+          "detail": "品味融合法式技藝與初秋日本食材的套餐。"
+        }
+      ],
+      "insiderTip": "九月雨天可就近於館內大倉集古館安排藝文行程。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓走訪虎之門、麻布台之丘與館內庭園十分自在，秋旬料理亦處於美味期。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C秋陽照亮 Heritage Wing 現代主義立面與石庭，山里亦迎來松茸旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山里秋季松茸懷石",
+          "scope": "on-property",
+          "detail": "俯瞰靜謐庭園，品味香氣松茸高湯與秋旬菜色。"
+        },
+        {
+          "title": "愛宕神社與虎之門建築散步",
+          "scope": "nearby-cultural",
+          "detail": "步行約8分鐘，於十月陽光下走訪山丘神社。"
+        }
+      ],
+      "insiderTip": "十月為外交與休閒旅遊旺季，建議提前3至4個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日讓庭園與鄰近芝公園染上紅楓，並可眺望冬意漸濃的富士山。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月館內庭園與鄰近芝公園楓葉轉紅，六本木亦於月中旬起陸續點亮冬日燈飾。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "庭園紅葉與大倉集古館午後",
+          "scope": "on-property",
+          "detail": "欣賞石水盤旁紅楓後，參觀館內美術館。"
+        },
+        {
+          "title": "Starlight 41 樓秋日夕照",
+          "scope": "on-property",
+          "detail": "於 Prestige Tower 頂樓欣賞十一月夕陽與天際線。"
+        }
+      ],
+      "insiderTip": "十一月若想欣賞夕陽與西側視野，可留意高樓層朝西客房。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來節慶晚宴、跨年音樂活動與鄰近麻布台聖誕市集。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "酒店於各餐廳推出節慶與跨年菜單，跨年夜亦有音樂演出，步行約7分鐘外的麻布台之丘亦設有聖誕市集。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Nouvelle Epoque 或山茶花節慶晚宴",
+          "scope": "on-property",
+          "detail": "以法式套餐或41樓鐵板燒歡慶聖誕與跨年夜。"
+        },
+        {
+          "title": "麻布台之丘與六本木聖誕燈飾散步",
+          "scope": "nearby-cultural",
+          "detail": "往南步行約7分鐘，逛逛聖誕市集與燈飾大道。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬房價較年底跨年高峰平穩。"
+    }
+  }
+}

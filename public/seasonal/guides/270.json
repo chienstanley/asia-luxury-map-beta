@@ -1,0 +1,554 @@
+{
+  "hotelId": 270,
+  "hotelName": "Fufu Kyoto",
+  "city": "Kyoto",
+  "country": "Japan",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    7,
+    8
+  ],
+  "annualOverview": "Set along the tree-lined Lake Biwa Canal steps from Nanzen-ji Temple and Kyoto's premier Okazaki art museums, Fufu Kyoto is an intimate 40-room luxury resort where every suite features a private natural hot-spring cypress (hinoki) bath. Its charcoal-grilled Kyoyasai gastronomy at Restaurant Ioto and detached garden bar shine brightest during spring cherry blossoms, autumn maples, and crisp winter onsen season.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, mostly dry winter days (1–9°C) with low crowds after January 3 make soaking in private hinoki onsen baths beside the quiet canal magical.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "After New Year's Hatsumode visits to neighboring Heian Shrine (5 minutes west), Okazaki settles into hushed winter stillness. Guests soak in steaming natural hot-spring hinoki baths in every suite before dining on charcoal-grilled winter Kyoto vegetables and seafood at Restaurant Ioto.",
+      "oneTimeEvents": [
+        {
+          "title": "Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep",
+          "startDate": "2026-12-22",
+          "endDate": "2027-02-07",
+          "note": "New Year's feature exhibition at Kyoto National Museum, 12 minutes south by taxi."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Natural Hot-Spring Hinoki Bathing",
+          "scope": "on-property",
+          "detail": "Steep in mineral-rich natural onsen water inside your suite's fragrant Japanese cypress tub."
+        },
+        {
+          "title": "Charcoal-Grilled Winter Kaiseki at Restaurant Ioto",
+          "scope": "on-property",
+          "detail": "Savor seasonal Kyoyasai winter vegetables and binchotan-grilled delicacies overlooking the illuminated garden."
+        },
+        {
+          "title": "Dawn Walk to Nanzen-ji Aqueduct & Sanmon Gate",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes east at 7:00 AM to experience Kyoto's grandest Zen temple complex in crisp winter solitude."
+        }
+      ],
+      "insiderTip": "Avoid 1st-floor entry rooms (which feel dimmer and more enclosed); book an upper-floor Comfort Twin, Premium Suite, or FUFU Luxury Corner Suite for better light and garden views."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Chilly, dry weather (1–10°C) pairs Kyoto's quietest month with private onsen soaking and effortless museum-hopping in Okazaki Park.",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "art-design",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Quiet February afternoons highlight Fufu Kyoto's location beside Kyoto's cultural museum district—Kyoto City Kyocera Museum of Art and MoMAK sit a 5-minute walk away. Evenings invite warm iron-kettle sencha tea in-room and whisky in the detached garden bar house.",
+      "oneTimeEvents": [
+        {
+          "title": "Celebrating the Japanese Doll Festival",
+          "startDate": "2027-02-13",
+          "endDate": "2027-03-22",
+          "note": "Historic hina-ningyo doll exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Evening Drinks at the Detached Garden Bar House",
+          "scope": "on-property",
+          "detail": "Sip Japanese craft spirits and sake inside the atmospheric wooden pavilion overlooking the winter garden."
+        },
+        {
+          "title": "Afternoon Museum Crawl in Okazaki Park",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west to explore Kyoto's premier modern and contemporary art museums without queues."
+        },
+        {
+          "title": "Iron-Kettle (Chagama) Tea Ritual & Onsen Soak",
+          "scope": "on-property",
+          "detail": "Brew Kyoto sencha in your suite's traditional iron kettle before slipping into steaming natural hot-spring water."
+        }
+      ],
+      "insiderTip": "Take advantage of the complimentary in-room minibar (soft drinks and beer) and request beds combined into a 280cm king in advance if traveling as a couple."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild 4–14°C days with moderate rain awaken cherry blossoms right along the Lake Biwa Canal and Keage Incline steps from the resort.",
+      "weather": {
+        "tempMinC": 4,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "In late March, the Lake Biwa Canal directly outside Fufu Kyoto and the neighboring Keage Incline (3 minutes away) burst into a tunnel of blooming cherry trees. Restaurant Ioto transitions to charcoal-grilled spring bamboo shoots and tender mountain herbs.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Feature exhibition of historic tea ceremony treasures at Kyoto National Museum."
+        },
+        {
+          "title": "Rei Harakami Ambient Kyoto",
+          "startDate": "2027-03-05",
+          "endDate": "2027-06-06",
+          "note": "Immersive sound and art installation in central Kyoto."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Sakura Walk Along Keage Incline",
+          "scope": "nearby-cultural",
+          "detail": "Walk 3 minutes south at 6:30 AM to photograph Kyoto's famous cherry-lined railway tracks completely free of crowds."
+        },
+        {
+          "title": "Okazaki Canal Sakura Boat Cruise",
+          "scope": "nearby-cultural",
+          "detail": "Board traditional wooden sightseeing boats right outside the hotel gliding beneath blooming canal cherry trees."
+        },
+        {
+          "title": "Spring Charcoal Kaiseki at Restaurant Ioto",
+          "scope": "on-property",
+          "detail": "Taste Kyoto's first-harvest takenoko bamboo shoots and sea bream."
+        }
+      ],
+      "insiderTip": "Lock in late-March and April suites 6 to 9 months ahead—Fufu Kyoto's location beside Keage Incline and the Philosopher's Path is unbeatable for sakura."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant 9–19°C weather puts you steps from Kyoto's greatest sakura corridor—Keage Incline, Heian Shrine, and the Philosopher's Path.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Early April wraps the Lake Biwa Canal, Heian Shrine's weeping cherry garden, and the Philosopher's Path (10 minutes north) in full-bloom sakura. Returning from peak crowds to your private natural hot-spring cypress bath feels deeply restorative.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Kyoto National Museum 130th-anniversary exhibition."
+        },
+        {
+          "title": "Keita Morimoto: Closer, Further, Again",
+          "startDate": "2027-04-24",
+          "endDate": "2027-05-30",
+          "note": "Contemporary painting exhibition at Kyoto City Kyocera Museum of Art, 5 minutes west."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Stroll Along the Philosopher's Path",
+          "scope": "nearby-cultural",
+          "detail": "Walk 10 minutes north at 6:30 AM to enjoy Kyoto's most famous cherry-blossom canal before tour buses arrive."
+        },
+        {
+          "title": "Heian Shrine Weeping Cherry Garden Visit",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west to admire crimson weeping sakura reflected in the Meiji-era pond."
+        },
+        {
+          "title": "Post-Walk Private Hinoki Onsen Soak",
+          "scope": "on-property",
+          "detail": "Soothe tired feet in steaming mineral water away from midday blossom congestion."
+        }
+      ],
+      "insiderTip": "Use Keage Subway Station (5 minutes on foot) to bypass gridlocked April street traffic when heading downtown."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Warm, comfortable 14–24°C days after Golden Week (May 5) turn Nanzen-ji's cedar-and-maple grounds luminous emerald green.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Post-Golden Week May bathes Nanzen-ji, Murin-an Villa Garden (2 minutes away), and the resort's own garden in vivid fresh-green maples (shinryoku). Mild 22°C days invite leisurely walks along the canal and museum visits.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part I",
+          "startDate": "2027-04-20",
+          "endDate": "2027-05-30",
+          "note": "Major 130th-anniversary exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Morning Tea at Murin-an Villa Garden",
+          "scope": "nearby-cultural",
+          "detail": "Walk 2 minutes to admire Japan's quintessential Meiji-era landscape garden framed by fresh green Higashiyama hills."
+        },
+        {
+          "title": "Spring-to-Summer Charcoal Kaiseki at Ioto",
+          "scope": "on-property",
+          "detail": "Dine on early-summer sweetfish and Kyoto vegetables overlooking the sunlit garden."
+        },
+        {
+          "title": "Afternoon at Kyoto City Kyocera Museum of Art",
+          "scope": "nearby-cultural",
+          "detail": "Explore contemporary exhibitions and the glass ribbon facade 5 minutes west."
+        }
+      ],
+      "insiderTip": "Skip Golden Week (April 29–May 5); mid-to-late May offers tranquil Okazaki walks and ideal garden weather."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, humid weather (19–27°C) with tsuyu rain thins crowds and turns Nanzen-ji's moss gardens and Murin-an radiant.",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "Rainy season makes the moss gardens of neighboring Nanzen-ji and Heian Shrine's irises glow while keeping tour groups away. With private in-room onsen and Okazaki's art museums minutes away, rainy afternoons feel effortless.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Edo-to-Meiji masterpieces at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rainy-Afternoon Private Hinoki Onsen Soak",
+          "scope": "on-property",
+          "detail": "Listen to rain tapping on garden foliage while soaking in your suite's natural mineral bath."
+        },
+        {
+          "title": "Iris Viewing at Heian Shrine Garden",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west in mid-June to see thousands of purple and white Japanese irises blooming in the rain."
+        },
+        {
+          "title": "Summer Hamo & Charcoal Dinner at Ioto",
+          "scope": "on-property",
+          "detail": "Savor Kyoto's signature summer pike conger without stepping out into evening showers."
+        }
+      ],
+      "insiderTip": "June is a strong value month to upgrade to a Premium Suite overlooking the lush, rain-washed garden."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Hot, humid weather (24–31°C) with heavy rain makes daytime temple walks taxing, though Okazaki stays calmer than downtown Gion Matsuri.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "While downtown Kyoto pulses with Gion Matsuri (10 minutes west by subway), Fufu Kyoto's canal-side Okazaki pocket remains a shaded, peaceful retreat. Restaurant Ioto serves chilled summer Kyoto vegetables and charcoal-seared hamo.",
+      "oneTimeEvents": [
+        {
+          "title": "The Great Kano School: Master Painters of Japan, Part II",
+          "startDate": "2027-06-08",
+          "endDate": "2027-07-19",
+          "note": "Air-conditioned art respite at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Early-Morning Walk to Nanzen-ji Temple",
+          "scope": "nearby-cultural",
+          "detail": "Stroll shaded cedar paths at 6:30 AM before midday humidity peaks."
+        },
+        {
+          "title": "Air-Conditioned Museum Afternoon in Okazaki",
+          "scope": "nearby-cultural",
+          "detail": "Spend noon to 4:00 PM exploring MoMAK and Kyocera Museum of Art 5 minutes away."
+        },
+        {
+          "title": "Subway Hop to Gion Matsuri Yoiyama",
+          "scope": "nearby-cultural",
+          "detail": "Ride the Tozai Line from Keage Station after sunset on July 14–16 for festival lanterns."
+        }
+      ],
+      "insiderTip": "Use Keage Subway Station (5 minutes away) to travel downtown in air-conditioned comfort rather than walking in July heat."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Peak summer heat (25–33°C), thick humidity, and occasional typhoon squalls make daytime sightseeing strenuous.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "On August 16, the Daimonji Gozan Okuribi bonfire ignites on Mount Nyoigatake right above the Nanzen-ji and Okazaki district. Shaded canal breezes and cool indoor dining at Restaurant Ioto anchor relaxed summer schedules.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Gozan Okuribi Bonfire Viewing in Okazaki",
+          "scope": "nearby-cultural",
+          "detail": "Watch the August 16 Daimonji bonfire glow directly on the mountain slope above Nanzen-ji."
+        },
+        {
+          "title": "Kibune Kawadoko Mountain Dining Excursion",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange a private car north to dine over icy mountain rapids."
+        },
+        {
+          "title": "Chilled Cocktails at the Detached Bar House",
+          "scope": "on-property",
+          "detail": "Unwind after dusk with Kyoto craft gin overlooking the softly lit garden."
+        }
+      ],
+      "insiderTip": "Schedule all temple walks before 9:00 AM and use the afternoon for museums and quiet suite relaxation."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Warm, moderating 20–28°C days carry early-month typhoon rain risk, but late September brings calm temples and autumn menus.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "As humidity eases in late September, Restaurant Ioto introduces early autumn harvests featuring matsutake mushrooms, figs, and Tamba chestnuts. Thinner crowds make exploring Nanzen-ji and the Philosopher's Path far more serene.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Early Autumn Charcoal Kaiseki at Ioto",
+          "scope": "on-property",
+          "detail": "Taste Kyoto's first autumn mushrooms and seasonal produce beside the tranquil garden."
+        },
+        {
+          "title": "Quiet Morning Walk Along the Philosopher's Path",
+          "scope": "nearby-cultural",
+          "detail": "Stroll north toward Ginkaku-ji in cooler late-September air without peak crowds."
+        },
+        {
+          "title": "Evening Hinoki Onsen Soak",
+          "scope": "on-property",
+          "detail": "Unwind in steaming natural hot-spring water as crisp autumn nights return."
+        }
+      ],
+      "insiderTip": "Target the final ten days of September for lower typhoon risk, easier upper-floor suite availability, and softer rates."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable 14–22°C weather with moderate rain delivers ideal Okazaki walking and front-row access to Jidai Matsuri's finale at Heian Shrine.",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "On October 22, the Jidai Matsuri historical costume procession concludes right at neighboring Heian Shrine (5 minutes west). Peak matsutake mushrooms and autumn gourds anchor Restaurant Ioto's charcoal-grilled kaiseki.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition of samurai armor and art at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Jidai Matsuri Grand Finale at Heian Shrine",
+          "scope": "nearby-cultural",
+          "detail": "Walk 5 minutes west on October 22 to watch 2,000 costumed participants arrive beneath the giant red torii gate."
+        },
+        {
+          "title": "Autumn Matsutake Dinner at Restaurant Ioto",
+          "scope": "on-property",
+          "detail": "Savor fragrant Kyoto matsutake mushrooms and charcoal-seared autumn delicacies."
+        },
+        {
+          "title": "Morning Walk Through Nanzen-ji & Konchi-in",
+          "scope": "nearby-cultural",
+          "detail": "Explore serene Zen sub-temples in crisp 18°C sunshine."
+        }
+      ],
+      "insiderTip": "Book October stays 4 to 6 months ahead, especially around the October 22 festival at neighboring Heian Shrine."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Dry, sunny 8–17°C days put you a 5-minute walk from Kyoto's greatest autumn foliage temples—Eikan-do and Nanzen-ji.",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Mid-to-late November is Fufu Kyoto's crowning season: Eikan-do Temple (famous for 3,000 crimson maples and evening illuminations) and Nanzen-ji Temple sit a 5-to-8-minute walk east. Returning from chilly foliage walks to your private steaming hinoki onsen bath is unmatched.",
+      "oneTimeEvents": [
+        {
+          "title": "Samurai Lords of Satsuma: Eight Centuries of the Shimadzu Clan",
+          "startDate": "2027-10-08",
+          "endDate": "2027-12-05",
+          "note": "Special autumn exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Dawn Walk to Eikan-do & Nanzen-ji Crimson Maples",
+          "scope": "nearby-cultural",
+          "detail": "Arrive at Kyoto's most famous autumn maple temple at opening time before peak-season queues form."
+        },
+        {
+          "title": "Eikan-do Evening Maple Illumination",
+          "scope": "nearby-cultural",
+          "detail": "Walk 8 minutes east after dinner to see scarlet maples reflected in Hojo Pond."
+        },
+        {
+          "title": "Post-Illumination Private Hinoki Onsen Soak",
+          "scope": "on-property",
+          "detail": "Warm up in steaming natural hot-spring water surrounded by the scent of Japanese cypress."
+        }
+      ],
+      "insiderTip": "Reserve mid-November upper-floor suites 8 to 10 months in advance—Fufu Kyoto's walking proximity to Eikan-do makes it one of the most coveted autumn bases in Kyoto."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Crisp, dry 3–11°C weather pairs lingering early-December maples at Nanzen-ji with steaming winter onsen and quiet pre-New Year serenity.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "festivals"
+      ],
+      "seasonalHighlights": "Late maples linger at Nanzen-ji and Eikan-do in early December before winter stillness arrives. Steaming private hinoki baths, festive winter kaiseki at Ioto, and December 31 Joya no Kane bell-ringing at nearby temples round out the year.",
+      "oneTimeEvents": [
+        {
+          "title": "Layered Histories: Renowned Tea Utensils and Their Boxes",
+          "startDate": "2026-12-22",
+          "endDate": "2027-03-22",
+          "note": "Winter feature exhibition at Kyoto National Museum."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Winter Natural Onsen & Iron-Kettle Tea Ritual",
+          "scope": "on-property",
+          "detail": "Contrast frosty December air with steaming mineral water in total privacy."
+        },
+        {
+          "title": "Festive Winter Kaiseki at Restaurant Ioto",
+          "scope": "on-property",
+          "detail": "Celebrate the season with charcoal-grilled winter seafood and Kyoto vegetables."
+        },
+        {
+          "title": "Joya no Kane Bell Ringing at Nanzen-ji or Chion-in",
+          "scope": "nearby-cultural",
+          "detail": "Walk to neighboring Zen temples on December 31 to welcome the New Year with 108 bell strikes."
+        }
+      ],
+      "insiderTip": "Mid-December (December 8–22) is a hidden luxury sweet spot with low crowds and noticeably softer rates than November."
+    }
+  }
+}

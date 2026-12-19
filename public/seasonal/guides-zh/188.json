@@ -1,0 +1,556 @@
+{
+  "hotelId": 188,
+  "hotelName": "Manami Resort",
+  "city": "Sipalay City",
+  "country": "Philippines",
+  "researchedAt": "2026-12-10",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    6,
+    10
+  ],
+  "avoidMonths": [
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "座落於俯瞰坎波馬內斯灣（Campomanes Bay）與蘇祿海的五公頃靜謐海岸秘境，榮獲米其林一星鑰的瑪納米度假村（Manami Resort）是西內格羅斯省首座頂級奢華行館。16間匠心獨具的別墅與套房融入內格羅斯傳統藤編（Solihiya）與火山岩工藝，配有海景私人泳池、演繹蔗糖之鄉傳承風味與海味的Lingaw餐廳、隱身天然岩洞庭園的Linong水療，並可乘私船深入丹朱甘島（Danjugan Island）海洋生態保護區、西帕萊原始珊瑚斷層與二戰沉船潛點，十月更能銜接巴科洛德熱情奔放的面具節（MassKara Festival）。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "乾爽東北信風（24至30°C）令坎波馬內斯灣風平浪靜，最適合蘇祿海潛水、丹朱甘島生態獨木舟與零喧囂海濱靜養。",
+      "seasonalHighlights": "一月展現被潛水界譽為「蔗糖之島明珠」的西帕萊最純淨容顏。坎波馬內斯灣在瑪納米火山岩別墅下方平如明鏡，原始珊瑚斷層與二戰沉船潛點水下能見度逾20米。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇祿海清澈潛水季與丹朱甘島五大秘境潟湖生態窗",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "平靜乾季海況最適合快艇探訪丹朱甘島海洋保護區，暢遊五座原始潟湖並觀察海鵰與珊瑚礁。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "晴朗乾爽（24至31°C）與絲綢般平靜的蘇祿海，結合頂級珊瑚潛水與內格羅斯百年蔗糖文化與海鮮饗宴。",
+      "seasonalHighlights": "二月南內格羅斯幾乎零降雨。清晨划獨木舟穿梭西帕萊海蝕石灰岩小島，潛訪震撼的SS Panay二戰沉船與原始珊瑚壁，黃昏在Lingaw餐廳細品內格羅斯百年家族料理與金紅海灣落日。",
+      "oneTimeEvents": [
+        {
+          "title": "西帕萊海蝕群島與SS Panay二戰沉船巔峰潛水季",
+          "startDate": "2027-02-01",
+          "endDate": "2027-02-28",
+          "note": "平靜海況與高能見度，無論近岸浮潛或探訪長滿珊瑚的歷史沉船皆絕佳。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "wellness-retreat"
+      ],
+      "ratingReason": "西帕萊全年最乾爽透徹月（25至32°C），蘇祿海化作發光藍綠寶石，珊瑚能見度與無光害星空雙雙登頂。",
+      "seasonalHighlights": "三月賦予坎波馬內斯灣與鄰近糖沙灘（Sugar Beach）全年最極致的玻璃海景。探訪海龜與豐富微距生物棲息的深海斷層後，退回隱於天然巨岩洞窟花園的Linong水療徹底降溫舒壓。",
+      "oneTimeEvents": [
+        {
+          "title": "蘇祿海玻璃海能見度與坎波馬內斯灣無光害銀河季",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-31",
+          "note": "萬里無雲的乾季夜空，在私密海岬露台即可肉眼欣賞橫跨蘇祿海的清晰銀河。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "ratingReason": "燦爛夏日豔陽、29°C溫暖海水與內格羅斯盛夏農產豐收，僅16間別墅的私密尺度讓您徹底遠離連假喧囂。",
+      "seasonalHighlights": "四月坎波馬內斯灣呈現電光藍綠海色與溫暖海風。當熱門觀光海灘在四月盛夏旺季人滿為患，僅16間別墅的瑪納米依舊極度靜謐，以有機黑糖（Muscovado）、現捕蘇祿海旗魚與秘境海灣浮潛療癒人心。",
+      "oneTimeEvents": [
+        {
+          "title": "內格羅斯文化嘉年華（Panaad sa Negros — 巴科洛德門戶）",
+          "startDate": "2027-04-12",
+          "endDate": "2027-04-18",
+          "note": "若經巴科洛德機場進出，可順道感受匯聚西內格羅斯32城鎮工藝與美食的年度文化盛典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 26,
+        "tempMaxC": 33,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "beach-weather",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "ratingReason": "清晨風平浪靜、連假過後沙灘近乎包場，是探訪丹朱甘島生態區與私密美食假期的內行黃金月。",
+      "seasonalHighlights": "五月上午仍維持高透明度與平靜海面，遊人幾乎歸零。乘獨木舟穿梭「隱藏之海（Tinagong Dagat）」紅樹林與石灰岩迷宮，黃昏回望蘇祿海上瑰麗的玫瑰琥珀晚霞。",
+      "oneTimeEvents": [
+        {
+          "title": "西帕萊「隱藏之海（Tinagong Dagat）」潮汐秘境獨木舟季",
+          "startDate": "2027-05-01",
+          "endDate": "2027-05-25",
+          "note": "淡季獨享散落翠綠石灰岩小島的潮汐海灣奇景，並品嚐當季香甜內格羅斯芒果。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "wellness-retreat",
+        "shoulder-sweet-spot"
+      ],
+      "ratingReason": "初夏甘霖令五公頃海岸山坡滿目青翠，受海岬屏障的坎波馬內斯灣上午依舊平靜適合戲水與洞穴水療。",
+      "seasonalHighlights": "六月為南內格羅斯注入盎然綠意：午後短暫陣雨洗去暑氣，受海灣保護的清晨依舊適合划船與浮潛，細雨時分於天然岩洞花園的Linong水療享受古法Hilot按摩格外醉人。",
+      "oneTimeEvents": [
+        {
+          "title": "坎波馬內斯馬蹄灣避風綠季靜養窗",
+          "startDate": "2027-06-01",
+          "endDate": "2027-06-30",
+          "note": "深邃馬蹄形海灣天然阻擋外海湧浪，綠季仍保平靜戲水空間與極致靜謐。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "culinary-peak"
+      ],
+      "ratingReason": "西南季風湧浪較常影響外海船班，行程轉為深層岩洞水療、慢食內格羅斯料理與煙雨海灣靜思假期。",
+      "seasonalHighlights": "七月季風雲霧輕籠西帕萊海岸與奔騰蘇祿海浪。雖然外海丹朱甘島船班須視風浪調整，但瑪納米的私密無邊際泳池別墅、天然岩洞水療與Lingaw慢火內格羅斯家傳美饌，讓雨季慢活無比療癒。",
+      "oneTimeEvents": [
+        {
+          "title": "雨季內格羅斯慢食家傳廚藝與天然岩洞水療靜修",
+          "startDate": "2027-07-01",
+          "endDate": "2027-07-31",
+          "note": "品味以有機黑糖、酸香牛骨湯（Kansi）與現捕海灣鮮魚打造的雨日暖心饗宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "西南季風降雨高峰造就全年最隱世的西帕萊，專為數位排毒靜修、私密海景泳池與聽雨慢讀的旅人而生。",
+      "seasonalHighlights": "八月為西內格羅斯西岸雨勢最豐月分。將瑪納米當作與世隔絕的私密行宮——在陣雨空檔躍入懸崖泳池、於Linong水療享受溫熱可可敷體與古法按摩，徹底遠離塵囂。",
+      "oneTimeEvents": [
+        {
+          "title": "錫萊（Silay）百年糖業豪門古宅巡禮與靜心水療季",
+          "startDate": "2027-08-01",
+          "endDate": "2027-08-31",
+          "note": "往返巴科洛德機場途中順訪擁有逾30座19世紀西班牙糖王古宅的「內格羅斯巴黎」錫萊古城。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "wildlife-nature"
+      ],
+      "ratingReason": "九月下旬季風雨勢逐漸收斂，西帕萊海岸峭壁一片翠綠欲滴，洋溢「Ber月」早鳥節慶氣息。",
+      "seasonalHighlights": "九月延續五公頃海岸莊園的翠綠靜謐，中旬後晴朗空檔漸長。清晨可於平靜的坎波馬內斯灣划立槳，靜待十月巴科洛德盛大面具節揭幕。",
+      "oneTimeEvents": [
+        {
+          "title": "九月下旬海灣轉平與內格羅斯莊園可可採收季",
+          "startDate": "2027-09-10",
+          "endDate": "2027-09-30",
+          "note": "內格羅斯單一產區可可與有機咖啡收成，為早晨傳統熱可可（Sikwate）增添濃醇果香。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "ratingReason": "天氣轉晴之際迎來西內格羅斯享譽國際的巴科洛德面具節（MassKara Festival「微笑之節」），先感受萬人華麗狂歡，再南下西帕萊海濱極致放空。",
+      "seasonalHighlights": "十月造就最具反差張力的內格羅斯雙重奏：先於巴科洛德沉浸五彩羽毛微笑面具與熱血拉丁鼓陣的MassKara面具節並大啖正宗炭烤雞（Inasal），隨後南下瑪納米度假村在漸趨平靜的坎波馬內斯灣徹底沉澱。",
+      "oneTimeEvents": [
+        {
+          "title": "巴科洛德面具微笑節（MassKara Festival）",
+          "startDate": "2027-10-16",
+          "endDate": "2027-10-24",
+          "note": "菲律賓最具感染力的嘉年華：華麗珠寶羽毛微笑面具、星夜螢光大遊行與道地內格羅斯烤雞美食盛宴。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 31,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "ratingReason": "乾爽東北信風重返坎波馬內斯灣（25至31°C），恢復高能見度珊瑚潛水、丹朱甘島生態航程與火紅蘇祿海日落。",
+      "seasonalHighlights": "十一月以雨後猶翠的山巒揭開西帕萊乾季華章。快艇平穩橫越如鏡海面直抵丹朱甘島珊瑚花園與五座秘境潟湖，黃昏回到Hunas日落露台舉杯賞晚霞、大啖現捕海味。",
+      "oneTimeEvents": [
+        {
+          "title": "內格羅斯紀念日（Cinco de Noviembre）與西帕萊乾季潛水揭幕",
+          "startDate": "2027-11-05",
+          "endDate": "2027-11-30",
+          "note": "紀念1898年內格羅斯歷史和平革命，同步迎來西帕萊全年最穩定的乾季潛水與跳島視窗。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 30,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "ratingReason": "最涼爽乾爽的海岸微風（24至30°C）、清澈蘇祿海能見度，以及僅16間別墅遠離長灘與愛妮島人潮的極致私密聖誕假期。",
+      "seasonalHighlights": "十二月展現瑪納米度假村最珍貴的價值：毫無過度觀光喧囂的純粹菲律賓海島歲末風情。清晨暢遊原始珊瑚礁，夜晚於滿天星斗下細品內格羅斯平安夜傳承饗宴，從容迎接新年。",
+      "oneTimeEvents": [
+        {
+          "title": "坎波馬內斯灣16棟私密別墅歲末星夜與內格羅斯平安夜饗宴",
+          "startDate": "2027-12-20",
+          "endDate": "2027-12-31",
+          "note": "手工貝殼星燈、內格羅斯家族聖誕御膳、清晨莊園熱可可與靜謐海灣跨年慶典。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "私人快艇探訪丹朱甘島（Danjugan Island）海洋生態保護區",
+          "scope": "concierge-access",
+          "detail": "暢遊原始珊瑚花園、划獨木舟穿梭五座隱世碧藍潟湖，並觀察白腹海鵰與海洋保育生態。"
+        },
+        {
+          "title": "Linong天然岩洞庭園水療古法Hilot與草本療癒",
+          "scope": "on-property",
+          "detail": "隱身天然海岸巨岩與綠意庭園間，以溫熱初榨椰油與內格羅斯原生草本徹底放鬆身心。"
+        },
+        {
+          "title": "Lingaw內格羅斯蔗糖之鄉傳承美饌與Hunas海灣夕陽小酌",
+          "scope": "on-property",
+          "detail": "品嚐以有機黑糖、酸果（Batwan）慢燉牛骨湯與蘇祿海鮮打造的當代內格羅斯料理，佐以絕美落日。"
+        }
+      ],
+      "insiderTip": "全莊園僅16間房型，務必提前鎖定俯瞰坎波馬內斯灣的私人泳池別墅；由巴科洛德機場搭專車南下時，強烈推薦順道走訪錫萊（Silay）百年糖業古宅群。"
+    }
+  }
+}

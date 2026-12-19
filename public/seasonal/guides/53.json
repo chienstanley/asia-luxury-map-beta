@@ -1,0 +1,486 @@
+{
+  "hotelId": 53,
+  "hotelName": "Four Seasons Hotel Osaka",
+  "city": "Osaka",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "Occupying the One Dojima tower between Umeda and Nakanoshima, Four Seasons Hotel Osaka pairs an entire 28th-floor modern ryokan (GENSUI) and 36th-floor private ofuro baths with Yannick Alléno's Sushi L'Abysse and Cantonese fine dining at Jiang Nan Chun. Spring cherry blossoms and crisp autumn foliage frame its river-and-skyline vistas.",
+  "months": {
+    "1": {
+      "monthName": "January",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Crisp, clear winter days (3-10C, low rain) are tailor-made for soaking in 36th-floor ofuro baths and quiet museum visits.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "New Year hatsumode shrine visits and Toka Ebisu (Jan 9-11) open the year, while winter seafood and Cantonese roasted specialties shine on the 37th floor.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major Edo art showcase at Nakanoshima Museum of Art, a 5-minute walk across the river."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Private Kashikiri Ofuro Bath on the 36th Floor",
+          "scope": "on-property",
+          "detail": "Soak in a private Japanese bath overlooking Osaka's crystal-clear winter skyline after brisk city walks."
+        },
+        {
+          "title": "French-Edomae Omakase at Sushi L'Abysse Osaka",
+          "scope": "on-property",
+          "detail": "Experience Chef Yannick Alléno's 18-seat fusion of French culinary extractions and peak winter Edomae sushi."
+        },
+        {
+          "title": "Nakanoshima Museum of Art Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll across Dojima Bridge to catch the final weeks of the British Museum Edo exhibition without crowds."
+        }
+      ],
+      "insiderTip": "Book a tatami room on the 28th-floor GENSUI ryokan floor in winter for exclusive access to the serene Sabo tea lounge and complimentary Japanese breakfast."
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "Cold, dry weather (3-10C, low rain) keeps rates favorable while strawberry afternoon teas and 37th-floor Cantonese dining excel.",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "Setsubun rituals on February 3 and late-month plum blossoms at Osaka Castle pair with winter strawberry afternoon tea at Jardin and artisanal pastries at Farine.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Signature Roast Duck & Dim Sum at Jiang Nan Chun",
+          "scope": "on-property",
+          "detail": "Savor Executive Chef Raymond Wong's wood-roasted Cantonese duck and artisanal teas 37 floors above Osaka."
+        },
+        {
+          "title": "Seasonal Strawberry Afternoon Tea at Jardin",
+          "scope": "on-property",
+          "detail": "Enjoy delicate winter strawberry creations and French savories in a bright, garden-inspired bistro."
+        },
+        {
+          "title": "Kansai Botanical Cocktails at Bar Bota",
+          "scope": "on-property",
+          "detail": "Sip yuzu kosho sours and rare Japanese whiskies around the dramatic 37th-floor circular counter."
+        }
+      ],
+      "insiderTip": "Reserve one of the 18 seats at Sushi L'Abysse Osaka at least 3-4 weeks ahead, even during quiet February weekdays."
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Mild spring air (6-14C, moderate rain) heralds Osaka's Grand Sumo tournament and early sakura along the Dojima River.",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The 15-day Grand Sumo Spring Tournament (Haru Basho) energizes mid-to-late March, while early cherry blossoms open along Nakanoshima and the Okawa River in the final week.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Grand Sumo Spring Tournament Concierge Access",
+          "scope": "concierge-access",
+          "detail": "Arrange box seats and private transfers to Edion Arena for Osaka's premier annual March sumo basho."
+        },
+        {
+          "title": "Kitashinchi Evening Gastronomy Walk",
+          "scope": "concierge-access",
+          "detail": "Walk 5 minutes east to Osaka's most exclusive dining quarter for concierge-booked spring kaiseki counters."
+        },
+        {
+          "title": "Spring Artisanal Pastries at Farine",
+          "scope": "on-property",
+          "detail": "Pick up freshly baked brioche and seasonal sakura viennoiserie from the first-floor bakery before morning touring."
+        }
+      ],
+      "insiderTip": "Request a high-floor river-facing room on floors 30-35 for sweeping southern views over Nakanoshima's waterways and Osaka Castle."
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Pleasant spring days (11-20C, moderate rain) bring peak cherry blossoms to Jardin's outdoor terrace and the nearby Okawa River.",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "Full sakura bloom lines Kema Sakuranomiya Park and Nakanoshima in early April, followed by the Osaka Mint Bureau's mid-April yaezakura corridor. Cherry blossoms frame Jardin's 32-seat outdoor terrace.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Hanami Lunch on The Jardin Terrace",
+          "scope": "on-property",
+          "detail": "Dine al fresco on Setouchi sea sole meuniere and champagne surrounded by blooming cherry trees."
+        },
+        {
+          "title": "Private Okawa River Sakura Cruise",
+          "scope": "concierge-access",
+          "detail": "Glide beneath thousands of riverside weeping cherry trees away from the dense footpath crowds."
+        },
+        {
+          "title": "Osaka Mint Bureau Yaezakura Walk",
+          "scope": "nearby-cultural",
+          "detail": "Take a 10-minute taxi east to admire over 130 rare double-petaled cherry blossom varieties."
+        }
+      ],
+      "insiderTip": "Book April stays and Jardin Terrace lunch tables 4-5 months ahead, as sakura-season al fresco seating is in high demand."
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm, sunny days (16-25C, moderate rain) are ideal for Jardin's garden terrace and Nakanoshima's rose bloom after Golden Week.",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 25,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "Nakanoshima Rose Garden blooms with 3,700 roses just across the river from mid-May, while early-summer shincha tea and sweetfish (ayu) debut on Kansai menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Morning Walk to Nakanoshima Rose Garden",
+          "scope": "nearby-cultural",
+          "detail": "Cross the Dojima River at 8 AM to enjoy fragrant spring roses in peaceful morning light."
+        },
+        {
+          "title": "Discovery of Dim Sum Lunch at Jiang Nan Chun",
+          "scope": "on-property",
+          "detail": "Indulge in a three-hour elevated Cantonese dim sum course paired with rare Chinese teas."
+        },
+        {
+          "title": "Sunset Aperitifs on The Jardin Terrace",
+          "scope": "on-property",
+          "detail": "Linger over French bistro bites and chilled rosé in the lush outdoor garden as warm May evenings arrive."
+        }
+      ],
+      "insiderTip": "Visit in mid-to-late May after Golden Week clears for tranquil 36th-floor ofuro hours and easy dining reservations."
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "Tsuyu monsoon showers and humidity (20-28C, high rain) dampen outdoor terrace dining, shifting focus to the 36th-floor spa.",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Hydrangeas flourish in rainy-season gardens and Sumiyoshi Taisha celebrates the Otaue Rice Planting Festival on June 14. Inside, the 36th-floor indoor pool, sauna, and ofuro baths provide a serene sky-high escape.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "36th-Floor Spa, Indoor Pool & Ofuro Retreat",
+          "scope": "on-property",
+          "detail": "Watch dramatic rainstorms roll over Osaka from the heated 16-meter indoor pool and Japanese bathhouse."
+        },
+        {
+          "title": "Nakanoshima Museum Hopping",
+          "scope": "nearby-cultural",
+          "detail": "Spend a rainy afternoon exploring the nearby National Museum of Art and Nakanoshima Museum of Art."
+        },
+        {
+          "title": "Soirée au Jardin Weekend Dinner",
+          "scope": "on-property",
+          "detail": "Enjoy an abundant French appetizer and dessert spread with a plated main course without stepping into the rain."
+        }
+      ],
+      "insiderTip": "Take advantage of the Dojima underground walkway (Dotica) nearby to reach JR Osaka Station and Umeda department stores completely dry."
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "Intense heat and humidity (24-32C, high rain) make midday touring tough, offset by the iconic Tenjin Matsuri.",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "Tenjin Matsuri (July 24-25) fills the nearby Okawa River with 100 illuminated boats and fireworks, while Kyoto's Gion Matsuri is 30 minutes away via Osaka Station.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Tenjin Matsuri Boat Procession & Fireworks",
+          "scope": "concierge-access",
+          "detail": "Have the concierge arrange reserved riverside seating for the July 25 boat procession and dedication fireworks."
+        },
+        {
+          "title": "Summer Omakase at Sushi L'Abysse Osaka",
+          "scope": "on-property",
+          "detail": "Savor chilled French-inspired broths and delicate summer fish in cool 37th-floor tranquility."
+        },
+        {
+          "title": "Kansai Tonic & Craft Cocktails at Bar Bota",
+          "scope": "on-property",
+          "detail": "Cool down after dusk with plum-and-shiso tonics and theatrical tableside garnishes."
+        }
+      ],
+      "insiderTip": "Book a GENSUI floor tatami suite in July for cooling rush-grass mats, yukata lounging, and chilled green tea in the Sabo lounge."
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "Sweltering heat (25-34C, moderate rain) and typhoon risk favor 36th-floor wellness, evening fireworks, and sky-high dining.",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "The Naniwa Yodogawa Fireworks Festival illuminates the northern sky in early August, while Obon brings calm business streets in Dojima and refreshing summer fruit menus.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Naniwa Yodogawa Fireworks Viewing",
+          "scope": "on-property",
+          "detail": "Watch Osaka's largest summer fireworks display from high-floor north/west suites or 37th-floor venues."
+        },
+        {
+          "title": "Midday Recovery at The Spa",
+          "scope": "on-property",
+          "detail": "Escape peak afternoon heat with a cooling facial or massage followed by a dip in the 36th-floor pool."
+        },
+        {
+          "title": "Evening Kitashinchi Bar & Kaiseki Hop",
+          "scope": "concierge-access",
+          "detail": "Stroll across the street after sunset to intimate, concierge-booked whisky bars and summer kappo counters."
+        }
+      ],
+      "insiderTip": "Keep outdoor sightseeing strictly before 10 AM in August, and check Bar Bota's Instagram for exclusive summer Guest Bar Shifts."
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "Warm days and typhoon risk (21-29C, high rain) ease by late September as autumn harvests and cooler terrace nights arrive.",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 29,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "The Kishiwada Danjiri Festival thrills southern Osaka in mid-September, while Tsukimi moon-viewing sweets and early matsutake, fig, and chestnut dishes debut.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Kishiwada Danjiri Festival Guided Excursion",
+          "scope": "concierge-access",
+          "detail": "Arrange private transport and a local guide to witness high-speed wooden float turns in Kishiwada."
+        },
+        {
+          "title": "Early Autumn Cantonese Dinner at Jiang Nan Chun",
+          "scope": "on-property",
+          "detail": "Pair seasonal crab and autumn mushrooms with aged Pu-erh teas high above the city."
+        },
+        {
+          "title": "Evening Aperitifs on The Jardin Terrace",
+          "scope": "on-property",
+          "detail": "Return to al fresco dining in late September as summer humidity finally breaks."
+        }
+      ],
+      "insiderTip": "Late September after Silver Week offers a quiet window to book the private ofuro baths and 18-seat Sushi L'Abysse."
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "Crisp, comfortable days (15-23C, moderate rain) make October prime for riverfront walks, Kyoto trips, and autumn gastronomy.",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "autumn-foliage",
+        "art-design"
+      ],
+      "seasonalHighlights": "Nakanoshima Rose Garden's autumn bloom peaks across the river in mid-October, coinciding with matsutake, Hokkaido uni, and autumn truffle menus across all 37th-floor venues.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Autumn Omakase at Sushi L'Abysse Osaka",
+          "scope": "on-property",
+          "detail": "Taste peak-season Pacific saury, autumn shellfish, and French-inspired mushroom consommés."
+        },
+        {
+          "title": "Kyoto Jidai Matsuri Day Trip",
+          "scope": "concierge-access",
+          "detail": "Depart from nearby JR Osaka Station for Kyoto's October 22 historical costume parade."
+        },
+        {
+          "title": "Nakanoshima Architectural & Rose Walk",
+          "scope": "nearby-cultural",
+          "detail": "Stroll past the Meiji-era Central Public Hall and autumn rose beds in crisp October sunshine."
+        }
+      ],
+      "insiderTip": "Reserve a private dining room at Jiang Nan Chun if traveling with a group in October to enjoy its dedicated show kitchen."
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "Cool, sunny weather (9-17C, low rain) delivers peak autumn maple foliage, glowing Midosuji ginkgos, and crisp ofuro soaking.",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "Peak koyo foliage blankets Minoo Park, Osaka Castle, and Kyoto temples, while Midosuji Illumination (Nov 3-Dec 31) and Umeda's holiday lights brighten the crisp evenings.",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Private Minoo Waterfall & Katsuo-ji Maple Tour",
+          "scope": "concierge-access",
+          "detail": "Take a 30-minute private transfer north for fiery crimson maples and daruma-filled temple grounds."
+        },
+        {
+          "title": "Post-Foliage Soak at 36th-Floor Ofuro Baths",
+          "scope": "on-property",
+          "detail": "Warm up after a brisk day of temple walking in the serene Japanese bathhouse and dry sauna."
+        },
+        {
+          "title": "Midosuji Illumination Evening Stroll",
+          "scope": "nearby-cultural",
+          "detail": "Walk south from Dojima along four kilometers of illuminated golden ginkgo trees."
+        }
+      ],
+      "insiderTip": "Book November rooms—especially the limited GENSUI ryokan floor suites—4 to 6 months ahead due to Kansai foliage demand."
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "Chilly, dry days (5-12C, low rain) sparkle with Nakanoshima's Light Renaissance across the river and lavish festive dining.",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "OSAKA Light Renaissance (Dec 11-25) illuminates Nakanoshima right across the river, while Jardin hosts Festive Afternoon Tea with black truffle and lobster, plus a lavish New Year's Eve buffet.",
+      "oneTimeEvents": [
+        {
+          "title": "Edo in Focus: Japanese Treasures from the British Museum",
+          "startDate": "2026-10-31",
+          "endDate": "2027-01-31",
+          "note": "Major Edo art showcase at Nakanoshima Museum of Art, a 5-minute walk across the river."
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Festive Afternoon Tea at Jardin",
+          "scope": "on-property",
+          "detail": "Indulge in lobster, Japanese beef, black truffle, and foie gras savories alongside free-flowing tea."
+        },
+        {
+          "title": "OSAKA Light Renaissance Riverfront Walk",
+          "scope": "nearby-cultural",
+          "detail": "Walk across Dojima Bridge to view projection mapping on the Central Public Hall and lantern corridors."
+        },
+        {
+          "title": "New Year's Eve Champagne Countdown at Bar Bota",
+          "scope": "on-property",
+          "detail": "Ring in the New Year 37 floors above Osaka with free-flow champagne, bespoke cocktails, and skyline views."
+        }
+      ],
+      "insiderTip": "Reserve Bar Bota's window counter seats for New Year's Eve and Jardin's Festive Afternoon Tea by mid-November."
+    }
+  }
+}

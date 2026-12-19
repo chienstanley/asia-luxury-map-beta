@@ -1,0 +1,554 @@
+{
+  "hotelId": 387,
+  "hotelName": "普吉島奈涵酒店 (The Nai Harn Phuket)",
+  "city": "普吉島",
+  "country": "Thailand",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "avoidMonths": [
+    9
+  ],
+  "annualOverview": "依山層疊而下、雄踞月牙形奈涵沙灘與神仙半島壯闊海灣之上的奈涵度假村，是普吉島最具傳奇色彩的純白階梯式地標——每間客房皆擁開闊面海大露台，並坐擁海濱餐廳 Rock Salt 與全島視野最絕佳的高空日落露台 Reflections。十一至四月為超級遊艇錨泊與平靜玻璃海旺季；五至十月則化作衝浪勝地、湖畔慢步與壯觀雲海夕照舞台。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽東北季風撫平安達曼海浪，清澈無雲的藍天與平靜翡翠海灣構成普吉全年最美季節。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "art-design"
+      ],
+      "seasonalHighlights": "漫步他朗路粉彩中葡老街，參與普吉一年一度充滿民俗樂聲與小吃的查龍寺盛大廟會。 回到普吉島奈涵酒店，斜倚沉降式高空沙發細品泰廷爵香檳，在一月晴空下俯瞰點綴白帆的奈涵金紅海灣。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼海能見度巔峰：斯米蘭與蘇林群島黃金開島季",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-31",
+          "note": "東北季風吹拂出如鏡平靜海面，斯米蘭與蘇林群島水下能見度突破 20 公尺，堪稱全年出海巔峰。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Reflections 頂樓香檳露台直擊神仙半島夕陽",
+          "scope": "on-property",
+          "detail": "斜倚沉降式高空沙發細品泰廷爵香檳，在一月晴空下俯瞰點綴白帆的奈涵金紅海灣。"
+        },
+        {
+          "title": "拉威長尾船十分鐘直航珊瑚島與邦島秘境礁",
+          "scope": "concierge-access",
+          "detail": "一月平靜海況下自鄰近拉威登船，暢遊南方清澈無人小島與繽紛珊瑚群。"
+        },
+        {
+          "title": "普吉老城娘惹騎樓與查龍寺年度廟會（一月下旬）",
+          "scope": "nearby-cultural",
+          "detail": "漫步他朗路粉彩中葡老街，參與普吉一年一度充滿民俗樂聲與小吃的查龍寺盛大廟會。"
+        }
+      ],
+      "insiderTip": "一月首選皇家或豪華海景套房，超大露台不僅配有臥榻，更有招牌「一鍵按鈴送香檳」服務。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "晴空萬里、海水透亮平穩，普吉西岸岬角與珊瑚礁整月展現頂級能見度與金紅落日。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 33,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "緊接 2 月 6 日農曆新年展開掛滿紅燈的峇峇娘惹嘉年華，2 月 21 日參與萬佛節燭光繞寺。 回到普吉島奈涵酒店，距離二月輕柔浪花僅數步之遙，品嚐炭烤普吉龍蝦、手工酸種披薩與冰鎮海岸白酒。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉老城峇峇娘惹春節文化祭與萬佛節（2/21）",
+          "startDate": "2027-02-06",
+          "endDate": "2027-02-21",
+          "note": "中葡風格他朗老街高掛紅燈籠、上演華麗娘惹傳統遊行，2 月 21 日更有莊嚴萬佛節古寺燭光。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rock Salt 沙灘窯烤海鮮與地中海海濱餐桌",
+          "scope": "on-property",
+          "detail": "距離二月輕柔浪花僅數步之遙，品嚐炭烤普吉龍蝦、手工酸種披薩與冰鎮海岸白酒。"
+        },
+        {
+          "title": "神仙半島、風車觀景台與亞努伊灣獨木舟連遊",
+          "scope": "concierge-access",
+          "detail": "飯店旁即為普吉最美南端海角路線：上午亞努伊划船浮潛、傍晚神仙半島追日落。"
+        },
+        {
+          "title": "普吉老城元宵文化節（2027/2）與萬佛節（2/21）",
+          "scope": "nearby-cultural",
+          "detail": "緊接 2 月 6 日農曆新年展開掛滿紅燈的峇峇娘惹嘉年華，2 月 21 日參與萬佛節燭光繞寺。"
+        }
+      ],
+      "insiderTip": "二月 Reflections 頂樓日落沙發極受非住客追捧，強烈建議提前一天鎖定前排海景席次。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "乾季氣溫漸升，清晨海況極佳、視野澄澈，最適合上午出海、午後退回樹蔭小憩。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 34,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "觀賞致敬 1785 年守城女英雄的歷史聲光大秀，並走逛泰南傳統手工藝與香料市集。 回到普吉島奈涵酒店，在三月微風中俯瞰海灣遊艇吃早餐，午後於超大私人海景露台享受專屬侍酒送酒服務。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉雙女英雄歷史紀念祭（Heroines Festival）",
+          "startDate": "2027-03-13",
+          "endDate": "2027-03-15",
+          "note": "普吉島年度最具在地情感的歷史盛典，以大型戶外聲光史詩劇致敬 1785 年保衛家園的雙女英雄。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "COSMO 全景早餐與房內「一鍵按鈴送香檳」露台",
+          "scope": "on-property",
+          "detail": "在三月微風中俯瞰海灣遊艇吃早餐，午後於超大私人海景露台享受專屬侍酒送酒服務。"
+        },
+        {
+          "title": "拉威海吉普賽漁市現挑現烤活龍蝦與賴尿蝦",
+          "scope": "concierge-access",
+          "detail": "十分鐘車程直擊在地漁民卸貨碼頭，親選鮮活海產交由街對面小館即時炭烤蒜蓉。"
+        },
+        {
+          "title": "普吉女英雄紀念慶典（三月中旬）",
+          "scope": "nearby-cultural",
+          "detail": "觀賞致敬 1785 年守城女英雄的歷史聲光大秀，並走逛泰南傳統手工藝與香料市集。"
+        }
+      ],
+      "insiderTip": "三月不妨沿南端海岬步行十分鐘至隱密的 Ao Sane 岩灣，避開沙灘人潮獨享礁石浮潛。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "雨季前最炎熱月份，清晨平靜如鏡宜早起下海，午後偶有熱對流雷陣雨帶來短暫降溫。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 35,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "beach-weather"
+      ],
+      "seasonalHighlights": "上午感受溫馨傳統浴佛與灑水祈福，午後品嚐泰式宮廷冰飯（Khao Chae）並參與海島歡慶水戰。 回到普吉島奈涵酒店，四月新年清晨造訪湖畔奈涵寺參與在地祈福，午後躲進清涼遮蔭池畔涼亭避開酷暑。",
+      "oneTimeEvents": [
+        {
+          "title": "宋干節潑水祈福與斯米蘭休島前最終衝刺月",
+          "startDate": "2027-04-13",
+          "endDate": "2027-04-15",
+          "note": "感受普吉老城與海濱宋干節潑水歡慶，同時把握 5 月 16 日斯米蘭群島年度休島前的最後黃金出海期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宋干節奈涵古寺祈福與高空海風避暑",
+          "scope": "on-property",
+          "detail": "四月新年清晨造訪湖畔奈涵寺參與在地祈福，午後躲進清涼遮蔭池畔涼亭避開酷暑。"
+        },
+        {
+          "title": "查龍寺宋干清晨祈福與普吉老城中葡漫步",
+          "scope": "concierge-access",
+          "detail": "四月上午赴普吉香火最盛古寺禮佛祈福，隨後漫遊他朗路品嚐古早味點心。"
+        },
+        {
+          "title": "宋干節茉莉花水祈福與古味消暑季（2027/4/13–15）",
+          "scope": "nearby-cultural",
+          "detail": "上午感受溫馨傳統浴佛與灑水祈福，午後品嚐泰式宮廷冰飯（Khao Chae）並參與海島歡慶水戰。"
+        }
+      ],
+      "insiderTip": "四月酷熱時把握早上九點前下海，此時飯店山崖正好為奈涵沙灘北側提供天然涼蔭。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南季風月中轉強，帶來清涼午後陣雨、西岸衝浪浪潮，以及 5 月 15 日外海國家公園封園。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "seasonal-closure",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "參與莊嚴佛誕繞寺，並在拉威與安達曼海濱觀禮原住民部落農曆六月滿月放流祈福木舟。 回到普吉島奈涵酒店，五月季風長浪繞過神仙半島拍岸，於水療套房伴隨低沉海潮節奏享受溫熱草藥球按摩。",
+      "oneTimeEvents": [
+        {
+          "title": "斯米蘭與蘇林國家海洋公園年度生態休島期開始",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
+          "note": "自 5 月 15 日起至 10 月 14 日外海海洋公園依法封島保育珊瑚，內海攀牙灣奇岩則全年風平浪靜照常開放。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Nai Harn 水療草本舒壓與五月聽濤",
+          "scope": "on-property",
+          "detail": "五月季風長浪繞過神仙半島拍岸，於水療套房伴隨低沉海潮節奏享受溫熱草藥球按摩。"
+        },
+        {
+          "title": "拉威海灘觀禮海吉普賽六月圓月放舟儀式",
+          "scope": "concierge-access",
+          "detail": "距飯店僅十分鐘車程，五月滿月夜見證烏拉克勞伊長老以傳統樂舞送出祈福木舟。"
+        },
+        {
+          "title": "衛塞節燭光法會（2027/5/20）與海吉普賽六月放舟祭",
+          "scope": "nearby-cultural",
+          "detail": "參與莊嚴佛誕繞寺，並在拉威與安達曼海濱觀禮原住民部落農曆六月滿月放流祈福木舟。"
+        }
+      ],
+      "insiderTip": "五至十月奈涵沙灘常有強勁離岸流並懸掛紅旗，請嚴格遵守救生員指示，改享觀浪或海景泳池。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "西南長浪為衝浪好手帶來樂趣，陣雨洗禮後的翠綠山坡在陽光露臉時格外動人。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "觀賞身著手工刺繡可巴雅與鳳冠的新人隊伍在鼓樂簇擁下巡遊中葡百年街區。 回到普吉島奈涵酒店，在海濱開放露台一邊品飲南洋草本調酒，一邊欣賞在地長板好手駕馭奈涵灣流暢海浪。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉老城傳統峇峇娘惹婚禮文化祭與西岸衝浪季",
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-20",
+          "note": "百年娘惹金繡婚服隊伍穿越普吉中葡老街，同時西南季風為卡塔與卡馬拉海灘帶來絕佳衝浪浪況。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Rock Salt 觀浪午宴與普吉六月衝浪文化",
+          "scope": "on-property",
+          "detail": "在海濱開放露台一邊品飲南洋草本調酒，一邊欣賞在地長板好手駕馭奈涵灣流暢海浪。"
+        },
+        {
+          "title": "六月奈涵與卡塔沙灘長板衝浪初體驗",
+          "scope": "concierge-access",
+          "detail": "走出 Rock Salt 數步即可租借長板，在六月西南浪潮中融入普吉最迷人的在地衝浪氛圍。"
+        },
+        {
+          "title": "普吉峇峇娘惹傳統婚禮文化節（六月）",
+          "scope": "nearby-cultural",
+          "detail": "觀賞身著手工刺繡可巴雅與鳳冠的新人隊伍在鼓樂簇擁下巡遊中葡百年街區。"
+        }
+      ],
+      "insiderTip": "六月衝浪客睜眼即可從自家陽台判斷浪形，換裝下樓三分鐘即抵奈涵南端優質起乘點。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清晨常現晴朗日照空檔、午後偶有驟雨，適合以彈性節奏結合美食、水療與老城人文。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "見證居民向寺廟供奉巨型雕刻蜂蠟燭，並深度探索泰南與閩南融合的古早飲食文化。 回到普吉島奈涵酒店，把握七月雨後放晴魔幻時刻，於高空露台品飲南半球精選酒款與普吉香料特調。",
+      "oneTimeEvents": [
+        {
+          "title": "阿薩哈布差節（三寶節）守夏節（7/18–20）與雨林瀑布豐水季",
+          "startDate": "2027-07-18",
+          "endDate": "2027-07-20",
+          "note": "查龍寺舉行莊嚴守夏供燭典禮，綠季雨量讓島上原始雨林與瀑布盎然奔騰、頂級度假村房價也最迷人。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Reflections 侍酒師私選品酒與七月火燒雲黃昏",
+          "scope": "on-property",
+          "detail": "把握七月雨後放晴魔幻時刻，於高空露台品飲南半球精選酒款與普吉香料特調。"
+        },
+        {
+          "title": "查龍灣手作甘蔗蘭姆酒莊與南島山嶺雲海",
+          "scope": "concierge-access",
+          "detail": "七月陣雨空檔造訪得獎手工蘭姆酒莊品飲調酒，並俯瞰雨後雲霧繚繞的查龍灣。"
+        },
+        {
+          "title": "阿薩哈布差節（三寶節）與守夏節供燭（2027/7/18–20）及在地美食尋味",
+          "scope": "nearby-cultural",
+          "detail": "見證居民向寺廟供奉巨型雕刻蜂蠟燭，並深度探索泰南與閩南融合的古早飲食文化。"
+        }
+      ],
+      "insiderTip": "Rock Salt 的窯烤披薩與安達曼海鮮全年維持高水準，七月記得詢問當日拉威漁市隱藏漁獲。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "西南風勢旺盛讓開闊海灘多懸掛紅旗禁泳，卻是內陸瀑布、水療與老城節慶的靜謐季。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "普吉與攀牙閩南華裔獨有盛事——八月在歷史宮廟與早市堆疊壯觀的鮮紅壽龜祭品。 回到普吉島奈涵酒店，八月於超寬敞純白海景露台近距離欣賞雨陣橫掃外海孤島的電影級大氣景色。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉百年閩南「普渡節（Por Tor）」紅龜粿文化祭",
+          "startDate": "2027-08-16",
+          "endDate": "2027-09-02",
+          "note": "極具南洋閩南特色的普吉老城傳統祭典，廟宇與古早味市場擺滿鮮紅喜氣的手工大紅龜粿祈求長壽平安。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "豪華海景套房四十米平方大露台雨季觀海",
+          "scope": "on-property",
+          "detail": "八月於超寬敞純白海景露台近距離欣賞雨陣橫掃外海孤島的電影級大氣景色。"
+        },
+        {
+          "title": "八月普渡紅龜粿祭壇與拉威道地泰南家常菜",
+          "scope": "concierge-access",
+          "detail": "深入南普吉在地社區發掘鮮紅壽龜祭品與隱藏版炭火泰南酸辣咖哩老店。"
+        },
+        {
+          "title": "八月普渡紅龜粿節（Por Tor）與母親節（8/12）",
+          "scope": "nearby-cultural",
+          "detail": "普吉與攀牙閩南華裔獨有盛事——八月在歷史宮廟與早市堆疊壯觀的鮮紅壽龜祭品。"
+        }
+      ],
+      "insiderTip": "八月能以極具吸引力的房價升級皇家海景套房，坐擁 180 度神仙半島雲海壯景。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "普吉全年降雨最集中的月份，壯觀雲瀑、磅礴浪聲與全年最低房價最適合深度避世。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "在靜謐在地市場品嚐傳統祭祖椰香拉絲甜點（Khanom La），並直擊華人宮廟為齋節豎起高聳竹燈篙。 回到普吉島奈涵酒店，趁全年最清幽時節跟隨 COSMO 泰籍主廚走入廚房，親手研製正宗泰南辛香料理。",
+      "oneTimeEvents": [
+        {
+          "title": "安達曼雨季高峰：私密別墅水療、米其林食藝與攀牙灣避浪航行",
+          "startDate": "2027-09-01",
+          "endDate": "2027-09-30",
+          "note": "西岸海灘常插紅旗禁泳，正是窩在無邊際泳池別墅聽雨泡澡、朝聖普吉星級餐廳或巡航靜謐攀牙灣的最佳時節。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九月靜謐綠季私廚泰南料理實作課",
+          "scope": "on-property",
+          "detail": "趁全年最清幽時節跟隨 COSMO 泰籍主廚走入廚房，親手研製正宗泰南辛香料理。"
+        },
+        {
+          "title": "九月清幽騎行奈涵湖環道與奧山秘境岩灣",
+          "scope": "concierge-access",
+          "detail": "趁淡季無車潮騎乘單車穿梭林蔭湖畔，探訪藏於巨石後的迷你浮潛秘灣 Ao Sane。"
+        },
+        {
+          "title": "泰南十月祭祖節與九皇爺立燈篙前奏",
+          "scope": "nearby-cultural",
+          "detail": "在靜謐在地市場品嚐傳統祭祖椰香拉絲甜點（Khanom La），並直擊華人宮廟為齋節豎起高聳竹燈篙。"
+        }
+      ],
+      "insiderTip": "九月清晨非常適合沿綠意盎然的奈涵湖慢跑或騎車，享受毫無車流喧囂的南島慢活。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "十月季風漸緩，外海國家公園於 10 月 15 日正式重新開園，雨後暮色常見震撼火燒雲。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "親歷亞洲最震撼九皇爺神轎巡遊與頂級閩南素齋市集，10 月 15 日迎來外海公園重開。 回到普吉島奈涵酒店，呼應普吉九皇齋節傳統，以柴火窯烤在地時蔬、香料豆腐與香草沙拉呈現清爽素宴。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉九皇齋節盛典（9/30–10/8）與斯米蘭 10/15 重新開島",
+          "startDate": "2027-09-30",
+          "endDate": "2027-10-15",
+          "note": "震撼全亞洲的道教白衣神輿巡境與九日素食街宴登場，緊接著 10 月 15 日斯米蘭與蘇林群島正式重啟。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "九皇齋節 Rock Salt 窯烤蔬食美饌（9/30–10/8）",
+          "scope": "on-property",
+          "detail": "呼應普吉九皇齋節傳統，以柴火窯烤在地時蔬、香料豆腐與香草沙拉呈現清爽素宴。"
+        },
+        {
+          "title": "專人導覽普吉九皇齋節水碓堂盛典（9/30–10/8）",
+          "scope": "concierge-access",
+          "detail": "北行三十分鐘親身感受鞭炮齊鳴與素齋滿街的年度盛事，結束後迅速回到南島寧靜海灣。"
+        },
+        {
+          "title": "普吉與達瓜巴九皇齋節（2027/9/30–10/8）及 10/15 開園",
+          "scope": "nearby-cultural",
+          "detail": "親歷亞洲最震撼九皇爺神轎巡遊與頂級閩南素齋市集，10 月 15 日迎來外海公園重開。"
+        }
+      ],
+      "insiderTip": "9/30–10/8 九皇齋節從飯店赴普吉老城僅約二十五分鐘，動靜切換自如。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "十一月中旬東北風回歸撫平海浪，透明藍綠海面重現，迎接水燈節與乾季序幕。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "beach-weather",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "在奈涵湖、拷叻潟湖與平靜海灣施放香蕉葉水燈，伴隨東北風吹散雨雲重啟藍海。 回到普吉島奈涵酒店，步下山坡即抵普吉在地人心目中最溫馨的奈涵湖水燈盛會，隨後返房賞滿月海色。",
+      "oneTimeEvents": [
+        {
+          "title": "滿月水燈節（11/13）與安達曼乾季海面重歸如鏡",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-13",
+          "note": "乾爽東北季風撫平安達曼海浪，11 月 13 日滿月夜於沙灘與海灣共放手工蓮花水燈，宣告黃金旺季正式回歸。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "11/13 步行五分鐘參與普吉最受喜愛的奈涵湖水燈節",
+          "scope": "on-property",
+          "detail": "步下山坡即抵普吉在地人心目中最溫馨的奈涵湖水燈盛會，隨後返房賞滿月海色。"
+        },
+        {
+          "title": "11/13 奈涵湖畔水燈慶典與乾季珊瑚礁重啟",
+          "scope": "concierge-access",
+          "detail": "隨在地家庭齊聚奈涵寺湖畔點亮滿月水燈，次日出海享受恢復清澈的南島礁灣。"
+        },
+        {
+          "title": "水燈節滿月祈福（2027/11/13）與乾季初啟",
+          "scope": "nearby-cultural",
+          "detail": "在奈涵湖、拷叻潟湖與平靜海灣施放香蕉葉水燈，伴隨東北風吹散雨雲重啟藍海。"
+        }
+      ],
+      "insiderTip": "11 月 13 日水燈節 19:00 左右步行至奈涵湖畔，這裡是全普吉最具人情味的在地水燈聚點。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "典型旺季巔峰——舒爽夜風、帆船賽季穩定海風與零雜質的藍天碧海完美交織。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 32,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "beach-weather",
+        "festivals",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "於西南海岬仰望數百艘國際龍骨帆船競速的盛大白帆奇觀，揭開最耀眼冬日航季。 回到普吉島奈涵酒店，足不出房即可直擊國際帆船隊繞過神仙半島的壯觀白帆，夜晚共享海濱跨年盛宴。",
+      "oneTimeEvents": [
+        {
+          "title": "普吉泰皇盃國際帆船賽（King's Cup Regatta）與歲末乾季巔峰",
+          "startDate": "2027-12-04",
+          "endDate": "2027-12-11",
+          "note": "亞洲最具威望的國際帆船賽點亮西南海灣白帆奇景，隨後迎來全年最乾爽璀璨的聖誕跨年海島嘉年華。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "十二月國王盃帆船賽自家露台頭等席與歲末晚宴",
+          "scope": "on-property",
+          "detail": "足不出房即可直擊國際帆船隊繞過神仙半島的壯觀白帆，夜晚共享海濱跨年盛宴。"
+        },
+        {
+          "title": "十二月國王盃帆船伴航與大皇帝島乾季巡航",
+          "scope": "concierge-access",
+          "detail": "迎著清勁冬季海風包船出航，與來自全球的國王盃競速帆船共享蔚藍安達曼海面。"
+        },
+        {
+          "title": "普吉國王盃國際帆船賽（十二月初）與國慶暨父親節（12/5）",
+          "scope": "nearby-cultural",
+          "detail": "於西南海岬仰望數百艘國際龍骨帆船競速的盛大白帆奇觀，揭開最耀眼冬日航季。"
+        }
+      ],
+      "insiderTip": "十二月初入住最驚喜：吃早餐時就能直擊國王盃國際帆船隊滿帆掠過奈涵灣的壯闊奇景。"
+    }
+  }
+}

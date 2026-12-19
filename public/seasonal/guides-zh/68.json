@@ -1,0 +1,501 @@
+{
+  "hotelId": 68,
+  "hotelName": "馥府 箱根 (Fufu Hakone)",
+  "city": "箱根",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐落於強羅林木蔥蘢的山坡並遠眺箱根群峰，馥府 箱根（Fufu Hakone）設有39間各具巧思的套房，房內皆配私人硫酸鹽泉浴池，另設有乳白色硫磺泉大浴場。其四季節奏在清爽賞楓紅葉與春日賞櫻時節最為迷人，而夏季梅雨霧氣與嚴冬山路則形成較為靜謐的平季。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "凜冽冬日空氣（-1～7°C、低降雨）帶來極佳泡湯體驗與鄰近山隘的清晰富士山視野，惟山區結冰道路須謹慎行駛。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 7,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "一月二日至三日箱根驛傳讓山間洋溢熱血氛圍，隨後迎來中冬靜謐。餐廳「YAMANOE」獻上相模灣鰤魚、松葉蟹與暖胃高湯等冬季懷石料理，搭配熱氣蒸騰的露天硫磺泉。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館25週年莫內特展，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "雙泉質冬日溫泉巡禮",
+          "scope": "on-property",
+          "detail": "在零下山間空氣中，於大浴場乳白色硫磺泉與套房澄澈硫酸鹽泉之間自在切換。"
+        },
+        {
+          "title": "YAMANOE 現煎鐵板燒晚宴",
+          "scope": "on-property",
+          "detail": "預約吧台席位，搭配精選日本葡萄酒享用現煎冬季和牛與當令海味。"
+        },
+        {
+          "title": "波拉美術館冬日參訪",
+          "scope": "nearby-cultural",
+          "detail": "於靜謐覆雪的仙石原森林中，細賞亞洲規模首屈一指的莫內館藏。"
+        }
+      ],
+      "insiderTip": "一月自駕若未裝配雪胎請避免上山，建議搭乘飯店自強羅站提供的免費接駁專車。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒冷多晴的天候（0～8°C、低降雨）提供清幽奢華氛圍與偶現的雪景林木，惟夜間氣溫偏低限制戶外走動。",
+      "weather": {
+        "tempMinC": 0,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "箱根較低海拔谷地可見早梅綻放，強羅則維持清冽冬意；二月初蘆之湖畔箱根神社舉行節分祭典，「YAMANOE」亦呈現晚冬根菜與相模灣貝類旬味。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "鄰近波拉美術館莫內與當代藝術特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "套房私人林間泡湯",
+          "scope": "on-property",
+          "detail": "在陽台私人湯池中浸泡，聆聽冬風吹拂強羅松林的靜謐聲響。"
+        },
+        {
+          "title": "箱根神社節分祭典",
+          "scope": "nearby-cultural",
+          "detail": "二月三日於蘆之湖畔見證傳統撒豆儀式與冬夜煙火。"
+        }
+      ],
+      "insiderTip": "建議挑選高樓層時尚頂級套房，自私人浴池即可眺望覆雪山稜。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "溫和氣溫（3～12°C、適度降雨）與初萌新綠，在四月賞櫻人潮前營造舒適且節奏從容的體驗。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 12,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "春意漸漸走進強羅，鮮嫩山菜登上「YAMANOE」天婦羅與懷石料理菜單；晴朗冬晨仍有機會自大涌谷與蘆之湖遠眺白雪覆頂的富士山。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年特展最後展期。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "YAMANOE 早春山菜懷石料理",
+          "scope": "on-property",
+          "detail": "依喜好烹調現採山菜天婦羅與春旬真鯛，細味初春滋味。"
+        },
+        {
+          "title": "大涌谷火山溪谷散步",
+          "scope": "nearby-cultural",
+          "detail": "於清爽三月晨間搭乘箱根空中纜車，在硫磺噴氣孔上方眺望富士山。"
+        }
+      ],
+      "insiderTip": "預訂時建議優先選擇晚間6:00左右用餐時段，部分晚鳥方案可能會預設較晚的8:30場次。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人春日（7～16°C、適度降雨）恰逢箱根較晚開的賞櫻花期，儘管人潮較多仍極具景觀魅力。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 16,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "受海拔高度影響，箱根賞櫻約在四月中旬至下旬盛開，較東京為晚，尤以宮城野早川河畔與強羅公園最為動人；「YAMANOE」春季菜單則融入竹筍、櫻燻魚鮮與當令壽司。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館25週年特展，匯集莫內、草間彌生與里希特作品，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "宮城野早川櫻花步道漫步",
+          "scope": "nearby-cultural",
+          "detail": "自強羅搭短程計程車下山，沿著600公尺點燈枝垂櫻河畔散步。"
+        },
+        {
+          "title": "箱根雕刻之森美術館春景巡禮",
+          "scope": "nearby-cultural",
+          "detail": "在盛開山櫻映襯下欣賞戶外雕塑與畢卡索館。"
+        }
+      ],
+      "insiderTip": "四月中旬週末建議提前4至6個月預訂，並建議經由小田原於中午前抵達以避開強羅車潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "黃金週過後迎來翠綠林木與溫和氣溫（12～20°C、適度降雨），惟五月初連假期間山路人車較多。",
+      "weather": {
+        "tempMinC": 12,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "art-design"
+      ],
+      "seasonalHighlights": "明亮新綠與綻放杜鵑花點綴強羅公園與馥府 箱根四周山坡；五月初黃金週人潮較盛，五月中旬至下旬平日則可享清幽山林空氣與溫和夜色。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館莫內至草間彌生等館藏特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "強羅公園杜鵑花賞花散步",
+          "scope": "nearby-cultural",
+          "detail": "漫步於法式階梯庭園中，欣賞山杜鵑迎來盛放。"
+        },
+        {
+          "title": "YAMANOE 包廂懷石與葡萄酒佐餐",
+          "scope": "on-property",
+          "detail": "於私密包廂中眺望打燈的新綠林冠，享用精緻晚餐。"
+        }
+      ],
+      "insiderTip": "建議避開四月二十九日至五月五日黃金週塞車時段，改選五月中旬平日造訪更為從容。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "15～22°C潮濕天候伴隨梅雨常使山景籠罩濃霧，但沿線繡球花為旅程增添亮點。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "六月中旬起，箱根登山鐵道沿線折返路段盛開上萬株藍紫繡球花（紫陽花電車）；厚重山霧則讓有頂遮蔽的溫泉池更顯沉靜。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "雨天理想的室內藝文去處，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "箱根登山紫陽花電車體驗",
+          "scope": "nearby-cultural",
+          "detail": "搭乘點燈山岳列車穿行於雨露沾染的繡球花道間。"
+        },
+        {
+          "title": "雨霧雙泉靜謐療癒時光",
+          "scope": "on-property",
+          "detail": "於私人湯池欣賞煙雨林景，並在酒廊從容休憩。"
+        }
+      ],
+      "insiderTip": "請備妥防水鞋履，並可將美術館列為雨天備案，因濃霧有時會影響遊覽船與纜車行駛。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "19～26°C高濕度與梅雨尾聲影響富士山視野並帶來山林蟲鳴，但氣溫仍較東京涼爽。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "七月下旬雨勢漸歇，七月三十一日起蘆之湖夏祭週於元箱根灣施放湖水祭煙火；「YAMANOE」亦推出香魚與夏季時蔬等清涼夏旬料理。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館涼爽室內展館，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "蘆之湖水祭煙火觀賞",
+          "scope": "nearby-cultural",
+          "detail": "七月三十一日於元箱根灣欣賞煙火映照湖面的夏夜盛典。"
+        },
+        {
+          "title": "夏季香魚與壽司懷石套餐",
+          "scope": "on-property",
+          "detail": "於餐廳「YAMANOE」品味細緻河川香魚與冰涼旬味高湯。"
+        }
+      ],
+      "insiderTip": "在套房陽台泡湯時，傍晚請隨手關妥門窗，避免山間夏蟲飛入室內。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "peak",
+      "ratingReason": "20～27°C略顯悶熱、颱風風險與暑假人潮削弱山居靜謐感，但八月十六日山火祭典頗具看頭。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "monsoon-risk",
+        "extreme-heat"
+      ],
+      "seasonalHighlights": "八月上旬蘆之湖畔有煙火活動，八月十六日強羅則迎來代表性祭典「箱根大文字燒」，明星岳山坡點燃高達108公尺的「大」字篝火並伴隨煙火。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "於波拉美術館週年展避開正午日照與人潮。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "強羅大文字燒篝火與煙火",
+          "scope": "nearby-cultural",
+          "detail": "八月十六日於強羅近郊見證壯觀的山坡火祭與煙火。"
+        },
+        {
+          "title": "晚間硫磺泉與冰涼地酒",
+          "scope": "on-property",
+          "detail": "於乳白色大浴場泡湯後，在入夜山風中享受清涼飲品。"
+        }
+      ],
+      "insiderTip": "若為八月十六日大文字燒而來，建議提前6個月以上預訂，且當日下午4:00後因交管請避免自駕進入強羅。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～23°C氣溫轉涼且人潮較少，惟仍處颱風季，需留意突發豪雨。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "九月下旬起，仙石原芒草原漸由翠綠轉為銀白金黃；「YAMANOE」日式菜單亦逐步迎來首批松茸與早秋栗子。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館25週年特展，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "初秋仙石原芒草散步",
+          "scope": "nearby-cultural",
+          "detail": "於午後斜陽中漫步山坡芒草徑，感受秋意漸濃。"
+        },
+        {
+          "title": "秋旬鐵板燒饗宴",
+          "scope": "on-property",
+          "detail": "於「YAMANOE」以現煎和牛搭配初秋菇蕈與在地根菜。"
+        }
+      ],
+      "insiderTip": "建議出發前三至四天密切留意颱風預報，並保留室內美術館行程作為彈性備案。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "11～18°C清爽澄澈的秋日帶來金黃芒草、初秋楓紅與理想泡湯天氣，同時避開十一月高峰塞車。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "仙石原芒草迎來耀眼金黃盛景，蘆之湖周邊高海拔林木亦開始轉紅；「YAMANOE」以松茸土瓶蒸、秋刀魚與和牛呈現濃郁秋旬美饌。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "於初秋紅葉氛圍中造訪波拉美術館特展。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "金黃芒草原黃金時刻散步",
+          "scope": "nearby-cultural",
+          "detail": "於黃昏時分造訪仙石原芒草原，捕捉芒穗閃耀琥珀光的畫面。"
+        },
+        {
+          "title": "秋旬懷石料理與陳年清酒佐餐",
+          "scope": "on-property",
+          "detail": "於「YAMANOE」細品當令山珍旬味並搭配日本地酒。"
+        }
+      ],
+      "insiderTip": "建議挑選高樓層林景套房，自房內即可見證十月樹冠由綠轉金的漸層變化。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "5～14°C乾爽秋日搭配火紅與金黃紅葉，是箱根賞楓巔峰，惟週末山路車流極為繁忙。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月強羅箱根美術館苔庭紅楓絢爛盛開，十一月三日箱根湯本亦舉行傳統大名行列巡遊；乾爽冬晨更常可見白雪覆頂的富士山。",
+      "oneTimeEvents": [
+        {
+          "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
+          "startDate": "2027-04-27",
+          "endDate": "2027-11-25",
+          "note": "波拉美術館週年特展最終月，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "箱根美術館苔庭賞楓",
+          "scope": "nearby-cultural",
+          "detail": "於強羅步行約10分鐘，欣賞逾兩百株丹楓映襯翠綠苔原的秋景。"
+        },
+        {
+          "title": "秋山環抱的露天風呂泡湯",
+          "scope": "on-property",
+          "detail": "在熱氣氤氳的硫磺泉中飽覽紅黃交織的山稜秋色。"
+        }
+      ],
+      "insiderTip": "十一月建議安排週二至週四平日入住，可避開箱根登山山路週末嚴重的賞楓塞車。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "1～9°C乾爽冬日帶來清晰富士山景致與暖心泡湯體驗，人潮則至年底最後一週才攀升。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 9,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月上旬在跨年人潮湧現前顯得格外安靜；冬至時節有柚子入浴傳統，「YAMANOE」亦換上冬季海味、鍋物與跨年懷石料理。",
+      "oneTimeEvents": [
+        {
+          "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
+          "startDate": "2026-06-17",
+          "endDate": "2027-04-07",
+          "note": "波拉美術館莫內百年特展，車程約12分鐘。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "冬日清晨遠眺富士山",
+          "scope": "nearby-cultural",
+          "detail": "趁乾燥冬晨搭乘箱根空中纜車，捕捉全年數一數二的清晰富士山視野。"
+        },
+        {
+          "title": "壁爐酒廊暖身與私人泡湯",
+          "scope": "on-property",
+          "detail": "於酒廊享用免費晚間飲品後，深夜再回到私人硫酸鹽泉池舒緩身心。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬具備出色的冬日山景能見度與較平穩房價，適合避開十二月二十八日至一月三日假期高峰。"
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "hotelId": 224,
+  "hotelName": "黑川溫泉 月光樹 (Gekkoju Kurokawa)",
+  "city": "黑川溫泉",
+  "country": "日本",
+  "researchedAt": "2026-12-08",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7
+  ],
+  "annualOverview": "座落於黑川溫泉上方佔地 3.5 英畝的幽靜森林山坡，月光樹僅設八棟寬敞的獨棟離館（82–99 平方公尺）——每棟皆配備圍爐裏、室內湯池與木造露台露天風呂——並坐擁預約制「天空之湯」與「洞窟溫泉」。居高臨下的山坡位置於秋楓、冬雪竹燈祭與月色皎潔的高原夏夜最為迷人，唯冬季自駕山道務必配備雪胎。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "寒冷高原冬日（-3–6°C）頻繁降雪，帶來夢幻的「天空之湯」雪見泡湯與黑川溫泉每晚登場的「湯明」竹燈祭。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 6,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "白雪經常輕覆 3.5 英畝莊園與茅草屋簷，將離館私人露天風呂與山頂「天空之湯」化作極致雪見風呂。黑川溫泉街舉辦第 15 屆「湯明（Yuakari）」竹燈祭，每晚點亮 300 盞手工竹燈，旅館並貼心提供晚宴後免費專車接駁。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈，旅館提供免費接駁車。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "山頂「天空之湯」與「洞窟溫泉」私人貸切巡禮",
+          "scope": "on-property",
+          "detail": "預約月光樹引以為傲的全景山頂浴池與秘境洞窟湯池，在飄雪中享受極致暖湯。"
+        },
+        {
+          "title": "免費晚間接駁專車漫遊黑川「湯明」竹燈祭",
+          "scope": "on-property",
+          "detail": "晚宴後搭乘旅館免費接駁車進鎮，漫步於 300 盞發光竹燈球映照雪溪的夢幻夜色。"
+        },
+        {
+          "title": "圍爐裏（Irori）冬季懷石晚宴",
+          "scope": "on-property",
+          "detail": "圍坐離館炭火地爐旁，品嚐熊本赤牛、馬肉刺身與熱騰騰的冬日鍋物。"
+        }
+      ],
+      "insiderTip": "一、二月自駕阿蘇高原山道強制要求配備雪胎或雪鍊；追求最高山景視野首選「佳月（Kagetsu）」，偏愛私人洞窟露天風呂與足湯則推薦「弓張（Yumihari）」。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "清冷高原氣候（-2–8°C）提供最高機率的雪中竹燈絕景，八棟獨棟離館更保有極致靜謐隱私。",
+      "weather": {
+        "tempMinC": -2,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "ski-snow",
+        "festivals"
+      ],
+      "seasonalHighlights": "零下清冽冬夜最大化了月光樹熱騰騰天然溫泉與黑川「湯明」竹燈的夢幻反差。每週六晚間黑川溫泉的「湯明橫丁」更於發光河畔奉上以炙烤竹筒溫熱的竹酒（Kappo-zake）。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川溫泉每晚登場的河畔竹燈點燈盛典，距離 5 分鐘車程。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "離館私人雙湯沉浸體驗",
+          "scope": "on-property",
+          "detail": "在完全不與其他房客碰面的極致隱私中，交替享受室內礦泉與木造露台露天風呂。"
+        },
+        {
+          "title": "黑川溫泉週六「湯明橫丁」與竹筒溫酒",
+          "scope": "nearby-cultural",
+          "detail": "於微光河畔竹燈旁，品飲自炭烤竹筒倒出的清香溫清酒。"
+        },
+        {
+          "title": "大廳酒廊爐火威士忌與冬夜觀星",
+          "scope": "on-property",
+          "detail": "依偎壁爐暖火小酌熊本米燒酎，並享用主廚貼心準備的宵夜小點。"
+        }
+      ],
+      "insiderTip": "二月是在較短預訂期內，最容易搶訂月光樹人氣最高離館「佳月（Kagetsu）」與「風待（Kazemachi）」的月份。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "微寒漸暖的高原春日（1–13°C）兼具湯明竹燈祭最終月份，以及阿蘇壯闊的千年草原野燒（野焼き）。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 13,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "三月迎來阿蘇傳承千年的「野燒（Noyaki）」——透過控制性春燒讓火山破口草原重獲新生——同時黑川溫泉的湯明竹燈祭持續點亮至 3 月 31 日。初春山野菜亦陸續登上月光樹豐盛的懷石餐桌。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川溫泉每晚河畔竹燈點燈最終月份。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "湯明竹燈祭最終月夜遊",
+          "scope": "nearby-cultural",
+          "detail": "搭乘月光樹免費晚間接駁車，把握最後幾週欣賞 300 盞發光河畔竹燈。"
+        },
+        {
+          "title": "春季山野菜與阿蘇赤牛懷石晚宴",
+          "scope": "on-property",
+          "detail": "於私密包廂品嚐熊本初春山菜與炭烤阿蘇赤牛。"
+        },
+        {
+          "title": "平野台高原展望所景觀自駕",
+          "scope": "nearby-cultural",
+          "detail": "駕車 10 分鐘眺望野燒過後逐漸冒出鮮綠春芽的阿蘇火山丘陵。"
+        }
+      ],
+      "insiderTip": "月光樹的季節懷石份量向來極為豐盛，建議空腹迎接晚宴；若有飲食忌口，提前 7 天告知館方皆樂意客製調整。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "宜人的 6–18°C 高原氣候帶來晚開山櫻，以及阿蘇破火山口重新萌發的翠綠草原。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 18,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "海拔 700 公尺的黑川溫泉櫻花較晚盛放至四月上中旬，映襯著阿蘇新萌發的翡翠牧場。溫和春日午後最適合於離館木造露台伴隨清脆鳥鳴泡湯。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "黑川溫泉「入湯手形」三湯巡禮",
+          "scope": "nearby-cultural",
+          "detail": "持木製溫泉通行證漫步櫻花盛開的黑川河畔，一次體驗三座歷史露天風呂。"
+        },
+        {
+          "title": "「天空之湯」春日落日泡湯",
+          "scope": "on-property",
+          "detail": "於全景山頂浴池靜賞夕陽餘暉橫掃阿蘇與九重連山。"
+        },
+        {
+          "title": "茶室宇治抹茶與春季和菓子",
+          "scope": "on-property",
+          "detail": "於「夢見（Yumemi）」等附設專屬茶室的離館，俯瞰初綻新綠悠然品茗。"
+        }
+      ],
+      "insiderTip": "全館僅八棟獨棟離館，四月住宿務必提前 5 至 6 個月預訂，並避開 4 月 29 日至 5 月 5 日的黃金週車潮。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5 月 5 日黃金週過後，11–22°C 的晴暖高原日子展現「佳月」腳下的水鏡梯田與翠綠阿蘇牧場。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "黃金週過後的五月將月光樹 3.5 英畝森林山坡染成鮮活新綠，自「佳月（Kagetsu）」離館更可俯瞰剛蓄水、如鏡面般倒映天光的梯田。清朗的 20°C 晴日最適合自駕暢遊阿蘇九重國立公園。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「佳月（Kagetsu）」觀月台水鏡梯田鑑賞",
+          "scope": "on-property",
+          "detail": "於離館專屬觀月台飽覽蓄水春季梯田與雄偉九重連山。"
+        },
+        {
+          "title": "阿蘇破火山口與大觀峰景觀自駕",
+          "scope": "nearby-cultural",
+          "detail": "於清朗五月陽光下往南駕車 25 分鐘，飽覽阿蘇山冒煙火山口全景。"
+        },
+        {
+          "title": "圍爐裏炭火燒烤晚宴",
+          "scope": "on-property",
+          "detail": "於熾熱炭火上親炙熊本阿蘇赤牛與春季高原鮮蔬。"
+        }
+      ],
+      "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有清幽住房氛圍與全年最翠綠的高原山景。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "潮濕的 15–24°C 高原梅雨季豪雨常遮蔽阿蘇視野，惟煙雨森林湯池與溪畔螢火蟲格外動人。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 24,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "六月豪雨浸潤月光樹 3.5 英畝森林並令鄰近山澗豐沛，黃昏時分溪畔偶見野生螢火蟲飛舞。每棟離館的室內礦泉與遮雨露台露天風呂，讓雨天依然深層療癒。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "聽雨「洞窟溫泉」與室內礦泉暖浴",
+          "scope": "on-property",
+          "detail": "聆聽綿綿梅雨輕敲楓葉，浸潤於熱氣氤氳的天然溫泉。"
+        },
+        {
+          "title": "館內全套芳療水療舒壓",
+          "scope": "on-property",
+          "detail": "於陰雨午後留守室內，享受客製化按摩與精油芳療。"
+        },
+        {
+          "title": "山澗溪畔黃昏尋螢",
+          "scope": "nearby-cultural",
+          "detail": "向館方詢問秘境溪流，於溫熱六月陣雨後尋覓閃爍螢光。"
+        }
+      ],
+      "insiderTip": "六月豪雨期間自駕前請先確認阿蘇山區路況，同時可享八棟離館最從容的淡季預訂彈性。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "濕熱的 19–27°C 氣候伴隨月初梅雨與林間昆蟲，略顯悶熱，惟入夜仍較熊本市區涼爽許多。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wildlife-nature",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "海拔 700 公尺的森林山坡明顯比酷熱的平地城市清爽。夏季懷石主打清甜阿蘇玉米、冰鎮山蔬與新鮮香魚。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "高原微風中的暮色木露台露天風呂",
+          "scope": "on-property",
+          "detail": "待日落涼爽山氣降臨，再於私人木造露台悠然泡湯。"
+        },
+        {
+          "title": "夏季高原懷石晚宴",
+          "scope": "on-property",
+          "detail": "於寬敞涼爽的離館餐室細品冰鎮高湯與時令溪魚。"
+        },
+        {
+          "title": "夫婦瀑布與鍋瀑布（Nabegataki）清涼兜風",
+          "scope": "nearby-cultural",
+          "detail": "前往 10 至 20 分鐘車程外綠蔭水霧環繞的瀑布秘境消暑。"
+        }
+      ],
+      "insiderTip": "七、八月黃昏務必緊閉離館露台拉門，以防林間甲蟲與蚊蟲飛入。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "舒爽的 20–28°C 高原白晝讓月光樹成為遠離 35°C 九州平地酷暑的避暑首選，惟仍需留意颱風。",
+      "weather": {
+        "tempMinC": 20,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "onsen-season",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "在海拔 700 公尺成熟森林的濃蔭庇護下，月光樹帶來真正的盛夏清涼，入夜後更可於「天空之湯」與「佳月」觀月台仰望璀璨夏夜星河。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「天空之湯」盛夏星夜泡湯",
+          "scope": "on-property",
+          "detail": "在遠離城市光害的 20°C 清涼山夜中，直視頭頂璀璨夏夜星座。"
+        },
+        {
+          "title": "黑川溫泉街清晨散策",
+          "scope": "nearby-cultural",
+          "detail": "搭乘接駁車進鎮漫步林蔭河岸，品嚐冰咖啡與澤西牛乳甜點。"
+        },
+        {
+          "title": "炭烤阿蘇赤牛晚宴",
+          "scope": "on-property",
+          "detail": "品嚐肉質精瘦甘甜的熊本赤牛，佐以冰鎮在地燒酎。"
+        }
+      ],
+      "insiderTip": "八月請密切留意九州颱風預報，並為高速巴士或租車行程保留彈性。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "氣溫漸降（15–25°C），月初雖有颱風風險，但九月下旬迎來中秋觀月雅集與清幽巷弄。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 25,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "monsoon-risk",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "名為「月光樹」的旅館於九月中秋滿月時節最顯詩意——尤以「佳月」離館的觀月台（Tsukimidai）俯瞰金黃稻浪與明月最為動人。初秋蕈菇與秋栗亦陸續登上晚宴餐桌。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "「佳月」觀月台中秋賞月品酒",
+          "scope": "on-property",
+          "detail": "於中秋滿月之下俯瞰金黃梯田，細品秋季熊本清酒。"
+        },
+        {
+          "title": "初秋高原懷石晚宴",
+          "scope": "on-property",
+          "detail": "品嚐熊本栗子、初採松茸與阿蘇赤牛。"
+        },
+        {
+          "title": "黑川溫泉平季午後三湯巡禮",
+          "scope": "nearby-cultural",
+          "detail": "趁平季遊客稀少，悠閒探索黑川溫泉的歷史河畔浴場。"
+        }
+      ],
+      "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、離館房型選擇充裕且能獨享清朗月夜。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "秋高氣爽的 9–19°C 高原晴日降雨稀少，帶來金黃阿蘇草原、松茸炊飯與初紅楓葉。",
+      "weather": {
+        "tempMinC": 9,
+        "tempMaxC": 19,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "autumn-foliage"
+      ],
+      "seasonalHighlights": "清冷的十月秋夜讓月光樹的森林山坡率先染紅，阿蘇破火山口亦翻湧著金黃芒草海。香氣四溢的土鍋松茸炊飯與秋日野味成為懷石焦點。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "秋季土鍋松茸飯與阿蘇赤牛懷石",
+          "scope": "on-property",
+          "detail": "細品香氣濃郁的現炊松茸土鍋飯與熊本季節珍饈。"
+        },
+        {
+          "title": "阿蘇牛奶之路金黃芒草原自駕",
+          "scope": "nearby-cultural",
+          "detail": "於 16°C 清朗秋陽下往南駕車 20 分鐘，飽覽耀眼秋日芒草海。"
+        },
+        {
+          "title": "「天空之湯」暮色賞秋泡湯",
+          "scope": "on-property",
+          "detail": "於微涼秋暮中浸潤熱湯，凝望阿蘇群山染上溫柔晚霞。"
+        }
+      ],
+      "insiderTip": "十月離館請提前 5 至 6 個月預訂；另請留意南小國町於辦理入住時會收取少額在地住宿稅。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "乾爽清冽的 3–14°C 高原日子將月光樹 3.5 英畝森林山坡與黑川溪谷點燃成極盛緋紅。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 14,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "onsen-season",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十一月上中旬是月光樹的視覺巔峰：熾熱緋紅楓葉環抱每棟離館的木造露天風呂，並沿黑川溪谷如火燃燒。清冷秋氣讓私人泡湯與圍爐裏暖宴令人難忘。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "緋紅楓蔭私人露台露天風呂",
+          "scope": "on-property",
+          "detail": "於完全私密的空間中，在十一月中旬極盛紅葉環繞下浸潤源泉掛流熱湯。"
+        },
+        {
+          "title": "黑川溪谷清晨紅葉散策",
+          "scope": "nearby-cultural",
+          "detail": "清晨漫步黑川木橋，欣賞秋霧自緋紅峽谷林間緩緩升起。"
+        },
+        {
+          "title": "盛秋懷石與熊本米燒酎",
+          "scope": "on-property",
+          "detail": "結束微寒暮色散步後，以地爐炭烤在地珍饈暖身。"
+        }
+      ],
+      "insiderTip": "全館僅八棟離館，十一月上中旬賞楓季極速售罄，務必提前 6 至 9 個月預訂。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "清冷高原冬日（-1–8°C）帶來初雪輕覆，並於 12 月 19 日迎來黑川溫泉「湯明」竹燈祭開幕。",
+      "weather": {
+        "tempMinC": -1,
+        "tempMaxC": 8,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "festivals",
+        "ski-snow"
+      ],
+      "seasonalHighlights": "12 月 19 日黑川溫泉正式點亮第 15 屆「湯明」竹燈祭，月光樹貼心提供晚宴後免費專車接駁。霜冷空氣與偶降初雪更讓「天空之湯」與「洞窟溫泉」的每一次泡湯都昇華為極致享受。",
+      "oneTimeEvents": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+          "startDate": "2026-12-19",
+          "endDate": "2027-03-31",
+          "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈開幕首週。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "黑川溫泉「湯明」竹燈祭開幕夜遊",
+          "scope": "nearby-cultural",
+          "detail": "12 月 19 日後搭乘免費接駁車，搶先欣賞 300 盞手工竹燈點亮冬日溪谷。"
+        },
+        {
+          "title": "霜冷空氣中的「天空之湯」與「洞窟溫泉」",
+          "scope": "on-property",
+          "detail": "感受零下十二月山氣與滾燙天然礦泉的極致療癒。"
+        },
+        {
+          "title": "冬季圍爐裏暖鍋與阿蘇赤牛晚宴",
+          "scope": "on-property",
+          "detail": "圍坐離館地爐暖火旁，大啖豐盛暖心的熊本冬日佳餚。"
+        }
+      ],
+      "insiderTip": "建議安排於 12 月 19 日之後造訪以兼賞湯明竹燈祭，並務必確認租車配備雪胎以應對結冰山道。"
+    }
+  }
+}

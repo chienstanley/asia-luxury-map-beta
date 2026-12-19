@@ -1,0 +1,421 @@
+{
+  "hotelId": 335,
+  "hotelName": "AZUMA FARM Koiwai",
+  "city": "雫石",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    1,
+    2,
+    5,
+    8,
+    10
+  ],
+  "shoulderMonths": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    11
+  ],
+  "annualOverview": "於2026年4月開幕並坐落於岩手山下方百年小岩井農場約8公頃林木草地上，這座全包式莊園度假村設有建築師三浦史朗操刀的24棟木質別墅、主廚大山佳孝呈獻的三陸與牧場產地餐桌料理、明火爐端燒餐廳「Okibi」，以及配私人木柴桑拿與天然溫泉的 Forest Springs SPA；冬日雪景養生、五月一本櫻、八月盛岡三颯舞與十月紅葉構成其具代表性的季節。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "-7～1°C覆雪清冽的東北冬日伴隨較高降雪，展現私人木柴森林桑拿、雪鞋健行與安比高原粉雪魅力。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 1,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "深冬積雪讓岩手山下方赤松林歸於沉靜，住客可享受私人天然溫泉、木柴森林桑拿、雪鞋導覽，以及三陸冬鮮與小岩井乳製品交織的料理。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "私人木柴森林桑拿與天然溫泉儀式",
+          "scope": "on-property",
+          "detail": "於岩手山腳下，在劈啪作響的木柴桑拿亭閣、清冽雪氣與熱氣天然泉湯間交替舒緩。"
+        },
+        {
+          "title": "雪鞋導覽與安比高原粉雪滑雪",
+          "scope": "concierge-access",
+          "detail": "自別墅出發走訪靜謐冬徑，或安排專車前往安比高原體驗乾燥東北粉雪。"
+        },
+        {
+          "title": "大山佳孝主廚岩手風土晚宴與短角牛",
+          "scope": "on-property",
+          "detail": "品味三陸吉次魚、短角牛與桌邊現切小岩井手工起司，並搭配精選清酒。"
+        }
+      ],
+      "insiderTip": "若想獲得較開闊的白雪覆頂岩手山視野可留意森林別墅（Forest Villa）特定方位，並可利用盛岡站往返約25至30分鐘的接駁服務。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "-7～2°C零下粉雪冬日延續雪鞋步道、五行水療護理與清朗星空。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 2,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "深厚東北積雪映襯百年農場建築，Forest Springs SPA 亦提供90與120分鐘刷身與溫石按摩等護理體驗。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "Forest Springs SPA 五行特色按摩",
+          "scope": "on-property",
+          "detail": "免去冬寒奔波，於專屬空間結合馬毛刷拭、溫熱石材與客製化手法放鬆。"
+        },
+        {
+          "title": "Okibi 明火爐端燒晚宴",
+          "scope": "on-property",
+          "detail": "圍繞明火品味炭烤岩手肉品、冬日根菜與陳年在地清酒。"
+        }
+      ],
+      "insiderTip": "騎馬活動多於四月至六月與十月至十一月初開放，冬季建議以雪鞋健行、滑雪與木柴桑拿為主。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-3～7°C微寒漸暖的晚冬提供安靜的平季氛圍，安比高原亦適合春雪滑雪。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 7,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "日照漸長映照覆雪岩手山，盛岡歷史喫茶店與南部鐵器工坊在三月維持較清幽的參觀節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛岡喫茶店咖啡與南部鐵器工藝行程",
+          "scope": "concierge-access",
+          "detail": "於盛岡走訪百年鑄鐵工坊與復古咖啡館。"
+        },
+        {
+          "title": "現煎小岩井卡喬卡瓦洛起司牧場早餐",
+          "scope": "on-property",
+          "detail": "於明亮冬晨中，搭配在地烘豆手沖咖啡享用現煎牧場起司。"
+        }
+      ],
+      "insiderTip": "三月訂房較為從容，岩手山仍保有雪景。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "2～14°C清爽甦醒的春日恢復騎馬體驗，並於四月下旬迎來小岩井農場知名一本櫻綻放。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月山谷積雪漸退並恢復騎馬活動，四月下旬盛岡石割櫻與小岩井農場百年江戶彼岸一本櫻陸續開花。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "小岩井農場一本櫻晨間散步",
+          "scope": "nearby-cultural",
+          "detail": "於翠綠牧草與覆雪岩手山映襯下，欣賞孤立於牧場的百年一本櫻。"
+        },
+        {
+          "title": "小岩井牧場春季騎馬體驗",
+          "scope": "on-property",
+          "detail": "於四月至六月馬術時段中，在甦醒的百年農場草原騎行。"
+        }
+      ],
+      "insiderTip": "若想捕捉一本櫻初綻花影，可鎖定四月二十五日至三十日。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～20°C清爽晴朗的高原春日，於五月初迎來一本櫻盛開、翠綠牧草與騎馬體驗。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "五月初小岩井一本櫻迎來盛花，隨後牧草染上明亮新綠，岩手山菜與騎馬體驗亦十分迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "天台寺與在地工藝文化行程",
+          "scope": "concierge-access",
+          "detail": "參加莊園策劃的導覽行程，走訪岩手古老漆器與寺院文化。"
+        },
+        {
+          "title": "春季三陸海鮮與山菜晚宴",
+          "scope": "on-property",
+          "detail": "搭配侍酒師精選清酒，品味東北山菜、三陸扇貝與小岩井乳製品。"
+        }
+      ],
+      "insiderTip": "五月初黃金週與櫻花季建議提早預約，五月中旬至下旬牧草翠綠且人潮較少。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "13～24°C溫和晴朗的天候降雨較南部緩和，牧場野花盛開並有六月騎馬尾聲。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "北東北六月氣候溫和，六月第二個週六鄰近瀧澤有傳統「查古查古馬子（Chagu Chagu Umakko）」馬匹遊行，晚間木柴桑拿亦感清爽。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "查古查古馬子傳統馬匹遊行",
+          "scope": "nearby-cultural",
+          "detail": "欣賞約100匹掛著鈴鐺、披掛華麗裝飾的農馬自瀧澤走向盛岡。"
+        },
+        {
+          "title": "春季尾聲騎馬與森林桑拿",
+          "scope": "on-property",
+          "detail": "把握六月夏季休馬前的騎行時光，隨後享受私人森林桑拿。"
+        }
+      ],
+      "insiderTip": "六月是逃離本州梅雨濕氣、享受涼爽岩手林間的平穩時段。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～27°C清爽微風的高原夏溫較東京涼爽，並有夏季三陸海膽與清朗星空。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "wildlife-nature",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "三陸海岸夏季海膽與小岩井農場夏日莓果於晚宴登場，光害較少的雫石晴夜亦可見銀河。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "夏季三陸海膽與莓果品嚐晚宴",
+          "scope": "on-property",
+          "detail": "品味鮮甜沿岸海膽、炭烤短角牛與桌邊現作夏日莓果塔。"
+        },
+        {
+          "title": "森林別墅暗空觀星",
+          "scope": "on-property",
+          "detail": "晚餐後步出，於遠離城市光害的夜空下仰望星辰。"
+        }
+      ],
+      "insiderTip": "七月至九月因夏季氣溫暫停騎馬活動，可改安排岩手山健行、湖泊划獨木舟與美食行程。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "19～28°C清爽微風的夏日，迎來盛岡三颯舞太鼓祭與涼爽林間夜色。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月一日至四日舉行的「盛岡三颯舞（Morioka Sansa Odori）」匯聚逾萬名鼓手與舞者，隨後可回到小岩井享受清爽山風。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "盛岡三颯舞太鼓祭行程（八月一日至四日）",
+          "scope": "concierge-access",
+          "detail": "安排約30分鐘車程前往盛岡欣賞晚間太鼓遊行，再回到靜謐森林。"
+        },
+        {
+          "title": "八幡平與岩手山麓涼氣健行",
+          "scope": "concierge-access",
+          "detail": "於清爽東北空氣中探索高山濕地與火山景致。"
+        }
+      ],
+      "insiderTip": "八月一日至四日三颯舞期間建議提早預約，祭典後亦可享用全包式葡萄酒與清酒搭配。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "14～23°C清爽舒適的秋氣迎來岩手蘋果、葡萄與野菇收穫。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "別墅內藤編果籃盛滿新收穫岩手蘋果，秋鮭、野菇與岩手山高處初秋色彩亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初秋岩手收穫晚宴",
+          "scope": "on-property",
+          "detail": "搭配桝泉清酒與在地起司，品味東北菇蕈與秋旬沿岸魚鮮。"
+        },
+        {
+          "title": "八幡平 Aspite 路線初秋兜風",
+          "scope": "concierge-access",
+          "detail": "九月下旬駛上火山高原，搶先欣賞較早轉紅的秋色。"
+        }
+      ],
+      "insiderTip": "九月下旬別墅訂房較為從容，約14°C秋夜亦適合體驗木柴森林桑拿。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "7～17°C清爽晴朗的秋日讓岩手山與小岩井赤松林染上火紅與金黃紅葉，並恢復秋季騎馬。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月期間岩手山、八幡平與小岩井百年林木迎來紅葉盛期，並同步恢復秋季騎馬與松茸旬味。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "小岩井農場紅葉騎馬體驗",
+          "scope": "on-property",
+          "detail": "於覆雪岩手山映襯下，穿越金黃牧草與火紅林緣騎行。"
+        },
+        {
+          "title": "秋季松茸與短角牛盛宴",
+          "scope": "on-property",
+          "detail": "以香氣野菇與 Okibi 明火爐端燒禮讚岩手深秋美食。"
+        },
+        {
+          "title": "秋葉相伴的私人森林溫泉泡湯",
+          "scope": "on-property",
+          "detail": "於飄落秋葉環繞中，浸入熱氣天然泉水。"
+        }
+      ],
+      "insiderTip": "十月東北紅葉與秋季騎馬是莊園熱門時段之一，建議提前4至6個月預訂。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "1～10°C微寒多雨雪的初冬時節，秋葉已落且騎馬於十一月初結束，尚未進入穩定深雪期。",
+      "weather": {
+        "tempMinC": 1,
+        "tempMaxC": 10,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十一月初可見牧場秋色尾聲，隨後松林轉為冬意與初雪，莊園步調轉向純粹的室內水療與爐端燒暖意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初冬 Forest Springs SPA 與木柴桑拿",
+          "scope": "on-property",
+          "detail": "自微寒十一月空氣走入溫潤木質空間，享受泉湯與五行按摩。"
+        },
+        {
+          "title": "Okibi 初冬爐端燒與清酒品鑑",
+          "scope": "on-property",
+          "detail": "於清幽淡季氛圍中，享用暖心岩手爐端料理。"
+        }
+      ],
+      "insiderTip": "若以賞楓或滑雪為主要目的可避開十一月中旬至下旬，此時岩手山區自駕亦建議換裝雪胎。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-4～4°C覆雪且具節慶氣息的初冬，為約8公頃莊園披上新雪並迎來安比高原雪季。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 4,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "ski-snow",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月新雪讓小岩井赤松林化為靜謐冬境，安比高原亦陸續開放雪道，主 lodge 則以節慶產地餐桌料理款待賓客。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初雪森林桑拿與天然溫泉沉浸",
+          "scope": "on-property",
+          "detail": "於私人木柴桑拿亭閣旁，欣賞十二月飄落的靜謐雪花。"
+        },
+        {
+          "title": "岩手冬旬節慶品嚐晚宴",
+          "scope": "on-property",
+          "detail": "以三陸冬鮮海產、短角牛與節慶清酒歡慶聖誕與跨年。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期建議提早預約，冬季可利用盛岡站接駁車免去雪地自駕顧慮。"
+    }
+  }
+}

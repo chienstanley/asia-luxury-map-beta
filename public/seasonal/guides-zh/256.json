@@ -1,0 +1,437 @@
+{
+  "hotelId": 256,
+  "hotelName": "BYAKU Narai",
+  "city": "奈良井",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    4,
+    5,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    12
+  ],
+  "avoidMonths": [
+    6
+  ],
+  "annualOverview": "由四棟擁有200年歷史的中山道奈良井宿古建築修復而成，BYAKU Narai 將雅緻木構客房與長谷川在佑監修的在地料理餐廳 kura、杉森酒造現榨清酒及引流信濃川源頭山泉的浴場 SAN-SEN 相融；春日與深秋鳥居峠健行及白雪覆蓋的宿場冬景皆別具韻味。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-7～2°C覆雪清冽的冬日，讓奈良井宿綿延約1公里的江戶街景化作靜謐黑白畫卷。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 2,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "白雪輕覆日本保存最長的宿場町深色杉木屋簷，杉森酒造供應冬日現榨奈良井清酒，餐廳 kura 亦呈獻暖心木曾谷冬旬菜色。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "餐廳 kura 冬季在地套餐",
+          "scope": "on-property",
+          "detail": "於擁有200年歷史的清酒釀造廠改建空間中，品味長谷川在佑監修的木曾谷冬旬料理。"
+        },
+        {
+          "title": "TASTING BAR suginomori 現榨清酒品鑑",
+          "scope": "on-property",
+          "detail": "於味噌倉庫改建空間中，品嚐隔壁釀造的珍稀生酒信州清酒。"
+        },
+        {
+          "title": "SAN-SEN 山泉浴場泡湯",
+          "scope": "on-property",
+          "detail": "於引流信濃川源頭的加溫山泉浴池中暖身（開放時間15:00～24:00、6:00～10:00）。"
+        }
+      ],
+      "insiderTip": "冬季建議搭乘 JR 中央本線直達奈良井站（步行約5分鐘即達）；SAN-SEN 為加溫山泉水而非天然火山溫泉，113與115號房另設私人山景露天浴池。"
+    },
+    "2": {
+      "monthName": "二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-7～3°C零下雪季天候，讓奈良井宿冰燈祭於木造街屋間閃耀動人光芒。",
+      "weather": {
+        "tempMinC": -7,
+        "tempMaxC": 3,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "ski-snow",
+        "art-design"
+      ],
+      "seasonalHighlights": "每年二月初（節分夜）舉行的奈良井宿冰燈祭，於整條江戶宿場町點亮逾2,000座手工冰燈，冬夜星空下格外迷人。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良井宿冰燈祭晚間散步",
+          "scope": "nearby-cultural",
+          "detail": "步出旅館即可漫步於約1公里長的冰燈光影之中，映照覆雪江戶街屋。"
+        },
+        {
+          "title": "Hoihoi 藝廊木曾漆器探索",
+          "scope": "on-property",
+          "detail": "於館內策展藝廊中欣賞傳承數百年的在地木作與漆器工藝。"
+        },
+        {
+          "title": "餐廳 kura 冬季清酒與火爐晚宴",
+          "scope": "on-property",
+          "detail": "搭配杉森酒造清酒，享用木曾谷野味、根菜與發酵旬味。"
+        }
+      ],
+      "insiderTip": "二月初冰燈祭檔期建議及早預約，全館以成人旅客為主要客群（18歲以上較為合適）。"
+    },
+    "3": {
+      "monthName": "三月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "-3～8°C漸暖晴朗的春日，在中山道健行客湧現前提供安靜的宿場町漫步時光。",
+      "weather": {
+        "tempMinC": -3,
+        "tempMaxC": 8,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "art-design",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "木曾谷積雪逐步消融，歷史「中村邸」與漆器工坊在三月維持較清幽的參觀節奏。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歷史中村邸與宿場町建築散步",
+          "scope": "nearby-cultural",
+          "detail": "走訪保存完好的1830年代梳具商宅邸，近賞江戶建築工藝。"
+        },
+        {
+          "title": "私人露天山泉泡湯",
+          "scope": "on-property",
+          "detail": "於島屋（Shimamoya）套房露天浴池中眺望殘雪木曾山坡。"
+        }
+      ],
+      "insiderTip": "三月中山道鳥居峠步道仍可能結冰或泥濘，前往藪原前請先向櫃檯確認路況。"
+    },
+    "4": {
+      "monthName": "四月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "2～15°C清爽宜人的春日開啟中山道健行季，並於四月中旬至下旬迎來木曾谷櫻花。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 15,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月中旬至下旬奈良井鎮守社與木曾川橋樑周邊櫻花綻放，中山道健行旅人亦陸續走上鳥居峠步道。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "跨越鳥居峠中山道健行",
+          "scope": "nearby-cultural",
+          "detail": "自藪原沿著約6公里古石階步道翻越鳥居峠，一路走進奈良井宿。"
+        },
+        {
+          "title": "餐廳 kura 早春山菜晚宴",
+          "scope": "on-property",
+          "detail": "品味現採木曾山菜、溪魚與呼應 Den 風格的創意呈現。"
+        },
+        {
+          "title": "SAN-SEN 山泉泡湯舒緩",
+          "scope": "on-property",
+          "detail": "健行後於加溫信濃川源頭泉水中放鬆雙腿。"
+        }
+      ],
+      "insiderTip": "若有飲食限制請至少提前七天告知，並於訂房時確認餐廳 kura 晚餐時段（多為18:00～19:30間）。"
+    },
+    "5": {
+      "monthName": "五月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "8～20°C清爽晴朗的高山春日，在翠綠杉木林間帶來理想的中山道健行天氣。",
+      "weather": {
+        "tempMinC": 8,
+        "tempMaxC": 20,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "wildlife-nature",
+        "shoulder-sweet-spot",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "明亮新綠覆蓋四周木曾群山，五月是往返奈良井、藪原、妻籠與馬籠健行的亮眼月份。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清晨漫步無人的江戶奈良井宿",
+          "scope": "nearby-cultural",
+          "detail": "趁一日遊人潮抵達前於6:30出門，聆聽山鳥與水場（Mizuba）潺潺泉水。"
+        },
+        {
+          "title": "木曾平澤漆器職人街行程",
+          "scope": "nearby-cultural",
+          "detail": "往北步行或騎行約10分鐘，走訪傳承百年的漆器工坊。"
+        },
+        {
+          "title": "杉森清酒品鑑與晚間饗宴",
+          "scope": "on-property",
+          "detail": "搭配餐廳 kura 當令山菜，品嚐清爽春榨奈良井清酒。"
+        }
+      ],
+      "insiderTip": "中山道健行需求熱絡，五月檔期建議提前4至6個月預訂。"
+    },
+    "6": {
+      "monthName": "六月",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "13～23°C梅雨帶來陣雨與潮濕山徑，但六月初宿場祭頗具特色。",
+      "weather": {
+        "tempMinC": 13,
+        "tempMaxC": 23,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "六月首個週末舉行的奈良井宿宿場祭暨木曾漆器祭重現江戶茶壺道中古裝行列，其後則進入多雨梅雨週。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "奈良井宿宿場祭古裝行列（六月初）",
+          "scope": "nearby-cultural",
+          "detail": "欣賞傳統茶壺道中行列並逛逛木曾漆器市集。"
+        },
+        {
+          "title": "雨日木構建築與清酒品鑑",
+          "scope": "on-property",
+          "detail": "於擁有200年歷史的杉木屋簷下聽雨，搭配杉森酒造清酒。"
+        }
+      ],
+      "insiderTip": "若六月造訪可鎖定首個週末的宿場祭，雨天石板路請穿著防水鞋履。"
+    },
+    "7": {
+      "monthName": "七月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "18～27°C山谷日間略暖，但海拔約940公尺讓夜晚較東京或京都涼爽，杉木林徑亦具蔭涼。",
+      "weather": {
+        "tempMinC": 18,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "wildlife-nature",
+        "culinary-peak",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "海拔約940公尺帶來清爽晚風，木曾川香魚與高山時蔬亦為餐廳 kura 增添夏意。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "清晨鳥居峠林蔭健行",
+          "scope": "nearby-cultural",
+          "detail": "趁正午暑氣升起前，走訪高聳木曾檜木林蔭步道。"
+        },
+        {
+          "title": "餐廳 kura 夏季木曾谷套餐",
+          "scope": "on-property",
+          "detail": "品味冰涼信州夏旬料理、烤溪魚與冰鎮奈良井清酒。"
+        }
+      ],
+      "insiderTip": "建築由歷史木構修復而成，晚間請放低音量以維繫寧靜的宿場町氛圍。"
+    },
+    "8": {
+      "monthName": "八月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "19～28°C清爽山間夏溫，搭配鎮守社夏祭與約19°C涼爽晚風。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 28,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "festivals",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "八月十一日至十二日鎮守社夏祭於奈良井宿老街抬行神轎，晚間約19°C氣溫適合散步。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鎮守社夏祭神轎巡遊（八月十一日至十二日）",
+          "scope": "nearby-cultural",
+          "detail": "於江戶街景中欣賞傳統神轎與夏日祭典氛圍。"
+        },
+        {
+          "title": "松本城與美術館一日遊",
+          "scope": "concierge-access",
+          "detail": "往北搭火車或自駕約45分鐘，造訪國寶松本城與草間彌生美術館。"
+        }
+      ],
+      "insiderTip": "海拔約940公尺使日落後氣溫明顯下降，夏季晚間穿著浴衣散步十分舒適。"
+    },
+    "9": {
+      "monthName": "九月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "14～24°C溫和清爽的秋氣迎來秋蕎麥收穫、長野葡萄與較清幽的步道。",
+      "weather": {
+        "tempMinC": 14,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "木曾谷蕎麥花開並迎來秋收，早秋野菇與信州葡萄亦陸續登場。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "餐廳 kura 初秋木曾收穫晚宴",
+          "scope": "on-property",
+          "detail": "品味新收穫山野食材與長谷川在佑監修的創意在地料理。"
+        },
+        {
+          "title": "中山道宿場町串遊（妻籠與馬籠）",
+          "scope": "concierge-access",
+          "detail": "搭乘 JR 中央本線往南，走訪木曾谷其他知名木造宿場町。"
+        }
+      ],
+      "insiderTip": "九月下旬兼具舒適健行氣溫與較易預約的客房選擇。"
+    },
+    "10": {
+      "monthName": "十月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "7～17°C清爽晴朗的秋日讓鳥居峠與奈良井宿周邊山稜染上火紅與金黃紅葉。",
+      "weather": {
+        "tempMinC": 7,
+        "tempMaxC": 17,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "autumn-foliage",
+        "wildlife-nature",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "十月中旬至下旬木曾群山迎來紅葉盛期，信州松茸、栗子與新蕎麥亦處於美味時節。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鳥居峠紅葉中山道健行",
+          "scope": "nearby-cultural",
+          "detail": "於火紅楓葉與金黃山毛櫸林間走訪古石階中山道。"
+        },
+        {
+          "title": "餐廳 kura 秋季松茸與清酒佐餐",
+          "scope": "on-property",
+          "detail": "以野菇與杉森酒造清酒盡享木曾谷秋旬饗宴。"
+        },
+        {
+          "title": "SAN-SEN 清冽秋夜泡湯",
+          "scope": "on-property",
+          "detail": "當8°C秋夜降臨山谷，於加溫信濃川源頭泉水中暖身。"
+        }
+      ],
+      "insiderTip": "十月住宿建議提前5至6個月預訂，尤其是島屋（Shimamoya）附設私人山景露天浴池的稀缺房型。"
+    },
+    "11": {
+      "monthName": "十一月",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "2～11°C涼爽清爽的秋日可在十一月初捕捉晚開紅楓，並享清幽的宿場町晨光。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月上旬至中旬奈良井川與鎮守社仍留有火紅秋色，並可品嚐現磨新蕎麥與清冽山氣。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "鎮守社與奈良井大橋紅葉散步",
+          "scope": "nearby-cultural",
+          "detail": "於晚秋楓葉與檜木林相伴下，走過拱形檜木橋樑。"
+        },
+        {
+          "title": "新蕎麥與杉森清酒品鑑",
+          "scope": "on-property",
+          "detail": "將在地秋蕎麥風味與少量木曾谷清酒相搭。"
+        }
+      ],
+      "insiderTip": "若想欣賞較低海拔的秋色建議鎖定十一月一日至十五日，晚間氣溫接近冰點請備妥保暖外套。"
+    },
+    "12": {
+      "monthName": "十二月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "-4～5°C寒冷清幽的初冬為深色杉木屋簷覆上初雪，並帶來歲末餐飲。",
+      "weather": {
+        "tempMinC": -4,
+        "tempMaxC": 5,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "ski-snow",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "初雪讓宿場町轉為沉靜冬景，杉森酒造展開冬釀，餐廳 kura 亦呈獻暖心歲末木曾谷套餐。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "初雪江戶街屋暮色散步",
+          "scope": "nearby-cultural",
+          "detail": "於新雪與溫暖紙燈籠光影交織下漫步歷史木造店舖。"
+        },
+        {
+          "title": "歲末懷石與冬釀清酒",
+          "scope": "on-property",
+          "detail": "在擁有200年歷史的木構空間中，以信州冬味與新釀清酒歡慶佳節。"
+        }
+      ],
+      "insiderTip": "辦理入住截止時間多為19:00（最後晚餐時段約19:30），冬季自名古屋或松本搭火車請預留充足時間。"
+    }
+  }
+}
